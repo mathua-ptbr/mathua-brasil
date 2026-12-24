@@ -23,10 +23,10 @@ import (
 
 var (
 	statProbeInts     = regexp.MustCompile(`-?\d+`)
-	statProbeMeanSd   = regexp.MustCompile(`mean (-?\d+) and standard deviation (-?\d+)`)
-	statProbeValue    = regexp.MustCompile(`value (-?\d+)`)
-	statProbeSizeSd   = regexp.MustCompile(`size (-?\d+) has a standard deviation of (-?\d+)`)
-	statProbeCritSe   = regexp.MustCompile(`critical value of (-?\d+) and a standard error of (-?\d+)`)
+	statProbeMeanSd   = regexp.MustCompile(`média (-?\d+) e desvio padrão (-?\d+)`)
+	statProbeValue    = regexp.MustCompile(`valor (-?\d+)`)
+	statProbeSizeSd   = regexp.MustCompile(`tamanho (-?\d+) tem desvio padrão (-?\d+)`)
+	statProbeCritSe   = regexp.MustCompile(`valor crítico (?:de )?(-?\d+) e (?:um )?erro padrão (?:de )?(-?\d+)`)
 	statProbeFraction = regexp.MustCompile(`frac\{(-?\d+)\}\{(-?\d+)\}`)
 )
 
@@ -121,7 +121,7 @@ func TestStatBatchAnswersRecomputeFromTheStem(t *testing.T) {
 						t.Fatalf("%s: the printed set has no spread: %v", id, data)
 					}
 					want = strconv.Itoa(int(upper - lower))
-				case strings.Contains(p.Question, "lower"):
+				case strings.Contains(p.Question, "inferior"):
 					want = strconv.Itoa(int(lower))
 				default:
 					want = strconv.Itoa(int(upper))

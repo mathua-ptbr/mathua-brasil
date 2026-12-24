@@ -15,7 +15,7 @@ func TestRatioConceptAnswerIsSimplified(t *testing.T) {
 	for i := 0; i < 200; i++ {
 		p := g.Generate(generator.GeneratorContext{Difficulty: rand.Float64(), Seed: rand.Int63()})
 		var a, b int
-		if _, err := fmt.Sscanf(p.Question, "Write the ratio of %d to %d in simplest form.", &a, &b); err != nil {
+		if _, err := fmt.Sscanf(p.Question, "Escreva a razão de %d para %d na forma irredutível.", &a, &b); err != nil {
 			t.Fatalf("question %q: %v", p.Question, err)
 		}
 		div := ratioGCD(a, b)

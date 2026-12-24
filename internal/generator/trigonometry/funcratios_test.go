@@ -165,7 +165,7 @@ func TestTangentRatioNamesTheAngleAndBothLegs(t *testing.T) {
 	for i := 0; i < 200; i++ {
 		p := ratioSample(t, reg, "trig.func.tangent", i)
 		q := p.Question
-		for _, want := range []string{"acute angle", "leg adjacent to", "leg opposite", "units long"} {
+		for _, want := range []string{"ângulo agudo", "cateto adjacente", "cateto oposto", "unidades"} {
 			if !strings.Contains(q, want) {
 				t.Fatalf("tangent question does not say %q: %q", want, q)
 			}

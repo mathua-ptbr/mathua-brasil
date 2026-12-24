@@ -49,7 +49,7 @@ func countLinalgVerdicts(lead string, pool []linalgVerdict) generator.Problem {
 		for i, v := range chosen {
 			parts[i] = fmt.Sprintf("(%c) %s", 'a'+i, v.label)
 		}
-		question = fmt.Sprintf("%s\n\n%s\n\n(enter a number)", lead, strings.Join(parts, "\n"))
+		question = fmt.Sprintf("%s\n\n%s\n\n(digite um número)", lead, strings.Join(parts, "\n"))
 		if !strings.Contains(question, strconv.Itoa(answer)) {
 			break
 		}
@@ -62,9 +62,9 @@ func countLinalgVerdicts(lead string, pool []linalgVerdict) generator.Problem {
 
 	notes := make([]string, len(chosen))
 	for i, v := range chosen {
-		verdict := "false"
+		verdict := "falso"
 		if v.yes {
-			verdict = "true"
+			verdict = "verdadeiro"
 		}
 		notes[i] = fmt.Sprintf("%s: %s, %s", v.label, verdict, v.note)
 	}
@@ -72,112 +72,112 @@ func countLinalgVerdicts(lead string, pool []linalgVerdict) generator.Problem {
 	return generator.Problem{
 		Question:    question,
 		Answer:      strconv.Itoa(answer),
-		Explanation: fmt.Sprintf("Exactly %d of the eight statements are true. %s", answer, strings.Join(notes, " ")),
+		Explanation: fmt.Sprintf("Exatamente %d das oito afirmações são verdadeiras. %s", answer, strings.Join(notes, " ")),
 		Facts:       map[string]string{"count": strconv.Itoa(answer)},
 	}
 }
 
 func spaceAxiomsProblem() generator.Problem {
-	return countLinalgVerdicts("How many of these statements about real vector spaces are true?", []linalgVerdict{
-		{"A vector space is closed under addition and scalar multiplication", true, "both closures are axioms"},
-		{"The zero vector of a vector space is unique", true, "two additive identities must be equal"},
-		{"Every vector has a unique additive inverse", true, "the inverse is forced by the axioms"},
-		{"Scalar multiplication distributes over vector addition", true, "c(u+v) = cu + cv is an axiom"},
-		{"1 times v equals v for every vector v", true, "the field unit acts as an identity"},
-		{"A subset is a subspace exactly when it contains 0 and is closed under addition and scalar multiplication", true, "this is the subspace test"},
-		{"Vector addition is commutative", true, "a vector space is an abelian group under addition"},
-		{"The intersection of two subspaces is a subspace", true, "both closures and zero pass through the intersection"},
-		{"A vector space must be closed under addition only", false, "scalar multiplication is also required"},
-		{"A vector space can have two different zero vectors", false, "additive identities are unique"},
-		{"Scalar multiplication need not distribute over vector addition", false, "distributivity is an axiom"},
-		{"Every subset containing the zero vector is a subspace", false, "closedness under the operations is also needed"},
-		{"The union of two subspaces is always a subspace", false, "the union usually misses sums across the two subspaces"},
-		{"A vector space over R must be finite dimensional", false, "polynomials and functions are infinite dimensional examples"},
-		{"Vector addition need not be associative", false, "associativity is an axiom"},
-		{"Multiplication by 0 can produce a nonzero vector", false, "0v is always the zero vector"},
+	return countLinalgVerdicts("Quantas destas afirmações sobre espaços vetoriais reais são verdadeiras?", []linalgVerdict{
+		{"Um espaço vetorial é fechado sob adição e multiplicação por escalar", true, "ambos os fechamentos são axiomas"},
+		{"O vetor nulo de um espaço vetorial é único", true, "dois elementos neutros aditivos devem ser iguais"},
+		{"Todo vetor tem um inverso aditivo único", true, "o inverso é forçado pelos axiomas"},
+		{"A multiplicação por escalar distribui sobre a adição de vetores", true, "c(u+v) = cu + cv é um axioma"},
+		{"1 vezes v é igual a v para todo vetor v", true, "a unidade do corpo atua como identidade"},
+		{"Um subconjunto é um subespaço exatamente quando contém 0 e é fechado sob adição e multiplicação por escalar", true, "este é o teste de subespaço"},
+		{"A adição de vetores é comutativa", true, "um espaço vetorial é um grupo abeliano sob adição"},
+		{"A interseção de dois subespaços é um subespaço", true, "ambos os fechamentos e o zero passam pela interseção"},
+		{"Um espaço vetorial deve ser fechado apenas sob adição", false, "a multiplicação por escalar também é necessária"},
+		{"Um espaço vetorial pode ter dois vetores nulos diferentes", false, "os elementos neutros aditivos são únicos"},
+		{"A multiplicação por escalar não precisa distribuir sobre a adição de vetores", false, "a distributividade é um axioma"},
+		{"Todo subconjunto que contém o vetor nulo é um subespaço", false, "o fechamento sob as operações também é necessário"},
+		{"A união de dois subespaços é sempre um subespaço", false, "a união geralmente não contém somas entre os dois subespaços"},
+		{"Um espaço vetorial sobre R deve ser de dimensão finita", false, "polinômios e funções são exemplos de dimensão infinita"},
+		{"A adição de vetores não precisa ser associativa", false, "a associatividade é um axioma"},
+		{"A multiplicação por 0 pode produzir um vetor não nulo", false, "0v é sempre o vetor nulo"},
 	})
 }
 
 func invertibleMapProblem() generator.Problem {
-	return countLinalgVerdicts("How many of these statements about invertible linear maps are true?", []linalgVerdict{
-		{"A square matrix is invertible exactly when its determinant is nonzero", true, "the determinant is the product of the eigenvalues"},
-		{"A linear map has a trivial kernel exactly when it is injective", true, "T(u) = T(v) means T(u-v) = 0"},
-		{"A square matrix that is injective is also surjective", true, "rank n fills an n-dimensional codomain"},
-		{"An n by n matrix is invertible exactly when its rank is n", true, "full rank is equivalent to invertibility"},
-		{"A square matrix is invertible exactly when zero is not an eigenvalue", true, "a zero eigenvalue gives a nontrivial kernel"},
-		{"The inverse of an invertible linear map is linear", true, "the inverse matrix represents it"},
-		{"The columns of an invertible matrix form a basis", true, "independence and spanning both hold"},
-		{"The inverse of AB is B inverse times A inverse", true, "the order reverses"},
-		{"A determinant of zero implies the matrix is invertible", false, "zero determinant means singular"},
-		{"A linear map from R^3 to R^2 can be injective", false, "rank-nullity forces a nontrivial kernel"},
-		{"A square matrix with a zero eigenvalue is invertible", false, "the zero eigenvalue gives a nonzero kernel vector"},
-		{"An injective square map need not be surjective", false, "finite dimension makes injective square maps surjective"},
-		{"The inverse of a linear map is always nonlinear", false, "inverses of linear maps are linear"},
-		{"A matrix with repeated eigenvalues is never invertible", false, "the identity has repeated eigenvalues and is invertible"},
-		{"Every square matrix is invertible", false, "singular matrices exist"},
-		{"Row reduction can make a singular matrix invertible", false, "elementary operations preserve singularity"},
+	return countLinalgVerdicts("Quantas dessas afirmações sobre transformações lineares invertíveis são verdadeiras?", []linalgVerdict{
+		{"Uma matriz quadrada é invertível exatamente quando seu determinante é não nulo", true, "o determinante é o produto dos autovalores"},
+		{"Uma transformação linear tem núcleo trivial exatamente quando é injetora", true, "T(u) = T(v) significa T(u-v) = 0"},
+		{"Uma matriz quadrada que é injetora também é sobrejetora", true, "posto n preenche um contradomínio de dimensão n"},
+		{"Uma matriz n por n é invertível exatamente quando seu posto é n", true, "posto completo é equivalente à invertibilidade"},
+		{"Uma matriz quadrada é invertível exatamente quando zero não é um autovalor", true, "um autovalor zero dá um núcleo não trivial"},
+		{"A inversa de uma transformação linear invertível é linear", true, "a matriz inversa a representa"},
+		{"As colunas de uma matriz invertível formam uma base", true, "independência e geração valem ambas"},
+		{"A inversa de AB é B inversa vezes A inversa", true, "a ordem se inverte"},
+		{"Um determinante zero implica que a matriz é invertível", false, "determinante zero significa singular"},
+		{"Uma transformação linear de R^3 para R^2 pode ser injetora", false, "posto e nulidade forçam um núcleo não trivial"},
+		{"Uma matriz quadrada com um autovalor zero é invertível", false, "o autovalor zero dá um vetor não nulo no núcleo"},
+		{"Uma transformação quadrada injetora não precisa ser sobrejetora", false, "dimensão finita torna transformações quadradas injetoras sobrejetoras"},
+		{"A inversa de uma transformação linear é sempre não linear", false, "inversas de transformações lineares são lineares"},
+		{"Uma matriz com autovalores repetidos nunca é invertível", false, "a identidade tem autovalores repetidos e é invertível"},
+		{"Toda matriz quadrada é invertível", false, "matrizes singulares existem"},
+		{"O escalonamento pode tornar uma matriz singular invertível", false, "operações elementares preservam a singularidade"},
 	})
 }
 
 func spectralProblem() generator.Problem {
-	return countLinalgVerdicts("How many of these statements about the spectral theorem are true?", []linalgVerdict{
-		{"A real symmetric matrix has only real eigenvalues", true, "symmetry rules out nonreal eigenvalues"},
-		{"A real symmetric matrix has an orthonormal basis of eigenvectors", true, "this is the content of the spectral theorem"},
-		{"A real symmetric matrix can be written Q D Q transpose with Q orthogonal", true, "orthogonal diagonalization"},
-		{"Eigenvectors belonging to distinct eigenvalues of a symmetric matrix are orthogonal", true, "symmetry forces the inner product to vanish"},
-		{"A symmetric matrix equals its transpose", true, "that is the definition"},
-		{"The spectral theorem applies to every real symmetric matrix", true, "including matrices with repeated eigenvalues"},
-		{"A symmetric matrix with repeated eigenvalues can still be diagonalized", true, "the eigenspaces are complete"},
-		{"A symmetric matrix with eigenvalues 2 and 3 is positive definite", true, "both eigenvalues are positive"},
-		{"Every symmetric matrix is invertible", false, "the zero matrix is symmetric and singular"},
-		{"Eigenvectors of a symmetric matrix are always parallel", false, "they are orthogonal for distinct eigenvalues"},
-		{"A symmetric matrix must have distinct eigenvalues", false, "the identity is a counterexample"},
-		{"A real symmetric matrix may have nonreal eigenvalues", false, "its eigenvalues are always real"},
-		{"Only diagonal matrices are orthogonally diagonalizable", false, "every symmetric matrix is"},
-		{"Every symmetric matrix is positive definite", false, "the zero matrix is not"},
-		{"The spectral theorem requires the matrix to be triangular", false, "symmetry is the hypothesis"},
-		{"A symmetric matrix cannot have a repeated eigenvalue", false, "the identity repeats its eigenvalue"},
+	return countLinalgVerdicts("Quantas dessas afirmações sobre o teorema espectral são verdadeiras?", []linalgVerdict{
+		{"Uma matriz simétrica real tem apenas autovalores reais", true, "a simetria exclui autovalores não reais"},
+		{"Uma matriz simétrica real tem uma base ortonormal de autovetores", true, "este é o conteúdo do teorema espectral"},
+		{"Uma matriz simétrica real pode ser escrita Q D Q transposta com Q ortogonal", true, "diagonalização ortogonal"},
+		{"Autovetores pertencentes a autovalores distintos de uma matriz simétrica são ortogonais", true, "a simetria força o produto interno a se anular"},
+		{"Uma matriz simétrica é igual à sua transposta", true, "essa é a definição"},
+		{"O teorema espectral se aplica a toda matriz simétrica real", true, "incluindo matrizes com autovalores repetidos"},
+		{"Uma matriz simétrica com autovalores repetidos ainda pode ser diagonalizada", true, "os autoespaços são completos"},
+		{"Uma matriz simétrica com autovalores 2 e 3 é positiva definida", true, "ambos os autovalores são positivos"},
+		{"Toda matriz simétrica é invertível", false, "a matriz nula é simétrica e singular"},
+		{"Autovetores de uma matriz simétrica são sempre paralelos", false, "eles são ortogonais para autovalores distintos"},
+		{"Uma matriz simétrica deve ter autovalores distintos", false, "a identidade é um contraexemplo"},
+		{"Uma matriz simétrica real pode ter autovalores não reais", false, "seus autovalores são sempre reais"},
+		{"Apenas matrizes diagonais são ortogonalmente diagonalizáveis", false, "toda matriz simétrica é"},
+		{"Toda matriz simétrica é positiva definida", false, "a matriz nula não é"},
+		{"O teorema espectral exige que a matriz seja triangular", false, "a simetria é a hipótese"},
+		{"Uma matriz simétrica não pode ter autovalor repetido", false, "a identidade repete seu autovalor"},
 	})
 }
 
 func definiteProblem() generator.Problem {
-	return countLinalgVerdicts("How many of these statements about quadratic forms are true?", []linalgVerdict{
-		{"A symmetric matrix is positive definite exactly when all its eigenvalues are positive", true, "the form is a sum of eigenvalue-weighted squares"},
-		{"The form x^2 + y^2 is positive definite", true, "it vanishes only at the origin"},
-		{"The form x^2 - y^2 is indefinite", true, "it takes both signs"},
-		{"A 2 by 2 symmetric matrix is positive definite exactly when a is positive and ac - b^2 is positive", true, "Sylvester's criterion for the leading minors"},
-		{"The level sets of a positive definite form are ellipses", true, "the form is bounded below away from the origin"},
-		{"A symmetric matrix is negative definite exactly when all its eigenvalues are negative", true, "apply the positive definite test to the negative"},
-		{"The identity matrix is positive definite", true, "its eigenvalues are all 1"},
-		{"A diagonal matrix with positive diagonal entries is positive definite", true, "it is a sum of positive squares"},
-		{"A symmetric matrix is positive definite exactly when all its entries are positive", false, "off-diagonal signs can still leave the form indefinite"},
-		{"A determinant of zero implies the matrix is positive definite", false, "a zero eigenvalue rules out definiteness"},
-		{"A positive definite matrix can have a negative eigenvalue", false, "all eigenvalues must be positive"},
-		{"The form x^2 + y^2 is indefinite", false, "it never takes negative values"},
-		{"The form x^2 - y^2 is positive definite", false, "it takes negative values"},
-		{"A positive determinant alone implies a 2 by 2 matrix is positive definite", false, "both leading minors must be positive"},
-		{"Positive definite matrices are always singular", false, "positive eigenvalues make the matrix invertible"},
-		{"The level sets of a positive definite form are hyperbolas", false, "they are bounded closed curves"},
+	return countLinalgVerdicts("Quantas dessas afirmações sobre formas quadráticas são verdadeiras?", []linalgVerdict{
+		{"Uma matriz simétrica é positiva definida exatamente quando todos os seus autovalores são positivos", true, "a forma é uma soma de quadrados ponderados pelos autovalores"},
+		{"A forma x^2 + y^2 é positiva definida", true, "ela se anula apenas na origem"},
+		{"A forma x^2 - y^2 é indefinida", true, "ela assume ambos os sinais"},
+		{"Uma matriz simétrica 2 por 2 é positiva definida exatamente quando a é positivo e ac - b^2 é positivo", true, "critério de Sylvester para os menores principais"},
+		{"As curvas de nível de uma forma positiva definida são elipses", true, "a forma é limitada inferiormente longe da origem"},
+		{"Uma matriz simétrica é negativa definida exatamente quando todos os seus autovalores são negativos", true, "aplique o teste de positiva definida à negativa"},
+		{"A matriz identidade é positiva definida", true, "seus autovalores são todos 1"},
+		{"Uma matriz diagonal com entradas diagonais positivas é positiva definida", true, "ela é uma soma de quadrados positivos"},
+		{"Uma matriz simétrica é positiva definida exatamente quando todas as suas entradas são positivas", false, "sinais fora da diagonal ainda podem deixar a forma indefinida"},
+		{"Um determinante zero implica que a matriz é positiva definida", false, "um autovalor nulo descarta a definitude"},
+		{"Uma matriz positiva definida pode ter um autovalor negativo", false, "todos os autovalores devem ser positivos"},
+		{"A forma x^2 + y^2 é indefinida", false, "ela nunca assume valores negativos"},
+		{"A forma x^2 - y^2 é definida positiva", false, "ela assume valores negativos"},
+		{"Um determinante positivo por si só implica que uma matriz 2 por 2 é definida positiva", false, "ambos os menores principais devem ser positivos"},
+		{"Matrizes definidas positivas são sempre singulares", false, "autovalores positivos tornam a matriz invertível"},
+		{"Os conjuntos de nível de uma forma definida positiva são hipérboles", false, "eles são curvas fechadas limitadas"},
 	})
 }
 
 func cayleyHamiltonProblem() generator.Problem {
-	return countLinalgVerdicts("How many of these statements about the Cayley-Hamilton theorem are true?", []linalgVerdict{
-		{"Every square matrix satisfies its own characteristic polynomial", true, "that is the theorem"},
-		{"The characteristic polynomial of an n by n matrix has degree n", true, "the determinant expands with n factors"},
-		{"A matrix with characteristic polynomial lambda^2 - 5 lambda + 6 satisfies A^2 - 5A + 6I = 0", true, "substitute A for lambda"},
-		{"The minimal polynomial divides the characteristic polynomial", true, "Cayley-Hamilton forces the divisibility"},
-		{"Cayley-Hamilton reduces powers of A to combinations of I through A to the n-1", true, "the relation solves for the top power"},
-		{"Cayley-Hamilton holds for matrices that are not diagonalizable", true, "no diagonalizability hypothesis"},
-		{"Cayley-Hamilton can compute an inverse when the determinant is nonzero", true, "factor out A from the relation"},
-		{"The trace and determinant appear in the characteristic polynomial coefficients", true, "up to signs and position"},
-		{"Cayley-Hamilton says every matrix is diagonalizable", false, "it says nothing about diagonalizability"},
-		{"The minimal polynomial always equals the characteristic polynomial", false, "it only divides it in general"},
-		{"The characteristic polynomial of a 3 by 3 matrix has degree 9", false, "the degree equals the size, 3"},
-		{"Cayley-Hamilton only holds for symmetric matrices", false, "it holds for every square matrix"},
-		{"Cayley-Hamilton implies every matrix is invertible", false, "singular matrices satisfy it too"},
-		{"The minimal polynomial has larger degree than the characteristic polynomial", false, "it divides the characteristic polynomial"},
-		{"Cayley-Hamilton says A equals its transpose", false, "that is symmetry, not the theorem"},
-		{"The characteristic polynomial degree equals the number of nonzero entries", false, "it equals the matrix size"},
+	return countLinalgVerdicts("Quantas dessas afirmações sobre o teorema de Cayley-Hamilton são verdadeiras?", []linalgVerdict{
+		{"Toda matriz quadrada satisfaz seu próprio polinômio característico", true, "esse é o teorema"},
+		{"O polinômio característico de uma matriz n por n tem grau n", true, "o determinante se expande com n fatores"},
+		{"Uma matriz com polinômio característico lambda^2 - 5 lambda + 6 satisfaz A^2 - 5A + 6I = 0", true, "substitua A por lambda"},
+		{"O polinômio minimal divide o polinômio característico", true, "Cayley-Hamilton força a divisibilidade"},
+		{"Cayley-Hamilton reduz potências de A a combinações de I até A elevado a n-1", true, "a relação resolve para a potência mais alta"},
+		{"Cayley-Hamilton vale para matrizes que não são diagonalizáveis", true, "nenhuma hipótese de diagonalizabilidade"},
+		{"Cayley-Hamilton pode calcular uma inversa quando o determinante é não nulo", true, "fatore A da relação"},
+		{"O traço e o determinante aparecem nos coeficientes do polinômio característico", true, "a menos de sinais e posição"},
+		{"Cayley-Hamilton diz que toda matriz é diagonalizável", false, "ele não diz nada sobre diagonalizabilidade"},
+		{"O polinômio minimal sempre é igual ao polinômio característico", false, "ele apenas o divide em geral"},
+		{"O polinômio característico de uma matriz 3 por 3 tem grau 9", false, "o grau é igual ao tamanho, 3"},
+		{"Cayley-Hamilton só vale para matrizes simétricas", false, "ele vale para toda matriz quadrada"},
+		{"Cayley-Hamilton implica que toda matriz é invertível", false, "matrizes singulares também o satisfazem"},
+		{"O polinômio minimal tem grau maior que o polinômio característico", false, "ele divide o polinômio característico"},
+		{"Cayley-Hamilton diz que A é igual à sua transposta", false, "isso é simetria, não o teorema"},
+		{"O grau do polinômio característico é igual ao número de entradas não nulas", false, "é igual ao tamanho da matriz"},
 	})
 }

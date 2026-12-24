@@ -68,54 +68,54 @@ func (g *decompositionGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		a := rand.Intn(9) + 1
 		inner := shiftString(a)
 		return generator.Problem{
-			Question:    fmt.Sprintf("Write h(x) = (%s)^2 as f(g(x)) with f(x) = x^2. What is g(x)? (enter an expression)", inner),
+			Question:    fmt.Sprintf("Escreva h(x) = (%s)^2 como f(g(x)) com f(x) = x^2. Qual é g(x)? (insira uma expressão)", inner),
 			Answer:      inner,
-			Explanation: fmt.Sprintf("The inner function is whatever is squared, so g(x) = %s.", inner),
+			Explanation: fmt.Sprintf("A função interna é o que está elevado ao quadrado, então g(x) = %s.", inner),
 			Facts:       map[string]string{"kind": "square_shift", "a": strconv.Itoa(a), "answer": inner},
 		}
 	case 1:
 		a := rand.Intn(9) + 1
 		inner := fmt.Sprintf("x^2+%d", a)
 		return generator.Problem{
-			Question:    fmt.Sprintf("Write h(x) = sqrt(%s) as f(g(x)) with f(x) = sqrt(x). What is g(x)? (enter an expression)", inner),
+			Question:    fmt.Sprintf("Escreva h(x) = sqrt(%s) como f(g(x)) com f(x) = sqrt(x). Qual é g(x)? (insira uma expressão)", inner),
 			Answer:      inner,
-			Explanation: fmt.Sprintf("The inner function is the radicand, so g(x) = %s.", inner),
+			Explanation: fmt.Sprintf("A função interna é o radicando, então g(x) = %s.", inner),
 			Facts:       map[string]string{"kind": "sqrt", "a": strconv.Itoa(a), "answer": inner},
 		}
 	case 2:
 		a := rand.Intn(9) + 1
 		inner := shiftString(-a)
 		return generator.Problem{
-			Question:    fmt.Sprintf("Write h(x) = 1/(%s) as f(g(x)) with f(x) = 1/x. What is g(x)? (enter an expression)", inner),
+			Question:    fmt.Sprintf("Escreva h(x) = 1/(%s) como f(g(x)) com f(x) = 1/x. Qual é g(x)? (insira uma expressão)", inner),
 			Answer:      inner,
-			Explanation: fmt.Sprintf("The inner function is the denominator, so g(x) = %s.", inner),
+			Explanation: fmt.Sprintf("A função interna é o denominador, então g(x) = %s.", inner),
 			Facts:       map[string]string{"kind": "reciprocal", "a": strconv.Itoa(-a), "answer": inner},
 		}
 	case 3:
 		k := rand.Intn(7) + 2
 		inner := fmt.Sprintf("%d*x", k)
 		return generator.Problem{
-			Question:    fmt.Sprintf("Write h(x) = e^(%s) as f(g(x)) with f(x) = e^x. What is g(x)? (enter an expression)", inner),
+			Question:    fmt.Sprintf("Escreva h(x) = e^(%s) como f(g(x)) com f(x) = e^x. Qual é g(x)? (insira uma expressão)", inner),
 			Answer:      inner,
-			Explanation: fmt.Sprintf("The exponent is the inner function, so g(x) = %s.", inner),
+			Explanation: fmt.Sprintf("O expoente é a função interna, então g(x) = %s.", inner),
 			Facts:       map[string]string{"kind": "exp", "k": strconv.Itoa(k), "answer": inner},
 		}
 	case 4:
 		a := rand.Intn(9) + 1
 		inner := shiftString(a)
 		return generator.Problem{
-			Question:    fmt.Sprintf("Write h(x) = (%s)^3 as f(g(x)) with f(x) = x^3. What is g(x)? (enter an expression)", inner),
+			Question:    fmt.Sprintf("Escreva h(x) = (%s)^3 como f(g(x)) com f(x) = x^3. Qual é g(x)? (insira uma expressão)", inner),
 			Answer:      inner,
-			Explanation: fmt.Sprintf("The inner function is whatever is cubed, so g(x) = %s.", inner),
+			Explanation: fmt.Sprintf("A função interna é o que está elevado ao cubo, então g(x) = %s.", inner),
 			Facts:       map[string]string{"kind": "cube", "a": strconv.Itoa(a), "answer": inner},
 		}
 	default:
 		k := rand.Intn(4) + 2
 		inner := fmt.Sprintf("x^%d", k)
 		return generator.Problem{
-			Question:    fmt.Sprintf("Write h(x) = ln(%s) as f(g(x)) with f(x) = ln(x). What is g(x)? (enter an expression)", inner),
+			Question:    fmt.Sprintf("Escreva h(x) = ln(%s) como f(g(x)) com f(x) = ln(x). Qual é g(x)? (insira uma expressão)", inner),
 			Answer:      inner,
-			Explanation: fmt.Sprintf("The argument of the logarithm is the inner function, so g(x) = %s.", inner),
+			Explanation: fmt.Sprintf("O argumento do logaritmo é a função interna, então g(x) = %s.", inner),
 			Facts:       map[string]string{"kind": "log", "k": strconv.Itoa(k), "answer": inner},
 		}
 	}
@@ -147,10 +147,10 @@ func (g *generalConicGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	}
 
 	return generator.Problem{
-		Question: fmt.Sprintf("For the conic %s = 0, what is the discriminant B^2 - 4AC? (enter a number)", conicText(a, b, c, d, e, f)),
+		Question: fmt.Sprintf("Para a cônica %s = 0, qual é o discriminante B^2 - 4AC? (digite um número)", conicText(a, b, c, d, e, f)),
 		Answer:   strconv.Itoa(disc),
 		Explanation: fmt.Sprintf(
-			"Here A = %d, B = %d and C = %d. B^2 is %d and 4AC is %d, so the discriminant is %d, which makes the conic %s.",
+			"Aqui A = %d, B = %d e C = %d. B^2 é %d e 4AC é %d, então o discriminante é %d, o que torna a cônica %s.",
 			a, b, c, b*b, 4*a*c, disc, kind),
 		Facts: map[string]string{
 			"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "answer": strconv.Itoa(disc),

@@ -60,10 +60,10 @@ func (g *pctChangeGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		newValue = old - change
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("A quantity changes from %d to %d. What is the percent %s? Enter a positive percent.",
+		Question: fmt.Sprintf("Uma quantidade muda de %d para %d. Qual é a %s percentual? Insira uma porcentagem positiva.",
 			old, newValue, direction),
 		Answer: strconv.Itoa(percent),
-		Explanation: fmt.Sprintf("The amount of change is %d. Divide by the original value and multiply by 100: %d / %d x 100 = %d%%.",
+		Explanation: fmt.Sprintf("A quantidade de variação é %d. Divida pelo valor original e multiplique por 100: %d / %d x 100 = %d%%.",
 			change, change, old, percent),
 		Facts: map[string]string{
 			"old": strconv.Itoa(old), "new": strconv.Itoa(newValue),
@@ -89,10 +89,10 @@ func (g *pctErrorGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		measured = actual - difference
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("A measurement is %d and the accepted value is %d. What is the percent error? Enter a positive percent.",
+		Question: fmt.Sprintf("Uma medida é %d e o valor aceito é %d. Qual é o erro percentual? Insira uma porcentagem positiva.",
 			measured, actual),
 		Answer: strconv.Itoa(percent),
-		Explanation: fmt.Sprintf("The absolute difference is |%d - %d| = %d. Divide by the accepted value and multiply by 100: %d / %d x 100 = %d%%.",
+		Explanation: fmt.Sprintf("A diferença absoluta é |%d - %d| = %d. Divida pelo valor aceito e multiplique por 100: %d / %d x 100 = %d%%.",
 			measured, actual, difference, difference, actual, percent),
 		Facts: map[string]string{
 			"measured": strconv.Itoa(measured), "actual": strconv.Itoa(actual),
@@ -114,9 +114,9 @@ func (g *pctCommissionGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	sales := moneyCents(salesDollars * 100)
 	commission := moneyCents(salesDollars * rate)
 	return generator.Problem{
-		Question: fmt.Sprintf("A salesperson earns a %d%% commission on $%s in sales. What is the commission?", rate, sales),
+		Question: fmt.Sprintf("Um vendedor recebe uma comissão de %d%% sobre $%s em vendas. Qual é a comissão?", rate, sales),
 		Answer:   commission,
-		Explanation: fmt.Sprintf("%d%% of $%s = $%s. Multiply the sales by the rate written as a decimal.",
+		Explanation: fmt.Sprintf("%d%% de $%s = $%s. Multiplique as vendas pela taxa escrita como decimal.",
 			rate, sales, commission),
 		Facts: map[string]string{
 			"sales": sales, "rate": strconv.Itoa(rate), "commission": commission,
@@ -138,9 +138,9 @@ func (g *pctMarkupGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	price := moneyCents(costDollars*100 + costDollars*rate)
 	cost := moneyCents(costDollars * 100)
 	return generator.Problem{
-		Question: fmt.Sprintf("A store buys an item for $%s and marks it up %d%%. What is the selling price?", cost, rate),
+		Question: fmt.Sprintf("Uma loja compra um item por $%s e aplica um markup de %d%%. Qual é o preço de venda?", cost, rate),
 		Answer:   price,
-		Explanation: fmt.Sprintf("The markup is %d%% of $%s = $%s. Add the markup to the cost: $%s + $%s = $%s.",
+		Explanation: fmt.Sprintf("O markup é %d%% de $%s = $%s. Some o markup ao custo: $%s + $%s = $%s.",
 			rate, cost, markup, cost, markup, price),
 		Facts: map[string]string{
 			"cost": cost, "rate": strconv.Itoa(rate), "markup": markup, "price": price,
@@ -166,7 +166,7 @@ func (g *pctSimpleInterestGen) Generate(ctx generator.GeneratorContext) generato
 		timeUnit = "year"
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("Find the simple interest on $%s at %d%% for %d %s.", principal, rate, time, timeUnit),
+		Question: fmt.Sprintf("Calcule os juros simples sobre $%s a %d%% por %d %s.", principal, rate, time, timeUnit),
 		Answer:   interest,
 		Explanation: fmt.Sprintf("Use I = P x r x t. I = $%s x %d/100 x %d = $%s.",
 			principal, rate, time, interest),
@@ -188,9 +188,9 @@ func (g *pctProportionGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	percent := (rand.Intn(9) + 1) * 5 // 5..45
 	part := whole * percent / 100
 	return generator.Problem{
-		Question: fmt.Sprintf("%d is %d%% of what number?", part, percent),
+		Question: fmt.Sprintf("%d é %d%% de qual número?", part, percent),
 		Answer:   strconv.Itoa(whole),
-		Explanation: fmt.Sprintf("Write the proportion %d / w = %d / 100. Cross-multiply: 100 x %d = %d x w, so w = %d.",
+		Explanation: fmt.Sprintf("Escreva a proporção %d / w = %d / 100. Multiplique em cruz: 100 x %d = %d x w, então w = %d.",
 			part, percent, part, percent, whole),
 		Facts: map[string]string{
 			"part": strconv.Itoa(part), "percent": strconv.Itoa(percent), "whole": strconv.Itoa(whole),
@@ -222,16 +222,16 @@ func (g *translateExprGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		reason string
 	}
 	entries := []entry{
-		{"five more than three times a number x", "3x + 5", "Three times x is 3x, and five more means add 5."},
-		{"the sum of twice a number x and seven", "2x + 7", "Twice x is 2x; the sum with seven is 2x + 7."},
-		{"four less than the product of six and a number x", "6x - 4", "The product is 6x; four less means subtract 4."},
-		{"the quotient of a number x and five", "x/5", "The quotient of x and five is x divided by 5."},
-		{"eight times the difference of a number x and two", "8(x - 2)", "The difference is x - 2; eight times it is 8(x - 2)."},
-		{"the difference of nine and twice a number x", "9 - 2x", "Twice x is 2x; the difference of nine and 2x is 9 - 2x."},
+		{"cinco a mais que o triplo de um número x", "3x + 5", "O triplo de x é 3x, e cinco a mais significa somar 5."},
+		{"a soma do dobro de um número x e sete", "2x + 7", "O dobro de x é 2x; a soma com sete é 2x + 7."},
+		{"quatro a menos que o produto de seis e um número x", "6x - 4", "O produto é 6x; quatro a menos significa subtrair 4."},
+		{"o quociente de um número x e cinco", "x/5", "O quociente de x e cinco é x dividido por 5."},
+		{"oito vezes a diferença de um número x e dois", "8(x - 2)", "A diferença é x - 2; oito vezes ela é 8(x - 2)."},
+		{"a diferença de nove e o dobro de um número x", "9 - 2x", "O dobro de x é 2x; a diferença de nove e 2x é 9 - 2x."},
 	}
 	e := entries[rand.Intn(len(entries))]
 	return generator.Problem{
-		Question:    fmt.Sprintf("Write an expression for: %s. Use x as the variable.", e.phrase),
+		Question:    fmt.Sprintf("Escreva uma expressão para: %s. Use x como a variável.", e.phrase),
 		Answer:      e.answer,
 		Explanation: e.reason,
 		Facts: map[string]string{
@@ -253,7 +253,7 @@ func (g *formulaEvalGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		width := rand.Intn(10) + 3  // 3..12
 		result := 2*length + 2*width
 		return generator.Problem{
-			Question: fmt.Sprintf("Use the formula \\(P = 2l + 2w\\) to find \\(P\\) when \\(l = %d\\) and \\(w = %d\\).", length, width),
+			Question: fmt.Sprintf("Use a fórmula \\(P = 2l + 2w\\) para encontrar \\(P\\) quando \\(l = %d\\) e \\(w = %d\\).", length, width),
 			Answer:   strconv.Itoa(result),
 			Explanation: fmt.Sprintf("\\(P = 2(%d) + 2(%d) = %d + %d = %d\\).",
 				length, width, 2*length, 2*width, result),
@@ -270,7 +270,7 @@ func (g *formulaEvalGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		height := rand.Intn(10) + 3    // 3..12
 		result := base * height / 2
 		return generator.Problem{
-			Question: fmt.Sprintf("Use the formula \\(A = \\frac{bh}{2}\\) to find \\(A\\) when \\(b = %d\\) and \\(h = %d\\).", base, height),
+			Question: fmt.Sprintf("Use a fórmula \\(A = \\frac{bh}{2}\\) para encontrar \\(A\\) quando \\(b = %d\\) e \\(h = %d\\).", base, height),
 			Answer:   strconv.Itoa(result),
 			Explanation: fmt.Sprintf("\\(A = \\frac{(%d)(%d)}{2} = \\frac{%d}{2} = %d\\).",
 				base, height, base*height, result),
@@ -287,7 +287,7 @@ func (g *formulaEvalGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		time := rand.Intn(5) + 2        // 2..6
 		result := rate * time
 		return generator.Problem{
-			Question: fmt.Sprintf("Use the formula \\(d = rt\\) to find \\(d\\) when \\(r = %d\\) and \\(t = %d\\).", rate, time),
+			Question: fmt.Sprintf("Use a fórmula \\(d = rt\\) para encontrar \\(d\\) quando \\(r = %d\\) e \\(t = %d\\).", rate, time),
 			Answer:   strconv.Itoa(result),
 			Explanation: fmt.Sprintf("\\(d = (%d)(%d) = %d\\).",
 				rate, time, result),
@@ -318,51 +318,51 @@ type ineqWordContext struct {
 func (g *ineqWordGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	contexts := []ineqWordContext{
 		{
-			context: "taxi fare", relation: "at most", ask: "greatest",
+			context: "tarifa de táxi", relation: "no máximo", ask: "greatest",
 			build: func(fixed, rate, limit int) string {
-				return fmt.Sprintf("A taxi charges $%d plus $%d per mile. You have at most $%d. What is the greatest whole number of miles you can travel?", fixed, rate, limit)
+				return fmt.Sprintf("Um táxi cobra $%d mais $%d por milha. Você tem no máximo $%d. Qual é o maior número inteiro de milhas que você pode percorrer?", fixed, rate, limit)
 			},
 		},
 		{
-			context: "elevator capacity", relation: "at most", ask: "greatest",
+			context: "capacidade do elevador", relation: "no máximo", ask: "greatest",
 			build: func(fixed, rate, limit int) string {
-				return fmt.Sprintf("An elevator has a limit of %d kg. It already carries %d kg of equipment, and each person weighs %d kg. What is the greatest whole number of people who can ride?", limit, fixed, rate)
+				return fmt.Sprintf("Um elevador tem um limite de %d kg. Ele já carrega %d kg de equipamento, e cada pessoa pesa %d kg. Qual é o maior número inteiro de pessoas que podem subir?", limit, fixed, rate)
 			},
 		},
 		{
-			context: "fundraiser", relation: "at least", ask: "least",
+			context: "fundraiser", relation: "no mínimo", ask: "least",
 			build: func(fixed, rate, limit int) string {
-				return fmt.Sprintf("A fundraiser has %d points and earns %d points for each item sold. The goal is at least %d points. What is the least whole number of items needed?", fixed, rate, limit)
+				return fmt.Sprintf("Uma campanha de arrecadação tem %d pontos e ganha %d pontos por cada item vendido. A meta é no mínimo %d pontos. Qual é o menor número inteiro de itens necessários?", fixed, rate, limit)
 			},
 		},
 		{
-			context: "equipment rental", relation: "at most", ask: "greatest",
+			context: "aluguel de equipamento", relation: "no máximo", ask: "greatest",
 			build: func(fixed, rate, limit int) string {
-				return fmt.Sprintf("A rental company charges a $%d fee plus $%d per hour. You can spend at most $%d. What is the greatest whole number of hours you can rent?", fixed, rate, limit)
+				return fmt.Sprintf("Uma empresa de aluguel cobra uma taxa de $%d mais $%d por hora. Você pode gastar no máximo $%d. Qual é o maior número inteiro de horas que você pode alugar?", fixed, rate, limit)
 			},
 		},
 		{
-			context: "printing order", relation: "at most", ask: "greatest",
+			context: "pedido de impressão", relation: "no máximo", ask: "greatest",
 			build: func(fixed, rate, limit int) string {
-				return fmt.Sprintf("A print shop charges a $%d setup fee plus $%d per page. Your budget is at most $%d. What is the greatest whole number of pages you can print?", fixed, rate, limit)
+				return fmt.Sprintf("Uma gráfica cobra uma taxa de configuração de $%d mais $%d por página. Seu orçamento é no máximo $%d. Qual é o maior número inteiro de páginas que você pode imprimir?", fixed, rate, limit)
 			},
 		},
 		{
-			context: "streaming plan", relation: "at most", ask: "greatest",
+			context: "plano de streaming", relation: "no máximo", ask: "greatest",
 			build: func(fixed, rate, limit int) string {
-				return fmt.Sprintf("A streaming service charges $%d to join plus $%d per month. You can spend at most $%d in total. What is the greatest whole number of months you can subscribe?", fixed, rate, limit)
+				return fmt.Sprintf("Um serviço de streaming cobra $%d para entrar mais $%d por mês. Você pode gastar no máximo $%d no total. Qual é o maior número inteiro de meses que você pode assinar?", fixed, rate, limit)
 			},
 		},
 		{
-			context: "savings goal", relation: "at least", ask: "least",
+			context: "meta de economia", relation: "no mínimo", ask: "least",
 			build: func(fixed, rate, limit int) string {
-				return fmt.Sprintf("You have saved $%d and save $%d each week. Your goal is at least $%d. What is the least whole number of weeks needed?", fixed, rate, limit)
+				return fmt.Sprintf("Você economizou $%d e economiza $%d a cada semana. Sua meta é pelo menos $%d. Qual é o menor número inteiro de semanas necessárias?", fixed, rate, limit)
 			},
 		},
 		{
-			context: "catering order", relation: "at most", ask: "greatest",
+			context: "pedido de buffet", relation: "no máximo", ask: "greatest",
 			build: func(fixed, rate, limit int) string {
-				return fmt.Sprintf("A caterer charges a $%d delivery fee plus $%d per guest. You can spend at most $%d. What is the greatest whole number of guests you can invite?", fixed, rate, limit)
+				return fmt.Sprintf("Um buffet cobra uma taxa de entrega de $%d mais $%d por convidado. Você pode gastar no máximo $%d. Qual é o maior número inteiro de convidados que você pode convidar?", fixed, rate, limit)
 			},
 		},
 	}
@@ -372,7 +372,7 @@ func (g *ineqWordGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	fixed := rand.Intn(20) + 5
 	limit := rate*bound + fixed
 	symbol := "\\le"
-	if c.relation == "at least" {
+	if c.relation == "no mínimo" {
 		symbol = "\\ge"
 	}
 	inequality := fmt.Sprintf("%dx + %d %s %d", rate, fixed, symbol, limit)
@@ -381,7 +381,7 @@ func (g *ineqWordGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	return generator.Problem{
 		Question: c.build(fixed, rate, limit),
 		Answer:   strconv.Itoa(bound),
-		Explanation: fmt.Sprintf("Let x be the unknown. The inequality is \\(%s\\). Subtract %d: \\(%s\\). Divide by %d: \\(%s\\).",
+		Explanation: fmt.Sprintf("Seja x a incógnita. A inequação é \\(%s\\). Subtraia %d: \\(%s\\). Divida por %d: \\(%s\\).",
 			inequality, fixed, solveStep, rate, division),
 		Facts: map[string]string{
 			"context": c.context, "fixed": strconv.Itoa(fixed), "rate": strconv.Itoa(rate),
@@ -429,9 +429,9 @@ func (g *customaryConvertGen) Generate(ctx generator.GeneratorContext) generator
 		tenths = 15
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("Convert %s %s to %s.", tenthsText(tenths), c.from, c.to),
+		Question: fmt.Sprintf("Converta %s %s para %s.", tenthsText(tenths), c.from, c.to),
 		Answer:   tenthsText(tenths * c.factor),
-		Explanation: fmt.Sprintf("Each unit of %s equals %d %s, so multiply %s x %d = %s %s.",
+		Explanation: fmt.Sprintf("Cada unidade de %s equivale a %d %s, então multiplique %s x %d = %s %s.",
 			c.from, c.factor, c.to, tenthsText(tenths), c.factor, tenthsText(tenths*c.factor), c.to),
 		Facts: map[string]string{
 			"value": tenthsText(tenths), "from_unit": c.from, "to_unit": c.to,
@@ -467,9 +467,9 @@ func (g *metricConvertGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		tenths = 15
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("Convert %s %s to %s.", tenthsText(tenths), c.from, c.to),
+		Question: fmt.Sprintf("Converta %s %s para %s.", tenthsText(tenths), c.from, c.to),
 		Answer:   tenthsText(tenths * c.factor),
-		Explanation: fmt.Sprintf("The metric prefix changes the unit by 10 to the power %d, so move the decimal point %d places: %s %s = %s %s.",
+		Explanation: fmt.Sprintf("O prefixo métrico altera a unidade por 10 elevado a %d, então mova a vírgula decimal %d casas: %s %s = %s %s.",
 			c.power, c.power, tenthsText(tenths), c.from, tenthsText(tenths*c.factor), c.to),
 		Facts: map[string]string{
 			"value": tenthsText(tenths), "from_unit": c.from, "to_unit": c.to,
@@ -490,7 +490,7 @@ func (g *temperatureConvertGen) Generate(ctx generator.GeneratorContext) generat
 	fahrenheit := 9*celsius/5 + 32
 	if rand.Intn(2) == 0 {
 		return generator.Problem{
-			Question: fmt.Sprintf("Convert %d°C to degrees Fahrenheit.", celsius),
+			Question: fmt.Sprintf("Converta %d°C para graus Fahrenheit.", celsius),
 			Answer:   strconv.Itoa(fahrenheit),
 			Explanation: fmt.Sprintf("Use F = 9C/5 + 32. F = 9(%d)/5 + 32 = %d.",
 				celsius, fahrenheit),
@@ -502,7 +502,7 @@ func (g *temperatureConvertGen) Generate(ctx generator.GeneratorContext) generat
 		}
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("Convert %d°F to degrees Celsius.", fahrenheit),
+		Question: fmt.Sprintf("Converta %d°F para graus Celsius.", fahrenheit),
 		Answer:   strconv.Itoa(celsius),
 		Explanation: fmt.Sprintf("Use C = 5(F - 32)/9. C = 5(%d - 32)/9 = %d.",
 			fahrenheit, celsius),

@@ -362,7 +362,7 @@ func TestWave7StatisticsAnswers(t *testing.T) {
 				if p.Answer != strconv.Itoa(want) {
 					t.Fatalf("%s kp%d: answer = %s, want %d\nquestion: %s\nfacts: %v", kind, kp, p.Answer, want, p.Question, p.Facts)
 				}
-				if !strings.Contains(p.Question, "(enter a number)") {
+				if !strings.Contains(p.Question, "(digite um número)") && !strings.Contains(p.Question, "(insira um número)") {
 					t.Fatalf("%s kp%d: question lacks the numeric prompt: %s", kind, kp, p.Question)
 				}
 			}

@@ -492,11 +492,11 @@ func TestPrealgInequalityWordFactsAgree(t *testing.T) {
 			t.Fatalf("%s: answer %d != bound %d", p.Question, answer, bound)
 		}
 		if p.Facts["context"] == "elevator capacity" {
-			if !strings.Contains(p.Question, "each person weighs") || strings.Contains(p.Question, "kg per person") {
+			if !strings.Contains(p.Question, "cada pessoa pesa") || strings.Contains(p.Question, "kg por pessoa") {
 				t.Fatalf("%s: elevator wording hides who the per-person weight belongs to", p.Question)
 			}
 		}
-		if p.Facts["relation"] == "at least" {
+		if p.Facts["relation"] == "at least" || p.Facts["relation"] == "pelo menos" || p.Facts["relation"] == "no mínimo" {
 			if !strings.Contains(p.Facts["inequality"], "\\ge") {
 				t.Fatalf("%s: at-least inequality lacks \\ge: %q", p.Question, p.Facts["inequality"])
 			}

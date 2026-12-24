@@ -27,8 +27,8 @@ func (g *turningPointsGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		degree = rand.Intn(8) + 2 // 2..9
 		turning = degree - 1
 		answer = turning
-		question = fmt.Sprintf("A polynomial has degree %d. What is the greatest possible number of turning points? (enter a number)", degree)
-		explanation = fmt.Sprintf("The derivative of a degree-%d polynomial has degree %d, so \\(f'(x) = 0\\) has at most %d real %s. Each simple solution is a turning point, so there are at most %d turning %s.", degree, degree-1, degree-1, pluralWord(degree-1, "solution", "solutions"), turning, pluralWord(turning, "point", "points"))
+		question = fmt.Sprintf("Um polinômio tem grau %d. Qual é o maior número possível de pontos de extremo? (digite um número)", degree)
+		explanation = fmt.Sprintf("A derivada de um polinômio de grau %d tem grau %d, então \\(f'(x) = 0\\) tem no máximo %d %s reais. Cada solução simples é um ponto de extremo, então há no máximo %d %s.", degree, degree-1, degree-1, pluralWord(degree-1, "solution", "solutions"), turning, pluralWord(turning, "point", "points"))
 
 	case 2:
 		degree = rand.Intn(5) + 2 // 2..6
@@ -43,16 +43,16 @@ func (g *turningPointsGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		poly := formatPoly(terms...)
 		turning = degree - 1
 		answer = turning
-		question = fmt.Sprintf("What is the greatest possible number of turning points of \\(f(x) = %s\\)? (enter a number)", poly)
-		explanation = fmt.Sprintf("The degree is %d, so the derivative has degree %d and \\(f'(x) = 0\\) has at most %d real %s. The lower-order terms cannot raise that ceiling.", degree, degree-1, turning, pluralWord(turning, "solution", "solutions"))
+		question = fmt.Sprintf("Qual é o maior número possível de pontos de extremo de \\(f(x) = %s\\)? (digite um número)", poly)
+		explanation = fmt.Sprintf("O grau é %d, então a derivada tem grau %d e \\(f'(x) = 0\\) tem no máximo %d %s reais. Os termos de menor ordem não podem elevar esse limite.", degree, degree-1, turning, pluralWord(turning, "solution", "solutions"))
 
 	default:
 		turning = rand.Intn(7) + 1 // 1..7
 		intercept := rand.Intn(11) - 5
 		degree = turning + 1
 		answer = degree
-		question = fmt.Sprintf("A polynomial has exactly %d turning points and its graph passes through \\((0, %d)\\). What is the least possible degree? (enter a number)", turning, intercept)
-		explanation = fmt.Sprintf("A polynomial with %d turning points needs a derivative with at least %d real %s, so its degree is at least %d. The y-intercept does not affect the degree.", turning, turning, pluralWord(turning, "zero", "zeros"), degree)
+		question = fmt.Sprintf("Um polinômio tem exatamente %d pontos de extremo e seu gráfico passa por \\((0, %d)\\). Qual é o menor grau possível? (digite um número)", turning, intercept)
+		explanation = fmt.Sprintf("Um polinômio com %d pontos de extremo precisa de uma derivada com pelo menos %d %s reais, então seu grau é no mínimo %d. A interseção com o eixo y não afeta o grau.", turning, turning, pluralWord(turning, "zero", "zeros"), degree)
 	}
 
 	return generator.Problem{

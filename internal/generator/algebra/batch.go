@@ -137,11 +137,11 @@ func (g *twoPointsGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	b := y1 - m*x1
 	rhs := formatPoly(polyTerm{m, 1}, polyTerm{b, 0})
 	return generator.Problem{
-		Question: fmt.Sprintf("A line passes through \\((%d, %d)\\) and \\((%d, %d)\\). "+
-			"Write its equation in slope-intercept form and enter the right-hand side, the part after \\(y = \\).", x1, y1, x2, y2),
+		Question: fmt.Sprintf("Uma reta passa por \\((%d, %d)\\) e \\((%d, %d)\\). "+
+			"Escreva sua equação na forma reduzida e insira o lado direito, a parte após \\(y = \\).", x1, y1, x2, y2),
 		Answer: rhs,
-		Explanation: fmt.Sprintf("The slope is \\(m = \\frac{%d - %d}{%d - %d} = \\frac{%d}{%d} = %d\\). "+
-			"Using \\((%d, %d)\\), \\(b = %d - (%d)(%d) = %d\\), so \\(y = %s\\).",
+		Explanation: fmt.Sprintf("O coeficiente angular é \\(m = \\frac{%d - %d}{%d - %d} = \\frac{%d}{%d} = %d\\). "+
+			"Usando \\((%d, %d)\\), \\(b = %d - (%d)(%d) = %d\\), então \\(y = %s\\).",
 			y2, y1, x2, x1, y2-y1, x2-x1, m, x1, y1, y1, m, x1, b, rhs),
 		Facts: map[string]string{
 			"x1": strconv.Itoa(x1), "y1": strconv.Itoa(y1),
@@ -176,11 +176,11 @@ func (g *interceptsGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	rhs := a * b
 	eq := formatTwoVar(coefX, coefY, rhs)
 	return generator.Problem{
-		Question: fmt.Sprintf("Find the \\(x\\)- and \\(y\\)-intercepts of \\(%s\\). "+
-			"Enter them as \\((x\\text{-intercept}, y\\text{-intercept})\\).", eq),
+		Question: fmt.Sprintf("Encontre as interseções com os eixos \\(x\\) e \\(y\\) de \\(%s\\). "+
+			"Insira-as como \\((x\\text{-intercept}, y\\text{-intercept})\\).", eq),
 		Answer: fmt.Sprintf("%d,%d", a, b),
-		Explanation: fmt.Sprintf("Set \\(y = 0\\): \\(%s = %d\\), so \\(x = %d\\). "+
-			"Set \\(x = 0\\): \\(%s = %d\\), so \\(y = %d\\). The intercepts are \\((%d, 0)\\) and \\((0, %d)\\).",
+		Explanation: fmt.Sprintf("Faça \\(y = 0\\): \\(%s = %d\\), então \\(x = %d\\). "+
+			"Faça \\(x = 0\\): \\(%s = %d\\), então \\(y = %d\\). As interseções são \\((%d, 0)\\) e \\((0, %d)\\).",
 			formatPoly(polyTerm{coefX, 1}), rhs, a, formatPoly(polyTerm{coefY, 1}), rhs, b, a, b),
 		Facts: map[string]string{
 			"eq": eq, "coef_x": strconv.Itoa(coefX), "coef_y": strconv.Itoa(coefY),
@@ -208,10 +208,10 @@ func (g *groupingGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	first := fmt.Sprintf("%s(%s)", formatPoly(polyTerm{a, 2}), binomial)
 	second := fmt.Sprintf("%d(%s)", c, binomial)
 	return generator.Problem{
-		Question: fmt.Sprintf("Factor by grouping: \\(%s\\). What binomial factor do the two groups share?", poly),
+		Question: fmt.Sprintf("Fatore por agrupamento: \\(%s\\). Qual fator binomial os dois grupos têm em comum?", poly),
 		Answer:   binomial,
-		Explanation: fmt.Sprintf("The first two terms give \\(%s\\), and the last two give \\(%s\\). "+
-			"Both groups contain \\(%s\\), so the factorization is \\((%s)(%s)\\).",
+		Explanation: fmt.Sprintf("Os dois primeiros termos dão \\(%s\\), e os dois últimos dão \\(%s\\). "+
+			"Ambos os grupos contêm \\(%s\\), então a fatoração é \\((%s)(%s)\\).",
 			first, second, binomial, binomial, quadratic),
 		Facts: map[string]string{
 			"poly": poly, "a": strconv.Itoa(a), "k": strconv.Itoa(k), "c": strconv.Itoa(c),
@@ -242,11 +242,15 @@ func (g *cubesGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		linear = formatBinom(-n)
 		quadratic = formatPoly(polyTerm{1, 2}, polyTerm{n, 1}, polyTerm{n * n, 0})
 	}
+	kindPT := "soma"
+	if kind == "difference" {
+		kindPT = "diferença"
+	}
 	return generator.Problem{
-		Question: fmt.Sprintf("Factor the %s of cubes \\(%s\\). Enter the quadratic factor.", kind, poly),
+		Question: fmt.Sprintf("Fatore a %s de cubos \\(%s\\). Insira o fator quadrático.", kindPT, poly),
 		Answer:   quadratic,
-		Explanation: fmt.Sprintf("The %s of cubes factors as \\((%s)(%s)\\). "+
-			"The quadratic factor is \\(%s\\).", kind, linear, quadratic, quadratic),
+		Explanation: fmt.Sprintf("A %s de cubos fatora como \\((%s)(%s)\\). "+
+			"O fator quadrático é \\(%s\\).", kindPT, linear, quadratic, quadratic),
 		Facts: map[string]string{
 			"n": strconv.Itoa(n), "cube": strconv.Itoa(n3), "kind": kind, "poly": poly,
 			"linear": linear, "quadratic": quadratic,
@@ -273,12 +277,12 @@ func (g *vertexFormGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	square := fmt.Sprintf("%s = %s", formatVertex(h, 0),
 		formatPoly(polyTerm{1, 2}, polyTerm{b, 1}, polyTerm{h * h, 0}))
 	return generator.Problem{
-		Question: fmt.Sprintf("Write \\(y = %s\\) in vertex form \\(y = (x - h)^2 + k\\). "+
-			"Enter \\(h\\) and \\(k\\) as a comma-separated pair without parentheses.", quad),
+		Question: fmt.Sprintf("Escreva \\(y = %s\\) na forma canônica \\(y = (x - h)^2 + k\\). "+
+			"Insira \\(h\\) e \\(k\\) como um par separado por vírgula, sem parênteses.", quad),
 		Answer: fmt.Sprintf("%d,%d", h, k),
-		Explanation: fmt.Sprintf("Half of the \\(x\\)-coefficient is %d, so the square is \\(%s\\). "+
-			"The square contributes %d as its constant and the polynomial's constant is %d, "+
-			"so the adjustment is %d. Thus \\(y = %s\\), and \\((h,k) = (%d,%d)\\).",
+		Explanation: fmt.Sprintf("A metade do coeficiente de \\(x\\) é %d, então o quadrado é \\(%s\\). "+
+			"O quadrado contribui com %d como sua constante e a constante do polinômio é %d, "+
+			"então o ajuste é %d. Assim \\(y = %s\\), e \\((h,k) = (%d,%d)\\).",
 			b/2, square, h*h, c, k, vertex, h, k),
 		Facts: map[string]string{
 			"quad": quad, "b": strconv.Itoa(b), "c": strconv.Itoa(c),
@@ -321,15 +325,15 @@ func (g *quadWordGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	quadratic := formatPoly(polyTerm{m, 2}, polyTerm{d, 1}, polyTerm{-area, 0})
 	var wording string
 	if m == 1 {
-		wording = fmt.Sprintf("A rectangle's length is %d m more than its width.", d)
+		wording = fmt.Sprintf("O comprimento de um retângulo é %d m maior que sua largura.", d)
 	} else {
-		wording = fmt.Sprintf("A rectangle's length is %d m more than %d times its width.", d, m)
+		wording = fmt.Sprintf("O comprimento de um retângulo é %d m maior que %d vezes sua largura.", d, m)
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("%s Its area is %d m². Find its width in meters.", wording, area),
+		Question: fmt.Sprintf("%s Sua área é %d m². Encontre sua largura em metros.", wording, area),
 		Answer:   strconv.Itoa(w),
-		Explanation: fmt.Sprintf("With width \\(w\\), the length is \\(%s\\), so \\(w(%s) = %d\\), "+
-			"that is \\(%s = 0\\). The positive root is \\(w = %d\\), and the other root is negative.",
+		Explanation: fmt.Sprintf("Com largura \\(w\\), o comprimento é \\(%s\\), então \\(w(%s) = %d\\), "+
+			"isto é, \\(%s = 0\\). A raiz positiva é \\(w = %d\\), e a outra raiz é negativa.",
 			lengthExpr, lengthExpr, area, quadratic, w),
 		Facts: map[string]string{
 			"w": strconv.Itoa(w), "m": strconv.Itoa(m), "d": strconv.Itoa(d),
@@ -369,9 +373,9 @@ func (g *endBehaviorGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		upEnds = 1
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("How many ends of \\(f(x) = %s\\) go up? (enter 0, 1 or 2)", poly),
+		Question:    fmt.Sprintf("Quantas extremidades de \\(f(x) = %s\\) vão para cima? (insira 0, 1 ou 2)", poly),
 		Answer:      strconv.Itoa(upEnds),
-		Explanation: fmt.Sprintf("The degree is %d and the leading coefficient is %d, so %d of the two ends go up.", degree, lead, upEnds),
+		Explanation: fmt.Sprintf("O grau é %d e o coeficiente líder é %d, então %d das duas extremidades vão para cima.", degree, lead, upEnds),
 		Facts: map[string]string{
 			"poly": poly, "degree": strconv.Itoa(degree), "leading": strconv.Itoa(lead), "up_ends": strconv.Itoa(upEnds),
 		},
@@ -414,10 +418,10 @@ func (g *rationalSimplifyGen) Generate(ctx generator.GeneratorContext) generator
 		validFor = fmt.Sprintf("x \\ne %d", a)
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("Simplify \\(\\frac{%s}{%s}\\).", numerator, denominator),
+		Question: fmt.Sprintf("Simplifique \\(\\frac{%s}{%s}\\).", numerator, denominator),
 		Answer:   remaining,
-		Explanation: fmt.Sprintf("Factor the numerator as \\(%s\\) and cancel the common factor \\(%s\\), "+
-			"leaving \\(%s\\). The cancellation requires \\(%s\\).",
+		Explanation: fmt.Sprintf("Fatore o numerador como \\(%s\\) e cancele o fator comum \\(%s\\), "+
+			"deixando \\(%s\\). O cancelamento exige \\(%s\\).",
 			factored, cancelled, remaining, validFor),
 		Facts: map[string]string{
 			"numerator": numerator, "denominator": denominator, "factored": factored,
@@ -441,23 +445,23 @@ func (g *rationalMultDivGen) Generate(ctx generator.GeneratorContext) generator.
 	numFactored := fmt.Sprintf("(%s)(%s)", formatBinom(-a), formatBinom(a))
 	num1 := formatPoly(polyTerm{1, 2}, polyTerm{-a * a, 0})
 	den1 := formatBinom(b)
-	cancelled := fmt.Sprintf("%s and %s", formatBinom(b), formatBinom(-a))
+	cancelled := fmt.Sprintf("%s e %s", formatBinom(b), formatBinom(-a))
 	validFor := fmt.Sprintf("x \\ne %d,\\ x \\ne %d", -b, a)
 	remaining := formatBinom(a)
 	var num2, den2, question, operation, approach string
 	if rand.Intn(2) == 0 {
 		operation = "multiplying"
-		approach = "Multiply the numerators and the denominators."
+		approach = "Multiplique os numeradores e os denominadores."
 		num2 = formatBinom(b)
 		den2 = formatBinom(-a)
-		question = fmt.Sprintf("Multiply and simplify: \\(\\frac{%s}{%s} \\cdot \\frac{%s}{%s}\\).",
+		question = fmt.Sprintf("Multiplique e simplifique: \\(\\frac{%s}{%s} \\cdot \\frac{%s}{%s}\\).",
 			num1, den1, num2, den2)
 	} else {
 		operation = "dividing"
-		approach = "Invert the divisor, then multiply the numerators and the denominators."
+		approach = "Inverta o divisor, depois multiplique os numeradores e os denominadores."
 		num2 = formatBinom(-a)
 		den2 = formatBinom(b)
-		question = fmt.Sprintf("Divide and simplify: \\(\\frac{%s}{%s} \\div \\frac{%s}{%s}\\).",
+		question = fmt.Sprintf("Divida e simplifique: \\(\\frac{%s}{%s} \\div \\frac{%s}{%s}\\).",
 			num1, den1, num2, den2)
 	}
 	first := fmt.Sprintf("\\frac{%s}{%s}", num1, den1)
@@ -465,8 +469,8 @@ func (g *rationalMultDivGen) Generate(ctx generator.GeneratorContext) generator.
 	return generator.Problem{
 		Question: question,
 		Answer:   remaining,
-		Explanation: fmt.Sprintf("%s Factor \\(%s\\) as \\(%s\\), then cancel \\(%s\\). "+
-			"The result is \\(%s\\), valid for \\(%s\\).",
+		Explanation: fmt.Sprintf("%s Fatore \\(%s\\) como \\(%s\\), depois cancele \\(%s\\). "+
+			"O resultado é \\(%s\\), válido para \\(%s\\).",
 			approach, num1, numFactored, cancelled, remaining, validFor),
 		Facts: map[string]string{
 			"first": first, "second": second, "operation": operation, "approach": approach,
@@ -495,14 +499,14 @@ func (g *rationalAddSubGen) Generate(ctx generator.GeneratorContext) generator.P
 		c = a * (m - n)
 		operation = "adding"
 		sign = "+"
-		question = fmt.Sprintf("Add and simplify: \\(\\frac{%d}{%s} + \\frac{%d}{%s}\\).",
+		question = fmt.Sprintf("Some e simplifique: \\(\\frac{%d}{%s} + \\frac{%d}{%s}\\).",
 			m, formatBinom(-a), n, formatBinom(a))
 	} else {
 		cx = m - n
 		c = a * (m + n)
 		operation = "subtracting"
 		sign = "-"
-		question = fmt.Sprintf("Subtract and simplify: \\(\\frac{%d}{%s} - \\frac{%d}{%s}\\).",
+		question = fmt.Sprintf("Subtraia e simplifique: \\(\\frac{%d}{%s} - \\frac{%d}{%s}\\).",
 			m, formatBinom(-a), n, formatBinom(a))
 	}
 	numerator := formatPoly(polyTerm{cx, 1}, polyTerm{c, 0})
@@ -514,9 +518,9 @@ func (g *rationalAddSubGen) Generate(ctx generator.GeneratorContext) generator.P
 	return generator.Problem{
 		Question: question,
 		Answer:   result,
-		Explanation: fmt.Sprintf("The common denominator is \\(%s\\). Over it the numerators are "+
-			"\\(%s\\) and \\(%s\\), so the combined numerator is %s. "+
-			"The result is \\(%s\\), valid for \\(%s\\).",
+		Explanation: fmt.Sprintf("O denominador comum é \\(%s\\). Sobre ele, os numeradores são "+
+			"\\(%s\\) e \\(%s\\), então o numerador combinado é %s. "+
+			"O resultado é \\(%s\\), válido para \\(%s\\).",
 			denominator, expandedLeft, expandedRight, numerator, result, validFor),
 		Facts: map[string]string{
 			"a": strconv.Itoa(a), "m": strconv.Itoa(m), "n": strconv.Itoa(n),
@@ -556,10 +560,10 @@ func (g *rationalExponentsGen) Generate(ctx generator.GeneratorContext) generato
 		value = strconv.Itoa(magnitude)
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("Evaluate \\(%d^{%s}\\).", base, exponent),
+		Question: fmt.Sprintf("Calcule \\(%d^{%s}\\).", base, exponent),
 		Answer:   value,
-		Explanation: fmt.Sprintf("Since \\(%d = %d^{%d}\\), \\(%d^{%d/%d} = %d^{%d} = %d\\). "+
-			"With the exponent %s, the value is %s.",
+		Explanation: fmt.Sprintf("Como \\(%d = %d^{%d}\\), \\(%d^{%d/%d} = %d^{%d} = %d\\). "+
+			"Com o expoente %s, o valor é %s.",
 			base, root, index, base, power, index, root, power, magnitude, exponent, value),
 		Facts: map[string]string{
 			"base": strconv.Itoa(base), "index": strconv.Itoa(index), "power": strconv.Itoa(power),
@@ -581,12 +585,12 @@ func (g *rationalizeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	a := rand.Intn(5) + 2 // 2..6
 	k := a * b
 	return generator.Problem{
-		Question: fmt.Sprintf("Rationalize the denominator of \\(%d/\\sqrt{%d}\\). "+
-			"Write the result as \\(a\\sqrt{b}\\) with \\(b\\) squarefree. "+
-			"Enter \\(a\\) and \\(b\\) as a comma-separated pair.", k, b),
+		Question: fmt.Sprintf("Racionalize o denominador de \\(%d/\\sqrt{%d}\\). "+
+			"Escreva o resultado como \\(a\\sqrt{b}\\) com \\(b\\) livre de quadrados. "+
+			"Digite \\(a\\) e \\(b\\) como um par separado por vírgula.", k, b),
 		Answer: fmt.Sprintf("%d,%d", a, b),
-		Explanation: fmt.Sprintf("Multiply numerator and denominator by \\(\\sqrt{%d}\\): "+
-			"\\(\\frac{%d\\sqrt{%d}}{%d} = %d\\sqrt{%d}\\). So \\(a = %d\\) and \\(b = %d\\).",
+		Explanation: fmt.Sprintf("Multiplique o numerador e o denominador por \\(\\sqrt{%d}\\): "+
+			"\\(\\frac{%d\\sqrt{%d}}{%d} = %d\\sqrt{%d}\\). Então \\(a = %d\\) e \\(b = %d\\).",
 			b, k, b, b, a, b, a, b),
 		Facts: map[string]string{
 			"k": strconv.Itoa(k), "radicand": strconv.Itoa(b), "a": strconv.Itoa(a),
@@ -611,11 +615,11 @@ func (g *variationGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		y1 := k * x1
 		y2 := k * x2
 		return generator.Problem{
-			Question: fmt.Sprintf("\\(y\\) varies directly as \\(x\\). \\(y = %d\\) when \\(x = %d\\). "+
-				"Find \\(y\\) when \\(x = %d\\).", y1, x1, x2),
+			Question: fmt.Sprintf("\\(y\\) varia diretamente com \\(x\\). \\(y = %d\\) quando \\(x = %d\\). "+
+				"Encontre \\(y\\) quando \\(x = %d\\).", y1, x1, x2),
 			Answer: strconv.Itoa(y2),
-			Explanation: fmt.Sprintf("The constant of variation is \\(k = \\frac{%d}{%d} = %d\\). "+
-				"Then \\(y = %d(%d) = %d\\).", y1, x1, k, k, x2, y2),
+			Explanation: fmt.Sprintf("A constante de variação é \\(k = \\frac{%d}{%d} = %d\\). "+
+				"Então \\(y = %d(%d) = %d\\).", y1, x1, k, k, x2, y2),
 			Facts: map[string]string{
 				"kind": "directly", "constant": strconv.Itoa(k),
 				"x1": strconv.Itoa(x1), "y1": strconv.Itoa(y1), "x2": strconv.Itoa(x2),
@@ -628,11 +632,11 @@ func (g *variationGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	y1 := k / x1
 	y2 := k / x2
 	return generator.Problem{
-		Question: fmt.Sprintf("\\(y\\) varies inversely as \\(x\\). \\(y = %d\\) when \\(x = %d\\). "+
-			"Find \\(y\\) when \\(x = %d\\).", y1, x1, x2),
+		Question: fmt.Sprintf("\\(y\\) varia inversamente com \\(x\\). \\(y = %d\\) quando \\(x = %d\\). "+
+			"Encontre \\(y\\) quando \\(x = %d\\).", y1, x1, x2),
 		Answer: strconv.Itoa(y2),
-		Explanation: fmt.Sprintf("The constant is \\(k = (%d)(%d) = %d\\). "+
-			"Then \\(y = \\frac{%d}{%d} = %d\\).", x1, y1, k, k, x2, y2),
+		Explanation: fmt.Sprintf("A constante é \\(k = (%d)(%d) = %d\\). "+
+			"Então \\(y = \\frac{%d}{%d} = %d\\).", x1, y1, k, k, x2, y2),
 		Facts: map[string]string{
 			"kind": "inversely", "constant": strconv.Itoa(k),
 			"x1": strconv.Itoa(x1), "y1": strconv.Itoa(y1), "x2": strconv.Itoa(x2),
@@ -661,10 +665,10 @@ func (g *changeBaseGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	arg := mathutil.IntPow(a, n)
 	value := fracOrInt(n, m)
 	return generator.Problem{
-		Question: fmt.Sprintf("Use change of base to evaluate \\(\\log_{%d}(%d)\\).", base, arg),
+		Question: fmt.Sprintf("Use a mudança de base para calcular \\(\\log_{%d}(%d)\\).", base, arg),
 		Answer:   value,
-		Explanation: fmt.Sprintf("Both numbers are powers of %d: \\(%d = %d^{%d}\\) and \\(%d = %d^{%d}\\). "+
-			"Changing the base gives \\(\\frac{\\log(%d)}{\\log(%d)} = \\frac{%d}{%d} = %s\\).",
+		Explanation: fmt.Sprintf("Ambos os números são potências de %d: \\(%d = %d^{%d}\\) e \\(%d = %d^{%d}\\). "+
+			"Mudando a base, obtemos \\(\\frac{\\log(%d)}{\\log(%d)} = \\frac{%d}{%d} = %s\\).",
 			a, base, a, m, arg, a, n, arg, base, n, m, value),
 		Facts: map[string]string{
 			"base": strconv.Itoa(base), "argument": strconv.Itoa(arg), "a": strconv.Itoa(a),

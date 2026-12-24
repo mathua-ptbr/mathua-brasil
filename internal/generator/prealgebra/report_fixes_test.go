@@ -68,9 +68,9 @@ func TestRatioSimplifyAcceptsSlash(t *testing.T) {
 func TestNoSolutionPromptDefinesEveryCode(t *testing.T) {
 	g := &w11bNoSolutionGen{}
 	codes := []string{
-		"Enter zero when there is no solution",
-		"one when there is exactly one solution",
-		"two when every number is a solution",
+		"Digite zero quando não houver solução",
+		"um quando houver exatamente uma solução",
+		"dois quando todo número for solução",
 	}
 	for _, kp := range []int{1, 2, 3} {
 		for i := 0; i < 40; i++ {

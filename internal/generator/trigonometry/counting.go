@@ -53,331 +53,331 @@ func countTrigVerdicts(lead string, pool []trigVerdict) generator.Problem {
 		for i, v := range chosen {
 			parts[i] = fmt.Sprintf("(%c) %s", 'a'+i, v.label)
 		}
-		question = fmt.Sprintf("%s %s (enter a number)", lead, strings.Join(parts, " "))
+		question = fmt.Sprintf("%s %s (digite um número)", lead, strings.Join(parts, " "))
 		if !strings.Contains(question, fmt.Sprintf("%d", count)) {
 			break
 		}
 	}
 	notes := make([]string, len(chosen))
 	for i, v := range chosen {
-		verdict := "no"
+		verdict := "não"
 		if v.yes {
-			verdict = "yes"
+			verdict = "sim"
 		}
 		notes[i] = fmt.Sprintf("%s: %s, %s", v.label, verdict, v.note)
 	}
 	return generator.Problem{
 		Question:    question,
 		Answer:      fmt.Sprintf("%d", count),
-		Explanation: fmt.Sprintf("Exactly %d of the %d statements are true.\n%s", count, trigDraw, strings.Join(notes, "\n")),
+		Explanation: fmt.Sprintf("Exatamente %d das %d afirmações são verdadeiras.\n%s", count, trigDraw, strings.Join(notes, "\n")),
 		Facts:       map[string]string{"count": fmt.Sprintf("%d", count)},
 	}
 }
 
 func angleConversionProblem() generator.Problem {
 	pool := []trigVerdict{
-		{"30 degrees = pi/6", true, "180 degrees is pi, so 30 degrees is one sixth of pi."},
-		{"45 degrees = pi/4", true, "45 degrees is one eighth of 360 degrees."},
-		{"60 degrees = pi/3", true, "60 degrees is one sixth of 360 degrees."},
-		{"90 degrees = pi/2", true, "90 degrees is a quarter turn."},
-		{"120 degrees = 2pi/3", true, "120 degrees is one third of 360 degrees."},
-		{"180 degrees = pi", true, "A half turn is pi radians."},
-		{"270 degrees = 3pi/2", true, "270 degrees is three quarters of a turn."},
-		{"360 degrees = 2pi", true, "A full turn is 2pi radians."},
-		{"30 degrees = pi/3", false, "30 degrees is pi/6; pi/3 is 60 degrees."},
-		{"45 degrees = pi/2", false, "45 degrees is pi/4; pi/2 is 90 degrees."},
-		{"60 degrees = pi/6", false, "60 degrees is pi/3; pi/6 is 30 degrees."},
-		{"90 degrees = pi", false, "90 degrees is pi/2; pi is 180 degrees."},
-		{"120 degrees = 3pi/2", false, "120 degrees is 2pi/3; 3pi/2 is 270 degrees."},
-		{"135 degrees = 2pi/3", false, "135 degrees is 3pi/4; 2pi/3 is 120 degrees."},
-		{"210 degrees = 5pi/6", false, "210 degrees is 7pi/6; 5pi/6 is 150 degrees."},
-		{"300 degrees = 4pi/3", false, "300 degrees is 5pi/3; 4pi/3 is 240 degrees."},
+		{"30 graus = pi/6", true, "180 graus é pi, então 30 graus é um sexto de pi."},
+		{"45 graus = pi/4", true, "45 graus é um oitavo de 360 graus."},
+		{"60 graus = pi/3", true, "60 graus é um sexto de 360 graus."},
+		{"90 graus = pi/2", true, "90 graus é um quarto de volta."},
+		{"120 graus = 2pi/3", true, "120 graus é um terço de 360 graus."},
+		{"180 graus = pi", true, "Meia volta é pi radianos."},
+		{"270 graus = 3pi/2", true, "270 graus é três quartos de uma volta."},
+		{"360 graus = 2pi", true, "Uma volta completa é 2pi radianos."},
+		{"30 graus = pi/3", false, "30 graus é pi/6; pi/3 é 60 graus."},
+		{"45 graus = pi/2", false, "45 graus é pi/4; pi/2 é 90 graus."},
+		{"60 graus = pi/6", false, "60 graus é pi/3; pi/6 é 30 graus."},
+		{"90 graus = pi", false, "90 graus é pi/2; pi é 180 graus."},
+		{"120 graus = 3pi/2", false, "120 graus é 2pi/3; 3pi/2 é 270 graus."},
+		{"135 graus = 2pi/3", false, "135 graus é 3pi/4; 2pi/3 é 120 graus."},
+		{"210 graus = 5pi/6", false, "210 graus é 7pi/6; 5pi/6 é 150 graus."},
+		{"300 graus = 4pi/3", false, "300 graus é 5pi/3; 4pi/3 é 240 graus."},
 	}
-	return countTrigVerdicts("How many of these angle conversions are correct?", pool)
+	return countTrigVerdicts("Quantas dessas conversões de ângulos estão corretas?", pool)
 }
 
 func referenceAngleProblem() generator.Problem {
 	pool := []trigVerdict{
-		{"the reference angle for 150 degrees is 30 degrees", true, "150 is 30 short of 180."},
-		{"the reference angle for 210 degrees is 30 degrees", true, "210 is 30 past 180."},
-		{"the reference angle for 300 degrees is 60 degrees", true, "300 is 60 short of 360."},
-		{"the reference angle for 240 degrees is 60 degrees", true, "240 is 60 past 180."},
-		{"the reference angle for 135 degrees is 45 degrees", true, "135 is 45 short of 180."},
-		{"the reference angle for 225 degrees is 45 degrees", true, "225 is 45 past 180."},
-		{"the reference angle for 120 degrees is 60 degrees", true, "120 is 60 short of 180."},
-		{"the reference angle for 330 degrees is 30 degrees", true, "330 is 30 short of 360."},
-		{"the reference angle for 150 degrees is 60 degrees", false, "The acute angle to the x-axis is 30 degrees."},
-		{"the reference angle for 210 degrees is 60 degrees", false, "The acute angle to the x-axis is 30 degrees."},
-		{"the reference angle for 300 degrees is 30 degrees", false, "The acute angle to the x-axis is 60 degrees."},
-		{"the reference angle for 240 degrees is 30 degrees", false, "The acute angle to the x-axis is 60 degrees."},
-		{"the reference angle for 135 degrees is 30 degrees", false, "The acute angle to the x-axis is 45 degrees."},
-		{"the reference angle for 225 degrees is 60 degrees", false, "The acute angle to the x-axis is 45 degrees."},
-		{"the reference angle for 120 degrees is 30 degrees", false, "The acute angle to the x-axis is 60 degrees."},
-		{"the reference angle for 330 degrees is 60 degrees", false, "The acute angle to the x-axis is 30 degrees."},
+		{"o ângulo de referência para 150 graus é 30 graus", true, "150 está 30 abaixo de 180."},
+		{"o ângulo de referência para 210 graus é 30 graus", true, "210 está 30 além de 180."},
+		{"o ângulo de referência para 300 graus é 60 graus", true, "300 está 60 abaixo de 360."},
+		{"o ângulo de referência para 240 graus é 60 graus", true, "240 está 60 além de 180."},
+		{"o ângulo de referência para 135 graus é 45 graus", true, "135 está 45 abaixo de 180."},
+		{"o ângulo de referência para 225 graus é 45 graus", true, "225 está 45 além de 180."},
+		{"o ângulo de referência para 120 graus é 60 graus", true, "120 está 60 abaixo de 180."},
+		{"o ângulo de referência para 330 graus é 30 graus", true, "330 está 30 abaixo de 360."},
+		{"o ângulo de referência para 150 graus é 60 graus", false, "O ângulo agudo em relação ao eixo x é 30 graus."},
+		{"o ângulo de referência para 210 graus é 60 graus", false, "O ângulo agudo em relação ao eixo x é 30 graus."},
+		{"o ângulo de referência para 300 graus é 30 graus", false, "O ângulo agudo em relação ao eixo x é 60 graus."},
+		{"o ângulo de referência para 240 graus é 30 graus", false, "O ângulo agudo em relação ao eixo x é 60 graus."},
+		{"o ângulo de referência para 135 graus é 30 graus", false, "O ângulo agudo em relação ao eixo x é 45 graus."},
+		{"o ângulo de referência para 225 graus é 60 graus", false, "O ângulo agudo em relação ao eixo x é 45 graus."},
+		{"o ângulo de referência para 120 graus é 30 graus", false, "O ângulo agudo em relação ao eixo x é 60 graus."},
+		{"o ângulo de referência para 330 graus é 60 graus", false, "O ângulo agudo em relação ao eixo x é 30 graus."},
 	}
-	return countTrigVerdicts("How many of these reference angles are correct?", pool)
+	return countTrigVerdicts("Quantos desses ângulos de referência estão corretos?", pool)
 }
 
 func sineGraphProblem() generator.Problem {
 	pool := []trigVerdict{
-		{"y = sin x has period 360 degrees", true, "The sine function repeats every full turn."},
-		{"y = sin x has amplitude 1", true, "It oscillates one unit either side of the axis."},
-		{"y = sin x has range [-1, 1]", true, "The maximum is 1 and the minimum is -1."},
-		{"y = sin x is an odd function", true, "sin(-x) = -sin x."},
-		{"y = sin x passes through the origin", true, "sin 0 = 0."},
-		{"y = sin x has zeros at multiples of 180 degrees", true, "sin k pi = 0 for every integer k."},
-		{"y = sin x reaches its maximum at 90 degrees", true, "sin 90 degrees = 1."},
-		{"y = sin x has a minimum of -1 at 270 degrees", true, "sin 270 degrees = -1."},
-		{"y = sin x has period 180 degrees", false, "That is the period of tangent."},
-		{"y = sin x has amplitude 2", false, "The amplitude is 1."},
-		{"y = sin x has range [0, 1]", false, "It also takes negative values."},
-		{"y = sin x is an even function", false, "Cosine is the even one."},
-		{"y = sin x has zeros at multiples of 90 degrees", false, "Only the multiples of 180 degrees are zeros."},
-		{"y = sin x reaches its maximum at 0 degrees", false, "The maximum is at 90 degrees."},
-		{"y = sin x has no minimum", false, "The minimum is -1."},
-		{"y = sin x has period pi radians", false, "The period is 2pi radians."},
+		{"y = sin x tem período 360 graus", true, "A função seno se repete a cada volta completa."},
+		{"y = sin x tem amplitude 1", true, "Ela oscila uma unidade para cada lado do eixo."},
+		{"y = sin x tem imagem [-1, 1]", true, "O máximo é 1 e o mínimo é -1."},
+		{"y = sin x é uma função ímpar", true, "sin(-x) = -sin x."},
+		{"y = sin x passa pela origem", true, "sen 0 = 0."},
+		{"y = sen x tem zeros em múltiplos de 180 graus", true, "sen k pi = 0 para todo inteiro k."},
+		{"y = sen x atinge seu máximo em 90 graus", true, "sen 90 graus = 1."},
+		{"y = sen x tem mínimo de -1 em 270 graus", true, "sen 270 graus = -1."},
+		{"y = sen x tem período 180 graus", false, "Esse é o período da tangente."},
+		{"y = sen x tem amplitude 2", false, "A amplitude é 1."},
+		{"y = sen x tem imagem [0, 1]", false, "Ele também assume valores negativos."},
+		{"y = sen x é uma função par", false, "O cosseno é a função par."},
+		{"y = sen x tem zeros em múltiplos de 90 graus", false, "Apenas os múltiplos de 180 graus são zeros."},
+		{"y = sen x atinge seu máximo em 0 graus", false, "O máximo está em 90 graus."},
+		{"y = sen x não tem mínimo", false, "O mínimo é -1."},
+		{"y = sen x tem período pi radianos", false, "O período é 2pi radianos."},
 	}
-	return countTrigVerdicts("How many of these statements about the sine graph are true?", pool)
+	return countTrigVerdicts("Quantas dessas afirmações sobre o gráfico do seno são verdadeiras?", pool)
 }
 
 func cosineGraphProblem() generator.Problem {
 	pool := []trigVerdict{
-		{"y = cos x has period 360 degrees", true, "The cosine function repeats every full turn."},
-		{"y = cos x has amplitude 1", true, "It oscillates one unit either side of the axis."},
-		{"y = cos x has range [-1, 1]", true, "The maximum is 1 and the minimum is -1."},
-		{"y = cos x is an even function", true, "cos(-x) = cos x."},
-		{"y = cos x has value 1 at 0 degrees", true, "cos 0 = 1."},
-		{"y = cos x has zeros at 90 degrees plus multiples of 180 degrees", true, "cos 90 degrees = 0."},
-		{"y = cos x reaches its maximum at 0 degrees", true, "The value there is 1."},
-		{"y = cos x has a minimum of -1 at 180 degrees", true, "cos 180 degrees = -1."},
-		{"y = cos x has period 180 degrees", false, "That is the period of tangent."},
-		{"y = cos x has amplitude 2", false, "The amplitude is 1."},
-		{"y = cos x has range [0, 1]", false, "It also takes negative values."},
-		{"y = cos x is an odd function", false, "Sine is the odd one."},
-		{"y = cos x has value 0 at 0 degrees", false, "cos 0 = 1."},
-		{"y = cos x has zeros at multiples of 180 degrees", false, "The zeros are 90 degrees plus multiples of 180 degrees."},
-		{"y = cos x reaches its maximum at 90 degrees", false, "The maximum is at 0 degrees."},
-		{"y = cos x has period pi radians", false, "The period is 2pi radians."},
+		{"y = cos x tem período 360 graus", true, "A função cosseno se repete a cada volta completa."},
+		{"y = cos x tem amplitude 1", true, "Ela oscila uma unidade para cada lado do eixo."},
+		{"y = cos x tem imagem [-1, 1]", true, "O máximo é 1 e o mínimo é -1."},
+		{"y = cos x é uma função par", true, "cos(-x) = cos x."},
+		{"y = cos x tem valor 1 em 0 graus", true, "cos 0 = 1."},
+		{"y = cos x tem zeros em 90 graus mais múltiplos de 180 graus", true, "cos 90 graus = 0."},
+		{"y = cos x atinge seu máximo em 0 graus", true, "O valor ali é 1."},
+		{"y = cos x tem mínimo de -1 em 180 graus", true, "cos 180 graus = -1."},
+		{"y = cos x tem período 180 graus", false, "Esse é o período da tangente."},
+		{"y = cos x tem amplitude 2", false, "A amplitude é 1."},
+		{"y = cos x tem imagem [0, 1]", false, "Ele também assume valores negativos."},
+		{"y = cos x é uma função ímpar", false, "O seno é a ímpar."},
+		{"y = cos x tem valor 0 em 0 graus", false, "cos 0 = 1."},
+		{"y = cos x tem zeros em múltiplos de 180 graus", false, "Os zeros são 90 graus mais múltiplos de 180 graus."},
+		{"y = cos x atinge seu máximo em 90 graus", false, "O máximo é em 0 graus."},
+		{"y = cos x tem período pi radianos", false, "O período é 2pi radianos."},
 	}
-	return countTrigVerdicts("How many of these statements about the cosine graph are true?", pool)
+	return countTrigVerdicts("Quantas dessas afirmações sobre o gráfico do cosseno são verdadeiras?", pool)
 }
 
 func tangentGraphProblem() generator.Problem {
 	pool := []trigVerdict{
-		{"y = tan x has period 180 degrees", true, "Tangent repeats every half turn."},
-		{"y = tan x has range all real numbers", true, "It takes every real value."},
-		{"y = tan x is an odd function", true, "tan(-x) = -tan x."},
-		{"y = tan x has asymptotes at 90 degrees plus multiples of 180 degrees", true, "Cosine is zero there."},
-		{"y = tan x has value 0 at 0 degrees", true, "tan 0 = 0."},
-		{"y = tan x is increasing on (-90 degrees, 90 degrees)", true, "Its derivative is sec squared, which is positive."},
-		{"y = tan x has no amplitude", true, "It is unbounded, so no amplitude is defined."},
-		{"y = tan x has zeros at multiples of 180 degrees", true, "tan k pi = 0."},
-		{"y = tan x has period 360 degrees", false, "The period is 180 degrees."},
-		{"y = tan x has range [-1, 1]", false, "It is unbounded."},
-		{"y = tan x is an even function", false, "Tangent is odd."},
-		{"y = tan x has asymptotes at multiples of 180 degrees", false, "The asymptotes are at 90 degrees plus multiples of 180 degrees."},
-		{"y = tan x has value 1 at 0 degrees", false, "tan 0 = 0."},
-		{"y = tan x is decreasing on (-90 degrees, 90 degrees)", false, "It is increasing on each branch."},
-		{"y = tan x has amplitude 1", false, "It is unbounded, so no amplitude is defined."},
-		{"y = tan x has zeros at 90 degrees plus multiples of 180 degrees", false, "Those are its asymptotes."},
+		{"y = tan x tem período 180 graus", true, "A tangente se repete a cada meia volta."},
+		{"y = tan x tem imagem todos os números reais", true, "Ela assume todos os valores reais."},
+		{"y = tan x é uma função ímpar", true, "tan(-x) = -tan x."},
+		{"y = tan x tem assíntotas em 90 graus mais múltiplos de 180 graus", true, "O cosseno é zero ali."},
+		{"y = tan x tem valor 0 em 0 graus", true, "tan 0 = 0."},
+		{"y = tan x é crescente em (-90 graus, 90 graus)", true, "Sua derivada é secante ao quadrado, que é positiva."},
+		{"y = tan x não tem amplitude", true, "Ela é ilimitada, então nenhuma amplitude é definida."},
+		{"y = tan x tem zeros em múltiplos de 180 graus", true, "tan k pi = 0."},
+		{"y = tan x tem período 360 graus", false, "O período é 180 graus."},
+		{"y = tan x tem imagem [-1, 1]", false, "Ela é ilimitada."},
+		{"y = tan x é uma função par", false, "A tangente é ímpar."},
+		{"y = tan x tem assíntotas em múltiplos de 180 graus", false, "As assíntotas estão em 90 graus mais múltiplos de 180 graus."},
+		{"y = tan x tem valor 1 em 0 graus", false, "tan 0 = 0."},
+		{"y = tan x é decrescente em (-90 graus, 90 graus)", false, "Ela é crescente em cada ramo."},
+		{"y = tan x tem amplitude 1", false, "Ela é ilimitada, então nenhuma amplitude é definida."},
+		{"y = tan x tem zeros em 90 graus mais múltiplos de 180 graus", false, "Essas são suas assíntotas."},
 	}
-	return countTrigVerdicts("How many of these statements about the tangent graph are true?", pool)
+	return countTrigVerdicts("Quantas dessas afirmações sobre o gráfico da tangente são verdadeiras?", pool)
 }
 
 func graphTransformationProblem() generator.Problem {
 	pool := []trigVerdict{
-		{"y = 2 sin x has amplitude 2", true, "The coefficient of sine is the amplitude."},
-		{"y = 3 cos x has amplitude 3", true, "The coefficient of cosine is the amplitude."},
-		{"y = sin(2x) has period 180 degrees", true, "The period is 360 divided by 2."},
-		{"y = cos(3x) has period 120 degrees", true, "The period is 360 divided by 3."},
-		{"y = sin x + 4 has vertical shift 4", true, "The constant added outside the function shifts it up."},
-		{"y = sin(x - 30 degrees) has phase shift 30 degrees right", true, "Subtracting inside moves the graph right."},
-		{"y = -sin x is a reflection of y = sin x in the x-axis", true, "The negative sign flips every value."},
-		{"y = sin x + 2 has range [1, 3]", true, "Adding 2 moves [-1, 1] up to [1, 3]."},
-		{"y = 2 sin x has amplitude 1", false, "The amplitude is 2."},
-		{"y = sin(2x) has period 360 degrees", false, "The period is 180 degrees."},
-		{"y = cos(3x) has period 360 degrees", false, "The period is 120 degrees."},
-		{"y = sin x + 4 has vertical shift -4", false, "The shift is 4 up."},
-		{"y = sin(x - 30 degrees) has phase shift 30 degrees left", false, "It shifts 30 degrees right."},
-		{"y = sin x + 2 has range [-1, 1]", false, "Adding 2 changes the range to [1, 3]."},
-		{"y = -sin x has amplitude -1", false, "Amplitude is positive; it is 1."},
-		{"y = 3 cos x has amplitude 1/3", false, "The amplitude is 3."},
+		{"y = 2 sen x tem amplitude 2", true, "O coeficiente do seno é a amplitude."},
+		{"y = 3 cos x tem amplitude 3", true, "O coeficiente do cosseno é a amplitude."},
+		{"y = sen(2x) tem período 180 graus", true, "O período é 360 dividido por 2."},
+		{"y = cos(3x) tem período 120 graus", true, "O período é 360 dividido por 3."},
+		{"y = sen x + 4 tem deslocamento vertical 4", true, "A constante somada fora da função desloca o gráfico para cima."},
+		{"y = sen(x - 30 graus) tem deslocamento de fase 30 graus para a direita", true, "Subtrair dentro da função desloca o gráfico para a direita."},
+		{"y = -sen x é uma reflexão de y = sen x em relação ao eixo x", true, "O sinal negativo inverte todos os valores."},
+		{"y = sen x + 2 tem imagem [1, 3]", true, "Somar 2 desloca [-1, 1] para [1, 3]."},
+		{"y = 2 sen x tem amplitude 1", false, "A amplitude é 2."},
+		{"y = sen(2x) tem período 360 graus", false, "O período é 180 graus."},
+		{"y = cos(3x) tem período 360 graus", false, "O período é 120 graus."},
+		{"y = sen x + 4 tem deslocamento vertical -4", false, "O deslocamento é 4 para cima."},
+		{"y = sen(x - 30 graus) tem deslocamento de fase 30 graus para a esquerda", false, "Ele desloca 30 graus para a direita."},
+		{"y = sen x + 2 tem imagem [-1, 1]", false, "Somar 2 altera a imagem para [1, 3]."},
+		{"y = -sen x tem amplitude -1", false, "A amplitude é positiva; é 1."},
+		{"y = 3 cos x tem amplitude 1/3", false, "A amplitude é 3."},
 	}
-	return countTrigVerdicts("How many of these statements about transformed sine and cosine graphs are true?", pool)
+	return countTrigVerdicts("Quantas dessas afirmações sobre gráficos de seno e cosseno transformados são verdadeiras?", pool)
 }
 
 func inverseFunctionProblem() generator.Problem {
 	pool := []trigVerdict{
-		{"arcsin has domain [-1, 1]", true, "Sine only takes values between -1 and 1."},
-		{"arccos has range [0, pi]", true, "The principal cosine inverse returns angles from 0 to pi."},
-		{"arctan has range (-pi/2, pi/2)", true, "The principal tangent inverse stays between the two vertical asymptotes."},
-		{"arcsin(sin x) = x only on [-pi/2, pi/2]", true, "Outside that interval the inverse returns the principal angle instead."},
-		{"arctan is defined for every real number", true, "Tangent covers every real value on (-pi/2, pi/2)."},
-		{"arccos is decreasing on [-1, 1]", true, "Larger cosine values correspond to smaller angles."},
-		{"arcsin is an odd function", true, "arcsin(-x) = -arcsin(x)."},
-		{"arctan has horizontal asymptotes y = pi/2 and y = -pi/2", true, "The graph approaches those levels but never reaches them."},
-		{"arcsin has range [0, pi]", false, "Its range is [-pi/2, pi/2]."},
-		{"arccos has domain [-pi/2, pi/2]", false, "Its domain is [-1, 1]."},
-		{"arctan has range all real numbers", false, "Its range is (-pi/2, pi/2)."},
-		{"arcsin is defined for every real number", false, "Its domain is [-1, 1]."},
-		{"arccos is an odd function", false, "arccos(-x) = pi - arccos(x), so it is neither odd nor even."},
-		{"every inverse trigonometric function has period 2pi", false, "Principal inverse functions are not periodic."},
-		{"arcsin(sin x) = x for every real x", false, "It fails outside [-pi/2, pi/2]."},
-		{"arctan has a vertical asymptote at x = pi/2", false, "It has horizontal asymptotes instead."},
+		{"arcsin tem domínio [-1, 1]", true, "O seno só assume valores entre -1 e 1."},
+		{"arccos tem imagem [0, pi]", true, "O arco-cosseno principal retorna ângulos de 0 a pi."},
+		{"arctan tem imagem (-pi/2, pi/2)", true, "O arco-tangente principal fica entre as duas assíntotas verticais."},
+		{"arcsin(sen x) = x apenas em [-pi/2, pi/2]", true, "Fora desse intervalo, a inversa retorna o ângulo principal."},
+		{"arctan é definida para todo número real", true, "A tangente cobre todos os valores reais em (-pi/2, pi/2)."},
+		{"arccos é decrescente em [-1, 1]", true, "Valores maiores de cosseno correspondem a ângulos menores."},
+		{"arcsin é uma função ímpar", true, "arcsin(-x) = -arcsin(x)."},
+		{"arctan tem assíntotas horizontais y = pi/2 e y = -pi/2", true, "O gráfico se aproxima desses níveis, mas nunca os alcança."},
+		{"arcsin tem imagem [0, pi]", false, "Sua imagem é [-pi/2, pi/2]."},
+		{"arccos tem domínio [-pi/2, pi/2]", false, "Seu domínio é [-1, 1]."},
+		{"arctan tem imagem igual a todos os números reais", false, "Sua imagem é (-pi/2, pi/2)."},
+		{"arcsin é definida para todo número real", false, "Seu domínio é [-1, 1]."},
+		{"arccos é uma função ímpar", false, "arccos(-x) = pi - arccos(x), então não é nem ímpar nem par."},
+		{"toda função trigonométrica inversa tem período 2pi", false, "As funções inversas principais não são periódicas."},
+		{"arcsin(sin x) = x para todo x real", false, "Isso falha fora de [-pi/2, pi/2]."},
+		{"arctan tem uma assíntota vertical em x = pi/2", false, "Ela tem assíntotas horizontais, em vez disso."},
 	}
-	return countTrigVerdicts("How many of these statements about inverse trigonometric functions are true?", pool)
+	return countTrigVerdicts("Quantas dessas afirmações sobre funções trigonométricas inversas são verdadeiras?", pool)
 }
 
 func arcsineProblem() generator.Problem {
 	pool := []trigVerdict{
-		{"y = arcsin x has domain [-1, 1]", true, "Only those inputs are sine values."},
-		{"y = arcsin x has range [-pi/2, pi/2]", true, "This is the principal branch."},
-		{"y = arcsin x is increasing", true, "Sine increases on the principal interval."},
-		{"y = arcsin x is odd", true, "arcsin(-x) = -arcsin(x)."},
-		{"arcsin 0 = 0", true, "sin 0 = 0."},
+		{"y = arcsin x tem domínio [-1, 1]", true, "Apenas essas entradas são valores de seno."},
+		{"y = arcsin x tem imagem [-pi/2, pi/2]", true, "Este é o ramo principal."},
+		{"y = arcsin x é crescente", true, "O seno é crescente no intervalo principal."},
+		{"y = arcsin x é ímpar", true, "arcsin(-x) = -arcsin(x)."},
+		{"arcsin 0 = 0", true, "sen 0 = 0."},
 		{"arcsin 1 = pi/2", true, "sin(pi/2) = 1."},
 		{"arcsin(-1) = -pi/2", true, "sin(-pi/2) = -1."},
-		{"the graph of arcsin passes through the origin", true, "arcsin 0 = 0."},
-		{"y = arcsin x has range [0, pi]", false, "That is the range of arccos."},
-		{"y = arcsin x has domain all real numbers", false, "Its domain is [-1, 1]."},
-		{"y = arcsin x is decreasing", false, "It is increasing."},
-		{"y = arcsin x is even", false, "It is odd."},
+		{"o gráfico de arcsin passa pela origem", true, "arcsin 0 = 0."},
+		{"y = arcsin x tem imagem [0, pi]", false, "Esse é o contradomínio de arccos."},
+		{"y = arcsin x tem domínio todos os números reais", false, "Seu domínio é [-1, 1]."},
+		{"y = arcsin x é decrescente", false, "Ela é crescente."},
+		{"y = arcsin x é par", false, "Ela é ímpar."},
 		{"arcsin 1 = 0", false, "arcsin 1 = pi/2."},
 		{"arcsin 0 = pi/2", false, "arcsin 0 = 0."},
 		{"arcsin(-1) = pi/2", false, "arcsin(-1) = -pi/2."},
-		{"y = arcsin x has period 2pi", false, "The principal branch is not periodic."},
+		{"y = arcsin x tem período 2pi", false, "O ramo principal não é periódico."},
 	}
-	return countTrigVerdicts("How many of these statements about y = arcsin x are true?", pool)
+	return countTrigVerdicts("Quantas dessas afirmações sobre y = arcsin x são verdadeiras?", pool)
 }
 
 func arccosineProblem() generator.Problem {
 	pool := []trigVerdict{
-		{"y = arccos x has domain [-1, 1]", true, "Only those inputs are cosine values."},
-		{"y = arccos x has range [0, pi]", true, "This is the principal branch."},
-		{"y = arccos x is decreasing", true, "Larger cosine values give smaller angles."},
+		{"y = arccos x tem domínio [-1, 1]", true, "Apenas esses valores de entrada são valores de cosseno."},
+		{"y = arccos x tem contradomínio [0, pi]", true, "Este é o ramo principal."},
+		{"y = arccos x é decrescente", true, "Valores maiores de cosseno dão ângulos menores."},
 		{"arccos 1 = 0", true, "cos 0 = 1."},
 		{"arccos 0 = pi/2", true, "cos(pi/2) = 0."},
 		{"arccos(-1) = pi", true, "cos pi = -1."},
-		{"arccos(-x) = pi - arccos x", true, "This identity follows from the unit circle."},
-		{"the y-intercept of y = arccos x is pi/2", true, "arccos 0 = pi/2."},
-		{"y = arccos x has range [-pi/2, pi/2]", false, "That is the range of arcsin."},
-		{"y = arccos x is increasing", false, "It is decreasing."},
-		{"y = arccos x is odd", false, "It is neither odd nor even."},
+		{"arccos(-x) = pi - arccos x", true, "Essa identidade decorre do círculo trigonométrico."},
+		{"a interseção com o eixo y de y = arccos x é pi/2", true, "arccos 0 = pi/2."},
+		{"y = arccos x tem contradomínio [-pi/2, pi/2]", false, "Esse é o contradomínio de arcsin."},
+		{"y = arccos x é crescente", false, "Ela é decrescente."},
+		{"y = arccos x é ímpar", false, "Ela não é par nem ímpar."},
 		{"arccos 0 = 0", false, "arccos 0 = pi/2."},
 		{"arccos 1 = pi/2", false, "arccos 1 = 0."},
 		{"arccos(-1) = 0", false, "arccos(-1) = pi."},
-		{"y = arccos x has domain all real numbers", false, "Its domain is [-1, 1]."},
-		{"y = arccos x has period 2pi", false, "The principal branch is not periodic."},
+		{"y = arccos x tem domínio todos os números reais", false, "Seu domínio é [-1, 1]."},
+		{"y = arccos x tem período 2pi", false, "O ramo principal não é periódico."},
 	}
-	return countTrigVerdicts("How many of these statements about y = arccos x are true?", pool)
+	return countTrigVerdicts("Quantas dessas afirmações sobre y = arccos x são verdadeiras?", pool)
 }
 
 func arctangentProblem() generator.Problem {
 	pool := []trigVerdict{
-		{"y = arctan x has domain all real numbers", true, "Every real number is a tangent value."},
-		{"y = arctan x has range (-pi/2, pi/2)", true, "This is the principal branch."},
-		{"y = arctan x is increasing", true, "Tangent increases on the principal interval."},
-		{"y = arctan x is odd", true, "arctan(-x) = -arctan(x)."},
+		{"y = arctan x tem domínio todos os números reais", true, "Todo número real é um valor de tangente."},
+		{"y = arctan x tem imagem (-pi/2, pi/2)", true, "Este é o ramo principal."},
+		{"y = arctan x é crescente", true, "A tangente é crescente no intervalo principal."},
+		{"y = arctan x é ímpar", true, "arctan(-x) = -arctan(x)."},
 		{"arctan 0 = 0", true, "tan 0 = 0."},
 		{"arctan 1 = pi/4", true, "tan(pi/4) = 1."},
-		{"y = arctan x has horizontal asymptotes y = pi/2 and y = -pi/2", true, "The graph approaches those levels."},
-		{"y = arctan x passes through the origin", true, "arctan 0 = 0."},
-		{"y = arctan x has range [0, pi]", false, "That is the range of arccos."},
-		{"y = arctan x is decreasing", false, "It is increasing."},
-		{"y = arctan x is even", false, "It is odd."},
-		{"y = arctan x has period pi", false, "The principal branch is not periodic."},
-		{"y = arctan x has vertical asymptotes", false, "It has horizontal asymptotes."},
+		{"y = arctan x tem assíntotas horizontais y = pi/2 e y = -pi/2", true, "O gráfico se aproxima desses níveis."},
+		{"y = arctan x passa pela origem", true, "arctan 0 = 0."},
+		{"y = arctan x tem imagem [0, pi]", false, "Esse é o contradomínio de arccos."},
+		{"y = arctan x é decrescente", false, "Ela é crescente."},
+		{"y = arctan x é par", false, "Ela é ímpar."},
+		{"y = arctan x tem período pi", false, "O ramo principal não é periódico."},
+		{"y = arctan x tem assíntotas verticais", false, "Ela tem assíntotas horizontais."},
 		{"arctan 1 = pi/2", false, "arctan 1 = pi/4."},
 		{"arctan 0 = pi/2", false, "arctan 0 = 0."},
-		{"y = arctan x has a maximum at x = 1", false, "It is increasing and has no maximum."},
+		{"y = arctan x tem um máximo em x = 1", false, "Ela é crescente e não tem máximo."},
 	}
-	return countTrigVerdicts("How many of these statements about y = arctan x are true?", pool)
+	return countTrigVerdicts("Quantas dessas afirmações sobre y = arctan x são verdadeiras?", pool)
 }
 
 func arccotangentProblem() generator.Problem {
 	pool := []trigVerdict{
-		{"y = arccot x has domain all real numbers", true, "Every real number is a cotangent value."},
-		{"y = arccot x has range (0, pi)", true, "This is the standard principal branch."},
-		{"y = arccot x is decreasing", true, "Cotangent decreases on (0, pi)."},
+		{"y = arccot x tem domínio todos os números reais", true, "Todo número real é um valor de cotangente."},
+		{"y = arccot x tem imagem (0, pi)", true, "Este é o ramo principal padrão."},
+		{"y = arccot x é decrescente", true, "A cotangente é decrescente em (0, pi)."},
 		{"arccot 0 = pi/2", true, "cot(pi/2) = 0."},
 		{"arccot 1 = pi/4", true, "cot(pi/4) = 1."},
-		{"y = arccot x has horizontal asymptotes y = 0 and y = pi", true, "The graph approaches those levels."},
-		{"arccot(-x) = pi - arccot x", true, "This identity follows from the principal branch."},
-		{"the graph of arccot never touches the x-axis", true, "It approaches 0 only as an asymptote."},
-		{"y = arccot x has range (-pi/2, pi/2)", false, "That is the range of arctan."},
-		{"y = arccot x is increasing", false, "It is decreasing."},
-		{"y = arccot x is odd", false, "It is neither odd nor even."},
+		{"y = arccot x tem assíntotas horizontais y = 0 e y = pi", true, "O gráfico se aproxima desses níveis."},
+		{"arccot(-x) = pi - arccot x", true, "Esta identidade decorre do ramo principal."},
+		{"o gráfico de arccot nunca toca o eixo x", true, "Ele se aproxima de 0 apenas como assíntota."},
+		{"y = arccot x tem imagem (-pi/2, pi/2)", false, "Essa é a imagem de arctan."},
+		{"y = arccot x é crescente", false, "Ela é decrescente."},
+		{"y = arccot x é ímpar", false, "Ela não é par nem ímpar."},
 		{"arccot 0 = 0", false, "arccot 0 = pi/2."},
 		{"arccot 1 = pi/2", false, "arccot 1 = pi/4."},
-		{"y = arccot x has period pi", false, "The principal branch is not periodic."},
-		{"y = arccot x has vertical asymptotes", false, "It has horizontal asymptotes."},
-		{"y = arccot x passes through the origin", false, "It has y-intercept pi/2."},
+		{"y = arccot x tem período pi", false, "O ramo principal não é periódico."},
+		{"y = arccot x tem assíntotas verticais", false, "Ela tem assíntotas horizontais."},
+		{"y = arccot x passa pela origem", false, "Ele tem intercepto y igual a pi/2."},
 	}
-	return countTrigVerdicts("How many of these statements about y = arccot x are true?", pool)
+	return countTrigVerdicts("Quantas dessas afirmações sobre y = arccot x são verdadeiras?", pool)
 }
 
 func inverseGraphProblem() generator.Problem {
 	pool := []trigVerdict{
-		{"the graph of arcsin passes through the origin", true, "arcsin 0 = 0."},
-		{"the graph of arccos runs from (-1, pi) to (1, 0)", true, "It decreases across its domain."},
-		{"the graph of arctan has two horizontal asymptotes", true, "They are y = pi/2 and y = -pi/2."},
-		{"the graph of arccot is decreasing", true, "Cotangent decreases on (0, pi)."},
-		{"an inverse trigonometric graph is the reflection of the restricted original across y = x", true, "Inverse graphs swap x and y."},
-		{"the domain of an inverse graph is the range of the restricted original", true, "Inputs and outputs are exchanged."},
-		{"the graph of arctan crosses the origin", true, "arctan 0 = 0."},
-		{"the y-intercept of arccos is pi/2", true, "arccos 0 = pi/2."},
-		{"the graph of arcsin has vertical asymptotes", false, "It is defined on the closed interval [-1, 1]."},
-		{"the graph of arccos is increasing", false, "It is decreasing."},
-		{"the graph of arctan has range [0, pi]", false, "Its range is (-pi/2, pi/2)."},
-		{"the graph of arccot passes through the origin", false, "Its y-intercept is pi/2."},
-		{"the graph of arcsin has range [0, pi]", false, "Its range is [-pi/2, pi/2]."},
-		{"the graph of arccos has a vertical asymptote at x = 0", false, "It is defined at x = 0."},
-		{"the graph of arctan is periodic", false, "The principal branch is not periodic."},
-		{"the graph of arccot is the same as the graph of arctan shifted up", false, "Their shapes and asymptotes differ."},
+		{"o gráfico de arcsin passa pela origem", true, "arcsin 0 = 0."},
+		{"o gráfico de arccos vai de (-1, pi) a (1, 0)", true, "Ele é decrescente em todo o seu domínio."},
+		{"o gráfico de arctan tem duas assíntotas horizontais", true, "Elas são y = pi/2 e y = -pi/2."},
+		{"o gráfico de arccot é decrescente", true, "A cotangente é decrescente em (0, pi)."},
+		{"o gráfico de uma função trigonométrica inversa é a reflexão da função original restrita em relação a y = x", true, "Os gráficos inversos trocam x e y."},
+		{"o domínio de um gráfico inverso é a imagem da função original restrita", true, "Entradas e saídas são trocadas."},
+		{"o gráfico de arctan cruza a origem", true, "arctan 0 = 0."},
+		{"o intercepto y de arccos é pi/2", true, "arccos 0 = pi/2."},
+		{"o gráfico de arcsin tem assíntotas verticais", false, "Ele é definido no intervalo fechado [-1, 1]."},
+		{"o gráfico de arccos é crescente", false, "Ela é decrescente."},
+		{"o gráfico de arctan tem imagem [0, pi]", false, "Sua imagem é (-pi/2, pi/2)."},
+		{"o gráfico de arccot passa pela origem", false, "Seu intercepto y é pi/2."},
+		{"o gráfico de arcsin tem imagem [0, pi]", false, "Sua imagem é [-pi/2, pi/2]."},
+		{"o gráfico de arccos tem uma assíntota vertical em x = 0", false, "Ele é definido em x = 0."},
+		{"o gráfico de arctan é periódico", false, "O ramo principal não é periódico."},
+		{"o gráfico de arccot é o mesmo que o gráfico de arctan deslocado para cima", false, "Suas formas e assíntotas diferem."},
 	}
-	return countTrigVerdicts("How many of these statements about inverse trigonometric graphs are true?", pool)
+	return countTrigVerdicts("Quantas dessas afirmações sobre gráficos de funções trigonométricas inversas são verdadeiras?", pool)
 }
 
 func reciprocalGraphProblem() generator.Problem {
 	pool := []trigVerdict{
-		{"y = csc x has vertical asymptotes at multiples of pi", true, "Sine is zero at those points."},
-		{"y = sec x has vertical asymptotes at pi/2 plus multiples of pi", true, "Cosine is zero there."},
-		{"y = cot x has vertical asymptotes at multiples of pi", true, "Tangent is zero at those points."},
-		{"the range of csc is (-infinity, -1] union [1, infinity)", true, "It is the reciprocal of sine."},
-		{"sec is an even function", true, "sec(-x) = sec(x)."},
-		{"csc is an odd function", true, "csc(-x) = -csc(x)."},
-		{"cot is decreasing on each interval between its asymptotes", true, "Its derivative is -csc^2 x."},
-		{"the period of cot is pi", true, "Cotangent repeats every pi."},
-		{"the range of csc is [-1, 1]", false, "Cosecant never takes values between -1 and 1."},
-		{"sec is an odd function", false, "It is even."},
-		{"the period of cot is 2pi", false, "It is pi."},
-		{"csc is defined at x = 0", false, "Sine is zero at 0, so cosecant is undefined."},
-		{"sec has zeros at pi/2 plus multiples of pi", false, "Those are its asymptotes."},
-		{"the range of cot is [-1, 1]", false, "Its range is all real numbers."},
-		{"csc has amplitude 1", false, "Reciprocal graphs are unbounded, so they have no amplitude."},
-		{"cot is an even function", false, "It is odd."},
+		{"y = csc x tem assíntotas verticais em múltiplos de pi", true, "O seno é zero nesses pontos."},
+		{"y = sec x tem assíntotas verticais em pi/2 mais múltiplos de pi", true, "O cosseno é zero ali."},
+		{"y = cot x tem assíntotas verticais em múltiplos de pi", true, "A tangente é zero nesses pontos."},
+		{"o contradomínio de csc é (-infinito, -1] união [1, infinito)", true, "É a recíproca do seno."},
+		{"sec é uma função par", true, "sec(-x) = sec(x)."},
+		{"csc é uma função ímpar", true, "csc(-x) = -csc(x)."},
+		{"cot é decrescente em cada intervalo entre suas assíntotas", true, "Sua derivada é -csc^2 x."},
+		{"o período de cot é pi", true, "A cotangente se repete a cada pi."},
+		{"o contradomínio de csc é [-1, 1]", false, "A cossecante nunca assume valores entre -1 e 1."},
+		{"sec é uma função ímpar", false, "É par."},
+		{"o período de cot é 2pi", false, "É pi."},
+		{"csc está definida em x = 0", false, "O seno é zero em 0, então a cossecante é indefinida."},
+		{"sec tem zeros em pi/2 mais múltiplos de pi", false, "Essas são suas assíntotas."},
+		{"o contradomínio de cot é [-1, 1]", false, "Seu contradomínio é todos os números reais."},
+		{"csc tem amplitude 1", false, "Gráficos de recíprocas são ilimitados, então não têm amplitude."},
+		{"cot é uma função par", false, "Ela é ímpar."},
 	}
-	return countTrigVerdicts("How many of these statements about reciprocal trigonometric graphs are true?", pool)
+	return countTrigVerdicts("Quantas dessas afirmações sobre gráficos de funções trigonométricas recíprocas são verdadeiras?", pool)
 }
 
 func hyperbolicDerivativeProblem() generator.Problem {
 	pool := []trigVerdict{
-		{"d/dx sinh x = cosh x", true, "The hyperbolic sine and cosine differentiate into each other."},
-		{"d/dx cosh x = sinh x", true, "This is the standard derivative."},
-		{"d/dx tanh x = sech^2 x", true, "The derivative is positive and peaks at zero."},
-		{"d/dx sech x = -sech x tanh x", true, "This mirrors the derivative of secant."},
-		{"d/dx coth x = -csch^2 x", true, "The derivative is negative everywhere it is defined."},
-		{"d/dx csch x = -csch x coth x", true, "This mirrors the derivative of cosecant."},
-		{"d/dx arcsinh x = 1/sqrt(x^2 + 1)", true, "The inverse hyperbolic sine has this derivative."},
-		{"d/dx arctanh x = 1/(1 - x^2)", true, "This holds for |x| < 1."},
-		{"d/dx sinh x = sech x", false, "The derivative is cosh x."},
-		{"d/dx cosh x = -sinh x", false, "The derivative is sinh x."},
-		{"d/dx tanh x = tanh^2 x", false, "The derivative is sech^2 x."},
-		{"d/dx sech x = sech x tanh x", false, "The correct derivative has a minus sign."},
-		{"d/dx coth x = csch^2 x", false, "The correct derivative has a minus sign."},
-		{"d/dx arcsinh x = 1/sqrt(1 - x^2)", false, "That is the derivative of arcsin."},
-		{"d/dx arctanh x = 1/(x^2 - 1)", false, "The denominator is 1 - x^2."},
-		{"d/dx csch x = csch x coth x", false, "The correct derivative has a minus sign."},
+		{"d/dx sinh x = cosh x", true, "O seno e o cosseno hiperbólicos se diferenciam um no outro."},
+		{"d/dx cosh x = sinh x", true, "Esta é a derivada padrão."},
+		{"d/dx tanh x = sech^2 x", true, "A derivada é positiva e atinge o máximo em zero."},
+		{"d/dx sech x = -sech x tanh x", true, "Isso espelha a derivada da secante."},
+		{"d/dx coth x = -csch^2 x", true, "A derivada é negativa em todos os pontos onde está definida."},
+		{"d/dx csch x = -csch x coth x", true, "Isso espelha a derivada da cossecante."},
+		{"d/dx arcsinh x = 1/sqrt(x^2 + 1)", true, "O seno hiperbólico inverso tem esta derivada."},
+		{"d/dx arctanh x = 1/(1 - x^2)", true, "Isso vale para |x| < 1."},
+		{"d/dx sinh x = sech x", false, "A derivada é cosh x."},
+		{"d/dx cosh x = -sinh x", false, "A derivada é sinh x."},
+		{"d/dx tanh x = tanh^2 x", false, "A derivada é sech^2 x."},
+		{"d/dx sech x = sech x tanh x", false, "A derivada correta tem um sinal de menos."},
+		{"d/dx coth x = csch^2 x", false, "A derivada correta tem um sinal de menos."},
+		{"d/dx arcsinh x = 1/sqrt(1 - x^2)", false, "Essa é a derivada de arcsin."},
+		{"d/dx arctanh x = 1/(x^2 - 1)", false, "O denominador é 1 - x^2."},
+		{"d/dx csch x = csch x coth x", false, "A derivada correta tem um sinal de menos."},
 	}
-	return countTrigVerdicts("How many of these hyperbolic derivative statements are true?", pool)
+	return countTrigVerdicts("Quantas dessas afirmações sobre derivadas hiperbólicas são verdadeiras?", pool)
 }

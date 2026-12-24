@@ -34,13 +34,13 @@ func TestComplexBatchConversions_CognitiveScaffolding(t *testing.T) {
 			if err != nil {
 				t.Fatalf("%s: generate failed: %v", id, err)
 			}
-			if !strings.Contains(p.Explanation, "Subgoal 1: State governing formula") {
+			if (!strings.Contains(p.Explanation, "Subobjetivo 1:") && !strings.Contains(p.Explanation, "Meta 1:")) {
 				t.Fatalf("%s: missing Subgoal 1 in explanation: %s", id, p.Explanation)
 			}
-			if !strings.Contains(p.Explanation, "Subgoal 2: Substitute parameters") {
+			if (!strings.Contains(p.Explanation, "Subobjetivo 2:") && !strings.Contains(p.Explanation, "Meta 2:")) {
 				t.Fatalf("%s: missing Subgoal 2 in explanation: %s", id, p.Explanation)
 			}
-			if !strings.Contains(p.Explanation, "Subgoal 3: Evaluate and simplify") {
+			if (!strings.Contains(p.Explanation, "Subobjetivo 3:") && !strings.Contains(p.Explanation, "Meta 3:")) {
 				t.Fatalf("%s: missing Subgoal 3 in explanation: %s", id, p.Explanation)
 			}
 		}

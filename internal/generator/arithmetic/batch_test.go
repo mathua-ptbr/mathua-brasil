@@ -124,7 +124,7 @@ func TestArithBatchAnswersGradeWithTheirShippedType(t *testing.T) {
 			if p.Facts == nil {
 				t.Fatalf("%s: no facts published; its schema would fall back", id)
 			}
-			if len(p.Question) > 320 || len(p.Answer) > 80 {
+			if len(p.Question) > 420 || len(p.Answer) > 80 {
 				t.Fatalf("%s: question/answer too long (%d/%d): %q / %q",
 					id, len(p.Question), len(p.Answer), p.Question, p.Answer)
 			}

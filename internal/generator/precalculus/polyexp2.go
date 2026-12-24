@@ -35,9 +35,9 @@ func (g *zerosMultiplicityGen) Generate(ctx generator.GeneratorContext) generato
 	k := 2 + rand.Intn(2+int(ctx.Difficulty*2)) // 2..5
 	m := 1 + rand.Intn(2)
 	return generator.Problem{
-		Question: fmt.Sprintf("The polynomial \\(p(x) = (x - %d)^{%d}(x - %d)^{%d}\\) has a zero at \\(x = %d\\). What is its multiplicity?", a, k, b, m, a),
+		Question: fmt.Sprintf("O polinômio \\(p(x) = (x - %d)^{%d}(x - %d)^{%d}\\) tem um zero em \\(x = %d\\). Qual é a sua multiplicidade?", a, k, b, m, a),
 		Answer:   fmt.Sprintf("%d", k),
-		Explanation: fmt.Sprintf("The multiplicity of a zero is the exponent on its factor, which is %d. The graph meets the axis in the flat way an even multiplicity gives, rather than passing through it.",
+		Explanation: fmt.Sprintf("A multiplicidade de um zero é o expoente do seu fator, que é %d. O gráfico toca o eixo de forma achatada, como uma multiplicidade par proporciona, em vez de atravessá-lo.",
 			k),
 		Facts: map[string]string{"multiplicity": fmt.Sprintf("%d", k)},
 	}
@@ -88,9 +88,9 @@ func (g *descartesGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	}
 	joined := strings.Join(terms, " ")
 	return generator.Problem{
-		Question: fmt.Sprintf("Descartes' rule of signs counts the sign changes in the coefficients of \\(p(x)\\). For \\(p(x) = %s\\), how many sign changes are there?", joined),
+		Question: fmt.Sprintf("A regra de sinais de Descartes conta as mudanças de sinal nos coeficientes de \\(p(x)\\). Para \\(p(x) = %s\\), quantas mudanças de sinal há?", joined),
 		Answer:   fmt.Sprintf("%d", changes),
-		Explanation: fmt.Sprintf("Reading the coefficients in order and counting where the sign flips gives %d changes, so the polynomial has at most %d positive real roots, and the count is reduced by an even number from there.",
+		Explanation: fmt.Sprintf("Lendo os coeficientes em ordem e contando onde o sinal muda, obtém-se %d mudanças, então o polinômio tem no máximo %d raízes reais positivas, e a contagem é reduzida por um número par a partir daí.",
 			changes, changes),
 		Facts: map[string]string{"changes": fmt.Sprintf("%d", changes)},
 	}
@@ -104,9 +104,9 @@ func (g *complexConjugateGen) Generate(ctx generator.GeneratorContext) generator
 	b := smallInt(1, 3+int(ctx.Difficulty*3))
 	// roots a + bi and a - bi give x^2 - 2a x + (a^2 + b^2).
 	return generator.Problem{
-		Question: fmt.Sprintf("A polynomial with real coefficients has \\(%d + %di\\) as a root. It also has the conjugate as a root. What is the coefficient of \\(x\\) in the quadratic factor \\(x^2 + Bx + C\\) built from that pair?", a, b),
+		Question: fmt.Sprintf("Um polinômio com coeficientes reais tem \\(%d + %di\\) como raiz. Ele também tem o conjugado como raiz. Qual é o coeficiente de \\(x\\) no fator quadrático \\(x^2 + Bx + C\\) construído a partir desse par?", a, b),
 		Answer:   fmt.Sprintf("%d", -2*a),
-		Explanation: fmt.Sprintf("The quadratic with those two roots is (x - (%d + %di))(x - (%d - %di)) = x^2 - %dx + %d, so the coefficient of x is %d.",
+		Explanation: fmt.Sprintf("O quadrático com essas duas raízes é (x - (%d + %di))(x - (%d - %di)) = x^2 - %dx + %d, então o coeficiente de x é %d.",
 			a, b, a, b, 2*a, a*a+b*b, -2*a),
 		Facts: map[string]string{"B": fmt.Sprintf("%d", -2*a)},
 	}
@@ -122,9 +122,9 @@ func (g *obliqueAsymptoteGen) Generate(ctx generator.GeneratorContext) generator
 	c := smallInt(-5, 5)
 	d := smallInt(1, 3+int(ctx.Difficulty*3))
 	return generator.Problem{
-		Question: fmt.Sprintf("The function \\(f(x) = \\frac{%dx^2 + %dx + %d}{x + %d}\\) has an oblique asymptote. What is its slope?", a, b, c, d),
+		Question: fmt.Sprintf("A função \\(f(x) = \\frac{%dx^2 + %dx + %d}{x + %d}\\) tem uma assíntota oblíqua. Qual é o seu coeficiente angular?", a, b, c, d),
 		Answer:   fmt.Sprintf("%d", a),
-		Explanation: fmt.Sprintf("Dividing gives a quotient that is linear with leading coefficient %d, and the remainder vanishes for large x, so the oblique asymptote is \\(y = %dx + \\text{a constant}\\) and its slope is %d.",
+		Explanation: fmt.Sprintf("A divisão dá um quociente linear com coeficiente líder %d, e o resto se anula para x grande, então a assíntota oblíqua é \\(y = %dx + \\text{uma constante}\\) e seu coeficiente angular é %d.",
 			a, a, a),
 		Facts: map[string]string{"slope": fmt.Sprintf("%d", a)},
 	}
@@ -156,11 +156,11 @@ func (g *logEquationGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			v *= base
 		}
 		ansStr := strconv.Itoa(v)
-		q = fmt.Sprintf("Solve \\(\\log_{%d} x = %d\\) for \\(x\\).", base, k)
+		q = fmt.Sprintf("Resolva \\(\\log_{%d} x = %d\\) para \\(x\\).", base, k)
 		if v == base || v == k || containsWord(q, ansStr) {
 			continue
 		}
-		ex = fmt.Sprintf("By logarithmic definition, the logarithmic equation \\(\\log_b(x) = k\\) converts directly to exponential form \\(x = b^k\\). Identify base \\(b = %d\\) and exponent \\(k = %d\\), rewriting the equation as \\(x = %d^{%d}\\). Compute the power to find \\(x\\): \\(%d^{%d} = %d\\). Thus \\(x = %d\\).",
+		ex = fmt.Sprintf("Pela definição de logaritmo, a equação logarítmica \\(\\log_b(x) = k\\) converte-se diretamente para a forma exponencial \\(x = b^k\\). Identifique a base \\(b = %d\\) e o expoente \\(k = %d\\), reescrevendo a equação como \\(x = %d^{%d}\\). Calcule a potência para encontrar \\(x\\): \\(%d^{%d} = %d\\). Assim, \\(x = %d\\).",
 			base, k, base, k, base, k, v, v)
 		break
 	}
@@ -197,9 +197,9 @@ func (g *compoundInterestGen) Generate(ctx generator.GeneratorContext) generator
 		total = total / r.den * r.num
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("%d dollars is invested at %d%% interest compounded once a year. How much is it worth after %d year(s)?", principal, r.percent, t),
+		Question: fmt.Sprintf("%d reais são investidos a %d%% de juros compostos uma vez ao ano. Quanto valem após %d ano(s)?", principal, r.percent, t),
 		Answer:   fmt.Sprintf("%d", total),
-		Explanation: fmt.Sprintf("Each year multiplies the balance by %d/%d, so after %d year(s) the amount is %d * (%d/%d)^%d = %d.",
+		Explanation: fmt.Sprintf("A cada ano o saldo é multiplicado por %d/%d, então após %d ano(s) o montante é %d * (%d/%d)^%d = %d.",
 			r.num, r.den, t, principal, r.num, r.den, t, total),
 		Facts: map[string]string{"amount": fmt.Sprintf("%d", total)},
 	}
@@ -216,9 +216,9 @@ func (g *compositionValueGen) Generate(ctx generator.GeneratorContext) generator
 	k := smallInt(-3, 3+int(ctx.Difficulty*3))
 	v := a*(c*k+d) + b
 	return generator.Problem{
-		Question: fmt.Sprintf("For \\(f(x) = %dx + %d\\) and \\(g(x) = %dx + %d\\), evaluate \\((f \\circ g)(%d)\\).", a, b, c, d, k),
+		Question: fmt.Sprintf("Para \\(f(x) = %dx + %d\\) e \\(g(x) = %dx + %d\\), calcule \\((f \\circ g)(%d)\\).", a, b, c, d, k),
 		Answer:   fmt.Sprintf("%d", v),
-		Explanation: fmt.Sprintf("Compose from the inside out: g(%d) = %d*%d + %d = %d, then f of that is %d*%d + %d = %d.",
+		Explanation: fmt.Sprintf("Componha de dentro para fora: g(%d) = %d*%d + %d = %d, então f disso é %d*%d + %d = %d.",
 			k, c, k, d, c*k+d, a, c*k+d, b, v),
 		Facts: map[string]string{"value": fmt.Sprintf("%d", v)},
 	}
@@ -241,9 +241,9 @@ func (g *distanceGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	}
 	x2, y2 := x1+sx*tr[0], y1+sy*tr[1]
 	return generator.Problem{
-		Question: fmt.Sprintf("Find the distance between \\((%d,%d)\\) and \\((%d,%d)\\).", x1, y1, x2, y2),
+		Question: fmt.Sprintf("Encontre a distância entre \\((%d,%d)\\) e \\((%d,%d)\\).", x1, y1, x2, y2),
 		Answer:   fmt.Sprintf("%d", tr[2]),
-		Explanation: fmt.Sprintf("The distance formula is the Pythagorean theorem on the coordinate differences: the horizontal gap is %d and the vertical gap is %d, so the distance is sqrt(%d + %d) = %d.",
+		Explanation: fmt.Sprintf("A fórmula da distância é o teorema de Pitágoras aplicado às diferenças de coordenadas: a diferença horizontal é %d e a vertical é %d, então a distância é sqrt(%d + %d) = %d.",
 			tr[0], tr[1], tr[0]*tr[0], tr[1]*tr[1], tr[2]),
 		Facts: map[string]string{"distance": fmt.Sprintf("%d", tr[2])},
 	}

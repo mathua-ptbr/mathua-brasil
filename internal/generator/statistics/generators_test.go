@@ -108,7 +108,7 @@ func TestLinePlotAsksForADerivedValue(t *testing.T) {
 	g := &linePlotGen{}
 	for i := 0; i < 100; i++ {
 		p := g.Generate(generator.GeneratorContext{Difficulty: rand.Float64()})
-		if !strings.Contains(p.Question, "range of the y-values") {
+		if !strings.Contains(p.Question, "amplitude dos valores de y") {
 			t.Fatalf("line plot does not ask for a derived value: %q", p.Question)
 		}
 		matches := pointRE.FindAllStringSubmatch(p.Question, -1)
@@ -138,7 +138,7 @@ func TestModeIsUnique(t *testing.T) {
 	g := &modeGen{}
 	for i := 0; i < 200; i++ {
 		p := g.Generate(generator.GeneratorContext{Difficulty: rand.Float64()})
-		stem := strings.TrimPrefix(p.Question, "Find the mode of: ")
+		stem := strings.TrimPrefix(p.Question, "Encontre a moda de: ")
 		parts := strings.Split(stem, ", ")
 		counts := map[string]int{}
 		for _, part := range parts {

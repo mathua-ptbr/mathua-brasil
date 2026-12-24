@@ -169,9 +169,9 @@ func (g *w11aNumberLineGen) Generate(ctx generator.GeneratorContext) generator.P
 			w11aI(facts, "base", base)
 			w11aI(facts, "tenths", tenths)
 			return w11aP(o,
-				fmt.Sprintf("A point sits at %s on a number line, between two whole numbers. How many tenths above the lower whole number is the point? (enter a number)", w11aDec(value)),
+				fmt.Sprintf("Um ponto está em %s em uma reta numérica, entre dois números inteiros. Quantos décimos acima do número inteiro inferior está o ponto? (digite um número)", w11aDec(value)),
 				strconv.Itoa(tenths),
-				fmt.Sprintf("The lower whole number is %d and the point is %s, so it is %d tenths above it.", base, w11aDec(value), tenths),
+				fmt.Sprintf("O número inteiro inferior é %d e o ponto é %s, então ele está %d décimos acima dele.", base, w11aDec(value), tenths),
 				facts)
 		case 2:
 			base := 1 + rand.Intn(30)
@@ -186,9 +186,9 @@ func (g *w11aNumberLineGen) Generate(ctx generator.GeneratorContext) generator.P
 			w11aI(facts, "base", base)
 			w11aI(facts, "tenths", tenths)
 			return w11aP(o,
-				fmt.Sprintf("A point sits at %s on a number line. To which whole number does the point round, with a half rounded away from zero? (enter a number)", w11aDec(value)),
+				fmt.Sprintf("Um ponto está em %s em uma reta numérica. Para qual número inteiro o ponto arredonda, com metade arredondada para longe do zero? (digite um número)", w11aDec(value)),
 				strconv.Itoa(answer),
-				fmt.Sprintf("The tenths digit is %d, so the point rounds to %d.", tenths, answer),
+				fmt.Sprintf("O algarismo dos décimos é %d, então o ponto arredonda para %d.", tenths, answer),
 				facts)
 		default:
 			magnitude := 1 + rand.Intn(30)
@@ -201,9 +201,9 @@ func (g *w11aNumberLineGen) Generate(ctx generator.GeneratorContext) generator.P
 			w11aI(facts, "base", base)
 			w11aI(facts, "tenths", above)
 			return w11aP(o,
-				fmt.Sprintf("A point sits at %s on a number line, below the whole numbers. How many tenths above the lower whole number is the point? (enter a number)", w11aDec(value)),
+				fmt.Sprintf("Um ponto está em %s em uma reta numérica, abaixo dos números inteiros. Quantos décimos acima do número inteiro inferior está o ponto? (digite um número)", w11aDec(value)),
 				strconv.Itoa(above),
-				fmt.Sprintf("The lower whole number is %d, and %s is %d tenths above it.", base, w11aDec(value), above),
+				fmt.Sprintf("O número inteiro inferior é %d, e %s está %d décimos acima dele.", base, w11aDec(value), above),
 				facts)
 		}
 	})
@@ -276,21 +276,21 @@ func (g *w11aCompareOrderGen) Generate(ctx generator.GeneratorContext) generator
 		switch o {
 		case 1:
 			return w11aP(o,
-				fmt.Sprintf("Consider the decimals %s. How many of them are greater than the positive threshold %s? (enter a number)", w11aDecList(vals), w11aDec(threshold)),
+				fmt.Sprintf("Considere os decimais %s. Quantos deles são maiores que o limite positivo %s? (digite um número)", w11aDecList(vals), w11aDec(threshold)),
 				strconv.Itoa(count),
-				fmt.Sprintf("Compare each decimal with %s and count the ones above it: %d.", w11aDec(threshold), count),
+				fmt.Sprintf("Compare cada decimal com %s e conte os que estão acima dele: %d.", w11aDec(threshold), count),
 				facts)
 		case 2:
 			return w11aP(o,
-				fmt.Sprintf("Consider the decimals %s. The threshold %s is negative. How many of the decimals are greater than it? (enter a number)", w11aDecList(vals), w11aDec(threshold)),
+				fmt.Sprintf("Considere os decimais %s. O limite %s é negativo. Quantos dos decimais são maiores que ele? (digite um número)", w11aDecList(vals), w11aDec(threshold)),
 				strconv.Itoa(count),
-				fmt.Sprintf("A decimal is greater than %s when it lies to its right on the number line. There are %d such decimals.", w11aDec(threshold), count),
+				fmt.Sprintf("Um decimal é maior que %s quando está à sua direita na reta numérica. Há %d desses decimais.", w11aDec(threshold), count),
 				facts)
 		default:
 			return w11aP(o,
-				fmt.Sprintf("Consider the decimals %s. How many of them are less than the positive threshold %s? (enter a number)", w11aDecList(vals), w11aDec(threshold)),
+				fmt.Sprintf("Considere os decimais %s. Quantos deles são menores que o limite positivo %s? (digite um número)", w11aDecList(vals), w11aDec(threshold)),
 				strconv.Itoa(count),
-				fmt.Sprintf("Compare each decimal with %s and count the ones below it: %d.", w11aDec(threshold), count),
+				fmt.Sprintf("Compare cada decimal com %s e conte os que estão abaixo dele: %d.", w11aDec(threshold), count),
 				facts)
 		}
 	})
@@ -349,9 +349,9 @@ func (g *w11aRepeatingGen) Generate(ctx generator.GeneratorContext) generator.Pr
 			word = "three"
 		}
 		return w11aP(o,
-			fmt.Sprintf("The decimal \\(0.\\overline{%s}\\) repeats %s %s. With denominator %d, what numerator gives the same value? (enter a number)", digits, word, noun, denominator),
+			fmt.Sprintf("O decimal \\(0.\\overline{%s}\\) repete %s %s. Com denominador %d, qual numerador dá o mesmo valor? (digite um número)", digits, word, noun, denominator),
 			strconv.Itoa(num),
-			fmt.Sprintf("The repeating block is %s, so the fraction is %d/%d before reducing.", digits, num, denominator),
+			fmt.Sprintf("O bloco que se repete é %s, então a fração é %d/%d antes de simplificar.", digits, num, denominator),
 			facts)
 	})
 }
@@ -382,9 +382,9 @@ func (g *w11aWordMultiStepGen) Generate(ctx generator.GeneratorContext) generato
 			w11aI(facts, "fee", fee)
 			w11aI(facts, "total", total)
 			return w11aP(o,
-				fmt.Sprintf("A shopper buys two items costing $%d and $%d and pays a $%d fee. What is the total cost in dollars? (enter a number)", p1, p2, fee),
+				fmt.Sprintf("Um comprador leva dois itens que custam $%d e $%d e paga uma taxa de $%d. Qual é o custo total em dólares? (digite um número)", p1, p2, fee),
 				strconv.Itoa(total),
-				fmt.Sprintf("The two items cost $%d + $%d = $%d, and the fee makes $%d.", p1, p2, p1+p2, total),
+				fmt.Sprintf("Os dois itens custam $%d + $%d = $%d, e a taxa resulta em $%d.", p1, p2, p1+p2, total),
 				facts)
 		case 2:
 			items := 2 + rand.Intn(4)
@@ -397,9 +397,9 @@ func (g *w11aWordMultiStepGen) Generate(ctx generator.GeneratorContext) generato
 			w11aI(facts, "fee", fee)
 			w11aI(facts, "total", total)
 			return w11aP(o,
-				fmt.Sprintf("A shopper buys %d items at $%d each. A $%d discount is applied. What is the total cost in dollars? (enter a number)", items, price, discount),
+				fmt.Sprintf("Um comprador leva %d itens a $%d cada. Um desconto de $%d é aplicado. Qual é o custo total em dólares? (digite um número)", items, price, discount),
 				strconv.Itoa(total),
-				fmt.Sprintf("The items cost %d x $%d = $%d. Subtract the $%d discount to get $%d.", items, price, items*price, discount, total),
+				fmt.Sprintf("Os itens custam %d x $%d = $%d. Subtraia o desconto de $%d para obter $%d.", items, price, items*price, discount, total),
 				facts)
 		default:
 			items := 2 + rand.Intn(6)
@@ -413,9 +413,9 @@ func (g *w11aWordMultiStepGen) Generate(ctx generator.GeneratorContext) generato
 			w11aI(facts, "fee", fee)
 			w11aI(facts, "total", total)
 			return w11aP(o,
-				fmt.Sprintf("A shopper buys %d items at $%d each and pays a $%d service fee. They hand over $%d. How much change, in dollars, do they get? (enter a number)", items, price, fee, total),
+				fmt.Sprintf("Um comprador leva %d itens a $%d cada e paga uma taxa de serviço de $%d. Ele entrega $%d. Quanto de troco, em dólares, ele recebe? (digite um número)", items, price, fee, total),
 				strconv.Itoa(change),
-				fmt.Sprintf("The bill is %d x $%d + $%d = $%d. The change is $%d - $%d = $%d.", items, price, fee, cost, total, cost, change),
+				fmt.Sprintf("A conta é %d x $%d + $%d = $%d. O troco é $%d - $%d = $%d.", items, price, fee, cost, total, cost, change),
 				facts)
 		}
 	})
@@ -451,9 +451,9 @@ func (g *w11aBenchmarkGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		w11aI(facts, "percent", percent)
 		w11aI(facts, "number", number)
 		return w11aP(o,
-			fmt.Sprintf("What is %d%% of %d? (enter a number)", percent, number),
+			fmt.Sprintf("Quanto é %d%% de %d? (digite um número)", percent, number),
 			strconv.Itoa(answer),
-			fmt.Sprintf("Write %d%% as %d/100 and multiply: %d x %d/100 = %d.", percent, percent, number, percent, answer),
+			fmt.Sprintf("Escreva %d%% como %d/100 e multiplique: %d x %d/100 = %d.", percent, percent, number, percent, answer),
 			facts)
 	})
 }
@@ -482,24 +482,24 @@ func (g *w11aDepreciationGen) Generate(ctx generator.GeneratorContext) generator
 		case 1:
 			answer := value * (100 - rate) / 100
 			return w11aP(o,
-				fmt.Sprintf("A machine worth $%d loses %d%% of its value in one year. What is it worth at the end of the year? (enter a number)", value, rate),
+				fmt.Sprintf("Uma máquina que vale $%d perde %d%% do seu valor em um ano. Quanto ela vale no fim do ano? (digite um número)", value, rate),
 				strconv.Itoa(answer),
-				fmt.Sprintf("The loss is $%d, so the machine is worth $%d - $%d = $%d.", value*rate/100, value, value*rate/100, answer),
+				fmt.Sprintf("A perda é $%d, então a máquina vale $%d - $%d = $%d.", value*rate/100, value, value*rate/100, answer),
 				facts)
 		case 2:
 			answer := value * rate / 100
 			return w11aP(o,
-				fmt.Sprintf("A machine worth $%d loses %d%% of its value in one year. How many dollars of value does it lose? (enter a number)", value, rate),
+				fmt.Sprintf("Uma máquina que vale $%d perde %d%% do seu valor em um ano. Quantos dólares de valor ela perde? (digite um número)", value, rate),
 				strconv.Itoa(answer),
-				fmt.Sprintf("Multiply the value by the rate: $%d x %d/100 = $%d.", value, rate, answer),
+				fmt.Sprintf("Multiplique o valor pela taxa: $%d x %d/100 = $%d.", value, rate, answer),
 				facts)
 		default:
 			first := value * (100 - rate) / 100
 			answer := first * (100 - rate) / 100
 			return w11aP(o,
-				fmt.Sprintf("A machine worth $%d loses %d%% of its value each year for two years. What is it worth after two years? (enter a number)", value, rate),
+				fmt.Sprintf("Uma máquina que vale $%d perde %d%% do seu valor a cada ano durante dois anos. Quanto ela vale após dois anos? (digite um número)", value, rate),
 				strconv.Itoa(answer),
-				fmt.Sprintf("After one year it is worth $%d, and after the second year it is worth $%d.", first, answer),
+				fmt.Sprintf("Após um ano ela vale $%d, e após o segundo ano ela vale $%d.", first, answer),
 				facts)
 		}
 	})
@@ -525,9 +525,9 @@ func (g *w11aConcentrationGen) Generate(ctx generator.GeneratorContext) generato
 			w11aI(facts, "solution", solution)
 			w11aI(facts, "percent", percent)
 			return w11aP(o,
-				fmt.Sprintf("A solution contains %d mL of solute dissolved in %d mL of solution. How many mL of water must be added to make a %d%% solution? (enter a number)", solute, solution, percent),
+				fmt.Sprintf("Uma solução contém %d mL de soluto dissolvido em %d mL de solução. Quantos mL de água devem ser adicionados para obter uma solução de %d%%? (digite um número)", solute, solution, percent),
 				strconv.Itoa(added),
-				fmt.Sprintf("A %d%% solution with %d mL of solute has total volume %d mL. It already has %d mL, so add %d mL of water.", percent, solute, final, solution, added),
+				fmt.Sprintf("Uma solução de %d%% com %d mL de soluto tem volume total de %d mL. Ela já tem %d mL, então adicione %d mL de água.", percent, solute, final, solution, added),
 				facts)
 		}
 		solution := 100 * (1 + rand.Intn(50))
@@ -538,15 +538,15 @@ func (g *w11aConcentrationGen) Generate(ctx generator.GeneratorContext) generato
 		w11aI(facts, "percent", percent)
 		if o == 1 {
 			return w11aP(o,
-				fmt.Sprintf("A solution contains %d mL of solute in %d mL of solution. What is the percent concentration? (enter a number)", solute, solution),
+				fmt.Sprintf("Uma solução contém %d mL de soluto em %d mL de solução. Qual é a concentração percentual? (digite um número)", solute, solution),
 				strconv.Itoa(percent),
-				fmt.Sprintf("Divide the solute by the solution and multiply by 100: %d / %d x 100 = %d%%.", solute, solution, percent),
+				fmt.Sprintf("Divida o soluto pela solução e multiplique por 100: %d / %d x 100 = %d%%.", solute, solution, percent),
 				facts)
 		}
 		return w11aP(o,
-			fmt.Sprintf("A solution has a concentration of %d%%. The total volume of the solution is %d mL. How many mL of solute are in it? (enter a number)", percent, solution),
+			fmt.Sprintf("Uma solução tem concentração de %d%%. O volume total da solução é %d mL. Quantos mL de soluto há nela? (digite um número)", percent, solution),
 			strconv.Itoa(solute),
-			fmt.Sprintf("Multiply the volume by the rate: %d x %d/100 = %d mL.", solution, percent, solute),
+			fmt.Sprintf("Multiplique o volume pela taxa: %d x %d/100 = %d mL.", solution, percent, solute),
 			facts)
 	})
 }
@@ -572,23 +572,23 @@ func (g *w11aTipSplitGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		switch o {
 		case 1:
 			return w11aP(o,
-				fmt.Sprintf("A restaurant bill is $%d. A %d%% tip is added. What is the tip in dollars? (enter a number)", bill, percent),
+				fmt.Sprintf("A conta de um restaurante é $%d. Uma gorjeta de %d%% é adicionada. Qual é a gorjeta em dólares? (digite um número)", bill, percent),
 				strconv.Itoa(tip),
-				fmt.Sprintf("Multiply the bill by the tip rate: $%d x %d/100 = $%d.", bill, percent, tip),
+				fmt.Sprintf("Multiplique a conta pela taxa de gorjeta: $%d x %d/100 = $%d.", bill, percent, tip),
 				facts)
 		case 2:
 			share := (bill + tip) / people
 			return w11aP(o,
-				fmt.Sprintf("A restaurant bill is $%d. A %d%% tip is added and the total is split equally among %d people. How much does each person pay in dollars? (enter a number)", bill, percent, people),
+				fmt.Sprintf("A conta de um restaurante é $%d. Uma gorjeta de %d%% é adicionada e o total é dividido igualmente entre %d pessoas. Quanto cada pessoa paga em dólares? (digite um número)", bill, percent, people),
 				strconv.Itoa(share),
-				fmt.Sprintf("The tip is $%d and the total is $%d. Split %d ways gives $%d each.", tip, bill+tip, people, share),
+				fmt.Sprintf("A gorjeta é $%d e o total é $%d. Dividido entre %d pessoas dá $%d para cada uma.", tip, bill+tip, people, share),
 				facts)
 		default:
 			share := tip / people
 			return w11aP(o,
-				fmt.Sprintf("A restaurant bill is $%d. A %d%% tip is added and the tip alone is split equally among %d people. How much tip does each person pay in dollars? (enter a number)", bill, percent, people),
+				fmt.Sprintf("A conta de um restaurante é $%d. Uma gorjeta de %d%% é adicionada e apenas a gorjeta é dividida igualmente entre %d pessoas. Quanto de gorjeta cada pessoa paga em dólares? (digite um número)", bill, percent, people),
 				strconv.Itoa(share),
-				fmt.Sprintf("The tip is $%d. Split %d ways gives $%d each.", tip, people, share),
+				fmt.Sprintf("A gorjeta é $%d. Dividida entre %d pessoas dá $%d para cada uma.", tip, people, share),
 				facts)
 		}
 	})
@@ -616,9 +616,9 @@ func (g *w11aSimilarFiguresGen) Generate(ctx generator.GeneratorContext) generat
 			w11aI(facts, "b", b)
 			w11aI(facts, "c", c)
 			return w11aP(o,
-				fmt.Sprintf("Two similar figures have corresponding sides of %d and %d. A third side of the smaller figure is %d. What is the matching side of the larger figure? (enter a number)", a, b, c),
+				fmt.Sprintf("Duas figuras semelhantes têm lados correspondentes de %d e %d. Um terceiro lado da figura menor é %d. Qual é o lado correspondente da figura maior? (digite um número)", a, b, c),
 				strconv.Itoa(answer),
-				fmt.Sprintf("The scale factor is %d / %d = %d, so the matching side is %d x %d = %d.", b, a, scale, c, scale, answer),
+				fmt.Sprintf("O fator de escala é %d / %d = %d, então o lado correspondente é %d x %d = %d.", b, a, scale, c, scale, answer),
 				facts)
 		case 2:
 			a = 1
@@ -630,9 +630,9 @@ func (g *w11aSimilarFiguresGen) Generate(ctx generator.GeneratorContext) generat
 			w11aI(facts, "b", b)
 			w11aI(facts, "c", c)
 			return w11aP(o,
-				fmt.Sprintf("The scale factor from a small figure to a larger similar figure is %d:%d. A side of the small figure is %d. What is the matching side of the larger figure? (enter a number)", a, b, c),
+				fmt.Sprintf("O fator de escala de uma figura pequena para uma figura maior semelhante é %d:%d. Um lado da figura pequena é %d. Qual é o lado correspondente da figura maior? (digite um número)", a, b, c),
 				strconv.Itoa(answer),
-				fmt.Sprintf("Multiply the side by the scale factor: %d x %d = %d.", c, b, answer),
+				fmt.Sprintf("Multiplique o lado pelo fator de escala: %d x %d = %d.", c, b, answer),
 				facts)
 		default:
 			a = 1
@@ -644,9 +644,9 @@ func (g *w11aSimilarFiguresGen) Generate(ctx generator.GeneratorContext) generat
 			w11aI(facts, "b", b)
 			w11aI(facts, "c", c)
 			return w11aP(o,
-				fmt.Sprintf("Two similar figures have corresponding sides in the ratio %d:%d. The smaller figure has perimeter %d. What is the perimeter of the larger figure? (enter a number)", a, b, c),
+				fmt.Sprintf("Duas figuras semelhantes têm lados correspondentes na razão %d:%d. A figura menor tem perímetro %d. Qual é o perímetro da figura maior? (digite um número)", a, b, c),
 				strconv.Itoa(answer),
-				fmt.Sprintf("Perimeters scale like the sides, so multiply by %d: %d x %d = %d.", b, c, b, answer),
+				fmt.Sprintf("Os perímetros escalam como os lados, então multiplique por %d: %d x %d = %d.", b, c, b, answer),
 				facts)
 		}
 	})
@@ -674,9 +674,9 @@ func (g *w11aRecipeGen) Generate(ctx generator.GeneratorContext) generator.Probl
 			w11aI(facts, "other_servings", other)
 			w11aI(facts, "given_cups", answer)
 			return w11aP(o,
-				fmt.Sprintf("A recipe for %d servings uses %d cups of flour. How many cups are needed to make a larger batch of %d servings? (enter a number)", servings, cups, other),
+				fmt.Sprintf("Uma receita para %d porções usa %d xícaras de farinha. Quantas xícaras são necessárias para fazer uma porção maior de %d porções? (digite um número)", servings, cups, other),
 				strconv.Itoa(answer),
-				fmt.Sprintf("Each serving needs %d / %d = %d cups, so %d servings need %d x %d = %d cups.", cups, servings, unit, other, other, unit, answer),
+				fmt.Sprintf("Cada porção precisa de %d / %d = %d xícaras, então %d porções precisam de %d x %d = %d xícaras.", cups, servings, unit, other, other, unit, answer),
 				facts)
 		case 2:
 			other := 1 + rand.Intn(servings-1)
@@ -684,9 +684,9 @@ func (g *w11aRecipeGen) Generate(ctx generator.GeneratorContext) generator.Probl
 			w11aI(facts, "other_servings", other)
 			w11aI(facts, "given_cups", answer)
 			return w11aP(o,
-				fmt.Sprintf("A recipe for %d servings uses %d cups of flour. How many cups are needed to make a smaller batch of %d servings? (enter a number)", servings, cups, other),
+				fmt.Sprintf("Uma receita para %d porções usa %d xícaras de farinha. Quantas xícaras são necessárias para fazer uma porção menor de %d porções? (digite um número)", servings, cups, other),
 				strconv.Itoa(answer),
-				fmt.Sprintf("Each serving needs %d / %d = %d cups, so %d servings need %d x %d = %d cups.", cups, servings, unit, other, other, unit, answer),
+				fmt.Sprintf("Cada porção precisa de %d / %d = %d xícaras, então %d porções precisam de %d x %d = %d xícaras.", cups, servings, unit, other, other, unit, answer),
 				facts)
 		default:
 			other := 1 + rand.Intn(30)
@@ -694,9 +694,9 @@ func (g *w11aRecipeGen) Generate(ctx generator.GeneratorContext) generator.Probl
 			w11aI(facts, "other_servings", other)
 			w11aI(facts, "given_cups", given)
 			return w11aP(o,
-				fmt.Sprintf("A recipe for %d servings uses %d cups of flour. How many servings can you make with %d cups? (enter a number)", servings, cups, given),
+				fmt.Sprintf("Uma receita para %d porções usa %d xícaras de farinha. Quantas porções você pode fazer com %d xícaras? (digite um número)", servings, cups, given),
 				strconv.Itoa(other),
-				fmt.Sprintf("Each serving needs %d cups, and %d / %d = %d servings.", unit, given, unit, other),
+				fmt.Sprintf("Cada porção precisa de %d xícaras, e %d / %d = %d porções.", unit, given, unit, other),
 				facts)
 		}
 	})
@@ -727,21 +727,21 @@ func (g *w11aMixtureGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		switch o {
 		case 1:
 			return w11aP(o,
-				fmt.Sprintf("Paint is mixed in the ratio %d:%d to make %d litres. How many litres are in the first part? (enter a number)", a, b, total),
+				fmt.Sprintf("A tinta é misturada na razão %d:%d para fazer %d litros. Quantos litros há na primeira parte? (digite um número)", a, b, total),
 				strconv.Itoa(partA),
-				fmt.Sprintf("There are %d + %d = %d parts, so one part is %d / %d = %d litres. The first part is %d x %d = %d litres.", a, b, a+b, total, a+b, unit, a, unit, partA),
+				fmt.Sprintf("Há %d + %d = %d partes, então uma parte é %d / %d = %d litros. A primeira parte é %d x %d = %d litros.", a, b, a+b, total, a+b, unit, a, unit, partA),
 				facts)
 		case 2:
 			return w11aP(o,
-				fmt.Sprintf("Paint is mixed in the ratio %d:%d. The first part is %d litres. How many litres are in the second part? (enter a number)", a, b, partA),
+				fmt.Sprintf("A tinta é misturada na razão %d:%d. A primeira parte é %d litros. Quantos litros há na segunda parte? (digite um número)", a, b, partA),
 				strconv.Itoa(partB),
-				fmt.Sprintf("One part is %d / %d = %d litres, so the second part is %d x %d = %d litres.", partA, a, unit, b, unit, partB),
+				fmt.Sprintf("Uma parte é %d / %d = %d litros, então a segunda parte é %d x %d = %d litros.", partA, a, unit, b, unit, partB),
 				facts)
 		default:
 			return w11aP(o,
-				fmt.Sprintf("Paint is mixed in the ratio %d:%d. The first part is %d litres. What is the total number of litres? (enter a number)", a, b, partA),
+				fmt.Sprintf("A tinta é misturada na razão %d:%d. A primeira parte é %d litros. Qual é o número total de litros? (digite um número)", a, b, partA),
 				strconv.Itoa(total),
-				fmt.Sprintf("One part is %d / %d = %d litres. The total is %d + %d = %d parts, or %d x %d = %d litres.", partA, a, unit, a, b, a+b, a+b, unit, total),
+				fmt.Sprintf("Uma parte é %d / %d = %d litros. O total é %d + %d = %d partes, ou %d x %d = %d litros.", partA, a, unit, a, b, a+b, a+b, unit, total),
 				facts)
 		}
 	})
@@ -769,21 +769,21 @@ func (g *w11aSpeedGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		switch o {
 		case 1:
 			return w11aP(o,
-				fmt.Sprintf("A car travels at %d miles per hour for %d hours. How far does it travel in miles? (enter a number)", rate, time),
+				fmt.Sprintf("Um carro viaja a %d milhas por hora durante %d horas. Qual é a distância percorrida em milhas? (digite um número)", rate, time),
 				strconv.Itoa(distance),
-				fmt.Sprintf("Multiply the rate by the time: %d x %d = %d miles.", rate, time, distance),
+				fmt.Sprintf("Multiplique a taxa pelo tempo: %d x %d = %d milhas.", rate, time, distance),
 				facts)
 		case 2:
 			return w11aP(o,
-				fmt.Sprintf("A car travels %d miles at a steady %d miles per hour. How many hours does the trip take? (enter a number)", distance, rate),
+				fmt.Sprintf("Um carro viaja %d milhas a uma velocidade constante de %d milhas por hora. Quantas horas a viagem leva? (digite um número)", distance, rate),
 				strconv.Itoa(time),
-				fmt.Sprintf("Divide the distance by the rate: %d / %d = %d hours.", distance, rate, time),
+				fmt.Sprintf("Divida a distância pela taxa: %d / %d = %d horas.", distance, rate, time),
 				facts)
 		default:
 			return w11aP(o,
-				fmt.Sprintf("A car travels %d miles in %d hours. What is its speed in miles per hour? (enter a number)", distance, time),
+				fmt.Sprintf("Um carro viaja %d milhas em %d horas. Qual é a sua velocidade em milhas por hora? (digite um número)", distance, time),
 				strconv.Itoa(rate),
-				fmt.Sprintf("Divide the distance by the time: %d / %d = %d miles per hour.", distance, time, rate),
+				fmt.Sprintf("Divida a distância pelo tempo: %d / %d = %d milhas por hora.", distance, time, rate),
 				facts)
 		}
 	})
@@ -811,21 +811,21 @@ func (g *w11aDensityGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		switch o {
 		case 1:
 			return w11aP(o,
-				fmt.Sprintf("A metal block has a density of %d grams per cubic centimetre and a volume of %d cubic centimetres. What is its mass in grams? (enter a number)", density, volume),
+				fmt.Sprintf("Um bloco de metal tem densidade de %d gramas por centímetro cúbico e volume de %d centímetros cúbicos. Qual é a sua massa em gramas? (digite um número)", density, volume),
 				strconv.Itoa(mass),
-				fmt.Sprintf("Multiply the density by the volume: %d x %d = %d grams.", density, volume, mass),
+				fmt.Sprintf("Multiplique a densidade pelo volume: %d x %d = %d gramas.", density, volume, mass),
 				facts)
 		case 2:
 			return w11aP(o,
-				fmt.Sprintf("A metal block has a mass of %d grams and a density of %d grams per cubic centimetre. What is its volume in cubic centimetres? (enter a number)", mass, density),
+				fmt.Sprintf("Um bloco de metal tem massa de %d gramas e densidade de %d gramas por centímetro cúbico. Qual é o seu volume em centímetros cúbicos? (digite um número)", mass, density),
 				strconv.Itoa(volume),
-				fmt.Sprintf("Divide the mass by the density: %d / %d = %d cubic centimetres.", mass, density, volume),
+				fmt.Sprintf("Divida a massa pela densidade: %d / %d = %d centímetros cúbicos.", mass, density, volume),
 				facts)
 		default:
 			return w11aP(o,
-				fmt.Sprintf("A metal block has a mass of %d grams and a volume of %d cubic centimetres. What is its density in grams per cubic centimetre? (enter a number)", mass, volume),
+				fmt.Sprintf("Um bloco de metal tem massa de %d gramas e volume de %d centímetros cúbicos. Qual é a sua densidade em gramas por centímetro cúbico? (digite um número)", mass, volume),
 				strconv.Itoa(density),
-				fmt.Sprintf("Divide the mass by the volume: %d / %d = %d grams per cubic centimetre.", mass, volume, density),
+				fmt.Sprintf("Divida a massa pelo volume: %d / %d = %d gramas por centímetro cúbico.", mass, volume, density),
 				facts)
 		}
 	})
@@ -860,9 +860,9 @@ func (g *w11aSubstituteNegativeGen) Generate(ctx generator.GeneratorContext) gen
 		w11aI(facts, "b", b)
 		facts["x"] = strconv.Itoa(x)
 		return w11aP(o,
-			fmt.Sprintf("Evaluate %s when x = %d. (enter a number)", w11aLinearExpr(a, b), x),
+			fmt.Sprintf("Calcule o valor de %s quando x = %d. (digite um número)", w11aLinearExpr(a, b), x),
 			strconv.Itoa(answer),
-			fmt.Sprintf("Substitute x = %d: %d(%d) + %d = %d.", x, a, x, b, answer),
+			fmt.Sprintf("Substitua x = %d: %d(%d) + %d = %d.", x, a, x, b, answer),
 			facts)
 	})
 }
@@ -891,22 +891,22 @@ func (g *w11aFactorCommonGen) Generate(ctx generator.GeneratorContext) generator
 		switch o {
 		case 1:
 			return w11aP(o,
-				fmt.Sprintf("What is the greatest common factor of %d and %d? (enter a number)", a, b),
+				fmt.Sprintf("Qual é o máximo divisor comum de %d e %d? (digite um número)", a, b),
 				strconv.Itoa(gcf),
-				fmt.Sprintf("Both numbers are multiples of %d, and no larger factor is common. The greatest common factor is %d.", gcf, gcf),
+				fmt.Sprintf("Os dois números são múltiplos de %d, e nenhum fator maior é comum. O máximo divisor comum é %d.", gcf, gcf),
 				facts)
 		case 2:
 			return w11aP(o,
-				fmt.Sprintf("The terms %dx and %dx have a common numerical factor. What is the greatest common numerical factor? (enter a number)", a, b),
+				fmt.Sprintf("Os termos %dx e %dx têm um fator numérico comum. Qual é o máximo divisor comum numérico? (digite um número)", a, b),
 				strconv.Itoa(gcf),
-				fmt.Sprintf("Factor out the shared coefficient: %dx + %dx = %d(%dx + %dx). The greatest common numerical factor is %d.", a, b, gcf, x, y, gcf),
+				fmt.Sprintf("Coloque o coeficiente comum em evidência: %dx + %dx = %d(%dx + %dx). O máximo divisor comum numérico é %d.", a, b, gcf, x, y, gcf),
 				facts)
 		default:
 			third := a + b
 			return w11aP(o,
-				fmt.Sprintf("What is the greatest common factor of the three terms %d, %d and %d? (enter a number)", a, b, third),
+				fmt.Sprintf("Qual é o máximo divisor comum dos três termos %d, %d e %d? (digite um número)", a, b, third),
 				strconv.Itoa(gcf),
-				fmt.Sprintf("The first two terms have greatest common factor %d, and %d is also a multiple of %d, so the answer is %d.", gcf, third, gcf, gcf),
+				fmt.Sprintf("Os dois primeiros termos têm máximo divisor comum %d, e %d também é múltiplo de %d, então a resposta é %d.", gcf, third, gcf, gcf),
 				facts)
 		}
 	})
@@ -933,9 +933,9 @@ func (g *w11aIndependentDependentGen) Generate(ctx generator.GeneratorContext) g
 			w11aI(facts, "input", input)
 			w11aI(facts, "output", output)
 			return w11aP(o,
-				fmt.Sprintf("A rule multiplies the input by %d and then adds %d. What is the output for an input of %d? (enter a number)", rate, start, input),
+				fmt.Sprintf("Uma regra multiplica a entrada por %d e depois soma %d. Qual é a saída para uma entrada de %d? (digite um número)", rate, start, input),
 				strconv.Itoa(output),
-				fmt.Sprintf("Multiply %d by %d and add %d: %d + %d = %d.", rate, input, start, rate*input, start, output),
+				fmt.Sprintf("Multiplique %d por %d e some %d: %d + %d = %d.", rate, input, start, rate*input, start, output),
 				facts)
 		case 2:
 			input := 2 + rand.Intn(30)
@@ -943,9 +943,9 @@ func (g *w11aIndependentDependentGen) Generate(ctx generator.GeneratorContext) g
 			w11aI(facts, "input", input)
 			w11aI(facts, "output", output)
 			return w11aP(o,
-				fmt.Sprintf("A rule multiplies the input by %d and then adds %d. What input gives an output of %d? (enter a number)", rate, start, output),
+				fmt.Sprintf("Uma regra multiplica a entrada por %d e depois soma %d. Qual entrada dá uma saída de %d? (digite um número)", rate, start, output),
 				strconv.Itoa(input),
-				fmt.Sprintf("Subtract %d from the output and divide by %d: (%d - %d) / %d = %d.", start, rate, output, start, rate, input),
+				fmt.Sprintf("Subtraia %d da saída e divida por %d: (%d - %d) / %d = %d.", start, rate, output, start, rate, input),
 				facts)
 		default:
 			first := 1 + rand.Intn(10)
@@ -954,9 +954,9 @@ func (g *w11aIndependentDependentGen) Generate(ctx generator.GeneratorContext) g
 			w11aI(facts, "input", input)
 			w11aI(facts, "output", output)
 			return w11aP(o,
-				fmt.Sprintf("A rule multiplies the input by %d and then adds %d. A table shows input %d with output %d, input %d with output %d and input %d with output %d. What is the output for input %d? (enter a number)", rate, start, first, rate*first+start, first+1, rate*(first+1)+start, first+2, rate*(first+2)+start, input),
+				fmt.Sprintf("Uma regra multiplica a entrada por %d e depois soma %d. Uma tabela mostra a entrada %d com saída %d, a entrada %d com saída %d e a entrada %d com saída %d. Qual é a saída para a entrada %d? (digite um número)", rate, start, first, rate*first+start, first+1, rate*(first+1)+start, first+2, rate*(first+2)+start, input),
 				strconv.Itoa(output),
-				fmt.Sprintf("The pattern adds %d for each increase of 1 in the input, so the output for %d is %d x %d + %d = %d.", rate, input, rate, input, start, output),
+				fmt.Sprintf("O padrão soma %d a cada aumento de 1 na entrada, então a saída para %d é %d x %d + %d = %d.", rate, input, rate, input, start, output),
 				facts)
 		}
 	})

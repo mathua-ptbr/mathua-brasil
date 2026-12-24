@@ -119,7 +119,7 @@ func (g *w19RestGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 	case "spec_polylog":
 		return w19SpecPolylog(o)
 	}
-	return generator.Problem{Question: "What is 2 + 2? (enter a number)", Answer: "4", Explanation: "2 + 2 = 4."}
+	return generator.Problem{Question: "Quanto é 2 + 2? (digite um número)", Answer: "4", Explanation: "2 + 2 = 4."}
 }
 
 func w19PolyFTA(o int) generator.Problem {
@@ -128,14 +128,14 @@ func w19PolyFTA(o int) generator.Problem {
 	w19I(f, "d", d)
 	switch o {
 	case 1:
-		return w19P(o, fmt.Sprintf("How many complex roots, counted with multiplicity, does a degree %d polynomial have? (enter an integer)", d),
-			strconv.Itoa(d), "The fundamental theorem gives one root per degree.", f)
+		return w19P(o, fmt.Sprintf("Quantas raízes complexas, contadas com multiplicidade, tem um polinômio de grau %d? (insira um número inteiro)", d),
+			strconv.Itoa(d), "O teorema fundamental dá uma raiz por grau.", f)
 	case 2:
-		return w19P(o, fmt.Sprintf("What is the least number of roots a nonconstant polynomial of degree %d must have? (enter an integer)", d),
-			"1", "Every nonconstant complex polynomial has at least one root.", f)
+		return w19P(o, fmt.Sprintf("Qual é o menor número de raízes que um polinômio não constante de grau %d deve ter? (insira um número inteiro)", d),
+			"1", "Todo polinômio complexo não constante tem pelo menos uma raiz.", f)
 	default:
-		return w19P(o, fmt.Sprintf("A degree %d polynomial factors into how many linear factors over the complex numbers? (enter an integer)", d),
-			strconv.Itoa(d), "Each linear factor accounts for one degree.", f)
+		return w19P(o, fmt.Sprintf("Um polinômio de grau %d se fatora em quantos fatores lineares sobre os números complexos? (insira um número inteiro)", d),
+			strconv.Itoa(d), "Cada fator linear corresponde a um grau.", f)
 	}
 }
 
@@ -147,8 +147,8 @@ func w19PolyVietaSum(o int) generator.Problem {
 		c := w19N(-12, 12)
 		w19I(f, "b", b)
 		w19I(f, "c", c)
-		return w19P(o, fmt.Sprintf("For z^2 + (%d)z + (%d) = 0, what is the sum of the roots? (enter an integer)", b, c),
-			strconv.Itoa(-b), "The root sum is minus the coefficient of z.", f)
+		return w19P(o, fmt.Sprintf("Para z^2 + (%d)z + (%d) = 0, qual é a soma das raízes? (insira um número inteiro)", b, c),
+			strconv.Itoa(-b), "A soma das raízes é menos o coeficiente de z.", f)
 	case 2:
 		a := w19N(2, 9)
 		b := a * w19N(-6, 6)
@@ -156,13 +156,13 @@ func w19PolyVietaSum(o int) generator.Problem {
 		w19I(f, "a", a)
 		w19I(f, "b", b)
 		w19I(f, "c", c)
-		return w19P(o, fmt.Sprintf("For %dz^2 + (%d)z + (%d) = 0, what is the sum of the roots? (enter an integer)", a, b, c),
-			strconv.Itoa(-b/a), "The root sum is -b/a.", f)
+		return w19P(o, fmt.Sprintf("Para %dz^2 + (%d)z + (%d) = 0, qual é a soma das raízes? (insira um número inteiro)", a, b, c),
+			strconv.Itoa(-b/a), "A soma das raízes é -b/a.", f)
 	default:
 		n := w19N(2, 20)
 		w19I(f, "n", n)
-		return w19P(o, fmt.Sprintf("What is the sum of all %d-th roots of unity? (enter an integer)", n),
-			"0", "The roots are the roots of z^n-1, whose z^{n-1} coefficient is zero.", f)
+		return w19P(o, fmt.Sprintf("Qual é a soma de todas as raízes %d-ésimas da unidade? (insira um número inteiro)", n),
+			"0", "As raízes são as raízes de z^n-1, cujo coeficiente de z^{n-1} é zero.", f)
 	}
 }
 
@@ -174,8 +174,8 @@ func w19PolyVietaProduct(o int) generator.Problem {
 		c := w19N(-12, 12)
 		w19I(f, "b", b)
 		w19I(f, "c", c)
-		return w19P(o, fmt.Sprintf("For z^2 + (%d)z + (%d) = 0, what is the product of the roots? (enter an integer)", b, c),
-			strconv.Itoa(c), "For a monic quadratic the root product is the constant term.", f)
+		return w19P(o, fmt.Sprintf("Para z^2 + (%d)z + (%d) = 0, qual é o produto das raízes? (insira um número inteiro)", b, c),
+			strconv.Itoa(c), "Para uma quadrática mônica, o produto das raízes é o termo constante.", f)
 	case 2:
 		b := w19N(-9, 9)
 		c := w19N(-9, 9)
@@ -183,8 +183,8 @@ func w19PolyVietaProduct(o int) generator.Problem {
 		w19I(f, "b", b)
 		w19I(f, "c", c)
 		w19I(f, "d", d)
-		return w19P(o, fmt.Sprintf("For z^3 + (%d)z^2 + (%d)z + (%d) = 0, what is the product of the roots? (enter an integer)", b, c, d),
-			strconv.Itoa(-d), "For a monic cubic the product is minus the constant term.", f)
+		return w19P(o, fmt.Sprintf("Para z^3 + (%d)z^2 + (%d)z + (%d) = 0, qual é o produto das raízes? (digite um número inteiro)", b, c, d),
+			strconv.Itoa(-d), "Para uma cúbica mônica, o produto é menos o termo constante.", f)
 	default:
 		n := w19N(2, 20)
 		w19I(f, "n", n)
@@ -192,8 +192,8 @@ func w19PolyVietaProduct(o int) generator.Problem {
 		if n%2 == 0 {
 			prod = -1
 		}
-		return w19P(o, fmt.Sprintf("What is the product of all %d-th roots of unity? (enter an integer)", n),
-			strconv.Itoa(prod), "The product is (-1)^{n+1} from the constant term of z^n-1.", f)
+		return w19P(o, fmt.Sprintf("Qual é o produto de todas as raízes %d-ésimas da unidade? (digite um número inteiro)", n),
+			strconv.Itoa(prod), "O produto é (-1)^{n+1} a partir do termo constante de z^n-1.", f)
 	}
 }
 
@@ -203,13 +203,13 @@ func w19PolyUnitySum(o int) generator.Problem {
 	case 1:
 		n := w19N(2, 24)
 		w19I(f, "n", n)
-		return w19P(o, fmt.Sprintf("How many n-th roots of unity are there for n = %d? (enter an integer)", n),
-			strconv.Itoa(n), "There is one root for each residue modulo n.", f)
+		return w19P(o, fmt.Sprintf("Quantas raízes n-ésimas da unidade existem para n = %d? (digite um número inteiro)", n),
+			strconv.Itoa(n), "Há uma raiz para cada resíduo módulo n.", f)
 	case 2:
 		n := w19N(2, 24)
 		w19I(f, "n", n)
-		return w19P(o, fmt.Sprintf("What is the sum of the first powers of all %d-th roots of unity? (enter an integer)", n),
-			"0", "A complete set of roots sums to zero.", f)
+		return w19P(o, fmt.Sprintf("Qual é a soma das primeiras potências de todas as raízes %d-ésimas da unidade? (digite um número inteiro)", n),
+			"0", "Um conjunto completo de raízes soma zero.", f)
 	default:
 		n := w19N(2, 12)
 		j := w19N(1, 30)
@@ -219,8 +219,8 @@ func w19PolyUnitySum(o int) generator.Problem {
 		if j%n == 0 {
 			ans = n
 		}
-		return w19P(o, fmt.Sprintf("What is the sum of the %d-th powers of all %d-th roots of unity? (enter an integer)", j, n),
-			strconv.Itoa(ans), "The sum is n when n divides the exponent and zero otherwise.", f)
+		return w19P(o, fmt.Sprintf("Qual é a soma das potências %d-ésimas de todas as raízes %d-ésimas da unidade? (digite um número inteiro)", j, n),
+			strconv.Itoa(ans), "A soma é n quando n divide o expoente e zero caso contrário.", f)
 	}
 }
 
@@ -240,18 +240,18 @@ func w19PolyCyclotomic(o int) generator.Problem {
 	case 1:
 		n := w19N(2, 60)
 		w19I(f, "n", n)
-		return w19P(o, fmt.Sprintf("What is the degree of the %d-th cyclotomic polynomial? (enter an integer)", n),
-			strconv.Itoa(w19Totient(n)), "The degree is Euler's totient of n.", f)
+		return w19P(o, fmt.Sprintf("Qual é o grau do %d-ésimo polinômio ciclotômico? (digite um número inteiro)", n),
+			strconv.Itoa(w19Totient(n)), "O grau é a função totiente de Euler de n.", f)
 	case 2:
 		p := w19Prime(0, 3, 97, false)
 		w19I(f, "p", p)
-		return w19P(o, fmt.Sprintf("What is the degree of the %d-th cyclotomic polynomial for the prime %d? (enter an integer)", p, p),
-			strconv.Itoa(p-1), "For a prime p the degree is p-1.", f)
+		return w19P(o, fmt.Sprintf("Qual é o grau do %d-ésimo polinômio ciclotômico para o primo %d? (digite um número inteiro)", p, p),
+			strconv.Itoa(p-1), "Para um primo p, o grau é p-1.", f)
 	default:
 		n := w19N(2, 60)
 		w19I(f, "n", n)
-		return w19P(o, fmt.Sprintf("What is the sum of the degrees of the first %d cyclotomic polynomials? (enter an integer)", n),
-			strconv.Itoa(n), "The degrees sum to n because every root of unity has one order.", f)
+		return w19P(o, fmt.Sprintf("Qual é a soma dos graus dos primeiros %d polinômios ciclotômicos? (digite um número inteiro)", n),
+			strconv.Itoa(n), "Os graus somam n porque cada raiz da unidade tem uma ordem.", f)
 	}
 }
 
@@ -261,15 +261,15 @@ func w19PolyChebyshev(o int) generator.Problem {
 	w19I(f, "n", n)
 	switch o {
 	case 1:
-		return w19P(o, fmt.Sprintf("What is T_%d(1) for the Chebyshev polynomial of the first kind? (enter an integer)", n),
-			"1", "T_n(cos theta)=cos(n theta), and cos(0)=1.", f)
+		return w19P(o, fmt.Sprintf("Qual é T_%d(1) para o polinômio de Chebyshev de primeiro tipo? (digite um número inteiro)", n),
+			"1", "T_n(cos theta)=cos(n theta), e cos(0)=1.", f)
 	case 2:
 		ans := 1
 		if n%2 == 1 {
 			ans = -1
 		}
-		return w19P(o, fmt.Sprintf("What is T_%d(-1)? (enter an integer)", n),
-			strconv.Itoa(ans), "The value is (-1)^n.", f)
+		return w19P(o, fmt.Sprintf("Qual é T_%d(-1)? (digite um número inteiro)", n),
+			strconv.Itoa(ans), "O valor é (-1)^n.", f)
 	default:
 		ans := 0
 		if n%2 == 0 {
@@ -278,8 +278,8 @@ func w19PolyChebyshev(o int) generator.Problem {
 				ans = -1
 			}
 		}
-		return w19P(o, fmt.Sprintf("What is T_%d(0)? (enter an integer)", n),
-			strconv.Itoa(ans), "Odd degree gives zero, and even degree gives (-1)^{n/2}.", f)
+		return w19P(o, fmt.Sprintf("Qual é T_%d(0)? (digite um número inteiro)", n),
+			strconv.Itoa(ans), "Grau ímpar dá zero, e grau par dá (-1)^{n/2}.", f)
 	}
 }
 
@@ -293,13 +293,13 @@ func w19PolyDiscriminant(o int) generator.Problem {
 		w19I(f, "a", a)
 		w19I(f, "b", b)
 		w19I(f, "c", c)
-		return w19P(o, fmt.Sprintf("For %dz^2 + (%d)z + (%d) = 0, what is the discriminant? (enter an integer)", a, b, c),
-			strconv.Itoa(b*b-4*a*c), "The discriminant is b^2-4ac.", f)
+		return w19P(o, fmt.Sprintf("Para %dz^2 + (%d)z + (%d) = 0, qual é o discriminante? (digite um número inteiro)", a, b, c),
+			strconv.Itoa(b*b-4*a*c), "O discriminante é b^2-4ac.", f)
 	case 2:
 		k := w19N(1, 30)
 		w19I(f, "k", k)
-		return w19P(o, fmt.Sprintf("Does z^2 - (%d)z + (%d) have a double root? (enter 1 for yes, 0 for no)", 2*k, k*k),
-			"1", "The discriminant is (2k)^2-4k^2=0, so the root is double.", f)
+		return w19P(o, fmt.Sprintf("z^2 - (%d)z + (%d) tem uma raiz dupla? (digite 1 para sim, 0 para não)", 2*k, k*k),
+			"1", "O discriminante é (2k)^2-4k^2=0, então a raiz é dupla.", f)
 	default:
 		a := 1
 		b := w19N(-10, 10)
@@ -314,8 +314,8 @@ func w19PolyDiscriminant(o int) generator.Problem {
 		} else if disc == 0 {
 			roots = 1
 		}
-		return w19P(o, fmt.Sprintf("How many distinct real roots does z^2 + (%d)z + (%d) have? (enter an integer)", b, c),
-			strconv.Itoa(roots), "The sign of the discriminant gives two, one or no real roots.", f)
+		return w19P(o, fmt.Sprintf("Quantas raízes reais distintas tem z^2 + (%d)z + (%d)? (digite um número inteiro)", b, c),
+			strconv.Itoa(roots), "O sinal do discriminante dá duas, uma ou nenhuma raiz real.", f)
 	}
 }
 
@@ -327,21 +327,21 @@ func w19PolyConjugatePairs(o int) generator.Problem {
 		r := w19N(1, d-2)
 		w19I(f, "d", d)
 		w19I(f, "r", r)
-		return w19P(o, fmt.Sprintf("A real polynomial of degree %d has %d real roots. How many nonreal roots does it have? (enter an integer)", d, r),
-			strconv.Itoa(d-r), "The remaining roots are nonreal and come in pairs.", f)
+		return w19P(o, fmt.Sprintf("Um polinômio real de grau %d tem %d raízes reais. Quantas raízes não reais ele tem? (digite um número inteiro)", d, r),
+			strconv.Itoa(d-r), "As raízes restantes são não reais e vêm em pares.", f)
 	case 2:
 		d := 2*w19N(1, 15) + 1
 		w19I(f, "d", d)
-		return w19P(o, fmt.Sprintf("What is the least number of nonreal roots an odd-degree real polynomial of degree %d can have? (enter an integer)", d),
-			"1", "An odd degree forces at least one real root, and the rest pair up.", f)
+		return w19P(o, fmt.Sprintf("Qual é o menor número de raízes não reais que um polinômio real de grau ímpar %d pode ter? (digite um número inteiro)", d),
+			"1", "Um grau ímpar força pelo menos uma raiz real, e o restante forma pares.", f)
 	default:
 		r := w19N(0, 4)
 		pairs := w19N(1, 5)
 		d := r + 2*pairs
 		w19I(f, "d", d)
 		w19I(f, "r", r)
-		return w19P(o, fmt.Sprintf("A real polynomial of degree %d has %d real roots. How many conjugate pairs of nonreal roots does it have? (enter an integer)", d, r),
-			strconv.Itoa((d-r)/2), "Divide the nonreal count by two.", f)
+		return w19P(o, fmt.Sprintf("Um polinômio real de grau %d tem %d raízes reais. Quantos pares conjugados de raízes não reais ele tem? (digite um número inteiro)", d, r),
+			strconv.Itoa((d-r)/2), "Divida a contagem de não reais por dois.", f)
 	}
 }
 
@@ -351,20 +351,20 @@ func w19PolyMultiplicity(o int) generator.Problem {
 	case 1:
 		k := w19N(1, 30)
 		w19I(f, "k", k)
-		return w19P(o, fmt.Sprintf("What is the multiplicity of the root 1 of (z-1)^%d? (enter an integer)", k),
-			strconv.Itoa(k), "The exponent is the multiplicity.", f)
+		return w19P(o, fmt.Sprintf("Qual é a multiplicidade da raiz 1 de (z-1)^%d? (digite um número inteiro)", k),
+			strconv.Itoa(k), "O expoente é a multiplicidade.", f)
 	case 2:
 		d := w19N(3, 12)
 		k := w19N(2, d)
 		w19I(f, "d", d)
 		w19I(f, "k", k)
-		return w19P(o, fmt.Sprintf("A degree %d polynomial has one root of multiplicity %d and all other roots simple. How many distinct roots does it have? (enter an integer)", d, k),
-			strconv.Itoa(d-k+1), "One repeated root accounts for k of the degree.", f)
+		return w19P(o, fmt.Sprintf("Um polinômio de grau %d tem uma raiz de multiplicidade %d e todas as outras raízes simples. Quantas raízes distintas ele tem? (digite um número inteiro)", d, k),
+			strconv.Itoa(d-k+1), "Uma raiz repetida responde por k do grau.", f)
 	default:
 		d := w19N(3, 15)
 		w19I(f, "d", d)
-		return w19P(o, fmt.Sprintf("For a degree %d polynomial, what is the sum of the multiplicities of all its roots? (enter an integer)", d),
-			strconv.Itoa(d), "The multiplicities add to the degree.", f)
+		return w19P(o, fmt.Sprintf("Para um polinômio de grau %d, qual é a soma das multiplicidades de todas as suas raízes? (digite um número inteiro)", d),
+			strconv.Itoa(d), "As multiplicidades somam o grau.", f)
 	}
 }
 
@@ -376,14 +376,14 @@ func w19PolyResultant(o int) generator.Problem {
 		w19I(f, "a", a)
 		w19I(f, "b", b)
 		w19I(f, "c", c)
-		return w19P(o, fmt.Sprintf("What is the resultant of (z-%d)(z-%d) and (z-%d)? (enter an integer)", a, b, c),
-			strconv.Itoa((a-c)*(b-c)), "The resultant is the product of all root differences.", f)
+		return w19P(o, fmt.Sprintf("Qual é a resultante de (z-%d)(z-%d) e (z-%d)? (insira um número inteiro)", a, b, c),
+			strconv.Itoa((a-c)*(b-c)), "A resultante é o produto de todas as diferenças das raízes.", f)
 	case 2:
 		a, b := w19N(-9, 9), w19N(-9, 9)
 		w19I(f, "a", a)
 		w19I(f, "b", b)
-		return w19P(o, fmt.Sprintf("What is the resultant of (z-%d) and (z-%d)? (enter an integer)", a, b),
-			strconv.Itoa(a-b), "For two linear factors the resultant is the single root difference.", f)
+		return w19P(o, fmt.Sprintf("Qual é a resultante de (z-%d) e (z-%d)? (insira um número inteiro)", a, b),
+			strconv.Itoa(a-b), "Para dois fatores lineares, a resultante é a única diferença entre as raízes.", f)
 	default:
 		a, b, c := w19N(-5, 5), w19N(-5, 5), w19N(-5, 5)
 		if rand.Intn(2) == 0 {
@@ -396,8 +396,8 @@ func w19PolyResultant(o int) generator.Problem {
 		if c == a || c == b {
 			shared = 1
 		}
-		return w19P(o, fmt.Sprintf("Do (z-%d)(z-%d) and (z-%d) share a root? (enter 1 for yes, 0 for no)", a, b, c),
-			strconv.Itoa(shared), "A shared root makes the resultant zero.", f)
+		return w19P(o, fmt.Sprintf("(z-%d)(z-%d) e (z-%d) compartilham uma raiz? (insira 1 para sim, 0 para não)", a, b, c),
+			strconv.Itoa(shared), "Uma raiz compartilhada faz a resultante ser zero.", f)
 	}
 }
 
@@ -409,15 +409,15 @@ func w19MethSimplePole(o int) generator.Problem {
 		b := w19N(1, 9)
 		w19I(f, "a", a)
 		w19I(f, "b", b)
-		return w19P(o, fmt.Sprintf("What is the residue at z=%d of (z+%d)/(z-%d)? (enter an integer)", b, a, b),
-			strconv.Itoa(a+b), "For a simple pole the residue is the numerator evaluated at the pole.", f)
+		return w19P(o, fmt.Sprintf("Qual é o resíduo em z=%d de (z+%d)/(z-%d)? (insira um número inteiro)", b, a, b),
+			strconv.Itoa(a+b), "Para um polo simples, o resíduo é o numerador avaliado no polo.", f)
 	case 2:
 		c := w19N(-9, 9)
 		d := w19N(1, 9)
 		w19I(f, "c", c)
 		w19I(f, "d", d)
-		return w19P(o, fmt.Sprintf("What is the residue at z=%d of (z^2+%d)/(z-%d)? (enter an integer)", d, c, d),
-			strconv.Itoa(d*d+c), "Evaluate the numerator at the pole.", f)
+		return w19P(o, fmt.Sprintf("Qual é o resíduo em z=%d de (z^2+%d)/(z-%d)? (insira um número inteiro)", d, c, d),
+			strconv.Itoa(d*d+c), "Avalie o numerador no polo.", f)
 	default:
 		a, b := w19N(-9, 9), w19N(-9, 9)
 		for b == a {
@@ -425,8 +425,8 @@ func w19MethSimplePole(o int) generator.Problem {
 		}
 		w19I(f, "a", a)
 		w19I(f, "b", b)
-		return w19P(o, fmt.Sprintf("How many simple poles does 1/((z-%d)(z-%d)) have? (enter an integer)", a, b),
-			"2", "The two distinct linear factors give two simple poles.", f)
+		return w19P(o, fmt.Sprintf("Quantos polos simples tem 1/((z-%d)(z-%d))? (insira um número inteiro)", a, b),
+			"2", "Os dois fatores lineares distintos dão dois polos simples.", f)
 	}
 }
 
@@ -436,18 +436,18 @@ func w19MethHigherPole(o int) generator.Problem {
 	case 1:
 		m := w19N(1, 30)
 		w19I(f, "m", m)
-		return w19P(o, fmt.Sprintf("What is the order of the pole at z=0 of z^(-%d)? (enter an integer)", m),
-			strconv.Itoa(m), "The order is the exponent of the denominator.", f)
+		return w19P(o, fmt.Sprintf("Qual é a ordem do polo em z=0 de z^(-%d)? (insira um número inteiro)", m),
+			strconv.Itoa(m), "A ordem é o expoente do denominador.", f)
 	case 2:
 		a := w19N(-9, 9)
 		w19I(f, "a", a)
-		return w19P(o, fmt.Sprintf("What is the residue at z=%d of 1/(z-%d)? (enter an integer)", a, a),
-			"1", "A simple pole with unit numerator has residue one.", f)
+		return w19P(o, fmt.Sprintf("Qual é o resíduo em z=%d de 1/(z-%d)? (insira um número inteiro)", a, a),
+			"1", "Um polo simples com numerador unitário tem resíduo um.", f)
 	default:
 		m := w19N(2, 30)
 		w19I(f, "m", m)
-		return w19P(o, fmt.Sprintf("For a pole of order %d, which Laurent exponent carries the residue? (enter the exponent)", m),
-			strconv.Itoa(-1), "The residue is always the coefficient of (z-c)^{-1}.", f)
+		return w19P(o, fmt.Sprintf("Para um polo de ordem %d, qual expoente de Laurent carrega o resíduo? (insira o expoente)", m),
+			strconv.Itoa(-1), "O resíduo é sempre o coeficiente de (z-c)^{-1}.", f)
 	}
 }
 
@@ -468,14 +468,14 @@ func w19MethPartialFractions(o int) generator.Problem {
 	n0 := -(coefA*b + coefB*a)
 	switch o {
 	case 1:
-		return w19P(o, fmt.Sprintf("In the partial fractions of (%dz + (%d))/((z-%d)(z-%d)), what is the coefficient of 1/(z-%d)? (enter an integer)", n1, n0, a, b, a),
-			strconv.Itoa(coefA), "The coefficient is the residue at that pole.", f)
+		return w19P(o, fmt.Sprintf("Nas frações parciais de (%dz + (%d))/((z-%d)(z-%d)), qual é o coeficiente de 1/(z-%d)? (insira um número inteiro)", n1, n0, a, b, a),
+			strconv.Itoa(coefA), "O coeficiente é o resíduo naquele polo.", f)
 	case 2:
-		return w19P(o, fmt.Sprintf("In the partial fractions of (%dz + (%d))/((z-%d)(z-%d)), what is the coefficient of 1/(z-%d)? (enter an integer)", n1, n0, a, b, b),
-			strconv.Itoa(coefB), "The coefficient is the residue at the second pole.", f)
+		return w19P(o, fmt.Sprintf("Nas frações parciais de (%dz + (%d))/((z-%d)(z-%d)), qual é o coeficiente de 1/(z-%d)? (insira um número inteiro)", n1, n0, a, b, b),
+			strconv.Itoa(coefB), "O coeficiente é o resíduo no segundo polo.", f)
 	default:
-		return w19P(o, fmt.Sprintf("In the partial fractions of (%dz + (%d))/((z-%d)(z-%d)), what is the sum of the two coefficients? (enter an integer)", n1, n0, a, b),
-			strconv.Itoa(coefA+coefB), "The sum is the leading coefficient of the numerator.", f)
+		return w19P(o, fmt.Sprintf("Nas frações parciais de (%dz + (%d))/((z-%d)(z-%d)), qual é a soma dos dois coeficientes? (insira um número inteiro)", n1, n0, a, b),
+			strconv.Itoa(coefA+coefB), "A soma é o coeficiente líder do numerador.", f)
 	}
 }
 
@@ -487,14 +487,14 @@ func w19MethResidueSum(o int) generator.Problem {
 	w19I(f, "b", b)
 	switch o {
 	case 1:
-		return w19P(o, fmt.Sprintf("Two finite residues are %d and %d. What is their sum? (enter an integer)", a, b),
-			strconv.Itoa(a+b), "Add the finite residues.", f)
+		return w19P(o, fmt.Sprintf("Dois resíduos finitos são %d e %d. Qual é a soma deles? (insira um número inteiro)", a, b),
+			strconv.Itoa(a+b), "Some os resíduos finitos.", f)
 	case 2:
-		return w19P(o, fmt.Sprintf("Two finite residues are %d and %d. What is the residue at infinity? (enter an integer)", a, b),
-			strconv.Itoa(-(a + b)), "The residue at infinity balances the finite sum.", f)
+		return w19P(o, fmt.Sprintf("Dois resíduos finitos são %d e %d. Qual é o resíduo no infinito? (insira um número inteiro)", a, b),
+			strconv.Itoa(-(a + b)), "O resíduo no infinito equilibra a soma finita.", f)
 	default:
-		return w19P(o, fmt.Sprintf("Two finite residues are %d and %d. What is the sum of all residues including infinity? (enter an integer)", a, b),
-			"0", "Residues sum to zero on the sphere.", f)
+		return w19P(o, fmt.Sprintf("Dois resíduos finitos são %d e %d. Qual é a soma de todos os resíduos, incluindo o infinito? (insira um número inteiro)", a, b),
+			"0", "Os resíduos somam zero na esfera.", f)
 	}
 }
 
@@ -504,14 +504,14 @@ func w19MethWinding(o int) generator.Problem {
 	w19I(f, "k", k)
 	switch o {
 	case 1:
-		return w19P(o, fmt.Sprintf("What is the winding number of the unit circle about 0, traversed %d time(s) counterclockwise? (enter an integer)", k),
-			strconv.Itoa(k), "Each counterclockwise turn adds one.", f)
+		return w19P(o, fmt.Sprintf("Qual é o número de enrolamento do círculo unitário em torno de 0, percorrido %d vez(es) no sentido anti-horário? (insira um número inteiro)", k),
+			strconv.Itoa(k), "Cada volta no sentido anti-horário adiciona um.", f)
 	case 2:
-		return w19P(o, fmt.Sprintf("What is the winding number of a circle traversed %d times clockwise? (enter an integer)", k),
-			strconv.Itoa(-k), "Clockwise turns count negative.", f)
+		return w19P(o, fmt.Sprintf("Qual é o número de enrolamento de um círculo percorrido %d vezes no sentido horário? (insira um número inteiro)", k),
+			strconv.Itoa(-k), "Voltas no sentido horário contam negativo.", f)
 	default:
-		return w19P(o, fmt.Sprintf("A contour is traversed %d times clockwise and then %d times counterclockwise. What is its winding number? (enter an integer)", k, k),
-			"0", "The two contributions cancel.", f)
+		return w19P(o, fmt.Sprintf("Um contorno é percorrido %d vezes no sentido horário e depois %d vezes no sentido anti-horário. Qual é o seu número de enrolamento? (insira um número inteiro)", k, k),
+			"0", "As duas contribuições se cancelam.", f)
 	}
 }
 
@@ -521,18 +521,18 @@ func w19MethPoleCount(o int) generator.Problem {
 	case 1:
 		n := w19N(2, 60)
 		w19I(f, "n", n)
-		return w19P(o, fmt.Sprintf("How many poles does 1/(z^%d-1) have inside a circle of radius 3? (enter an integer)", n),
-			strconv.Itoa(n), "All n roots of z^n=1 lie on the unit circle.", f)
+		return w19P(o, fmt.Sprintf("Quantos polos tem 1/(z^%d-1) dentro de um círculo de raio 3? (insira um número inteiro)", n),
+			strconv.Itoa(n), "Todas as n raízes de z^n=1 estão sobre o círculo unitário.", f)
 	case 2:
 		r := w19N(2, 40)
 		w19I(f, "r", r)
-		return w19P(o, fmt.Sprintf("How many poles does 1/(z^2+1) have inside |z|<%d? (enter an integer)", r),
-			"2", "The two roots are i and -i, both inside every radius greater than one.", f)
+		return w19P(o, fmt.Sprintf("Quantos polos tem 1/(z^2+1) dentro de |z|<%d? (digite um número inteiro)", r),
+			"2", "As duas raízes são i e -i, ambas dentro de qualquer raio maior que um.", f)
 	default:
 		r := w19N(2, 40)
 		w19I(f, "r", r)
-		return w19P(o, fmt.Sprintf("How many poles does 1/(z^2+1) have outside |z|>%d? (enter an integer)", r),
-			"0", "Both poles lie on the unit circle, inside every radius greater than one.", f)
+		return w19P(o, fmt.Sprintf("Quantos polos tem 1/(z^2+1) fora de |z|>%d? (digite um número inteiro)", r),
+			"0", "Ambos os polos estão sobre a circunferência unitária, dentro de qualquer raio maior que um.", f)
 	}
 }
 
@@ -542,20 +542,20 @@ func w19MethZeroCount(o int) generator.Problem {
 	case 1:
 		n := w19N(2, 60)
 		w19I(f, "n", n)
-		return w19P(o, fmt.Sprintf("How many zeros does a degree %d polynomial have inside a contour containing all its roots? (enter an integer)", n),
-			strconv.Itoa(n), "Count with multiplicity.", f)
+		return w19P(o, fmt.Sprintf("Quantos zeros tem um polinômio de grau %d dentro de um contorno que contém todas as suas raízes? (digite um número inteiro)", n),
+			strconv.Itoa(n), "Conte com multiplicidade.", f)
 	case 2:
 		n := w19N(2, 60)
 		r := w19N(2, 8)
 		w19I(f, "n", n)
 		w19I(f, "r", r)
-		return w19P(o, fmt.Sprintf("How many zeros does z^%d-1 have inside |z|<%d? (enter an integer)", n, r),
-			strconv.Itoa(n), "All n roots lie on the unit circle.", f)
+		return w19P(o, fmt.Sprintf("Quantos zeros tem z^%d-1 dentro de |z|<%d? (digite um número inteiro)", n, r),
+			strconv.Itoa(n), "Todas as n raízes estão sobre a circunferência unitária.", f)
 	default:
 		k := w19N(1, 60)
 		w19I(f, "k", k)
-		return w19P(o, fmt.Sprintf("How many zeros does e^(%dz) have in the complex plane? (enter an integer)", k),
-			"0", "The exponential never vanishes.", f)
+		return w19P(o, fmt.Sprintf("Quantos zeros tem e^(%dz) no plano complexo? (digite um número inteiro)", k),
+			"0", "A exponencial nunca se anula.", f)
 	}
 }
 
@@ -565,21 +565,21 @@ func w19MethOrder(o int) generator.Problem {
 	case 1:
 		k := w19N(1, 60)
 		w19I(f, "k", k)
-		return w19P(o, fmt.Sprintf("What is the order of the zero at z=0 of z^%d? (enter an integer)", k),
-			strconv.Itoa(k), "The exponent is the order.", f)
+		return w19P(o, fmt.Sprintf("Qual é a ordem do zero em z=0 de z^%d? (digite um número inteiro)", k),
+			strconv.Itoa(k), "O expoente é a ordem.", f)
 	case 2:
 		k1, k2 := w19N(1, 20), w19N(1, 20)
 		w19I(f, "k1", k1)
 		w19I(f, "k2", k2)
-		return w19P(o, fmt.Sprintf("A function has a zero of order %d and another of order %d. What is the order of their product at the same point? (enter an integer)", k1, k2),
-			strconv.Itoa(k1+k2), "Orders add under multiplication.", f)
+		return w19P(o, fmt.Sprintf("Uma função tem um zero de ordem %d e outra de ordem %d. Qual é a ordem do produto delas no mesmo ponto? (digite um número inteiro)", k1, k2),
+			strconv.Itoa(k1+k2), "As ordens se somam na multiplicação.", f)
 	default:
 		k1 := w19N(4, 40)
 		k2 := w19N(1, k1-1)
 		w19I(f, "k1", k1)
 		w19I(f, "k2", k2)
-		return w19P(o, fmt.Sprintf("A function has a zero of order %d and a pole of order %d at the same point. What is the order of the quotient? (enter an integer)", k1, k2),
-			strconv.Itoa(k1-k2), "Orders subtract under division.", f)
+		return w19P(o, fmt.Sprintf("Uma função tem um zero de ordem %d e um polo de ordem %d no mesmo ponto. Qual é a ordem do quociente? (digite um número inteiro)", k1, k2),
+			strconv.Itoa(k1-k2), "As ordens se subtraem na divisão.", f)
 	}
 }
 
@@ -590,18 +590,18 @@ func w19MethJordan(o int) generator.Problem {
 		dn, nn := w19N(2, 60), w19N(0, 1)
 		w19I(f, "dn", dn)
 		w19I(f, "nn", nn)
-		return w19P(o, fmt.Sprintf("The denominator has degree %d and the numerator degree %d. What is the degree gap? (enter an integer)", dn, nn),
-			strconv.Itoa(dn-nn), "Subtract the numerator degree from the denominator degree.", f)
+		return w19P(o, fmt.Sprintf("O denominador tem grau %d e o numerador grau %d. Qual é a diferença de graus? (digite um número inteiro)", dn, nn),
+			strconv.Itoa(dn-nn), "Subtraia o grau do numerador do grau do denominador.", f)
 	case 2:
 		k := w19N(1, 60)
 		w19I(f, "k", k)
-		return w19P(o, fmt.Sprintf("For a Jordan contour with denominator z^2+%d and numerator 1, what is the degree gap? (enter an integer)", k),
-			"2", "The gap is 2-0.", f)
+		return w19P(o, fmt.Sprintf("Para um contorno de Jordan com denominador z^2+%d e numerador 1, qual é a diferença de graus? (digite um número inteiro)", k),
+			"2", "A diferença é 2-0.", f)
 	default:
 		k := w19N(1, 60)
 		w19I(f, "k", k)
-		return w19P(o, fmt.Sprintf("How many poles of 1/(z^2+%d) lie in the upper half-plane? (enter an integer)", k),
-			"1", "Only the positive imaginary root lies above the real axis.", f)
+		return w19P(o, fmt.Sprintf("Quantos polos de 1/(z^2+%d) estão no semiplano superior? (digite um número inteiro)", k),
+			"1", "Apenas a raiz imaginária positiva está acima do eixo real.", f)
 	}
 }
 
@@ -611,14 +611,14 @@ func w19MethBranchCut(o int) generator.Problem {
 	w19I(f, "k", k)
 	switch o {
 	case 1:
-		return w19P(o, fmt.Sprintf("How many branch points does log(z^%d) have on the Riemann sphere? (enter an integer)", k),
-			"2", "The logarithm branches at zero and at infinity.", f)
+		return w19P(o, fmt.Sprintf("Quantos pontos de ramificação tem log(z^%d) na esfera de Riemann? (digite um número inteiro)", k),
+			"2", "O logaritmo se ramifica em zero e no infinito.", f)
 	case 2:
-		return w19P(o, fmt.Sprintf("How many branch points does sqrt(z^%d) have on the Riemann sphere? (enter an integer)", k),
-			"2", "Zero and infinity are the branch points.", f)
+		return w19P(o, fmt.Sprintf("Quantos pontos de ramificação tem sqrt(z^%d) na esfera de Riemann? (digite um número inteiro)", k),
+			"2", "Zero e infinito são os pontos de ramificação.", f)
 	default:
-		return w19P(o, fmt.Sprintf("How many branch cuts does the principal logarithm of z^%d need? (enter an integer)", k),
-			"1", "One cut joins the two branch points.", f)
+		return w19P(o, fmt.Sprintf("Quantos cortes de ramificação o logaritmo principal de z^%d precisa? (digite um número inteiro)", k),
+			"1", "Um corte une os dois pontos de ramificação.", f)
 	}
 }
 
@@ -643,8 +643,8 @@ func w19SpecGammaHalf(o int) generator.Problem {
 	case 1:
 		n := w19N(1, 20)
 		w19I(f, "n", n)
-		return w19P(o, fmt.Sprintf("What is Gamma(%d) for the integer %d? (enter an integer)", n+1, n+1),
-			strconv.FormatInt(w19Fact(n), 10), "Gamma(n+1)=n!.", f)
+		return w19P(o, fmt.Sprintf("Qual é o valor de Gama(%d) para o inteiro %d? (digite um número inteiro)", n+1, n+1),
+			strconv.FormatInt(w19Fact(n), 10), "Gama(n+1)=n!.", f)
 	case 2:
 		n := w19N(1, 12)
 		w19I(f, "n", n)
@@ -653,13 +653,13 @@ func w19SpecGammaHalf(o int) generator.Problem {
 		den.Mul(den, new(big.Int).MulRange(1, int64(n)))
 		g := new(big.Int).GCD(nil, nil, num, den)
 		den.Div(den, g)
-		return w19P(o, fmt.Sprintf("The value Gamma(%d/2) equals sqrt(pi) times a rational number. What is that rational number's denominator in lowest terms? (enter an integer)", 2*n+1),
-			den.String(), "The rational factor is (2n)!/(4^n n!), reduced.", f)
+		return w19P(o, fmt.Sprintf("O valor Gama(%d/2) é igual a sqrt(pi) vezes um número racional. Qual é o denominador desse número racional na forma irredutível? (digite um número inteiro)", 2*n+1),
+			den.String(), "O fator racional é (2n)!/(4^n n!), reduzido.", f)
 	default:
 		n := w19N(1, 20)
 		w19I(f, "n", n)
-		return w19P(o, fmt.Sprintf("What is Gamma(%d)? (enter an integer)", n),
-			strconv.FormatInt(w19Fact(n-1), 10), "Gamma(n)=(n-1)!.", f)
+		return w19P(o, fmt.Sprintf("Qual é o valor de Gama(%d)? (digite um número inteiro)", n),
+			strconv.FormatInt(w19Fact(n-1), 10), "Gama(n)=(n-1)!.", f)
 	}
 }
 
@@ -674,14 +674,14 @@ func w19SpecBeta(o int) generator.Problem {
 	g := w19GCD64(num, den)
 	switch o {
 	case 1:
-		return w19P(o, fmt.Sprintf("What is the numerator of B(%d,%d) before reduction, as a factorial product? (enter an integer)", m, n),
-			strconv.FormatInt(num, 10), "The numerator is (m-1)!(n-1)!.", f)
+		return w19P(o, fmt.Sprintf("Qual é o numerador de B(%d,%d) antes da redução, como produto de fatoriais? (digite um número inteiro)", m, n),
+			strconv.FormatInt(num, 10), "O numerador é (m-1)!(n-1)!.", f)
 	case 2:
-		return w19P(o, fmt.Sprintf("What is the denominator of B(%d,%d) before reduction, as a factorial? (enter an integer)", m, n),
-			strconv.FormatInt(den, 10), "The denominator is (m+n-1)!.", f)
+		return w19P(o, fmt.Sprintf("Qual é o denominador de B(%d,%d) antes da redução, como um fatorial? (digite um número inteiro)", m, n),
+			strconv.FormatInt(den, 10), "O denominador é (m+n-1)!.", f)
 	default:
-		return w19P(o, fmt.Sprintf("What is the denominator of B(%d,%d) in lowest terms? (enter an integer)", m, n),
-			strconv.FormatInt(den/g, 10), "Reduce the factorial ratio by its gcd.", f)
+		return w19P(o, fmt.Sprintf("Qual é o denominador de B(%d,%d) na forma irredutível? (digite um número inteiro)", m, n),
+			strconv.FormatInt(den/g, 10), "Reduza a razão de fatoriais pelo seu mdc.", f)
 	}
 }
 
@@ -694,20 +694,20 @@ func w19SpecZetaEven(o int) generator.Problem {
 		w19I(f, "k", k)
 		w19I(f, "m", m)
 		den := []int64{6, 90, 945, 9450, 93555, 638512875, 18243225, 325641566250}[k-1]
-		return w19P(o, fmt.Sprintf("If zeta(%d) is pi^%d divided by an integer d, what is %d*d? (enter a number)", 2*k, 2*k, m),
-			strconv.FormatInt(int64(m)*den, 10), "Multiply the Bernoulli denominator by the stated factor.", f)
+		return w19P(o, fmt.Sprintf("Se zeta(%d) é pi^%d dividido por um inteiro d, quanto é %d*d? (digite um número)", 2*k, 2*k, m),
+			strconv.FormatInt(int64(m)*den, 10), "Multiplique o denominador de Bernoulli pelo fator indicado.", f)
 	case 2:
 		k := w19N(1, 20)
 		m := w19N(1, 5)
 		w19I(f, "k", k)
 		w19I(f, "m", m)
-		return w19P(o, fmt.Sprintf("If zeta(0) is written with denominator %d, what is its numerator? (enter an integer)", 2*k*m),
-			strconv.Itoa(-k*m), "zeta(0) is -1/2, so the numerator is -k*m over the denominator 2km.", f)
+		return w19P(o, fmt.Sprintf("Se zeta(0) é escrita com denominador %d, qual é o seu numerador? (digite um inteiro)", 2*k*m),
+			strconv.Itoa(-k*m), "zeta(0) é -1/2, então o numerador é -k*m sobre o denominador 2km.", f)
 	default:
 		k := w19N(1, 15)
 		w19I(f, "k", k)
-		return w19P(o, fmt.Sprintf("What is zeta(-%d)? (enter an integer)", 2*k),
-			"0", "Negative even integers are trivial zeros.", f)
+		return w19P(o, fmt.Sprintf("Quanto é zeta(-%d)? (digite um inteiro)", 2*k),
+			"0", "Inteiros pares negativos são zeros triviais.", f)
 	}
 }
 
@@ -717,19 +717,19 @@ func w19SpecTheta(o int) generator.Problem {
 	case 1:
 		k := w19N(1, 30)
 		w19I(f, "k", k)
-		return w19P(o, fmt.Sprintf("How many terms of the theta series have |n| <= %d? (enter an integer)", k),
-			strconv.Itoa(2*k+1), "The indices run from -k to k.", f)
+		return w19P(o, fmt.Sprintf("Quantos termos da série teta têm |n| <= %d? (digite um número inteiro)", k),
+			strconv.Itoa(2*k+1), "Os índices vão de -k a k.", f)
 	case 2:
 		n := w19N(1, 12)
 		w19I(f, "n", n)
-		return w19P(o, fmt.Sprintf("In sum q^(n^2), which exponent comes from n = %d? (enter an integer)", n),
-			strconv.Itoa(n*n), "Square the index.", f)
+		return w19P(o, fmt.Sprintf("Na soma q^(n^2), qual expoente vem de n = %d? (digite um inteiro)", n),
+			strconv.Itoa(n*n), "Eleve o índice ao quadrado.", f)
 	default:
 		n := w19N(1, 200)
 		w19I(f, "n", n)
 		one, three := w19DivisorCounts(n)
-		return w19P(o, fmt.Sprintf("What is the coefficient of q^%d in the theta series of the square lattice? (enter an integer)", n),
-			strconv.Itoa(4*(one-three)), "The coefficient is r2(n).", f)
+		return w19P(o, fmt.Sprintf("Qual é o coeficiente de q^%d na série teta da rede quadrada? (digite um inteiro)", n),
+			strconv.Itoa(4*(one-three)), "O coeficiente é r2(n).", f)
 	}
 }
 
@@ -743,13 +743,13 @@ func w19SpecBessel(o int) generator.Problem {
 		if n == 0 {
 			ans = 1
 		}
-		return w19P(o, fmt.Sprintf("What is J_%d(0)? (enter an integer)", n),
-			strconv.Itoa(ans), "Only J_0 is nonzero at the origin.", f)
+		return w19P(o, fmt.Sprintf("Quanto é J_%d(0)? (digite um inteiro)", n),
+			strconv.Itoa(ans), "Apenas J_0 é não nula na origem.", f)
 	case 2:
 		n := w19N(1, 15)
 		w19I(f, "n", n)
-		return w19P(o, fmt.Sprintf("What is J_(-%d)(0)? (enter an integer)", n),
-			"0", "Every negative order vanishes at zero as well.", f)
+		return w19P(o, fmt.Sprintf("Quanto é J_(-%d)(0)? (digite um inteiro)", n),
+			"0", "Toda ordem negativa também se anula em zero.", f)
 	default:
 		n := w19N(1, 15)
 		w19I(f, "n", n)
@@ -758,8 +758,8 @@ func w19SpecBessel(o int) generator.Problem {
 			den *= 2
 		}
 		den *= w19Fact(n)
-		return w19P(o, fmt.Sprintf("What is the denominator of the leading coefficient of J_%d(z)? (enter a number)", n),
-			strconv.FormatInt(den, 10), "The leading term is z^n/(2^n n!).", f)
+		return w19P(o, fmt.Sprintf("Qual é o denominador do coeficiente principal de J_%d(z)? (digite um número)", n),
+			strconv.FormatInt(den, 10), "O termo principal é z^n/(2^n n!).", f)
 	}
 }
 
@@ -769,14 +769,14 @@ func w19SpecAiry(o int) generator.Problem {
 	w19I(f, "k", k)
 	switch o {
 	case 1:
-		return w19P(o, fmt.Sprintf("What is the order of the differential equation y'' = x^%d y? (enter an integer)", k),
-			"2", "The highest derivative is the second.", f)
+		return w19P(o, fmt.Sprintf("Qual é a ordem da equação diferencial y'' = x^%d y? (digite um inteiro)", k),
+			"2", "A derivada de maior ordem é a segunda.", f)
 	case 2:
-		return w19P(o, fmt.Sprintf("What is the dimension of the solution space of y'' = x^%d y? (enter an integer)", k),
-			"2", "A second-order linear equation has a two-dimensional solution space.", f)
+		return w19P(o, fmt.Sprintf("Qual é a dimensão do espaço de soluções de y'' = x^%d y? (digite um inteiro)", k),
+			"2", "Uma equação linear de segunda ordem tem espaço de soluções bidimensional.", f)
 	default:
-		return w19P(o, fmt.Sprintf("Is the Wronskian of Ai and Bi zero at x = %d? (enter 1 for yes, 0 for no)", k),
-			"0", "The Wronskian is a nonzero constant, so it never vanishes.", f)
+		return w19P(o, fmt.Sprintf("O wronskiano de Ai e Bi é zero em x = %d? (digite 1 para sim, 0 para não)", k),
+			"0", "O wronskiano é uma constante não nula, então nunca se anula.", f)
 	}
 }
 
@@ -786,18 +786,18 @@ func w19SpecHypergeometric(o int) generator.Problem {
 	case 1:
 		k := w19N(2, 60)
 		w19I(f, "k", k)
-		return w19P(o, fmt.Sprintf("What is 1F0(1;;1-1/%d)? (enter an integer)", k),
-			strconv.Itoa(k), "1F0(1;;z)=1/(1-z), which is k at z=1-1/k.", f)
+		return w19P(o, fmt.Sprintf("Quanto é 1F0(1;;1-1/%d)? (digite um inteiro)", k),
+			strconv.Itoa(k), "1F0(1;;z)=1/(1-z), que é k em z=1-1/k.", f)
 	case 2:
 		p := w19N(1, 60)
 		w19I(f, "p", p)
-		return w19P(o, fmt.Sprintf("How many numerator parameters does a pFq function have when p = %d? (enter an integer)", p),
-			strconv.Itoa(p), "The parameters before the semicolon are numerator parameters.", f)
+		return w19P(o, fmt.Sprintf("Quantos parâmetros de numerador tem uma função pFq quando p = %d? (digite um inteiro)", p),
+			strconv.Itoa(p), "Os parâmetros antes do ponto e vírgula são parâmetros de numerador.", f)
 	default:
 		k := w19N(1, 60)
 		w19I(f, "k", k)
-		return w19P(o, fmt.Sprintf("What is the %d-th derivative of 0F0(;;z) at zero? (enter an integer)", k),
-			"1", "Every derivative of exp at zero is one.", f)
+		return w19P(o, fmt.Sprintf("Qual é a %d-ésima derivada de 0F0(;;z) em zero? (digite um inteiro)", k),
+			"1", "Toda derivada de exp em zero é um.", f)
 	}
 }
 
@@ -807,18 +807,18 @@ func w19SpecPolygamma(o int) generator.Problem {
 	case 1:
 		n := w19N(1, 60)
 		w19I(f, "n", n)
-		return w19P(o, fmt.Sprintf("What is the denominator of psi(%d)-psi(1) as a harmonic number? (enter an integer)", n+1),
-			strconv.Itoa(n), "The difference is H_n, whose denominator can be n.", f)
+		return w19P(o, fmt.Sprintf("Qual é o denominador de psi(%d)-psi(1) como número harmônico? (digite um inteiro)", n+1),
+			strconv.Itoa(n), "A diferença é H_n, cujo denominador pode ser n.", f)
 	case 2:
 		k := w19N(1, 60)
 		w19I(f, "k", k)
-		return w19P(o, fmt.Sprintf("What is %d times (psi(%d)-psi(%d+1))? (enter an integer)", k, k, k),
-			"-1", "The difference is -1/k, so k times it is -1.", f)
+		return w19P(o, fmt.Sprintf("Quanto é %d vezes (psi(%d)-psi(%d+1))? (digite um inteiro)", k, k, k),
+			"-1", "A diferença é -1/k, então k vezes ela é -1.", f)
 	default:
 		n := w19N(0, 30)
 		w19I(f, "n", n)
-		return w19P(o, fmt.Sprintf("What is the order of the pole of psi at z=-%d? (enter an integer)", n),
-			"1", "Every nonpositive integer is a simple pole.", f)
+		return w19P(o, fmt.Sprintf("Qual é a ordem do polo de psi em z=-%d? (digite um inteiro)", n),
+			"1", "Todo inteiro não positivo é um polo simples.", f)
 	}
 }
 
@@ -828,14 +828,14 @@ func w19SpecErf(o int) generator.Problem {
 	w19I(f, "k", k)
 	switch o {
 	case 1:
-		return w19P(o, fmt.Sprintf("What is erf(0) for the Gaussian e^(-%d x^2)? (enter an integer)", k),
-			"0", "The integral from zero to zero vanishes.", f)
+		return w19P(o, fmt.Sprintf("Quanto é erf(0) para a gaussiana e^(-%d x^2)? (digite um inteiro)", k),
+			"0", "A integral de zero a zero se anula.", f)
 	case 2:
-		return w19P(o, fmt.Sprintf("What is the limit of erf(%dx) as x tends to infinity? (enter an integer)", k),
-			"1", "The error function is normalised to total mass one.", f)
+		return w19P(o, fmt.Sprintf("Qual é o limite de erf(%dx) quando x tende ao infinito? (digite um inteiro)", k),
+			"1", "A função erro é normalizada para massa total um.", f)
 	default:
-		return w19P(o, fmt.Sprintf("The integral of e^(-%d x^2) over the real line equals c*sqrt(pi/%d). What is c? (enter an integer)", k, k),
-			"1", "The Gaussian integral is sqrt(pi/k).", f)
+		return w19P(o, fmt.Sprintf("A integral de e^(-%d x^2) sobre a reta real é igual a c*sqrt(pi/%d). Quanto é c? (digite um inteiro)", k, k),
+			"1", "A integral gaussiana é sqrt(pi/k).", f)
 	}
 }
 
@@ -845,20 +845,20 @@ func w19SpecPolylog(o int) generator.Problem {
 	case 1:
 		k := w19N(1, 30)
 		w19I(f, "k", k)
-		return w19P(o, fmt.Sprintf("What is Li_%d(0)? (enter an integer)", k),
-			"0", "Every polylogarithm vanishes at the origin.", f)
+		return w19P(o, fmt.Sprintf("Quanto é Li_%d(0)? (insira um número inteiro)", k),
+			"0", "Todo polilogaritmo se anula na origem.", f)
 	case 2:
 		k := w19N(2, 60)
 		w19I(f, "k", k)
-		return w19P(o, fmt.Sprintf("Li_1(1-1/%d) equals c*log %d. What is c? (enter an integer)", k, k),
-			"1", "Li_1(z)=-log(1-z), so the value is log k.", f)
+		return w19P(o, fmt.Sprintf("Li_1(1-1/%d) é igual a c*log %d. Quanto é c? (insira um número inteiro)", k, k),
+			"1", "Li_1(z)=-log(1-z), então o valor é log k.", f)
 	default:
 		k := w19N(1, 8)
 		m := w19N(1, 5)
 		w19I(f, "k", k)
 		w19I(f, "m", m)
 		den := []int64{6, 90, 945, 9450, 93555, 638512875, 18243225, 325641566250}[k-1]
-		return w19P(o, fmt.Sprintf("If Li_%d(1) is pi^%d divided by an integer d, what is %d*d? (enter a number)", 2*k, 2*k, m),
-			strconv.FormatInt(int64(m)*den, 10), "Li_s(1)=zeta(s), so multiply the zeta denominator.", f)
+		return w19P(o, fmt.Sprintf("Se Li_%d(1) é pi^%d dividido por um inteiro d, quanto é %d*d? (insira um número)", 2*k, 2*k, m),
+			strconv.FormatInt(int64(m)*den, 10), "Li_s(1)=zeta(s), então multiplique o denominador da zeta.", f)
 	}
 }

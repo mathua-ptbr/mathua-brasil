@@ -113,10 +113,10 @@ func (g *basisChangeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		}
 	}
 
-	q := fmt.Sprintf("In R^2, the vector (%d, %d) is written as a(%d, %d) + b(%d, %d). What is %s? (enter a number)",
+	q := fmt.Sprintf("Em R^2, o vetor (%d, %d) é escrito como a(%d, %d) + b(%d, %d). Quanto é %s? (digite um número)",
 		vx, vy, b1[0], b1[1], b2[0], b2[1], varName)
-	ex := fmt.Sprintf("The equations are %da + %db = %d and %da + %db = %d. "+
-		"Solving the system yields a = %d and b = %d.",
+	ex := fmt.Sprintf("As equações são %da + %db = %d e %da + %db = %d. "+
+		"Resolvendo o sistema, obtém-se a = %d e b = %d.",
 		b1[0], b2[0], vx, b1[1], b2[1], vy, a, b)
 
 	return generator.Problem{
@@ -146,17 +146,17 @@ func (g *complementGen) Generate(ctx generator.GeneratorContext) generator.Probl
 
 	var desc, reason string
 	if m == 1 {
-		desc = "the line spanned by a non-zero vector has dimension 1."
-		reason = fmt.Sprintf("The orthogonal complement of a line in R^%d has dimension %d - 1 = %d.", n, n, want)
+		desc = "a reta gerada por um vetor não nulo tem dimensão 1."
+		reason = fmt.Sprintf("O complemento ortogonal de uma reta em R^%d tem dimensão %d - 1 = %d.", n, n, want)
 	} else if m == n-1 {
-		desc = fmt.Sprintf("a hyperplane has dimension %d.", m)
-		reason = fmt.Sprintf("The orthogonal complement of a hyperplane of dimension %d in R^%d is 1-dimensional: %d - %d = %d.", m, n, n, m, want)
+		desc = fmt.Sprintf("um hiperplano tem dimensão %d.", m)
+		reason = fmt.Sprintf("O complemento ortogonal de um hiperplano de dimensão %d em R^%d é 1-dimensional: %d - %d = %d.", m, n, n, m, want)
 	} else {
-		desc = fmt.Sprintf("a subspace spanned by %d linearly independent vectors has dimension %d.", m, m)
-		reason = fmt.Sprintf("By the orthogonal complement theorem, dim(U-perp) = %d - %d = %d.", n, m, want)
+		desc = fmt.Sprintf("um subespaço gerado por %d vetores linearmente independentes tem dimensão %d.", m, m)
+		reason = fmt.Sprintf("Pelo teorema do complemento ortogonal, dim(U-perp) = %d - %d = %d.", n, m, want)
 	}
 
-	q := fmt.Sprintf("In R^%d, %s What is the dimension of its orthogonal complement? (enter a number)", n, desc)
+	q := fmt.Sprintf("Em R^%d, %s Qual é a dimensão do seu complemento ortogonal? (digite um número)", n, desc)
 	ansStr := strconv.Itoa(want)
 	return generator.Problem{
 		Question:    q,
@@ -200,11 +200,11 @@ func (g *projectionMatrixGen) Generate(ctx generator.GeneratorContext) generator
 		vy = c*u[1] + k*uPerp[1]
 
 		axis := rand.Intn(2)
-		coordName = "x-coordinate"
+		coordName = "coordenada x"
 		axisStr = "x"
 		ans = c * u[0]
 		if axis == 1 {
-			coordName = "y-coordinate"
+			coordName = "coordenada y"
 			axisStr = "y"
 			ans = c * u[1]
 		}
@@ -214,10 +214,10 @@ func (g *projectionMatrixGen) Generate(ctx generator.GeneratorContext) generator
 		}
 	}
 
-	q := fmt.Sprintf("The projection of (%d, %d) onto the line spanned by (%d, %d) has what %s? (enter a number)",
+	q := fmt.Sprintf("A projeção de (%d, %d) sobre a reta gerada por (%d, %d) tem qual %s? (digite um número)",
 		vx, vy, u[0], u[1], coordName)
-	ex := fmt.Sprintf("The coefficient is ((%d)(%d) + (%d)(%d)) / ((%d)^2 + (%d)^2) = %d / %d = %d. "+
-		"So the projection is %d(%d, %d) = (%d, %d) and its %s is %d.",
+	ex := fmt.Sprintf("O coeficiente é ((%d)(%d) + (%d)(%d)) / ((%d)^2 + (%d)^2) = %d / %d = %d. "+
+		"Então a projeção é %d(%d, %d) = (%d, %d) e sua %s é %d.",
 		vx, u[0], vy, u[1], u[0], u[1], c*uNormSq, uNormSq, c,
 		c, u[0], u[1], c*u[0], c*u[1], coordName, ans)
 
@@ -277,10 +277,10 @@ func (g *crossGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			continue
 		}
 
-		q := fmt.Sprintf("What is the cross product (%d, %d, %d) x (%d, %d, %d)? (enter a vector)",
+		q := fmt.Sprintf("Qual é o produto vetorial (%d, %d, %d) x (%d, %d, %d)? (digite um vetor)",
 			u[0], u[1], u[2], v[0], v[1], v[2])
 		ans := fmt.Sprintf("(%d,%d,%d)", x, y, z)
-		ex := fmt.Sprintf("Compute ((%d)(%d) - (%d)(%d), (%d)(%d) - (%d)(%d), (%d)(%d) - (%d)(%d)) = (%d, %d, %d).",
+		ex := fmt.Sprintf("Calcule ((%d)(%d) - (%d)(%d), (%d)(%d) - (%d)(%d), (%d)(%d) - (%d)(%d)) = (%d, %d, %d).",
 			u[1], v[2], u[2], v[1], u[2], v[0], u[0], v[2], u[0], v[1], u[1], v[0], x, y, z)
 
 		return generator.Problem{
@@ -325,14 +325,14 @@ func (g *conditionGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	ansStr := strconv.Itoa(ratio)
 	var q, ex string
 	if ratio == 1 {
-		q = fmt.Sprintf("A matrix has singular values %g and %g. What is its condition number, the largest divided by the smallest? (enter a number)",
+		q = fmt.Sprintf("Uma matriz tem valores singulares %g e %g. Qual é o seu número de condição, o maior dividido pelo menor? (digite um número)",
 			largest, smallest)
-		ex = fmt.Sprintf("Equal singular values give condition number %g/%g = 1, the best possible conditioning.",
+		ex = fmt.Sprintf("Valores singulares iguais dão número de condição %g/%g = 1, o melhor condicionamento possível.",
 			largest, smallest)
 	} else {
-		q = fmt.Sprintf("A matrix has singular values %g and %g. What is its condition number, the largest divided by the smallest? (enter a number)",
+		q = fmt.Sprintf("Uma matriz tem valores singulares %g e %g. Qual é o seu número de condição, o maior dividido pelo menor? (digite um número)",
 			largest, smallest)
-		ex = fmt.Sprintf("The condition number is %g/%g = %s.", largest, smallest, ansStr)
+		ex = fmt.Sprintf("O número de condição é %g/%g = %s.", largest, smallest, ansStr)
 	}
 
 	return generator.Problem{

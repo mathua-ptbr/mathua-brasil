@@ -379,7 +379,7 @@ func TestWave11BAnswers(t *testing.T) {
 				if p.KPOrdinal != kp {
 					t.Fatalf("%s kp%d: KPOrdinal = %d", tc.name, kp, p.KPOrdinal)
 				}
-				if !strings.HasSuffix(p.Question, "(enter a number)") {
+				if !strings.HasSuffix(p.Question, "(digite um número)") {
 					t.Fatalf("%s kp%d: stem does not end with the numeric hint: %q", tc.name, kp, p.Question)
 				}
 				w11bTestFacts(t, p, tc.keys)

@@ -52,9 +52,9 @@ func (g *conditionalDefinitionGen) Generate(ctx generator.GeneratorContext) gene
 		a := 1 + rand.Intn(b-1)
 		ans := decimal6(float64(a) / float64(b))
 		return generator.Problem{
-			Question: fmt.Sprintf("A sample space has %d equally likely outcomes. Event B contains %d outcomes, and %d of those also lie in event A. What is P(A | B)? (enter a decimal)", n, b, a),
+			Question: fmt.Sprintf("Um espaço amostral tem %d resultados igualmente prováveis. O evento B contém %d resultados, e %d deles também estão no evento A. Qual é P(A | B)? (insira um decimal)", n, b, a),
 			Answer:   ans,
-			Explanation: fmt.Sprintf("Condition on B: the denominator is the %d outcomes in B, not the full %d. The joint outcomes number %d, so P(A | B) = %d/%d = %s.",
+			Explanation: fmt.Sprintf("Condicione em B: o denominador são os %d resultados em B, não os %d totais. Os resultados conjuntos são %d, então P(A | B) = %d/%d = %s.",
 				b, n, a, a, b, ans),
 			Facts: map[string]string{"n": strconv.Itoa(n), "b": strconv.Itoa(b), "both": strconv.Itoa(a), "answer": ans},
 		}
@@ -68,9 +68,9 @@ func (g *conditionalDefinitionGen) Generate(ctx generator.GeneratorContext) gene
 		pbS := decimal6(pb)
 		ans := decimal6(q)
 		return generator.Problem{
-			Question:    fmt.Sprintf("For events A and B, P(A and B) = %s and P(B) = %s. What is P(A | B)? (enter a decimal)", pabS, pbS),
+			Question:    fmt.Sprintf("Para os eventos A e B, P(A e B) = %s e P(B) = %s. Qual é P(A | B)? (insira um decimal)", pabS, pbS),
 			Answer:      ans,
-			Explanation: fmt.Sprintf("By definition P(A | B) = P(A and B)/P(B) = %s/%s = %s.", pabS, pbS, ans),
+			Explanation: fmt.Sprintf("Por definição P(A | B) = P(A e B)/P(B) = %s/%s = %s.", pabS, pbS, ans),
 			Facts:       map[string]string{"joint": pabS, "condition": pbS, "answer": ans},
 		}
 	default:
@@ -95,9 +95,9 @@ func (g *conditionalDefinitionGen) Generate(ctx generator.GeneratorContext) gene
 		}
 		ans := decimal6(float64(num) / float64(den))
 		return generator.Problem{
-			Question: fmt.Sprintf("A survey has %d people. %d have property A, %d have property B, and %d have both properties. What is %s? (enter a decimal)", n, a, b, both, symbol),
+			Question: fmt.Sprintf("Uma pesquisa tem %d pessoas. %d têm a propriedade A, %d têm a propriedade B, e %d têm ambas as propriedades. Qual é %s? (insira um decimal)", n, a, b, both, symbol),
 			Answer:   ans,
-			Explanation: fmt.Sprintf("The conditioning event supplies the denominator. Here %s = %d/%d = %s, so only the people in the conditioning group are counted.",
+			Explanation: fmt.Sprintf("O evento condicionante fornece o denominador. Aqui %s = %d/%d = %s, então apenas as pessoas do grupo condicionante são contadas.",
 				symbol, num, den, ans),
 			Facts: map[string]string{"n": strconv.Itoa(n), "a": strconv.Itoa(a), "b": strconv.Itoa(b), "both": strconv.Itoa(both), "answer": ans},
 		}
@@ -120,9 +120,9 @@ func (g *convolutionGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			l2 := 1 + rand.Intn(5)
 			ans := l1 + l2
 			return generator.Problem{
-				Question:    fmt.Sprintf("X is Poisson with rate %d and Y is Poisson with rate %d, independently. The sum X + Y is Poisson with what rate? (enter a number)", l1, l2),
+				Question:    fmt.Sprintf("X é Poisson com taxa %d e Y é Poisson com taxa %d, independentemente. A soma X + Y é Poisson com qual taxa? (insira um número)", l1, l2),
 				Answer:      strconv.Itoa(ans),
-				Explanation: fmt.Sprintf("Independent Poisson rates add, so the rate of X + Y is %d + %d = %d.", l1, l2, ans),
+				Explanation: fmt.Sprintf("Taxas de Poisson independentes se somam, então a taxa de X + Y é %d + %d = %d.", l1, l2, ans),
 				Facts:       map[string]string{"l1": strconv.Itoa(l1), "l2": strconv.Itoa(l2), "answer": strconv.Itoa(ans)},
 			}
 		case 1:
@@ -130,9 +130,9 @@ func (g *convolutionGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			m2 := -3 + rand.Intn(7)
 			ans := m1 + m2
 			return generator.Problem{
-				Question:    fmt.Sprintf("X is normal with mean %d and Y is normal with mean %d, independently. What is the mean of X + Y? (enter a number)", m1, m2),
+				Question:    fmt.Sprintf("X é normal com média %d e Y é normal com média %d, independentemente. Qual é a média de X + Y? (insira um número)", m1, m2),
 				Answer:      strconv.Itoa(ans),
-				Explanation: fmt.Sprintf("Means add regardless of dependence; here the mean is %d + %d = %d.", m1, m2, ans),
+				Explanation: fmt.Sprintf("As médias se somam independentemente da dependência; aqui a média é %d + %d = %d.", m1, m2, ans),
 				Facts:       map[string]string{"m1": strconv.Itoa(m1), "m2": strconv.Itoa(m2), "answer": strconv.Itoa(ans)},
 			}
 		case 2:
@@ -140,9 +140,9 @@ func (g *convolutionGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			v2 := 1 + rand.Intn(6)
 			ans := v1 + v2
 			return generator.Problem{
-				Question:    fmt.Sprintf("Independent variables X and Y have variances %d and %d. What is the variance of X + Y? (enter a number)", v1, v2),
+				Question:    fmt.Sprintf("Variáveis independentes X e Y têm variâncias %d e %d. Qual é a variância de X + Y? (insira um número)", v1, v2),
 				Answer:      strconv.Itoa(ans),
-				Explanation: fmt.Sprintf("Variances add for independent variables, so Var(X + Y) = %d + %d = %d.", v1, v2, ans),
+				Explanation: fmt.Sprintf("As variâncias se somam para variáveis independentes, então Var(X + Y) = %d + %d = %d.", v1, v2, ans),
 				Facts:       map[string]string{"v1": strconv.Itoa(v1), "v2": strconv.Itoa(v2), "answer": strconv.Itoa(ans)},
 			}
 		case 3:
@@ -150,18 +150,18 @@ func (g *convolutionGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			n2 := 2 + rand.Intn(8)
 			ans := n1 + n2
 			return generator.Problem{
-				Question:    fmt.Sprintf("X is binomial with %d trials and Y is binomial with %d trials, independently, and both use the same success probability. The sum X + Y is binomial with how many trials? (enter a number)", n1, n2),
+				Question:    fmt.Sprintf("X é binomial com %d tentativas e Y é binomial com %d tentativas, independentemente, e ambos usam a mesma probabilidade de sucesso. A soma X + Y é binomial com quantas tentativas? (insira um número)", n1, n2),
 				Answer:      strconv.Itoa(ans),
-				Explanation: fmt.Sprintf("The trials concatenate, so the trial count of X + Y is %d + %d = %d.", n1, n2, ans),
+				Explanation: fmt.Sprintf("As tentativas se concatenam, então o número de tentativas de X + Y é %d + %d = %d.", n1, n2, ans),
 				Facts:       map[string]string{"n1": strconv.Itoa(n1), "n2": strconv.Itoa(n2), "answer": strconv.Itoa(ans)},
 			}
 		default:
 			m := 1 + rand.Intn(8)
 			ans := m
 			return generator.Problem{
-				Question:    fmt.Sprintf("X and Y are independent and each is uniformly distributed on the integers 1 through %d. The sum X + Y takes the value %d in how many ordered pairs? (enter a number)", m, m+1),
+				Question:    fmt.Sprintf("X e Y são independentes e cada um é uniformemente distribuído nos inteiros de 1 a %d. A soma X + Y assume o valor %d em quantos pares ordenados? (insira um número)", m, m+1),
 				Answer:      strconv.Itoa(ans),
-				Explanation: fmt.Sprintf("The pairs that sum to %d are (1,%d), (2,%d), and so on through (%d,1), which is %d pairs.", m+1, m, m-1, m, ans),
+				Explanation: fmt.Sprintf("Os pares que somam %d são (1,%d), (2,%d), e assim por diante até (%d,1), o que dá %d pares.", m+1, m, m-1, m, ans),
 				Facts:       map[string]string{"m": strconv.Itoa(m), "answer": strconv.Itoa(ans)},
 			}
 		}
@@ -171,18 +171,18 @@ func (g *convolutionGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			p := pPool[rand.Intn(len(pPool))]
 			ans := decimal6(2 * p * (1 - p))
 			return generator.Problem{
-				Question:    fmt.Sprintf("X and Y are independent Bernoulli variables with success probability %s. What is P(X + Y = 1)? (enter a decimal)", decimal6(p)),
+				Question:    fmt.Sprintf("X e Y são variáveis de Bernoulli independentes com probabilidade de sucesso %s. Qual é P(X + Y = 1)? (insira um decimal)", decimal6(p)),
 				Answer:      ans,
-				Explanation: fmt.Sprintf("The sum is 1 in the two orders (1,0) and (0,1), so the probability is 2(%s)(%s) = %s.", decimal6(p), decimal6(1-p), ans),
+				Explanation: fmt.Sprintf("A soma é 1 nas duas ordens (1,0) e (0,1), então a probabilidade é 2(%s)(%s) = %s.", decimal6(p), decimal6(1-p), ans),
 				Facts:       map[string]string{"p": decimal6(p), "answer": ans},
 			}
 		}
 		m := 4 + rand.Intn(7)
 		ans := decimal6(1 / float64(m))
 		return generator.Problem{
-			Question:    fmt.Sprintf("X and Y are independent and each is uniform on the integers 1 through %d. What is P(X + Y = %d)? (enter a decimal)", m, m+1),
+			Question:    fmt.Sprintf("X e Y são independentes e cada um é uniforme nos inteiros de 1 a %d. Qual é P(X + Y = %d)? (insira um decimal)", m, m+1),
 			Answer:      ans,
-			Explanation: fmt.Sprintf("There are %d pairs in total and %d pairs sum to %d, so the probability is %d/%d = %s.", m*m, m, m+1, m, m*m, ans),
+			Explanation: fmt.Sprintf("Há %d pares no total e %d pares somam %d, então a probabilidade é %d/%d = %s.", m*m, m, m+1, m, m*m, ans),
 			Facts:       map[string]string{"m": strconv.Itoa(m), "answer": ans},
 		}
 	default:
@@ -191,9 +191,9 @@ func (g *convolutionGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			l := lPool[rand.Intn(len(lPool))]
 			ans := decimal6(l / math.E)
 			return generator.Problem{
-				Question:    fmt.Sprintf("X and Y are independent exponential variables with rate %s. Their sum has density f(z) = z e^{-z} scaled for the rate. What is the density at z = %s? (enter a decimal)", decimal6(l), decimal6(1/l)),
+				Question:    fmt.Sprintf("X e Y são variáveis exponenciais independentes com taxa %s. Sua soma tem densidade f(z) = z e^{-z} escalada para a taxa. Qual é a densidade em z = %s? (insira um decimal)", decimal6(l), decimal6(1/l)),
 				Answer:      ans,
-				Explanation: fmt.Sprintf("The sum is Gamma(2, rate %s), with density (rate^2) z e^(-rate z). At z = %s the value is %s.", decimal6(l), decimal6(1/l), ans),
+				Explanation: fmt.Sprintf("A soma é Gamma(2, taxa %s), com densidade (taxa^2) z e^(-taxa z). Em z = %s o valor é %s.", decimal6(l), decimal6(1/l), ans),
 				Facts:       map[string]string{"rate": decimal6(l), "z": decimal6(1 / l), "answer": ans},
 			}
 		}
@@ -208,9 +208,9 @@ func (g *convolutionGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		}
 		ansS := decimal6(ans)
 		return generator.Problem{
-			Question:    fmt.Sprintf("X and Y are independent uniform variables on the interval from 0 to 1. The density of X + Y at z = %s is what? (enter a decimal)", decimal6(z)),
+			Question:    fmt.Sprintf("X e Y são variáveis uniformes independentes no intervalo de 0 a 1. A densidade de X + Y em z = %s é qual? (insira um decimal)", decimal6(z)),
 			Answer:      ansS,
-			Explanation: fmt.Sprintf("The sum has a triangular density: f(z) = z below 1 and f(z) = 2 - z above 1. At z = %s the density is %s.", decimal6(z), ansS),
+			Explanation: fmt.Sprintf("A soma tem densidade triangular: f(z) = z abaixo de 1 e f(z) = 2 - z acima de 1. Em z = %s a densidade é %s.", decimal6(z), ansS),
 			Facts:       map[string]string{"z": decimal6(z), "answer": ansS},
 		}
 	}
@@ -229,9 +229,9 @@ func (g *binomialDistributionGen) Generate(ctx generator.GeneratorContext) gener
 		k := rand.Intn(n + 1)
 		ans := decimal6(float64(chooseInt(n, k)) / math.Pow(2, float64(n)))
 		return generator.Problem{
-			Question: fmt.Sprintf("A fair coin is flipped %d times. What is the probability of exactly %d heads? (enter a decimal)", n, k),
+			Question: fmt.Sprintf("Uma moeda honesta é lançada %d vezes. Qual é a probabilidade de exatamente %d caras? (insira um decimal)", n, k),
 			Answer:   ans,
-			Explanation: fmt.Sprintf("There are %d equally likely sequences, and %d of them have exactly %d heads, so the probability is %d/%d = %s.",
+			Explanation: fmt.Sprintf("Há %d sequências igualmente prováveis, e %d delas têm exatamente %d caras, então a probabilidade é %d/%d = %s.",
 				int(math.Pow(2, float64(n))), chooseInt(n, k), k, chooseInt(n, k), int(math.Pow(2, float64(n))), ans),
 			Facts: map[string]string{"n": strconv.Itoa(n), "k": strconv.Itoa(k), "answer": ans},
 		}
@@ -243,9 +243,9 @@ func (g *binomialDistributionGen) Generate(ctx generator.GeneratorContext) gener
 		prob := float64(chooseInt(n, k)) * math.Pow(p, float64(k)) * math.Pow(1-p, float64(n-k))
 		ans := decimal6(prob)
 		return generator.Problem{
-			Question: fmt.Sprintf("A binomial experiment has %d independent trials with success probability %s. What is the probability of exactly %d successes? (enter a decimal)", n, decimal6(p), k),
+			Question: fmt.Sprintf("Um experimento binomial tem %d tentativas independentes com probabilidade de sucesso %s. Qual é a probabilidade de exatamente %d sucessos? (insira um decimal)", n, decimal6(p), k),
 			Answer:   ans,
-			Explanation: fmt.Sprintf("Use C(%d,%d) p^k (1-p)^(n-k) = %d times (%s)^%d times (%s)^%d = %s.",
+			Explanation: fmt.Sprintf("Use C(%d,%d) p^k (1-p)^(n-k) = %d vezes (%s)^%d vezes (%s)^%d = %s.",
 				n, k, chooseInt(n, k), decimal6(p), k, decimal6(1-p), n-k, ans),
 			Facts: map[string]string{"n": strconv.Itoa(n), "k": strconv.Itoa(k), "p": decimal6(p), "answer": ans},
 		}
@@ -258,25 +258,25 @@ func (g *binomialDistributionGen) Generate(ctx generator.GeneratorContext) gener
 		case 0:
 			ans := decimal6(float64(n) * p)
 			return generator.Problem{
-				Question:    fmt.Sprintf("A binomial variable has %d trials and success probability %s. What is its mean? (enter a decimal)", n, decimal6(p)),
+				Question:    fmt.Sprintf("Uma variável binomial tem %d tentativas e probabilidade de sucesso %s. Qual é sua média? (insira um decimal)", n, decimal6(p)),
 				Answer:      ans,
-				Explanation: fmt.Sprintf("The mean of a binomial variable is np = %d times %s = %s.", n, decimal6(p), ans),
+				Explanation: fmt.Sprintf("A média de uma variável binomial é np = %d vezes %s = %s.", n, decimal6(p), ans),
 				Facts:       map[string]string{"n": strconv.Itoa(n), "p": decimal6(p), "answer": ans},
 			}
 		case 1:
 			ans := decimal6(float64(n) * p * (1 - p))
 			return generator.Problem{
-				Question:    fmt.Sprintf("A binomial variable has %d trials and success probability %s. What is its variance? (enter a decimal)", n, decimal6(p)),
+				Question:    fmt.Sprintf("Uma variável binomial tem %d tentativas e probabilidade de sucesso %s. Qual é a sua variância? (insira um decimal)", n, decimal6(p)),
 				Answer:      ans,
-				Explanation: fmt.Sprintf("The variance of a binomial variable is np(1-p) = %d times %s times %s = %s.", n, decimal6(p), decimal6(1-p), ans),
+				Explanation: fmt.Sprintf("A variância de uma variável binomial é np(1-p) = %d vezes %s vezes %s = %s.", n, decimal6(p), decimal6(1-p), ans),
 				Facts:       map[string]string{"n": strconv.Itoa(n), "p": decimal6(p), "answer": ans},
 			}
 		default:
 			ans := decimal6(math.Sqrt(float64(n) * p * (1 - p)))
 			return generator.Problem{
-				Question:    fmt.Sprintf("A binomial variable has %d trials and success probability %s. What is its standard deviation? (enter a decimal)", n, decimal6(p)),
+				Question:    fmt.Sprintf("Uma variável binomial tem %d tentativas e probabilidade de sucesso %s. Qual é o seu desvio padrão? (insira um decimal)", n, decimal6(p)),
 				Answer:      ans,
-				Explanation: fmt.Sprintf("The standard deviation is the square root of np(1-p) = %d times %s times %s, which is %s.", n, decimal6(p), decimal6(1-p), ans),
+				Explanation: fmt.Sprintf("O desvio padrão é a raiz quadrada de np(1-p) = %d vezes %s vezes %s, que é %s.", n, decimal6(p), decimal6(1-p), ans),
 				Facts:       map[string]string{"n": strconv.Itoa(n), "p": decimal6(p), "answer": ans},
 			}
 		}

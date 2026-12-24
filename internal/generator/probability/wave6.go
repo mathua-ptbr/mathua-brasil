@@ -38,7 +38,7 @@ func (g *w6ProbGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	case "chernoff":
 		return w6Chernoff(kp)
 	}
-	return generator.Problem{Question: "What is 2 + 2? (enter a number)", Answer: "4", Explanation: "2 + 2 = 4."}
+	return generator.Problem{Question: "Quanto é 2 + 2? (digite um número)", Answer: "4", Explanation: "2 + 2 = 4."}
 }
 
 func w6P(o int, q, a, ex string, facts map[string]string) generator.Problem {
@@ -121,14 +121,14 @@ func w6Branching(kp int) generator.Problem {
 	w6PI(f, "gen2_512", gen512)
 	switch kp {
 	case 1:
-		return w6P(kp, fmt.Sprintf("A branching process has offspring distribution P(0)=%d/8, P(1)=%d/8, P(2)=%d/8. What is 8 times the mean offspring count?", p0, p1, p2), strconv.Itoa(p1+2*p2),
-			fmt.Sprintf("The mean is P(1)+2P(2) = %d/8 + 2(%d/8) = %d/8. Eight times it is %d.", p1, p2, p1+2*p2, p1+2*p2), f)
+		return w6P(kp, fmt.Sprintf("Um processo de ramificação tem distribuição de descendentes P(0)=%d/8, P(1)=%d/8, P(2)=%d/8. Qual é 8 vezes o número médio de descendentes?", p0, p1, p2), strconv.Itoa(p1+2*p2),
+			fmt.Sprintf("A média é P(1)+2P(2) = %d/8 + 2(%d/8) = %d/8. Oito vezes isso é %d.", p1, p2, p1+2*p2, p1+2*p2), f)
 	case 2:
-		return w6P(kp, fmt.Sprintf("For the branching process with P(0)=%d/8, P(1)=%d/8 and P(2)=%d/8, what is 4 times the extinction probability?", p0, p1, p2), strconv.Itoa(w6BranchExt4(p)),
-			fmt.Sprintf("The extinction probability is the smallest fixed point of p0 + p1 s + p2 s^2. For this distribution four times it is %d.", w6BranchExt4(p)), f)
+		return w6P(kp, fmt.Sprintf("Para o processo de ramificação com P(0)=%d/8, P(1)=%d/8 e P(2)=%d/8, qual é 4 vezes a probabilidade de extinção?", p0, p1, p2), strconv.Itoa(w6BranchExt4(p)),
+			fmt.Sprintf("A probabilidade de extinção é o menor ponto fixo de p0 + p1 s + p2 s^2. Para esta distribuição, quatro vezes isso é %d.", w6BranchExt4(p)), f)
 	default:
-		return w6P(kp, fmt.Sprintf("For the branching process with P(0)=%d/8, P(1)=%d/8 and P(2)=%d/8, what is 512 times the probability that the process is extinct by generation 2?", p0, p1, p2), strconv.Itoa(gen512),
-			fmt.Sprintf("Start with generation 0 extinct probability 0. Apply f(s)=p0+p1 s+p2 s^2 twice, starting from 0. The requested scaled value is %d.", gen512), f)
+		return w6P(kp, fmt.Sprintf("Para o processo de ramificação com P(0)=%d/8, P(1)=%d/8 e P(2)=%d/8, qual é 512 vezes a probabilidade de o processo estar extinto até a geração 2?", p0, p1, p2), strconv.Itoa(gen512),
+			fmt.Sprintf("Comece com a probabilidade de extinção na geração 0 igual a 0. Aplique f(s)=p0+p1 s+p2 s^2 duas vezes, começando de 0. O valor escalonado pedido é %d.", gen512), f)
 	}
 }
 
@@ -145,22 +145,22 @@ func w6Brownian(kp int) generator.Problem {
 		if c != 1 {
 			proc = fmt.Sprintf("(%d B_%d)", c, t)
 		}
-		return w6P(kp, fmt.Sprintf("For standard Brownian motion B_t, what is E[%s^2]?", proc), strconv.Itoa(ans),
-			fmt.Sprintf("E[B_t^2]=t=%d. Multiplying the process by %d squares the scale, so the answer is %d.", t, c, ans), f)
+		return w6P(kp, fmt.Sprintf("Para o movimento browniano padrão B_t, qual é E[%s^2]?", proc), strconv.Itoa(ans),
+			fmt.Sprintf("E[B_t^2]=t=%d. Multiplicar o processo por %d eleva a escala ao quadrado, então a resposta é %d.", t, c, ans), f)
 	case 2:
 		s := w6PR(1, 4)
 		t := s + w6PR(1, 5)
 		w6PI(f, "s", s)
 		w6PI(f, "t", t)
-		return w6P(kp, fmt.Sprintf("For standard Brownian motion, what is Cov(B_%d,B_%d)?", s, t), strconv.Itoa(s),
-			fmt.Sprintf("The covariance is min(s,t). Since %d is smaller, the covariance is %d.", s, s), f)
+		return w6P(kp, fmt.Sprintf("Para o movimento browniano padrão, qual é Cov(B_%d,B_%d)?", s, t), strconv.Itoa(s),
+			fmt.Sprintf("A covariância é min(s,t). Como %d é o menor, a covariância é %d.", s, s), f)
 	default:
 		a := w6PR(1, 6)
 		b := w6PR(1, 6)
 		w6PI(f, "a", a)
 		w6PI(f, "b", b)
-		return w6P(kp, fmt.Sprintf("Standard Brownian motion starts at 0. What is (%d+%d) times the probability that it hits level %d before level -%d?", a, b, a, b), strconv.Itoa(b),
-			fmt.Sprintf("The hitting probability is b/(a+b) = %d/%d. Multiplying by a+b gives %d.", b, a+b, b), f)
+		return w6P(kp, fmt.Sprintf("O movimento browniano padrão começa em 0. Qual é (%d+%d) vezes a probabilidade de ele atingir o nível %d antes do nível -%d?", a, b, a, b), strconv.Itoa(b),
+			fmt.Sprintf("A probabilidade de atingir é b/(a+b) = %d/%d. Multiplicando por a+b, obtém-se %d.", b, a+b, b), f)
 	}
 }
 
@@ -188,13 +188,13 @@ func w6Chernoff(kp int) generator.Problem {
 	}
 	switch kp {
 	case 1:
-		return w6P(kp, fmt.Sprintf("Let X be the sum of %d independent Bernoulli(%d/8) variables. What is %s times the moment generating function M(t) at t=ln 2?", m, k, scaleText), strconv.Itoa(mgf),
-			fmt.Sprintf("M(ln 2)=(1+p)^%d=((8+%d)/8)^%d. Multiplying by 8^%d gives %d.", m, k, m, m, mgf), f)
+		return w6P(kp, fmt.Sprintf("Seja X a soma de %d variáveis de Bernoulli(%d/8) independentes. Qual é %s vezes a função geradora de momentos M(t) em t=ln 2?", m, k, scaleText), strconv.Itoa(mgf),
+			fmt.Sprintf("M(ln 2)=(1+p)^%d=((8+%d)/8)^%d. Multiplicando por 8^%d, obtém-se %d.", m, k, m, m, mgf), f)
 	case 2:
-		return w6P(kp, fmt.Sprintf("Let X be the sum of %d independent Bernoulli(%d/8) variables. What is 8 times the mean of X?", m, k), strconv.Itoa(m*k),
-			fmt.Sprintf("The mean is %d times %d/8. Eight times it is %d.", m, k, m*k), f)
+		return w6P(kp, fmt.Sprintf("Seja X a soma de %d variáveis de Bernoulli(%d/8) independentes. Qual é 8 vezes a média de X?", m, k), strconv.Itoa(m*k),
+			fmt.Sprintf("A média é %d vezes %d/8. Oito vezes isso é %d.", m, k, m*k), f)
 	default:
-		return w6P(kp, fmt.Sprintf("Let X be the sum of %d independent Bernoulli(%d/8) variables. Use the Chernoff factor at t=ln 2. What is 16^%d times the bound on P(X>=%d)?", m, k, m, m), strconv.Itoa(mgf),
-			fmt.Sprintf("The factor is ((8+%d)/16)^%d. Multiplying by 16^%d gives %d.", k, m, m, mgf), f)
+		return w6P(kp, fmt.Sprintf("Seja X a soma de %d variáveis de Bernoulli(%d/8) independentes. Use o fator de Chernoff em t=ln 2. Qual é 16^%d vezes o limite de P(X>=%d)?", m, k, m, m), strconv.Itoa(mgf),
+			fmt.Sprintf("O fator é ((8+%d)/16)^%d. Multiplicando por 16^%d, obtém-se %d.", k, m, m, mgf), f)
 	}
 }

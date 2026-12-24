@@ -53,14 +53,14 @@ func (g *triangleExteriorAngleGen) Generate(ctx generator.GeneratorContext) gene
 	}
 
 	third := 180 - a - b
-	subgoal1 := "Subgoal 1: State governing formula. The exterior angle theorem states that an exterior angle of a triangle is equal to the sum of the two remote interior angles: \\theta_{ext} = \\angle A + \\angle B."
-	subgoal2 := fmt.Sprintf("Subgoal 2: Substitute parameters. For remote interior angles measuring %d degrees and %d degrees, the sum is %d + %d.",
+	subgoal1 := "Meta 1: Enunciar a fórmula aplicável. O teorema do ângulo externo afirma que um ângulo externo de um triângulo é igual à soma dos dois ângulos internos não adjacentes: \\theta_{ext} = \\angle A + \\angle B."
+	subgoal2 := fmt.Sprintf("Meta 2: Substituir os parâmetros. Para ângulos internos não adjacentes medindo %d graus e %d graus, a soma é %d + %d.",
 		a, b, a, b)
-	subgoal3 := fmt.Sprintf("Subgoal 3: Evaluate and simplify. Evaluating the sum gives exterior angle measure \\theta_{ext} = %s degrees.",
+	subgoal3 := fmt.Sprintf("Meta 3: Calcular e simplificar. Calcular a soma resulta na medida do ângulo externo \\theta_{ext} = %s graus.",
 		answer)
 
 	return generator.Problem{
-		Question:    fmt.Sprintf("In a triangle, one side is extended to form an exterior angle. The two interior angles not adjacent to it are %d and %d degrees. What is the measure of the exterior angle, in degrees?", a, b),
+		Question:    fmt.Sprintf("Em um triângulo, um lado é prolongado para formar um ângulo externo. Os dois ângulos internos não adjacentes a ele medem %d e %d graus. Qual é a medida do ângulo externo, em graus?", a, b),
 		Answer:      answer,
 		Explanation: strings.Join([]string{subgoal1, subgoal2, subgoal3}, " "),
 		Facts: map[string]string{
@@ -93,14 +93,14 @@ func (g *midsegmentGen) Generate(ctx generator.GeneratorContext) generator.Probl
 		}
 	}
 
-	subgoal1 := "Subgoal 1: State governing formula. By the triangle midsegment theorem, a segment connecting the midpoints of two sides is parallel to the third side and has length equal to half that side: M = s / 2."
-	subgoal2 := fmt.Sprintf("Subgoal 2: Substitute parameters. Given third side length s = %d units, the midsegment length is %d / 2.",
+	subgoal1 := "Meta 1: Enunciar a fórmula aplicável. Pelo teorema da base média do triângulo, um segmento que une os pontos médios de dois lados é paralelo ao terceiro lado e tem comprimento igual à metade desse lado: M = s / 2."
+	subgoal2 := fmt.Sprintf("Meta 2: Substituir os parâmetros. Dado o comprimento do terceiro lado s = %d unidades, o comprimento da base média é %d / 2.",
 		third, third)
-	subgoal3 := fmt.Sprintf("Subgoal 3: Evaluate and simplify. Evaluating the division yields midsegment length M = %s units.",
+	subgoal3 := fmt.Sprintf("Meta 3: Calcular e simplificar. Calcular a divisão resulta no comprimento da base média M = %s unidades.",
 		answer)
 
 	return generator.Problem{
-		Question:    fmt.Sprintf("A midsegment of a triangle joins the midpoints of two of its sides. The third side is %d units long. How long is the midsegment?", third),
+		Question:    fmt.Sprintf("Uma base média de um triângulo une os pontos médios de dois de seus lados. O terceiro lado mede %d unidades. Qual é o comprimento da base média?", third),
 		Answer:      answer,
 		Explanation: strings.Join([]string{subgoal1, subgoal2, subgoal3}, " "),
 		Facts: map[string]string{
@@ -137,14 +137,14 @@ func (g *isoscelesGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		}
 	}
 
-	subgoal1 := "Subgoal 1: State governing formula. The interior angles of a triangle sum to 180 degrees and the two base angles of an isosceles triangle are congruent: 2\\theta + V = 180^\\circ, giving \\theta = (180^\\circ - V) / 2."
-	subgoal2 := fmt.Sprintf("Subgoal 2: Substitute parameters. For vertex angle V = %d degrees, the remaining sum for both base angles is 180 - %d = %d degrees.",
+	subgoal1 := "Meta 1: Enunciar a fórmula aplicável. Os ângulos internos de um triângulo somam 180 graus e os dois ângulos da base de um triângulo isósceles são congruentes: 2\\theta + V = 180^\\circ, o que dá \\theta = (180^\\circ - V) / 2."
+	subgoal2 := fmt.Sprintf("Meta 2: Substituir os parâmetros. Para o ângulo do vértice V = %d graus, a soma restante para os dois ângulos da base é 180 - %d = %d graus.",
 		vertex, vertex, 180-vertex)
-	subgoal3 := fmt.Sprintf("Subgoal 3: Evaluate and simplify. Dividing by 2 yields each base angle \\theta = %d / 2 = %s degrees.",
+	subgoal3 := fmt.Sprintf("Meta 3: Calcular e simplificar. Dividir por 2 resulta em cada ângulo da base \\theta = %d / 2 = %s graus.",
 		180-vertex, answer)
 
 	return generator.Problem{
-		Question:    fmt.Sprintf("An isosceles triangle has a vertex angle of %d degrees. What is the measure of each base angle, in degrees?", vertex),
+		Question:    fmt.Sprintf("Um triângulo isósceles tem um ângulo do vértice de %d graus. Qual é a medida de cada ângulo da base, em graus?", vertex),
 		Answer:      answer,
 		Explanation: strings.Join([]string{subgoal1, subgoal2, subgoal3}, " "),
 		Facts: map[string]string{
@@ -180,14 +180,14 @@ func (g *cyclicQuadGen) Generate(ctx generator.GeneratorContext) generator.Probl
 		}
 	}
 
-	subgoal1 := "Subgoal 1: State governing formula. Opposite angles of a cyclic quadrilateral inscribed in a circle sum to 180 degrees: \\angle A + \\angle C = 180^\\circ, giving \\angle C = 180^\\circ - \\angle A."
-	subgoal2 := fmt.Sprintf("Subgoal 2: Substitute parameters. For inscribed angle \\angle A = %d degrees, the opposite angle equation gives %d + \\angle C = 180.",
+	subgoal1 := "Meta 1: Enunciar a fórmula aplicável. Os ângulos opostos de um quadrilátero cíclico inscrito em um círculo somam 180 graus: \\angle A + \\angle C = 180^\\circ, o que dá \\angle C = 180^\\circ - \\angle A."
+	subgoal2 := fmt.Sprintf("Meta 2: Substituir os parâmetros. Para o ângulo inscrito \\angle A = %d graus, a equação do ângulo oposto dá %d + \\angle C = 180.",
 		a, a)
-	subgoal3 := fmt.Sprintf("Subgoal 3: Evaluate and simplify. Subtracting yields opposite angle \\angle C = 180 - %d = %s degrees.",
+	subgoal3 := fmt.Sprintf("Meta 3: Calcular e simplificar. Subtrair resulta no ângulo oposto \\angle C = 180 - %d = %s graus.",
 		a, answer)
 
 	return generator.Problem{
-		Question:    fmt.Sprintf("A quadrilateral is inscribed in a circle, so its four vertices lie on the circle. One of its angles is %d degrees. What is the measure of the opposite angle, in degrees?", a),
+		Question:    fmt.Sprintf("Um quadrilátero está inscrito em um círculo, então seus quatro vértices estão sobre o círculo. Um de seus ângulos mede %d graus. Qual é a medida do ângulo oposto, em graus?", a),
 		Answer:      answer,
 		Explanation: strings.Join([]string{subgoal1, subgoal2, subgoal3}, " "),
 		Facts: map[string]string{
@@ -218,14 +218,14 @@ func (g *prismVolumeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		}
 	}
 
-	subgoal1 := "Subgoal 1: State governing formula. The volume of a prism equals the product of its base area B and height h: V = B \\cdot h."
-	subgoal2 := fmt.Sprintf("Subgoal 2: Substitute parameters. Substituting base area B = %d square units and height h = %d units gives V = (%d)(%d).",
+	subgoal1 := "Meta 1: Enunciar a fórmula aplicável. O volume de um prisma é igual ao produto da área da base B pela altura h: V = B \\cdot h."
+	subgoal2 := fmt.Sprintf("Meta 2: Substituir os parâmetros. Substituir a área da base B = %d unidades quadradas e a altura h = %d unidades dá V = (%d)(%d).",
 		base, h, base, h)
-	subgoal3 := fmt.Sprintf("Subgoal 3: Evaluate and simplify. Multiplying yields volume V = %s cubic units.",
+	subgoal3 := fmt.Sprintf("Meta 3: Calcular e simplificar. Multiplicar resulta no volume V = %s unidades cúbicas.",
 		answer)
 
 	return generator.Problem{
-		Question:    fmt.Sprintf("A prism has a base of area %d square units and a height of %d units. What is its volume, in cubic units?", base, h),
+		Question:    fmt.Sprintf("Um prisma tem uma base de área %d unidades quadradas e uma altura de %d unidades. Qual é o seu volume, em unidades cúbicas?", base, h),
 		Answer:      answer,
 		Explanation: strings.Join([]string{subgoal1, subgoal2, subgoal3}, " "),
 		Facts: map[string]string{

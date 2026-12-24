@@ -100,11 +100,11 @@ func (g *remainderTheoremGen) Generate(ctx generator.GeneratorContext) generator
 		}
 		v = r*r*r + a*r*r + b*r + c
 		ansStr := strconv.Itoa(v)
-		q = fmt.Sprintf("What is the remainder when \\(p(x) = x^3 %+dx^2 %+dx %+d\\) is divided by \\(x - %d\\)?", a, b, c, r)
+		q = fmt.Sprintf("Qual é o resto quando \\(p(x) = x^3 %+dx^2 %+dx %+d\\) é dividido por \\(x - %d\\)?", a, b, c, r)
 		if v == a || v == -a || v == b || v == -b || v == c || v == -c || v == r || v == -r || containsWord(q, ansStr) {
 			continue
 		}
-		ex = fmt.Sprintf("By the Polynomial Remainder Theorem, the remainder when dividing a polynomial \\(p(x)\\) by a linear factor \\(x - r\\) is equal to \\(p(r)\\). Set \\(x = %d\\) and substitute into \\(p(x)\\): \\(p(%d) = (%d)^3 + (%d)(%d)^2 + (%d)(%d) + (%d)\\). Compute each power and sum terms: \\(%d + (%d) + (%d) + (%d) = %d\\). The remainder is %d.",
+		ex = fmt.Sprintf("Pelo Teorema do resto, o resto da divisão de um polinômio \\(p(x)\\) por um fator linear \\(x - r\\) é igual a \\(p(r)\\). Faça \\(x = %d\\) e substitua em \\(p(x)\\): \\(p(%d) = (%d)^3 + (%d)(%d)^2 + (%d)(%d) + (%d)\\). Calcule cada potência e some os termos: \\(%d + (%d) + (%d) + (%d) = %d\\). O resto é %d.",
 			r, r, r, a, r, b, r, c, r*r*r, a*r*r, b*r, c, v, v)
 		break
 	}
@@ -140,11 +140,11 @@ func (g *rationalRootsGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		divL = divisors(lead)
 		n = divC * divL
 		ansStr := strconv.Itoa(n)
-		q = fmt.Sprintf("A polynomial has leading coefficient %d and constant term %d, both non-zero. How many possible rational roots does the rational-root theorem give, before any are discarded?", lead, constant)
+		q = fmt.Sprintf("Um polinômio tem coeficiente líder %d e termo constante %d, ambos não nulos. Quantas raízes racionais possíveis o teorema das raízes racionais fornece, antes de descartar alguma?", lead, constant)
 		if n == lead || n == constant || containsWord(q, ansStr) {
 			continue
 		}
-		ex = fmt.Sprintf("By the Rational Root Theorem, any candidate rational root in lowest terms \\(p/q\\) requires that \\(p\\) divides the constant term and \\(q\\) divides the leading coefficient. Find positive divisor counts for constant term %d (which has %d divisors) and leading coefficient %d (which has %d divisors). Multiply divisor counts to determine total possible magnitude pairings: \\(%d \\times %d = %d\\).",
+		ex = fmt.Sprintf("Pelo Teorema das raízes racionais, qualquer candidato a raiz racional na forma irredutível \\(p/q\\) exige que \\(p\\) divida o termo constante e \\(q\\) divida o coeficiente líder. Encontre as quantidades de divisores positivos do termo constante %d (que tem %d divisores) e do coeficiente líder %d (que tem %d divisores). Multiplique as quantidades de divisores para determinar o total de pares de módulos possíveis: \\(%d \\times %d = %d\\).",
 			constant, divC, lead, divL, divC, divL, n)
 		break
 	}
@@ -170,9 +170,9 @@ func (g *rationalAsymptoteGen) Generate(ctx generator.GeneratorContext) generato
 	d := 1 + rand.Intn(2)
 	e := d * smallInt(1, 4+int(ctx.Difficulty*4))
 	return generator.Problem{
-		Question: fmt.Sprintf("Where is the vertical asymptote of \\(f(x) = \\frac{%dx + %d}{%dx - %d}\\)?", a, b, d, e),
+		Question: fmt.Sprintf("Onde está a assíntota vertical de \\(f(x) = \\frac{%dx + %d}{%dx - %d}\\)?", a, b, d, e),
 		Answer:   fmt.Sprintf("%d", e/d),
-		Explanation: fmt.Sprintf("The vertical asymptote is where the denominator vanishes and the numerator does not: %dx - %d = 0 gives x = %d.",
+		Explanation: fmt.Sprintf("A assíntota vertical ocorre onde o denominador se anula e o numerador não: %dx - %d = 0 dá x = %d.",
 			d, e, e/d),
 		Facts: map[string]string{"x": fmt.Sprintf("%d", e/d)},
 	}
@@ -208,11 +208,11 @@ func (g *expEquationGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			v *= base
 		}
 		ansStr := strconv.Itoa(k)
-		q = fmt.Sprintf("Solve \\(%d^x = %d\\) for \\(x\\).", base, v)
+		q = fmt.Sprintf("Resolva \\(%d^x = %d\\) para \\(x\\).", base, v)
 		if k == base || k == v || containsWord(q, ansStr) {
 			continue
 		}
-		ex = fmt.Sprintf("For exponential equations with identical bases \\(b^u = b^w\\) where \\(b > 0\\) and \\(b \\neq 1\\), the exponents must be equal: \\(u = w\\). Express the right-hand side %d as an exact power with base %d: \\(%d = %d^{%d}\\), transforming the equation to \\(%d^x = %d^{%d}\\). Equate the exponents to obtain the solution: \\(x = %d\\).",
+		ex = fmt.Sprintf("Para equações exponenciais com bases idênticas \\(b^u = b^w\\) em que \\(b > 0\\) e \\(b \\neq 1\\), os expoentes devem ser iguais: \\(u = w\\). Expresse o lado direito %d como uma potência exata de base %d: \\(%d = %d^{%d}\\), transformando a equação em \\(%d^x = %d^{%d}\\). Iguale os expoentes para obter a solução: \\(x = %d\\).",
 			v, base, v, base, k, base, base, k, k)
 		break
 	}
@@ -258,11 +258,11 @@ func (g *logEvaluateGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			v *= base
 		}
 		ansStr := strconv.Itoa(k)
-		q = fmt.Sprintf("Evaluate \\(\\log_{%d} %d\\).", base, v)
+		q = fmt.Sprintf("Calcule \\(\\log_{%d} %d\\).", base, v)
 		if k == base || k == v || containsWord(q, ansStr) {
 			continue
 		}
-		ex = fmt.Sprintf("The logarithmic function is the inverse of exponentiation: \\(\\log_b(y) = x\\) if and only if \\(b^x = y\\), with property \\(\\log_b(b^k) = k\\). Rewrite argument %d as a power of base %d: \\(%d = %d^{%d}\\), yielding \\(\\log_{%d}(%d^{%d})\\). Apply the inverse identity \\(\\log_b(b^k) = k\\) to evaluate \\(\\log_{%d}(%d^{%d}) = %d\\).",
+		ex = fmt.Sprintf("A função logarítmica é a inversa da exponenciação: \\(\\log_b(y) = x\\) se e somente se \\(b^x = y\\), com a propriedade \\(\\log_b(b^k) = k\\). Reescreva o argumento %d como uma potência de base %d: \\(%d = %d^{%d}\\), obtendo \\(\\log_{%d}(%d^{%d})\\). Aplique a identidade inversa \\(\\log_b(b^k) = k\\) para calcular \\(\\log_{%d}(%d^{%d}) = %d\\).",
 			v, base, v, base, k, base, base, k, base, base, k, k)
 		break
 	}
@@ -296,9 +296,9 @@ func (g *growthModelGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		v *= factor
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("A culture starts with %d bacteria and %s every %d hours. How many are there after %d hours?", start, word, hours, hours*periods),
+		Question: fmt.Sprintf("Uma cultura começa com %d bactérias e %s a cada %d horas. Quantas há após %d horas?", start, word, hours, hours*periods),
 		Answer:   fmt.Sprintf("%d", v),
-		Explanation: fmt.Sprintf("The population multiplies by %d once per %d hours, and %d hours is %d such periods, so it is %d * %d^%d = %d.",
+		Explanation: fmt.Sprintf("A população multiplica-se por %d uma vez a cada %d horas, e %d horas correspondem a %d desses períodos, então é %d * %d^%d = %d.",
 			factor, hours, hours*periods, periods, start, factor, periods, v),
 		Facts: map[string]string{"population": fmt.Sprintf("%d", v)},
 	}
@@ -315,9 +315,9 @@ func (g *inverseValueGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	// f(x) = a x + b, so f^-1(y) = (y - b)/a; k is the offset so the value is whole.
 	y := a*k + b
 	return generator.Problem{
-		Question: fmt.Sprintf("The function \\(f(x) = %dx + %d\\) is one-to-one, so it has an inverse. Evaluate \\(f^{-1}(%d)\\).", a, b, y),
+		Question: fmt.Sprintf("A função \\(f(x) = %dx + %d\\) é injetora, então tem inversa. Calcule \\(f^{-1}(%d)\\).", a, b, y),
 		Answer:   fmt.Sprintf("%d", k),
-		Explanation: fmt.Sprintf("Solve %dx + %d = %d: the inverse undoes the operations in reverse order, so x = (%d - %d)/%d = %d.",
+		Explanation: fmt.Sprintf("Resolva %dx + %d = %d: a inversa desfaz as operações na ordem inversa, então x = (%d - %d)/%d = %d.",
 			a, b, y, y, b, a, k),
 		Facts: map[string]string{"value": fmt.Sprintf("%d", k)},
 	}
@@ -357,12 +357,12 @@ func (g *circleRadiusGen) Generate(ctx generator.GeneratorContext) generator.Pro
 			continue
 		}
 		ansStr := strconv.Itoa(radius)
-		q = fmt.Sprintf("The circle \\(x^2 + y^2 %+dx %+dy %+d = 0\\) has radius \\(r\\). Find \\(r\\).", 2*p, 2*qCoord, f)
+		q = fmt.Sprintf("A circunferência \\(x^2 + y^2 %+dx %+dy %+d = 0\\) tem raio \\(r\\). Encontre \\(r\\).", 2*p, 2*qCoord, f)
 		if radius == 2*p || radius == -2*p || radius == 2*qCoord || radius == -2*qCoord || radius == f || radius == -f || containsWord(q, ansStr) {
 			continue
 		}
 		h, k := -p, -qCoord
-		ex = fmt.Sprintf("The standard equation of a circle is \\((x - h)^2 + (y - k)^2 = r^2\\). Expanding gives \\(x^2 + y^2 - 2hx - 2ky + (h^2 + k^2 - r^2) = 0\\), so \\(r = \\sqrt{h^2 + k^2 - F}\\). Identify center coordinates \\(h = %d\\), \\(k = %d\\) from linear terms and constant \\(F = %d\\): \\(r^2 = (%d)^2 + (%d)^2 - (%d)\\). Evaluate the squares and subtract constant: \\(r^2 = %d + %d - (%d) = %d\\). Taking the square root gives \\(r = \\sqrt{%d} = %d\\).",
+		ex = fmt.Sprintf("A equação padrão (reduzida) de uma circunferência é \\((x - h)^2 + (y - k)^2 = r^2\\). Expandindo, obtém-se \\(x^2 + y^2 - 2hx - 2ky + (h^2 + k^2 - r^2) = 0\\), então \\(r = \\sqrt{h^2 + k^2 - F}\\). Identifique as coordenadas do centro \\(h = %d\\), \\(k = %d\\) a partir dos termos lineares e a constante \\(F = %d\\): \\(r^2 = (%d)^2 + (%d)^2 - (%d)\\). Calcule os quadrados e subtraia a constante: \\(r^2 = %d + %d - (%d) = %d\\). Extraindo a raiz quadrada, obtém-se \\(r = \\sqrt{%d} = %d\\).",
 			h, k, f, h, k, f, h*h, k*k, f, radius*radius, radius*radius, radius)
 		break
 	}

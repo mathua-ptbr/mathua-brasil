@@ -27,9 +27,9 @@ func (g *similarRatioGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	a := 3 + rand.Intn(5+int(ctx.Difficulty*15))
 	ans := k * a
 	return generator.Problem{
-		Question: fmt.Sprintf("Two triangles are similar: the ratio of a side of the larger to the corresponding side of the smaller is %d. If that side of the smaller triangle is %d, how long is the corresponding side of the larger?", k, a),
+		Question: fmt.Sprintf("Dois triângulos são semelhantes: a razão entre um lado do maior e o lado correspondente do menor é %d. Se esse lado do triângulo menor mede %d, qual é o comprimento do lado correspondente do maior?", k, a),
 		Answer:   fmt.Sprintf("%d", ans),
-		Explanation: fmt.Sprintf("Subgoal 1: State governing formula. In similar figures with scale ratio k : 1, corresponding sides satisfy s_large = k * s_small. Subgoal 2: Substitute parameters. Substitute scale ratio k = %d and smaller side s_small = %d: s_large = %d * %d. Subgoal 3: Evaluate and simplify. Multiply to find s_large = %d.",
+		Explanation: fmt.Sprintf("Meta 1: Enunciar a fórmula que rege o problema. Em figuras semelhantes com razão de semelhança k : 1, os lados correspondentes satisfazem s_maior = k * s_menor. Meta 2: Substituir os parâmetros. Substitua a razão de semelhança k = %d e o lado menor s_menor = %d: s_maior = %d * %d. Meta 3: Calcular e simplificar. Multiplique para encontrar s_maior = %d.",
 			k, a, k, a, ans),
 		Facts: map[string]string{
 			"side":   fmt.Sprintf("%d", ans),
@@ -53,9 +53,9 @@ func (g *similarMissingSideGen) Generate(ctx generator.GeneratorContext) generat
 	}
 	ans := k * a
 	return generator.Problem{
-		Question: fmt.Sprintf("Two similar triangles have corresponding sides in the ratio %d to 1. In the smaller triangle, one side is %d and another is %d. What is the length, in the larger triangle, of the side corresponding to the %d?", k, a, b, a),
+		Question: fmt.Sprintf("Dois triângulos semelhantes têm lados correspondentes na razão de %d para 1. No triângulo menor, um lado mede %d e outro mede %d. Qual é o comprimento, no triângulo maior, do lado correspondente ao %d?", k, a, b, a),
 		Answer:   fmt.Sprintf("%d", ans),
-		Explanation: fmt.Sprintf("Subgoal 1: State governing formula. Corresponding sides of similar triangles are proportional: s_large = k * s_small. Subgoal 2: Substitute parameters. Substitute ratio k = %d and corresponding side s_small = %d (with non-corresponding side %d): s_large = %d * %d. Subgoal 3: Evaluate and simplify. Multiply to find s_large = %d.",
+		Explanation: fmt.Sprintf("Meta 1: Enunciar a fórmula que rege o problema. Os lados correspondentes de triângulos semelhantes são proporcionais: s_maior = k * s_menor. Meta 2: Substituir os parâmetros. Substitua a razão k = %d e o lado correspondente s_menor = %d (com o lado não correspondente %d): s_maior = %d * %d. Meta 3: Calcular e simplificar. Multiplique para encontrar s_maior = %d.",
 			k, a, b, k, a, ans),
 		Facts: map[string]string{
 			"side":   fmt.Sprintf("%d", ans),
@@ -80,9 +80,9 @@ func (g *dilationGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		orig := k * l
 		ans := l
 		return generator.Problem{
-			Question: fmt.Sprintf("A segment of length %d is dilated by a factor of 1/%d about a point. How long is its image?", orig, k),
+			Question: fmt.Sprintf("Um segmento de comprimento %d é dilatado por um fator de 1/%d em relação a um ponto. Qual é o comprimento de sua imagem?", orig, k),
 			Answer:   fmt.Sprintf("%d", ans),
-			Explanation: fmt.Sprintf("Subgoal 1: State governing formula. A dilation with scale factor r transforms segment length L into image length L' = r * L. Subgoal 2: Substitute parameters. Substitute original length L = %d and scale factor r = 1/%d: L' = (1/%d) * %d = %d / %d. Subgoal 3: Evaluate and simplify. Divide to find image length L' = %d.",
+			Explanation: fmt.Sprintf("Meta 1: Enunciar a fórmula que rege o problema. Uma dilatação com fator de escala r transforma o comprimento do segmento L no comprimento da imagem L' = r * L. Meta 2: Substituir os parâmetros. Substitua o comprimento original L = %d e o fator de escala r = 1/%d: L' = (1/%d) * %d = %d / %d. Meta 3: Calcular e simplificar. Divida para encontrar o comprimento da imagem L' = %d.",
 				orig, k, k, orig, orig, k, ans),
 			Facts: map[string]string{
 				"length": fmt.Sprintf("%d", ans),
@@ -94,9 +94,9 @@ func (g *dilationGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	// Enlarge by k
 	ans := k * l
 	return generator.Problem{
-		Question: fmt.Sprintf("A segment of length %d is dilated by a factor of %d about a point. How long is its image?", l, k),
+		Question: fmt.Sprintf("Um segmento de comprimento %d é dilatado por um fator de %d em relação a um ponto. Qual é o comprimento de sua imagem?", l, k),
 		Answer:   fmt.Sprintf("%d", ans),
-		Explanation: fmt.Sprintf("Subgoal 1: State governing formula. A dilation with scale factor k transforms segment length L into image length L' = k * L. Subgoal 2: Substitute parameters. Substitute original length L = %d and scale factor k = %d: L' = %d * %d. Subgoal 3: Evaluate and simplify. Multiply to find image length L' = %d.",
+		Explanation: fmt.Sprintf("Meta 1: Enunciar a fórmula que rege o problema. Uma dilatação com fator de escala k transforma o comprimento do segmento L no comprimento da imagem L' = k * L. Meta 2: Substituir os parâmetros. Substitua o comprimento original L = %d e o fator de escala k = %d: L' = %d * %d. Meta 3: Calcular e simplificar. Multiplique para encontrar o comprimento da imagem L' = %d.",
 			l, k, k, l, ans),
 		Facts: map[string]string{
 			"length": fmt.Sprintf("%d", ans),
@@ -112,9 +112,9 @@ func (g *interiorAnglesGen) Generate(ctx generator.GeneratorContext) generator.P
 	n := 3 + rand.Intn(6+int(ctx.Difficulty*20))
 	sum := 180 * (n - 2)
 	return generator.Problem{
-		Question: fmt.Sprintf("What is the sum of the interior angles of a polygon with %d sides, in degrees?", n),
+		Question: fmt.Sprintf("Qual é a soma dos ângulos internos de um polígono com %d lados, em graus?", n),
 		Answer:   fmt.Sprintf("%d", sum),
-		Explanation: fmt.Sprintf("Subgoal 1: State governing formula. The sum of interior angles of an n-sided polygon is S = (n - 2) * 180 degrees. Subgoal 2: Substitute parameters. Substitute side count n = %d: S = (%d - 2) * 180 = %d * 180. Subgoal 3: Evaluate and simplify. Multiply to find S = %d degrees.",
+		Explanation: fmt.Sprintf("Meta 1: Enunciar a fórmula que rege o problema. A soma dos ângulos internos de um polígono de n lados é S = (n - 2) * 180 graus. Meta 2: Substituir os parâmetros. Substitua o número de lados n = %d: S = (%d - 2) * 180 = %d * 180. Meta 3: Calcular e simplificar. Multiplique para encontrar S = %d graus.",
 			n, n, n-2, sum),
 		Facts: map[string]string{
 			"sum":   fmt.Sprintf("%d", sum),
@@ -137,9 +137,9 @@ func (g *exteriorAngleGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	n := pool[rand.Intn(len(pool))]
 	ans := 360 / n
 	return generator.Problem{
-		Question: fmt.Sprintf("What is the measure, in degrees, of one exterior angle of a regular polygon with %d sides?", n),
+		Question: fmt.Sprintf("Qual é a medida, em graus, de um ângulo externo de um polígono regular com %d lados?", n),
 		Answer:   fmt.Sprintf("%d", ans),
-		Explanation: fmt.Sprintf("Subgoal 1: State governing formula. The exterior angles of any regular polygon with n sides sum to 360 degrees, so each exterior angle is theta = 360 / n degrees. Subgoal 2: Substitute parameters. Substitute number of sides n = %d: theta = 360 / %d. Subgoal 3: Evaluate and simplify. Divide to find theta = %d degrees.",
+		Explanation: fmt.Sprintf("Meta 1: Enunciar a fórmula que rege o problema. Os ângulos externos de qualquer polígono regular de n lados somam 360 graus, então cada ângulo externo é theta = 360 / n graus. Meta 2: Substituir os parâmetros. Substitua o número de lados n = %d: theta = 360 / %d. Meta 3: Calcular e simplificar. Divida para encontrar theta = %d graus.",
 			n, n, ans),
 		Facts: map[string]string{
 			"angle": fmt.Sprintf("%d", ans),
@@ -156,9 +156,9 @@ func (g *inscribedAngleGen) Generate(ctx generator.GeneratorContext) generator.P
 	central := 2 * half
 	ans := half
 	return generator.Problem{
-		Question: fmt.Sprintf("An inscribed angle in a circle subtends an arc whose central angle is %d degrees. What is the measure of the inscribed angle, in degrees?", central),
+		Question: fmt.Sprintf("Um ângulo inscrito em um círculo subentende um arco cujo ângulo central mede %d graus. Qual é a medida do ângulo inscrito, em graus?", central),
 		Answer:   fmt.Sprintf("%d", ans),
-		Explanation: fmt.Sprintf("Subgoal 1: State governing formula. By the inscribed angle theorem, an inscribed angle measures half its intercepted central angle: theta_inscribed = (1/2) * theta_central. Subgoal 2: Substitute parameters. Substitute central angle theta_central = %d degrees: theta_inscribed = %d / 2. Subgoal 3: Evaluate and simplify. Divide by 2 to find theta_inscribed = %d degrees.",
+		Explanation: fmt.Sprintf("Meta 1: Enunciar a fórmula que rege o problema. Pelo teorema do ângulo inscrito, um ângulo inscrito mede metade do ângulo central correspondente: theta_inscrito = (1/2) * theta_central. Meta 2: Substituir os parâmetros. Substitua o ângulo central theta_central = %d graus: theta_inscrito = %d / 2. Meta 3: Calcular e simplificar. Divida por 2 para encontrar theta_inscrito = %d graus.",
 			central, central, ans),
 		Facts: map[string]string{
 			"angle":   fmt.Sprintf("%d", ans),
@@ -179,9 +179,9 @@ func (g *chordGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	radius := hyp
 	chord := 2 * halfChord
 	return generator.Problem{
-		Question: fmt.Sprintf("A chord of a circle lies %d units from the centre with a circle radius of %d. How long is the chord?", distance, radius),
+		Question: fmt.Sprintf("Uma corda de um círculo está a %d unidades do centro, com raio do círculo de %d. Qual é o comprimento da corda?", distance, radius),
 		Answer:   fmt.Sprintf("%d", chord),
-		Explanation: fmt.Sprintf("Subgoal 1: State governing formula. The perpendicular from circle center to a chord bisects the chord, forming a right triangle with radius r as hypotenuse, distance d as one leg and half-chord h as the other leg: d^2 + h^2 = r^2, so h = sqrt(r^2 - d^2) and chord length is c = 2h. Subgoal 2: Substitute parameters. Substitute distance d = %d and radius r = %d: h = sqrt(%d^2 - %d^2) = sqrt(%d - %d) = sqrt(%d). Subgoal 3: Evaluate and simplify. Calculate half-chord h = %d, then double it to find chord length c = 2 * %d = %d.",
+		Explanation: fmt.Sprintf("Meta 1: Enunciar a fórmula que rege o problema. A perpendicular do centro do círculo a uma corda bissecta a corda, formando um triângulo retângulo com o raio r como hipotenusa, a distância d como um cateto e a metade da corda h como o outro cateto: d^2 + h^2 = r^2, então h = sqrt(r^2 - d^2) e o comprimento da corda é c = 2h. Meta 2: Substituir os parâmetros. Substitua a distância d = %d e o raio r = %d: h = sqrt(%d^2 - %d^2) = sqrt(%d - %d) = sqrt(%d). Meta 3: Calcular e simplificar. Calcule a metade da corda h = %d, depois dobre para encontrar o comprimento da corda c = 2 * %d = %d.",
 			distance, radius, radius, distance, radius*radius, distance*distance, radius*radius-distance*distance, halfChord, halfChord, chord),
 		Facts: map[string]string{
 			"chord":    fmt.Sprintf("%d", chord),
@@ -203,9 +203,9 @@ func (g *specialRightGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		}
 		c := 2 * a
 		return generator.Problem{
-			Question: fmt.Sprintf("A 30-60-90 triangle has its shortest leg %d units long. How long is the hypotenuse?", a),
+			Question: fmt.Sprintf("Um triângulo 30-60-90 tem seu menor cateto medindo %d unidades. Qual é o comprimento da hipotenusa?", a),
 			Answer:   fmt.Sprintf("%d", c),
-			Explanation: fmt.Sprintf("Subgoal 1: State governing formula. In a 30-60-90 special right triangle, side ratios are 1 : sqrt(3) : 2, so the hypotenuse is twice the shortest leg: c = 2a. Subgoal 2: Substitute parameters. Substitute shortest leg a = %d: c = 2 * %d. Subgoal 3: Evaluate and simplify. Multiply to find hypotenuse c = %d.",
+			Explanation: fmt.Sprintf("Meta 1: Enunciar a fórmula que rege o problema. Em um triângulo retângulo especial 30-60-90, as razões entre os lados são 1 : sqrt(3) : 2, então a hipotenusa é o dobro do menor cateto: c = 2a. Meta 2: Substituir os parâmetros. Substitua o menor cateto a = %d: c = 2 * %d. Meta 3: Calcular e simplificar. Multiplique para encontrar a hipotenusa c = %d.",
 				a, a, c),
 			Facts: map[string]string{
 				"hypotenuse": fmt.Sprintf("%d", c),
@@ -222,9 +222,9 @@ func (g *specialRightGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	c := 2 * half
 	a := half
 	return generator.Problem{
-		Question: fmt.Sprintf("A 30-60-90 triangle has a hypotenuse %d units long. How long is its shortest leg?", c),
+		Question: fmt.Sprintf("Um triângulo 30-60-90 tem hipotenusa medindo %d unidades. Qual é o comprimento do seu menor cateto?", c),
 		Answer:   fmt.Sprintf("%d", a),
-		Explanation: fmt.Sprintf("Subgoal 1: State governing formula. In a 30-60-90 special right triangle, the shortest leg opposite the 30 degree angle is half the hypotenuse: a = c / 2. Subgoal 2: Substitute parameters. Substitute hypotenuse c = %d: a = %d / 2. Subgoal 3: Evaluate and simplify. Divide to find shortest leg a = %d.",
+		Explanation: fmt.Sprintf("Meta 1: Enunciar a fórmula que rege o problema. Em um triângulo retângulo especial 30-60-90, o menor cateto, oposto ao ângulo de 30 graus, é metade da hipotenusa: a = c / 2. Meta 2: Substituir os parâmetros. Substitua a hipotenusa c = %d: a = %d / 2. Meta 3: Calcular e simplificar. Divida para encontrar o menor cateto a = %d.",
 			c, c, a),
 		Facts: map[string]string{
 			"hypotenuse": fmt.Sprintf("%d", c),

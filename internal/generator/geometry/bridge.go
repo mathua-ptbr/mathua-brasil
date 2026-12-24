@@ -37,12 +37,12 @@ func (g *geoBridgeGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	case "transversal":
 		switch o {
 		case 1:
-			return geoProb(o, fmt.Sprintf("Two parallel lines are cut by a transversal. One interior angle measures %d degrees. What is the measure of its alternate interior angle? (enter a number)", a), strconv.Itoa(a), fmt.Sprintf("Alternate interior angles are equal when the lines are parallel, so the angle is %d degrees.", a))
+			return geoProb(o, fmt.Sprintf("Duas retas paralelas são cortadas por uma transversal. Um ângulo interno mede %d graus. Qual é a medida do seu ângulo alterno interno? (digite um número)", a), strconv.Itoa(a), fmt.Sprintf("Ângulos alternos internos são iguais quando as retas são paralelas, então o ângulo é %d graus.", a))
 		case 2:
 			ans := 180 - a
-			return geoProb(o, fmt.Sprintf("Two parallel lines are cut by a transversal. One interior angle measures %d degrees. What is the same-side interior angle? (enter a number)", a), strconv.Itoa(ans), fmt.Sprintf("Same-side interior angles are supplementary: 180 - %d = %d.", a, ans))
+			return geoProb(o, fmt.Sprintf("Duas retas paralelas são cortadas por uma transversal. Um ângulo interno mede %d graus. Qual é o ângulo colateral interno? (digite um número)", a), strconv.Itoa(ans), fmt.Sprintf("Ângulos colaterais internos são suplementares: 180 - %d = %d.", a, ans))
 		default:
-			return geoProb(o, fmt.Sprintf("Two parallel lines are cut by a transversal. One angle measures %d degrees. What is its corresponding angle? (enter a number)", a), strconv.Itoa(a), fmt.Sprintf("Corresponding angles are equal, so the angle is %d degrees.", a))
+			return geoProb(o, fmt.Sprintf("Duas retas paralelas são cortadas por uma transversal. Um ângulo mede %d graus. Qual é o seu ângulo correspondente? (digite um número)", a), strconv.Itoa(a), fmt.Sprintf("Ângulos correspondentes são iguais, então o ângulo é %d graus.", a))
 		}
 	case "congruence":
 		switch o {
@@ -50,19 +50,19 @@ func (g *geoBridgeGen) Generate(ctx generator.GeneratorContext) generator.Proble
 			p := 20 + rand.Intn(60)
 			q := 30 + rand.Intn(50)
 			ans := 180 - p - q
-			return geoProb(o, fmt.Sprintf("A triangle has angles %d degrees and %d degrees. What is the third angle? (enter a number)", p, q), strconv.Itoa(ans), fmt.Sprintf("The angles sum to 180: 180 - %d - %d = %d.", p, q, ans))
+			return geoProb(o, fmt.Sprintf("Um triângulo tem ângulos de %d graus e %d graus. Qual é o terceiro ângulo? (digite um número)", p, q), strconv.Itoa(ans), fmt.Sprintf("Os ângulos somam 180: 180 - %d - %d = %d.", p, q, ans))
 		case 2:
-			return geoProb(o, fmt.Sprintf("Two triangles are congruent. One has a side of length %d. What is the corresponding side of the other? (enter a number)", b), strconv.Itoa(b), "Corresponding sides of congruent triangles are equal.")
+			return geoProb(o, fmt.Sprintf("Dois triângulos são congruentes. Um deles tem um lado de comprimento %d. Qual é o lado correspondente do outro? (digite um número)", b), strconv.Itoa(b), "Lados correspondentes de triângulos congruentes são iguais.")
 		default:
 			ans := 3*b + 2
-			return geoProb(o, fmt.Sprintf("A triangle has sides %d, %d and %d. A congruent triangle is formed. What is its perimeter? (enter a number)", b, b+1, b+1), strconv.Itoa(ans), fmt.Sprintf("Congruent triangles have equal perimeters: %d + %d + %d = %d.", b, b+1, b+1, ans))
+			return geoProb(o, fmt.Sprintf("Um triângulo tem lados %d, %d e %d. Forma-se um triângulo congruente. Qual é o seu perímetro? (digite um número)", b, b+1, b+1), strconv.Itoa(ans), fmt.Sprintf("Triângulos congruentes têm perímetros iguais: %d + %d + %d = %d.", b, b+1, b+1, ans))
 		}
 	case "pyth_converse":
 		triples := [][3]int{{3, 4, 5}, {5, 12, 13}, {6, 8, 10}, {8, 15, 17}, {7, 24, 25}, {9, 12, 15}}
 		switch o {
 		case 1:
 			t := triples[rand.Intn(len(triples))]
-			return geoProb(o, fmt.Sprintf("A triangle has sides %d, %d and %d. Is it a right triangle? (enter 1 for yes and 0 for no)", t[0], t[1], t[2]), "1", fmt.Sprintf("The largest square %d^2 equals %d^2 + %d^2, so the triangle is right.", t[2], t[0], t[1]))
+			return geoProb(o, fmt.Sprintf("Um triângulo tem lados %d, %d e %d. É um triângulo retângulo? (digite 1 para sim e 0 para não)", t[0], t[1], t[2]), "1", fmt.Sprintf("O maior quadrado %d^2 é igual a %d^2 + %d^2, então o triângulo é retângulo.", t[2], t[0], t[1]))
 		case 2:
 			p := 2 + rand.Intn(6)
 			q := p + 1 + rand.Intn(3)
@@ -73,78 +73,78 @@ func (g *geoBridgeGen) Generate(ctx generator.GeneratorContext) generator.Proble
 			} else if r*r < p*p+q*q {
 				code = 2
 			}
-			return geoProb(o, fmt.Sprintf("A triangle has sides %d, %d and %d. Classify it: enter 1 for right, 2 for acute and 3 for obtuse.", p, q, r), strconv.Itoa(code), fmt.Sprintf("Compare %d^2 with %d^2 + %d^2. The code is %d.", r, p, q, code))
+			return geoProb(o, fmt.Sprintf("Um triângulo tem lados %d, %d e %d. Classifique-o: digite 1 para retângulo, 2 para acutângulo e 3 para obtusângulo.", p, q, r), strconv.Itoa(code), fmt.Sprintf("Compare %d^2 com %d^2 + %d^2. O código é %d.", r, p, q, code))
 		default:
 			t := triples[rand.Intn(len(triples))]
-			return geoProb(o, fmt.Sprintf("A right triangle has legs %d and %d. What is the hypotenuse? (enter a number)", t[0], t[1]), strconv.Itoa(t[2]), fmt.Sprintf("The hypotenuse is %d because %d^2 + %d^2 = %d^2.", t[2], t[0], t[1], t[2]))
+			return geoProb(o, fmt.Sprintf("Um triângulo retângulo tem catetos %d e %d. Qual é a hipotenusa? (digite um número)", t[0], t[1]), strconv.Itoa(t[2]), fmt.Sprintf("A hipotenusa é %d porque %d^2 + %d^2 = %d^2.", t[2], t[0], t[1], t[2]))
 		}
 	case "special45":
 		switch o {
 		case 1:
 			k := 1 + rand.Intn(9)
-			return geoProb(o, fmt.Sprintf("A 45-45-90 triangle has legs of length %d. What is the square of its hypotenuse? (enter a number)", k), strconv.Itoa(2*k*k), fmt.Sprintf("The hypotenuse is %d root 2, so its square is 2 x %d^2 = %d.", k, k, 2*k*k))
+			return geoProb(o, fmt.Sprintf("Um triângulo 45-45-90 tem catetos de comprimento %d. Qual é o quadrado da sua hipotenusa? (digite um número)", k), strconv.Itoa(2*k*k), fmt.Sprintf("A hipotenusa é %d raiz de 2, então seu quadrado é 2 x %d^2 = %d.", k, k, 2*k*k))
 		case 2:
 			k := 2 * (1 + rand.Intn(5))
-			return geoProb(o, fmt.Sprintf("A 45-45-90 triangle has legs of length %d. What is its area? (enter a number)", k), strconv.Itoa(k*k/2), fmt.Sprintf("The area is half the product of the legs: %d x %d / 2 = %d.", k, k, k*k/2))
+			return geoProb(o, fmt.Sprintf("Um triângulo 45-45-90 tem catetos de comprimento %d. Qual é a sua área? (digite um número)", k), strconv.Itoa(k*k/2), fmt.Sprintf("A área é metade do produto dos catetos: %d x %d / 2 = %d.", k, k, k*k/2))
 		default:
 			k := 1 + rand.Intn(9)
-			return geoProb(o, fmt.Sprintf("A 45-45-90 triangle has hypotenuse squared equal to %d. What is the square of each leg? (enter a number)", 2*k*k), strconv.Itoa(k*k), fmt.Sprintf("Each leg squared is half the hypotenuse squared: %d / 2 = %d.", 2*k*k, k*k))
+			return geoProb(o, fmt.Sprintf("Um triângulo 45-45-90 tem hipotenusa ao quadrado igual a %d. Qual é o quadrado de cada cateto? (digite um número)", 2*k*k), strconv.Itoa(k*k), fmt.Sprintf("Cada cateto ao quadrado é metade da hipotenusa ao quadrado: %d / 2 = %d.", 2*k*k, k*k))
 		}
 	case "centroid":
 		switch o {
 		case 1:
 			m := 3 * (1 + rand.Intn(6))
-			return geoProb(o, fmt.Sprintf("A median has length %d. The centroid divides it in the ratio 2 to 1 from the vertex. How far is the vertex from the centroid? (enter a number)", m), strconv.Itoa(2*m/3), fmt.Sprintf("Two thirds of %d is %d.", m, 2*m/3))
+			return geoProb(o, fmt.Sprintf("Uma mediana tem comprimento %d. O baricentro a divide na razão 2 para 1 a partir do vértice. Qual é a distância do vértice ao baricentro? (digite um número)", m), strconv.Itoa(2*m/3), fmt.Sprintf("Dois terços de %d é %d.", m, 2*m/3))
 		case 2:
 			p := rand.Intn(9) - 4
 			q := rand.Intn(9) - 4
 			k := rand.Intn(7) - 3
 			r := 3*k - p - q
-			return geoProb(o, fmt.Sprintf("A triangle has vertices with x-coordinates %d, %d and %d. What is the x-coordinate of its centroid? (enter a number)", p, q, r), strconv.Itoa(k), fmt.Sprintf("The centroid x-coordinate is the average: (%d + %d + %d)/3 = %d.", p, q, r, k))
+			return geoProb(o, fmt.Sprintf("Um triângulo tem vértices com coordenadas x iguais a %d, %d e %d. Qual é a coordenada x do seu baricentro? (digite um número)", p, q, r), strconv.Itoa(k), fmt.Sprintf("A coordenada x do baricentro é a média: (%d + %d + %d)/3 = %d.", p, q, r, k))
 		default:
 			p := rand.Intn(7) - 3
 			q := rand.Intn(7) - 3
 			cy := rand.Intn(7) - 3
 			ans := 3*cy - p - q
-			return geoProb(o, fmt.Sprintf("A triangle has two vertices with y-coordinates %d and %d. Its centroid has y-coordinate %d. What is the y-coordinate of the third vertex? (enter a number)", p, q, cy), strconv.Itoa(ans), fmt.Sprintf("The centroid is the average: 3 x %d = %d + %d + y, so y = %d.", cy, p, q, ans))
+			return geoProb(o, fmt.Sprintf("Um triângulo tem dois vértices com coordenadas y iguais a %d e %d. Seu baricentro tem coordenada y %d. Qual é a coordenada y do terceiro vértice? (digite um número)", p, q, cy), strconv.Itoa(ans), fmt.Sprintf("O baricentro é a média: 3 x %d = %d + %d + y, então y = %d.", cy, p, q, ans))
 		}
 	case "translation":
 		switch o {
 		case 1:
 			dx := rand.Intn(9) - 4
 			ans := x + dx
-			return geoProb(o, fmt.Sprintf("A point (%d, %d) is translated by (%d, %d). What is its new x-coordinate? (enter a number)", x, y, dx, 2), strconv.Itoa(ans), fmt.Sprintf("Add the horizontal component: %d + %d = %d.", x, dx, ans))
+			return geoProb(o, fmt.Sprintf("Um ponto (%d, %d) é transladado por (%d, %d). Qual é a sua nova coordenada x? (digite um número)", x, y, dx, 2), strconv.Itoa(ans), fmt.Sprintf("Some a componente horizontal: %d + %d = %d.", x, dx, ans))
 		case 2:
 			dx := x + 5
-			return geoProb(o, fmt.Sprintf("A point (%d, %d) moves to (%d, %d) under a translation. What is the horizontal component of the translation vector? (enter a number)", x, y, x+dx, y), strconv.Itoa(dx), fmt.Sprintf("Subtract the coordinates: %d - %d = %d.", x+dx, x, dx))
+			return geoProb(o, fmt.Sprintf("Um ponto (%d, %d) se move para (%d, %d) sob uma translação. Qual é a componente horizontal do vetor de translação? (digite um número)", x, y, x+dx, y), strconv.Itoa(dx), fmt.Sprintf("Subtraia as coordenadas: %d - %d = %d.", x+dx, x, dx))
 		default:
 			dy := rand.Intn(9) - 4
 			ans := y + dy
-			return geoProb(o, fmt.Sprintf("A point (%d, %d) is translated by (%d, %d). What is its new y-coordinate? (enter a number)", x, y, 2, dy), strconv.Itoa(ans), fmt.Sprintf("Add the vertical component: %d + %d = %d.", y, dy, ans))
+			return geoProb(o, fmt.Sprintf("Um ponto (%d, %d) é transladado por (%d, %d). Qual é a sua nova coordenada y? (digite um número)", x, y, 2, dy), strconv.Itoa(ans), fmt.Sprintf("Some a componente vertical: %d + %d = %d.", y, dy, ans))
 		}
 	case "reflection":
 		switch o {
 		case 1:
 			ans := -y
-			return geoProb(o, fmt.Sprintf("A point (%d, %d) is reflected across the x-axis. What is its new y-coordinate? (enter a number)", x, y), strconv.Itoa(ans), fmt.Sprintf("Reflecting across the x-axis changes y to -y: -(%d) = %d.", y, ans))
+			return geoProb(o, fmt.Sprintf("Um ponto (%d, %d) é refletido em relação ao eixo x. Qual é a sua nova coordenada y? (digite um número)", x, y), strconv.Itoa(ans), fmt.Sprintf("A reflexão em relação ao eixo x transforma y em -y: -(%d) = %d.", y, ans))
 		case 2:
 			ans := -x
-			return geoProb(o, fmt.Sprintf("A point (%d, %d) is reflected across the y-axis. What is its new x-coordinate? (enter a number)", x, y), strconv.Itoa(ans), fmt.Sprintf("Reflecting across the y-axis changes x to -x: -(%d) = %d.", x, ans))
+			return geoProb(o, fmt.Sprintf("Um ponto (%d, %d) é refletido em relação ao eixo y. Qual é a sua nova coordenada x? (digite um número)", x, y), strconv.Itoa(ans), fmt.Sprintf("A reflexão em relação ao eixo y transforma x em -x: -(%d) = %d.", x, ans))
 		default:
 			ans := y
-			return geoProb(o, fmt.Sprintf("A point (%d, %d) is reflected across the line y = x. What is its new x-coordinate? (enter a number)", x, y), strconv.Itoa(ans), fmt.Sprintf("Reflecting across y = x swaps the coordinates, so the new x-coordinate is the old y-coordinate %d.", y))
+			return geoProb(o, fmt.Sprintf("Um ponto (%d, %d) é refletido em relação à reta y = x. Qual é a sua nova coordenada x? (digite um número)", x, y), strconv.Itoa(ans), fmt.Sprintf("A reflexão em relação a y = x troca as coordenadas, então a nova coordenada x é a antiga coordenada y %d.", y))
 		}
 	case "rotation":
 		switch o {
 		case 1:
 			ans := -y
-			return geoProb(o, fmt.Sprintf("A point (%d, %d) is rotated 90 degrees counterclockwise about the origin. What is its new x-coordinate? (enter a number)", x, y), strconv.Itoa(ans), fmt.Sprintf("A 90 degree counterclockwise turn sends (x, y) to (-y, x), so the new x-coordinate is %d.", ans))
+			return geoProb(o, fmt.Sprintf("Um ponto (%d, %d) é rotacionado 90 graus no sentido anti-horário em torno da origem. Qual é a sua nova coordenada x? (digite um número)", x, y), strconv.Itoa(ans), fmt.Sprintf("Uma rotação de 90 graus no sentido anti-horário leva (x, y) a (-y, x), então a nova coordenada x é %d.", ans))
 		case 2:
 			ans := -x
-			return geoProb(o, fmt.Sprintf("A point (%d, %d) is rotated 180 degrees about the origin. What is its new x-coordinate? (enter a number)", x, y), strconv.Itoa(ans), fmt.Sprintf("A half turn sends (x, y) to (-x, -y), so the new x-coordinate is %d.", ans))
+			return geoProb(o, fmt.Sprintf("Um ponto (%d, %d) é rotacionado 180 graus em torno da origem. Qual é a sua nova coordenada x? (digite um número)", x, y), strconv.Itoa(ans), fmt.Sprintf("Meia volta leva (x, y) a (-x, -y), então a nova coordenada x é %d.", ans))
 		default:
 			ans := y
-			return geoProb(o, fmt.Sprintf("A point (%d, %d) is rotated 270 degrees counterclockwise about the origin. What is its new x-coordinate? (enter a number)", x, y), strconv.Itoa(ans), fmt.Sprintf("A 270 degree counterclockwise turn sends (x, y) to (y, -x), so the new x-coordinate is %d.", ans))
+			return geoProb(o, fmt.Sprintf("Um ponto (%d, %d) é rotacionado 270 graus no sentido anti-horário em torno da origem. Qual é a sua nova coordenada x? (digite um número)", x, y), strconv.Itoa(ans), fmt.Sprintf("Uma rotação de 270 graus no sentido anti-horário leva (x, y) a (y, -x), então a nova coordenada x é %d.", ans))
 		}
 	case "cylinder":
 		switch o {
@@ -152,17 +152,17 @@ func (g *geoBridgeGen) Generate(ctx generator.GeneratorContext) generator.Proble
 			r := 1 + rand.Intn(7)
 			h := 2 + rand.Intn(9)
 			ans := r * r * h
-			return geoProb(o, fmt.Sprintf("A cylinder has radius %d and height %d. What is its volume divided by pi? (enter a number)", r, h), strconv.Itoa(ans), fmt.Sprintf("The volume is pi r squared h, so the coefficient is %d^2 x %d = %d.", r, h, ans))
+			return geoProb(o, fmt.Sprintf("Um cilindro tem raio %d e altura %d. Qual é o seu volume dividido por pi? (digite um número)", r, h), strconv.Itoa(ans), fmt.Sprintf("O volume é pi r ao quadrado h, então o coeficiente é %d^2 x %d = %d.", r, h, ans))
 		case 2:
 			r := 1 + rand.Intn(7)
 			h := 2 + rand.Intn(9)
 			ans := 2 * r * h
-			return geoProb(o, fmt.Sprintf("A cylinder has radius %d and height %d. What is its lateral surface area divided by pi? (enter a number)", r, h), strconv.Itoa(ans), fmt.Sprintf("Lateral area is 2 pi r h, so the coefficient is 2 x %d x %d = %d.", r, h, ans))
+			return geoProb(o, fmt.Sprintf("Um cilindro tem raio %d e altura %d. Qual é a sua área lateral dividida por pi? (digite um número)", r, h), strconv.Itoa(ans), fmt.Sprintf("A área lateral é 2 pi r h, então o coeficiente é 2 x %d x %d = %d.", r, h, ans))
 		default:
 			r := 1 + rand.Intn(6)
 			h := 2 + rand.Intn(9)
 			ans := 2 * r * (r + h)
-			return geoProb(o, fmt.Sprintf("A cylinder has radius %d and height %d. What is its total surface area divided by pi? (enter a number)", r, h), strconv.Itoa(ans), fmt.Sprintf("Total surface is 2 pi r (r + h), so the coefficient is 2 x %d x %d = %d.", r, r+h, ans))
+			return geoProb(o, fmt.Sprintf("Um cilindro tem raio %d e altura %d. Qual é a sua área total dividida por pi? (digite um número)", r, h), strconv.Itoa(ans), fmt.Sprintf("A área total é 2 pi r (r + h), então o coeficiente é 2 x %d x %d = %d.", r, r+h, ans))
 		}
 	case "cone":
 		switch o {
@@ -170,16 +170,16 @@ func (g *geoBridgeGen) Generate(ctx generator.GeneratorContext) generator.Proble
 			r := 3 * (1 + rand.Intn(3))
 			h := 2 + rand.Intn(8)
 			ans := r * r * h / 3
-			return geoProb(o, fmt.Sprintf("A cone has radius %d and height %d. What is its volume divided by pi? (enter a number)", r, h), strconv.Itoa(ans), fmt.Sprintf("Volume is one third pi r squared h, so the coefficient is %d^2 x %d / 3 = %d.", r, h, ans))
+			return geoProb(o, fmt.Sprintf("Um cone tem raio %d e altura %d. Qual é o seu volume dividido por pi? (digite um número)", r, h), strconv.Itoa(ans), fmt.Sprintf("O volume é um terço de pi r ao quadrado h, então o coeficiente é %d^2 x %d / 3 = %d.", r, h, ans))
 		case 2:
 			triples := [][3]int{{3, 4, 5}, {6, 8, 10}, {5, 12, 13}, {8, 15, 17}, {9, 12, 15}}
 			t := triples[rand.Intn(len(triples))]
-			return geoProb(o, fmt.Sprintf("A right cone has radius %d and height %d. What is its slant height? (enter a number)", t[0], t[1]), strconv.Itoa(t[2]), fmt.Sprintf("The slant height satisfies %d^2 + %d^2 = %d^2.", t[0], t[1], t[2]))
+			return geoProb(o, fmt.Sprintf("Um cone reto tem raio %d e altura %d. Qual é a sua geratriz? (digite um número)", t[0], t[1]), strconv.Itoa(t[2]), fmt.Sprintf("A geratriz satisfaz %d^2 + %d^2 = %d^2.", t[0], t[1], t[2]))
 		default:
 			r := 1 + rand.Intn(7)
 			l := 2 + rand.Intn(9)
 			ans := r * l
-			return geoProb(o, fmt.Sprintf("A cone has radius %d and slant height %d. What is its lateral surface area divided by pi? (enter a number)", r, l), strconv.Itoa(ans), fmt.Sprintf("Lateral area is pi r l, so the coefficient is %d x %d = %d.", r, l, ans))
+			return geoProb(o, fmt.Sprintf("Um cone tem raio %d e geratriz %d. Qual é a sua área lateral dividida por pi? (digite um número)", r, l), strconv.Itoa(ans), fmt.Sprintf("A área lateral é pi r l, então o coeficiente é %d x %d = %d.", r, l, ans))
 		}
 	case "sphere":
 		switch o {
@@ -187,14 +187,14 @@ func (g *geoBridgeGen) Generate(ctx generator.GeneratorContext) generator.Proble
 			k := 1 + rand.Intn(6)
 			r := 3 * k
 			ans := 36 * k * k * k
-			return geoProb(o, fmt.Sprintf("A sphere has radius %d. What is its volume divided by pi? (enter a number)", r), strconv.Itoa(ans), fmt.Sprintf("Volume is four thirds pi r cubed, so the coefficient is 4 x %d^3 / 3 = %d.", r, ans))
+			return geoProb(o, fmt.Sprintf("Uma esfera tem raio %d. Qual é o seu volume dividido por pi? (insira um número)", r), strconv.Itoa(ans), fmt.Sprintf("O volume é quatro terços pi r ao cubo, então o coeficiente é 4 x %d^3 / 3 = %d.", r, ans))
 		case 2:
 			r := 1 + rand.Intn(9)
 			ans := 4 * r * r
-			return geoProb(o, fmt.Sprintf("A sphere has radius %d. What is its surface area divided by pi? (enter a number)", r), strconv.Itoa(ans), fmt.Sprintf("Surface area is 4 pi r squared, so the coefficient is 4 x %d^2 = %d.", r, ans))
+			return geoProb(o, fmt.Sprintf("Uma esfera tem raio %d. Qual é a sua área de superfície dividida por pi? (insira um número)", r), strconv.Itoa(ans), fmt.Sprintf("A área de superfície é 4 pi r ao quadrado, então o coeficiente é 4 x %d^2 = %d.", r, ans))
 		default:
 			d := 2 + rand.Intn(15)
-			return geoProb(o, fmt.Sprintf("A sphere has diameter %d. What is its radius? (enter a number)", d), strconv.Itoa(d/2), fmt.Sprintf("The radius is half the diameter: %d / 2 = %d.", d, d/2))
+			return geoProb(o, fmt.Sprintf("Uma esfera tem diâmetro %d. Qual é o seu raio? (insira um número)", d), strconv.Itoa(d/2), fmt.Sprintf("O raio é metade do diâmetro: %d / 2 = %d.", d, d/2))
 		}
 	case "curved":
 		switch o {
@@ -202,16 +202,16 @@ func (g *geoBridgeGen) Generate(ctx generator.GeneratorContext) generator.Proble
 			r := 1 + rand.Intn(7)
 			h := 2 + rand.Intn(9)
 			ans := 2 * r * h
-			return geoProb(o, fmt.Sprintf("A cylinder has radius %d and height %d. What is its curved surface area divided by pi? (enter a number)", r, h), strconv.Itoa(ans), fmt.Sprintf("The curved area is 2 pi r h, so the coefficient is 2 x %d x %d = %d.", r, h, ans))
+			return geoProb(o, fmt.Sprintf("Um cilindro tem raio %d e altura %d. Qual é a sua área lateral dividida por pi? (insira um número)", r, h), strconv.Itoa(ans), fmt.Sprintf("A área lateral é 2 pi r h, então o coeficiente é 2 x %d x %d = %d.", r, h, ans))
 		case 2:
 			r := 1 + rand.Intn(7)
 			l := 2 + rand.Intn(9)
 			ans := r * l
-			return geoProb(o, fmt.Sprintf("A cone has radius %d and slant height %d. What is its curved surface area divided by pi? (enter a number)", r, l), strconv.Itoa(ans), fmt.Sprintf("The curved area is pi r l, so the coefficient is %d x %d = %d.", r, l, ans))
+			return geoProb(o, fmt.Sprintf("Um cone tem raio %d e geratriz %d. Qual é a sua área lateral dividida por pi? (insira um número)", r, l), strconv.Itoa(ans), fmt.Sprintf("A área lateral é pi r l, então o coeficiente é %d x %d = %d.", r, l, ans))
 		default:
 			r := 1 + rand.Intn(9)
 			ans := 4 * r * r
-			return geoProb(o, fmt.Sprintf("A sphere has radius %d. What is its curved surface area divided by pi? (enter a number)", r), strconv.Itoa(ans), fmt.Sprintf("A sphere has only a curved surface, with coefficient 4 x %d^2 = %d.", r, ans))
+			return geoProb(o, fmt.Sprintf("Uma esfera tem raio %d. Qual é a sua área de superfície dividida por pi? (insira um número)", r), strconv.Itoa(ans), fmt.Sprintf("Uma esfera tem apenas superfície curva, com coeficiente 4 x %d^2 = %d.", r, ans))
 		}
 	case "regular":
 		switch o {
@@ -219,16 +219,16 @@ func (g *geoBridgeGen) Generate(ctx generator.GeneratorContext) generator.Proble
 			ap := 2 + rand.Intn(8)
 			per := 2 * (2 + rand.Intn(9))
 			ans := ap * per / 2
-			return geoProb(o, fmt.Sprintf("A regular polygon has apothem %d and perimeter %d. What is its area? (enter a number)", ap, per), strconv.Itoa(ans), fmt.Sprintf("Area is one half apothem times perimeter: %d x %d / 2 = %d.", ap, per, ans))
+			return geoProb(o, fmt.Sprintf("Um polígono regular tem apótema %d e perímetro %d. Qual é a sua área? (insira um número)", ap, per), strconv.Itoa(ans), fmt.Sprintf("A área é metade do apótema vezes o perímetro: %d x %d / 2 = %d.", ap, per, ans))
 		case 2:
 			ap := 2 + rand.Intn(8)
 			per := 2 * (2 + rand.Intn(9))
 			area := ap * per / 2
-			return geoProb(o, fmt.Sprintf("A regular polygon has area %d and perimeter %d. What is its apothem? (enter a number)", area, per), strconv.Itoa(ap), fmt.Sprintf("From A = a p / 2, a = 2A/p = 2 x %d / %d = %d.", area, per, ap))
+			return geoProb(o, fmt.Sprintf("Um polígono regular tem área %d e perímetro %d. Qual é o seu apótema? (insira um número)", area, per), strconv.Itoa(ap), fmt.Sprintf("De A = a p / 2, a = 2A/p = 2 x %d / %d = %d.", area, per, ap))
 		default:
 			n := 3 + rand.Intn(8)
 			s := 2 + rand.Intn(9)
-			return geoProb(o, fmt.Sprintf("A regular polygon has %d sides of length %d. What is its perimeter? (enter a number)", n, s), strconv.Itoa(n*s), fmt.Sprintf("The perimeter is %d x %d = %d.", n, s, n*s))
+			return geoProb(o, fmt.Sprintf("Um polígono regular tem %d lados de comprimento %d. Qual é o seu perímetro? (insira um número)", n, s), strconv.Itoa(n*s), fmt.Sprintf("O perímetro é %d x %d = %d.", n, s, n*s))
 		}
 	case "chordseg":
 		switch o {
@@ -241,18 +241,18 @@ func (g *geoBridgeGen) Generate(ctx generator.GeneratorContext) generator.Proble
 				ans = p * q
 			}
 			if p*q%c != 0 {
-				return geoProb(o, fmt.Sprintf("Two chords intersect. The segments of one chord have lengths %d and %d. What is the product of the segments? (enter a number)", p, q), strconv.Itoa(p*q), fmt.Sprintf("The product is %d x %d = %d.", p, q, p*q))
+				return geoProb(o, fmt.Sprintf("Duas cordas se intersectam. Os segmentos de uma corda têm comprimentos %d e %d. Qual é o produto dos segmentos? (insira um número)", p, q), strconv.Itoa(p*q), fmt.Sprintf("O produto é %d x %d = %d.", p, q, p*q))
 			}
-			return geoProb(o, fmt.Sprintf("Two chords intersect. One chord has segments %d and %d, the other has one segment %d. What is its other segment? (enter a number)", p, q, c), strconv.Itoa(ans), fmt.Sprintf("Intersecting chords give %d x %d = %d x d, so d = %d.", p, q, c, ans))
+			return geoProb(o, fmt.Sprintf("Duas cordas se intersectam. Uma corda tem segmentos %d e %d, a outra tem um segmento %d. Qual é o seu outro segmento? (insira um número)", p, q, c), strconv.Itoa(ans), fmt.Sprintf("Cordas que se intersectam dão %d x %d = %d x d, então d = %d.", p, q, c, ans))
 		case 2:
 			p := 2 + rand.Intn(8)
 			q := 2 + rand.Intn(8)
-			return geoProb(o, fmt.Sprintf("Two chords intersect. The segments of one chord are %d and %d. What is the product of those two lengths? (enter a number)", p, q), strconv.Itoa(p*q), fmt.Sprintf("Multiply the segments: %d x %d = %d.", p, q, p*q))
+			return geoProb(o, fmt.Sprintf("Duas cordas se intersectam. Os segmentos de uma corda são %d e %d. Qual é o produto desses dois comprimentos? (insira um número)", p, q), strconv.Itoa(p*q), fmt.Sprintf("Multiplique os segmentos: %d x %d = %d.", p, q, p*q))
 		default:
 			triples := [][3]int{{3, 4, 5}, {5, 12, 13}, {8, 15, 17}, {7, 24, 25}, {20, 21, 29}, {9, 40, 41}}
 			t := triples[rand.Intn(len(triples))]
 			d, half, r := t[0], t[1], t[2]
-			return geoProb(o, fmt.Sprintf("A chord lies %d units from the centre of a circle of radius %d. What is the full chord length? (enter a number)", d, r), strconv.Itoa(2*half), fmt.Sprintf("The half-chord is %d from a right triangle with legs %d and %d and hypotenuse %d, so the full chord is %d.", half, d, half, r, 2*half))
+			return geoProb(o, fmt.Sprintf("Uma corda está a %d unidades do centro de um círculo de raio %d. Qual é o comprimento total da corda? (insira um número)", d, r), strconv.Itoa(2*half), fmt.Sprintf("A metade da corda é %d de um triângulo retângulo com catetos %d e %d e hipotenusa %d, então a corda completa é %d.", half, d, half, r, 2*half))
 		}
 	case "secant":
 		switch o {
@@ -260,20 +260,20 @@ func (g *geoBridgeGen) Generate(ctx generator.GeneratorContext) generator.Proble
 			outer := 2 + rand.Intn(8)
 			whole := outer * (2 + rand.Intn(4))
 			t2 := outer * whole
-			return geoProb(o, fmt.Sprintf("A tangent of length squared %d meets a secant with external part %d. What is the whole secant length? (enter a number)", t2, outer), strconv.Itoa(whole), fmt.Sprintf("Tangent squared equals external times whole: %d = %d x w, so w = %d.", t2, outer, whole))
+			return geoProb(o, fmt.Sprintf("Uma reta tangente de comprimento ao quadrado %d encontra uma secante com parte externa %d. Qual é o comprimento total da secante? (insira um número)", t2, outer), strconv.Itoa(whole), fmt.Sprintf("A tangente ao quadrado é igual à externa vezes a total: %d = %d x w, então w = %d.", t2, outer, whole))
 		case 2:
 			outer := 2 + rand.Intn(8)
 			whole := outer * (2 + rand.Intn(4))
-			return geoProb(o, fmt.Sprintf("A tangent squared has value %d and meets a secant whose whole length is %d. What is the external part? (enter a number)", outer*whole, whole), strconv.Itoa(outer), fmt.Sprintf("Solve %d = x x %d, so x = %d.", outer*whole, whole, outer))
+			return geoProb(o, fmt.Sprintf("Uma tangente ao quadrado tem valor %d e encontra uma secante cujo comprimento total é %d. Qual é a parte externa? (insira um número)", outer*whole, whole), strconv.Itoa(outer), fmt.Sprintf("Resolva %d = x x %d, então x = %d.", outer*whole, whole, outer))
 		default:
 			p := 2 + rand.Intn(8)
 			q := 2 + rand.Intn(8)
 			c := 2 + rand.Intn(8)
 			if p*q%c != 0 {
-				return geoProb(o, fmt.Sprintf("Two secants from a point have products %d and %d. What is the product of the first secant's segments? (enter a number)", p*q, c), strconv.Itoa(p*q), fmt.Sprintf("The product is %d x %d = %d.", p, q, p*q))
+				return geoProb(o, fmt.Sprintf("Duas secantes a partir de um ponto têm produtos %d e %d. Qual é o produto dos segmentos da primeira secante? (insira um número)", p*q, c), strconv.Itoa(p*q), fmt.Sprintf("O produto é %d x %d = %d.", p, q, p*q))
 			}
 			ans := p * q / c
-			return geoProb(o, fmt.Sprintf("Two secants from a point have segment products %d and %d x d. What is d? (enter a number)", p*q, c), strconv.Itoa(ans), fmt.Sprintf("Set %d = %d x d, so d = %d.", p*q, c, ans))
+			return geoProb(o, fmt.Sprintf("Duas secantes a partir de um ponto têm produtos dos segmentos %d e %d x d. Qual é d? (insira um número)", p*q, c), strconv.Itoa(ans), fmt.Sprintf("Iguale %d = %d x d, então d = %d.", p*q, c, ans))
 		}
 	case "similar":
 		switch o {
@@ -291,14 +291,14 @@ func (g *geoBridgeGen) Generate(ctx generator.GeneratorContext) generator.Proble
 					count++
 				}
 			}
-			return geoProb(o, fmt.Sprintf("How many of these criteria guarantee that two triangles are similar: %s, %s, %s, %s and %s? (enter a number)", names[0], names[1], names[2], names[3], names[4]), strconv.Itoa(count), fmt.Sprintf("%d of the listed criteria guarantee similarity. AA, SSS, SAS, AAA and ASA are sufficient; SSA is not.", count))
+			return geoProb(o, fmt.Sprintf("Quantos destes critérios garantem que dois triângulos são semelhantes: %s, %s, %s, %s e %s? (insira um número)", names[0], names[1], names[2], names[3], names[4]), strconv.Itoa(count), fmt.Sprintf("%d dos critérios listados garantem semelhança. AA, LLL, LAL, AAA e ALA são suficientes; LLA não é.", count))
 		case 2:
 			k := 2 + rand.Intn(5)
-			return geoProb(o, fmt.Sprintf("Two similar figures have a scale factor of %d. A side of the smaller figure is %d. What is the corresponding side of the larger figure? (enter a number)", k, b), strconv.Itoa(k*b), fmt.Sprintf("Multiply by the scale factor: %d x %d = %d.", k, b, k*b))
+			return geoProb(o, fmt.Sprintf("Duas figuras semelhantes têm fator de escala %d. Um lado da figura menor é %d. Qual é o lado correspondente da figura maior? (insira um número)", k, b), strconv.Itoa(k*b), fmt.Sprintf("Multiplique pelo fator de escala: %d x %d = %d.", k, b, k*b))
 		default:
 			k := 2 + rand.Intn(5)
 			side := k * (2 + rand.Intn(5))
-			return geoProb(o, fmt.Sprintf("Two similar triangles have scale factor %d. A side of the larger triangle is %d. What is the corresponding side of the smaller triangle? (enter a number)", k, side), strconv.Itoa(side/k), fmt.Sprintf("Divide by the scale factor: %d / %d = %d.", side, k, side/k))
+			return geoProb(o, fmt.Sprintf("Dois triângulos semelhantes têm fator de escala %d. Um lado do triângulo maior é %d. Qual é o lado correspondente do triângulo menor? (insira um número)", k, side), strconv.Itoa(side/k), fmt.Sprintf("Divida pelo fator de escala: %d / %d = %d.", side, k, side/k))
 		}
 	case "composite":
 		switch o {
@@ -317,50 +317,50 @@ func (g *geoBridgeGen) Generate(ctx generator.GeneratorContext) generator.Proble
 				ans = fmt.Sprintf("%d.5", num/2)
 				tri = fmt.Sprintf("%d.5", base*h/2)
 			}
-			return geoProb(o, fmt.Sprintf("A composite figure is a %d by %d rectangle with a triangle of base %d and height %d on top. What is the total area? (enter a number)", l, w, base, h), ans, fmt.Sprintf("Rectangle area is %d x %d = %d, triangle area is %d x %d / 2 = %s, total %s.", l, w, l*w, base, h, tri, ans))
+			return geoProb(o, fmt.Sprintf("Uma figura composta é um retângulo de %d por %d com um triângulo de base %d e altura %d em cima. Qual é a área total? (insira um número)", l, w, base, h), ans, fmt.Sprintf("A área do retângulo é %d x %d = %d, a área do triângulo é %d x %d / 2 = %s, total %s.", l, w, l*w, base, h, tri, ans))
 		case 2:
 			l := 2 + rand.Intn(9)
 			w := 2 + rand.Intn(9)
 			cut := 1 + rand.Intn(l-1)
 			hcut := 1 + rand.Intn(w-1)
 			ans := l*w + cut*hcut
-			return geoProb(o, fmt.Sprintf("An L-shaped figure is a %d by %d rectangle with a %d by %d rectangle added. What is its area? (enter a number)", l, w, cut, hcut), strconv.Itoa(ans), fmt.Sprintf("The two rectangle areas are %d and %d, so the total is %d.", l*w, cut*hcut, ans))
+			return geoProb(o, fmt.Sprintf("Uma figura em forma de L é um retângulo de %d por %d com um retângulo de %d por %d adicionado. Qual é a sua área? (digite um número)", l, w, cut, hcut), strconv.Itoa(ans), fmt.Sprintf("As duas áreas dos retângulos são %d e %d, então o total é %d.", l*w, cut*hcut, ans))
 		default:
 			l := 3 + rand.Intn(9)
 			w := 3 + rand.Intn(9)
 			cut := 1 + rand.Intn(l-1)
 			hcut := 1 + rand.Intn(w-1)
 			ans := l*w - cut*hcut
-			return geoProb(o, fmt.Sprintf("A %d by %d rectangle has a %d by %d rectangle removed. What is the remaining area? (enter a number)", l, w, cut, hcut), strconv.Itoa(ans), fmt.Sprintf("Subtract the cut-out: %d - %d = %d.", l*w, cut*hcut, ans))
+			return geoProb(o, fmt.Sprintf("Um retângulo de %d por %d tem um retângulo de %d por %d removido. Qual é a área restante? (digite um número)", l, w, cut, hcut), strconv.Itoa(ans), fmt.Sprintf("Subtraia o recorte: %d - %d = %d.", l*w, cut*hcut, ans))
 		}
 	case "anglebisector":
 		switch o {
 		case 1:
-			return geoProb(o, fmt.Sprintf("An angle of %d degrees is bisected. What is each half? (enter a number)", 2*a), strconv.Itoa(a), fmt.Sprintf("Divide by two: %d / 2 = %d.", 2*a, a))
+			return geoProb(o, fmt.Sprintf("Um ângulo de %d graus é dividido pela bissetriz. Qual é cada metade? (digite um número)", 2*a), strconv.Itoa(a), fmt.Sprintf("Divida por dois: %d / 2 = %d.", 2*a, a))
 		case 2:
 			p := 2 + rand.Intn(8)
 			q := 2 + rand.Intn(8)
 			seg := p * (1 + rand.Intn(4))
 			ans := seg * q / p
-			return geoProb(o, fmt.Sprintf("An angle bisector divides the opposite side. The adjacent sides are %d and %d, and the segment next to the first side is %d. What is the other segment? (enter a number)", p, q, seg), strconv.Itoa(ans), fmt.Sprintf("The ratio gives %d/%d = x/%d, so x = %d.", p, q, seg, ans))
+			return geoProb(o, fmt.Sprintf("Uma bissetriz de ângulo divide o lado oposto. Os lados adjacentes são %d e %d, e o segmento próximo ao primeiro lado é %d. Qual é o outro segmento? (digite um número)", p, q, seg), strconv.Itoa(ans), fmt.Sprintf("A razão dá %d/%d = x/%d, então x = %d.", p, q, seg, ans))
 		default:
 			p := 2 + rand.Intn(8)
 			q := 2 + rand.Intn(8)
-			return geoProb(o, fmt.Sprintf("An angle bisector splits the opposite side into lengths %d and %d. What is the whole side? (enter a number)", p, q), strconv.Itoa(p+q), fmt.Sprintf("Add the two parts: %d + %d = %d.", p, q, p+q))
+			return geoProb(o, fmt.Sprintf("Uma bissetriz de ângulo divide o lado oposto em comprimentos %d e %d. Qual é o lado inteiro? (digite um número)", p, q), strconv.Itoa(p+q), fmt.Sprintf("Some as duas partes: %d + %d = %d.", p, q, p+q))
 		}
 	case "perpbisector":
 		switch o {
 		case 1:
 			x1 := rand.Intn(11) - 5
 			x2 := x1 + 2*(1+rand.Intn(5))
-			return geoProb(o, fmt.Sprintf("A segment has endpoints with x-coordinates %d and %d. What is the x-coordinate of its midpoint? (enter a number)", x1, x2), strconv.Itoa((x1+x2)/2), fmt.Sprintf("Average the endpoints: (%d + %d)/2 = %d.", x1, x2, (x1+x2)/2))
+			return geoProb(o, fmt.Sprintf("Um segmento tem extremidades com coordenadas x %d e %d. Qual é a coordenada x do seu ponto médio? (digite um número)", x1, x2), strconv.Itoa((x1+x2)/2), fmt.Sprintf("Faça a média das extremidades: (%d + %d)/2 = %d.", x1, x2, (x1+x2)/2))
 		case 2:
-			return geoProb(o, fmt.Sprintf("A segment of length %d is bisected. How far is the midpoint from either endpoint? (enter a number)", 2*b), strconv.Itoa(b), fmt.Sprintf("Half the length is %d.", b))
+			return geoProb(o, fmt.Sprintf("Um segmento de comprimento %d é dividido ao meio. Qual é a distância do ponto médio a qualquer uma das extremidades? (digite um número)", 2*b), strconv.Itoa(b), fmt.Sprintf("Metade do comprimento é %d.", b))
 		default:
 			triples := [][3]int{{3, 4, 5}, {5, 12, 13}, {8, 15, 17}, {7, 24, 25}, {20, 21, 29}, {9, 40, 41}}
 			t := triples[rand.Intn(len(triples))]
 			offset, half, ans := t[0], t[1], t[2]
-			return geoProb(o, fmt.Sprintf("A point on the perpendicular bisector is %d units from the midpoint of a segment whose half-length is %d. How far is it from an endpoint? (enter a number)", offset, half), strconv.Itoa(ans), fmt.Sprintf("The distance is the hypotenuse of a right triangle with legs %d and %d, so it is %d.", offset, half, ans))
+			return geoProb(o, fmt.Sprintf("Um ponto na mediatriz está a %d unidades do ponto médio de um segmento cuja metade do comprimento é %d. Qual é a distância dele a uma extremidade? (digite um número)", offset, half), strconv.Itoa(ans), fmt.Sprintf("A distância é a hipotenusa de um triângulo retângulo com catetos %d e %d, então é %d.", offset, half, ans))
 		}
 	case "quad":
 		switch o {
@@ -369,38 +369,38 @@ func (g *geoBridgeGen) Generate(ctx generator.GeneratorContext) generator.Proble
 			q := 40 + rand.Intn(80)
 			r := 40 + rand.Intn(80)
 			ans := 360 - p - q - r
-			return geoProb(o, fmt.Sprintf("A quadrilateral has angles %d, %d and %d degrees. What is the fourth angle? (enter a number)", p, q, r), strconv.Itoa(ans), fmt.Sprintf("The angles sum to 360: 360 - %d - %d - %d = %d.", p, q, r, ans))
+			return geoProb(o, fmt.Sprintf("Um quadrilátero tem ângulos de %d, %d e %d graus. Qual é o quarto ângulo? (digite um número)", p, q, r), strconv.Itoa(ans), fmt.Sprintf("Os ângulos somam 360: 360 - %d - %d - %d = %d.", p, q, r, ans))
 		case 2:
-			return geoProb(o, fmt.Sprintf("A parallelogram has one angle of %d degrees. What is the opposite angle? (enter a number)", a), strconv.Itoa(a), fmt.Sprintf("Opposite angles of a parallelogram are equal, so the angle is %d.", a))
+			return geoProb(o, fmt.Sprintf("Um paralelogramo tem um ângulo de %d graus. Qual é o ângulo oposto? (digite um número)", a), strconv.Itoa(a), fmt.Sprintf("Os ângulos opostos de um paralelogramo são iguais, então o ângulo é %d.", a))
 		default:
-			return geoProb(o, fmt.Sprintf("A parallelogram has one angle of %d degrees. What is the adjacent angle? (enter a number)", a), strconv.Itoa(180-a), fmt.Sprintf("Adjacent angles are supplementary: 180 - %d = %d.", a, 180-a))
+			return geoProb(o, fmt.Sprintf("Um paralelogramo tem um ângulo de %d graus. Qual é o ângulo adjacente? (digite um número)", a), strconv.Itoa(180-a), fmt.Sprintf("Ângulos adjacentes são suplementares: 180 - %d = %d.", a, 180-a))
 		}
 	case "arc":
 		switch o {
 		case 1:
-			return geoProb(o, fmt.Sprintf("A central angle measures %d degrees. What is the measure of its intercepted arc? (enter a number)", a), strconv.Itoa(a), fmt.Sprintf("The arc measure equals the central angle, so it is %d degrees.", a))
+			return geoProb(o, fmt.Sprintf("Um ângulo central mede %d graus. Qual é a medida do arco correspondente? (digite um número)", a), strconv.Itoa(a), fmt.Sprintf("A medida do arco é igual ao ângulo central, então é %d graus.", a))
 		case 2:
 			ins := 20 + rand.Intn(70)
-			return geoProb(o, fmt.Sprintf("An inscribed angle measures %d degrees. What is the measure of its intercepted arc? (enter a number)", ins), strconv.Itoa(2*ins), fmt.Sprintf("The arc is twice the inscribed angle: 2 x %d = %d.", ins, 2*ins))
+			return geoProb(o, fmt.Sprintf("Um ângulo inscrito mede %d graus. Qual é a medida do arco correspondente? (digite um número)", ins), strconv.Itoa(2*ins), fmt.Sprintf("O arco é o dobro do ângulo inscrito: 2 x %d = %d.", ins, 2*ins))
 		default:
 			circ := 360 * (1 + rand.Intn(6))
 			angles := []int{45, 60, 90, 120, 180}
 			angle := angles[rand.Intn(len(angles))]
 			ans := circ * angle / 360
-			return geoProb(o, fmt.Sprintf("A circle has circumference %d. What is the length of a %d degree arc? (enter a number)", circ, angle), strconv.Itoa(ans), fmt.Sprintf("The arc is %d/360 of the circumference: %d x %d / 360 = %d.", angle, circ, angle, ans))
+			return geoProb(o, fmt.Sprintf("Um círculo tem comprimento da circunferência %d. Qual é o comprimento de um arco de %d graus? (digite um número)", circ, angle), strconv.Itoa(ans), fmt.Sprintf("O arco é %d/360 da circunferência: %d x %d / 360 = %d.", angle, circ, angle, ans))
 		}
 	case "cross":
 		switch o {
 		case 1:
 			l := 2 + rand.Intn(9)
 			w := 2 + rand.Intn(9)
-			return geoProb(o, fmt.Sprintf("A rectangular prism is %d by %d by %d. What is the area of a cross section parallel to its base? (enter a number)", l, w, 2+rand.Intn(9)), strconv.Itoa(l*w), fmt.Sprintf("The slice matches the base, so its area is %d x %d = %d.", l, w, l*w))
+			return geoProb(o, fmt.Sprintf("Um prisma retangular tem %d por %d por %d. Qual é a área de uma seção transversal paralela à sua base? (digite um número)", l, w, 2+rand.Intn(9)), strconv.Itoa(l*w), fmt.Sprintf("A fatia corresponde à base, então sua área é %d x %d = %d.", l, w, l*w))
 		case 2:
 			n := 3 + rand.Intn(8)
-			return geoProb(o, fmt.Sprintf("A prism has a base that is a regular %d-gon. How many faces does it have? (enter a number)", n), strconv.Itoa(n+2), fmt.Sprintf("A prism has two bases plus %d side faces, so %d + 2 = %d faces.", n, n, n+2))
+			return geoProb(o, fmt.Sprintf("Um prisma tem uma base que é um %d-gono regular. Quantas faces ele tem? (digite um número)", n), strconv.Itoa(n+2), fmt.Sprintf("Um prisma tem duas bases mais %d faces laterais, então %d + 2 = %d faces.", n, n, n+2))
 		default:
 			n := 3 + rand.Intn(8)
-			return geoProb(o, fmt.Sprintf("A prism has a base that is a regular %d-gon. How many edges does it have? (enter a number)", n), strconv.Itoa(3*n), fmt.Sprintf("Each base has %d edges and there are %d vertical edges, so 3 x %d = %d.", n, n, n, 3*n))
+			return geoProb(o, fmt.Sprintf("Um prisma tem uma base que é um %d-gono regular. Quantas arestas ele tem? (digite um número)", n), strconv.Itoa(3*n), fmt.Sprintf("Cada base tem %d arestas e há %d arestas verticais, então 3 x %d = %d.", n, n, n, 3*n))
 		}
 	case "symmetry":
 		switch o {
@@ -408,23 +408,23 @@ func (g *geoBridgeGen) Generate(ctx generator.GeneratorContext) generator.Proble
 			shapes := []struct {
 				name  string
 				lines int
-			}{{"square", 4}, {"rectangle", 2}, {"equilateral triangle", 3}, {"regular pentagon", 5}, {"isosceles triangle", 1}, {"regular hexagon", 6}, {"regular octagon", 8}, {"rhombus", 2}, {"regular heptagon", 7}}
+			}{{"square", 4}, {"rectangle", 2}, {"triângulo equilátero", 3}, {"pentágono regular", 5}, {"triângulo isósceles", 1}, {"hexágono regular", 6}, {"octógono regular", 8}, {"rhombus", 2}, {"heptágono regular", 7}}
 			s := shapes[rand.Intn(len(shapes))]
-			return geoProb(o, fmt.Sprintf("How many lines of symmetry does a %s have? (enter a number)", s.name), strconv.Itoa(s.lines), fmt.Sprintf("A %s has %d line(s) of symmetry.", s.name, s.lines))
+			return geoProb(o, fmt.Sprintf("Quantos eixos de simetria tem um %s? (digite um número)", s.name), strconv.Itoa(s.lines), fmt.Sprintf("Um %s tem %d eixo(s) de simetria.", s.name, s.lines))
 		case 2:
 			orders := []struct {
 				name  string
 				order int
-			}{{"square", 4}, {"equilateral triangle", 3}, {"regular pentagon", 5}, {"rectangle", 2}, {"regular hexagon", 6}, {"regular octagon", 8}, {"rhombus", 2}, {"regular heptagon", 7}}
+			}{{"square", 4}, {"triângulo equilátero", 3}, {"pentágono regular", 5}, {"rectangle", 2}, {"hexágono regular", 6}, {"octógono regular", 8}, {"rhombus", 2}, {"heptágono regular", 7}}
 			s := orders[rand.Intn(len(orders))]
-			return geoProb(o, fmt.Sprintf("What is the order of rotational symmetry of a %s? (enter a number)", s.name), strconv.Itoa(s.order), fmt.Sprintf("A %s repeats under a turn of 360/%d degrees, so the order is %d.", s.name, s.order, s.order))
+			return geoProb(o, fmt.Sprintf("Qual é a ordem de simetria rotacional de um %s? (digite um número)", s.name), strconv.Itoa(s.order), fmt.Sprintf("Um %s se repete sob um giro de 360/%d graus, então a ordem é %d.", s.name, s.order, s.order))
 		default:
 			total := []struct {
 				name string
 				n    int
-			}{{"square", 8}, {"rectangle", 4}, {"equilateral triangle", 6}, {"regular pentagon", 10}, {"regular hexagon", 12}, {"regular octagon", 16}, {"regular heptagon", 14}, {"isosceles triangle", 2}, {"rhombus", 4}}
+			}{{"square", 8}, {"rectangle", 4}, {"triângulo equilátero", 6}, {"pentágono regular", 10}, {"hexágono regular", 12}, {"octógono regular", 16}, {"heptágono regular", 14}, {"triângulo isósceles", 2}, {"rhombus", 4}}
 			s := total[rand.Intn(len(total))]
-			return geoProb(o, fmt.Sprintf("How many symmetries, including the identity, does a %s have? (enter a number)", s.name), strconv.Itoa(s.n), fmt.Sprintf("Add the reflection and rotation symmetries including the identity; a %s has %d.", s.name, s.n))
+			return geoProb(o, fmt.Sprintf("Quantas simetrias, incluindo a identidade, tem um %s? (digite um número)", s.name), strconv.Itoa(s.n), fmt.Sprintf("Some as simetrias de reflexão e rotação, incluindo a identidade; um %s tem %d.", s.name, s.n))
 		}
 	case "euler":
 		switch o {
@@ -432,18 +432,18 @@ func (g *geoBridgeGen) Generate(ctx generator.GeneratorContext) generator.Proble
 			v := 4 + rand.Intn(9)
 			e := v + 4 + rand.Intn(5)
 			f := 2 - v + e
-			return geoProb(o, fmt.Sprintf("A polyhedron has %d vertices and %d edges. What is V - E + F? (enter a number)", v, e), "2", fmt.Sprintf("Euler's formula gives V - E + F = 2 for every convex polyhedron, and here F = %d.", f))
+			return geoProb(o, fmt.Sprintf("Um poliedro tem %d vértices e %d arestas. Quanto é V - A + F? (digite um número)", v, e), "2", fmt.Sprintf("A fórmula de Euler dá V - A + F = 2 para todo poliedro convexo, e aqui F = %d.", f))
 		case 2:
 			v := 4 + rand.Intn(9)
 			e := v + 4 + rand.Intn(5)
 			ans := 2 - v + e
-			return geoProb(o, fmt.Sprintf("A polyhedron has %d vertices and %d edges. How many faces does it have? (enter a number)", v, e), strconv.Itoa(ans), fmt.Sprintf("Rearrange V - E + F = 2 to F = 2 - %d + %d = %d.", v, e, ans))
+			return geoProb(o, fmt.Sprintf("Um poliedro tem %d vértices e %d arestas. Quantas faces ele tem? (digite um número)", v, e), strconv.Itoa(ans), fmt.Sprintf("Reorganize V - A + F = 2 para F = 2 - %d + %d = %d.", v, e, ans))
 		default:
 			v := 4 + rand.Intn(9)
 			f := 4 + rand.Intn(7)
 			ans := v + f - 2
-			return geoProb(o, fmt.Sprintf("A polyhedron has %d vertices and %d faces. How many edges does it have? (enter a number)", v, f), strconv.Itoa(ans), fmt.Sprintf("From V - E + F = 2, E = %d + %d - 2 = %d.", v, f, ans))
+			return geoProb(o, fmt.Sprintf("Um poliedro tem %d vértices e %d faces. Quantas arestas ele tem? (digite um número)", v, f), strconv.Itoa(ans), fmt.Sprintf("De V - A + F = 2, A = %d + %d - 2 = %d.", v, f, ans))
 		}
 	}
-	return geoProb(o, "What is 1 + 1? (enter a number)", "2", "This fallback should not appear.")
+	return geoProb(o, "Quanto é 1 + 1? (digite um número)", "2", "Este fallback não deve aparecer.")
 }

@@ -124,7 +124,7 @@ func TestBooleanAnswersAlwaysServeOptions(t *testing.T) {
 				continue
 			}
 			switch strings.ToLower(strings.TrimSpace(p.Answer)) {
-			case "yes", "no", "true", "false":
+			case "yes", "no", "true", "false", "sim", "não", "nao", "verdadeiro", "falso":
 			default:
 				continue
 			}
@@ -133,7 +133,7 @@ func TestBooleanAnswersAlwaysServeOptions(t *testing.T) {
 				offenders++
 				t.Errorf("%s serves the answer %q with no options: %q", id, p.Answer, p.Question)
 			}
-			if strings.Contains(strings.ToLower(p.Question), "(yes/no)") {
+			if strings.Contains(strings.ToLower(p.Question), "(yes/no)") || strings.Contains(strings.ToLower(p.Question), "(sim/não)") {
 				t.Errorf("%s still asks for a typed yes or no: %q", id, p.Question)
 			}
 			break

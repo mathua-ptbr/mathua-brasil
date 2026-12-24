@@ -167,16 +167,16 @@ func (g *counterexampleGen) Generate(ctx generator.GeneratorContext) generator.P
 	}
 	switch rand.Intn(3) {
 	case 0:
-		p.Question = fmt.Sprintf("Let f(n) = n\u00b2 + n + %d. Find the smallest positive integer n for which f(n) is not prime.", c)
+		p.Question = fmt.Sprintf("Seja f(n) = n² + n + %d. Encontre o menor inteiro positivo n para o qual f(n) não é primo.", c)
 		p.Answer = strconv.Itoa(n)
 	case 1:
-		p.Question = fmt.Sprintf("For how many consecutive values of n, starting at n = 0, is f(n) = n\u00b2 + n + %d prime?", c)
+		p.Question = fmt.Sprintf("Para quantos valores consecutivos de n, começando em n = 0, f(n) = n² + n + %d é primo?", c)
 		p.Answer = strconv.Itoa(n)
 	default:
-		p.Question = fmt.Sprintf("Let f(n) = n\u00b2 + n + %d. What is the value of f(n) at the smallest n for which f(n) is not prime?", c)
+		p.Question = fmt.Sprintf("Seja f(n) = n² + n + %d. Qual é o valor de f(n) no menor n para o qual f(n) não é primo?", c)
 		p.Answer = strconv.Itoa(value)
 	}
-	p.Explanation = fmt.Sprintf("f(%d) = %d = %d \u00b7 %d, which is composite, and f(n) is prime for every n from 0 to %d.",
+	p.Explanation = fmt.Sprintf("f(%d) = %d = %d · %d, que é composto, e f(n) é primo para todo n de 0 a %d.",
 		n, value, f1, value/f1, n-1)
 	return p
 }
@@ -211,7 +211,7 @@ func (g *powersetGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		choose = choose * (n - k + i) / i
 	}
 	total := 1 << n
-	q := fmt.Sprintf("A set has %d elements. How many of its subsets have exactly %d elements?", n, k)
+	q := fmt.Sprintf("Um conjunto tem %d elementos. Quantos de seus subconjuntos têm exatamente %d elementos?", n, k)
 	p := generator.Problem{
 		Question: q,
 		Answer:   strconv.Itoa(choose),
@@ -220,7 +220,7 @@ func (g *powersetGen) Generate(ctx generator.GeneratorContext) generator.Problem
 			"total": strconv.Itoa(total),
 		},
 	}
-	p.Explanation = fmt.Sprintf("Choosing a %d-element subset means choosing %d of the %d elements, which is C(%d, %d) = %d. The whole power set has 2^%d = %d members.",
+	p.Explanation = fmt.Sprintf("Escolher um subconjunto de %d elementos significa escolher %d dos %d elementos, o que é C(%d, %d) = %d. O conjunto das partes completo tem 2^%d = %d membros.",
 		k, k, n, n, k, choose, n, total)
 	return p
 }
@@ -244,7 +244,7 @@ func (g *partialOrderGen) Generate(ctx generator.GeneratorContext) generator.Pro
 			}
 		}
 	}
-	q := fmt.Sprintf("The positive divisors of %d are ordered by divisibility. How many pairs (a, b) with a < b and a | b are there?", N)
+	q := fmt.Sprintf("Os divisores positivos de %d estão ordenados por divisibilidade. Quantos pares (a, b) com a < b e a | b existem?", N)
 	p := generator.Problem{
 		Question: q,
 		Answer:   strconv.Itoa(count),
@@ -252,7 +252,7 @@ func (g *partialOrderGen) Generate(ctx generator.GeneratorContext) generator.Pro
 			"N": strconv.Itoa(N), "set": "\\{" + intsString(ds, ", ") + "\\}", "value": strconv.Itoa(count),
 		},
 	}
-	p.Explanation = fmt.Sprintf("On %s, a pair counts when the smaller divides the larger; there are %d such pairs.", "{"+intsString(ds, ", ")+"}", count)
+	p.Explanation = fmt.Sprintf("Em %s, um par conta quando o menor divide o maior; há %d desses pares.", "{"+intsString(ds, ", ")+"}", count)
 	return p
 }
 
@@ -300,7 +300,7 @@ func (g *bipartiteGen) Generate(ctx generator.GeneratorContext) generator.Proble
 			}
 		}
 	}
-	q := fmt.Sprintf("A bipartite graph has left vertices %s and right vertices %s, with edges %s. What is the size of a maximum matching?",
+	q := fmt.Sprintf("Um grafo bipartido tem vértices à esquerda %s e vértices à direita %s, com arestas %s. Qual é o tamanho de um emparelhamento máximo?",
 		commas(strings.Split(letters(leftCount), "")), commas(strings.Split(digits(rightCount), "")), strings.Join(edges, ", "))
 	p := generator.Problem{
 		Question: q,
@@ -310,7 +310,7 @@ func (g *bipartiteGen) Generate(ctx generator.GeneratorContext) generator.Proble
 			"edges": strings.Join(edges, ", "), "value": strconv.Itoa(size),
 		},
 	}
-	p.Explanation = fmt.Sprintf("Pair as many left and right vertices as possible using distinct vertices: %d pairs is the maximum here, so no matching of size %d exists.", size, size+1)
+	p.Explanation = fmt.Sprintf("Emparelhe o máximo possível de vértices à esquerda e à direita usando vértices distintos: %d pares é o máximo aqui, então não existe emparelhamento de tamanho %d.", size, size+1)
 	return p
 }
 
@@ -342,7 +342,7 @@ func (g *planarGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	maxE := 3*V - 6
 	E := V + rand.Intn(maxE-V+1) // V..3V-6, so at least one cycle
 	F := E - V + 2
-	q := fmt.Sprintf("A connected planar graph has %d vertices and %d edges. How many faces does it have, counting the outer face?", V, E)
+	q := fmt.Sprintf("Um grafo planar conexo tem %d vértices e %d arestas. Quantas faces ele tem, contando a face externa?", V, E)
 	p := generator.Problem{
 		Question: q,
 		Answer:   strconv.Itoa(F),
@@ -350,7 +350,7 @@ func (g *planarGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			"v": strconv.Itoa(V), "e": strconv.Itoa(E), "value": strconv.Itoa(F),
 		},
 	}
-	p.Explanation = fmt.Sprintf("Euler's formula for a connected planar graph is V - E + F = 2, so F = %d - %d + 2 = %d.", E, V, F)
+	p.Explanation = fmt.Sprintf("A fórmula de Euler para um grafo planar conexo é V - E + F = 2, então F = %d - %d + 2 = %d.", E, V, F)
 	return p
 }
 
@@ -369,23 +369,23 @@ func (g *cayleyGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	switch rand.Intn(3) {
 	case 0:
 		return generator.Problem{
-			Question:    fmt.Sprintf("How many labelled trees are there on %d given vertices?", n),
+			Question:    fmt.Sprintf("Quantas árvores rotuladas existem sobre %d vértices dados?", n),
 			Answer:      answer,
-			Explanation: fmt.Sprintf("Cayley's formula gives n^(n-2) labelled trees on n vertices: %d^%d = %d.", n, n-2, value),
+			Explanation: fmt.Sprintf("A fórmula de Cayley dá n^(n-2) árvores rotuladas sobre n vértices: %d^%d = %d.", n, n-2, value),
 			Facts:       facts,
 		}
 	case 1:
 		return generator.Problem{
-			Question:    fmt.Sprintf("How many distinct Pruefer sequences of length %d are there over an alphabet of %d symbols?", n-2, n),
+			Question:    fmt.Sprintf("Quantas sequências de Pruefer distintas de comprimento %d existem sobre um alfabeto de %d símbolos?", n-2, n),
 			Answer:      answer,
-			Explanation: fmt.Sprintf("Each position holds one of %d symbols, so the count is %d^%d = %d. Pruefer sequences are in bijection with labelled trees, which is why the two counts agree.", n, n, n-2, value),
+			Explanation: fmt.Sprintf("Cada posição contém um dos %d símbolos, então a contagem é %d^%d = %d. As sequências de Pruefer estão em bijeção com as árvores rotuladas, e é por isso que as duas contagens coincidem.", n, n, n-2, value),
 			Facts:       facts,
 		}
 	default:
 		return generator.Problem{
-			Question:    fmt.Sprintf("Cayley's formula says the number of labelled trees on n vertices is n^(n-2). For n = %d, what exponent appears?", n),
+			Question:    fmt.Sprintf("A fórmula de Cayley diz que o número de árvores rotuladas sobre n vértices é n^(n-2). Para n = %d, qual expoente aparece?", n),
 			Answer:      strconv.Itoa(n - 2),
-			Explanation: fmt.Sprintf("Substituting n = %d gives the exponent %d - 2 = %d, so there are %d labelled trees.", n, n, n-2, value),
+			Explanation: fmt.Sprintf("Substituindo n = %d, obtém-se o expoente %d - 2 = %d, então há %d árvores rotuladas.", n, n, n-2, value),
 			Facts:       facts,
 		}
 	}
@@ -419,7 +419,7 @@ func (g *linearRecurrenceGen) Generate(ctx generator.GeneratorContext) generator
 	term1 := powerTerm(a, r1)
 	term2 := powerTerm(b, r2)
 	answer := term1 + " + " + term2
-	q := fmt.Sprintf("A sequence satisfies a(n) = %d\u00b7a(n-1) - %d\u00b7a(n-2), with a(0) = %d and a(1) = %d. Write a closed form for a(n) (use ^ for powers and * for multiplication).",
+	q := fmt.Sprintf("Uma sequência satisfaz a(n) = %d·a(n-1) - %d·a(n-2), com a(0) = %d e a(1) = %d. Escreva uma forma fechada para a(n) (use ^ para potências e * para multiplicação).",
 		c1, c2, a0, a1)
 	p := generator.Problem{
 		Question: q,
@@ -432,7 +432,7 @@ func (g *linearRecurrenceGen) Generate(ctx generator.GeneratorContext) generator
 			"term1": term1, "term2": term2, "value": answer,
 		},
 	}
-	p.Explanation = fmt.Sprintf("The characteristic equation is x\u00b2 - %d\u00b7x + %d = 0, with roots %d and %d, so a(n) = A\u00b7%d^n + B\u00b7%d^n. The initial conditions give A + B = %d and %dA + %dB = %d, hence A = %d and B = %d, and a(n) = %s.",
+	p.Explanation = fmt.Sprintf("A equação característica é x² - %d·x + %d = 0, com raízes %d e %d, então a(n) = A·%d^n + B·%d^n. As condições iniciais dão A + B = %d e %dA + %dB = %d, logo A = %d e B = %d, e a(n) = %s.",
 		c1, c2, r1, r2, r1, r2, a0, r1, r2, a1, a, b, answer)
 	return p
 }

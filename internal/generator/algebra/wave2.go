@@ -51,19 +51,19 @@ func (g *binomialGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		k = rand.Intn(n-1) + 1
 		coefficient = binomCoef(n, k) * powInt(a, n-k)
 		answer = coefficient
-		question = fmt.Sprintf("In the expansion of \\((x + %d)^{%d}\\), what is the coefficient of \\(x^{%d}\\)? (enter a number)", a, n, k)
-		explanation = fmt.Sprintf("The \\(x^{%d}\\) term is \\(\\binom{%d}{%d}x^{%d}%d^{%d}\\), so the coefficient is %d × %d = %d.",
+		question = fmt.Sprintf("No desenvolvimento de \\((x + %d)^{%d}\\), qual é o coeficiente de \\(x^{%d}\\)? (digite um número)", a, n, k)
+		explanation = fmt.Sprintf("O termo \\(x^{%d}\\) é \\(\\binom{%d}{%d}x^{%d}%d^{%d}\\), então o coeficiente é %d × %d = %d.",
 			k, n, k, k, a, n-k, binomCoef(n, k), powInt(a, n-k), coefficient)
 	case 2:
 		constant := powInt(a, n)
 		answer = constant
-		question = fmt.Sprintf("In the expansion of \\((x + %d)^{%d}\\), what is the constant term? (enter a number)", a, n)
-		explanation = fmt.Sprintf("The constant term is the \\(x^0\\) term, which is \\(%d^{%d} = %d\\).", a, n, constant)
+		question = fmt.Sprintf("No desenvolvimento de \\((x + %d)^{%d}\\), qual é o termo constante? (digite um número)", a, n)
+		explanation = fmt.Sprintf("O termo constante é o termo \\(x^0\\), que é \\(%d^{%d} = %d\\).", a, n, constant)
 	default:
 		total := powInt(a+1, n)
 		answer = total
-		question = fmt.Sprintf("What is the sum of all coefficients in the expansion of \\((x + %d)^{%d}\\)? (enter a number)", a, n)
-		explanation = fmt.Sprintf("Substituting \\(x = 1\\) gives \\((%d + %d)^{%d} = %d\\), which is the sum of the coefficients.", a, 1, n, total)
+		question = fmt.Sprintf("Qual é a soma de todos os coeficientes no desenvolvimento de \\((x + %d)^{%d}\\)? (digite um número)", a, n)
+		explanation = fmt.Sprintf("Substituindo \\(x = 1\\), obtém-se \\((%d + %d)^{%d} = %d\\), que é a soma dos coeficientes.", a, 1, n, total)
 	}
 
 	return generator.Problem{
@@ -99,15 +99,15 @@ func (g *infiniteGeometricGen) Generate(ctx generator.GeneratorContext) generato
 	switch kp {
 	case 1:
 		answer = sum
-		question = fmt.Sprintf("An infinite geometric series has first term %d and common ratio 1/%d. What is its sum? (enter a number)", a, d)
-		explanation = fmt.Sprintf("The ratio satisfies \\(|r| < 1\\), so the sum is \\(a/(1-r) = %d/(1 - 1/%d) = %d\\).", a, d, sum)
+		question = fmt.Sprintf("Uma série geométrica infinita tem primeiro termo %d e razão 1/%d. Qual é a sua soma? (digite um número)", a, d)
+		explanation = fmt.Sprintf("A razão satisfaz \\(|r| < 1\\), então a soma é \\(a/(1-r) = %d/(1 - 1/%d) = %d\\).", a, d, sum)
 	case 2:
 		answer = d
-		question = fmt.Sprintf("An infinite geometric series has first term %d and sum %d. Its common ratio is 1/d. What is d? (enter a number)", a, sum)
-		explanation = fmt.Sprintf("Since \\(%d/(1 - 1/d) = %d\\), solving gives \\(d = %d\\).", a, sum, d)
+		question = fmt.Sprintf("Uma progressão geométrica infinita tem primeiro termo %d e soma %d. Sua razão é 1/d. Qual é o valor de d? (digite um número)", a, sum)
+		explanation = fmt.Sprintf("Como \\(%d/(1 - 1/d) = %d\\), resolvendo obtemos \\(d = %d\\).", a, sum, d)
 	default:
 		answer = a
-		question = fmt.Sprintf("An infinite geometric series with common ratio 1/%d has sum %d. What is its first term? (enter a number)", d, sum)
+		question = fmt.Sprintf("Uma progressão geométrica infinita com razão 1/%d tem soma %d. Qual é o seu primeiro termo? (digite um número)", d, sum)
 		explanation = fmt.Sprintf("Use \\(a = S(1-r) = %d(1 - 1/%d) = %d\\).", sum, d, a)
 	}
 
@@ -138,16 +138,16 @@ func (g *expFromPointsGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	switch kp {
 	case 1:
 		answer = b
-		question = fmt.Sprintf("An exponential function \\(y = a b^x\\) passes through \\((0, %d)\\) and \\((1, %d)\\). What is b? (enter a number)", a, a*b)
-		explanation = fmt.Sprintf("At \\(x = 0\\), \\(y = a = %d\\). At \\(x = 1\\), \\(y = ab = %d\\), so \\(b = %d\\).", a, a*b, b)
+		question = fmt.Sprintf("Uma função exponencial \\(y = a b^x\\) passa por \\((0, %d)\\) e \\((1, %d)\\). Qual é o valor de b? (digite um número)", a, a*b)
+		explanation = fmt.Sprintf("Em \\(x = 0\\), \\(y = a = %d\\). Em \\(x = 1\\), \\(y = ab = %d\\), então \\(b = %d\\).", a, a*b, b)
 	case 2:
 		answer = a
-		question = fmt.Sprintf("An exponential function \\(y = a b^x\\) passes through \\((1, %d)\\) and \\((2, %d)\\). What is a? (enter a number)", a*b, a*b*b)
-		explanation = fmt.Sprintf("Divide the values: \\(b = %d/%d = %d\\). Then \\(a = %d/%d = %d\\).", a*b*b, a*b, b, a*b, b, a)
+		question = fmt.Sprintf("Uma função exponencial \\(y = a b^x\\) passa por \\((1, %d)\\) e \\((2, %d)\\). Qual é o valor de a? (digite um número)", a*b, a*b*b)
+		explanation = fmt.Sprintf("Divida os valores: \\(b = %d/%d = %d\\). Então \\(a = %d/%d = %d\\).", a*b*b, a*b, b, a*b, b, a)
 	default:
 		answer = a * b * b * b
-		question = fmt.Sprintf("An exponential function \\(y = a b^x\\) passes through \\((0, %d)\\) and \\((1, %d)\\). What is y when x = 3? (enter a number)", a, a*b)
-		explanation = fmt.Sprintf("Here \\(a = %d\\) and \\(b = %d\\), so \\(y(3) = %d × %d^3 = %d\\).", a, b, a, b, a*b*b*b)
+		question = fmt.Sprintf("Uma função exponencial \\(y = a b^x\\) passa por \\((0, %d)\\) e \\((1, %d)\\). Qual é o valor de y quando x = 3? (digite um número)", a, a*b)
+		explanation = fmt.Sprintf("Aqui \\(a = %d\\) e \\(b = %d\\), então \\(y(3) = %d × %d^3 = %d\\).", a, b, a, b, a*b*b*b)
 	}
 
 	return generator.Problem{
@@ -176,16 +176,16 @@ func (g *logScaleGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	switch kp {
 	case 1:
 		answer = k
-		question = fmt.Sprintf("Two measurements are %d times apart. How many orders of magnitude separate them? (enter a number)", powInt(10, k))
-		explanation = fmt.Sprintf("An order of magnitude is a factor of 10, and \\(10^{%d} = %d\\), so the difference is %d orders of magnitude.", k, powInt(10, k), k)
+		question = fmt.Sprintf("Duas medidas estão a um fator de %d de distância. Quantas ordens de grandeza as separam? (digite um número)", powInt(10, k))
+		explanation = fmt.Sprintf("Uma ordem de grandeza é um fator de 10, e \\(10^{%d} = %d\\), então a diferença é de %d ordens de grandeza.", k, powInt(10, k), k)
 	case 2:
 		answer = powInt(10, k)
-		question = fmt.Sprintf("A quantity increases by %d decades. By what factor does it grow? (enter a number)", k)
-		explanation = fmt.Sprintf("One decade is a factor of 10, so %d decades is a factor of \\(10^{%d} = %d\\).", k, k, powInt(10, k))
+		question = fmt.Sprintf("Uma quantidade aumenta em %d décadas. Por qual fator ela cresce? (digite um número)", k)
+		explanation = fmt.Sprintf("Uma década é um fator de 10, então %d décadas é um fator de \\(10^{%d} = %d\\).", k, k, powInt(10, k))
 	default:
 		answer = k
-		question = fmt.Sprintf("What is \\(\\log_{10}(%d)\\)? (enter a number)", powInt(10, k))
-		explanation = fmt.Sprintf("\\(\\log_{10}(%d) = %d\\) because \\(10^{%d} = %d\\).", powInt(10, k), k, k, powInt(10, k))
+		question = fmt.Sprintf("Qual é o valor de \\(\\log_{10}(%d)\\)? (digite um número)", powInt(10, k))
+		explanation = fmt.Sprintf("\\(\\log_{10}(%d) = %d\\) porque \\(10^{%d} = %d\\).", powInt(10, k), k, k, powInt(10, k))
 	}
 
 	return generator.Problem{
@@ -220,19 +220,19 @@ func (g *linearRegressionGen) Generate(ctx generator.GeneratorContext) generator
 	switch kp {
 	case 1:
 		answer = m
-		question = fmt.Sprintf("A least-squares line is fitted to the points \\((-2, %d)\\), \\((-1, %d)\\), \\((1, %d)\\) and \\((2, %d)\\). What is its slope? (enter a number)",
+		question = fmt.Sprintf("Uma reta de mínimos quadrados é ajustada aos pontos \\((-2, %d)\\), \\((-1, %d)\\), \\((1, %d)\\) e \\((2, %d)\\). Qual é o seu coeficiente angular? (digite um número)",
 			ys[0], ys[1], ys[2], ys[3])
-		explanation = fmt.Sprintf("The x-values are symmetric and the residuals cancel in pairs, so the least-squares slope is the underlying slope %d. Direct calculation gives \\(m = %d\\).", m, m)
+		explanation = fmt.Sprintf("Os valores de x são simétricos e os resíduos se cancelam em pares, então o coeficiente angular de mínimos quadrados é o coeficiente angular subjacente %d. O cálculo direto dá \\(m = %d\\).", m, m)
 	case 2:
 		answer = b
-		question = fmt.Sprintf("A least-squares line is fitted to the points \\((-2, %d)\\), \\((-1, %d)\\), \\((1, %d)\\) and \\((2, %d)\\). What is its y-intercept? (enter a number)",
+		question = fmt.Sprintf("Uma reta de mínimos quadrados é ajustada aos pontos \\((-2, %d)\\), \\((-1, %d)\\), \\((1, %d)\\) e \\((2, %d)\\). Qual é o seu coeficiente linear? (digite um número)",
 			ys[0], ys[1], ys[2], ys[3])
-		explanation = fmt.Sprintf("With the slope %d, the line passes through the mean point \\((0, %d)\\), so the intercept is %d.", m, b, b)
+		explanation = fmt.Sprintf("Com o coeficiente angular %d, a reta passa pelo ponto médio \\((0, %d)\\), então o coeficiente linear é %d.", m, b, b)
 	default:
 		answer = 3*m + b
-		question = fmt.Sprintf("A least-squares line is fitted to the points \\((-2, %d)\\), \\((-1, %d)\\), \\((1, %d)\\) and \\((2, %d)\\). What value does the line predict at x = 3? (enter a number)",
+		question = fmt.Sprintf("Uma reta de mínimos quadrados é ajustada aos pontos \\((-2, %d)\\), \\((-1, %d)\\), \\((1, %d)\\) e \\((2, %d)\\). Qual valor a reta prevê em x = 3? (digite um número)",
 			ys[0], ys[1], ys[2], ys[3])
-		explanation = fmt.Sprintf("The fitted line is \\(y = %dx + %d\\), so at \\(x = 3\\) it predicts %d.", m, b, answer)
+		explanation = fmt.Sprintf("A reta ajustada é \\(y = %dx + %d\\), então em \\(x = 3\\) ela prevê %d.", m, b, answer)
 	}
 
 	facts := map[string]string{"slope": strconv.Itoa(m), "intercept": strconv.Itoa(b), "prediction": strconv.Itoa(3*m + b)}
@@ -265,16 +265,16 @@ func (g *parabolaFocusGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	switch kp {
 	case 1:
 		answer = p
-		question = fmt.Sprintf("The parabola \\(y = x^2/%d\\) has its vertex at the origin. What is the y-coordinate of its focus? (enter a number)", 4*p)
-		explanation = fmt.Sprintf("For \\(y = x^2/(4p)\\), the focus is \\((0, p)\\). Here \\(4p = %d\\), so \\(p = %d\\).", 4*p, p)
+		question = fmt.Sprintf("A parábola \\(y = x^2/%d\\) tem seu vértice na origem. Qual é a coordenada y do seu foco? (digite um número)", 4*p)
+		explanation = fmt.Sprintf("Para \\(y = x^2/(4p)\\), o foco é \\((0, p)\\). Aqui \\(4p = %d\\), então \\(p = %d\\).", 4*p, p)
 	case 2:
 		answer = -p
-		question = fmt.Sprintf("The parabola \\(y = x^2/%d\\) opens upward. What is the y-coordinate of its directrix? (enter a number)", 4*p)
-		explanation = fmt.Sprintf("The focus is \\((0, %d)\\), and the directrix is the same distance below the vertex, so \\(y = %d\\).", p, -p)
+		question = fmt.Sprintf("A parábola \\(y = x^2/%d\\) abre para cima. Qual é a coordenada y da sua diretriz? (digite um número)", 4*p)
+		explanation = fmt.Sprintf("O foco é \\((0, %d)\\), e a diretriz está à mesma distância abaixo do vértice, então \\(y = %d\\).", p, -p)
 	default:
 		answer = 4 * p
-		question = fmt.Sprintf("The parabola \\(y = x^2/%d\\) has focus \\((0, %d)\\). What is the length of its latus rectum? (enter a number)", 4*p, p)
-		explanation = fmt.Sprintf("The latus rectum has length \\(4p\\). With \\(p = %d\\), the length is %d.", p, 4*p)
+		question = fmt.Sprintf("A parábola \\(y = x^2/%d\\) tem foco \\((0, %d)\\). Qual é o comprimento do seu latus rectum? (digite um número)", 4*p, p)
+		explanation = fmt.Sprintf("O latus rectum tem comprimento \\(4p\\). Com \\(p = %d\\), o comprimento é %d.", p, 4*p)
 	}
 
 	return generator.Problem{
@@ -314,16 +314,16 @@ func (g *ellipseFociGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	switch kp {
 	case 1:
 		answer = t.c
-		question = fmt.Sprintf("The ellipse \\(x^2/%d + y^2/%d = 1\\) has foci on the x-axis. What is c in the focus \\((c, 0)\\)? (enter a number)", t.a*t.a, t.b*t.b)
-		explanation = fmt.Sprintf("For an ellipse, \\(c^2 = a^2 - b^2 = %d - %d = %d\\), so \\(c = %d\\).", t.a*t.a, t.b*t.b, t.c*t.c, t.c)
+		question = fmt.Sprintf("A elipse \\(x^2/%d + y^2/%d = 1\\) tem focos no eixo x. Qual é o valor de c no foco \\((c, 0)\\)? (digite um número)", t.a*t.a, t.b*t.b)
+		explanation = fmt.Sprintf("Para uma elipse, \\(c^2 = a^2 - b^2 = %d - %d = %d\\), então \\(c = %d\\).", t.a*t.a, t.b*t.b, t.c*t.c, t.c)
 	case 2:
 		answer = 2 * t.a
-		question = fmt.Sprintf("The ellipse \\(x^2/%d + y^2/%d = 1\\) has foci \\((±c, 0)\\). What is the sum of the distances from any point on the ellipse to the two foci? (enter a number)", t.a*t.a, t.b*t.b)
-		explanation = fmt.Sprintf("The defining property of an ellipse gives a constant sum of \\(2a\\). Here \\(a = %d\\), so the sum is %d.", t.a, 2*t.a)
+		question = fmt.Sprintf("A elipse \\(x^2/%d + y^2/%d = 1\\) tem focos \\((±c, 0)\\). Qual é a soma das distâncias de qualquer ponto da elipse aos dois focos? (digite um número)", t.a*t.a, t.b*t.b)
+		explanation = fmt.Sprintf("A propriedade que define uma elipse dá uma soma constante de \\(2a\\). Aqui \\(a = %d\\), então a soma é %d.", t.a, 2*t.a)
 	default:
 		answer = t.c
-		question = fmt.Sprintf("The ellipse \\(x^2/%d + y^2/%d = 1\\) has a focus at \\((c, 0)\\) with \\(c > 0\\). What is that x-coordinate? (enter a number)", t.a*t.a, t.b*t.b)
-		explanation = fmt.Sprintf("\\(c^2 = a^2 - b^2 = %d - %d = %d\\), and \\(c > 0\\), so the right focus is at \\(x = %d\\).", t.a*t.a, t.b*t.b, t.c*t.c, t.c)
+		question = fmt.Sprintf("A elipse \\(x^2/%d + y^2/%d = 1\\) tem um foco em \\((c, 0)\\) com \\(c > 0\\). Qual é essa coordenada x? (digite um número)", t.a*t.a, t.b*t.b)
+		explanation = fmt.Sprintf("\\(c^2 = a^2 - b^2 = %d - %d = %d\\), e \\(c > 0\\), então o foco direito está em \\(x = %d\\).", t.a*t.a, t.b*t.b, t.c*t.c, t.c)
 	}
 
 	return generator.Problem{
@@ -359,16 +359,16 @@ func (g *absoluteInequalityGraphGen) Generate(ctx generator.GeneratorContext) ge
 	switch kp {
 	case 1:
 		answer = h
-		question = fmt.Sprintf("The inequality \\(|%s| ≤ %d\\) has a solution interval. What is its center? (enter a number)", centerText, r)
-		explanation = fmt.Sprintf("The inequality means the distance from \\(x\\) to %d is at most %d, so the interval is \\([%d, %d]\\) and its center is %d.", h, r, h-r, h+r, h)
+		question = fmt.Sprintf("A inequação \\(|%s| ≤ %d\\) tem um intervalo solução. Qual é o seu centro? (digite um número)", centerText, r)
+		explanation = fmt.Sprintf("A inequação significa que a distância de \\(x\\) a %d é no máximo %d, então o intervalo é \\([%d, %d]\\) e seu centro é %d.", h, r, h-r, h+r, h)
 	case 2:
 		answer = r
-		question = fmt.Sprintf("The inequality \\(|%s| ≤ %d\\) has a solution interval. What is its radius? (enter a number)", centerText, r)
-		explanation = fmt.Sprintf("The bound %d is the distance from the center %d to either endpoint, so the radius is %d.", r, h, r)
+		question = fmt.Sprintf("A inequação \\(|%s| ≤ %d\\) tem um intervalo solução. Qual é o seu raio? (digite um número)", centerText, r)
+		explanation = fmt.Sprintf("O limite %d é a distância do centro %d a qualquer um dos extremos, então o raio é %d.", r, h, r)
 	default:
 		answer = 2*r + 1
-		question = fmt.Sprintf("How many integers satisfy the inequality \\(|%s| ≤ %d\\)? (enter a number)", centerText, r)
-		explanation = fmt.Sprintf("The interval is \\([%d, %d]\\), which contains \\(2(%d) + 1 = %d\\) integers.", h-r, h+r, r, 2*r+1)
+		question = fmt.Sprintf("Quantos inteiros satisfazem a inequação \\(|%s| ≤ %d\\)? (digite um número)", centerText, r)
+		explanation = fmt.Sprintf("O intervalo é \\([%d, %d]\\), que contém \\(2(%d) + 1 = %d\\) inteiros.", h-r, h+r, r, 2*r+1)
 	}
 
 	return generator.Problem{
@@ -437,16 +437,16 @@ func (g *zerosMultiplicityGen) Generate(ctx generator.GeneratorContext) generato
 		i := rand.Intn(nRoots)
 		answer = mults[i]
 		askedRoot, askedMult = roots[i], mults[i]
-		question = fmt.Sprintf("The polynomial \\(f(x) = %s\\) has a zero at \\(x = %d\\). What is its multiplicity? (enter a number)", poly, roots[i])
-		explanation = fmt.Sprintf("The factor \\((x - %d)\\) appears %d %s, so the zero \\(x = %d\\) has multiplicity %d.", roots[i], mults[i], pluralWord(mults[i], "time", "times"), roots[i], mults[i])
+		question = fmt.Sprintf("O polinômio \\(f(x) = %s\\) tem um zero em \\(x = %d\\). Qual é a sua multiplicidade? (digite um número)", poly, roots[i])
+		explanation = fmt.Sprintf("O fator \\((x - %d)\\) aparece %d %s, então o zero \\(x = %d\\) tem multiplicidade %d.", roots[i], mults[i], pluralWord(mults[i], "time", "times"), roots[i], mults[i])
 	case 2:
 		answer = degree
-		question = fmt.Sprintf("What is the degree of \\(f(x) = %s\\)? (enter a number)", poly)
-		explanation = fmt.Sprintf("Add the exponents: %s = %d, so the degree is %d.", joinInts(mults, " + "), degree, degree)
+		question = fmt.Sprintf("Qual é o grau de \\(f(x) = %s\\)? (digite um número)", poly)
+		explanation = fmt.Sprintf("Some os expoentes: %s = %d, então o grau é %d.", joinInts(mults, " + "), degree, degree)
 	default:
 		answer = nRoots
-		question = fmt.Sprintf("How many distinct zeros does \\(f(x) = %s\\) have? (enter a number)", poly)
-		explanation = fmt.Sprintf("The distinct zeros are %s, so there are %d.", joinInts(roots, ", "), nRoots)
+		question = fmt.Sprintf("Quantos zeros distintos tem \\(f(x) = %s\\)? (digite um número)", poly)
+		explanation = fmt.Sprintf("Os zeros distintos são %s, então há %d.", joinInts(roots, ", "), nRoots)
 	}
 
 	return generator.Problem{

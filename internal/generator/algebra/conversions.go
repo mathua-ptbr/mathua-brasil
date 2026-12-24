@@ -35,9 +35,9 @@ func (g *domainConvertedGen) Generate(ctx generator.GeneratorContext) generator.
 	// comes from the shift rather than from a second family of functions.
 	k := 1 + rand.Intn(60)
 	return generator.Problem{
-		Question: fmt.Sprintf("The function \\(f(x) = \\sqrt{x - %d}\\) is defined over the reals only where the radicand is not negative. What is the smallest integer in its domain?", k),
+		Question: fmt.Sprintf("A função \\(f(x) = \\sqrt{x - %d}\\) está definida nos reais apenas onde o radicando não é negativo. Qual é o menor inteiro em seu domínio?", k),
 		Answer:   convInt(k),
-		Explanation: fmt.Sprintf("The radicand \\(x - %d\\) must be at least zero, so \\(x \\ge %d\\). The smallest integer that satisfies that is %d, and every smaller integer makes the radicand negative.",
+		Explanation: fmt.Sprintf("O radicando \\(x - %d\\) deve ser pelo menos zero, então \\(x \\ge %d\\). O menor inteiro que satisfaz isso é %d, e todo inteiro menor torna o radicando negativo.",
 			k, k, k),
 		Facts: map[string]string{"k": convInt(k), "answer": convInt(k)},
 	}
@@ -59,18 +59,18 @@ func (g *irrationalConvertedGen) Generate(ctx generator.GeneratorContext) genera
 	if pickSquare {
 		n := 4 + rand.Intn(22)
 		return generator.Problem{
-			Question: fmt.Sprintf("What is \\(\\sqrt{%d}\\)?", n*n),
+			Question: fmt.Sprintf("Qual é o valor de \\(\\sqrt{%d}\\)?", n*n),
 			Answer:   convInt(n),
-			Explanation: fmt.Sprintf("The radicand is the square of %d, because \\(%d \\times %d = %d\\). A square root of a perfect square is an integer, so the value is %d.",
+			Explanation: fmt.Sprintf("O radicando é o quadrado de %d, pois \\(%d \\times %d = %d\\). A raiz quadrada de um quadrado perfeito é um inteiro, então o valor é %d.",
 				n, n, n, n*n, n),
 			Facts: map[string]string{"radicand": convInt(n * n), "root": "square", "answer": convInt(n)},
 		}
 	}
 	n := 2 + rand.Intn(9)
 	return generator.Problem{
-		Question: fmt.Sprintf("What is \\(\\sqrt[3]{%d}\\)?", n*n*n),
+		Question: fmt.Sprintf("Quanto é \\(\\sqrt[3]{%d}\\)?", n*n*n),
 		Answer:   convInt(n),
-		Explanation: fmt.Sprintf("The radicand is the cube of %d, because \\(%d \\times %d \\times %d = %d\\). A cube root of a perfect cube is an integer, so the value is %d.",
+		Explanation: fmt.Sprintf("O radicando é o cubo de %d, pois \\(%d \\times %d \\times %d = %d\\). A raiz cúbica de um cubo perfeito é um número inteiro, então o valor é %d.",
 			n, n, n, n, n*n*n, n),
 		Facts: map[string]string{"radicand": convInt(n * n * n), "root": "cube", "answer": convInt(n)},
 	}
@@ -90,9 +90,9 @@ func (g *powerConvertedGen) Generate(ctx generator.GeneratorContext) generator.P
 		value *= base
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("What is \\(%d^{%d}\\)?", base, exponent),
+		Question: fmt.Sprintf("Quanto é \\(%d^{%d}\\)?", base, exponent),
 		Answer:   convInt(value),
-		Explanation: fmt.Sprintf("A power is repeated multiplication: %d used as a factor %d times. That product is %d.",
+		Explanation: fmt.Sprintf("Uma potência é uma multiplicação repetida: %d usado como fator %d vezes. Esse produto é %d.",
 			base, exponent, value),
 		Facts: map[string]string{
 			"base": convInt(base), "exponent": convInt(exponent), "answer": convInt(value),
@@ -111,9 +111,9 @@ func (g *graphAnalysisConvertedGen) Generate(ctx generator.GeneratorContext) gen
 	intercept := slope * (rand.Intn(9) - 4)
 	xIntercept := -intercept / slope
 	return generator.Problem{
-		Question: fmt.Sprintf("For \\(f(x) = %dx + (%d)\\), at which value of \\(x\\) does the graph cross the horizontal axis?", slope, intercept),
+		Question: fmt.Sprintf("Para \\(f(x) = %dx + (%d)\\), em qual valor de \\(x\\) o gráfico cruza o eixo horizontal?", slope, intercept),
 		Answer:   convInt(xIntercept),
-		Explanation: fmt.Sprintf("The horizontal axis is where \\(f(x) = 0\\). Solving \\(%dx + (%d) = 0\\) gives \\(x = %d\\), and the slope is not zero so the crossing is unique.",
+		Explanation: fmt.Sprintf("O eixo horizontal é onde \\(f(x) = 0\\). Resolvendo \\(%dx + (%d) = 0\\), obtemos \\(x = %d\\), e o coeficiente angular não é zero, então o cruzamento é único.",
 			slope, intercept, xIntercept),
 		Facts: map[string]string{"slope": convInt(slope), "intercept": convInt(intercept), "answer": convInt(xIntercept)},
 	}
@@ -143,10 +143,10 @@ func (g *extraneousRootsConvertedGen) Generate(ctx generator.GeneratorContext) g
 		a = b*b - p*q
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("Squaring both sides of \\(\\sqrt{x + %d} = x - %d\\) produces the candidates \\(x = %d\\) and \\(x = %d\\). Which candidate satisfies the original equation?",
+		Question: fmt.Sprintf("Elevar ao quadrado ambos os lados de \\(\\sqrt{x + %d} = x - %d\\) produz os candidatos \\(x = %d\\) e \\(x = %d\\). Qual candidato satisfaz a equação original?",
 			a, b, p, q),
 		Answer: convInt(q),
-		Explanation: fmt.Sprintf("The original equation needs \\(x - %d \\ge 0\\), so \\(x \\ge %d\\). The candidate %d is below that bound, and substituting it would equate a square root, which is never negative, with a negative number. The candidate %d satisfies the bound and the equation.",
+		Explanation: fmt.Sprintf("A equação original exige \\(x - %d \\ge 0\\), então \\(x \\ge %d\\). O candidato %d está abaixo desse limite, e substituí-lo igualaria uma raiz quadrada, que nunca é negativa, a um número negativo. O candidato %d satisfaz o limite e a equação.",
 			b, b, p, q),
 		Facts: map[string]string{
 			"a": convInt(a), "b": convInt(b),
@@ -168,9 +168,9 @@ func (g *systemsConvertedGen) Generate(ctx generator.GeneratorContext) generator
 	s := x + y
 	d := x - y
 	return generator.Problem{
-		Question: fmt.Sprintf("Solve the system \\(x + y = %d\\) and \\(x - y = %d\\). What is the value of \\(x\\)?", s, d),
+		Question: fmt.Sprintf("Resolva o sistema \\(x + y = %d\\) e \\(x - y = %d\\). Qual é o valor de \\(x\\)?", s, d),
 		Answer:   convInt(x),
-		Explanation: fmt.Sprintf("Adding the two equations cancels \\(y\\): \\(2x = %d\\), so \\(x = %d\\). Subtracting them instead gives \\(2y = %d\\), so \\(y = %d\\), and the pair satisfies both equations.",
+		Explanation: fmt.Sprintf("Somando as duas equações, \\(y\\) se cancela: \\(2x = %d\\), então \\(x = %d\\). Subtraindo-as, obtemos \\(2y = %d\\), então \\(y = %d\\), e o par satisfaz ambas as equações.",
 			s+d, x, s-d, y),
 		Facts: map[string]string{"s": convInt(s), "d": convInt(d), "answer": convInt(x)},
 	}
@@ -215,10 +215,10 @@ func (g *injectivityConvertedGen) Generate(ctx generator.GeneratorContext) gener
 		}
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("Consider \\(%s\\), \\(%s\\) and \\(%s\\) on the real line. How many of the three are injective?",
+		Question: fmt.Sprintf("Considere \\(%s\\), \\(%s\\) e \\(%s\\) na reta real. Quantas das três são injetoras?",
 			parts[0], parts[1], parts[2]),
 		Answer: convInt(count),
-		Explanation: fmt.Sprintf("A function is injective when no two different inputs share an output. A non-zero linear function and an odd power are injective on the real line, while \\(x^2\\), \\(|x|\\), \\(x^2 + 1\\) and \\(x^4\\) are not, because opposite inputs share an output. Of the three listed, %d are injective.",
+		Explanation: fmt.Sprintf("Uma função é injetora quando dois valores de entrada diferentes não compartilham a mesma saída. Uma função afim com coeficiente angular não nulo e uma potência ímpar são injetoras na reta real, enquanto \\(x^2\\), \\(|x|\\), \\(x^2 + 1\\) e \\(x^4\\) não são, pois entradas opostas compartilham a mesma saída. Das três listadas, %d são injetoras.",
 			count),
 		Facts: map[string]string{
 			"functions": fmt.Sprintf("%s; %s; %s", parts[0], parts[1], parts[2]),
@@ -252,9 +252,9 @@ func (g *factorTheoremConvertedGen) Generate(ctx generator.GeneratorContext) gen
 	constTerm := r*r*r + a*r*r + c
 	rhs := -constTerm
 
-	q := fmt.Sprintf("The linear polynomial \\(%s\\) is a factor of \\(p(x) = x^3 + (%d)x^2 + kx + (%d)\\). By the factor theorem, what is the value of \\(k\\)?",
+	q := fmt.Sprintf("O polinômio linear \\(%s\\) é um fator de \\(p(x) = x^3 + (%d)x^2 + kx + (%d)\\). Pelo teorema do fator, qual é o valor de \\(k\\)?",
 		factorStr, a, c)
-	exp := fmt.Sprintf("By the factor theorem, \\(%s\\) divides \\(p(x)\\) exactly when \\(p(%d) = 0\\). Evaluating \\(p(%d) = (%d)^3 + (%d)(%d)^2 + k(%d) + (%d) = 0\\) simplifies to \\(%d + (%d)k = 0\\), so \\(%dk = %d\\) and \\(k = %d\\).",
+	exp := fmt.Sprintf("Pelo teorema do fator, \\(%s\\) divide \\(p(x)\\) exatamente quando \\(p(%d) = 0\\). Calculando \\(p(%d) = (%d)^3 + (%d)(%d)^2 + k(%d) + (%d) = 0\\), obtemos \\(%d + (%d)k = 0\\), então \\(%dk = %d\\) e \\(k = %d\\).",
 		factorStr, r, r, r, a, r, r, c, constTerm, r, r, rhs, k)
 
 	return generator.Problem{

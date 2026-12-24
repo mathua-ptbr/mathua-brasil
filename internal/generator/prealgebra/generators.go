@@ -99,7 +99,7 @@ func (g *decCompareGen) Generate(ctx generator.GeneratorContext) generator.Probl
 		ans = ">"
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("Compare: %.2f __ %.2f  (enter >, <, or =)", a, b),
+		Question:    fmt.Sprintf("Compare: %.2f __ %.2f  (digite >, < ou =)", a, b),
 		Answer:      ans,
 		Explanation: fmt.Sprintf("%.2f %s %.2f", a, ans, b),
 		Facts:       map[string]string{"a": fmt.Sprintf("%.2f", a), "b": fmt.Sprintf("%.2f", b), "op": ans},
@@ -196,9 +196,9 @@ func joinPrices(parts []string) string {
 	case 1:
 		return parts[0]
 	case 2:
-		return parts[0] + " and " + parts[1]
+		return parts[0] + " e " + parts[1]
 	default:
-		return strings.Join(parts[:len(parts)-1], ", ") + " and " + parts[len(parts)-1]
+		return strings.Join(parts[:len(parts)-1], ", ") + " e " + parts[len(parts)-1]
 	}
 }
 
@@ -220,13 +220,13 @@ func (g *decAddWordGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	for i := range asks {
 		cents := priceCents(maxCents)
 		total += cents
-		asks[i] = fmt.Sprintf("%s %s for $%s", article(items[i]), items[i], moneyCents(cents))
+		asks[i] = fmt.Sprintf("%s %s por $%s", article(items[i]), items[i], moneyCents(cents))
 		sums[i] = fmt.Sprintf("$%s", moneyCents(cents))
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("You buy %s. What is the total cost?", joinPrices(asks)),
+		Question: fmt.Sprintf("Você compra %s. Qual é o custo total?", joinPrices(asks)),
 		Answer:   moneyCents(total),
-		Explanation: fmt.Sprintf("%s = %s. Line up the decimal points before adding.",
+		Explanation: fmt.Sprintf("%s = %s. Alinhe as vírgulas decimais antes de somar.",
 			strings.Join(sums, " + "), moneyCents(total)),
 		Facts: map[string]string{
 			"n": strconv.Itoa(n), "items": joinPrices(items),
@@ -260,10 +260,10 @@ func (g *decSubWordGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	paid := notes[i]
 	item := moneyItems(1)[0]
 	return generator.Problem{
-		Question: fmt.Sprintf("You pay for a $%s %s with a $%s bill. How much change do you get?",
+		Question: fmt.Sprintf("Você paga por um %s de $%s com uma nota de $%s. Quanto de troco você recebe?",
 			moneyCents(price), item, moneyCents(paid)),
 		Answer: moneyCents(paid - price),
-		Explanation: fmt.Sprintf("%s - %s = %s. Subtract the price from the amount paid.",
+		Explanation: fmt.Sprintf("%s - %s = %s. Subtraia o preço do valor pago.",
 			moneyCents(paid), moneyCents(price), moneyCents(paid-price)),
 		Facts: map[string]string{
 			"item": item, "price": moneyCents(price),
@@ -287,10 +287,10 @@ func (g *decMultWordGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	qty := 2 + rand.Intn(qtyMax-1)
 	item := moneyItems(1)[0]
 	return generator.Problem{
-		Question: fmt.Sprintf("One %s costs $%s. How much do %d of them cost?",
+		Question: fmt.Sprintf("Um %s custa $%s. Quanto custam %d deles?",
 			item, moneyCents(unit), qty),
 		Answer: moneyCents(unit * qty),
-		Explanation: fmt.Sprintf("%s x %d = %s. Multiply the unit price by the number of items.",
+		Explanation: fmt.Sprintf("%s x %d = %s. Multiplique o preço unitário pelo número de itens.",
 			moneyCents(unit), qty, moneyCents(unit*qty)),
 		Facts: map[string]string{
 			"item": item, "unit": moneyCents(unit),
@@ -314,10 +314,10 @@ func (g *decDivWordGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	qty := 2 + rand.Intn(qtyMax-1)
 	item := moneyItems(1)[0]
 	return generator.Problem{
-		Question: fmt.Sprintf("You pay $%s for %d %ss. What is the price of one %s?",
+		Question: fmt.Sprintf("Você paga $%s por %d %ss. Qual é o preço de um %s?",
 			moneyCents(unit*qty), qty, item, item),
 		Answer: moneyCents(unit),
-		Explanation: fmt.Sprintf("%s / %d = %s. Divide the total by the number of items.",
+		Explanation: fmt.Sprintf("%s / %d = %s. Divida o total pelo número de itens.",
 			moneyCents(unit*qty), qty, moneyCents(unit)),
 		Facts: map[string]string{
 			"item": item, "qty": strconv.Itoa(qty),
@@ -333,7 +333,7 @@ func (g *decFromFracGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	den := denList[rand.Intn(len(denList))]
 	num := rand.Intn(den-1) + 1
 	return generator.Problem{
-		Question:    fmt.Sprintf("Convert %d/%d to a decimal.", num, den),
+		Question:    fmt.Sprintf("Converta %d/%d em um decimal.", num, den),
 		Answer:      fmt.Sprintf("%g", float64(num)/float64(den)),
 		Explanation: fmt.Sprintf("%d / %d = %g", num, den, float64(num)/float64(den)),
 		Facts:       map[string]string{"num": strconv.Itoa(num), "den": strconv.Itoa(den), "dec": fmt.Sprintf("%g", float64(num)/float64(den))},
@@ -351,7 +351,7 @@ func (g *decToFracGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	num /= gcd
 	den /= gcd
 	return generator.Problem{
-		Question:    fmt.Sprintf("Convert %g to a fraction in simplest form.", d),
+		Question:    fmt.Sprintf("Converta %g em uma fração na forma irredutível.", d),
 		Answer:      fmt.Sprintf("%d/%d", num, den),
 		Explanation: fmt.Sprintf("%g = %d/1000 = %d/%d", d, int(d*1000), num, den),
 		Facts:       map[string]string{"dec": fmt.Sprintf("%g", d), "over_1000": strconv.Itoa(int(d * 1000)), "num": strconv.Itoa(num), "den": strconv.Itoa(den)},
@@ -365,9 +365,9 @@ func (g *decRoundGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	n := float64(rand.Intn(scale*20000)) / 1000
 	r := math.Round(n*100) / 100
 	return generator.Problem{
-		Question:    fmt.Sprintf("Round %g to the nearest hundredth (2 decimal places).", n),
+		Question:    fmt.Sprintf("Arredonde %g para o centésimo mais próximo (2 casas decimais).", n),
 		Answer:      fmt.Sprintf("%.2f", r),
-		Explanation: fmt.Sprintf("%g rounded to 2 decimals = %.2f", n, r),
+		Explanation: fmt.Sprintf("%g arredondado para 2 casas decimais = %.2f", n, r),
 		Facts:       map[string]string{"n": fmt.Sprintf("%g", n), "result": fmt.Sprintf("%.2f", r), "third": strconv.Itoa(int(n*1000) % 10)},
 	}
 }
@@ -380,7 +380,7 @@ func (g *pctConceptGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	scale := int(1 + ctx.Difficulty*5)
 	p := rand.Intn(scale*20) + 1
 	return generator.Problem{
-		Question:    fmt.Sprintf("How do you write %d percent as a fraction?", p),
+		Question:    fmt.Sprintf("Como você escreve %d por cento como uma fração?", p),
 		Answer:      fmt.Sprintf("%d/100", p),
 		Explanation: fmt.Sprintf("%d%% = %d/100", p, p),
 		Facts:       map[string]string{"p": strconv.Itoa(p)},
@@ -393,7 +393,7 @@ func (g *pctToDecGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	scale := int(1 + ctx.Difficulty*5)
 	p := rand.Intn(scale*30) + 1
 	return generator.Problem{
-		Question:    fmt.Sprintf("Convert %d%% to a decimal.", p),
+		Question:    fmt.Sprintf("Converta %d%% em um decimal.", p),
 		Answer:      fmt.Sprintf("%g", float64(p)/100),
 		Explanation: fmt.Sprintf("%d%% = %d/100 = %g", p, p, float64(p)/100),
 		Facts:       map[string]string{"p": strconv.Itoa(p), "dec": fmt.Sprintf("%g", float64(p)/100)},
@@ -403,7 +403,7 @@ func (g *pctToDecGen) Generate(ctx generator.GeneratorContext) generator.Problem
 type pctFromDecGen struct{}
 
 func (g *pctFromDecGen) AnswerFormat() generator.AnswerFormat {
-	return generator.AnswerFormat{Hint: "Percent value, e.g. 17 or 17%", InputMode: "text"}
+	return generator.AnswerFormat{Hint: "Valor percentual, por exemplo, 17 ou 17%", InputMode: "text"}
 }
 
 // Grade accepts the trailing percent sign a learner naturally types for a
@@ -415,7 +415,7 @@ func (g *pctFromDecGen) Grade(expected, userAnswer string) grader.Result {
 	e, errE := strconv.ParseFloat(strings.TrimSpace(expected), 64)
 	a, errA := strconv.ParseFloat(clean, 64)
 	if errE != nil || errA != nil || math.Abs(e-a) >= 1e-9 {
-		return grader.Result{Correct: false, Score: 0, Feedback: "Incorrect, multiply the decimal by 100"}
+		return grader.Result{Correct: false, Score: 0, Feedback: "Incorreto, multiplique o decimal por 100"}
 	}
 	return grader.Result{Correct: true, Score: 1}
 }
@@ -424,9 +424,9 @@ func (g *pctFromDecGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	scale := int(1 + ctx.Difficulty*5)
 	d := float64(rand.Intn(scale*20)) / 100
 	return generator.Problem{
-		Question:    fmt.Sprintf("Convert %g to a percent. Enter the percentage value.", d),
+		Question:    fmt.Sprintf("Converta %g em uma porcentagem. Digite o valor percentual.", d),
 		Answer:      fmt.Sprintf("%g", d*100),
-		Explanation: fmt.Sprintf("%g × 100 = %g, so %g = %g%%.", d, d*100, d, d*100),
+		Explanation: fmt.Sprintf("%g × 100 = %g, então %g = %g%%.", d, d*100, d, d*100),
 		Facts:       map[string]string{"dec": fmt.Sprintf("%g", d), "pct": fmt.Sprintf("%g", d*100)},
 	}
 }
@@ -439,9 +439,9 @@ func (g *pctOfNumberGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	n := (rand.Intn(max(1, scale*8)) + 10) * 10
 	result := float64(p) / 100 * float64(n)
 	return generator.Problem{
-		Question:    fmt.Sprintf("What is %d%% of %d?", p, n),
+		Question:    fmt.Sprintf("Quanto é %d%% de %d?", p, n),
 		Answer:      fmt.Sprintf("%.1f", result),
-		Explanation: fmt.Sprintf("%d%% of %d = %.2f x %d = %.1f", p, n, float64(p)/100, n, result),
+		Explanation: fmt.Sprintf("%d%% de %d = %.2f x %d = %.1f", p, n, float64(p)/100, n, result),
 		Facts:       map[string]string{"p": strconv.Itoa(p), "n": strconv.Itoa(n), "rate": fmt.Sprintf("%.2f", float64(p)/100), "result": fmt.Sprintf("%.1f", result)},
 	}
 }
@@ -454,7 +454,7 @@ func (g *pctFindRateGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	total := (rand.Intn(max(1, scale*8)) + 10) * 10
 	part := p * total / 100
 	return generator.Problem{
-		Question:    fmt.Sprintf("%d is what percent of %d?", part, total),
+		Question:    fmt.Sprintf("%d é quantos por cento de %d?", part, total),
 		Answer:      fmt.Sprintf("%d", p),
 		Explanation: fmt.Sprintf("\\(\\frac{%d}{%d} = \\frac{%d}{%d} = %d\\%%\\)", part, total, p, 100, p),
 		Facts:       map[string]string{"part": strconv.Itoa(part), "total": strconv.Itoa(total), "p": strconv.Itoa(p)},
@@ -469,7 +469,7 @@ func (g *pctIncreaseGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	p := rand.Intn(max(1, scale*6)) + 10
 	inc := float64(orig) * float64(p) / 100
 	return generator.Problem{
-		Question:    fmt.Sprintf("What is a %d%% increase on %d?", p, orig),
+		Question:    fmt.Sprintf("Quanto é um aumento de %d%% sobre %d?", p, orig),
 		Answer:      fmt.Sprintf("%.1f", float64(orig)+inc),
 		Explanation: fmt.Sprintf("%d + %d%% = %d + %.1f = %.1f", orig, p, orig, inc, float64(orig)+inc),
 		Facts:       map[string]string{"p": strconv.Itoa(p), "orig": strconv.Itoa(orig), "inc": fmt.Sprintf("%.1f", inc), "result": fmt.Sprintf("%.1f", float64(orig)+inc)},
@@ -484,9 +484,9 @@ func (g *pctDiscountGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	p := rand.Intn(max(1, scale*8)) + 10
 	disc := float64(orig) * float64(p) / 100
 	return generator.Problem{
-		Question:    fmt.Sprintf("Price: $%d. %d%% off. What is the sale price?", orig, p),
+		Question:    fmt.Sprintf("Preço: $%d. %d%% de desconto. Qual é o preço promocional?", orig, p),
 		Answer:      fmt.Sprintf("%.2f", float64(orig)-disc),
-		Explanation: fmt.Sprintf("%d%% of %d = %.2f. %d - %.2f = %.2f.", p, orig, disc, orig, disc, float64(orig)-disc),
+		Explanation: fmt.Sprintf("%d%% de %d = %.2f. %d - %.2f = %.2f.", p, orig, disc, orig, disc, float64(orig)-disc),
 		Facts:       map[string]string{"p": strconv.Itoa(p), "orig": strconv.Itoa(orig), "disc": fmt.Sprintf("%.2f", disc), "result": fmt.Sprintf("%.2f", float64(orig)-disc)},
 	}
 }
@@ -501,9 +501,9 @@ func (g *pctTaxTipGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	items := []string{"bill", "meal", "service"}
 	item := items[rand.Intn(len(items))]
 	return generator.Problem{
-		Question:    fmt.Sprintf("Your %s is $%d. Add a %d%% tip. What is the total?", item, amount, rate),
+		Question:    fmt.Sprintf("Sua %s é $%d. Adicione uma gorjeta de %d%%. Qual é o total?", item, amount, rate),
 		Answer:      fmt.Sprintf("%.2f", float64(amount)+tip),
-		Explanation: fmt.Sprintf("%d%% of $%d = $%.2f. $%d + $%.2f = $%.2f.", rate, amount, tip, amount, tip, float64(amount)+tip),
+		Explanation: fmt.Sprintf("%d%% de $%d = $%.2f. $%d + $%.2f = $%.2f.", rate, amount, tip, amount, tip, float64(amount)+tip),
 		Facts:       map[string]string{"rate": strconv.Itoa(rate), "amount": strconv.Itoa(amount), "tip": fmt.Sprintf("%.2f", tip), "item": item, "result": fmt.Sprintf("%.2f", float64(amount)+tip)},
 	}
 }
@@ -518,7 +518,7 @@ func (g *absValueGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	return generator.Problem{
 		Question:    fmt.Sprintf("\\(|%d| =\\) ?", n),
 		Answer:      fmt.Sprintf("%d", mathutil.Abs(n)),
-		Explanation: fmt.Sprintf("The absolute value of %d is %d.", n, mathutil.Abs(n)),
+		Explanation: fmt.Sprintf("O valor absoluto de %d é %d.", n, mathutil.Abs(n)),
 		Facts:       map[string]string{"n": strconv.Itoa(n), "abs": strconv.Itoa(mathutil.Abs(n))},
 	}
 }
@@ -538,7 +538,7 @@ func (g *negOrderOpsGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	c := rand.Intn(5) + 2
 	result := a + b*c
 	return generator.Problem{
-		Question:    fmt.Sprintf("Evaluate: \\(%d + (%d) \\times %d\\)", a, b, c),
+		Question:    fmt.Sprintf("Calcule: \\(%d + (%d) \\times %d\\)", a, b, c),
 		Answer:      fmt.Sprintf("%d", result),
 		Explanation: fmt.Sprintf("\\(%d + (%d) \\times %d = %d + %d = %d\\)", a, b, c, a, b*c, result),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "product": strconv.Itoa(b * c), "result": strconv.Itoa(result)},
@@ -552,7 +552,7 @@ type ratioConceptGen struct{}
 // The answer is a ratio, and the grader already rejects anything without a
 // colon. Numeric grading put a keypad with no colon in front of it.
 func (g *ratioConceptGen) AnswerFormat() generator.AnswerFormat {
-	return generator.AnswerFormat{Hint: "Ratio as a:b or a/b, e.g. 4:7", InputMode: "text"}
+	return generator.AnswerFormat{Hint: "Razão como a:b ou a/b, por exemplo, 4:7", InputMode: "text"}
 }
 
 // normaliseRatio reads the three forms a learner actually writes: a:b, a/b
@@ -579,14 +579,14 @@ func (g *ratioConceptGen) Grade(expected, userAnswer string) grader.Result {
 	e1, e2, eOK := normaliseRatio(expected)
 	a1, a2, aOK := normaliseRatio(userAnswer)
 	if !eOK || !aOK {
-		return grader.Result{Correct: false, Score: 0, Feedback: "Enter the ratio as a:b or a/b"}
+		return grader.Result{Correct: false, Score: 0, Feedback: "Digite a razão como a:b ou a/b"}
 	}
 	// The question asks for simplest form, so an equivalent but unreduced
 	// answer such as 6:4 for 3:2 is still not the requested answer.
 	if e1 == a1 && e2 == a2 {
 		return grader.Result{Correct: true, Score: 1}
 	}
-	return grader.Result{Correct: false, Score: 0, Feedback: "Incorrect ratio"}
+	return grader.Result{Correct: false, Score: 0, Feedback: "Razão incorreta"}
 }
 
 func (g *ratioConceptGen) Generate(ctx generator.GeneratorContext) generator.Problem {
@@ -607,7 +607,7 @@ func (g *ratioConceptGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		explanation = fmt.Sprintf("%d:%d = %d:%d", a, b, sa, sb)
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("Write the ratio of %d to %d in simplest form.", a, b),
+		Question:    fmt.Sprintf("Escreva a razão de %d para %d na forma irredutível.", a, b),
 		Answer:      fmt.Sprintf("%d:%d", sa, sb),
 		Explanation: explanation,
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b)},
@@ -630,7 +630,7 @@ func ratioGCD(a, b int) int {
 type ratioSimplifyGen struct{}
 
 func (g *ratioSimplifyGen) AnswerFormat() generator.AnswerFormat {
-	return generator.AnswerFormat{Hint: "Ratio as a:b or a/b, e.g. 4:7", InputMode: "text"}
+	return generator.AnswerFormat{Hint: "Razão como a:b ou a/b, por exemplo, 4:7", InputMode: "text"}
 }
 
 func (g *ratioSimplifyGen) Grade(expected, userAnswer string) grader.Result {
@@ -640,12 +640,12 @@ func (g *ratioSimplifyGen) Grade(expected, userAnswer string) grader.Result {
 	e1, e2, eOK := normaliseRatio(expected)
 	a1, a2, aOK := normaliseRatio(userAnswer)
 	if !eOK || !aOK {
-		return grader.Result{Correct: false, Score: 0, Feedback: "Enter the ratio as a:b or a/b"}
+		return grader.Result{Correct: false, Score: 0, Feedback: "Digite a razão como a:b ou a/b"}
 	}
 	if e1 == a1 && e2 == a2 {
 		return grader.Result{Correct: true, Score: 1}
 	}
-	return grader.Result{Correct: false, Score: 0, Feedback: "Incorrect ratio"}
+	return grader.Result{Correct: false, Score: 0, Feedback: "Razão incorreta"}
 }
 
 func (g *ratioSimplifyGen) Generate(ctx generator.GeneratorContext) generator.Problem {
@@ -658,9 +658,9 @@ func (g *ratioSimplifyGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	}
 	d := mathutil.GCD(a, b)
 	return generator.Problem{
-		Question:    fmt.Sprintf("Simplify the ratio %d:%d", a, b),
+		Question:    fmt.Sprintf("Simplifique a razão %d:%d", a, b),
 		Answer:      fmt.Sprintf("%d:%d", a/d, b/d),
-		Explanation: fmt.Sprintf("Divide both by %d: \\(\\frac{%d}{%d} : \\frac{%d}{%d} = %d:%d\\)", d, a, d, b, d, a/d, b/d),
+		Explanation: fmt.Sprintf("Divida ambos por %d: \\(\\frac{%d}{%d} : \\frac{%d}{%d} = %d:%d\\)", d, a, d, b, d, a/d, b/d),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "d": strconv.Itoa(d), "out_a": strconv.Itoa(a / d), "out_b": strconv.Itoa(b / d)},
 	}
 }
@@ -675,9 +675,9 @@ func (g *ratioProportionGen) Generate(ctx generator.GeneratorContext) generator.
 	x := a * mult
 	c := b * mult
 	return generator.Problem{
-		Question:    fmt.Sprintf("Solve the proportion: \\(\\frac{%d}{%d} = \\frac{x}{%d}\\)", a, b, c),
+		Question:    fmt.Sprintf("Resolva a proporção: \\(\\frac{%d}{%d} = \\frac{x}{%d}\\)", a, b, c),
 		Answer:      fmt.Sprintf("%d", x),
-		Explanation: fmt.Sprintf("\\(\\frac{%d}{%d} = \\frac{x}{%d}\\), cross-multiply: \\(%dx = %d \\times %d\\), \\(x = %d\\)", a, b, c, a, c, b, x),
+		Explanation: fmt.Sprintf("\\(\\frac{%d}{%d} = \\frac{x}{%d}\\), multiplique em cruz: \\(%dx = %d \\times %d\\), \\(x = %d\\)", a, b, c, a, c, b, x),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "bc": strconv.Itoa(b * c), "x": strconv.Itoa(x)},
 	}
 }
@@ -690,7 +690,7 @@ func (g *ratioRateGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	time := rand.Intn(max(1, scale)) + 1
 	speed := dist / time
 	return generator.Problem{
-		Question:    fmt.Sprintf("%d miles in %d hours. What is the rate in miles per hour?", dist, time),
+		Question:    fmt.Sprintf("%d milhas em %d horas. Qual é a taxa em milhas por hora?", dist, time),
 		Answer:      fmt.Sprintf("%d", speed),
 		Explanation: fmt.Sprintf("%d / %d = %d mph.", dist, time, speed),
 		Facts:       map[string]string{"dist": strconv.Itoa(dist), "time": strconv.Itoa(time), "speed": strconv.Itoa(speed)},
@@ -705,7 +705,7 @@ func (g *ratioScaleGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	length := (rand.Intn(scale*2) + 1) * 2
 	actual := length * factor
 	return generator.Problem{
-		Question:    fmt.Sprintf("Scale is 1:%d. Model length is %d cm. What is the actual length?", factor, length),
+		Question:    fmt.Sprintf("A escala é 1:%d. O comprimento do modelo é %d cm. Qual é o comprimento real?", factor, length),
 		Answer:      fmt.Sprintf("%d", actual),
 		Explanation: fmt.Sprintf("%d x %d = %d cm.", length, factor, actual),
 		Facts:       map[string]string{"factor": strconv.Itoa(factor), "length": strconv.Itoa(length), "actual": strconv.Itoa(actual)},
@@ -745,10 +745,10 @@ func (g *rateWordGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	}
 	s := stories[rand.Intn(len(stories))]
 	return generator.Problem{
-		Question: fmt.Sprintf("A %s %s %d %s in %d %ss. What is the rate in %s per %s?",
+		Question: fmt.Sprintf("Um %s %s %d %s em %d %ss. Qual é a taxa em %s por %s?",
 			s.subject, s.verb, total, s.unit, time, s.per, s.unit, s.per),
 		Answer: strconv.Itoa(rate),
-		Explanation: fmt.Sprintf("%d %s / %d %ss = %d %s per %s. A rate is the amount for one %s.",
+		Explanation: fmt.Sprintf("%d %s / %d %ss = %d %s por %s. Uma taxa é a quantidade para um %s.",
 			total, s.unit, time, s.per, rate, s.unit, s.per, s.per),
 		Facts: map[string]string{
 			"subject": s.subject, "verb": s.verb, "total": strconv.Itoa(total),
@@ -777,13 +777,13 @@ func (g *proportionWordGen) Generate(ctx generator.GeneratorContext) generator.P
 		qty2++
 	}
 	cost1, cost2 := unit*qty1, unit*qty2
-	items := []string{"notebooks", "tickets", "pens", "muffins", "tiles", "bottles", "bags of flour"}
+	items := []string{"notebooks", "tickets", "pens", "muffins", "tiles", "bottles", "sacos de farinha"}
 	item := items[rand.Intn(len(items))]
 	return generator.Problem{
-		Question: fmt.Sprintf("%d %s cost $%d. At the same price, how much do %d %s cost?",
+		Question: fmt.Sprintf("%d %s custam $%d. Pelo mesmo preço, quanto custam %d %s?",
 			qty1, item, cost1, qty2, item),
 		Answer: strconv.Itoa(cost2),
-		Explanation: fmt.Sprintf("$%d for %d %s is $%d each, so %d %s cost %d x $%d = $%d.",
+		Explanation: fmt.Sprintf("$%d por %d %s é $%d cada, então %d %s custam %d x $%d = $%d.",
 			cost1, qty1, item, unit, qty2, item, qty2, unit, cost2),
 		Facts: map[string]string{
 			"item": item, "qty1": strconv.Itoa(qty1), "cost1": strconv.Itoa(cost1),
@@ -801,7 +801,7 @@ func (g *expNegGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	base := rand.Intn(max(3, scale*2)) + 2
 	exp := rand.Intn(max(2, scale)) + 1
 	return generator.Problem{
-		Question:    fmt.Sprintf("Simplify: \\(%d^{-%d}\\)", base, exp),
+		Question:    fmt.Sprintf("Simplifique: \\(%d^{-%d}\\)", base, exp),
 		Answer:      fmt.Sprintf("1/%d", mathutil.IntPow(base, exp)),
 		Explanation: fmt.Sprintf("\\(%d^{-%d} = \\frac{1}{%d^{%d}} = \\frac{1}{%d}\\)", base, exp, base, exp, mathutil.IntPow(base, exp)),
 		Facts:       map[string]string{"base": strconv.Itoa(base), "exp": strconv.Itoa(exp), "value": strconv.Itoa(mathutil.IntPow(base, exp))},
@@ -819,16 +819,16 @@ func (g *expZeroGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 	if rand.Intn(3) == 0 {
 		// production: identify the base (unique answers).
 		return generator.Problem{
-			Question:    fmt.Sprintf("In the expression %d^0, what is the base? (enter a number)", base),
+			Question:    fmt.Sprintf("Na expressão %d^0, qual é a base? (digite um número)", base),
 			Answer:      fmt.Sprintf("%d", base),
-			Explanation: fmt.Sprintf("The base is %d; any non-zero base to the power 0 equals 1, so %d^0 = 1.", base, base),
+			Explanation: fmt.Sprintf("A base é %d; qualquer base não nula elevada a 0 é igual a 1, então %d^0 = 1.", base, base),
 			Facts:       map[string]string{"base": strconv.Itoa(base), "which": "base"},
 		}
 	}
 	return generator.Problem{
 		Question:    fmt.Sprintf("\\(%d^{0} =\\) ?", base),
 		Answer:      "1",
-		Explanation: fmt.Sprintf("Any non-zero number raised to 0 equals 1. %d^0 = 1.", base),
+		Explanation: fmt.Sprintf("Qualquer número não nulo elevado a 0 é igual a 1. %d^0 = 1.", base),
 		Facts:       map[string]string{"base": strconv.Itoa(base), "which": "value"},
 	}
 }
@@ -840,7 +840,7 @@ type sciNotationGen struct{}
 // declared numeric, so the field used to be a keypad with no ^ or letter on it:
 // the syntax was stated and simultaneously made impossible to enter.
 func (g *sciNotationGen) AnswerFormat() generator.AnswerFormat {
-	return generator.AnswerFormat{Hint: "Scientific notation, e.g. 3.7x10^4", InputMode: "text"}
+	return generator.AnswerFormat{Hint: "Notação científica, por exemplo 3,7x10^4", InputMode: "text"}
 }
 
 func (g *sciNotationGen) Generate(ctx generator.GeneratorContext) generator.Problem {
@@ -851,7 +851,7 @@ func (g *sciNotationGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		// scientific -> standard, positive exponent (existing behavior).
 		exp := rand.Intn(max(1, scale)) + 1
 		return generator.Problem{
-			Question:    fmt.Sprintf("Write \\(%g \\times 10^{%d}\\) as a standard number.", coeff, exp),
+			Question:    fmt.Sprintf("Escreva \\(%g \\times 10^{%d}\\) como um número padrão.", coeff, exp),
 			Answer:      fmtNum(coeff * float64(mathutil.IntPow(10, exp))),
 			Explanation: fmt.Sprintf("\\(%g \\times 10^{%d} = %g\\)", coeff, exp, coeff*float64(mathutil.IntPow(10, exp))),
 			Facts:       map[string]string{"coeff": fmt.Sprintf("%g", coeff), "exp": strconv.Itoa(exp), "places": strconv.Itoa(exp), "std": fmtNum(coeff * float64(mathutil.IntPow(10, exp))), "direction": "right"},
@@ -860,9 +860,9 @@ func (g *sciNotationGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		// scientific -> standard, negative exponent.
 		exp := rand.Intn(max(1, scale)) + 1
 		return generator.Problem{
-			Question:    fmt.Sprintf("Write \\(%g \\times 10^{%d}\\) as a standard number.", coeff, -exp),
+			Question:    fmt.Sprintf("Escreva \\(%g \\times 10^{%d}\\) como um número padrão.", coeff, -exp),
 			Answer:      fmtNum(coeff / float64(mathutil.IntPow(10, exp))),
-			Explanation: fmt.Sprintf("\\(%g \\times 10^{%d} = %g\\): move the point %d places left.", coeff, -exp, coeff/float64(mathutil.IntPow(10, exp)), exp),
+			Explanation: fmt.Sprintf("\\(%g \\times 10^{%d} = %g\\): desloque a vírgula %d casas para a esquerda.", coeff, -exp, coeff/float64(mathutil.IntPow(10, exp)), exp),
 			Facts:       map[string]string{"coeff": fmt.Sprintf("%g", coeff), "exp": "-" + strconv.Itoa(exp), "places": strconv.Itoa(exp), "std": fmtNum(coeff / float64(mathutil.IntPow(10, exp))), "direction": "left"},
 		}
 	default:
@@ -873,9 +873,9 @@ func (g *sciNotationGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		}
 		std := coeff * math.Pow(10, float64(exp))
 		return generator.Problem{
-			Question:    fmt.Sprintf("Write %s in scientific notation (type like 3.7x10^4).", fmtNum(std)),
+			Question:    fmt.Sprintf("Escreva %s em notação científica (digite como 3,7x10^4).", fmtNum(std)),
 			Answer:      fmt.Sprintf("%gx10^%d", coeff, exp),
-			Explanation: fmt.Sprintf("%g = %g × 10^%d: shift the point to isolate one nonzero digit.", std, coeff, exp),
+			Explanation: fmt.Sprintf("%g = %g × 10^%d: desloque a vírgula para isolar um algarismo não nulo.", std, coeff, exp),
 			Facts:       map[string]string{"std": fmtNum(std), "coeff": fmt.Sprintf("%g", coeff), "exp": strconv.Itoa(exp), "places": strconv.Itoa(absInt(exp)), "isolate": "yes"},
 		}
 	}
@@ -889,22 +889,22 @@ func (g *sciNotationGen) Grade(expected, userAnswer string) grader.Result {
 		normE := normalizeSciNotation(expected)
 		normA := normalizeSciNotation(userAnswer)
 		if normE == "" || normA == "" {
-			return grader.Result{Correct: false, Score: 0, Feedback: "Type scientific notation like 3.7x10^4"}
+			return grader.Result{Correct: false, Score: 0, Feedback: "Digite a notação científica como 3,7x10^4"}
 		}
 		eCoeff, eExp := parseSciNotationValue(normE)
 		aCoeff, aExp := parseSciNotationValue(normA)
 		if eCoeff == nil || aCoeff == nil {
-			return grader.Result{Correct: false, Score: 0, Feedback: "Type scientific notation like 3.7x10^4"}
+			return grader.Result{Correct: false, Score: 0, Feedback: "Digite a notação científica como 3,7x10^4"}
 		}
 		if *eExp != *aExp || math.Abs(*eCoeff-*aCoeff) >= 1e-4 {
-			return grader.Result{Correct: false, Score: 0, Feedback: "Incorrect, check the coefficient and the exponent"}
+			return grader.Result{Correct: false, Score: 0, Feedback: "Incorreto, verifique o coeficiente e o expoente"}
 		}
 		return grader.Result{Correct: true, Score: 1}
 	}
 	e, errE := strconv.ParseFloat(strings.TrimSpace(expected), 64)
 	a, errA := strconv.ParseFloat(strings.TrimSpace(userAnswer), 64)
 	if errE != nil || errA != nil || math.Abs(e-a) >= 1e-9 {
-		return grader.Result{Correct: false, Score: 0, Feedback: "Incorrect, convert carefully"}
+		return grader.Result{Correct: false, Score: 0, Feedback: "Incorreto, converta com atenção"}
 	}
 	return grader.Result{Correct: true, Score: 1}
 }
@@ -914,28 +914,28 @@ type sciNotationOpsGen struct{}
 // Same syntax as sciNotationGen: the answer is a coefficient and an exponent,
 // not a number that a numeric keypad can produce.
 func (g *sciNotationOpsGen) AnswerFormat() generator.AnswerFormat {
-	return generator.AnswerFormat{Hint: "Scientific notation, e.g. 3.7x10^4 or 3.7 × 10^4", InputMode: "text"}
+	return generator.AnswerFormat{Hint: "Notação científica, por exemplo 3,7x10^4 ou 3,7 × 10^4", InputMode: "text"}
 }
 
 func (g *sciNotationOpsGen) Grade(expected, userAnswer string) grader.Result {
 	normE := normalizeSciNotation(expected)
 	normA := normalizeSciNotation(userAnswer)
 	if normE == "" || normA == "" {
-		return grader.Result{Correct: false, Score: 0, Feedback: "Invalid scientific notation format"}
+		return grader.Result{Correct: false, Score: 0, Feedback: "Formato de notação científica inválido"}
 	}
 	eCoeff, eExp := parseSciNotationValue(normE)
 	aCoeff, aExp := parseSciNotationValue(normA)
 	if eCoeff == nil || aCoeff == nil {
-		return grader.Result{Correct: false, Score: 0, Feedback: "Invalid scientific notation format"}
+		return grader.Result{Correct: false, Score: 0, Feedback: "Formato de notação científica inválido"}
 	}
 	if *eExp != *aExp {
-		return grader.Result{Correct: false, Score: 0, Feedback: "Incorrect exponent"}
+		return grader.Result{Correct: false, Score: 0, Feedback: "Expoente incorreto"}
 	}
 	diff := math.Abs(*eCoeff - *aCoeff)
 	if diff < 1e-4 {
 		return grader.Result{Correct: true, Score: 1}
 	}
-	return grader.Result{Correct: false, Score: 0, Feedback: "Incorrect coefficient"}
+	return grader.Result{Correct: false, Score: 0, Feedback: "Coeficiente incorreto"}
 }
 
 func normalizeSciNotation(s string) string {
@@ -999,7 +999,7 @@ func (g *sciNotationOpsGen) Generate(ctx generator.GeneratorContext) generator.P
 		totalExp++
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("\\((%g \\times 10^{%d}) \\times (%g \\times 10^{%d}) =\\) ? (in scientific notation)", a, ea, b, eb),
+		Question:    fmt.Sprintf("\\((%g \\times 10^{%d}) \\times (%g \\times 10^{%d}) =\\) ? (em notação científica)", a, ea, b, eb),
 		Answer:      fmt.Sprintf("%g × 10^%d", coeff, totalExp),
 		Explanation: fmt.Sprintf("\\((%g \\times %g) \\times 10^{%d+%d} = %g \\times 10^{%d}\\)", a, b, ea, eb, coeff, totalExp),
 		Facts:       map[string]string{"a": fmt.Sprintf("%g", a), "b": fmt.Sprintf("%g", b), "ea": strconv.Itoa(ea), "eb": strconv.Itoa(eb), "coeff": fmt.Sprintf("%g", coeff), "total_exp": strconv.Itoa(totalExp)},
@@ -1014,9 +1014,9 @@ func (g *varConceptGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	scale := int(1 + ctx.Difficulty*5)
 	n := rand.Intn(scale*2) + 2
 	return generator.Problem{
-		Question:    fmt.Sprintf("If \\(x = %d\\), what is \\(3x\\)?", n),
+		Question:    fmt.Sprintf("Se \\(x = %d\\), quanto é \\(3x\\)?", n),
 		Answer:      fmt.Sprintf("%d", 3*n),
-		Explanation: fmt.Sprintf("3x means 3 times x. 3 x %d = %d.", n, 3*n),
+		Explanation: fmt.Sprintf("3x significa 3 vezes x. 3 x %d = %d.", n, 3*n),
 		Facts:       map[string]string{"n": strconv.Itoa(n), "coef": "3", "result": strconv.Itoa(3 * n)},
 	}
 }
@@ -1030,7 +1030,7 @@ func (g *exprEvalGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	b := rand.Intn(scale) + 1
 	result := a*x + b
 	return generator.Problem{
-		Question:    fmt.Sprintf("Evaluate \\(%dx + %d\\) when \\(x = %d\\).", a, b, x),
+		Question:    fmt.Sprintf("Calcule o valor de \\(%dx + %d\\) quando \\(x = %d\\).", a, b, x),
 		Answer:      fmt.Sprintf("%d", result),
 		Explanation: fmt.Sprintf("\\(%d(%d) + %d = %d + %d = %d\\)", a, x, b, a*x, b, result),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "x": strconv.Itoa(x), "ax": strconv.Itoa(a * x), "result": strconv.Itoa(result)},
@@ -1046,9 +1046,9 @@ func (g *likeTermsGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	c := rand.Intn(scale) + 1
 	resultCoef := a + b
 	return generator.Problem{
-		Question:    fmt.Sprintf("Combine like terms: \\(%dx + %dx + %d\\)", a, b, c),
+		Question:    fmt.Sprintf("Reduza os termos semelhantes: \\(%dx + %dx + %d\\)", a, b, c),
 		Answer:      fmt.Sprintf("%dx + %d", resultCoef, c),
-		Explanation: fmt.Sprintf("\\(%dx + %dx = %dx\\), plus \\(%d = %dx + %d\\)", a, b, resultCoef, c, resultCoef, c),
+		Explanation: fmt.Sprintf("\\(%dx + %dx = %dx\\), mais \\(%d = %dx + %d\\)", a, b, resultCoef, c, resultCoef, c),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "coef": strconv.Itoa(resultCoef)},
 	}
 }
@@ -1063,7 +1063,7 @@ func (g *distributeGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	resultB := a * b
 	resultC := a * c
 	return generator.Problem{
-		Question:    fmt.Sprintf("Simplify: \\(%d(%dx + %d)\\)", a, b, c),
+		Question:    fmt.Sprintf("Simplifique: \\(%d(%dx + %d)\\)", a, b, c),
 		Answer:      fmt.Sprintf("%dx + %d", resultB, resultC),
 		Explanation: fmt.Sprintf("\\(%d(%dx + %d) = %d(%dx) + %d(%d) = %dx + %d\\)", a, b, c, a, b, a, c, resultB, resultC),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "out_b": strconv.Itoa(resultB), "out_c": strconv.Itoa(resultC)},
@@ -1088,9 +1088,9 @@ func (g *eqOneStepAddGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	}
 	rhs := x + b
 	return generator.Problem{
-		Question:    fmt.Sprintf("Solve: \\(x %s = %d\\)", signedTerm(b), rhs),
+		Question:    fmt.Sprintf("Resolva: \\(x %s = %d\\)", signedTerm(b), rhs),
 		Answer:      fmt.Sprintf("%d", x),
-		Explanation: fmt.Sprintf("\\(x %s = %d\\): %s %d from both sides, which leaves \\(x = %d\\)", signedTerm(b), rhs, undoWord(b), absInt(b), x),
+		Explanation: fmt.Sprintf("\\(x %s = %d\\): %s %d de ambos os lados, o que deixa \\(x = %d\\)", signedTerm(b), rhs, undoWord(b), absInt(b), x),
 		Facts:       map[string]string{"b": strconv.Itoa(b), "rhs": strconv.Itoa(rhs), "x": strconv.Itoa(x)},
 	}
 }
@@ -1121,9 +1121,9 @@ func (g *eqOneStepMultGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	coeff := rand.Intn(scale*2) + 2
 	rhs := coeff * x
 	return generator.Problem{
-		Question:    fmt.Sprintf("Solve: \\(%dx = %d\\)", coeff, rhs),
+		Question:    fmt.Sprintf("Resolva: \\(%dx = %d\\)", coeff, rhs),
 		Answer:      fmt.Sprintf("%d", x),
-		Explanation: fmt.Sprintf("\\(%dx = %d\\), divide by %d: \\(x = %d\\)", coeff, rhs, coeff, x),
+		Explanation: fmt.Sprintf("\\(%dx = %d\\), divida por %d: \\(x = %d\\)", coeff, rhs, coeff, x),
 		Facts:       map[string]string{"coeff": strconv.Itoa(coeff), "rhs": strconv.Itoa(rhs), "x": strconv.Itoa(x)},
 	}
 }
@@ -1164,7 +1164,7 @@ func (g *eqTwoStepGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	rhs := a*x + b
 	lhs := formatExpr(a, b)
 	return generator.Problem{
-		Question:    fmt.Sprintf("Solve: %s = %d", lhs, rhs),
+		Question:    fmt.Sprintf("Resolva: %s = %d", lhs, rhs),
 		Answer:      fmt.Sprintf("%d", x),
 		Explanation: fmt.Sprintf("\\(%s = %d \\to %dx = %d \\to x = %d\\)", lhs, rhs, a, rhs-b, x),
 		Facts:       map[string]string{"lhs": lhs, "rhs": strconv.Itoa(rhs), "a": strconv.Itoa(a), "b": strconv.Itoa(b), "ax_rhs": strconv.Itoa(rhs - b), "x": strconv.Itoa(x), "move": moveTerm(b)},
@@ -1181,9 +1181,9 @@ func (g *eqWordGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	cost := rand.Intn(max(4, scale*2)) + 2
 	total := x * cost
 	return generator.Problem{
-		Question:    fmt.Sprintf("You bought %d %s for $%d. How much does each %s cost?", x, item, total, strings.TrimSuffix(item, "s")),
+		Question:    fmt.Sprintf("Você comprou %d %s por $%d. Quanto custa cada %s?", x, item, total, strings.TrimSuffix(item, "s")),
 		Answer:      fmt.Sprintf("%d", cost),
-		Explanation: fmt.Sprintf("Let p = price. \\(%d \\times p = %d\\). \\(p = \\frac{%d}{%d} = %d\\)", x, total, total, x, cost),
+		Explanation: fmt.Sprintf("Seja p = preço. \\(%d \\times p = %d\\). \\(p = \\frac{%d}{%d} = %d\\)", x, total, total, x, cost),
 		Facts:       map[string]string{"count": strconv.Itoa(x), "item": item, "total": strconv.Itoa(total), "cost": strconv.Itoa(cost)},
 	}
 }
@@ -1207,9 +1207,9 @@ func (g *ineqOneStepGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		stem = fmt.Sprintf("x - %d", -b)
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("What is the smallest integer \\(x\\) that satisfies \\(%s > %d\\)?", stem, c),
+		Question:    fmt.Sprintf("Qual é o menor número inteiro \\(x\\) que satisfaz \\(%s > %d\\)?", stem, c),
 		Answer:      fmt.Sprintf("%d", x),
-		Explanation: fmt.Sprintf("\\(%s > %d\\) means \\(x > %d\\), so the smallest integer that works is %d.", stem, c, c-b, x),
+		Explanation: fmt.Sprintf("\\(%s > %d\\) significa \\(x > %d\\), então o menor número inteiro que funciona é %d.", stem, c, c-b, x),
 		Facts:       map[string]string{"b": strconv.Itoa(b), "c": strconv.Itoa(c), "border": strconv.Itoa(c - b), "x": strconv.Itoa(x)},
 	}
 }
@@ -1229,9 +1229,9 @@ func (g *ineqTwoStepGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	// integer while the true boundary was a fraction, so a learner who solved it
 	// properly answered "x < 10/3" and was marked wrong (report 183).
 	return generator.Problem{
-		Question:    fmt.Sprintf("What is the largest integer \\(x\\) that satisfies %s?", q),
+		Question:    fmt.Sprintf("Qual é o maior número inteiro \\(x\\) que satisfaz %s?", q),
 		Answer:      fmt.Sprintf("%d", x),
-		Explanation: fmt.Sprintf("Solve \\(%s\\): subtract %d to get the variable term alone, then divide by %d. The boundary is \\(( %d )/%d = %.2f\\), so the largest integer below it is %d.", q, b, a, c-b, a, float64(c-b)/float64(a), x),
+		Explanation: fmt.Sprintf("Resolva \\(%s\\): subtraia %d para isolar o termo com a variável, depois divida por %d. O limite é \\(( %d )/%d = %.2f\\), então o maior número inteiro abaixo dele é %d.", q, b, a, c-b, a, float64(c-b)/float64(a), x),
 		Facts:       map[string]string{"q": q, "a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "rhs": strconv.Itoa(c - b), "bound": fmt.Sprintf("%.2f", float64(c-b)/float64(a)), "x": strconv.Itoa(x)},
 	}
 }
@@ -1255,13 +1255,13 @@ func formatExpr(a, b int) string {
 // A two-word answer such as "rational and irrational" cannot be typed into the
 // math field, so those entries are presented as choices.
 var realConceptOptions = map[string][]string{
-	"yes":                     {"yes", "no"},
-	"no":                      {"yes", "no"},
-	"true":                    {"true", "false"},
-	"false":                   {"true", "false"},
+	"yes":                     {"sim", "não"},
+	"no":                      {"sim", "não"},
+	"true":                    {"verdadeiro", "falso"},
+	"false":                   {"verdadeiro", "falso"},
 	"irrational":              {"rational", "irrational", "integer", "natural"},
-	"rational and irrational": {"rational and irrational", "positive and negative", "integers and fractions", "prime and composite"},
-	"can be expressed as a ratio of two integers": {"can be expressed as a ratio of two integers", "is always a whole number", "has a terminating decimal", "cannot be written as a fraction"},
+	"rational and irrational": {"racionais e irracionais", "positivo e negativo", "inteiros e frações", "primo e composto"},
+	"can be expressed as a ratio of two integers": {"pode ser expresso como uma razão de dois inteiros", "é sempre um número inteiro", "tem um decimal exato", "não pode ser escrito como uma fração"},
 }
 
 type realConceptGen struct{}
@@ -1285,16 +1285,16 @@ func (g *typesGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		exp      string
 	}
 	entries := []entry{
-		{"What is the most specific type of number 5? (natural, integer, rational, irrational, real)", "natural", "5 is a natural number (counting number)."},
-		{"What is the most specific type of number -3? (natural, integer, rational, irrational, real)", "integer", "-3 is an integer (not a natural number because it is negative)."},
-		{"What is the most specific type of number 0? (natural, integer, rational, irrational, real)", "integer", "0 is an integer but not a natural number."},
-		{"What is the most specific type of number 2/3? (natural, integer, rational, irrational, real)", "rational", "2/3 is a rational number because it can be expressed as a fraction."},
-		{"What is the most specific type of number 0.5? (natural, integer, rational, irrational, real)", "rational", "0.5 = 1/2, so it is rational."},
-		{"What is the most specific type of number \\(\\sqrt{2}\\)? (natural, integer, rational, irrational, real)", "irrational", "\\(\\sqrt{2}\\) cannot be expressed as a fraction of integers."},
-		{"What is the most specific type of number \\(\\pi\\)? (natural, integer, rational, irrational, real)", "irrational", "\\(\\pi\\) is irrational (cannot be expressed as a fraction)."},
-		{"All integers are also which larger set of numbers?", "rational", "Every integer n can be written as n/1."},
-		{"Which set contains all others: natural, integer, rational, real?", "real", "Real numbers contain all rational and irrational numbers."},
-		{"Is 0 a natural number? (yes/no)", "no", "Natural numbers are positive counting numbers: 1, 2, 3, ..."},
+		{"Qual é o tipo mais específico do número 5? (natural, inteiro, racional, irracional, real)", "natural", "5 é um número natural (número de contagem)."},
+		{"Qual é o tipo mais específico do número -3? (natural, inteiro, racional, irracional, real)", "inteiro", "-3 é um número inteiro (não é natural porque é negativo)."},
+		{"Qual é o tipo mais específico do número 0? (natural, inteiro, racional, irracional, real)", "natural", "Na convenção adotada no Brasil, 0 é um número natural (ℕ = {0, 1, 2, 3, ...})."},
+		{"Qual é o tipo mais específico do número 2/3? (natural, inteiro, racional, irracional, real)", "racional", "2/3 é um número racional porque pode ser expresso como uma fração."},
+		{"Qual é o tipo mais específico do número 0,5? (natural, inteiro, racional, irracional, real)", "racional", "0,5 = 1/2, então é racional."},
+		{"Qual é o tipo mais específico do número \\(\\sqrt{2}\\)? (natural, inteiro, racional, irracional, real)", "irracional", "\\(\\sqrt{2}\\) não pode ser expresso como uma fração de inteiros."},
+		{"Qual é o tipo mais específico do número \\(\\pi\\)? (natural, inteiro, racional, irracional, real)", "irracional", "\\(\\pi\\) é irracional (não pode ser expresso como uma fração)."},
+		{"Todos os números inteiros também pertencem a qual conjunto maior de números?", "racional", "Todo número inteiro n pode ser escrito como n/1."},
+		{"Qual conjunto contém todos os outros: natural, inteiro, racional, real?", "real", "Os números reais contêm todos os números racionais e irracionais."},
+		{"0 é um número natural? (sim/não)", "sim", "Na convenção adotada no Brasil (BNCC), os números naturais incluem o zero: ℕ = {0, 1, 2, 3, ...}."},
 	}
 	e := entries[rand.Intn(len(entries))]
 	return generator.Problem{

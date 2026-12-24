@@ -46,15 +46,15 @@ func (g *trigBridgeGen) Generate(ctx generator.GeneratorContext) generator.Probl
 			t := triples[rand.Intn(len(triples))]
 			a, b := t[0], t[1]
 			sin2x := float64(2*a*b) / float64(a*a+b*b)
-			return trigProb(o, fmt.Sprintf("An angle x in the first quadrant has sin x = %d/%d and cos x = %d/%d. Use the double-angle identity to find sin 2x. (enter a decimal)", a, a*a+b*b, b, a*a+b*b), trigDecimal(sin2x), fmt.Sprintf("sin 2x = 2 sin x cos x = 2 x %d/%d x %d/%d = %.2f.", a, a*a+b*b, b, a*a+b*b, sin2x))
+			return trigProb(o, fmt.Sprintf("Um ângulo x no primeiro quadrante tem sen x = %d/%d e cos x = %d/%d. Use a identidade do arco duplo para encontrar sen 2x. (insira um decimal)", a, a*a+b*b, b, a*a+b*b), trigDecimal(sin2x), fmt.Sprintf("sen 2x = 2 sen x cos x = 2 x %d/%d x %d/%d = %.2f.", a, a*a+b*b, b, a*a+b*b, sin2x))
 		case 2:
 			b := 2 + rand.Intn(5)
 			fn := []string{"sin", "cos"}[rand.Intn(2)]
-			return trigProb(o, fmt.Sprintf("How many solutions does %s(%dx) = 0 have in the interval [0, 360) degrees? (enter a number)", fn, b), strconv.Itoa(b), fmt.Sprintf("One full turn contains %d periods of %s(%dx), and each period contributes one zero in the half-open interval, so there are %d solutions.", b, fn, b, b))
+			return trigProb(o, fmt.Sprintf("Quantas soluções tem %s(%dx) = 0 no intervalo [0, 360) graus? (insira um número)", fn, b), strconv.Itoa(b), fmt.Sprintf("Uma volta completa contém %d períodos de %s(%dx), e cada período contribui com um zero no intervalo semiaberto, então há %d soluções.", b, fn, b, b))
 		default:
 			b := 2 + rand.Intn(5)
 			c := 1 + rand.Intn(4)
-			return trigProb(o, fmt.Sprintf("How many solutions does sin(%dx) = %d have in the interval [0, 360) degrees? (enter a number)", b, c), strconv.Itoa(b), fmt.Sprintf("The equation sin(u) = %d has two solutions in each full period when |%d| < 1, and there are %d periods in [0, 360), so there are %d solutions.", c, c, b, 2*b))
+			return trigProb(o, fmt.Sprintf("Quantas soluções tem sen(%dx) = %d no intervalo [0, 360) graus? (insira um número)", b, c), strconv.Itoa(b), fmt.Sprintf("A equação sen(u) = %d tem duas soluções em cada período completo quando |%d| < 1, e há %d períodos em [0, 360), então há %d soluções.", c, c, b, 2*b))
 		}
 	case "elevation":
 		switch o {
@@ -64,21 +64,21 @@ func (g *trigBridgeGen) Generate(ctx generator.GeneratorContext) generator.Probl
 				ans  int
 			}
 			pool := []scenario{
-				{"A ladder leans against a wall. You know its length and the angle at the ground, and want the height reached. Which ratio gives the height? (enter 1 for sine, 2 for cosine, 3 for tangent)", 1},
-				{"A ladder leans against a wall. You know its length and the angle at the ground, and want the distance from the wall to its foot. Which ratio gives that distance? (enter 1 for sine, 2 for cosine, 3 for tangent)", 2},
-				{"From the ground you know the horizontal distance to a tower and its height, and want the angle of elevation. Which ratio gives the angle? (enter 1 for sine, 2 for cosine, 3 for tangent)", 3},
-				{"A tree casts a shadow and you know the sun's angle of elevation. You want the tree's height from the shadow. Which ratio gives the height? (enter 1 for sine, 2 for cosine, 3 for tangent)", 3},
-				{"A kite string makes a known angle with the ground and you know the kite's height. You want the string length. Which ratio gives the length? (enter 1 for sine, 2 for cosine, 3 for tangent)", 1},
-				{"A ramp of known length rises at a known angle. You want its horizontal run. Which ratio gives the run? (enter 1 for sine, 2 for cosine, 3 for tangent)", 2},
+				{"Uma escada está apoiada em uma parede. Você conhece seu comprimento e o ângulo com o chão, e quer a altura alcançada. Qual razão fornece a altura? (insira 1 para seno, 2 para cosseno, 3 para tangente)", 1},
+				{"Uma escada está apoiada em uma parede. Você conhece seu comprimento e o ângulo com o chão, e quer a distância da parede até o pé da escada. Qual razão fornece essa distância? (insira 1 para seno, 2 para cosseno, 3 para tangente)", 2},
+				{"Do chão, você conhece a distância horizontal até uma torre e sua altura, e quer o ângulo de elevação. Qual razão fornece o ângulo? (insira 1 para seno, 2 para cosseno, 3 para tangente)", 3},
+				{"Uma árvore projeta uma sombra e você conhece o ângulo de elevação do sol. Você quer a altura da árvore a partir da sombra. Qual razão fornece a altura? (insira 1 para seno, 2 para cosseno, 3 para tangente)", 3},
+				{"A linha de uma pipa forma um ângulo conhecido com o chão e você conhece a altura da pipa. Você quer o comprimento da linha. Qual razão fornece o comprimento? (insira 1 para seno, 2 para cosseno, 3 para tangente)", 1},
+				{"Uma rampa de comprimento conhecido sobe a um ângulo conhecido. Você quer seu avanço horizontal. Qual razão fornece o avanço? (insira 1 para seno, 2 para cosseno, 3 para tangente)", 2},
 			}
 			s := pool[rand.Intn(len(pool))]
-			return trigProb(o, s.text, strconv.Itoa(s.ans), "Use sine for opposite over hypotenuse, cosine for adjacent over hypotenuse, and tangent for opposite over adjacent.")
+			return trigProb(o, s.text, strconv.Itoa(s.ans), "Use seno para cateto oposto sobre hipotenusa, cosseno para cateto adjacente sobre hipotenusa e tangente para cateto oposto sobre cateto adjacente.")
 		case 2:
 			d := 3 + rand.Intn(15)
-			return trigProb(o, fmt.Sprintf("A tree casts a shadow %d metres long when the angle of elevation of the sun is 45 degrees. How tall is the tree in metres? (enter a number)", d), strconv.Itoa(d), fmt.Sprintf("tan 45 = 1, so the height equals the shadow length, %d metres.", d))
+			return trigProb(o, fmt.Sprintf("Uma árvore projeta uma sombra de %d metros quando o ângulo de elevação do sol é 45 graus. Qual é a altura da árvore em metros? (insira um número)", d), strconv.Itoa(d), fmt.Sprintf("tan 45 = 1, então a altura é igual ao comprimento da sombra, %d metros.", d))
 		default:
 			d := 1 + rand.Intn(9)
-			return trigProb(o, fmt.Sprintf("A tower viewed from %d metres away has an angle of elevation of 60 degrees. What is its height divided by the square root of 3? (enter a number)", d), strconv.Itoa(d), fmt.Sprintf("tan 60 = sqrt(3), so height = %d sqrt(3) and height/sqrt(3) = %d.", d, d))
+			return trigProb(o, fmt.Sprintf("Uma torre vista a %d metros de distância tem um ângulo de elevação de 60 graus. Qual é sua altura dividida pela raiz quadrada de 3? (insira um número)", d), strconv.Itoa(d), fmt.Sprintf("tan 60 = sqrt(3), então altura = %d sqrt(3) e altura/sqrt(3) = %d.", d, d))
 		}
 	case "sinusoidal_model":
 		switch o {
@@ -86,31 +86,31 @@ func (g *trigBridgeGen) Generate(ctx generator.GeneratorContext) generator.Probl
 			lo := 2 + rand.Intn(20)
 			hi := lo + 2*(2+rand.Intn(15))
 			mid := (lo + hi) / 2
-			return trigProb(o, fmt.Sprintf("A sinusoidal quantity ranges from %d to %d. What is its midline value? (enter a number)", lo, hi), strconv.Itoa(mid), fmt.Sprintf("The midline is the average of the extremes: (%d + %d)/2 = %d.", lo, hi, mid))
+			return trigProb(o, fmt.Sprintf("Uma grandeza senoidal varia de %d a %d. Qual é seu valor de linha média? (insira um número)", lo, hi), strconv.Itoa(mid), fmt.Sprintf("A linha média é a média dos extremos: (%d + %d)/2 = %d.", lo, hi, mid))
 		case 2:
 			lo := 2 + rand.Intn(20)
 			hi := lo + 2*(2+rand.Intn(15))
 			amp := (hi - lo) / 2
-			return trigProb(o, fmt.Sprintf("A sinusoidal quantity ranges from %d to %d. What is its amplitude? (enter a number)", lo, hi), strconv.Itoa(amp), fmt.Sprintf("The amplitude is half the range: (%d - %d)/2 = %d.", hi, lo, amp))
+			return trigProb(o, fmt.Sprintf("Uma grandeza senoidal varia de %d a %d. Qual é sua amplitude? (insira um número)", lo, hi), strconv.Itoa(amp), fmt.Sprintf("A amplitude é metade da variação: (%d - %d)/2 = %d.", hi, lo, amp))
 		default:
 			b := []int{1, 2, 3, 4, 5, 6, 8, 9, 10, 12}[rand.Intn(10)]
-			return trigProb(o, fmt.Sprintf("A sinusoidal model is written y = A sin(%dx) + D with x in degrees. What is its period in degrees? (enter a number)", b), strconv.Itoa(360/b), fmt.Sprintf("The period is 360/b = 360/%d = %d degrees.", b, 360/b))
+			return trigProb(o, fmt.Sprintf("Um modelo senoidal é escrito y = A sen(%dx) + D com x em graus. Qual é seu período em graus? (insira um número)", b), strconv.Itoa(360/b), fmt.Sprintf("O período é 360/b = 360/%d = %d graus.", b, 360/b))
 		}
 	case "inverse_composition":
 		switch o {
 		case 1:
 			angles := []int{0, 30, 45, 60, 90}
 			a := angles[rand.Intn(len(angles))]
-			return trigProb(o, fmt.Sprintf("What is arcsin(sin %d degrees), evaluated in the principal range of arcsin? (enter a number of degrees)", a), strconv.Itoa(a), fmt.Sprintf("For an angle in the principal range, arcsin(sin %d) = %d.", a, a))
+			return trigProb(o, fmt.Sprintf("Qual é o arco-seno(sen %d graus), calculado no intervalo principal do arco-seno? (insira um número de graus)", a), strconv.Itoa(a), fmt.Sprintf("Para um ângulo no intervalo principal, arco-seno(sen %d) = %d.", a, a))
 		case 2:
 			angles := []int{0, 30, 45, 60, 90, 120, 135, 150, 180}
 			a := angles[rand.Intn(len(angles))]
-			return trigProb(o, fmt.Sprintf("What is arccos(cos %d degrees), evaluated in the principal range of arccos? (enter a number of degrees)", a), strconv.Itoa(a), fmt.Sprintf("For an angle in the principal range, arccos(cos %d) = %d.", a, a))
+			return trigProb(o, fmt.Sprintf("Qual é o arco-cosseno(cos %d graus), calculado no intervalo principal do arco-cosseno? (insira um número de graus)", a), strconv.Itoa(a), fmt.Sprintf("Para um ângulo no intervalo principal, arco-cosseno(cos %d) = %d.", a, a))
 		default:
 			pool := []struct {
 				expr string
 				yes  bool
-			}{{"sin(arcsin x) = x for x in [-1, 1]", true}, {"arcsin(sin 200 degrees) = 200 degrees", false}, {"cos(arccos x) = x for x in [-1, 1]", true}, {"arccos(cos 60 degrees) = 60 degrees", true}, {"tan(arctan x) = x for every real x", true}, {"arcsin(sin 150 degrees) = 150 degrees", false}, {"arccos(cos 240 degrees) = 240 degrees", false}}
+			}{{"sen(arco-seno x) = x para x em [-1, 1]", true}, {"arco-seno(sen 200 graus) = 200 graus", false}, {"cos(arco-cosseno x) = x para x em [-1, 1]", true}, {"arco-cosseno(cos 60 graus) = 60 graus", true}, {"tan(arco-tangente x) = x para todo x real", true}, {"arco-seno(sen 150 graus) = 150 graus", false}, {"arco-cosseno(cos 240 graus) = 240 graus", false}}
 			perm := rand.Perm(len(pool))[:5]
 			count := 0
 			var parts []string
@@ -120,7 +120,7 @@ func (g *trigBridgeGen) Generate(ctx generator.GeneratorContext) generator.Probl
 					count++
 				}
 			}
-			return trigProb(o, fmt.Sprintf("How many of these statements are true? %s (enter a number)", joinSpace(parts)), strconv.Itoa(count), fmt.Sprintf("%d of the five statements are true. An inverse composition returns the original value only when that value lies in the principal range of the inverse function.", count))
+			return trigProb(o, fmt.Sprintf("Quantas dessas afirmações são verdadeiras? %s (insira um número)", joinSpace(parts)), strconv.Itoa(count), fmt.Sprintf("%d das cinco afirmações são verdadeiras. Uma composição inversa retorna o valor original apenas quando esse valor está no intervalo principal da função inversa.", count))
 		}
 	case "vector_components":
 		switch o {
@@ -134,7 +134,7 @@ func (g *trigBridgeGen) Generate(ctx generator.GeneratorContext) generator.Probl
 			case 180:
 				x = -r
 			}
-			return trigProb(o, fmt.Sprintf("A vector of magnitude %d points at %d degrees from the positive x-axis. What is its x-component? (enter a number)", r, angle), strconv.Itoa(x), fmt.Sprintf("The x-component is r cos(theta) = %d cos %d = %d.", r, angle, x))
+			return trigProb(o, fmt.Sprintf("Um vetor de módulo %d aponta a %d graus do eixo x positivo. Qual é sua componente x? (insira um número)", r, angle), strconv.Itoa(x), fmt.Sprintf("A componente x é r cos(theta) = %d cos %d = %d.", r, angle, x))
 		case 2:
 			r := 2 + rand.Intn(19)
 			angle := []int{0, 90, 180, 270}[rand.Intn(4)]
@@ -145,10 +145,10 @@ func (g *trigBridgeGen) Generate(ctx generator.GeneratorContext) generator.Probl
 			case 270:
 				y = -r
 			}
-			return trigProb(o, fmt.Sprintf("A vector of magnitude %d points at %d degrees from the positive x-axis. What is its y-component? (enter a number)", r, angle), strconv.Itoa(y), fmt.Sprintf("The y-component is r sin(theta) = %d sin %d = %d.", r, angle, y))
+			return trigProb(o, fmt.Sprintf("Um vetor de módulo %d aponta a %d graus do eixo x positivo. Qual é sua componente y? (insira um número)", r, angle), strconv.Itoa(y), fmt.Sprintf("A componente y é r sen(theta) = %d sen %d = %d.", r, angle, y))
 		default:
 			t := triples[rand.Intn(len(triples))]
-			return trigProb(o, fmt.Sprintf("A vector has components %d and %d. What is its magnitude? (enter a number)", t[0], t[1]), strconv.Itoa(int(math.Sqrt(float64(t[0]*t[0]+t[1]*t[1])))), "The magnitude is the square root of the sum of the squares; this is a Pythagorean triple.")
+			return trigProb(o, fmt.Sprintf("Um vetor tem componentes %d e %d. Qual é o seu módulo? (digite um número)", t[0], t[1]), strconv.Itoa(int(math.Sqrt(float64(t[0]*t[0]+t[1]*t[1])))), "O módulo é a raiz quadrada da soma dos quadrados; este é um triplo pitagórico.")
 		}
 	case "even_odd":
 		switch o {
@@ -159,12 +159,12 @@ func (g *trigBridgeGen) Generate(ctx generator.GeneratorContext) generator.Probl
 			}{{"sin", true}, {"cos", false}, {"tan", true}, {"sec", false}, {"csc", true}, {"cot", true}}
 			f := fns[rand.Intn(len(fns))]
 			k := 1
-			word := "even"
+			word := "par"
 			if f.odd {
 				k = -1
-				word = "odd"
+				word = "ímpar"
 			}
-			return trigProb(o, fmt.Sprintf("The function %s is %s, so %s(-x) = k %s(x) for every x in its domain. What is k? (enter -1 or 1)", f.name, word, f.name, f.name), strconv.Itoa(k), fmt.Sprintf("%s is %s, so the coefficient is %d.", f.name, word, k))
+			return trigProb(o, fmt.Sprintf("A função %s é %s, então %s(-x) = k %s(x) para todo x em seu domínio. Qual é o valor de k? (digite -1 ou 1)", f.name, word, f.name, f.name), strconv.Itoa(k), fmt.Sprintf("%s é %s, então o coeficiente é %d.", f.name, word, k))
 		case 2:
 			pool := []struct {
 				name string
@@ -179,23 +179,23 @@ func (g *trigBridgeGen) Generate(ctx generator.GeneratorContext) generator.Probl
 					count++
 				}
 			}
-			return trigProb(o, fmt.Sprintf("How many of these functions are even: %s? (enter a number)", joinComma(names)), strconv.Itoa(count), fmt.Sprintf("%d of the five functions are even. Cosine and secant are even; the other four are odd.", count))
+			return trigProb(o, fmt.Sprintf("Quantas dessas funções são pares: %s? (digite um número)", joinComma(names)), strconv.Itoa(count), fmt.Sprintf("%d das cinco funções são pares. Cosseno e secante são pares; as outras quatro são ímpares.", count))
 		default:
 			p := 1 + rand.Intn(9)
 			fn := []string{"sin", "tan", "csc", "cot"}[rand.Intn(4)]
-			return trigProb(o, fmt.Sprintf("Suppose %s(a) = %d/10. What is %s(-a)? (enter a decimal)", fn, p, fn), trigDecimal(-float64(p)/10), fmt.Sprintf("%s is odd, so %s(-a) = -%s(a) = -%.1f.", fn, fn, fn, float64(p)/10))
+			return trigProb(o, fmt.Sprintf("Suponha que %s(a) = %d/10. Qual é o valor de %s(-a)? (digite um decimal)", fn, p, fn), trigDecimal(-float64(p)/10), fmt.Sprintf("%s é ímpar, então %s(-a) = -%s(a) = -%.1f.", fn, fn, fn, float64(p)/10))
 		}
 	case "frequency":
 		switch o {
 		case 1:
 			b := []int{1, 2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 18, 20, 24, 30}[rand.Intn(15)]
-			return trigProb(o, fmt.Sprintf("What is the period in degrees of y = sin(%dx)? (enter a number)", b), strconv.Itoa(360/b), fmt.Sprintf("The period is 360/%d = %d degrees.", b, 360/b))
+			return trigProb(o, fmt.Sprintf("Qual é o período em graus de y = sin(%dx)? (digite um número)", b), strconv.Itoa(360/b), fmt.Sprintf("O período é 360/%d = %d graus.", b, 360/b))
 		case 2:
 			p := []int{360, 180, 120, 90, 72, 60, 45, 40, 36, 30, 24, 20, 18, 15, 12}[rand.Intn(15)]
-			return trigProb(o, fmt.Sprintf("A sine graph completes one cycle every %d degrees. What is the coefficient b in y = sin(bx)? (enter a number)", p), strconv.Itoa(360/p), fmt.Sprintf("b = 360/period = 360/%d = %d.", p, 360/p))
+			return trigProb(o, fmt.Sprintf("Um gráfico de seno completa um ciclo a cada %d graus. Qual é o coeficiente b em y = sin(bx)? (digite um número)", p), strconv.Itoa(360/p), fmt.Sprintf("b = 360/período = 360/%d = %d.", p, 360/p))
 		default:
 			b := []int{1, 2, 3, 4, 5, 6, 8, 9, 10, 12}[rand.Intn(10)]
-			return trigProb(o, fmt.Sprintf("How many complete cycles does y = cos(%dx) make over 360 degrees? (enter a number)", b), strconv.Itoa(b), fmt.Sprintf("The graph completes %d cycles in 360 degrees because the coefficient is %d.", b, b))
+			return trigProb(o, fmt.Sprintf("Quantos ciclos completos y = cos(%dx) realiza ao longo de 360 graus? (digite um número)", b), strconv.Itoa(b), fmt.Sprintf("O gráfico completa %d ciclos em 360 graus porque o coeficiente é %d.", b, b))
 		}
 	case "using_identities":
 		// A Pythagorean triple fixes sin x and cos x together, so every branch
@@ -203,31 +203,31 @@ func (g *trigBridgeGen) Generate(ctx generator.GeneratorContext) generator.Probl
 		a, b, c := pythagoreanPair(9)
 		switch o {
 		case 1:
-			return trigProb(o, fmt.Sprintf("An angle x in the first quadrant has sin x = %d/%d. What is cos x? (enter a decimal)", a, c), trigDecimal(float64(b)/float64(c)), fmt.Sprintf("cos x = sqrt(1 - sin^2 x) = %d/%d = %.2f.", b, c, float64(b)/float64(c)))
+			return trigProb(o, fmt.Sprintf("Um ângulo x no primeiro quadrante tem sin x = %d/%d. Qual é o valor de cos x? (digite um decimal)", a, c), trigDecimal(float64(b)/float64(c)), fmt.Sprintf("cos x = sqrt(1 - sin^2 x) = %d/%d = %.2f.", b, c, float64(b)/float64(c)))
 		case 2:
-			return trigProb(o, fmt.Sprintf("An angle x in the first quadrant has sin x = %d/%d and cos x = %d/%d. What is tan x? (enter a decimal)", a, c, b, c), trigDecimal(float64(a)/float64(b)), fmt.Sprintf("tan x = sin x / cos x = %d/%d = %.2f.", a, b, float64(a)/float64(b)))
+			return trigProb(o, fmt.Sprintf("Um ângulo x no primeiro quadrante tem sin x = %d/%d e cos x = %d/%d. Qual é o valor de tan x? (digite um decimal)", a, c, b, c), trigDecimal(float64(a)/float64(b)), fmt.Sprintf("tan x = sin x / cos x = %d/%d = %.2f.", a, b, float64(a)/float64(b)))
 		default:
 			if rand.Intn(2) == 0 {
 				s := float64(a) / float64(c)
 				v := 1 - 2*s*s
-				return trigProb(o, fmt.Sprintf("An angle x in the first quadrant has sin x = %d/%d. Use cos 2x = 1 - 2 sin^2 x to find cos 2x. (enter a decimal)", a, c), trigDecimal(v), fmt.Sprintf("cos 2x = 1 - 2(%d/%d)^2 = %.2f.", a, c, v))
+				return trigProb(o, fmt.Sprintf("Um ângulo x no primeiro quadrante tem sin x = %d/%d. Use cos 2x = 1 - 2 sin^2 x para encontrar cos 2x. (digite um decimal)", a, c), trigDecimal(v), fmt.Sprintf("cos 2x = 1 - 2(%d/%d)^2 = %.2f.", a, c, v))
 			}
 			cs := float64(b) / float64(c)
 			v := 2*cs*cs - 1
-			return trigProb(o, fmt.Sprintf("An angle x in the first quadrant has cos x = %d/%d. Use cos 2x = 2 cos^2 x - 1 to find cos 2x. (enter a decimal)", b, c), trigDecimal(v), fmt.Sprintf("cos 2x = 2(%d/%d)^2 - 1 = %.2f.", b, c, v))
+			return trigProb(o, fmt.Sprintf("Um ângulo x no primeiro quadrante tem cos x = %d/%d. Use cos 2x = 2 cos^2 x - 1 para encontrar cos 2x. (digite um decimal)", b, c), trigDecimal(v), fmt.Sprintf("cos 2x = 2(%d/%d)^2 - 1 = %.2f.", b, c, v))
 		}
 	case "harmonic_motion":
 		switch o {
 		case 1:
 			a := 2 + rand.Intn(15)
-			return trigProb(o, fmt.Sprintf("A particle moves as y = %d sin(3t). What is its amplitude? (enter a number)", a), strconv.Itoa(a), fmt.Sprintf("The amplitude is the coefficient %d.", a))
+			return trigProb(o, fmt.Sprintf("Uma partícula se move conforme y = %d sin(3t). Qual é a sua amplitude? (digite um número)", a), strconv.Itoa(a), fmt.Sprintf("A amplitude é o coeficiente %d.", a))
 		case 2:
 			b := []int{1, 2, 3, 4, 5, 6, 8, 9, 10, 12}[rand.Intn(10)]
-			return trigProb(o, fmt.Sprintf("A particle moves as y = 5 sin(%dt) with t in degrees. What is its period? (enter a number)", b), strconv.Itoa(360/b), fmt.Sprintf("The period is 360/%d = %d.", b, 360/b))
+			return trigProb(o, fmt.Sprintf("Uma partícula se move conforme y = 5 sin(%dt) com t em graus. Qual é o seu período? (digite um número)", b), strconv.Itoa(360/b), fmt.Sprintf("O período é 360/%d = %d.", b, 360/b))
 		default:
 			a := 2 + rand.Intn(15)
 			d := 1 + rand.Intn(20)
-			return trigProb(o, fmt.Sprintf("A particle moves as y = %d + %d sin(2t). What is its maximum displacement? (enter a number)", d, a), strconv.Itoa(d+a), fmt.Sprintf("The maximum is the offset plus the amplitude: %d + %d = %d.", d, a, d+a))
+			return trigProb(o, fmt.Sprintf("Uma partícula se move conforme y = %d + %d sin(2t). Qual é o seu deslocamento máximo? (digite um número)", d, a), strconv.Itoa(d+a), fmt.Sprintf("O máximo é o deslocamento somado à amplitude: %d + %d = %d.", d, a, d+a))
 		}
 	case "segment_area":
 		switch o {
@@ -235,7 +235,7 @@ func (g *trigBridgeGen) Generate(ctx generator.GeneratorContext) generator.Probl
 			r := 2 * (1 + rand.Intn(9))
 			angle := []int{90, 180, 270}[rand.Intn(3)]
 			ans := angle * r * r / 360
-			return trigProb(o, fmt.Sprintf("A sector of a circle of radius %d has central angle %d degrees. What is its area divided by pi? (enter a number)", r, angle), strconv.Itoa(ans), fmt.Sprintf("Area is (theta/360) pi r^2, so the coefficient is %d x %d^2 / 360 = %d.", angle, r, ans))
+			return trigProb(o, fmt.Sprintf("Um setor de um círculo de raio %d tem ângulo central de %d graus. Qual é a sua área dividida por pi? (digite um número)", r, angle), strconv.Itoa(ans), fmt.Sprintf("A área é (theta/360) pi r^2, então o coeficiente é %d x %d^2 / 360 = %d.", angle, r, ans))
 		case 2:
 			r := 2 * (1 + rand.Intn(9))
 			angle := []int{90, 180, 270}[rand.Intn(3)]
@@ -248,20 +248,20 @@ func (g *trigBridgeGen) Generate(ctx generator.GeneratorContext) generator.Probl
 			switch angle {
 			case 180:
 				ans = 0
-				reason = "the sides meet in a straight line, so the height is zero"
+				reason = "os lados se encontram em uma linha reta, então a altura é zero"
 			case 270:
-				reason = "sin(270) is -1 and the area uses its magnitude"
+				reason = "sin(270) é -1 e a área usa o seu módulo"
 			default:
-				reason = "sin(90) is 1"
+				reason = "sin(90) é 1"
 			}
-			return trigProb(o, fmt.Sprintf("A triangle has two sides of length %d meeting at %d degrees. What is its area? (enter a number)", r, angle), strconv.Itoa(ans), fmt.Sprintf("Area is (1/2) r^2 |sin(theta)|; %s, giving %d.", reason, ans))
+			return trigProb(o, fmt.Sprintf("Um triângulo tem dois lados de comprimento %d que se encontram em %d graus. Qual é a sua área? (digite um número)", r, angle), strconv.Itoa(ans), fmt.Sprintf("A área é (1/2) r^2 |sin(theta)|; %s, resultando em %d.", reason, ans))
 		default:
 			r := 2 * (1 + rand.Intn(9))
 			ans := r * r / 2
-			return trigProb(o, fmt.Sprintf("A segment is cut off by a diameter of a circle of radius %d. What is the segment's area divided by pi? (enter a number)", r), strconv.Itoa(ans), fmt.Sprintf("A diameter cuts a semicircle, whose area is (1/2) pi r^2, so the coefficient is %d^2/2 = %d.", r, ans))
+			return trigProb(o, fmt.Sprintf("Um segmento é cortado por um diâmetro de um círculo de raio %d. Qual é a área do segmento dividida por pi? (digite um número)", r), strconv.Itoa(ans), fmt.Sprintf("Um diâmetro corta um semicírculo, cuja área é (1/2) pi r^2, então o coeficiente é %d^2/2 = %d.", r, ans))
 		}
 	}
-	return trigProb(o, "What is 1 + 1? (enter a number)", "2", "One plus one is two.")
+	return trigProb(o, "Quanto é 1 + 1? (digite um número)", "2", "Um mais um é dois.")
 }
 
 func joinSpace(parts []string) string {
@@ -272,5 +272,5 @@ func joinComma(parts []string) string {
 	if len(parts) < 2 {
 		return strings.Join(parts, "")
 	}
-	return strings.Join(parts[:len(parts)-1], ", ") + " and " + parts[len(parts)-1]
+	return strings.Join(parts[:len(parts)-1], ", ") + " e " + parts[len(parts)-1]
 }

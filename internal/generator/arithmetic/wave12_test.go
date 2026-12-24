@@ -171,7 +171,7 @@ func TestWave12Answers(t *testing.T) {
 				if p.Facts["answer"] != p.Answer {
 					t.Fatalf("%s kp%d: facts answer %q, answer %q", id, kp, p.Facts["answer"], p.Answer)
 				}
-				if !strings.HasSuffix(p.Question, "(enter a number)") {
+				if !strings.HasSuffix(p.Question, "(digite um número)") {
 					t.Fatalf("%s kp%d: question does not ask for a number: %q", id, kp, p.Question)
 				}
 				if p.KPOrdinal != kp {

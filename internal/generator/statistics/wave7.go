@@ -97,7 +97,7 @@ func (g *w7StatGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	case "ridge":
 		return w7Ridge(kp)
 	}
-	return generator.Problem{Question: "What is 2 + 2? (enter a number)", Answer: "4", Explanation: "2 + 2 = 4."}
+	return generator.Problem{Question: "Quanto é 2 + 2? (digite um número)", Answer: "4", Explanation: "2 + 2 = 4."}
 }
 
 func w7S(o int, q, a, ex string, facts map[string]string) generator.Problem {
@@ -137,14 +137,14 @@ func w7TwoWayTable(kp int) generator.Problem {
 	}
 	switch kp {
 	case 1:
-		return w7S(kp, fmt.Sprintf("A two-way table has a=%d and b=%d in the first row, and c=%d and d=%d in the second row. What is the first-row total? (enter a number)", a, b, c, d), strconv.Itoa(row1),
-			fmt.Sprintf("The first-row total is a+b = %d+%d = %d.", a, b, row1), f)
+		return w7S(kp, fmt.Sprintf("Uma tabela de dupla entrada tem a=%d e b=%d na primeira linha, e c=%d e d=%d na segunda linha. Qual é o total da primeira linha? (insira um número)", a, b, c, d), strconv.Itoa(row1),
+			fmt.Sprintf("O total da primeira linha é a+b = %d+%d = %d.", a, b, row1), f)
 	case 2:
-		return w7S(kp, fmt.Sprintf("A two-way table has a=%d and b=%d in the first row, and c=%d and d=%d in the second row. What is the second-column total? (enter a number)", a, b, c, d), strconv.Itoa(col2),
-			fmt.Sprintf("The second-column total is b+d = %d+%d = %d.", b, d, col2), f)
+		return w7S(kp, fmt.Sprintf("Uma tabela de dupla entrada tem a=%d e b=%d na primeira linha, e c=%d e d=%d na segunda linha. Qual é o total da segunda coluna? (insira um número)", a, b, c, d), strconv.Itoa(col2),
+			fmt.Sprintf("O total da segunda coluna é b+d = %d+%d = %d.", b, d, col2), f)
 	default:
-		return w7S(kp, fmt.Sprintf("A two-way table has a=%d and b=%d in the first row, and c=%d and d=%d in the second row. What is the grand total? (enter a number)", a, b, c, d), strconv.Itoa(total),
-			fmt.Sprintf("The grand total is the sum of the four cells: %d+%d+%d+%d = %d.", a, b, c, d, total), f)
+		return w7S(kp, fmt.Sprintf("Uma tabela de dupla entrada tem a=%d e b=%d na primeira linha, e c=%d e d=%d na segunda linha. Qual é o total geral? (insira um número)", a, b, c, d), strconv.Itoa(total),
+			fmt.Sprintf("O total geral é a soma das quatro células: %d+%d+%d+%d = %d.", a, b, c, d, total), f)
 	}
 }
 
@@ -167,14 +167,14 @@ func w7StemLeaf(kp int) generator.Problem {
 	w7I(f, "median", median)
 	switch kp {
 	case 1:
-		return w7S(kp, fmt.Sprintf("A stem-and-leaf plot holds the values %s. How many values are there? (enter a number)", w7Join(vals)), strconv.Itoa(n),
-			fmt.Sprintf("Count the leaves across all stems: there are %d values.", n), f)
+		return w7S(kp, fmt.Sprintf("Um diagrama de ramo e folha contém os valores %s. Quantos valores há? (insira um número)", w7Join(vals)), strconv.Itoa(n),
+			fmt.Sprintf("Conte as folhas em todos os ramos: há %d valores.", n), f)
 	case 2:
-		return w7S(kp, fmt.Sprintf("A stem-and-leaf plot holds the values %s. What is the range? (enter a number)", w7Join(vals)), strconv.Itoa(vals[n-1]-vals[0]),
-			fmt.Sprintf("The range is the maximum minus the minimum: %d-%d = %d.", vals[n-1], vals[0], vals[n-1]-vals[0]), f)
+		return w7S(kp, fmt.Sprintf("Um diagrama de ramo e folha contém os valores %s. Qual é a amplitude? (insira um número)", w7Join(vals)), strconv.Itoa(vals[n-1]-vals[0]),
+			fmt.Sprintf("A amplitude é o máximo menos o mínimo: %d-%d = %d.", vals[n-1], vals[0], vals[n-1]-vals[0]), f)
 	default:
-		return w7S(kp, fmt.Sprintf("A stem-and-leaf plot holds the values %s. What is the median? (enter a number)", w7Join(vals)), strconv.Itoa(median),
-			fmt.Sprintf("With %d ordered values the median is the value in position %d, which is %d.", n, n/2+1, median), f)
+		return w7S(kp, fmt.Sprintf("Um diagrama de ramo e folha contém os valores %s. Qual é a mediana? (insira um número)", w7Join(vals)), strconv.Itoa(median),
+			fmt.Sprintf("Com %d valores ordenados, a mediana é o valor na posição %d, que é %d.", n, n/2+1, median), f)
 	}
 }
 
@@ -202,18 +202,18 @@ func w7CumulativeFrequency(kp int) generator.Problem {
 	w7I(f, "pick", pick)
 	switch kp {
 	case 1:
-		return w7S(kp, fmt.Sprintf("The class frequencies are %s. What is the cumulative frequency after the first %d classes? (enter a number)", w7Join(freq), pick), strconv.Itoa(cum[pick-1]),
-			fmt.Sprintf("Add the first %d frequencies: the cumulative total is %d.", pick, cum[pick-1]), f)
+		return w7S(kp, fmt.Sprintf("As frequências das classes são %s. Qual é a frequência acumulada após as primeiras %d classes? (insira um número)", w7Join(freq), pick), strconv.Itoa(cum[pick-1]),
+			fmt.Sprintf("Some as primeiras %d frequências: o total acumulado é %d.", pick, cum[pick-1]), f)
 	case 2:
-		return w7S(kp, fmt.Sprintf("The class frequencies are %s. What is the total frequency? (enter a number)", w7Join(freq)), strconv.Itoa(run),
-			fmt.Sprintf("The total is the sum of every class frequency, which is %d.", run), f)
+		return w7S(kp, fmt.Sprintf("As frequências das classes são %s. Qual é a frequência total? (insira um número)", w7Join(freq)), strconv.Itoa(run),
+			fmt.Sprintf("O total é a soma de todas as frequências das classes, que é %d.", run), f)
 	default:
 		before := 0
 		if pick > 1 {
 			before = cum[pick-2]
 		}
-		return w7S(kp, fmt.Sprintf("The cumulative frequencies after classes 1 to %d are %s. What is the frequency of class %d alone? (enter a number)", k, w7Join(cum), pick), strconv.Itoa(freq[pick-1]),
-			fmt.Sprintf("Subtract the previous cumulative total: %d-%d = %d.", cum[pick-1], before, freq[pick-1]), f)
+		return w7S(kp, fmt.Sprintf("As frequências acumuladas após as classes 1 a %d são %s. Qual é a frequência apenas da classe %d? (insira um número)", k, w7Join(cum), pick), strconv.Itoa(freq[pick-1]),
+			fmt.Sprintf("Subtraia o total acumulado anterior: %d-%d = %d.", cum[pick-1], before, freq[pick-1]), f)
 	}
 }
 
@@ -241,14 +241,14 @@ func w7Percentile(kp int) generator.Problem {
 	w7I(f, "value", value)
 	switch kp {
 	case 1:
-		return w7S(kp, fmt.Sprintf("A sorted data set has %d values. Using the nearest-rank method, what is the position of the %dth percentile? (enter a number)", n, p), strconv.Itoa(idx),
-			fmt.Sprintf("The nearest-rank position is ceil(%d/100 * %d) = %d.", p, n, idx), f)
+		return w7S(kp, fmt.Sprintf("Um conjunto de dados ordenado tem %d valores. Usando o método da posição mais próxima, qual é a posição do %dº percentil? (insira um número)", n, p), strconv.Itoa(idx),
+			fmt.Sprintf("A posição pelo método da posição mais próxima é ceil(%d/100 * %d) = %d.", p, n, idx), f)
 	case 2:
-		return w7S(kp, fmt.Sprintf("A sorted data set has %d values: %s. Using the nearest-rank method, what is the %dth percentile? (enter a number)", n, w7Join(vals), p), strconv.Itoa(value),
-			fmt.Sprintf("The position is %d, so the %dth percentile is %d.", idx, p, value), f)
+		return w7S(kp, fmt.Sprintf("Um conjunto de dados ordenado tem %d valores: %s. Usando o método da posição mais próxima, qual é o %dº percentil? (insira um número)", n, w7Join(vals), p), strconv.Itoa(value),
+			fmt.Sprintf("A posição é %d, então o %dº percentil é %d.", idx, p, value), f)
 	default:
-		return w7S(kp, fmt.Sprintf("A sorted data set has %d values: %s. Using the nearest-rank method, how many values lie below the %dth percentile? (enter a number)", n, w7Join(vals), p), strconv.Itoa(idx-1),
-			fmt.Sprintf("The percentile sits at position %d, so %d values lie below it.", idx, idx-1), f)
+		return w7S(kp, fmt.Sprintf("Um conjunto de dados ordenado tem %d valores: %s. Usando o método da posição mais próxima, quantos valores estão abaixo do %dº percentil? (insira um número)", n, w7Join(vals), p), strconv.Itoa(idx-1),
+			fmt.Sprintf("O percentil está na posição %d, então %d valores estão abaixo dele.", idx, idx-1), f)
 	}
 }
 
@@ -267,14 +267,14 @@ func w7TrimmedMean(kp int) generator.Problem {
 	}
 	switch kp {
 	case 1:
-		return w7S(kp, fmt.Sprintf("The values are %s. Remove the two smallest and the two largest. What is the sum of the five remaining values? (enter a number)", w7Join(vals)), strconv.Itoa(sumRetained),
-			fmt.Sprintf("The five middle values sum to %d.", sumRetained), f)
+		return w7S(kp, fmt.Sprintf("Os valores são %s. Remova os dois menores e os dois maiores. Qual é a soma dos cinco valores restantes? (insira um número)", w7Join(vals)), strconv.Itoa(sumRetained),
+			fmt.Sprintf("Os cinco valores do meio somam %d.", sumRetained), f)
 	case 2:
-		return w7S(kp, fmt.Sprintf("The values are %s. Remove the two smallest and the two largest. What is the sum of the four removed values? (enter a number)", w7Join(vals)), strconv.Itoa(sumRemoved),
-			fmt.Sprintf("The two smallest plus the two largest sum to %d.", sumRemoved), f)
+		return w7S(kp, fmt.Sprintf("Os valores são %s. Remova os dois menores e os dois maiores. Qual é a soma dos quatro valores removidos? (insira um número)", w7Join(vals)), strconv.Itoa(sumRemoved),
+			fmt.Sprintf("Os dois menores mais os dois maiores somam %d.", sumRemoved), f)
 	default:
-		return w7S(kp, fmt.Sprintf("The values are %s. Remove the two smallest and the two largest. What is the mean of the remaining values? (enter a number)", w7Join(vals)), strconv.Itoa(mean),
-			fmt.Sprintf("The five remaining values sum to %d, so their mean is %d.", sumRetained, mean), f)
+		return w7S(kp, fmt.Sprintf("Os valores são %s. Remova os dois menores e os dois maiores. Qual é a média dos valores restantes? (insira um número)", w7Join(vals)), strconv.Itoa(mean),
+			fmt.Sprintf("Os cinco valores restantes somam %d, então sua média é %d.", sumRetained, mean), f)
 	}
 }
 
@@ -288,14 +288,14 @@ func w7Midrange(kp int) generator.Problem {
 	}
 	switch kp {
 	case 1:
-		return w7S(kp, fmt.Sprintf("A data set has minimum %d and maximum %d. What is its midrange? (enter a number)", min, max), strconv.Itoa(mid),
-			fmt.Sprintf("The midrange is (%d+%d)/2 = %d.", min, max, mid), f)
+		return w7S(kp, fmt.Sprintf("Um conjunto de dados tem mínimo %d e máximo %d. Qual é o ponto médio do intervalo? (insira um número)", min, max), strconv.Itoa(mid),
+			fmt.Sprintf("O ponto médio do intervalo é (%d+%d)/2 = %d.", min, max, mid), f)
 	case 2:
-		return w7S(kp, fmt.Sprintf("A data set has minimum %d and midrange %d. What is its maximum? (enter a number)", min, mid), strconv.Itoa(max),
-			fmt.Sprintf("The maximum is 2*%d-%d = %d.", mid, min, max), f)
+		return w7S(kp, fmt.Sprintf("Um conjunto de dados tem mínimo %d e ponto médio do intervalo %d. Qual é o seu máximo? (insira um número)", min, mid), strconv.Itoa(max),
+			fmt.Sprintf("O máximo é 2*%d-%d = %d.", mid, min, max), f)
 	default:
-		return w7S(kp, fmt.Sprintf("A data set has minimum %d and maximum %d. What is its range? (enter a number)", min, max), strconv.Itoa(max-min),
-			fmt.Sprintf("The range is %d-%d = %d.", max, min, max-min), f)
+		return w7S(kp, fmt.Sprintf("Um conjunto de dados tem mínimo %d e máximo %d. Qual é a sua amplitude? (insira um número)", min, max), strconv.Itoa(max-min),
+			fmt.Sprintf("A amplitude é %d-%d = %d.", max, min, max-min), f)
 	}
 }
 
@@ -310,14 +310,14 @@ func w7Union(kp int) generator.Problem {
 	}
 	switch kp {
 	case 1:
-		return w7S(kp, fmt.Sprintf("P(A)=%d%% and P(B)=%d%%, with P(A and B)=%d%%. What is P(A or B), in percent? (enter a number)", pa, pb, inter), strconv.Itoa(union),
-			fmt.Sprintf("The addition rule gives %d+%d-%d = %d percent.", pa, pb, inter, union), f)
+		return w7S(kp, fmt.Sprintf("P(A)=%d%% e P(B)=%d%%, com P(A e B)=%d%%. Qual é P(A ou B), em porcentagem? (insira um número)", pa, pb, inter), strconv.Itoa(union),
+			fmt.Sprintf("A regra da adição dá %d+%d-%d = %d por cento.", pa, pb, inter, union), f)
 	case 2:
-		return w7S(kp, fmt.Sprintf("P(A)=%d%%, P(B)=%d%% and P(A or B)=%d%%. What is P(A and B), in percent? (enter a number)", pa, pb, union), strconv.Itoa(inter),
-			fmt.Sprintf("Rearrange the addition rule: %d+%d-%d = %d percent.", pa, pb, union, inter), f)
+		return w7S(kp, fmt.Sprintf("P(A)=%d%%, P(B)=%d%% e P(A ou B)=%d%%. Qual é P(A e B), em porcentagem? (insira um número)", pa, pb, union), strconv.Itoa(inter),
+			fmt.Sprintf("Reorganize a regra da adição: %d+%d-%d = %d por cento.", pa, pb, union, inter), f)
 	default:
-		return w7S(kp, fmt.Sprintf("P(A)=%d%%, P(A and B)=%d%% and P(A or B)=%d%%. What is P(B), in percent? (enter a number)", pa, inter, union), strconv.Itoa(pb),
-			fmt.Sprintf("Rearrange the addition rule: %d-%d+%d = %d percent.", union, pa, inter, pb), f)
+		return w7S(kp, fmt.Sprintf("P(A)=%d%%, P(A e B)=%d%% e P(A ou B)=%d%%. Qual é P(B), em porcentagem? (insira um número)", pa, inter, union), strconv.Itoa(pb),
+			fmt.Sprintf("Reorganize a regra da adição: %d-%d+%d = %d por cento.", union, pa, inter, pb), f)
 	}
 }
 
@@ -336,14 +336,14 @@ func w7Tree(kp int) generator.Problem {
 	}
 	switch kp {
 	case 1:
-		return w7S(kp, fmt.Sprintf("A two-stage experiment takes a first branch with probability %d%% and then a second branch with probability %d%%. What is the probability of that path, in percent? (enter a number)", p, q), strconv.Itoa(path1),
-			fmt.Sprintf("Multiply along the path: %d/100 * %d/100 = %d/100, or %d percent.", p, q, path1, path1), f)
+		return w7S(kp, fmt.Sprintf("Um experimento de dois estágios segue um primeiro ramo com probabilidade %d%% e depois um segundo ramo com probabilidade %d%%. Qual é a probabilidade desse caminho, em porcentagem? (insira um número)", p, q), strconv.Itoa(path1),
+			fmt.Sprintf("Multiplique ao longo do caminho: %d/100 * %d/100 = %d/100, ou %d por cento.", p, q, path1, path1), f)
 	case 2:
-		return w7S(kp, fmt.Sprintf("A tree has one path with probabilities %d%% and %d%%, and a second path with probabilities %d%% and %d%%. What is the combined probability of the two paths, in percent? (enter a number)", p, q, r, s), strconv.Itoa(total),
-			fmt.Sprintf("The paths contribute %d and %d percent, so together they contribute %d percent.", path1, path2, total), f)
+		return w7S(kp, fmt.Sprintf("Uma árvore tem um caminho com probabilidades %d%% e %d%%, e um segundo caminho com probabilidades %d%% e %d%%. Qual é a probabilidade combinada dos dois caminhos, em porcentagem? (insira um número)", p, q, r, s), strconv.Itoa(total),
+			fmt.Sprintf("Os caminhos contribuem com %d e %d por cento, então juntos contribuem com %d por cento.", path1, path2, total), f)
 	default:
-		return w7S(kp, fmt.Sprintf("A tree has one path with probabilities %d%% and %d%%. What is the probability of not taking that path, in percent? (enter a number)", p, q), strconv.Itoa(complement),
-			fmt.Sprintf("The path has probability %d percent, so its complement is %d percent.", path1, complement), f)
+		return w7S(kp, fmt.Sprintf("Uma árvore tem um caminho com probabilidades %d%% e %d%%. Qual é a probabilidade de não seguir esse caminho, em porcentagem? (insira um número)", p, q), strconv.Itoa(complement),
+			fmt.Sprintf("O caminho tem probabilidade %d por cento, então seu complemento é %d por cento.", path1, complement), f)
 	}
 }
 
@@ -370,14 +370,14 @@ func w7TotalProbability(kp int) generator.Problem {
 	}
 	switch kp {
 	case 1:
-		return w7S(kp, fmt.Sprintf("A partition has probabilities %d%%, %d%% and %d%%. Within each part the event has conditional probability %d%%. What is the total probability of the event, in percent? (enter a number)", p1, p2, p3, q), strconv.Itoa(q),
-			fmt.Sprintf("Every part contributes p_i*q/100, and the parts sum to 100 percent, so the total is %d percent.", q), f)
+		return w7S(kp, fmt.Sprintf("Uma partição tem probabilidades %d%%, %d%% e %d%%. Dentro de cada parte, o evento tem probabilidade condicional %d%%. Qual é a probabilidade total do evento, em porcentagem? (insira um número)", p1, p2, p3, q), strconv.Itoa(q),
+			fmt.Sprintf("Cada parte contribui com p_i*q/100, e as partes somam 100 por cento, então o total é %d por cento.", q), f)
 	case 2:
-		return w7S(kp, fmt.Sprintf("A partition has probabilities %d%%, %d%% and %d%%. Within the first part the event has conditional probability %d%%. What is that part's contribution to the total probability, in percent? (enter a number)", p1, p2, p3, q), strconv.Itoa(contrib1),
-			fmt.Sprintf("The first part contributes %d/100 * %d = %d percent.", p1, q, contrib1), f)
+		return w7S(kp, fmt.Sprintf("Uma partição tem probabilidades %d%%, %d%% e %d%%. Dentro da primeira parte, o evento tem probabilidade condicional %d%%. Qual é a contribuição dessa parte para a probabilidade total, em porcentagem? (digite um número)", p1, p2, p3, q), strconv.Itoa(contrib1),
+			fmt.Sprintf("A primeira parte contribui com %d/100 * %d = %d por cento.", p1, q, contrib1), f)
 	default:
-		return w7S(kp, fmt.Sprintf("A partition has three parts. The first is %d%% and the second is %d%%. What is the third part, in percent? (enter a number)", p1, p2), strconv.Itoa(p3),
-			fmt.Sprintf("A partition sums to 100 percent, so the third part is 100-%d-%d = %d percent.", p1, p2, p3), f)
+		return w7S(kp, fmt.Sprintf("Uma partição tem três partes. A primeira é %d%% e a segunda é %d%%. Qual é a terceira parte, em porcentagem? (digite um número)", p1, p2), strconv.Itoa(p3),
+			fmt.Sprintf("Uma partição soma 100 por cento, então a terceira parte é 100-%d-%d = %d por cento.", p1, p2, p3), f)
 	}
 }
 
@@ -390,19 +390,19 @@ func w7Permutations(kp int) generator.Problem {
 		v := n * (n - 1)
 		w7I(f, "r", 2)
 		w7I(f, "value", v)
-		return w7S(kp, fmt.Sprintf("How many ordered arrangements of 2 items can be chosen from %d distinct items? (enter a number)", n), strconv.Itoa(v),
+		return w7S(kp, fmt.Sprintf("Quantos arranjos ordenados de 2 itens podem ser escolhidos entre %d itens distintos? (digite um número)", n), strconv.Itoa(v),
 			fmt.Sprintf("P(%d,2) = %d*%d = %d.", n, n, n-1, v), f)
 	case 2:
 		v := n * (n - 1) * (n - 2)
 		w7I(f, "r", 3)
 		w7I(f, "value", v)
-		return w7S(kp, fmt.Sprintf("How many ordered arrangements of 3 items can be chosen from %d distinct items? (enter a number)", n), strconv.Itoa(v),
+		return w7S(kp, fmt.Sprintf("Quantos arranjos ordenados de 3 itens podem ser escolhidos entre %d itens distintos? (digite um número)", n), strconv.Itoa(v),
 			fmt.Sprintf("P(%d,3) = %d*%d*%d = %d.", n, n, n-1, n-2, v), f)
 	default:
 		v := n * (n - 1) * (n - 2) * (n - 3)
 		w7I(f, "r", 4)
 		w7I(f, "value", v)
-		return w7S(kp, fmt.Sprintf("How many ordered arrangements of 4 items can be chosen from %d distinct items? (enter a number)", n), strconv.Itoa(v),
+		return w7S(kp, fmt.Sprintf("Quantos arranjos ordenados de 4 itens podem ser escolhidos entre %d itens distintos? (digite um número)", n), strconv.Itoa(v),
 			fmt.Sprintf("P(%d,4) = %d*%d*%d*%d = %d.", n, n, n-1, n-2, n-3, v), f)
 	}
 }
@@ -416,19 +416,19 @@ func w7Combinations(kp int) generator.Problem {
 		v := n * (n - 1) / 2
 		w7I(f, "r", 2)
 		w7I(f, "value", v)
-		return w7S(kp, fmt.Sprintf("How many unordered selections of 2 items can be made from %d distinct items? (enter a number)", n), strconv.Itoa(v),
+		return w7S(kp, fmt.Sprintf("Quantas seleções não ordenadas de 2 itens podem ser feitas entre %d itens distintos? (digite um número)", n), strconv.Itoa(v),
 			fmt.Sprintf("C(%d,2) = %d*%d/2 = %d.", n, n, n-1, v), f)
 	case 2:
 		v := n * (n - 1) * (n - 2) / 6
 		w7I(f, "r", 3)
 		w7I(f, "value", v)
-		return w7S(kp, fmt.Sprintf("How many unordered selections of 3 items can be made from %d distinct items? (enter a number)", n), strconv.Itoa(v),
+		return w7S(kp, fmt.Sprintf("Quantas seleções não ordenadas de 3 itens podem ser feitas entre %d itens distintos? (digite um número)", n), strconv.Itoa(v),
 			fmt.Sprintf("C(%d,3) = %d*%d*%d/6 = %d.", n, n, n-1, n-2, v), f)
 	default:
 		v := n * (n - 1) * (n - 2) * (n - 3) / 24
 		w7I(f, "r", 4)
 		w7I(f, "value", v)
-		return w7S(kp, fmt.Sprintf("How many unordered selections of 4 items can be made from %d distinct items? (enter a number)", n), strconv.Itoa(v),
+		return w7S(kp, fmt.Sprintf("Quantas seleções não ordenadas de 4 itens podem ser feitas entre %d itens distintos? (digite um número)", n), strconv.Itoa(v),
 			fmt.Sprintf("C(%d,4) = %d*%d*%d*%d/24 = %d.", n, n, n-1, n-2, n-3, v), f)
 	}
 }
@@ -445,14 +445,14 @@ func w7Odds(kp int) generator.Problem {
 	}
 	switch kp {
 	case 1:
-		return w7S(kp, fmt.Sprintf("The odds in favour of an event are %d to %d. What is its probability, in percent? (enter a number)", a, b), strconv.Itoa(prob),
-			fmt.Sprintf("The probability is %d/(%d+%d) = %d percent.", a, a, b, prob), f)
+		return w7S(kp, fmt.Sprintf("As chances a favor de um evento são de %d para %d. Qual é a sua probabilidade, em porcentagem? (digite um número)", a, b), strconv.Itoa(prob),
+			fmt.Sprintf("A probabilidade é %d/(%d+%d) = %d por cento.", a, a, b, prob), f)
 	case 2:
-		return w7S(kp, fmt.Sprintf("The odds in favour of an event are %d to %d. What is the probability against it, in percent? (enter a number)", a, b), strconv.Itoa(against),
-			fmt.Sprintf("The probability against is the complement, %d percent.", against), f)
+		return w7S(kp, fmt.Sprintf("As chances a favor de um evento são de %d para %d. Qual é a probabilidade contra ele, em porcentagem? (digite um número)", a, b), strconv.Itoa(against),
+			fmt.Sprintf("A probabilidade contra é o complemento, %d por cento.", against), f)
 	default:
-		return w7S(kp, fmt.Sprintf("An event has probability %d%% and %d favourable outcomes. How many unfavourable outcomes are there? (enter a number)", prob, a), strconv.Itoa(b),
-			fmt.Sprintf("The odds are %d to b with %d/(%d+b) = %d percent, so b = %d.", a, a, a, prob, b), f)
+		return w7S(kp, fmt.Sprintf("Um evento tem probabilidade %d%% e %d resultados favoráveis. Quantos resultados desfavoráveis existem? (digite um número)", prob, a), strconv.Itoa(b),
+			fmt.Sprintf("As chances são de %d para b com %d/(%d+b) = %d por cento, então b = %d.", a, a, a, prob, b), f)
 	}
 }
 
@@ -469,14 +469,14 @@ func w7Weibull(kp int) generator.Problem {
 	}
 	switch kp {
 	case 1:
-		return w7S(kp, fmt.Sprintf("In a Weibull model (t/lambda)=%d and the shape is k=%d. What is (t/lambda)^k? (enter a number)", ratio, k), strconv.Itoa(value),
-			fmt.Sprintf("Raise the ratio to the shape: %d^%d = %d.", ratio, k, value), f)
+		return w7S(kp, fmt.Sprintf("Em um modelo de Weibull (t/lambda)=%d e a forma é k=%d. Quanto é (t/lambda)^k? (digite um número)", ratio, k), strconv.Itoa(value),
+			fmt.Sprintf("Eleve a razão à forma: %d^%d = %d.", ratio, k, value), f)
 	case 2:
-		return w7S(kp, fmt.Sprintf("In a Weibull model (t/lambda)=%d and (t/lambda)^k=%d. What is the shape k? (enter a number)", ratio, value), strconv.Itoa(k),
-			fmt.Sprintf("The ratio %d raised to k gives %d, so k = %d.", ratio, value, k), f)
+		return w7S(kp, fmt.Sprintf("Em um modelo de Weibull (t/lambda)=%d e (t/lambda)^k=%d. Qual é a forma k? (digite um número)", ratio, value), strconv.Itoa(k),
+			fmt.Sprintf("A razão %d elevada a k dá %d, então k = %d.", ratio, value, k), f)
 	default:
-		return w7S(kp, fmt.Sprintf("In a Weibull model the shape is k=%d and (t/lambda)^k=%d. What is t/lambda? (enter a number)", k, value), strconv.Itoa(ratio),
-			fmt.Sprintf("Take the kth root: %d^(1/%d) = %d.", value, k, ratio), f)
+		return w7S(kp, fmt.Sprintf("Em um modelo de Weibull a forma é k=%d e (t/lambda)^k=%d. Quanto é t/lambda? (digite um número)", k, value), strconv.Itoa(ratio),
+			fmt.Sprintf("Tome a raiz k-ésima: %d^(1/%d) = %d.", value, k, ratio), f)
 	}
 }
 
@@ -490,14 +490,14 @@ func w7Cauchy(kp int) generator.Problem {
 	}
 	switch kp {
 	case 1:
-		return w7S(kp, fmt.Sprintf("A Cauchy distribution has scale %d. What is its interquartile range? (enter a number)", scale), strconv.Itoa(iqr),
-			fmt.Sprintf("For a Cauchy distribution the interquartile range is 2*scale = 2*%d = %d.", scale, iqr), f)
+		return w7S(kp, fmt.Sprintf("Uma distribuição de Cauchy tem escala %d. Qual é o seu intervalo interquartil? (digite um número)", scale), strconv.Itoa(iqr),
+			fmt.Sprintf("Para uma distribuição de Cauchy o intervalo interquartil é 2*escala = 2*%d = %d.", scale, iqr), f)
 	case 2:
-		return w7S(kp, fmt.Sprintf("A Cauchy distribution has interquartile range %d. What is its scale? (enter a number)", iqr), strconv.Itoa(scale),
-			fmt.Sprintf("The scale is half the interquartile range: %d/2 = %d.", iqr, scale), f)
+		return w7S(kp, fmt.Sprintf("Uma distribuição de Cauchy tem intervalo interquartil %d. Qual é a sua escala? (digite um número)", iqr), strconv.Itoa(scale),
+			fmt.Sprintf("A escala é metade do intervalo interquartil: %d/2 = %d.", iqr, scale), f)
 	default:
-		return w7S(kp, fmt.Sprintf("A Cauchy distribution has location %d and scale %d. What is the sum of its two quartiles? (enter a number)", location, scale), strconv.Itoa(2*location),
-			fmt.Sprintf("The quartiles are %d and %d, whose sum is %d.", location-scale, location+scale, 2*location), f)
+		return w7S(kp, fmt.Sprintf("Uma distribuição de Cauchy tem locação %d e escala %d. Qual é a soma dos seus dois quartis? (digite um número)", location, scale), strconv.Itoa(2*location),
+			fmt.Sprintf("Os quartis são %d e %d, cuja soma é %d.", location-scale, location+scale, 2*location), f)
 	}
 }
 
@@ -520,14 +520,14 @@ func w7Triangular(kp int) generator.Problem {
 	}
 	switch kp {
 	case 1:
-		return w7S(kp, fmt.Sprintf("A triangular distribution has minimum %d, maximum %d and mode %d. What is its mean? (enter a number)", a, c, c), strconv.Itoa(mean),
-			fmt.Sprintf("The mean is (a+b+c)/3 = (%d+%d+%d)/3 = %d.", a, b, c, mean), f)
+		return w7S(kp, fmt.Sprintf("Uma distribuição triangular tem mínimo %d, máximo %d e moda %d. Qual é a sua média? (digite um número)", a, c, c), strconv.Itoa(mean),
+			fmt.Sprintf("A média é (a+b+c)/3 = (%d+%d+%d)/3 = %d.", a, b, c, mean), f)
 	case 2:
-		return w7S(kp, fmt.Sprintf("A triangular distribution has minimum %d and maximum %d. What is the width of its support? (enter a number)", a, c), strconv.Itoa(c-a),
-			fmt.Sprintf("The support width is %d-%d = %d.", c, a, c-a), f)
+		return w7S(kp, fmt.Sprintf("Uma distribuição triangular tem mínimo %d e máximo %d. Qual é a largura do seu suporte? (digite um número)", a, c), strconv.Itoa(c-a),
+			fmt.Sprintf("A largura do suporte é %d-%d = %d.", c, a, c-a), f)
 	default:
-		return w7S(kp, fmt.Sprintf("A triangular distribution has minimum %d, maximum %d and mean %d. What is its mode? (enter a number)", a, c, mean), strconv.Itoa(c),
-			fmt.Sprintf("The mode of this triangular distribution is the peak at %d.", c), f)
+		return w7S(kp, fmt.Sprintf("Uma distribuição triangular tem mínimo %d, máximo %d e média %d. Qual é a sua moda? (digite um número)", a, c, mean), strconv.Itoa(c),
+			fmt.Sprintf("A moda dessa distribuição triangular é o pico em %d.", c), f)
 	}
 }
 
@@ -553,14 +553,14 @@ func w7Pareto(kp int) generator.Problem {
 	}
 	switch kp {
 	case 1:
-		return w7S(kp, fmt.Sprintf("A Pareto distribution has shape alpha=%d and minimum x_m=%d. What is its mean? (enter a number)", alpha, xm), strconv.Itoa(mean),
-			fmt.Sprintf("The mean is alpha*x_m/(alpha-1) = %d*%d/%d = %d.", alpha, xm, alpha-1, mean), f)
+		return w7S(kp, fmt.Sprintf("Uma distribuição de Pareto tem forma alpha=%d e mínimo x_m=%d. Qual é a sua média? (digite um número)", alpha, xm), strconv.Itoa(mean),
+			fmt.Sprintf("A média é alpha*x_m/(alpha-1) = %d*%d/%d = %d.", alpha, xm, alpha-1, mean), f)
 	case 2:
-		return w7S(kp, fmt.Sprintf("A Pareto distribution has shape alpha=%d and mean %d. What is its minimum x_m? (enter a number)", alpha, mean), strconv.Itoa(xm),
-			fmt.Sprintf("Rearrange the mean: x_m = mean*(alpha-1)/alpha = %d*%d/%d = %d.", mean, alpha-1, alpha, xm), f)
+		return w7S(kp, fmt.Sprintf("Uma distribuição de Pareto tem forma alpha=%d e média %d. Qual é o seu mínimo x_m? (digite um número)", alpha, mean), strconv.Itoa(xm),
+			fmt.Sprintf("Reorganize a média: x_m = média*(alpha-1)/alpha = %d*%d/%d = %d.", mean, alpha-1, alpha, xm), f)
 	default:
-		return w7S(kp, fmt.Sprintf("A Pareto distribution has minimum x_m=%d and mean %d. What is its shape alpha? (enter a number)", xm, mean), strconv.Itoa(alpha),
-			fmt.Sprintf("With mean %d and minimum %d, the ratio is %d/2, which gives alpha = %d.", mean, xm, mean/xm, alpha), f)
+		return w7S(kp, fmt.Sprintf("Uma distribuição de Pareto tem mínimo x_m=%d e média %d. Qual é a sua forma alpha? (digite um número)", xm, mean), strconv.Itoa(alpha),
+			fmt.Sprintf("Com média %d e mínimo %d, a razão é %d/2, o que dá alpha = %d.", mean, xm, mean/xm, alpha), f)
 	}
 }
 
@@ -581,14 +581,14 @@ func w7FisherExact(kp int) generator.Problem {
 	}
 	switch kp {
 	case 1:
-		return w7S(kp, fmt.Sprintf("A 2x2 table has first row total %d, second row total %d, first column total %d and second column total %d. In Fisher's exact test, what is the largest possible value of the top-left cell? (enter a number)", row1, row2, col1, col2), strconv.Itoa(maxA),
-			fmt.Sprintf("The top-left cell cannot exceed either its row total or its column total, so its maximum is min(%d,%d) = %d.", row1, col1, maxA), f)
+		return w7S(kp, fmt.Sprintf("Uma tabela 2x2 tem total da primeira linha %d, total da segunda linha %d, total da primeira coluna %d e total da segunda coluna %d. No teste exato de Fisher, qual é o maior valor possível da célula superior esquerda? (digite um número)", row1, row2, col1, col2), strconv.Itoa(maxA),
+			fmt.Sprintf("A célula superior esquerda não pode exceder nem o total de sua linha nem o total de sua coluna, então seu máximo é min(%d,%d) = %d.", row1, col1, maxA), f)
 	case 2:
-		return w7S(kp, fmt.Sprintf("A 2x2 table has first row total %d, second row total %d, first column total %d and second column total %d. In Fisher's exact test, what is the smallest possible value of the top-left cell? (enter a number)", row1, row2, col1, col2), strconv.Itoa(minA),
-			fmt.Sprintf("The top-left cell must be at least row1-col2 = %d-%d = %d.", row1, col2, minA), f)
+		return w7S(kp, fmt.Sprintf("Uma tabela 2x2 tem total da primeira linha %d, total da segunda linha %d, total da primeira coluna %d e total da segunda coluna %d. No teste exato de Fisher, qual é o menor valor possível da célula superior esquerda? (digite um número)", row1, row2, col1, col2), strconv.Itoa(minA),
+			fmt.Sprintf("A célula superior esquerda deve ser pelo menos linha1-coluna2 = %d-%d = %d.", row1, col2, minA), f)
 	default:
-		return w7S(kp, fmt.Sprintf("A 2x2 table has first row total %d, second row total %d, first column total %d and second column total %d. What is the grand total? (enter a number)", row1, row2, col1, col2), strconv.Itoa(total),
-			fmt.Sprintf("The grand total is the sum of the row totals: %d+%d = %d, which matches the column totals.", row1, row2, total), f)
+		return w7S(kp, fmt.Sprintf("Uma tabela 2x2 tem total da primeira linha %d, total da segunda linha %d, total da primeira coluna %d e total da segunda coluna %d. Qual é o total geral? (digite um número)", row1, row2, col1, col2), strconv.Itoa(total),
+			fmt.Sprintf("O total geral é a soma dos totais das linhas: %d+%d = %d, que coincide com os totais das colunas.", row1, row2, total), f)
 	}
 }
 
@@ -607,14 +607,14 @@ func w7McNemar(kp int) generator.Problem {
 	}
 	switch kp {
 	case 1:
-		return w7S(kp, fmt.Sprintf("A McNemar table has discordant counts b=%d and c=%d. What is the numerator (b-c)^2 of the test statistic? (enter a number)", b, c), strconv.Itoa((b-c)*(b-c)),
-			fmt.Sprintf("The difference is %d, whose square is %d.", b-c, (b-c)*(b-c)), f)
+		return w7S(kp, fmt.Sprintf("Uma tabela de McNemar tem contagens discordantes b=%d e c=%d. Qual é o numerador (b-c)^2 da estatística de teste? (digite um número)", b, c), strconv.Itoa((b-c)*(b-c)),
+			fmt.Sprintf("A diferença é %d, cujo quadrado é %d.", b-c, (b-c)*(b-c)), f)
 	case 2:
-		return w7S(kp, fmt.Sprintf("A McNemar table has discordant counts b=%d and c=%d. What is the number of discordant pairs? (enter a number)", b, c), strconv.Itoa(b+c),
-			fmt.Sprintf("The discordant pairs are b+c = %d+%d = %d.", b, c, b+c), f)
+		return w7S(kp, fmt.Sprintf("Uma tabela de McNemar tem contagens discordantes b=%d e c=%d. Qual é o número de pares discordantes? (digite um número)", b, c), strconv.Itoa(b+c),
+			fmt.Sprintf("Os pares discordantes são b+c = %d+%d = %d.", b, c, b+c), f)
 	default:
-		return w7S(kp, fmt.Sprintf("A McNemar table has discordant counts b=%d and c=%d. What is b-c? (enter a number)", b, c), strconv.Itoa(b-c),
-			fmt.Sprintf("Subtract the discordant counts: %d-%d = %d.", b, c, b-c), f)
+		return w7S(kp, fmt.Sprintf("Uma tabela de McNemar tem contagens discordantes b=%d e c=%d. Quanto é b-c? (digite um número)", b, c), strconv.Itoa(b-c),
+			fmt.Sprintf("Subtraia as contagens discordantes: %d-%d = %d.", b, c, b-c), f)
 	}
 }
 
@@ -636,14 +636,14 @@ func w7SignTest(kp int) generator.Problem {
 	}
 	switch kp {
 	case 1:
-		return w7S(kp, fmt.Sprintf("The differences in a paired sample are %s. How many are positive? (enter a number)", w7Join(vals)), strconv.Itoa(k),
-			fmt.Sprintf("Count the values above zero: there are %d.", k), f)
+		return w7S(kp, fmt.Sprintf("As diferenças em uma amostra pareada são %s. Quantas são positivas? (digite um número)", w7Join(vals)), strconv.Itoa(k),
+			fmt.Sprintf("Conte os valores acima de zero: há %d.", k), f)
 	case 2:
-		return w7S(kp, fmt.Sprintf("The differences in a paired sample are %s. Using the sign test, what is the smaller of the positive and negative counts? (enter a number)", w7Join(vals)), strconv.Itoa(minInt(k, n-k)),
-			fmt.Sprintf("There are %d positive and %d negative differences, so the smaller count is %d.", k, n-k, minInt(k, n-k)), f)
+		return w7S(kp, fmt.Sprintf("As diferenças em uma amostra pareada são %s. Usando o teste dos sinais, qual é a menor entre as contagens de positivos e negativos? (digite um número)", w7Join(vals)), strconv.Itoa(minInt(k, n-k)),
+			fmt.Sprintf("Há %d diferenças positivas e %d negativas, então a menor contagem é %d.", k, n-k, minInt(k, n-k)), f)
 	default:
-		return w7S(kp, fmt.Sprintf("The differences in a paired sample are %s. How many are negative? (enter a number)", w7Join(vals)), strconv.Itoa(n-k),
-			fmt.Sprintf("There are %d differences in total and %d are positive, so %d are negative.", n, k, n-k), f)
+		return w7S(kp, fmt.Sprintf("As diferenças em uma amostra pareada são %s. Quantas são negativas? (digite um número)", w7Join(vals)), strconv.Itoa(n-k),
+			fmt.Sprintf("Há %d diferenças no total e %d são positivas, então %d são negativas.", n, k, n-k), f)
 	}
 }
 
@@ -670,14 +670,14 @@ func w7CooksDistance(kp int) generator.Problem {
 	}
 	switch kp {
 	case 1:
-		return w7S(kp, fmt.Sprintf("A regression has n=%d observations. Eight Cook's distances, in hundredths, are %s. Using the 4/n cutoff, how many exceed it? (enter a number)", n, w7Join(vals)), strconv.Itoa(count),
-			fmt.Sprintf("The cutoff is 4/%d = %.2f, and %d of the eight distances exceed it.", n, 4.0/float64(n), count), f)
+		return w7S(kp, fmt.Sprintf("Uma regressão tem n=%d observações. Oito distâncias de Cook, em centésimos, são %s. Usando o corte 4/n, quantas o excedem? (digite um número)", n, w7Join(vals)), strconv.Itoa(count),
+			fmt.Sprintf("O corte é 4/%d = %.2f, e %d das oito distâncias o excedem.", n, 4.0/float64(n), count), f)
 	case 2:
-		return w7S(kp, fmt.Sprintf("Eight Cook's distances, in hundredths, are %s. Which observation has the largest distance? Give its position from 1. (enter a number)", w7Join(vals)), strconv.Itoa(maxIdx+1),
-			fmt.Sprintf("The largest distance is %d at position %d.", vals[maxIdx], maxIdx+1), f)
+		return w7S(kp, fmt.Sprintf("Oito distâncias de Cook, em centésimos, são %s. Qual observação tem a maior distância? Dê sua posição a partir de 1. (digite um número)", w7Join(vals)), strconv.Itoa(maxIdx+1),
+			fmt.Sprintf("A maior distância é %d na posição %d.", vals[maxIdx], maxIdx+1), f)
 	default:
-		return w7S(kp, fmt.Sprintf("A regression has n=%d observations. What is the 4/n Cook's distance cutoff, in hundredths? (enter a number)", n), strconv.Itoa(threshold),
-			fmt.Sprintf("The cutoff is 4/%d = %.2f, which is %d hundredths.", n, 4.0/float64(n), threshold), f)
+		return w7S(kp, fmt.Sprintf("Uma regressão tem n=%d observações. Qual é o corte 4/n para a distância de Cook, em centésimos? (digite um número)", n), strconv.Itoa(threshold),
+			fmt.Sprintf("O corte é 4/%d = %.2f, que é %d centésimos.", n, 4.0/float64(n), threshold), f)
 	}
 }
 
@@ -691,14 +691,14 @@ func w7Polynomial(kp int) generator.Problem {
 	}
 	switch kp {
 	case 1:
-		return w7S(kp, fmt.Sprintf("A polynomial regression of degree %d in one variable is fitted. How many coefficients does the model have? (enter a number)", d), strconv.Itoa(coeffs),
-			fmt.Sprintf("A degree-%d polynomial has %d coefficients, from the constant term to the degree-%d term.", d, coeffs, d), f)
+		return w7S(kp, fmt.Sprintf("Ajusta-se uma regressão polinomial de grau %d em uma variável. Quantos coeficientes o modelo tem? (digite um número)", d), strconv.Itoa(coeffs),
+			fmt.Sprintf("Um polinômio de grau %d tem %d coeficientes, do termo constante até o termo de grau %d.", d, coeffs, d), f)
 	case 2:
-		return w7S(kp, fmt.Sprintf("A polynomial regression of degree %d in one variable is fitted. How many predictor terms carry a power of the variable? (enter a number)", d), strconv.Itoa(d),
-			fmt.Sprintf("The powers run from 1 to %d, so there are %d predictor terms.", d, d), f)
+		return w7S(kp, fmt.Sprintf("Ajusta-se uma regressão polinomial de grau %d em uma variável. Quantos termos preditores carregam uma potência da variável? (digite um número)", d), strconv.Itoa(d),
+			fmt.Sprintf("As potências vão de 1 a %d, então há %d termos preditores.", d, d), f)
 	default:
-		return w7S(kp, fmt.Sprintf("A polynomial regression of degree %d is fitted in %d variables and includes every pairwise interaction. How many parameters are there, counting the intercept? (enter a number)", d, d), strconv.Itoa(d+interactions+1),
-			fmt.Sprintf("There are %d main effects, %d pairwise interactions and one intercept, so %d parameters.", d, interactions, d+interactions+1), f)
+		return w7S(kp, fmt.Sprintf("Ajusta-se uma regressão polinomial de grau %d em %d variáveis e inclui-se toda interação aos pares. Quantos parâmetros há, contando o intercepto? (digite um número)", d, d), strconv.Itoa(d+interactions+1),
+			fmt.Sprintf("Há %d efeitos principais, %d interações aos pares e um intercepto, então %d parâmetros.", d, interactions, d+interactions+1), f)
 	}
 }
 
@@ -713,13 +713,13 @@ func w7Ridge(kp int) generator.Problem {
 	}
 	switch kp {
 	case 1:
-		return w7S(kp, fmt.Sprintf("In a standardised ridge regression, Sxx=%d, lambda=%d and Sxy=%d. The ridge estimate is Sxy/(Sxx+lambda). What is it? (enter a number)", sxx, lambda, sxy), strconv.Itoa(beta),
-			fmt.Sprintf("The estimate is %d/(%d+%d) = %d.", sxy, sxx, lambda, beta), f)
+		return w7S(kp, fmt.Sprintf("Em uma regressão ridge padronizada, Sxx=%d, lambda=%d e Sxy=%d. A estimativa ridge é Sxy/(Sxx+lambda). Qual é? (digite um número)", sxx, lambda, sxy), strconv.Itoa(beta),
+			fmt.Sprintf("A estimativa é %d/(%d+%d) = %d.", sxy, sxx, lambda, beta), f)
 	case 2:
-		return w7S(kp, fmt.Sprintf("In a standardised ridge regression, Sxx=%d, Sxy=%d and the ridge estimate is %d. What is lambda? (enter a number)", sxx, sxy, beta), strconv.Itoa(lambda),
-			fmt.Sprintf("Rearrange Sxy/(Sxx+lambda)=beta: lambda = %d/%d-%d = %d.", sxy, beta, sxx, lambda), f)
+		return w7S(kp, fmt.Sprintf("Em uma regressão ridge padronizada, Sxx=%d, Sxy=%d e a estimativa ridge é %d. Qual é lambda? (digite um número)", sxx, sxy, beta), strconv.Itoa(lambda),
+			fmt.Sprintf("Reorganize Sxy/(Sxx+lambda)=beta: lambda = %d/%d-%d = %d.", sxy, beta, sxx, lambda), f)
 	default:
-		return w7S(kp, fmt.Sprintf("In a standardised ridge regression, lambda=%d, Sxy=%d and the ridge estimate is %d. What is Sxx? (enter a number)", lambda, sxy, beta), strconv.Itoa(sxx),
-			fmt.Sprintf("Rearrange: Sxx = %d/%d-%d = %d.", sxy, beta, lambda, sxx), f)
+		return w7S(kp, fmt.Sprintf("Em uma regressão ridge padronizada, lambda=%d, Sxy=%d e a estimativa ridge é %d. Qual é Sxx? (digite um número)", lambda, sxy, beta), strconv.Itoa(sxx),
+			fmt.Sprintf("Reorganize: Sxx = %d/%d-%d = %d.", sxy, beta, lambda, sxx), f)
 	}
 }

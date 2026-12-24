@@ -50,13 +50,13 @@ func (g *varianceGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		wts[i] = strconv.Itoa(weights[i])
 	}
 	return generator.Problem{
-		Question: "A discrete random variable X takes the values " + strings.Join(vals, ", ") +
-			" with probabilities proportional to the weights " + strings.Join(wts, ", ") +
-			" (the weights sum to " + strconv.Itoa(den) + "). What is Var(X) = E[X²] − (E[X])²? (enter a decimal)",
+		Question: "Uma variável aleatória discreta X assume os valores " + strings.Join(vals, ", ") +
+			" com probabilidades proporcionais aos pesos " + strings.Join(wts, ", ") +
+			" (os pesos somam " + strconv.Itoa(den) + "). Qual é Var(X) = E[X²] − (E[X])²? (insira um decimal)",
 		Answer: answer,
-		Explanation: "E[X] is the weighted average " + strconv.Itoa(sw) + "/" + strconv.Itoa(den) +
-			", and E[X²] is " + strconv.Itoa(sw2) + "/" + strconv.Itoa(den) +
-			". Subtracting the square of the mean gives " + answer + ".",
+		Explanation: "E[X] é a média ponderada " + strconv.Itoa(sw) + "/" + strconv.Itoa(den) +
+			", e E[X²] é " + strconv.Itoa(sw2) + "/" + strconv.Itoa(den) +
+			". Subtraindo o quadrado da média, obtém-se " + answer + ".",
 		Facts: map[string]string{
 			"values":  strings.Join(vals, ","),
 			"weights": strings.Join(wts, ","),

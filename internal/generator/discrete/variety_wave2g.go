@@ -65,30 +65,30 @@ func w2gBooleanFunctions(o int) generator.Problem {
 		var question string
 		switch rand.Intn(3) {
 		case 0:
-			question = fmt.Sprintf("How many distinct Boolean functions of %d variable(s) are there? (enter a number)", n)
+			question = fmt.Sprintf("Quantas funções booleanas distintas de %d variável(is) existem? (digite um número)", n)
 		case 1:
-			question = fmt.Sprintf("A Boolean function of %d variable(s) is specified by its truth table. How many different such functions are there? (enter a number)", n)
+			question = fmt.Sprintf("Uma função booleana de %d variável(is) é especificada por sua tabela-verdade. Quantas funções diferentes desse tipo existem? (digite um número)", n)
 		default:
-			question = fmt.Sprintf("How many Boolean functions have %d inputs? (enter a number)", n)
+			question = fmt.Sprintf("Quantas funções booleanas têm %d entradas? (digite um número)", n)
 		}
 		return discProblem(o, question, strconv.Itoa(answer),
-			fmt.Sprintf("There are 2^%d = %d truth-table rows, and each row can output 0 or 1, so the count is 2^(2^%d) = %d.", n, 1<<uint(n), n, answer))
+			fmt.Sprintf("Há 2^%d = %d linhas na tabela-verdade, e cada linha pode ter saída 0 ou 1, então a contagem é 2^(2^%d) = %d.", n, 1<<uint(n), n, answer))
 	case 2:
 		vars := []string{"x", "y"}
 		expr := w2gRandomBoolExpr(vars, 2)
 		ones := w2gSatisfying(expr, vars)
 		return discProblem(o,
-			fmt.Sprintf("For two Boolean variables x and y, how many of the four assignments make %s true? (enter a number)", expr.String()),
+			fmt.Sprintf("Para duas variáveis booleanas x e y, quantas das quatro atribuições tornam %s verdadeira? (digite um número)", expr.String()),
 			strconv.Itoa(ones),
-			fmt.Sprintf("Evaluating %s over the four assignments gives %d true rows.", expr.String(), ones))
+			fmt.Sprintf("Avaliar %s sobre as quatro atribuições resulta em %d linhas verdadeiras.", expr.String(), ones))
 	default:
 		vars := []string{"x", "y", "z", "w"}
 		expr := w2gRandomBoolExpr(vars, 3)
 		ones := w2gSatisfying(expr, vars)
 		return discProblem(o,
-			fmt.Sprintf("For four Boolean variables x, y, z and w, how many of the sixteen assignments make %s true? (enter a number)", expr.String()),
+			fmt.Sprintf("Para quatro variáveis booleanas x, y, z e w, quantas das dezesseis atribuições tornam %s verdadeira? (digite um número)", expr.String()),
 			strconv.Itoa(ones),
-			fmt.Sprintf("Evaluating %s over the sixteen assignments gives %d true rows.", expr.String(), ones))
+			fmt.Sprintf("Avaliar %s sobre as dezesseis atribuições resulta em %d linhas verdadeiras.", expr.String(), ones))
 	}
 }
 
@@ -104,14 +104,21 @@ type w2gBoolExpr struct {
 func (e *w2gBoolExpr) String() string {
 	if e.left == nil {
 		if e.neg {
-			return "NOT " + e.leaf
+			return "NÃO " + e.leaf
 		}
 		return e.leaf
 	}
 	if e.op == "NOT" {
-		return "NOT (" + e.left.String() + ")"
+		return "NÃO (" + e.left.String() + ")"
 	}
-	return "(" + e.left.String() + " " + e.op + " " + e.right.String() + ")"
+	opPT := e.op
+	switch e.op {
+	case "AND":
+		opPT = "E"
+	case "OR":
+		opPT = "OU"
+	}
+	return "(" + e.left.String() + " " + opPT + " " + e.right.String() + ")"
 }
 
 func (e *w2gBoolExpr) eval(assign map[string]bool) bool {
@@ -180,9 +187,9 @@ func w2gResolution(o int) generator.Problem {
 		p, q := w2gN(2, 8), w2gN(2, 8)
 		answer := p + q - 2
 		return discProblem(o,
-			fmt.Sprintf("A clause has %d literals and another has %d literals. They share exactly one complementary pair. How many literals are in their resolvent? (enter a number)", p, q),
+			fmt.Sprintf("Uma cláusula tem %d literais e outra tem %d literais. Elas compartilham exatamente um par complementar. Quantos literais há no resolvente delas? (digite um número)", p, q),
 			strconv.Itoa(answer),
-			fmt.Sprintf("Delete the two complementary literals: %d + %d - 2 = %d.", p, q, answer))
+			fmt.Sprintf("Exclua os dois literais complementares: %d + %d - 2 = %d.", p, q, answer))
 	case 2:
 		left, right := w2gResolutionClauses()
 		pairs := 0
@@ -194,9 +201,9 @@ func w2gResolution(o int) generator.Problem {
 			}
 		}
 		return discProblem(o,
-			fmt.Sprintf("How many resolvents can be formed from the clauses (%s) and (%s), counting one per complementary pair of literals? (enter a number)", left.text, right.text),
+			fmt.Sprintf("Quantos resolventes podem ser formados a partir das cláusulas (%s) e (%s), contando um por par complementar de literais? (digite um número)", left.text, right.text),
 			strconv.Itoa(pairs),
-			fmt.Sprintf("A resolvent needs a variable that is positive in one clause and negative in the other. The two clauses contain %d such pair(s), so they give %d resolvent(s).", pairs, pairs))
+			fmt.Sprintf("Um resolvente precisa de uma variável que seja positiva em uma cláusula e negativa na outra. As duas cláusulas contêm %d par(es) assim, então elas dão %d resolvente(s).", pairs, pairs))
 	default:
 		clauses := w2gN(3, 5)
 		units := 0
@@ -208,7 +215,7 @@ func w2gResolution(o int) generator.Problem {
 			lits := make([]string, 0, width)
 			for _, name := range vars[:width] {
 				if rand.Intn(2) == 0 {
-					lits = append(lits, "NOT "+name)
+					lits = append(lits, "NÃO "+name)
 				} else {
 					lits = append(lits, name)
 				}
@@ -216,13 +223,13 @@ func w2gResolution(o int) generator.Problem {
 			if width == 1 {
 				units++
 			}
-			parts = append(parts, "("+strings.Join(lits, " OR ")+")")
+			parts = append(parts, "("+strings.Join(lits, " OU ")+")")
 		}
-		formula := strings.Join(parts, " AND ")
+		formula := strings.Join(parts, " E ")
 		return discProblem(o,
-			fmt.Sprintf("How many unit clauses appear in the formula %s? (enter a number)", formula),
+			fmt.Sprintf("Quantas cláusulas unitárias aparecem na fórmula %s? (digite um número)", formula),
 			strconv.Itoa(units),
-			fmt.Sprintf("A unit clause has exactly one literal. Counting the single-literal clauses in the formula gives %d.", units))
+			fmt.Sprintf("Uma cláusula unitária tem exatamente um literal. Contar as cláusulas de um único literal na fórmula dá %d.", units))
 	}
 }
 
@@ -258,8 +265,8 @@ func w2gResolutionClauses() (w2gClause, w2gClause) {
 		if len(leftLits) == 0 || len(rightLits) == 0 {
 			continue
 		}
-		left.text = strings.Join(leftLits, " OR ")
-		right.text = strings.Join(rightLits, " OR ")
+		left.text = strings.Join(leftLits, " OU ")
+		right.text = strings.Join(rightLits, " OU ")
 		return left, right
 	}
 }
@@ -268,7 +275,7 @@ func w2gLiteral(name string, positive bool) string {
 	if positive {
 		return name
 	}
-	return "NOT " + name
+	return "NÃO " + name
 }
 
 func w2gProofCases(o int) generator.Problem {
@@ -276,22 +283,22 @@ func w2gProofCases(o int) generator.Problem {
 	case 1:
 		m := w2gN(2, 15)
 		return discProblem(o,
-			fmt.Sprintf("A proof splits integers into cases according to their remainder modulo %d. How many cases are needed? (enter a number)", m),
+			fmt.Sprintf("Uma prova divide os inteiros em casos de acordo com seu resto módulo %d. Quantos casos são necessários? (digite um número)", m),
 			strconv.Itoa(m),
-			fmt.Sprintf("The possible remainders modulo %d are 0 through %d, so there are %d cases.", m, m-1, m))
+			fmt.Sprintf("Os restos possíveis módulo %d são de 0 a %d, então há %d casos.", m, m-1, m))
 	case 2:
 		k := w2gN(1, 16)
 		answer := w2gPow(2, k)
 		return discProblem(o,
-			fmt.Sprintf("A proof analyses the sign of a product of %d factors. Each factor is positive or negative. How many sign cases are there? (enter a number)", k),
+			fmt.Sprintf("Uma prova analisa o sinal de um produto de %d fatores. Cada fator é positivo ou negativo. Quantos casos de sinal existem? (digite um número)", k),
 			strconv.Itoa(answer),
-			fmt.Sprintf("Each factor has two signs, so %d factors give 2^%d = %d cases.", k, k, answer))
+			fmt.Sprintf("Cada fator tem dois sinais, então %d fatores dão 2^%d = %d casos.", k, k, answer))
 	default:
 		m := w2gN(1, 20)
 		return discProblem(o,
-			fmt.Sprintf("A proof splits on the remainder modulo %d and also on whether the integer is positive, negative or zero. How many cases are there? (enter a number)", m),
+			fmt.Sprintf("Uma prova divide pelo resto módulo %d e também por o inteiro ser positivo, negativo ou zero. Quantos casos existem? (digite um número)", m),
 			strconv.Itoa(3*m),
-			fmt.Sprintf("There are %d residues and three signs, so the total is 3 x %d = %d.", m, m, 3*m))
+			fmt.Sprintf("Há %d resíduos e três sinais, então o total é 3 x %d = %d.", m, m, 3*m))
 	}
 }
 
@@ -301,25 +308,25 @@ func w2gBurnside(o int) generator.Problem {
 		n, k := w2gN(3, 10), w2gN(2, 6)
 		answer := w2gNecklace(n, k)
 		return discProblem(o,
-			fmt.Sprintf("How many distinct necklaces can be made from %d beads and %d colours, counting two necklaces as the same when one is a rotation of the other? (enter a number)", n, k),
+			fmt.Sprintf("Quantos colares distintos podem ser feitos com %d contas e %d cores, considerando dois colares iguais quando um é uma rotação do outro? (digite um número)", n, k),
 			strconv.Itoa(answer),
-			fmt.Sprintf("Burnside averages the fixed colourings over the %d rotations, which gives %d.", n, answer))
+			fmt.Sprintf("Burnside faz a média das colorações fixas sobre as %d rotações, o que dá %d.", n, answer))
 	case 2:
 		n, k := w2gN(3, 12), w2gN(2, 4)
 		d := rand.Intn(n)
 		answer := w2gPow(k, w2gGCD(n, d))
 		return discProblem(o,
-			fmt.Sprintf("%d positions are coloured with %d colours. How many colourings are fixed by a rotation of the positions by %d step(s)? (enter a number)", n, k, d),
+			fmt.Sprintf("%d posições são coloridas com %d cores. Quantas colorações são fixadas por uma rotação das posições em %d passo(s)? (digite um número)", n, k, d),
 			strconv.Itoa(answer),
-			fmt.Sprintf("The rotation splits the positions into gcd(%d, %d) = %d cycles, so %d to that power gives %d fixed colourings.", n, d, w2gGCD(n, d), k, answer))
+			fmt.Sprintf("A rotação divide as posições em gcd(%d, %d) = %d ciclos, então %d elevado a essa potência dá %d colorações fixas.", n, d, w2gGCD(n, d), k, answer))
 	default:
 		names := map[int]string{3: "triangle", 4: "square", 5: "pentagon", 6: "hexagon", 7: "heptagon", 8: "octagon"}
 		n, k := w2gN(3, 8), w2gN(2, 6)
 		answer := w2gNecklace(n, k)
 		return discProblem(o,
-			fmt.Sprintf("How many distinct colourings of the vertices of a regular %s with %d colours are there, up to rotation? (enter a number)", names[n], k),
+			fmt.Sprintf("Quantas colorações distintas dos vértices de um %s regular com %d cores existem, a menos de rotação? (digite um número)", names[n], k),
 			strconv.Itoa(answer),
-			fmt.Sprintf("Burnside's lemma averages the colourings fixed by each of the %d rotations of the %s, which gives %d.", n, names[n], answer))
+			fmt.Sprintf("O lema de Burnside faz a média das colorações fixadas por cada uma das %d rotações do %s, o que dá %d.", n, names[n], answer))
 	}
 }
 
@@ -334,24 +341,24 @@ func w2gPascal(o int) generator.Problem {
 		}
 		answer := strings.Join(parts, ",")
 		return discProblem(o,
-			fmt.Sprintf("What is row %d of Pascal's triangle, counting the top 1 as row 0? (answer as comma-separated numbers)", n),
+			fmt.Sprintf("Qual é a linha %d do triângulo de Pascal, contando o 1 do topo como linha 0? (responda com números separados por vírgula)", n),
 			answer,
-			fmt.Sprintf("Row %d, counting the top 1 as row 0, is %s.", n, answer))
+			fmt.Sprintf("A linha %d, contando o 1 do topo como linha 0, é %s.", n, answer))
 	case 2:
 		n := w2gN(2, 14)
 		k := w2gN(1, n-1)
 		answer := nCr(n, k)
 		return discProblem(o,
-			fmt.Sprintf("What is C(%d,%d), an entry of row %d of Pascal's triangle counting the top 1 as row 0? (enter a number)", n, k, n),
+			fmt.Sprintf("Quanto é C(%d,%d), uma entrada da linha %d do triângulo de Pascal contando o 1 do topo como linha 0? (digite um número)", n, k, n),
 			strconv.Itoa(answer),
-			fmt.Sprintf("In row %d, counting the top 1 as row 0, the entry at position %d is C(%d,%d) = %d.", n, k, n, k, answer))
+			fmt.Sprintf("Na linha %d, contando o 1 do topo como linha 0, a entrada na posição %d é C(%d,%d) = %d.", n, k, n, k, answer))
 	default:
 		n := w2gN(1, 16)
 		answer := w2gPow(2, n)
 		return discProblem(o,
-			fmt.Sprintf("What is the sum of the entries in row %d of Pascal's triangle, counting the top 1 as row 0? (enter a number)", n),
+			fmt.Sprintf("Qual é a soma das entradas na linha %d do triângulo de Pascal, contando o 1 do topo como linha 0? (digite um número)", n),
 			strconv.Itoa(answer),
-			fmt.Sprintf("Row %d, counting the top 1 as row 0, has %d entries and their sum is 2^%d = %d.", n, n+1, n, answer))
+			fmt.Sprintf("A linha %d, contando o 1 do topo como linha 0, tem %d entradas e sua soma é 2^%d = %d.", n, n+1, n, answer))
 	}
 }
 
@@ -361,9 +368,9 @@ func w2gPermutations(o int) generator.Problem {
 		n := w2gN(2, 14)
 		answer := factorial(n)
 		return discProblem(o,
-			fmt.Sprintf("How many ways can %d distinct books be arranged in a row on a shelf? (enter a number)", n),
+			fmt.Sprintf("De quantas maneiras %d livros distintos podem ser organizados em uma fileira em uma estante? (digite um número)", n),
 			strconv.Itoa(answer),
-			fmt.Sprintf("Every ordering of the %d distinct books is a permutation, so there are %d! = %d.", n, n, answer))
+			fmt.Sprintf("Cada ordenação dos %d livros distintos é uma permutação, então há %d! = %d.", n, n, answer))
 	case 2:
 		n, k := w2gN(4, 15), w2gN(2, 4)
 		answer := 1
@@ -371,16 +378,16 @@ func w2gPermutations(o int) generator.Problem {
 			answer *= n - i
 		}
 		return discProblem(o,
-			fmt.Sprintf("How many ways can %d distinct prizes be awarded to %d contestants, with at most one prize per contestant? (enter a number)", k, n),
+			fmt.Sprintf("De quantas maneiras %d prêmios distintos podem ser concedidos a %d participantes, com no máximo um prêmio por participante? (digite um número)", k, n),
 			strconv.Itoa(answer),
-			fmt.Sprintf("The prizes go to an ordered selection of %d of the %d contestants, so the count is P(%d,%d) = %d x ... x %d = %d.", k, n, n, k, n, n-k+1, answer))
+			fmt.Sprintf("Os prêmios vão para uma seleção ordenada de %d dos %d participantes, então a contagem é P(%d,%d) = %d x ... x %d = %d.", k, n, n, k, n, n-k+1, answer))
 	default:
 		n := w2gN(3, 15)
 		answer := factorial(n - 1)
 		return discProblem(o,
-			fmt.Sprintf("How many ways can %d people sit around a circular table, counting rotations of the table as the same seating? (enter a number)", n),
+			fmt.Sprintf("De quantas maneiras %d pessoas podem se sentar ao redor de uma mesa circular, considerando rotações da mesa como o mesmo arranjo? (digite um número)", n),
 			strconv.Itoa(answer),
-			fmt.Sprintf("Fix one person to remove the %d rotations, then arrange the other %d people: %d! = %d.", n, n-1, n-1, answer))
+			fmt.Sprintf("Fixe uma pessoa para remover as %d rotações, depois arranje as outras %d pessoas: %d! = %d.", n, n-1, n-1, answer))
 	}
 }
 
@@ -391,28 +398,28 @@ func w2gMasterTheorem(o int) generator.Problem {
 		p := w2gN(1, 4)
 		a := w2gPow(b, p)
 		return discProblem(o,
-			fmt.Sprintf("A recurrence has the form T(n) = %d T(n/%d) + f(n). What is log base %d of %d? (enter a number)", a, b, b, a),
+			fmt.Sprintf("Uma recorrência tem a forma T(n) = %d T(n/%d) + f(n). Qual é o log na base %d de %d? (digite um número)", a, b, b, a),
 			strconv.Itoa(p),
-			fmt.Sprintf("%d^%d = %d, so log base %d of %d = %d.", b, p, a, b, a, p))
+			fmt.Sprintf("%d^%d = %d, então o log na base %d de %d = %d.", b, p, a, b, a, p))
 	case 2:
 		b := w2gN(2, 5)
 		k := w2gN(0, 5)
 		bk := w2gPow(b, k)
 		a := w2gN(2, bk+4)
 		class := 2
-		verdict := "The two terms are equal"
+		verdict := "Os dois termos são iguais"
 		switch {
 		case a > bk:
 			class = 1
-			verdict = "The recursive term dominates the extra work"
+			verdict = "O termo recursivo domina o trabalho extra"
 		case a < bk:
 			class = 3
-			verdict = "The extra work dominates the recursive term"
+			verdict = "O trabalho extra domina o termo recursivo"
 		}
 		return discProblem(o,
-			fmt.Sprintf("For T(n) = %d T(n/%d) + n^%d, which master-theorem case applies? Enter 1 if the recursive term dominates, 2 for a tie, or 3 if the extra work dominates.", a, b, k),
+			fmt.Sprintf("Para T(n) = %d T(n/%d) + n^%d, qual caso do teorema mestre se aplica? Digite 1 se o termo recursivo domina, 2 para empate, ou 3 se o trabalho extra domina.", a, b, k),
 			strconv.Itoa(class),
-			fmt.Sprintf("Compare a = %d with b^k = %d^%d = %d. %s, so the comparison gives case %d.", a, b, k, bk, verdict, class))
+			fmt.Sprintf("Compare a = %d com b^k = %d^%d = %d. %s, então a comparação resulta no caso %d.", a, b, k, bk, verdict, class))
 	default:
 		b := w2gN(2, 6)
 		e := w2gN(1, 4)
@@ -423,9 +430,9 @@ func w2gMasterTheorem(o int) generator.Problem {
 			p = k
 		}
 		return discProblem(o,
-			fmt.Sprintf("For T(n) = %d T(n/%d) + n^%d, the solution is Theta(n^p) times at most a logarithmic factor. What is p? (enter a number)", a, b, k),
+			fmt.Sprintf("Para T(n) = %d T(n/%d) + n^%d, a solução é Theta(n^p) vezes no máximo um fator logarítmico. Qual é o p? (digite um número)", a, b, k),
 			strconv.Itoa(p),
-			fmt.Sprintf("The exponent p is the larger of log base %d of %d = %d and %d, which is %d.", b, a, e, k, p))
+			fmt.Sprintf("O expoente p é o maior entre log na base %d de %d = %d e %d, que é %d.", b, a, e, k, p))
 	}
 }
 
@@ -437,18 +444,18 @@ func w2gRecurrence(o int) generator.Problem {
 		n := w2gN(3, 9)
 		answer := first + (n-1)*d
 		return discProblem(o,
-			fmt.Sprintf("If a(n) = a(n-1) + %d and a(1) = %d, what is a(%d)? (enter a number)", d, first, n),
+			fmt.Sprintf("Se a(n) = a(n-1) + %d e a(1) = %d, qual é a(%d)? (digite um número)", d, first, n),
 			strconv.Itoa(answer),
-			fmt.Sprintf("Each step adds %d, so a(%d) = a(1) + %d x %d = %d + %d = %d.", d, n, n-1, d, first, (n-1)*d, answer))
+			fmt.Sprintf("Cada passo soma %d, então a(%d) = a(1) + %d x %d = %d + %d = %d.", d, n, n-1, d, first, (n-1)*d, answer))
 	case 2:
 		r := w2gN(2, 4)
 		first := w2gN(1, 8)
 		n := w2gN(3, 6)
 		answer := first * w2gPow(r, n-1)
 		return discProblem(o,
-			fmt.Sprintf("If a(n) = %d a(n-1) and a(1) = %d, what is a(%d)? (enter a number)", r, first, n),
+			fmt.Sprintf("Se a(n) = %d a(n-1) e a(1) = %d, qual é a(%d)? (digite um número)", r, first, n),
 			strconv.Itoa(answer),
-			fmt.Sprintf("Each step multiplies by %d, so a(%d) = %d x %d^%d = %d.", r, n, first, r, n-1, answer))
+			fmt.Sprintf("Cada passo multiplica por %d, então a(%d) = %d x %d^%d = %d.", r, n, first, r, n-1, answer))
 	default:
 		first := w2gN(1, 5)
 		second := w2gN(1, 5)
@@ -459,9 +466,9 @@ func w2gRecurrence(o int) generator.Problem {
 		}
 		answer := b
 		return discProblem(o,
-			fmt.Sprintf("If a(n) = a(n-1) + a(n-2), a(1) = %d and a(2) = %d, what is a(%d)? (enter a number)", first, second, n),
+			fmt.Sprintf("Se a(n) = a(n-1) + a(n-2), a(1) = %d e a(2) = %d, qual é a(%d)? (digite um número)", first, second, n),
 			strconv.Itoa(answer),
-			fmt.Sprintf("Add the two previous terms at each step, starting from a(1) = %d and a(2) = %d, to reach a(%d) = %d.", first, second, n, answer))
+			fmt.Sprintf("Some os dois termos anteriores a cada passo, começando de a(1) = %d e a(2) = %d, para chegar a a(%d) = %d.", first, second, n, answer))
 	}
 }
 
@@ -470,9 +477,9 @@ func w2gEntropy(o int) generator.Problem {
 	case 1:
 		k := w2gN(2, 20)
 		return w2gEntropyProblem(o, k,
-			fmt.Sprintf("A source has %d outcomes. How many probabilities enter its entropy? (enter a number)", k),
+			fmt.Sprintf("Uma fonte tem %d resultados. Quantas probabilidades entram na sua entropia? (digite um número)", k),
 			strconv.Itoa(k),
-			fmt.Sprintf("One probability per outcome, so %d probabilities enter the entropy of the source.", k))
+			fmt.Sprintf("Uma probabilidade por resultado, então %d probabilidades entram na entropia da fonte.", k))
 	case 2:
 		k := 1 << uint(w2gN(1, 10))
 		bits := 0
@@ -481,27 +488,27 @@ func w2gEntropy(o int) generator.Problem {
 		}
 		if rand.Intn(2) == 0 {
 			return w2gEntropyProblem(o, k,
-				fmt.Sprintf("A uniform source has %d equally likely outcomes. How many bits does each symbol carry? (enter a number)", k),
+				fmt.Sprintf("Uma fonte uniforme tem %d resultados igualmente prováveis. Quantos bits cada símbolo carrega? (digite um número)", k),
 				strconv.Itoa(bits),
-				fmt.Sprintf("The entropy is log base two of %d = %d bits, because 2^%d = %d.", k, bits, bits, k))
+				fmt.Sprintf("A entropia é o log na base dois de %d = %d bits, porque 2^%d = %d.", k, bits, bits, k))
 		}
 		return w2gEntropyProblem(o, k,
-			fmt.Sprintf("A uniform source has %d equally likely outcomes, so its entropy is log base two of %d bits. How many bits is that? (enter a number)", k, k),
+			fmt.Sprintf("Uma fonte uniforme tem %d resultados igualmente prováveis, então sua entropia é o log na base dois de %d bits. Quantos bits é isso? (digite um número)", k, k),
 			strconv.Itoa(bits),
-			fmt.Sprintf("log base two of %d = %d, because 2^%d = %d.", k, bits, bits, k))
+			fmt.Sprintf("log na base dois de %d = %d, porque 2^%d = %d.", k, bits, bits, k))
 	default:
 		k := w2gN(2, 30)
 		var question string
 		switch rand.Intn(3) {
 		case 0:
-			question = fmt.Sprintf("The probabilities of %d outcomes sum to what value? (enter a number)", k)
+			question = fmt.Sprintf("As probabilidades de %d resultados somam qual valor? (digite um número)", k)
 		case 1:
-			question = fmt.Sprintf("A source with %d outcomes has one probability for each. What is the sum of those %d probabilities? (enter a number)", k, k)
+			question = fmt.Sprintf("Uma fonte com %d resultados tem uma probabilidade para cada um. Qual é a soma dessas %d probabilidades? (digite um número)", k, k)
 		default:
-			question = fmt.Sprintf("The probability masses of the %d outcomes of a source form a distribution. By how much must they total? (enter a number)", k)
+			question = fmt.Sprintf("As massas de probabilidade dos %d resultados de uma fonte formam uma distribuição. Quanto elas devem totalizar? (digite um número)", k)
 		}
 		return w2gEntropyProblem(o, k, question, "1",
-			fmt.Sprintf("A probability distribution is normalised, so its %d masses sum to 1.", k))
+			fmt.Sprintf("Uma distribuição de probabilidade é normalizada, então suas %d massas somam 1.", k))
 	}
 }
 
@@ -524,16 +531,16 @@ func w2gComplement(o int) generator.Problem {
 	var question string
 	switch o {
 	case 1:
-		question = fmt.Sprintf("How many strings of length %d over an alphabet of %d letters contain at least one \u2018a\u2019? (enter a number)", length, m)
+		question = fmt.Sprintf("Quantas cadeias de comprimento %d sobre um alfabeto de %d letras contêm pelo menos um ‘a’? (digite um número)", length, m)
 	case 2:
-		question = fmt.Sprintf("A string of length %d is built from an alphabet of %d letters, one of which is \u2018a\u2019. How many such strings contain \u2018a\u2019 at least once? (enter a number)", length, m)
+		question = fmt.Sprintf("Uma cadeia de comprimento %d é construída a partir de um alfabeto de %d letras, uma das quais é ‘a’. Quantas dessas cadeias contêm ‘a’ pelo menos uma vez? (digite um número)", length, m)
 	default:
-		question = fmt.Sprintf("Of the strings of length %d over an alphabet of %d letters, how many contain the letter \u2018a\u2019 at least once? (enter a number)", length, m)
+		question = fmt.Sprintf("Das cadeias de comprimento %d sobre um alfabeto de %d letras, quantas contêm a letra ‘a’ pelo menos uma vez? (digite um número)", length, m)
 	}
 	return generator.Problem{
 		Question: question,
 		Answer:   strconv.Itoa(answer),
-		Explanation: fmt.Sprintf("Count the complement instead: %d^%d = %d strings in all, and %d^%d = %d contain no \u2018a\u2019. The difference is %d.",
+		Explanation: fmt.Sprintf("Conte o complemento: %d^%d = %d cadeias no total, e %d^%d = %d não contêm ‘a’. A diferença é %d.",
 			m, length, total, m-1, length, none, answer),
 		Facts: map[string]string{
 			"letters": strconv.Itoa(m), "length": strconv.Itoa(length),
@@ -561,16 +568,16 @@ func w2gDegreeSequence(o int) generator.Problem {
 	var question string
 	switch o {
 	case 1:
-		question = fmt.Sprintf("Give the degree sequence of the complete bipartite graph K(%d, %d) in non-increasing order, separated by commas (for example 3,3,2).", a, b)
+		question = fmt.Sprintf("Dê a sequência de graus do grafo bipartido completo K(%d, %d) em ordem não crescente, separados por vírgulas (por exemplo 3,3,2).", a, b)
 	case 2:
-		question = fmt.Sprintf("List the vertex degrees of the complete bipartite graph K(%d, %d) in non-increasing order, separated by commas.", a, b)
+		question = fmt.Sprintf("Liste os graus dos vértices do grafo bipartido completo K(%d, %d) em ordem não crescente, separados por vírgulas.", a, b)
 	default:
-		question = fmt.Sprintf("Write the degree sequence of K(%d, %d) from largest to smallest, separated by commas.", a, b)
+		question = fmt.Sprintf("Escreva a sequência de graus de K(%d, %d) do maior para o menor, separados por vírgulas.", a, b)
 	}
 	return generator.Problem{
 		Question: question,
 		Answer:   answer,
-		Explanation: fmt.Sprintf("Each of the %d vertices in the first part has degree %d and each of the %d in the second has degree %d, so the sequence is %s. Its sum is %d = 2 \u00b7 %d, as the handshake lemma requires.",
+		Explanation: fmt.Sprintf("Cada um dos %d vértices da primeira parte tem grau %d e cada um dos %d da segunda tem grau %d, então a sequência é %s. Sua soma é %d = 2 · %d, como exige o lema do aperto de mãos.",
 			a, b, b, a, answer, sum, a*b),
 		Facts: map[string]string{
 			"a": strconv.Itoa(a), "b": strconv.Itoa(b), "sequence": answer,

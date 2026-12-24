@@ -131,12 +131,12 @@ func gradeNum(expected, user string, tol float64) grader.Result {
 	uStr = strings.TrimSuffix(uStr, ".0")
 	u, err2 := strconv.ParseFloat(uStr, 64)
 	if err1 != nil || err2 != nil {
-		return grader.Result{Correct: false, Score: 0, Feedback: "Answer must be a number"}
+		return grader.Result{Correct: false, Score: 0, Feedback: "A resposta deve ser um número"}
 	}
 	if math.Abs(e-u) <= tol*math.Max(1, math.Abs(e)) {
 		return grader.Result{Correct: true, Score: 1}
 	}
-	return grader.Result{Correct: false, Score: 0, Feedback: "Incorrect value"}
+	return grader.Result{Correct: false, Score: 0, Feedback: "Valor incorreto"}
 }
 
 func parseVec(s string) (float64, float64, bool) {
@@ -156,13 +156,13 @@ func gradeVec(expected, user string) grader.Result {
 	ex, ey, ok1 := parseVec(expected)
 	ux, uy, ok2 := parseVec(user)
 	if !ok1 || !ok2 {
-		return grader.Result{Correct: false, Score: 0, Feedback: "Answer must be of the form (x, y)"}
+		return grader.Result{Correct: false, Score: 0, Feedback: "A resposta deve ser da forma (x, y)"}
 	}
 	const tol = 1e-6
 	if math.Abs(ex-ux) <= tol && math.Abs(ey-uy) <= tol {
 		return grader.Result{Correct: true, Score: 1}
 	}
-	return grader.Result{Correct: false, Score: 0, Feedback: "Incorrect components"}
+	return grader.Result{Correct: false, Score: 0, Feedback: "Componentes incorretos"}
 }
 
 type vec struct{ x, y int }
@@ -180,7 +180,7 @@ func (g *vectorBasicsGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	mag := k * isqrt(t[0]*t[0]+t[1]*t[1])
 	ans := strconv.Itoa(mag)
 	return generator.Problem{
-		Question:    fmt.Sprintf("Find the magnitude of the vector \\(\\langle %d, %d \\rangle\\).", v.x, v.y),
+		Question:    fmt.Sprintf("Encontre o módulo do vetor \\(\\langle %d, %d \\rangle\\).", v.x, v.y),
 		Answer:      ans,
 		Explanation: fmt.Sprintf("\\(\\|\\mathbf{v}\\| = \\sqrt{%d^2 + %d^2} = %d\\).", v.x, v.y, mag),
 	}
@@ -203,7 +203,7 @@ type vectorOpsGen struct{}
 // keypad in front of it that cannot type a bracket or a minus sign in the shape
 // the grader expects.
 func (g *vectorOpsGen) AnswerFormat() generator.AnswerFormat {
-	return generator.AnswerFormat{Hint: "Vector as (x, y), e.g. (3, -2)", InputMode: "text"}
+	return generator.AnswerFormat{Hint: "Vetor como (x, y), por exemplo (3, -2)", InputMode: "text"}
 }
 
 func (g *vectorOpsGen) Grade(expected, userAnswer string) grader.Result {
@@ -219,23 +219,23 @@ func (g *vectorOpsGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	switch rand.Intn(3) {
 	case 0:
 		res = vec{u.x + w.x, u.y + w.y}
-		q = fmt.Sprintf("\\(\\mathbf{u} = \\langle %d, %d \\rangle\\), \\(\\mathbf{w} = \\langle %d, %d \\rangle\\). Find \\(\\mathbf{u} + \\mathbf{w}\\).", u.x, u.y, w.x, w.y)
+		q = fmt.Sprintf("\\(\\mathbf{u} = \\langle %d, %d \\rangle\\), \\(\\mathbf{w} = \\langle %d, %d \\rangle\\). Encontre \\(\\mathbf{u} + \\mathbf{w}\\).", u.x, u.y, w.x, w.y)
 		ex = "\\(\\langle u_x+w_x,\\ u_y+w_y \\rangle\\)."
 	case 1:
 		res = vec{u.x - w.x, u.y - w.y}
-		q = fmt.Sprintf("\\(\\mathbf{u} = \\langle %d, %d \\rangle\\), \\(\\mathbf{w} = \\langle %d, %d \\rangle\\). Find \\(\\mathbf{u} - \\mathbf{w}\\).", u.x, u.y, w.x, w.y)
+		q = fmt.Sprintf("\\(\\mathbf{u} = \\langle %d, %d \\rangle\\), \\(\\mathbf{w} = \\langle %d, %d \\rangle\\). Encontre \\(\\mathbf{u} - \\mathbf{w}\\).", u.x, u.y, w.x, w.y)
 		ex = "\\(\\langle u_x-w_x,\\ u_y-w_y \\rangle\\)."
 	default:
 		k := 1 + rand.Intn(5)
 		res = vec{k * u.x, k * u.y}
-		q = fmt.Sprintf("Given \\(\\mathbf{u} = \\langle %d, %d \\rangle\\), find \\(%d\\,\\mathbf{u}\\).", u.x, u.y, k)
+		q = fmt.Sprintf("Dado \\(\\mathbf{u} = \\langle %d, %d \\rangle\\), encontre \\(%d\\,\\mathbf{u}\\).", u.x, u.y, k)
 		ex = fmt.Sprintf("\\(%d\\langle u_x, u_y \\rangle = \\langle %d\\,u_x, %d\\,u_y \\rangle\\).", k, k, k)
 	}
 	ans := res.String()
 	return generator.Problem{
 		Question:    q,
 		Answer:      ans,
-		Explanation: "Componentwise arithmetic: " + ex,
+		Explanation: "Aritmética componente a componente: " + ex,
 	}
 }
 
@@ -248,7 +248,7 @@ func (g *vectorDotGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	dot := a.x*b.x + a.y*b.y
 	ans := strconv.Itoa(dot)
 	return generator.Problem{
-		Question:    fmt.Sprintf("Compute the dot product \\(\\langle %d, %d \\rangle \\cdot \\langle %d, %d \\rangle\\).", a.x, a.y, b.x, b.y),
+		Question:    fmt.Sprintf("Calcule o produto escalar \\(\\langle %d, %d \\rangle \\cdot \\langle %d, %d \\rangle\\).", a.x, a.y, b.x, b.y),
 		Answer:      ans,
 		Explanation: fmt.Sprintf("\\(%d\\cdot%d + %d\\cdot%d = %d\\).", a.x, b.x, a.y, b.y, dot),
 	}
@@ -270,24 +270,24 @@ func (g *polarCoordsGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	switch axis {
 	case 0:
 		cands = append(cands,
-			cand{fmt.Sprintf("Convert the point \\((%d, 0)\\) to polar coordinates \\((r,\\theta)\\) with \\(r>0\\) and \\(0^{\\circ} \\le \\theta < 360^{\\circ}\\). Give \\(r\\).", r),
+			cand{fmt.Sprintf("Converta o ponto \\((%d, 0)\\) para coordenadas polares \\((r,\\theta)\\) com \\(r>0\\) e \\(0^{\\circ} \\le \\theta < 360^{\\circ}\\). Dê \\(r\\).", r),
 				strconv.Itoa(r), fmt.Sprintf("\\(r=\\sqrt{x^2+y^2}=%d\\).", r)},
-			cand{fmt.Sprintf("Convert the point \\((%d, 0)\\) to polar coordinates. Give \\(\\theta\\) in degrees.", r),
-				"0", "\\(\\theta=0^{\\circ}\\) on the positive x-axis."})
+			cand{fmt.Sprintf("Converta o ponto \\((%d, 0)\\) para coordenadas polares. Dê \\(\\theta\\) em graus.", r),
+				"0", "\\(\\theta=0^{\\circ}\\) no semieixo positivo x."})
 	case 1:
 		cands = append(cands,
-			cand{fmt.Sprintf("Convert the point \\((0, %d)\\) to polar coordinates. Give \\(r\\).", r),
+			cand{fmt.Sprintf("Converta o ponto \\((0, %d)\\) para coordenadas polares. Dê \\(r\\).", r),
 				strconv.Itoa(r), fmt.Sprintf("\\(r=\\sqrt{0+%d^2}=%d\\).", r, r)},
-			cand{fmt.Sprintf("Convert the point \\((0, %d)\\) to polar coordinates. Give \\(\\theta\\) in degrees.", r),
-				"90", "\\(\\theta=90^{\\circ}\\) on the positive y-axis."})
+			cand{fmt.Sprintf("Converta o ponto \\((0, %d)\\) para coordenadas polares. Dê \\(\\theta\\) em graus.", r),
+				"90", "\\(\\theta=90^{\\circ}\\) no semieixo positivo y."})
 	case 2:
 		cands = append(cands,
-			cand{fmt.Sprintf("Convert the point \\((- %d, 0)\\) to polar coordinates. Give \\(\\theta\\) in degrees.", r),
-				"180", "\\((-r,0)\\) lies on the negative x-axis."})
+			cand{fmt.Sprintf("Converta o ponto \\((- %d, 0)\\) para coordenadas polares. Dê \\(\\theta\\) em graus.", r),
+				"180", "\\((-r,0)\\) está no semieixo negativo x."})
 	default:
 		cands = append(cands,
-			cand{fmt.Sprintf("Convert the point \\((0, -%d)\\) to polar coordinates. Give \\(\\theta\\) in degrees.", r),
-				"270", "\\((0,-r)\\) lies on the negative y-axis."})
+			cand{fmt.Sprintf("Converta o ponto \\((0, -%d)\\) para coordenadas polares. Dê \\(\\theta\\) em graus.", r),
+				"270", "\\((0,-r)\\) está no semieixo negativo y."})
 	}
 	if ctx.Difficulty > 0.35 {
 		deg := []int{45, 135, 225, 315}[rand.Intn(4)]
@@ -297,15 +297,15 @@ func (g *polarCoordsGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		askR := rand.Intn(2) == 0
 		if askR {
 			cands = append(cands, cand{
-				fmt.Sprintf("A point has Cartesian coordinates \\((%.4f, %.4f)\\). Find its polar distance \\(r\\), rounded to 2 decimals.", round2(x), round2(y)),
+				fmt.Sprintf("Um ponto tem coordenadas cartesianas \\((%.4f, %.4f)\\). Encontre sua distância polar \\(r\\), arredondada para 2 casas decimais.", round2(x), round2(y)),
 				fmt.Sprintf("%.2f", mag),
-				"\\(r=\\sqrt{x^2+y^2}\\), which recovers the original radius.",
+				"\\(r=\\sqrt{x^2+y^2}\\), que recupera o raio original.",
 			})
 		} else {
 			cands = append(cands, cand{
-				fmt.Sprintf("A point has Cartesian coordinates \\((%.4f, %.4f)\\). Give its polar angle \\(\\theta\\) in degrees, \\(0^{\\circ} \\le \\theta < 360^{\\circ}\\).", round2(x), round2(y)),
+				fmt.Sprintf("Um ponto tem coordenadas cartesianas \\((%.4f, %.4f)\\). Dê seu ângulo polar \\(\\theta\\) em graus, \\(0^{\\circ} \\le \\theta < 360^{\\circ}\\).", round2(x), round2(y)),
 				strconv.Itoa(deg),
-				fmt.Sprintf("The point lies on the ray at \\(%d^{\\circ}\\) from the polar axis.", deg),
+				fmt.Sprintf("O ponto está sobre o raio a \\(%d^{\\circ}\\) do eixo polar.", deg),
 			})
 		}
 	}
@@ -332,7 +332,7 @@ func mcProblem(q string, correct string, distractors []string) generator.Problem
 	return generator.Problem{
 		Question:    qb.String(),
 		Answer:      correct,
-		Explanation: fmt.Sprintf("The correct choice is: %s.", correct),
+		Explanation: fmt.Sprintf("A escolha correta é: %s.", correct),
 	}
 }
 
@@ -390,17 +390,17 @@ func (g *piecewiseGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		x = b1 + rand.Intn(b2-b1+1)
 	}
 	val := evalAt(x)
-	q := fmt.Sprintf("Let\n\\[f(x)=\\begin{cases}%dx %+d & x<%d \\\\ %dx^2-1 & %d \\le x \\le %d \\\\ %dx %+d & x>%d\\end{cases}\\]\nFind \\(f(%d)\\).",
+	q := fmt.Sprintf("Seja\n\\[f(x)=\\begin{cases}%dx %+d & x<%d \\\\ %dx^2-1 & %d \\le x \\le %d \\\\ %dx %+d & x>%d\\end{cases}\\]\nCalcule \\(f(%d)\\).",
 		a1, c1, b1, a2, b1, b2, a3, c3, b2, x)
 	ans := strconv.Itoa(val)
 	ex := ""
 	switch {
 	case x < b1:
-		ex = fmt.Sprintf("\\(%d<%d\\), so use the first branch: \\(f(%d)=%d\\cdot%d %+d = %d\\).", x, b1, x, a1, x, c1, val)
+		ex = fmt.Sprintf("\\(%d<%d\\), então use o primeiro ramo: \\(f(%d)=%d\\cdot%d %+d = %d\\).", x, b1, x, a1, x, c1, val)
 	case x > b2:
-		ex = fmt.Sprintf("\\(%d>%d\\), so use the third branch: \\(f(%d)=%d\\cdot%d %+d = %d\\).", x, b2, x, a3, x, c3, val)
+		ex = fmt.Sprintf("\\(%d>%d\\), então use o terceiro ramo: \\(f(%d)=%d\\cdot%d %+d = %d\\).", x, b2, x, a3, x, c3, val)
 	default:
-		ex = fmt.Sprintf("\\(%d \\le %d \\le %d\\), so use the middle branch: \\(f(%d)=%d\\cdot%d^2-1 = %d\\).", b1, x, b2, x, a2, x, val)
+		ex = fmt.Sprintf("\\(%d \\le %d \\le %d\\), então use o ramo do meio: \\(f(%d)=%d\\cdot%d^2-1 = %d\\).", b1, x, b2, x, a2, x, val)
 	}
 	return generator.Problem{Question: q, Answer: ans, Explanation: ex}
 }
@@ -440,10 +440,10 @@ func (g *arithCombineGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	if op == 2 {
 		name = "\\cdot"
 	}
-	q := fmt.Sprintf("Let \\(f(x) = %s\\) and \\(g(x) = %s\\). Express \\((f%s g)(x)\\) in expanded form.",
+	q := fmt.Sprintf("Sejam \\(f(x) = %s\\) e \\(g(x) = %s\\). Expresse \\((f%s g)(x)\\) na forma expandida.",
 		fS, gS, name)
 	ans := canonPoly(out)
-	ex := fmt.Sprintf("Combine like powers of \\(x\\): \\((f%s g)(x) = %s\\).", name, ans)
+	ex := fmt.Sprintf("Combine os termos semelhantes de \\(x\\): \\((f%s g)(x) = %s\\).", name, ans)
 	return generator.Problem{Question: q, Answer: ans, Explanation: ex}
 }
 
@@ -464,11 +464,11 @@ func (g *parametricEqGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	h := rand.Intn(2*3+1) - 3
 	k := rand.Intn(2*3+1) - 3
 	a := 1 + rand.Intn(1+int(ctx.Difficulty*2))
-	q := fmt.Sprintf("Eliminate the parameter: \\(x = t %+d,\\ y = %dt^2 %+d\\). Write \\(y\\) as a function of \\(x\\) in expanded form.", h, a, k)
+	q := fmt.Sprintf("Elimine o parâmetro: \\(x = t %+d,\\ y = %dt^2 %+d\\). Escreva \\(y\\) como função de \\(x\\) na forma expandida.", h, a, k)
 	t := map[string]string{"t": fmt.Sprintf("(x %+d)", -h)}
 	exInner := fmt.Sprintf("%s^2 %+d", t["t"], k)
 	ans := canonPoly(expandShiftedSquare(a, -h, k))
-	ex := fmt.Sprintf("Since \\(t = x %+d\\), substitute: \\(y = %d\\left(%s\\right)^2 %+d = %s\\).", -h, a, t["t"], k, ans)
+	ex := fmt.Sprintf("Como \\(t = x %+d\\), substitua: \\(y = %d\\left(%s\\right)^2 %+d = %s\\).", -h, a, t["t"], k, ans)
 	_ = exInner
 	return generator.Problem{Question: q, Answer: ans, Explanation: ex}
 }
@@ -504,9 +504,9 @@ func (g *binomialTheoremGen) Generate(ctx generator.GeneratorContext) generator.
 	for i := 0; i < n-k; i++ {
 		coef *= c
 	}
-	q := fmt.Sprintf("Find the coefficient of \\(x^{%d}\\) in the expansion of \\((x %+d)^{%d}\\).", k, c, n)
+	q := fmt.Sprintf("Encontre o coeficiente de \\(x^{%d}\\) na expansão de \\((x %+d)^{%d}\\).", k, c, n)
 	ans := strconv.Itoa(coef)
-	ex := fmt.Sprintf("The term is \\(\\binom{%d}{%d} (%+d)^{%d} x^{%d}\\), giving coefficient %s.", n, k, c, n-k, k, ans)
+	ex := fmt.Sprintf("O termo é \\(\\binom{%d}{%d} (%+d)^{%d} x^{%d}\\), o que dá o coeficiente %s.", n, k, c, n-k, k, ans)
 	return generator.Problem{Question: q, Answer: ans, Explanation: ex}
 }
 
@@ -520,14 +520,14 @@ func (g *inductionGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	n := 3 + rand.Intn(1+int(ctx.Difficulty*4))
 	type claim struct{ q, formula string }
 	claims := []claim{
-		{"\\(P(n):\\ 1+3+5+\\cdots+(2n-1)=n^2\\)", fmt.Sprintf("sum of first %d odd numbers = %d", n, n*n)},
-		{"\\(P(n):\\ 1+2+\\cdots+n=\\frac{n(n+1)}{2}\\)", fmt.Sprintf("sum of first %d integers = %d", n, n*(n+1)/2)},
-		{"\\(P(n):\\ 3+6+9+\\cdots+3n=\\frac{3n(n+1)}{2}\\)", fmt.Sprintf("sum of first %d multiples of 3 = %d", n, 3*n*(n+1)/2)},
+		{"\\(P(n):\\ 1+3+5+\\cdots+(2n-1)=n^2\\)", fmt.Sprintf("soma dos %d primeiros números ímpares = %d", n, n*n)},
+		{"\\(P(n):\\ 1+2+\\cdots+n=\\frac{n(n+1)}{2}\\)", fmt.Sprintf("soma dos %d primeiros inteiros = %d", n, n*(n+1)/2)},
+		{"\\(P(n):\\ 3+6+9+\\cdots+3n=\\frac{3n(n+1)}{2}\\)", fmt.Sprintf("soma dos %d primeiros múltiplos de 3 = %d", n, 3*n*(n+1)/2)},
 	}
 	cl := claims[rand.Intn(len(claims))]
 	value := strings.Split(cl.formula, "= ")[1]
-	q := cl.q + fmt.Sprintf(" To start the induction, verify \\(P(%d)\\): what common value do both sides equal?", n)
-	ex := fmt.Sprintf("LHS at \\(n=%d\\): %s. RHS: substituting \\(n=%d\\) gives the same value %s.", n, value, n, value)
+	q := cl.q + fmt.Sprintf(" Para iniciar a indução, verifique \\(P(%d)\\): qual valor comum os dois lados têm?", n)
+	ex := fmt.Sprintf("Lado esquerdo em \\(n=%d\\): %s. Lado direito: substituindo \\(n=%d\\) obtém-se o mesmo valor %s.", n, value, n, value)
 	return generator.Problem{Question: q, Answer: value, Explanation: ex}
 }
 
@@ -582,8 +582,8 @@ func (g *nonlinearSystemsGen) Generate(ctx generator.GeneratorContext) generator
 	} else if bTotal < 0 {
 		line += fmt.Sprintf(" - %d", -bTotal)
 	}
-	qText := fmt.Sprintf("Solve the system \\[\\begin{cases}%s\\\\%s\\end{cases}\\]\nEnter the solution with the smaller \\(x\\)-coordinate in the form \\((x, y)\\).", parab, line)
-	ex := fmt.Sprintf("Substitute the line into the parabola and collect the terms: the \\(x\\) values are %d and %d. At the smaller one, \\(x=%d\\), the line gives \\(y=%d\\), which is the point asked for.", p, q, smaller, ySmall)
+	qText := fmt.Sprintf("Resolva o sistema \\[\\begin{cases}%s\\\\%s\\end{cases}\\]\nInsira a solução com a menor coordenada \\(x\\) na forma \\((x, y)\\).", parab, line)
+	ex := fmt.Sprintf("Substitua a reta na parábola e agrupe os termos: os valores de \\(x\\) são %d e %d. No menor deles, \\(x=%d\\), a reta dá \\(y=%d\\), que é o ponto pedido.", p, q, smaller, ySmall)
 	return generator.Problem{Question: qText, Answer: ans, Explanation: ex}
 }
 
@@ -602,7 +602,7 @@ func gradeExpr(expected, userAnswer string) grader.Result {
 	if norm(expected) == norm(userAnswer) {
 		return grader.Result{Correct: true, Score: 1}
 	}
-	return grader.Result{Correct: false, Score: 0, Feedback: "Incorrect expression"}
+	return grader.Result{Correct: false, Score: 0, Feedback: "Expressão incorreta"}
 }
 
 func (g *partialFractionsGen) Grade(expected, userAnswer string) grader.Result {
@@ -618,7 +618,7 @@ func (g *partialFractionsGen) Grade(expected, userAnswer string) grader.Result {
 	if norm(expected) == norm(userAnswer) {
 		return grader.Result{Correct: true, Score: 1}
 	}
-	return grader.Result{Correct: false, Score: 0, Feedback: "Incorrect decomposition"}
+	return grader.Result{Correct: false, Score: 0, Feedback: "Decomposição incorreta"}
 }
 
 func (g *partialFractionsGen) Generate(ctx generator.GeneratorContext) generator.Problem {
@@ -657,9 +657,9 @@ func (g *partialFractionsGen) Generate(ctx generator.GeneratorContext) generator
 	} else {
 		ans += " + " + t2
 	}
-	q := fmt.Sprintf("Decompose into partial fractions: \\(\\frac{%s}{%s%s}\\). Write the answer in the form \\(%s\\) with constants \\(A\\), \\(B\\).",
+	q := fmt.Sprintf("Decomponha em frações parciais: \\(\\frac{%s}{%s%s}\\). Escreva a resposta na forma \\(%s\\) com constantes \\(A\\), \\(B\\).",
 		canonPoly(num), factor(r1), factor(r2), "\\frac{A}{x-r_1}+\\frac{B}{x-r_2}")
-	ex := fmt.Sprintf("Cover-up method: setting \\(x=%d\\) kills the \\(%s\\) factor and yields \\(A=%d\\); setting \\(x=%d\\) yields \\(B=%d\\). So the decomposition is \\(%s\\).",
+	ex := fmt.Sprintf("Método da cobertura: fazendo \\(x=%d\\) anula-se o fator \\(%s\\) e obtém-se \\(A=%d\\); fazendo \\(x=%d\\) obtém-se \\(B=%d\\). Logo, a decomposição é \\(%s\\).",
 		r1, factor(r2), A, r2, B, ans)
 	return generator.Problem{Question: q, Answer: ans, Explanation: ex}
 }
@@ -681,13 +681,13 @@ func (g *conicParabolaGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	fourP := 4 * p
 	if rand.Intn(2) == 0 {
 		ans := strconv.Itoa(p)
-		q := fmt.Sprintf("The parabola \\(y^2 = %sx\\) has its focus on the x-axis at \\((p, 0)\\). Find \\(p\\).", coefStr(fourP))
-		ex := fmt.Sprintf("Comparing with \\(y^2 = 4px\\): \\(4p = %+d\\), so \\(p = %d\\).", fourP, p)
+		q := fmt.Sprintf("A parábola \\(y^2 = %sx\\) tem foco no eixo x em \\((p, 0)\\). Encontre \\(p\\).", coefStr(fourP))
+		ex := fmt.Sprintf("Comparando com \\(y^2 = 4px\\): \\(4p = %+d\\), logo \\(p = %d\\).", fourP, p)
 		return generator.Problem{Question: q, Answer: ans, Explanation: ex}
 	}
 	ans := strconv.Itoa(p)
-	q := fmt.Sprintf("The parabola \\(x^2 = %sy\\) has its focus on the y-axis at \\((0, p)\\). Find \\(p\\).", coefStr(fourP))
-	ex := fmt.Sprintf("Comparing with \\(x^2 = 4py\\): \\(4p = %+d\\), so \\(p = %d\\).", fourP, p)
+	q := fmt.Sprintf("A parábola \\(x^2 = %sy\\) tem foco no eixo y em \\((0, p)\\). Encontre \\(p\\).", coefStr(fourP))
+	ex := fmt.Sprintf("Comparando com \\(x^2 = 4py\\): \\(4p = %+d\\), logo \\(p = %d\\).", fourP, p)
 	return generator.Problem{Question: q, Answer: ans, Explanation: ex}
 }
 
@@ -724,15 +724,15 @@ func (g *conicEllipseGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		if rand.Intn(2) == 0 {
 			xDen, yDen = yDen, xDen
 		}
-		q := fmt.Sprintf("An ellipse is given by \\(\\frac{x^2}{%d} + \\frac{y^2}{%d} = 1\\). Find the distance from the center to each focus \\(c\\).", xDen, yDen)
-		ex := fmt.Sprintf("\\(c^2 = a^2-b^2 = %d-%d = %d\\), so \\(c = %d\\).", maxInt(a*a, b*b), minInt(a*a, b*b), c*c, c)
+		q := fmt.Sprintf("Uma elipse é dada por \\(\\frac{x^2}{%d} + \\frac{y^2}{%d} = 1\\). Encontre a distância do centro a cada foco \\(c\\).", xDen, yDen)
+		ex := fmt.Sprintf("\\(c^2 = a^2-b^2 = %d-%d = %d\\), logo \\(c = %d\\).", maxInt(a*a, b*b), minInt(a*a, b*b), c*c, c)
 		return generator.Problem{Question: q, Answer: strconv.Itoa(c), Explanation: ex}
 	}
 	var q string
 	if rand.Intn(2) == 0 {
-		q = fmt.Sprintf("An ellipse has semi-axes \\(a=%d\\) and \\(b=%d\\) (with \\(a>b\\)). Find \\(c\\), the distance from center to focus, where \\(c^2=a^2-b^2\\).", a, b)
+		q = fmt.Sprintf("Uma elipse tem semieixos \\(a=%d\\) e \\(b=%d\\) (com \\(a>b\\)). Encontre \\(c\\), a distância do centro ao foco, em que \\(c^2=a^2-b^2\\).", a, b)
 	} else {
-		q = fmt.Sprintf("An ellipse has semi-major axis \\(a=%d\\) and semi-minor axis \\(b=%d\\). Find \\(c\\), the distance from center to focus, where \\(c^2=a^2-b^2\\).", a, b)
+		q = fmt.Sprintf("Uma elipse tem semieixo maior \\(a=%d\\) e semieixo menor \\(b=%d\\). Encontre \\(c\\), a distância do centro ao foco, em que \\(c^2=a^2-b^2\\).", a, b)
 	}
 	ex := fmt.Sprintf("\\(c=\\sqrt{%d-%d}=\\sqrt{%d}=%d\\).", a*a, b*b, c*c, c)
 	return generator.Problem{Question: q, Answer: strconv.Itoa(c), Explanation: ex}
@@ -748,7 +748,7 @@ func (g *conicHyperbolaGen) Generate(ctx generator.GeneratorContext) generator.P
 	t := conicPairs[rand.Intn(len(conicPairs))]
 	switch rand.Intn(3) {
 	case 0:
-		q := fmt.Sprintf("For the hyperbola \\(\\frac{x^2}{%d} - \\frac{y^2}{%d} = 1\\), find \\(c\\), the distance from center to focus \\(c^2=a^2+b^2\\).", t[0]*t[0], t[1]*t[1])
+		q := fmt.Sprintf("Para a hipérbole \\(\\frac{x^2}{%d} - \\frac{y^2}{%d} = 1\\), encontre \\(c\\), a distância do centro ao foco \\(c^2=a^2+b^2\\).", t[0]*t[0], t[1]*t[1])
 		ex := fmt.Sprintf("\\(c=\\sqrt{%d+%d}=\\sqrt{%d}=%d\\).", t[0]*t[0], t[1]*t[1], t[2]*t[2], t[2])
 		return generator.Problem{Question: q, Answer: strconv.Itoa(t[2]), Explanation: ex}
 	case 1:
@@ -756,12 +756,12 @@ func (g *conicHyperbolaGen) Generate(ctx generator.GeneratorContext) generator.P
 		b := t[1] * mult
 		a := t[0] * mult
 		val := float64(b) / float64(a)
-		q := fmt.Sprintf("For \\(\\frac{x^2}{%d} - \\frac{y^2}{%d} = 1\\), find the positive slope of the asymptotes \\(y=\\pm mx\\), rounded to 2 decimals.", a*a, b*b)
-		ex := fmt.Sprintf("Asymptotes have \\(m=b/a=%d/%d=%.2f\\).", b, a, val)
+		q := fmt.Sprintf("Para \\(\\frac{x^2}{%d} - \\frac{y^2}{%d} = 1\\), encontre o coeficiente angular positivo das assíntotas \\(y=\\pm mx\\), arredondado para 2 casas decimais.", a*a, b*b)
+		ex := fmt.Sprintf("As assíntotas têm \\(m=b/a=%d/%d=%.2f\\).", b, a, val)
 		return generator.Problem{Question: q, Answer: fmt.Sprintf("%.2f", val), Explanation: ex}
 	default:
-		q := fmt.Sprintf("For \\(\\frac{x^2}{%d} - \\frac{y^2}{%d} = 1\\), find \\(a\\), the length of the semi-transverse axis.", t[0]*t[0], t[1]*t[1])
-		ex := fmt.Sprintf("The \\(x^2\\) term is positive, so the transverse axis is horizontal with \\(a^2=%d\\): \\(a=%d\\).", t[0]*t[0], t[0])
+		q := fmt.Sprintf("Para \\(\\frac{x^2}{%d} - \\frac{y^2}{%d} = 1\\), encontre \\(a\\), o comprimento do semieixo transverso.", t[0]*t[0], t[1]*t[1])
+		ex := fmt.Sprintf("O termo \\(x^2\\) é positivo, então o eixo transverso é horizontal com \\(a^2=%d\\): \\(a=%d\\).", t[0]*t[0], t[0])
 		return generator.Problem{Question: q, Answer: strconv.Itoa(t[0]), Explanation: ex}
 	}
 }
@@ -792,11 +792,11 @@ func (g *arithSeqGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		}
 		an = a1 + (n-1)*d
 		ansStr := strconv.Itoa(an)
-		q = fmt.Sprintf("An arithmetic sequence starts at %d with common difference %+d. Find term \\(a_{%d}\\).", a1, d, n)
+		q = fmt.Sprintf("Uma progressão aritmética começa em %d com razão %+d. Encontre o termo \\(a_{%d}\\).", a1, d, n)
 		if an == a1 || an == d || an == -d || an == n || containsWord(q, ansStr) {
 			continue
 		}
-		ex = fmt.Sprintf("The nth term of an arithmetic sequence is given by the formula \\(a_n = a_1 + (n - 1)d\\). Substitute first term \\(a_1 = %d\\), common difference \\(d = %+d\\) and term index \\(n = %d\\) into the formula: \\(a_{%d} = %d + (%d - 1)(%+d)\\). Simplify the product \\((%d)(%+d) = %d\\) and add to obtain \\(a_{%d} = %d + (%d) = %d\\).",
+		ex = fmt.Sprintf("O n-ésimo termo de uma progressão aritmética é dado pela fórmula \\(a_n = a_1 + (n - 1)d\\). Substitua o primeiro termo \\(a_1 = %d\\), a razão \\(d = %+d\\) e o índice do termo \\(n = %d\\) na fórmula: \\(a_{%d} = %d + (%d - 1)(%+d)\\). Simplifique o produto \\((%d)(%+d) = %d\\) e some para obter \\(a_{%d} = %d + (%d) = %d\\).",
 			a1, d, n, n, a1, n, d, n-1, d, (n-1)*d, n, a1, (n-1)*d, an)
 		break
 	}
@@ -850,11 +850,11 @@ func (g *geoSeqGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		}
 		an = a1 * powerVal
 		ansStr := strconv.Itoa(an)
-		q = fmt.Sprintf("A geometric sequence starts at %d with common ratio %d. Find term \\(a_{%d}\\).", a1, r, n)
+		q = fmt.Sprintf("Uma progressão geométrica começa em %d com razão %d. Encontre o termo \\(a_{%d}\\).", a1, r, n)
 		if an == a1 || an == r || an == -r || an == n || containsWord(q, ansStr) {
 			continue
 		}
-		ex = fmt.Sprintf("The nth term of a geometric sequence is governed by \\(a_n = a_1 r^{n-1}\\). Substitute initial term \\(a_1 = %d\\), common ratio \\(r = %d\\) and index \\(n = %d\\): \\(a_{%d} = %d \\times (%d)^{%d - 1} = %d \\times (%d)^{%d}\\). Evaluate the exponent \\((%d)^{%d} = %d\\) and multiply to yield \\(a_{%d} = %d \\times %d = %d\\).",
+		ex = fmt.Sprintf("O n-ésimo termo de uma progressão geométrica é regido por \\(a_n = a_1 r^{n-1}\\). Substitua o termo inicial \\(a_1 = %d\\), a razão \\(r = %d\\) e o índice \\(n = %d\\): \\(a_{%d} = %d \\times (%d)^{%d - 1} = %d \\times (%d)^{%d}\\). Calcule a potência \\((%d)^{%d} = %d\\) e multiplique para obter \\(a_{%d} = %d \\times %d = %d\\).",
 			a1, r, n, n, a1, r, n, a1, r, n-1, r, n-1, powerVal, n, a1, powerVal, an)
 		break
 	}
@@ -894,11 +894,11 @@ func (g *summationGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		triVal = n * (n + 1) / 2
 		total = a*triVal + b*n
 		ansStr := strconv.Itoa(total)
-		q = fmt.Sprintf("Evaluate \\(\\sum_{i=1}^{%d} (%si %+d)\\).", n, coefStr(a), b)
+		q = fmt.Sprintf("Calcule \\(\\sum_{i=1}^{%d} (%si %+d)\\).", n, coefStr(a), b)
 		if total == n || total == a || total == b || total == -b || containsWord(q, ansStr) {
 			continue
 		}
-		ex = fmt.Sprintf("By the linearity of summation, \\(\\sum_{i=1}^n (ai + b) = a \\frac{n(n+1)}{2} + bn\\). Substitute \\(n = %d\\), coefficient \\(a = %d\\) and constant \\(b = %d\\): \\(\\sum_{i=1}^{%d} (%si %+d) = %d \\times \\frac{%d(%d)}{2} + (%d)(%d)\\). Compute the triangular number \\(\\frac{%d(%d)}{2} = %d\\) and linear term \\((%d)(%d) = %d\\), giving \\(%d(%d) + (%d) = %d + (%d) = %d\\).",
+		ex = fmt.Sprintf("Pela linearidade do somatório, \\(\\sum_{i=1}^n (ai + b) = a \\frac{n(n+1)}{2} + bn\\). Substitua \\(n = %d\\), o coeficiente \\(a = %d\\) e a constante \\(b = %d\\): \\(\\sum_{i=1}^{%d} (%si %+d) = %d \\times \\frac{%d(%d)}{2} + (%d)(%d)\\). Calcule o número triangular \\(\\frac{%d(%d)}{2} = %d\\) e o termo linear \\((%d)(%d) = %d\\), obtendo \\(%d(%d) + (%d) = %d + (%d) = %d\\).",
 			n, a, b, n, coefStr(a), b, a, n, n+1, b, n, n, n+1, triVal, b, n, b*n, a, triVal, b*n, a*triVal, b*n, total)
 		break
 	}
@@ -940,11 +940,11 @@ func (g *arithSeriesGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		sum = n * (a1 + an) / 2
 		bracketVal = 2*a1 + (n-1)*d
 		ansStr := strconv.Itoa(sum)
-		q = fmt.Sprintf("Find the sum of the first %d terms of the arithmetic sequence \\(a_1=%d\\), \\(d=%+d\\).", n, a1, d)
+		q = fmt.Sprintf("Encontre a soma dos primeiros %d termos da progressão aritmética \\(a_1=%d\\), \\(d=%+d\\).", n, a1, d)
 		if sum == n || sum == a1 || sum == d || sum == -d || containsWord(q, ansStr) {
 			continue
 		}
-		ex = fmt.Sprintf("The sum of the first n terms of an arithmetic series is \\(S_n = \\frac{n}{2}[2a_1 + (n - 1)d]\\). Substitute \\(n = %d\\), \\(a_1 = %d\\) and \\(d = %+d\\): \\(S_{%d} = \\frac{%d}{2}[2(%d) + (%d - 1)(%+d)]\\). Evaluate the bracketed terms \\(2(%d) + (%d)(%+d) = %d + (%d) = %d\\) and multiply by \\(\\frac{%d}{2}\\) to get \\(S_{%d} = %d\\).",
+		ex = fmt.Sprintf("A soma dos primeiros n termos de uma progressão aritmética é \\(S_n = \\frac{n}{2}[2a_1 + (n - 1)d]\\). Substitua \\(n = %d\\), \\(a_1 = %d\\) e \\(d = %+d\\): \\(S_{%d} = \\frac{%d}{2}[2(%d) + (%d - 1)(%+d)]\\). Calcule os termos entre colchetes \\(2(%d) + (%d)(%+d) = %d + (%d) = %d\\) e multiplique por \\(\\frac{%d}{2}\\) para obter \\(S_{%d} = %d\\).",
 			n, a1, d, n, n, a1, n, d, a1, n-1, d, 2*a1, (n-1)*d, bracketVal, n, n, sum)
 		break
 	}
@@ -995,11 +995,11 @@ func (g *geoSeriesGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		}
 		sum = a1 * (rPow - 1) / (r - 1)
 		ansStr := strconv.Itoa(sum)
-		q = fmt.Sprintf("Find the sum of the first %d terms of the geometric sequence \\(a_1=%d\\), \\(r=%d\\).", n, a1, r)
+		q = fmt.Sprintf("Encontre a soma dos primeiros %d termos da progressão geométrica \\(a_1=%d\\), \\(r=%d\\).", n, a1, r)
 		if sum == n || sum == a1 || sum == r || sum == -r || containsWord(q, ansStr) {
 			continue
 		}
-		ex = fmt.Sprintf("The sum of a finite geometric series with common ratio \\(r \\neq 1\\) is \\(S_n = a_1 \\frac{r^n - 1}{r - 1}\\). Substitute \\(a_1 = %d\\), \\(r = %d\\) and \\(n = %d\\): \\(S_{%d} = %d \\times \\frac{(%d)^{%d} - 1}{%d - 1}\\). Evaluate power \\((%d)^{%d} = %d\\), yielding \\(S_{%d} = %d \\times \\frac{%d - 1}{%d} = %d \\times \\frac{%d}{%d} = %d\\).",
+		ex = fmt.Sprintf("A soma de uma progressão geométrica finita com razão \\(r \\neq 1\\) é \\(S_n = a_1 \\frac{r^n - 1}{r - 1}\\). Substitua \\(a_1 = %d\\), \\(r = %d\\) e \\(n = %d\\): \\(S_{%d} = %d \\times \\frac{(%d)^{%d} - 1}{%d - 1}\\). Calcule a potência \\((%d)^{%d} = %d\\), obtendo \\(S_{%d} = %d \\times \\frac{%d - 1}{%d} = %d \\times \\frac{%d}{%d} = %d\\).",
 			a1, r, n, n, a1, r, n, r, r, n, rPow, n, a1, rPow, r-1, a1, rPow-1, r-1, sum)
 		break
 	}
@@ -1041,11 +1041,11 @@ func (g *geomInfiniteGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		a1 = gap * k
 		sum = a1 * f.q / gap
 		ansStr := strconv.Itoa(sum)
-		qText = fmt.Sprintf("An infinite geometric series has first term %d and common ratio \\(%s\\). Give its sum.", a1, fracStr(0, f))
+		qText = fmt.Sprintf("Uma progressão geométrica infinita tem primeiro termo %d e razão \\(%s\\). Dê a sua soma.", a1, fracStr(0, f))
 		if sum == a1 || sum == f.p || sum == -f.p || sum == f.q || containsWord(qText, ansStr) {
 			continue
 		}
-		ex = fmt.Sprintf("An infinite geometric series converges if and only if \\(|r| < 1\\), with sum given by \\(S_\\infty = \\frac{a_1}{1 - r}\\). Verify convergence with \\(|%s| < 1\\) and substitute \\(a_1 = %d\\) and \\(r = %s\\): \\(S_\\infty = \\frac{%d}{1 - (%s)}\\). Simplify the denominator to \\(1 - (%s) = \\frac{%d}{%d}\\) and multiply by reciprocal: \\(%d \\times \\frac{%d}{%d} = %d\\).",
+		ex = fmt.Sprintf("Uma progressão geométrica infinita converge se, e somente se, \\(|r| < 1\\), com soma dada por \\(S_\\infty = \\frac{a_1}{1 - r}\\). Verifique a convergência com \\(|%s| < 1\\) e substitua \\(a_1 = %d\\) e \\(r = %s\\): \\(S_\\infty = \\frac{%d}{1 - (%s)}\\). Simplifique o denominador para \\(1 - (%s) = \\frac{%d}{%d}\\) e multiplique pelo inverso: \\(%d \\times \\frac{%d}{%d} = %d\\).",
 			fracStr(0, f), a1, fracStr(0, f), a1, fracStr(0, f), fracStr(0, f), gap, f.q, a1, f.q, gap, sum)
 		break
 	}
@@ -1119,16 +1119,16 @@ func (g *floorCeilingGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		reason   string
 	}
 	tableEasy := []entry{
-		{"What is floor(3.7)? (enter a number)", "3", "Greatest integer at most 3.7."},
-		{"What is ceil(3.2)? (enter a number)", "4", "Least integer at least 3.2."},
-		{"What is floor(-2.3)? (enter a number)", "-3", "Greatest integer at most -2.3 (more negative)."},
-		{"What is ceil(-2.8)? (enter a number)", "-2", "Least integer at least -2.8 (toward zero)."},
-		{"Is floor(x) <= x always? (yes/no)", "yes", "Floor rounds down by definition."},
+		{"Quanto é floor(3.7)? (digite um número)", "3", "Maior inteiro menor ou igual a 3.7."},
+		{"Quanto é ceil(3.2)? (digite um número)", "4", "Menor inteiro maior ou igual a 3.2."},
+		{"Quanto é floor(-2.3)? (digite um número)", "-3", "Maior inteiro menor ou igual a -2.3 (mais negativo)."},
+		{"Quanto é ceil(-2.8)? (digite um número)", "-2", "Menor inteiro maior ou igual a -2.8 (em direção ao zero)."},
+		{"floor(x) <= x sempre? (sim/não)", "sim", "A função piso arredonda para baixo por definição."},
 	}
 	tableHard := []entry{
-		{"What is floor(sqrt(50))? (enter a number)", "7", "7^2=49 <= 50 < 64 = 8^2."},
-		{"What is ceil(pi)? (enter a number)", "4", "Smallest integer at least 3.14159."},
-		{"How many integers n satisfy floor(n/2) = 3? (enter a number)", "2", "n = 6 and n = 7."},
+		{"Quanto é floor(sqrt(50))? (digite um número)", "7", "7^2=49 <= 50 < 64 = 8^2."},
+		{"Quanto é ceil(pi)? (digite um número)", "4", "Menor inteiro maior ou igual a 3.14159."},
+		{"Quantos inteiros n satisfazem floor(n/2) = 3? (digite um número)", "2", "n = 6 e n = 7."},
 	}
 	pool := tableEasy
 	if scale > 3 {
@@ -1148,15 +1148,15 @@ func (g *heavisideGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		reason   string
 	}
 	tableEasy := []entry{
-		{"What is H(3) for the Heaviside step? (enter a number)", "1", "Positive argument: step is up."},
-		{"What is H(-2) for the Heaviside step? (enter a number)", "0", "Negative argument: step is down."},
-		{"Is the Heaviside step right-continuous at 0? (yes/no)", "yes", "Right limit equals the (usual) value 1."},
-		{"Does H model an on/off switch at 0? (yes/no)", "yes", "0 before, 1 after: the canonical switch."},
+		{"Quanto é H(3) para a função degrau de Heaviside? (digite um número)", "1", "Argumento positivo: o degrau está para cima."},
+		{"Quanto é H(-2) para a função degrau de Heaviside? (digite um número)", "0", "Argumento negativo: o degrau está para baixo."},
+		{"A função degrau de Heaviside é contínua à direita em 0? (sim/não)", "sim", "O limite à direita é igual ao valor (usual) 1."},
+		{"H modela um interruptor liga/desliga em 0? (sim/não)", "sim", "0 antes, 1 depois: o interruptor canônico."},
 	}
 	tableHard := []entry{
-		{"What is H(100) for the Heaviside step? (enter a number)", "1", "Positive argument: step is up."},
-		{"Is the Heaviside step differentiable at 0? (yes/no)", "no", "Jump discontinuity: no derivative there (distributionally a delta)."},
-		{"What is H(10) * H(-10)? (enter a number)", "0", "1 times 0."},
+		{"Quanto é H(100) para a função degrau de Heaviside? (digite um número)", "1", "Argumento positivo: o degrau está para cima."},
+		{"A função degrau de Heaviside é diferenciável em 0? (sim/não)", "não", "Descontinuidade de salto: não há derivada nesse ponto (distribucionalmente, um delta)."},
+		{"Quanto é H(10) * H(-10)? (digite um número)", "0", "1 vezes 0."},
 	}
 	pool := tableEasy
 	if scale > 3 {

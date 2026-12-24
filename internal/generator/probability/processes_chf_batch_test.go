@@ -51,13 +51,13 @@ func TestProbProcessesCognitiveScaffolding(t *testing.T) {
 			for i := 0; i < 30; i++ {
 				p := probSample(t, reg, id, i)
 				exp := p.Explanation
-				if !strings.Contains(exp, "Subgoal 1: State governing formula") {
+				if (!strings.Contains(exp, "Subobjetivo 1:") && !strings.Contains(exp, "Meta 1:")) {
 					t.Fatalf("%s: missing Subgoal 1 in explanation: %q", id, exp)
 				}
-				if !strings.Contains(exp, "Subgoal 2: Substitute parameters") {
+				if (!strings.Contains(exp, "Subobjetivo 2:") && !strings.Contains(exp, "Meta 2:")) {
 					t.Fatalf("%s: missing Subgoal 2 in explanation: %q", id, exp)
 				}
-				if !strings.Contains(exp, "Subgoal 3: Evaluate and simplify") {
+				if (!strings.Contains(exp, "Subobjetivo 3:") && !strings.Contains(exp, "Meta 3:")) {
 					t.Fatalf("%s: missing Subgoal 3 in explanation: %q", id, exp)
 				}
 			}

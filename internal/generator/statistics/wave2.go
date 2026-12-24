@@ -137,9 +137,9 @@ func w2JoinAnd(parts []string) string {
 	case 1:
 		return parts[0]
 	case 2:
-		return parts[0] + " and " + parts[1]
+		return parts[0] + " e " + parts[1]
 	default:
-		return strings.Join(parts[:len(parts)-1], ", ") + " and " + parts[len(parts)-1]
+		return strings.Join(parts[:len(parts)-1], ", ") + " e " + parts[len(parts)-1]
 	}
 }
 
@@ -160,7 +160,7 @@ func w2FactGroups(groups [][]int) string {
 func w2GroupsText(groups [][]int) string {
 	parts := make([]string, len(groups))
 	for i, group := range groups {
-		parts[i] = fmt.Sprintf("group %d: %s", i+1, w2JoinAnd(w2IntStrings(group)))
+		parts[i] = fmt.Sprintf("grupo %d: %s", i+1, w2JoinAnd(w2IntStrings(group)))
 	}
 	return strings.Join(parts, "; ")
 }
@@ -218,10 +218,10 @@ func (g *w2WeightedMeanGen) Generate(ctx generator.GeneratorContext) generator.P
 			terms[i] = fmt.Sprintf("%d \\times %d", values[i], weights[i])
 		}
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("A student scores %s on %d tests, with weights %s. What is the weighted mean?",
+			Question: fmt.Sprintf("Um estudante obtém %s em %d provas, com pesos %s. Qual é a média ponderada?",
 				w2JoinAnd(w2IntStrings(values)), len(values), w2JoinAnd(w2IntStrings(weights))),
 			Answer: strconv.Itoa(mean),
-			Explanation: fmt.Sprintf("The weighted mean divides the weighted total by the total weight: \\(\\frac{%s}{%s} = \\frac{%d}{%d} = %d\\).",
+			Explanation: fmt.Sprintf("A média ponderada divide o total ponderado pelo peso total: \\(\\frac{%s}{%s} = \\frac{%d}{%d} = %d\\).",
 				strings.Join(terms, " + "), w2SumStrings(weights), w2WeightedTotal(values, weights), w2SumInts(weights), mean),
 			Facts: map[string]string{
 				"values":  w2FactInts(values),
@@ -244,13 +244,13 @@ func (g *w2WeightedMeanGen) Generate(ctx generator.GeneratorContext) generator.P
 		}
 		knownParts := make([]string, len(knownValues))
 		for i := range knownValues {
-			knownParts[i] = fmt.Sprintf("%d with weight %d", knownValues[i], knownWeights[i])
+			knownParts[i] = fmt.Sprintf("%d com peso %d", knownValues[i], knownWeights[i])
 		}
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("A weighted mean of %d is required across %d components. The known scores are %s. The remaining component has weight %d. What score is needed on it? (enter a number)",
+			Question: fmt.Sprintf("É necessária uma média ponderada de %d em %d componentes. As notas conhecidas são %s. O componente restante tem peso %d. Qual nota é necessária nele? (insira um número)",
 				mean, len(values), w2JoinAnd(knownParts), weights[missing]),
 			Answer: strconv.Itoa(values[missing]),
-			Explanation: fmt.Sprintf("Let \\(x\\) be the missing score. The weighted mean equation is \\(\\frac{%s + %s}{%d} = %d\\). The known weighted total is %d, so \\(%s = %d \\times %d - %d = %d\\) and \\(x = %d\\).",
+			Explanation: fmt.Sprintf("Seja \\(x\\) a nota que falta. A equação da média ponderada é \\(\\frac{%s + %s}{%d} = %d\\). O total ponderado conhecido é %d, então \\(%s = %d \\times %d - %d = %d\\) e \\(x = %d\\).",
 				w2KnownWeightedTerms(knownValues, knownWeights), w2CoeffVar(weights[missing], "x"), w2SumInts(weights), mean,
 				w2KnownWeightedTotal(knownValues, knownWeights),
 				w2CoeffVar(weights[missing], "x"), mean, w2SumInts(weights), w2KnownWeightedTotal(knownValues, knownWeights),
@@ -269,10 +269,10 @@ func (g *w2WeightedMeanGen) Generate(ctx generator.GeneratorContext) generator.P
 		unweighted := float64(w2SumInts(values)) / float64(len(values))
 		answer := w2Decimal(float64(mean)-unweighted, 2)
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("The scores %s carry weights %s. What is the weighted mean minus the unweighted mean? (enter a decimal; a negative value means the weighted mean is smaller)",
+			Question: fmt.Sprintf("As pontuações %s têm pesos %s. Qual é a média ponderada menos a média não ponderada? (insira um decimal; um valor negativo significa que a média ponderada é menor)",
 				w2JoinAnd(w2IntStrings(values)), w2JoinAnd(w2IntStrings(weights))),
 			Answer: answer,
-			Explanation: fmt.Sprintf("The weighted mean is \\(\\frac{%s}{%d} = %d\\). The unweighted mean is \\(\\frac{%s}{%d} = %s\\). The difference is \\(%d - %s = %s\\).",
+			Explanation: fmt.Sprintf("A média ponderada é \\(\\frac{%s}{%d} = %d\\). A média não ponderada é \\(\\frac{%s}{%d} = %s\\). A diferença é \\(%d - %s = %s\\).",
 				w2WeightedTermText(values, weights), w2SumInts(weights), mean,
 				strings.Join(w2IntStrings(values), " + "), len(values), w2Decimal(unweighted, 2),
 				mean, w2Decimal(unweighted, 2), answer),
@@ -353,9 +353,9 @@ func (g *w2CoefficientVariationGen) Generate(ctx generator.GeneratorContext) gen
 	case 1:
 		mean, sd, cv := w2CVCase()
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("A sample has mean %d and standard deviation %d. What is the coefficient of variation as a percentage? (enter a number)", mean, sd),
+			Question: fmt.Sprintf("Uma amostra tem média %d e desvio padrão %d. Qual é o coeficiente de variação em porcentagem? (insira um número)", mean, sd),
 			Answer:   strconv.Itoa(cv),
-			Explanation: fmt.Sprintf("The coefficient of variation is the standard deviation divided by the mean, written as a percentage: \\(CV = \\frac{%d}{%d} \\times 100\\%% = %d\\%%\\).",
+			Explanation: fmt.Sprintf("O coeficiente de variação é o desvio padrão dividido pela média, escrito como porcentagem: \\(CV = \\frac{%d}{%d} \\times 100\\%% = %d\\%%\\).",
 				sd, mean, cv),
 			Facts: map[string]string{
 				"mean": strconv.Itoa(mean),
@@ -366,9 +366,9 @@ func (g *w2CoefficientVariationGen) Generate(ctx generator.GeneratorContext) gen
 	case 2:
 		mean, sd, cv := w2CVCase()
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("A sample has mean %d and coefficient of variation %d%%. What is its standard deviation? (enter a number)", mean, cv),
+			Question: fmt.Sprintf("Uma amostra tem média %d e coeficiente de variação %d%%. Qual é o seu desvio padrão? (insira um número)", mean, cv),
 			Answer:   strconv.Itoa(sd),
-			Explanation: fmt.Sprintf("For the coefficient of variation, rearrange \\(CV = \\frac{s}{\\bar{x}} \\times 100\\) to \\(s = \\frac{CV \\cdot \\bar{x}}{100} = \\frac{%d \\times %d}{100} = %d\\).",
+			Explanation: fmt.Sprintf("Para o coeficiente de variação, rearranje \\(CV = \\frac{s}{\\bar{x}} \\times 100\\) para \\(s = \\frac{CV \\cdot \\bar{x}}{100} = \\frac{%d \\times %d}{100} = %d\\).",
 				cv, mean, sd),
 			Facts: map[string]string{
 				"mean":       strconv.Itoa(mean),
@@ -385,10 +385,10 @@ func (g *w2CoefficientVariationGen) Generate(ctx generator.GeneratorContext) gen
 		ratio := float64(cvA) / float64(cvB)
 		answer := w2Decimal(ratio, 2)
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("Sample A has mean %d and standard deviation %d. Sample B has mean %d and standard deviation %d. What is the ratio of the coefficient of variation of A to that of B? (round to two decimal places)",
+			Question: fmt.Sprintf("A amostra A tem média %d e desvio padrão %d. A amostra B tem média %d e desvio padrão %d. Qual é a razão entre o coeficiente de variação de A e o de B? (arredonde para duas casas decimais)",
 				meanA, sdA, meanB, sdB),
 			Answer: answer,
-			Explanation: fmt.Sprintf("The coefficient of variation of A is \\(\\frac{%d}{%d} \\times 100\\%% = %d\\%%\\) and that of B is \\(\\frac{%d}{%d} \\times 100\\%% = %d\\%%\\). Their ratio is \\(\\frac{%d}{%d} = %s\\).",
+			Explanation: fmt.Sprintf("O coeficiente de variação de A é \\(\\frac{%d}{%d} \\times 100\\%% = %d\\%%\\) e o de B é \\(\\frac{%d}{%d} \\times 100\\%% = %d\\%%\\). A razão entre eles é \\(\\frac{%d}{%d} = %s\\).",
 				sdA, meanA, cvA, sdB, meanB, cvB, cvA, cvB, answer),
 			Facts: map[string]string{
 				"mean_a": strconv.Itoa(meanA),
@@ -407,10 +407,10 @@ func (g *w2CoefficientVariationGen) Generate(ctx generator.GeneratorContext) gen
 type w2IndependenceGen struct{}
 
 const (
-	w2Independent          = "Independent"
-	w2NotIndependent       = "Not independent"
-	w2MutuallyExclusive    = "Mutually exclusive"
-	w2NotMutuallyExclusive = "Not mutually exclusive"
+	w2Independent          = "Independentes"
+	w2NotIndependent       = "Não independentes"
+	w2MutuallyExclusive    = "Mutuamente exclusivos"
+	w2NotMutuallyExclusive = "Não mutuamente exclusivos"
 )
 
 func w2Decision(question, correct, other, explanation string, facts map[string]string) generator.Problem {
@@ -438,10 +438,10 @@ func (g *w2IndependenceGen) Generate(ctx generator.GeneratorContext) generator.P
 		}
 		product := w2Fraction(a*b, 100)
 		intersection := w2Fraction(pabNum, 100)
-		explanation := fmt.Sprintf("For independence, \\(P(A \\text{ and } B)\\) must equal \\(P(A)P(B) = %s \\times %s = %s\\). The stated intersection is %s, so the events are %s.",
+		explanation := fmt.Sprintf("Para independência, \\(P(A \\text{ e } B)\\) deve ser igual a \\(P(A)P(B) = %s \\times %s = %s\\). A interseção dada é %s, então os eventos são %s.",
 			w2LatexFrac(a, 10), w2LatexFrac(b, 10), product, intersection, strings.ToLower(correct))
 		return w2Done(w2Decision(
-			fmt.Sprintf("Let \\(P(A) = %s\\), \\(P(B) = %s\\) and \\(P(A \\text{ and } B) = %s\\). Are A and B independent?",
+			fmt.Sprintf("Seja \\(P(A) = %s\\), \\(P(B) = %s\\) e \\(P(A \\text{ e } B) = %s\\). A e B são independentes?",
 				w2LatexFrac(a, 10), w2LatexFrac(b, 10), w2LatexFrac(pabNum, 100)),
 			correct, w2NotIndependentIf(correct), explanation,
 			map[string]string{
@@ -464,10 +464,10 @@ func (g *w2IndependenceGen) Generate(ctx generator.GeneratorContext) generator.P
 			}
 			correct = w2NotIndependent
 		}
-		explanation := fmt.Sprintf("Independence means the conditioning does not change the probability: \\(P(A \\mid B) = P(A)\\). Here \\(P(A) = %s\\) and \\(P(A \\mid B) = %s\\), so the events are %s.",
+		explanation := fmt.Sprintf("Independência significa que o condicionamento não altera a probabilidade: \\(P(A \\mid B) = P(A)\\). Aqui \\(P(A) = %s\\) e \\(P(A \\mid B) = %s\\), então os eventos são %s.",
 			w2LatexFrac(a, 10), w2LatexFrac(conditional, 10), strings.ToLower(correct))
 		return w2Done(w2Decision(
-			fmt.Sprintf("For events A and B, \\(P(A) = %s\\) and \\(P(A \\mid B) = %s\\). Are A and B independent?",
+			fmt.Sprintf("Para os eventos A e B, \\(P(A) = %s\\) e \\(P(A \\mid B) = %s\\). A e B são independentes?",
 				w2LatexFrac(a, 10), w2LatexFrac(conditional, 10)),
 			correct, w2NotIndependentIf(correct), explanation,
 			map[string]string{
@@ -511,12 +511,12 @@ func (g *w2IndependenceGen) Generate(ctx generator.GeneratorContext) generator.P
 			correct = w2Independent
 		}
 		intersection := a + b - union
-		explanation := fmt.Sprintf("First recover the intersection: \\(P(A \\text{ and } B) = P(A) + P(B) - P(A \\text{ or } B) = %s + %s - %s = %s\\). Compare it with \\(P(A)P(B) = %s\\). They %s, so the events are %s.",
+		explanation := fmt.Sprintf("Primeiro recupere a interseção: \\(P(A \\text{ e } B) = P(A) + P(B) - P(A \\text{ ou } B) = %s + %s - %s = %s\\). Compare com \\(P(A)P(B) = %s\\). Eles %s, então os eventos são %s.",
 			w2LatexFrac(a, 10), w2LatexFrac(b, 10), w2LatexFrac(union, 10),
 			w2LatexFrac(intersection, 10), w2LatexFrac(a*b, 100),
 			w2MatchVerb(10*intersection == a*b), strings.ToLower(correct))
 		return w2Done(w2Decision(
-			fmt.Sprintf("For events A and B, \\(P(A) = %s\\), \\(P(B) = %s\\) and \\(P(A \\text{ or } B) = %s\\). Are A and B independent?",
+			fmt.Sprintf("Para os eventos A e B, \\(P(A) = %s\\), \\(P(B) = %s\\) e \\(P(A \\text{ ou } B) = %s\\). A e B são independentes?",
 				w2LatexFrac(a, 10), w2LatexFrac(b, 10), w2LatexFrac(union, 10)),
 			correct, w2NotIndependentIf(correct), explanation,
 			map[string]string{
@@ -562,10 +562,10 @@ func (g *w2MutuallyExclusiveGen) Generate(ctx generator.GeneratorContext) genera
 			pab = 1 + rand.Intn(minInt(a, b))
 			correct = w2NotMutuallyExclusive
 		}
-		explanation := fmt.Sprintf("Events are mutually exclusive exactly when \\(P(A \\text{ and } B) = 0\\). Here that probability is \\(%s\\), so the events are %s.",
+		explanation := fmt.Sprintf("Eventos são mutuamente exclusivos exatamente quando \\(P(A \\text{ e } B) = 0\\). Aqui essa probabilidade é \\(%s\\), então os eventos são %s.",
 			w2LatexFrac(pab, 10), strings.ToLower(correct))
 		return w2Done(w2Decision(
-			fmt.Sprintf("Events A and B have \\(P(A) = %s\\), \\(P(B) = %s\\) and \\(P(A \\text{ and } B) = %s\\). Are A and B mutually exclusive?",
+			fmt.Sprintf("Os eventos A e B têm \\(P(A) = %s\\), \\(P(B) = %s\\) e \\(P(A \\text{ e } B) = %s\\). A e B são mutuamente exclusivos?",
 				w2LatexFrac(a, 10), w2LatexFrac(b, 10), w2LatexFrac(pab, 10)),
 			correct, w2OtherExclusive(correct), explanation,
 			map[string]string{
@@ -605,11 +605,11 @@ func (g *w2MutuallyExclusiveGen) Generate(ctx generator.GeneratorContext) genera
 		if union == a+b {
 			correct = w2MutuallyExclusive
 		}
-		explanation := fmt.Sprintf("If A and B were mutually exclusive then \\(P(A \\text{ or } B)\\) would equal \\(P(A) + P(B) = %s + %s = %s\\). The stated union is \\(%s\\), so the events are %s.",
+		explanation := fmt.Sprintf("Se A e B fossem mutuamente exclusivos, então \\(P(A \\text{ ou } B)\\) seria igual a \\(P(A) + P(B) = %s + %s = %s\\). A união dada é \\(%s\\), então os eventos são %s.",
 			w2LatexFrac(a, 10), w2LatexFrac(b, 10), w2LatexFrac(a+b, 10),
 			w2LatexFrac(union, 10), strings.ToLower(correct))
 		return w2Done(w2Decision(
-			fmt.Sprintf("Events A and B have \\(P(A) = %s\\), \\(P(B) = %s\\) and \\(P(A \\text{ or } B) = %s\\). Are A and B mutually exclusive?",
+			fmt.Sprintf("Os eventos A e B têm \\(P(A) = %s\\), \\(P(B) = %s\\) e \\(P(A \\text{ ou } B) = %s\\). A e B são mutuamente exclusivos?",
 				w2LatexFrac(a, 10), w2LatexFrac(b, 10), w2LatexFrac(union, 10)),
 			correct, w2OtherExclusive(correct), explanation,
 			map[string]string{
@@ -625,16 +625,16 @@ func (g *w2MutuallyExclusiveGen) Generate(ctx generator.GeneratorContext) genera
 		a := 1 + rand.Intn(9)
 		b := 1 + rand.Intn(9)
 		possible := a+b <= 10
-		correct := "Not possible"
+		correct := "Não é possível"
 		other := "Possible"
 		if possible {
 			correct = "Possible"
-			other = "Not possible"
+			other = "Não é possível"
 		}
-		explanation := fmt.Sprintf("Mutually exclusive events satisfy \\(P(A) + P(B) \\le 1\\). Here \\(%s + %s = %s\\), so such events are %s.",
+		explanation := fmt.Sprintf("Eventos mutuamente exclusivos satisfazem \\(P(A) + P(B) \\le 1\\). Aqui \\(%s + %s = %s\\), então tais eventos são %s.",
 			w2LatexFrac(a, 10), w2LatexFrac(b, 10), w2LatexFrac(a+b, 10), strings.ToLower(correct))
 		return w2Done(w2Decision(
-			fmt.Sprintf("Can events A and B with \\(P(A) = %s\\) and \\(P(B) = %s\\) be mutually exclusive?",
+			fmt.Sprintf("Os eventos A e B com \\(P(A) = %s\\) e \\(P(B) = %s\\) podem ser mutuamente exclusivos?",
 				w2LatexFrac(a, 10), w2LatexFrac(b, 10)),
 			correct, other, explanation,
 			map[string]string{
@@ -667,10 +667,10 @@ func (g *w2NegativeBinomialGen) Generate(ctx generator.GeneratorContext) generat
 		r := 1 + rand.Intn(6)
 		mean := r * pDen
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("Each trial succeeds with probability \\(%s\\). What is the expected number of trials needed to obtain %d successes? (enter a number)",
+			Question: fmt.Sprintf("Cada tentativa tem sucesso com probabilidade \\(%s\\). Qual é o número esperado de tentativas necessárias para obter %d sucessos? (insira um número)",
 				w2LatexFrac(1, pDen), r),
 			Answer: strconv.Itoa(mean),
-			Explanation: fmt.Sprintf("For the negative binomial count of trials, \\(E[X] = \\frac{r}{p} = \\frac{%d}{%s} = %d \\times %d = %d\\).",
+			Explanation: fmt.Sprintf("Para a contagem de tentativas da binomial negativa, \\(E[X] = \\frac{r}{p} = \\frac{%d}{%s} = %d \\times %d = %d\\).",
 				r, w2LatexFrac(1, pDen), r, pDen, mean),
 			Facts: map[string]string{
 				"r":     strconv.Itoa(r),
@@ -687,10 +687,10 @@ func (g *w2NegativeBinomialGen) Generate(ctx generator.GeneratorContext) generat
 		den := w2PowInt(pDen, k)
 		answer := w2Fraction(num, den)
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("Each trial succeeds with probability \\(%s\\). What is the probability that exactly %d trials are needed to obtain %d successes? (enter a fraction)",
+			Question: fmt.Sprintf("Cada tentativa tem sucesso com probabilidade \\(%s\\). Qual é a probabilidade de que exatamente %d tentativas sejam necessárias para obter %d sucessos? (insira uma fração)",
 				w2LatexFrac(1, pDen), k, r),
 			Answer: answer,
-			Explanation: fmt.Sprintf("The negative binomial probability is \\(P(X = %d) = \\binom{%d}{%d} p^{%d}(1-p)^{%d} = %d \\times \\left(%s\\right)^{%d}\\left(%s\\right)^{%d} = %s\\).",
+			Explanation: fmt.Sprintf("A probabilidade da binomial negativa é \\(P(X = %d) = \\binom{%d}{%d} p^{%d}(1-p)^{%d} = %d \\times \\left(%s\\right)^{%d}\\left(%s\\right)^{%d} = %s\\).",
 				k, k-1, r-1, r, k-r, w2Choose(k-1, r-1),
 				w2LatexFrac(1, pDen), r, w2LatexFrac(pDen-1, pDen), k-r, answer),
 			Facts: map[string]string{
@@ -706,10 +706,10 @@ func (g *w2NegativeBinomialGen) Generate(ctx generator.GeneratorContext) generat
 		r := 1 + rand.Intn(6)
 		failures := r * (pDen - 1)
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("Each trial succeeds with probability \\(%s\\). What is the expected number of failures before success number %d? (enter a number)",
+			Question: fmt.Sprintf("Cada tentativa tem sucesso com probabilidade \\(%s\\). Qual é o número esperado de fracassos antes do sucesso número %d? (insira um número)",
 				w2LatexFrac(1, pDen), r),
 			Answer: strconv.Itoa(failures),
-			Explanation: fmt.Sprintf("For the negative binomial distribution, the expected number of failures is \\(\\frac{r(1-p)}{p} = \\frac{%d \\times %s}{%s} = %d \\times (%d - 1) = %d\\).",
+			Explanation: fmt.Sprintf("Para a distribuição binomial negativa, o número esperado de fracassos é \\(\\frac{r(1-p)}{p} = \\frac{%d \\times %s}{%s} = %d \\times (%d - 1) = %d\\).",
 				r, w2LatexFrac(pDen-1, pDen), w2LatexFrac(1, pDen), r, pDen, failures),
 			Facts: map[string]string{
 				"r":     strconv.Itoa(r),
@@ -757,10 +757,10 @@ func (g *w2MultinomialGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		}
 		coeff := w2Choose(n, counts[0]) * w2Choose(n-counts[0], counts[1])
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("A multinomial experiment has %d trials and three categories. How many distinct sequences produce counts %s? (enter a number)",
+			Question: fmt.Sprintf("Um experimento multinomial tem %d tentativas e três categorias. Quantas sequências distintas produzem as contagens %s? (insira um número)",
 				n, w2JoinAnd(w2IntStrings(counts))),
 			Answer: strconv.Itoa(coeff),
-			Explanation: fmt.Sprintf("The multinomial coefficient counts the sequences: \\(\\frac{%d!}{%d!\\,%d!\\,%d!} = %d\\).",
+			Explanation: fmt.Sprintf("O coeficiente multinomial conta as sequências: \\(\\frac{%d!}{%d!\\,%d!\\,%d!} = %d\\).",
 				n, counts[0], counts[1], counts[2], coeff),
 			Facts: map[string]string{
 				"n":      strconv.Itoa(n),
@@ -773,10 +773,10 @@ func (g *w2MultinomialGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		pNum := 1 + rand.Intn(9)
 		expected := n * pNum / 10
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("A multinomial experiment has %d trials. One category has probability \\(%s\\). What is the expected count in that category? (enter a number)",
+			Question: fmt.Sprintf("Um experimento multinomial tem %d tentativas. Uma categoria tem probabilidade \\(%s\\). Qual é a contagem esperada nessa categoria? (insira um número)",
 				n, w2LatexFrac(pNum, 10)),
 			Answer: strconv.Itoa(expected),
-			Explanation: fmt.Sprintf("For a multinomial experiment, the expected count is \\(n p = %d \\times %s = %d\\).",
+			Explanation: fmt.Sprintf("Para um experimento multinomial, a contagem esperada é \\(n p = %d \\times %s = %d\\).",
 				n, w2LatexFrac(pNum, 10), expected),
 			Facts: map[string]string{
 				"n":     strconv.Itoa(n),
@@ -792,10 +792,10 @@ func (g *w2MultinomialGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		den := w2PowInt(3, n)
 		answer := w2Fraction(coeff, den)
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("Each of three categories is equally likely. What is the probability of counts %s in %d trials? (enter a fraction)",
+			Question: fmt.Sprintf("Cada uma das três categorias é igualmente provável. Qual é a probabilidade das contagens %s em %d tentativas? (insira uma fração)",
 				w2JoinAnd(w2IntStrings(counts)), n),
 			Answer: answer,
-			Explanation: fmt.Sprintf("With equal probabilities \\(p = \\frac{1}{3}\\), the multinomial probability is \\(\\frac{%d!}{%d!\\,%d!\\,%d!}\\left(\\frac{1}{3}\\right)^{%d} = \\frac{%d}{%d} = %s\\).",
+			Explanation: fmt.Sprintf("Com probabilidades iguais \\(p = \\frac{1}{3}\\), a probabilidade multinomial é \\(\\frac{%d!}{%d!\\,%d!\\,%d!}\\left(\\frac{1}{3}\\right)^{%d} = \\frac{%d}{%d} = %s\\).",
 				n, counts[0], counts[1], counts[2], n, coeff, den, answer),
 			Facts: map[string]string{
 				"n":      strconv.Itoa(n),
@@ -823,10 +823,10 @@ func (g *w2LognormalGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	case 1:
 		answer := w2Decimal(math.Exp(mu), 4)
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("The natural logarithm of \\(X\\) is normally distributed with mean %s and standard deviation %s. What is the median of \\(X\\)? (round to four decimal places)",
+			Question: fmt.Sprintf("O logaritmo natural de \\(X\\) tem distribuição normal com média %s e desvio padrão %s. Qual é a mediana de \\(X\\)? (arredonde para quatro casas decimais)",
 				muText, sigmaText),
 			Answer: answer,
-			Explanation: fmt.Sprintf("For a lognormal variable the median is \\(e^{\\mu} = e^{%s} = %s\\). The median is not affected by \\(\\sigma\\) because \\(P(X \\le e^{\\mu}) = 0.5\\).",
+			Explanation: fmt.Sprintf("Para uma variável lognormal, a mediana é \\(e^{\\mu} = e^{%s} = %s\\). A mediana não é afetada por \\(\\sigma\\) porque \\(P(X \\le e^{\\mu}) = 0.5\\).",
 				muText, answer),
 			Facts: map[string]string{"mu": muText, "sigma": sigmaText},
 		}, ctx)
@@ -834,10 +834,10 @@ func (g *w2LognormalGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	case 2:
 		answer := w2Decimal(math.Exp(mu+sigma*sigma/2), 4)
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("The natural logarithm of \\(X\\) is normally distributed with mean %s and standard deviation %s. What is the mean of \\(X\\)? (round to four decimal places)",
+			Question: fmt.Sprintf("O logaritmo natural de \\(X\\) tem distribuição normal com média %s e desvio padrão %s. Qual é a média de \\(X\\)? (arredonde para quatro casas decimais)",
 				muText, sigmaText),
 			Answer: answer,
-			Explanation: fmt.Sprintf("The lognormal mean is \\(e^{\\mu + \\sigma^2/2} = e^{%s + %s/2} = %s\\).",
+			Explanation: fmt.Sprintf("A média da lognormal é \\(e^{\\mu + \\sigma^2/2} = e^{%s + %s/2} = %s\\).",
 				muText, w2Decimal(sigma*sigma, 4), answer),
 			Facts: map[string]string{"mu": muText, "sigma": sigmaText},
 		}, ctx)
@@ -845,10 +845,10 @@ func (g *w2LognormalGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	default:
 		answer := w2Decimal(math.Exp(sigma*sigma/2), 4)
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("The natural logarithm of \\(X\\) is normally distributed with mean %s and standard deviation %s. What is the ratio of the mean of \\(X\\) to its median? (round to four decimal places)",
+			Question: fmt.Sprintf("O logaritmo natural de \\(X\\) tem distribuição normal com média %s e desvio padrão %s. Qual é a razão entre a média de \\(X\\) e sua mediana? (arredonde para quatro casas decimais)",
 				muText, sigmaText),
 			Answer: answer,
-			Explanation: fmt.Sprintf("For a lognormal variable, the mean is \\(e^{\\mu + \\sigma^2/2}\\) and the median is \\(e^{\\mu}\\), so their ratio is \\(e^{\\sigma^2/2} = e^{%s/2} = %s\\).",
+			Explanation: fmt.Sprintf("Para uma variável lognormal, a média é \\(e^{\\mu + \\sigma^2/2}\\) e a mediana é \\(e^{\\mu}\\), então a razão entre elas é \\(e^{\\sigma^2/2} = e^{%s/2} = %s\\).",
 				w2Decimal(sigma*sigma, 4), answer),
 			Facts: map[string]string{"mu": muText, "sigma": sigmaText},
 		}, ctx)
@@ -888,10 +888,10 @@ func (g *w2CIMeanTGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	switch ordinal {
 	case 1:
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("A sample of %d observations has standard deviation %d. What is the standard error \\(s/\\sqrt{n}\\) used in the t interval? (round to three decimal places)",
+			Question: fmt.Sprintf("Uma amostra de %d observações tem desvio padrão %d. Qual é o erro padrão \\(s/\\sqrt{n}\\) usado no intervalo t? (arredonde para três casas decimais)",
 				n, s),
 			Answer: w2Decimal(se, 3),
-			Explanation: fmt.Sprintf("The standard error is \\(\\frac{s}{\\sqrt{n}} = \\frac{%d}{\\sqrt{%d}} = %s\\). The t critical value for %d degrees of freedom is then applied to this quantity.",
+			Explanation: fmt.Sprintf("O erro padrão é \\(\\frac{s}{\\sqrt{n}} = \\frac{%d}{\\sqrt{%d}} = %s\\). O valor crítico t para %d graus de liberdade é então aplicado a essa quantidade.",
 				s, n, w2Decimal(se, 3), entry.df),
 			Facts: map[string]string{
 				"xbar":   strconv.Itoa(xbar),
@@ -904,10 +904,10 @@ func (g *w2CIMeanTGen) Generate(ctx generator.GeneratorContext) generator.Proble
 
 	case 2:
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("A sample of %d observations has mean %d and standard deviation %d. For 95%% confidence the t critical value with %d degrees of freedom is %s. What is the margin of error? (round to three decimal places)",
+			Question: fmt.Sprintf("Uma amostra de %d observações tem média %d e desvio padrão %d. Para 95%% de confiança, o valor crítico t com %d graus de liberdade é %s. Qual é a margem de erro? (arredonde para três casas decimais)",
 				n, xbar, s, entry.df, tText),
 			Answer: w2Decimal(margin, 3),
-			Explanation: fmt.Sprintf("The standard error is the sample standard deviation over the square root of n, and the margin is \\(t^* \\frac{s}{\\sqrt{n}} = %s \\times \\frac{%d}{\\sqrt{%d}} = %s \\times %s = %s\\).",
+			Explanation: fmt.Sprintf("O erro padrão é o desvio padrão amostral dividido pela raiz quadrada de n, e a margem é \\(t^* \\frac{s}{\\sqrt{n}} = %s \\times \\frac{%d}{\\sqrt{%d}} = %s \\times %s = %s\\).",
 				tText, s, n, tText, w2Decimal(se, 4), w2Decimal(margin, 3)),
 			Facts: map[string]string{
 				"xbar":   strconv.Itoa(xbar),
@@ -921,10 +921,10 @@ func (g *w2CIMeanTGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	default:
 		lower := float64(xbar) - margin
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("A sample of %d observations has mean %d and standard deviation %d. For 95%% confidence the t critical value with %d degrees of freedom is %s. What is the lower endpoint of the confidence interval? (round to three decimal places)",
+			Question: fmt.Sprintf("Uma amostra de %d observações tem média %d e desvio padrão %d. Para 95%% de confiança, o valor crítico t com %d graus de liberdade é %s. Qual é o limite inferior do intervalo de confiança? (arredonde para três casas decimais)",
 				n, xbar, s, entry.df, tText),
 			Answer: w2Decimal(lower, 3),
-			Explanation: fmt.Sprintf("The standard error is the sample standard deviation over the square root of n, and the margin is \\(%s \\times \\frac{%d}{\\sqrt{%d}} = %s\\), so the lower endpoint is \\(%d - %s = %s\\).",
+			Explanation: fmt.Sprintf("O erro padrão é o desvio padrão amostral dividido pela raiz quadrada de n, e a margem é \\(%s \\times \\frac{%d}{\\sqrt{%d}} = %s\\), então o limite inferior é \\(%d - %s = %s\\).",
 				tText, s, n, w2Decimal(margin, 3), xbar, w2Decimal(margin, 3), w2Decimal(lower, 3)),
 			Facts: map[string]string{
 				"xbar":   strconv.Itoa(xbar),
@@ -961,10 +961,10 @@ func (g *w2CIProportionGen) Generate(ctx generator.GeneratorContext) generator.P
 	switch ordinal {
 	case 1:
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("A poll of %d respondents finds a sample proportion of \\(%s\\). What is the standard error of the sample proportion? (round to four decimal places)",
+			Question: fmt.Sprintf("Uma pesquisa com %d respondentes encontra uma proporção amostral de \\(%s\\). Qual é o erro padrão da proporção amostral? (arredonde para quatro casas decimais)",
 				n, w2LatexFrac(phatNum, phatDen)),
 			Answer: w2Decimal(se, 4),
-			Explanation: fmt.Sprintf("The standard error is \\(\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}} = \\sqrt{\\frac{%s \\times %s}{%d}} = %s\\).",
+			Explanation: fmt.Sprintf("O erro padrão é \\(\\sqrt{\\frac{\\hat p(1-\\hat p)}{n}} = \\sqrt{\\frac{%s \\times %s}{%d}} = %s\\).",
 				w2LatexFrac(phatNum, phatDen), w2LatexFrac(phatDen-phatNum, phatDen), n,
 				w2Decimal(se, 4)),
 			Facts: map[string]string{
@@ -977,10 +977,10 @@ func (g *w2CIProportionGen) Generate(ctx generator.GeneratorContext) generator.P
 
 	case 2:
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("A poll of %d respondents finds a sample proportion of \\(%s\\). Using the critical value \\(z^* = %s\\), what is the margin of error? (round to four decimal places)",
+			Question: fmt.Sprintf("Uma pesquisa com %d respondentes encontra uma proporção amostral de \\(%s\\). Usando o valor crítico \\(z^* = %s\\), qual é a margem de erro? (arredonde para quatro casas decimais)",
 				n, w2LatexFrac(phatNum, phatDen), zc.text),
 			Answer: w2Decimal(margin, 4),
-			Explanation: fmt.Sprintf("The standard error is the square root of the Bernoulli variance over n, and the margin is \\(z^* \\sqrt{\\frac{\\hat p(1-\\hat p)}{n}} = %s \\times \\sqrt{\\frac{%s}{%d}} = %s \\times %s = %s\\).",
+			Explanation: fmt.Sprintf("O erro padrão é a raiz quadrada da variância de Bernoulli dividida por n, e a margem é \\(z^* \\sqrt{\\frac{\\hat p(1-\\hat p)}{n}} = %s \\times \\sqrt{\\frac{%s}{%d}} = %s \\times %s = %s\\).",
 				zc.text, w2LatexFrac(phatNum*(phatDen-phatNum), phatDen*phatDen), n,
 				zc.text, w2Decimal(se, 4), w2Decimal(margin, 4)),
 			Facts: map[string]string{
@@ -994,10 +994,10 @@ func (g *w2CIProportionGen) Generate(ctx generator.GeneratorContext) generator.P
 	default:
 		lower := phat - margin
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("A poll of %d respondents finds a sample proportion of \\(%s\\). Using the critical value \\(z^* = %s\\), what is the lower endpoint of the confidence interval? (round to four decimal places)",
+			Question: fmt.Sprintf("Uma pesquisa com %d respondentes encontra uma proporção amostral de \\(%s\\). Usando o valor crítico \\(z^* = %s\\), qual é o limite inferior do intervalo de confiança? (arredonde para quatro casas decimais)",
 				n, w2LatexFrac(phatNum, phatDen), zc.text),
 			Answer: w2Decimal(lower, 4),
-			Explanation: fmt.Sprintf("The standard error is the square root of the Bernoulli variance over n, and the margin is \\(%s \\times \\sqrt{\\frac{%s}{%d}} = %s\\), so the lower endpoint is \\(%s - %s = %s\\).",
+			Explanation: fmt.Sprintf("O erro padrão é a raiz quadrada da variância de Bernoulli dividida por n, e a margem é \\(%s \\times \\sqrt{\\frac{%s}{%d}} = %s\\), então o limite inferior é \\(%s - %s = %s\\).",
 				zc.text, w2LatexFrac(phatNum*(phatDen-phatNum), phatDen*phatDen), n,
 				w2Decimal(margin, 4), w2Decimal(phat, 4), w2Decimal(margin, 4), w2Decimal(lower, 4)),
 			Facts: map[string]string{
@@ -1032,10 +1032,10 @@ func (g *w2PowerGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 		beta := 0.05 + 0.05*float64(rand.Intn(8))
 		answer := w2Decimal(1-beta, 2)
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("A hypothesis test has probability \\(\\beta = %s\\) of a Type II error. What is the power of the test? (enter a decimal)",
+			Question: fmt.Sprintf("Um teste de hipóteses tem probabilidade \\(\\beta = %s\\) de erro de tipo II. Qual é o poder do teste? (insira um decimal)",
 				w2Decimal(beta, 2)),
 			Answer: answer,
-			Explanation: fmt.Sprintf("Power is the probability of rejecting a false null hypothesis: \\(1 - \\beta = 1 - %s = %s\\).",
+			Explanation: fmt.Sprintf("O poder é a probabilidade de rejeitar uma hipótese nula falsa: \\(1 - \\beta = 1 - %s = %s\\).",
 				w2Decimal(beta, 2), answer),
 			Facts: map[string]string{"beta": w2Decimal(beta, 2)},
 		}, ctx)
@@ -1044,10 +1044,10 @@ func (g *w2PowerGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 		power := 0.50 + 0.05*float64(rand.Intn(10))
 		answer := w2Decimal(1-power, 2)
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("A hypothesis test has power %s. What is the probability of a Type II error? (enter a decimal)",
+			Question: fmt.Sprintf("Um teste de hipóteses tem poder %s. Qual é a probabilidade de erro de tipo II? (insira um decimal)",
 				w2Decimal(power, 2)),
 			Answer: answer,
-			Explanation: fmt.Sprintf("Because power \\(= 1 - \\beta\\), the Type II error probability is \\(\\beta = 1 - %s = %s\\).",
+			Explanation: fmt.Sprintf("Como o poder \\(= 1 - \\beta\\), a probabilidade de erro de tipo II é \\(\\beta = 1 - %s = %s\\).",
 				w2Decimal(power, 2), answer),
 			Facts: map[string]string{"power": w2Decimal(power, 2)},
 		}, ctx)
@@ -1062,10 +1062,10 @@ func (g *w2PowerGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 		critical := mu0 + zAlpha*se
 		answer := w2TailTable[zAlt]
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("A test of \\(H_0: \\mu = %s\\) rejects when the sample mean exceeds %s. The standard error is %s and the true mean is %s. What is the power of the test? (round to four decimal places)",
+			Question: fmt.Sprintf("Um teste de \\(H_0: \\mu = %s\\) rejeita quando a média amostral excede %s. O erro padrão é %s e a média verdadeira é %s. Qual é o poder do teste? (arredonde para quatro casas decimais)",
 				w2Decimal(mu0, 0), w2Decimal(critical, 0), w2Decimal(se, 0), w2Decimal(mu1, 0)),
 			Answer: answer,
-			Explanation: fmt.Sprintf("Under the true mean the standardized critical value is \\(z = \\frac{%s - %s}{%s} = %d\\). The power is \\(P(Z > %d)\\), which the standard normal table gives as %s.",
+			Explanation: fmt.Sprintf("Sob a média verdadeira, o valor crítico padronizado é \\(z = \\frac{%s - %s}{%s} = %d\\). O poder é \\(P(Z > %d)\\), que a tabela normal padrão fornece como %s.",
 				w2Decimal(critical, 0), w2Decimal(mu1, 0), w2Decimal(se, 0), zAlt, zAlt, answer),
 			Facts: map[string]string{
 				"null_mean": w2Decimal(mu0, 0),
@@ -1097,10 +1097,10 @@ func (g *w2EffectSizeGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		xbar := mu + diff
 		answer := w2Decimal(float64(diff)/float64(s), 3)
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("A sample has mean %d, a hypothesized mean of %d and standard deviation %d. What is Cohen's d? (round to three decimal places)",
+			Question: fmt.Sprintf("Uma amostra tem média %d, uma média hipotética de %d e desvio padrão %d. Qual é o d de Cohen? (arredonde para três casas decimais)",
 				xbar, mu, s),
 			Answer: answer,
-			Explanation: fmt.Sprintf("Cohen's d is the mean difference in standard deviation units: \\(d = \\frac{\\bar{x} - \\mu}{s} = \\frac{%d - %d}{%d} = %s\\).",
+			Explanation: fmt.Sprintf("O d de Cohen é a diferença de médias em unidades de desvio padrão: \\(d = \\frac{\\bar{x} - \\mu}{s} = \\frac{%d - %d}{%d} = %s\\).",
 				xbar, mu, s, answer),
 			Facts: map[string]string{
 				"xbar": strconv.Itoa(xbar),
@@ -1115,10 +1115,10 @@ func (g *w2EffectSizeGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		s := 2 + rand.Intn(9)
 		answer := w2Decimal(d*float64(s), 3)
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("A study reports Cohen's d = %s with standard deviation %d. By how many units do the two means differ? (round to three decimal places)",
+			Question: fmt.Sprintf("Um estudo relata d de Cohen = %s com desvio padrão %d. Em quantas unidades as duas médias diferem? (arredonde para três casas decimais)",
 				w2Decimal(d, 2), s),
 			Answer: answer,
-			Explanation: fmt.Sprintf("For Cohen's d, rearrange \\(d = \\frac{\\bar{x}_1 - \\bar{x}_2}{s}\\) to get the mean difference \\(d s = %s \\times %d = %s\\).",
+			Explanation: fmt.Sprintf("Para o d de Cohen, rearranje \\(d = \\frac{\\bar{x}_1 - \\bar{x}_2}{s}\\) para obter a diferença de médias \\(d s = %s \\times %d = %s\\).",
 				w2Decimal(d, 2), s, answer),
 			Facts: map[string]string{
 				"d": w2Decimal(d, 2),
@@ -1138,10 +1138,10 @@ func (g *w2EffectSizeGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		pooled := math.Sqrt((float64(n-1)*float64(s1*s1) + float64(n-1)*float64(s2*s2)) / float64(2*n-2))
 		answer := w2Decimal((float64(mean1)-float64(mean2))/pooled, 3)
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("Two groups each have %d observations. Group 1 has mean %d and standard deviation %d; group 2 has mean %d and standard deviation %d. What is Cohen's d using the pooled standard deviation? (round to three decimal places)",
+			Question: fmt.Sprintf("Dois grupos têm cada um %d observações. O grupo 1 tem média %d e desvio padrão %d; o grupo 2 tem média %d e desvio padrão %d. Qual é o d de Cohen usando o desvio padrão combinado? (arredonde para três casas decimais)",
 				n, mean1, s1, mean2, s2),
 			Answer: answer,
-			Explanation: fmt.Sprintf("For Cohen's d, the pooled variance is \\(\\frac{(%d-1)%d^2 + (%d-1)%d^2}{%d} = %s\\), so the pooled standard deviation is %s. Then \\(d = \\frac{%d - %d}{%s} = %s\\).",
+			Explanation: fmt.Sprintf("Para o d de Cohen, a variância combinada é \\(\\frac{(%d-1)%d^2 + (%d-1)%d^2}{%d} = %s\\), então o desvio padrão combinado é %s. Então \\(d = \\frac{%d - %d}{%s} = %s\\).",
 				n, s1, n, s2, 2*n-2, w2Decimal((float64(n-1)*float64(s1*s1)+float64(n-1)*float64(s2*s2))/float64(2*n-2), 2),
 				w2Decimal(pooled, 3), mean1, mean2, w2Decimal(pooled, 3), answer),
 			Facts: map[string]string{
@@ -1208,10 +1208,10 @@ func (g *w2MultipleRegressionGen) Generate(ctx generator.GeneratorContext) gener
 	switch ordinal {
 	case 1:
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("A multiple regression model is \\(\\hat{y} = %s\\). What is the predicted value when \\(x_1 = %d\\) and \\(x_2 = %d\\)? (enter a number)",
+			Question: fmt.Sprintf("Um modelo de regressão múltipla é \\(\\hat{y} = %s\\). Qual é o valor previsto quando \\(x_1 = %d\\) e \\(x_2 = %d\\)? (insira um número)",
 				w2RegressionExpression(b0, b1, b2), x1, x2),
 			Answer: strconv.Itoa(predicted),
-			Explanation: fmt.Sprintf("In the multiple regression model, substitute both predictors: \\(\\hat{y} = %d %s %s = %d\\).",
+			Explanation: fmt.Sprintf("No modelo de regressão múltipla, substitua ambos os preditores: \\(\\hat{y} = %d %s %s = %d\\).",
 				b0, w2SignTerm(b1, fmt.Sprintf("(%d)", x1)), w2SignTerm(b2, fmt.Sprintf("(%d)", x2)), predicted),
 			Facts: map[string]string{
 				"intercept": strconv.Itoa(b0),
@@ -1226,10 +1226,10 @@ func (g *w2MultipleRegressionGen) Generate(ctx generator.GeneratorContext) gener
 		observed := predicted + (-6 + rand.Intn(13))
 		residual := observed - predicted
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("A multiple regression model is \\(\\hat{y} = %s\\). For \\(x_1 = %d\\) and \\(x_2 = %d\\) the observed response is %d. What is the residual? (enter a number)",
+			Question: fmt.Sprintf("Um modelo de regressão múltipla é \\(\\hat{y} = %s\\). Para \\(x_1 = %d\\) e \\(x_2 = %d\\), a resposta observada é %d. Qual é o resíduo? (insira um número)",
 				w2RegressionExpression(b0, b1, b2), x1, x2, observed),
 			Answer: strconv.Itoa(residual),
-			Explanation: fmt.Sprintf("In the multiple regression model, the fitted value is \\(\\hat{y} = %d\\). The residual is \\(y - \\hat{y} = %d - %d = %d\\).",
+			Explanation: fmt.Sprintf("No modelo de regressão múltipla, o valor ajustado é \\(\\hat{y} = %d\\). O resíduo é \\(y - \\hat{y} = %d - %d = %d\\).",
 				predicted, observed, predicted, residual),
 			Facts: map[string]string{
 				"intercept": strconv.Itoa(b0),
@@ -1248,10 +1248,10 @@ func (g *w2MultipleRegressionGen) Generate(ctx generator.GeneratorContext) gener
 		adjusted := 1 - (1-float64(r2)/100)*float64(n-1)/float64(n-predictors-1)
 		answer := w2Decimal(adjusted, 4)
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("A multiple regression with %d predictors and %d observations reports \\(R^2 = %s\\). What is the adjusted \\(R^2\\)? (round to four decimal places)",
+			Question: fmt.Sprintf("Uma regressão múltipla com %d preditores e %d observações reporta \\(R^2 = %s\\). Qual é o \\(R^2\\) ajustado? (arredonde para quatro casas decimais)",
 				predictors, n, w2Decimal(float64(r2)/100, 2)),
 			Answer: answer,
-			Explanation: fmt.Sprintf("For the multiple regression, the adjusted value is \\(1 - (1 - R^2)\\frac{n-1}{n-k-1} = 1 - %s \\times \\frac{%d}{%d} = %s\\).",
+			Explanation: fmt.Sprintf("Para a regressão múltipla, o valor ajustado é \\(1 - (1 - R^2)\\frac{n-1}{n-k-1} = 1 - %s \\times \\frac{%d}{%d} = %s\\).",
 				w2Decimal(1-float64(r2)/100, 2), n-1, n-predictors-1, answer),
 			Facts: map[string]string{
 				"r2":         w2Decimal(float64(r2)/100, 2),
@@ -1276,10 +1276,10 @@ func (g *w2PredictionIntervalGen) Generate(ctx generator.GeneratorContext) gener
 		sPred := math.Round((0.5+rand.Float64()*9.5)*10) / 10
 		half := tCrit * sPred
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("A prediction interval for a new response uses critical value %s and standard error of prediction %s. What is the half-width of the interval? (round to two decimal places)",
+			Question: fmt.Sprintf("Um intervalo de previsão para uma nova resposta usa valor crítico %s e erro padrão de previsão %s. Qual é a semi-largura do intervalo? (arredonde para duas casas decimais)",
 				w2Decimal(tCrit, 3), w2Decimal(sPred, 1)),
 			Answer: w2Decimal(half, 2),
-			Explanation: fmt.Sprintf("The prediction interval half-width is \\(t^* s_{pred} = %s \\times %s = %s\\).",
+			Explanation: fmt.Sprintf("A semi-largura do intervalo de previsão é \\(t^* s_{pred} = %s \\times %s = %s\\).",
 				w2Decimal(tCrit, 3), w2Decimal(sPred, 1), w2Decimal(half, 2)),
 			Facts: map[string]string{
 				"t_crit": w2Decimal(tCrit, 3),
@@ -1294,10 +1294,10 @@ func (g *w2PredictionIntervalGen) Generate(ctx generator.GeneratorContext) gener
 		half := tCrit * sPred
 		upper := float64(yhat) + half
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("A regression predicts %d for a new observation. The prediction interval uses critical value %s and standard error of prediction %s. What is its upper endpoint? (round to two decimal places)",
+			Question: fmt.Sprintf("Uma regressão prevê %d para uma nova observação. O intervalo de previsão usa valor crítico %s e erro padrão de previsão %s. Qual é seu limite superior? (arredonde para duas casas decimais)",
 				yhat, w2Decimal(tCrit, 3), w2Decimal(sPred, 1)),
 			Answer: w2Decimal(upper, 2),
-			Explanation: fmt.Sprintf("The prediction interval half-width is \\(%s \\times %s = %s\\), so the upper endpoint is \\(%d + %s = %s\\).",
+			Explanation: fmt.Sprintf("A semi-largura do intervalo de previsão é \\(%s \\times %s = %s\\), então o limite superior é \\(%d + %s = %s\\).",
 				w2Decimal(tCrit, 3), w2Decimal(sPred, 1), w2Decimal(half, 2),
 				yhat, w2Decimal(half, 2), w2Decimal(upper, 2)),
 			Facts: map[string]string{
@@ -1312,10 +1312,10 @@ func (g *w2PredictionIntervalGen) Generate(ctx generator.GeneratorContext) gener
 		pair := pairs[rand.Intn(len(pairs))]
 		answer := w2Decimal(math.Sqrt(float64(pair[0]*pair[0]+pair[1]*pair[1])), 2)
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("The standard error of prediction for a new response combines the residual standard error %d and the standard error of the fitted mean %d. What is \\(s_{pred} = \\sqrt{s_e^2 + s_{mean}^2}\\)? (round to two decimal places)",
+			Question: fmt.Sprintf("O erro padrão de previsão para uma nova resposta combina o erro padrão residual %d e o erro padrão da média ajustada %d. Qual é \\(s_{pred} = \\sqrt{s_e^2 + s_{mean}^2}\\)? (arredonde para duas casas decimais)",
 				pair[0], pair[1]),
 			Answer: answer,
-			Explanation: fmt.Sprintf("For a prediction interval, \\(s_{pred} = \\sqrt{%d^2 + %d^2} = \\sqrt{%d + %d} = \\sqrt{%d} = %s\\).",
+			Explanation: fmt.Sprintf("Para um intervalo de previsão, \\(s_{pred} = \\sqrt{%d^2 + %d^2} = \\sqrt{%d + %d} = \\sqrt{%d} = %s\\).",
 				pair[0], pair[1], pair[0]*pair[0], pair[1]*pair[1], pair[0]*pair[0]+pair[1]*pair[1], answer),
 			Facts: map[string]string{
 				"s_e":    strconv.Itoa(pair[0]),
@@ -1397,10 +1397,10 @@ func (g *w2KruskalWallisGen) Generate(ctx generator.GeneratorContext) generator.
 		sums := w2RankSums(groups)
 		answer := sums[groupIndex-1]
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("A Kruskal-Wallis test ranks all observations from smallest to largest. The samples are %s. What is the sum of the ranks of group %d? (enter a number)",
+			Question: fmt.Sprintf("Um teste de Kruskal-Wallis ordena todas as observações da menor para a maior. As amostras são %s. Qual é a soma dos postos do grupo %d? (insira um número)",
 				w2GroupsText(groups), groupIndex),
 			Answer: strconv.Itoa(answer),
-			Explanation: fmt.Sprintf("For the Kruskal-Wallis test, ordering all %d observations gives ranks 1 through %d. The values in group %d occupy ranks whose sum is %d.",
+			Explanation: fmt.Sprintf("Para o teste de Kruskal-Wallis, ordenar todas as %d observações dá postos de 1 a %d. Os valores no grupo %d ocupam postos cuja soma é %d.",
 				w2GroupTotal(groups), w2GroupTotal(groups), groupIndex, answer),
 			Facts: map[string]string{
 				"groups":      w2FactGroups(groups),
@@ -1414,10 +1414,10 @@ func (g *w2KruskalWallisGen) Generate(ctx generator.GeneratorContext) generator.
 		groups := w2KruskalGroups(k)
 		answer := w2Decimal(w2KruskalH(groups), 2)
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("A Kruskal-Wallis test compares %d independent samples. All observations are distinct. The samples are %s. What is the test statistic \\(H\\)? (round to two decimal places)",
+			Question: fmt.Sprintf("Um teste de Kruskal-Wallis compara %d amostras independentes. Todas as observações são distintas. As amostras são %s. Qual é a estatística de teste \\(H\\)? (arredonde para duas casas decimais)",
 				k, w2GroupsText(groups)),
 			Answer: answer,
-			Explanation: fmt.Sprintf("For the Kruskal-Wallis test, rank all observations from 1 to %d and sum the ranks in each group. The statistic is \\(H = \\frac{12}{N(N+1)}\\sum \\frac{R_i^2}{n_i} - 3(N+1)\\), which evaluates to %s.",
+			Explanation: fmt.Sprintf("Para o teste de Kruskal-Wallis, ordene todas as observações de 1 a %d e some os postos em cada grupo. A estatística é \\(H = \\frac{12}{N(N+1)}\\sum \\frac{R_i^2}{n_i} - 3(N+1)\\), que resulta em %s.",
 				w2GroupTotal(groups), answer),
 			Facts: map[string]string{
 				"groups": w2FactGroups(groups),
@@ -1429,10 +1429,10 @@ func (g *w2KruskalWallisGen) Generate(ctx generator.GeneratorContext) generator.
 		k := 3 + rand.Intn(6)
 		n := 10 + rand.Intn(41)
 		return w2Done(generator.Problem{
-			Question: fmt.Sprintf("A Kruskal-Wallis test compares %d independent samples with a total of %d observations. How many degrees of freedom does the chi-square approximation use? (enter a number)",
+			Question: fmt.Sprintf("Um teste de Kruskal-Wallis compara %d amostras independentes com um total de %d observações. Quantos graus de liberdade usa a aproximação pela distribuição qui-quadrado? (digite um número)",
 				k, n),
 			Answer: strconv.Itoa(k - 1),
-			Explanation: fmt.Sprintf("For the Kruskal-Wallis test, the chi-square approximation has \\(k - 1\\) degrees of freedom, where \\(k\\) is the number of groups: \\(%d - 1 = %d\\).",
+			Explanation: fmt.Sprintf("Para o teste de Kruskal-Wallis, a aproximação pela distribuição qui-quadrado tem \\(k - 1\\) graus de liberdade, em que \\(k\\) é o número de grupos: \\(%d - 1 = %d\\).",
 				k, k-1),
 			Facts: map[string]string{
 				"k": strconv.Itoa(k),

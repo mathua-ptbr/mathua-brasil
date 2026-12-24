@@ -42,7 +42,8 @@ func TestPlaceValueNamesTheDigitItAsksAbout(t *testing.T) {
 			if digit == "0" {
 				t.Fatalf("%s: named digit 0 in %q", label, p.Question)
 			}
-			want := "the digit " + digit + " is in the " + label + " place"
+			ptLabel := map[string]string{"tens": "dezenas", "hundreds": "centenas", "thousands": "milhares"}[label]
+		want := "o algarismo " + digit + " está na ordem das " + ptLabel
 			if !strings.Contains(p.Question, want) {
 				t.Fatalf("%s: question %q does not contain %q", label, p.Question, want)
 			}
@@ -129,7 +130,7 @@ func TestRemainderAnswerIsTheRemainder(t *testing.T) {
 	g := &divRemainderGen{}
 	for i := 0; i < 200; i++ {
 		p := g.Generate(generator.GeneratorContext{Difficulty: rand.Float64(), Seed: rand.Int63()})
-		if !strings.Contains(p.Question, "remainder") {
+		if !strings.Contains(p.Question, "resto") {
 			t.Fatalf("question does not ask for a remainder: %q", p.Question)
 		}
 		if !regexp.MustCompile(`^\d+$`).MatchString(p.Answer) {
@@ -279,7 +280,7 @@ func TestCompositeProblemCountsComposites(t *testing.T) {
 
 func TestDivisibilityHidesTheMissingDigit(t *testing.T) {
 	gen := &arithBridgeGen{kind: "divisibility"}
-	pattern := regexp.MustCompile(`The three-digit number (\d)_(\d) is divisible by 9`)
+	pattern := regexp.MustCompile(`O número de três dígitos (\d)_(\d) é divisível por 9`)
 	for i := 0; i < 200; i++ {
 		p := gen.Generate(generator.GeneratorContext{KPOrdinal: 2})
 		m := pattern.FindStringSubmatch(p.Question)

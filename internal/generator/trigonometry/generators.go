@@ -165,7 +165,7 @@ func unitCircleDistractors(want string) []string {
 func unitCircleProblem(angle, question, value, fn, label string) generator.Problem {
 	plain := plainUnitValue(value)
 	p := generator.MultipleChoice(question, plain, unitCircleDistractors(plain)...)
-	p.Explanation = fmt.Sprintf("On the unit circle, \\(%s(%s) = %s\\).", fn, angle, bare(value))
+	p.Explanation = fmt.Sprintf("No círculo trigonométrico, \\(%s(%s) = %s\\).", fn, angle, bare(value))
 	p.Facts = map[string]string{"label": label, "val": value, "fn": fn}
 	return p
 }
@@ -205,9 +205,9 @@ func (g *sinCosDefGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		num := opp / gcdVal
 		den := hyp / gcdVal
 		return generator.Problem{
-			Question:    fmt.Sprintf("In a right triangle, the leg opposite the acute angle \\(\\theta\\) is %d units long and the hypotenuse is %d units long. What is \\(\\sin(\\theta)\\)?", opp, hyp),
+			Question:    fmt.Sprintf("Em um triângulo retângulo, o cateto oposto ao ângulo agudo \\(\\theta\\) mede %d unidades e a hipotenusa mede %d unidades. Qual é \\(\\sin(\\theta)\\)?", opp, hyp),
 			Answer:      fmt.Sprintf("%d/%d", num, den),
-			Explanation: fmt.Sprintf("The sine of an angle is defined as the ratio of opposite leg to hypotenuse: \\(\\sin(\\theta) = \\frac{\\text{opposite}}{\\text{hypotenuse}}\\). Substitute the given side lengths %d and %d: \\(\\sin(\\theta) = \\frac{%d}{%d}\\). Simplifying the fraction by dividing numerator and denominator by their greatest common divisor yields %d/%d.", opp, hyp, opp, hyp, num, den),
+			Explanation: fmt.Sprintf("O seno de um ângulo é definido como a razão entre o cateto oposto e a hipotenusa: \\(\\sin(\\theta) = \\frac{\\text{oposto}}{\\text{hipotenusa}}\\). Substitua os comprimentos dos lados dados %d e %d: \\(\\sin(\\theta) = \\frac{%d}{%d}\\). Simplificando a fração dividindo numerador e denominador pelo máximo divisor comum, obtém-se %d/%d.", opp, hyp, opp, hyp, num, den),
 			Facts:       map[string]string{"opp": strconv.Itoa(opp), "hyp": strconv.Itoa(hyp), "num": strconv.Itoa(num), "den": strconv.Itoa(den)},
 		}
 	}
@@ -217,9 +217,9 @@ func (g *sinCosDefGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	num := adj / gcdVal
 	den := hyp / gcdVal
 	return generator.Problem{
-		Question:    fmt.Sprintf("In a right triangle, the leg adjacent to the acute angle \\(\\theta\\) is %d units long and the hypotenuse is %d units long. What is \\(\\cos(\\theta)\\)?", adj, hyp),
+		Question:    fmt.Sprintf("Em um triângulo retângulo, o cateto adjacente ao ângulo agudo \\(\\theta\\) mede %d unidades e a hipotenusa mede %d unidades. Qual é \\(\\cos(\\theta)\\)?", adj, hyp),
 		Answer:      fmt.Sprintf("%d/%d", num, den),
-		Explanation: fmt.Sprintf("The cosine of an angle is defined as the ratio of adjacent leg to hypotenuse: \\(\\cos(\\theta) = \\frac{\\text{adjacent}}{\\text{hypotenuse}}\\). Substitute the given side lengths %d and %d: \\(\\cos(\\theta) = \\frac{%d}{%d}\\). Simplifying the fraction by dividing numerator and denominator by their greatest common divisor yields %d/%d.", adj, hyp, adj, hyp, num, den),
+		Explanation: fmt.Sprintf("O cosseno de um ângulo é definido como a razão entre o cateto adjacente e a hipotenusa: \\(\\cos(\\theta) = \\frac{\\text{adjacente}}{\\text{hipotenusa}}\\). Substitua os comprimentos dos lados dados %d e %d: \\(\\cos(\\theta) = \\frac{%d}{%d}\\). Simplificando a fração dividindo numerador e denominador pelo máximo divisor comum, obtém-se %d/%d.", adj, hyp, adj, hyp, num, den),
 		Facts:       map[string]string{"adj": strconv.Itoa(adj), "hyp": strconv.Itoa(hyp), "num": strconv.Itoa(num), "den": strconv.Itoa(den)},
 	}
 }
@@ -241,9 +241,9 @@ func (g *tanDefGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		num := opp / gcdVal
 		den := adj / gcdVal
 		return generator.Problem{
-			Question:    fmt.Sprintf("In a right triangle, the leg opposite the acute angle \\(\\theta\\) is %d units long and the leg adjacent to \\(\\theta\\) is %d units long. What is \\(\\tan(\\theta)\\)?", opp, adj),
+			Question:    fmt.Sprintf("Em um triângulo retângulo, o cateto oposto ao ângulo agudo \\(\\theta\\) mede %d unidades e o cateto adjacente a \\(\\theta\\) mede %d unidades. Qual é \\(\\tan(\\theta)\\)?", opp, adj),
 			Answer:      fmt.Sprintf("%d/%d", num, den),
-			Explanation: fmt.Sprintf("The tangent of an angle is defined as the ratio of opposite leg to adjacent leg: \\(\\tan(\\theta) = \\frac{\\text{opposite}}{\\text{adjacent}}\\). Substitute the given side lengths %d and %d: \\(\\tan(\\theta) = \\frac{%d}{%d}\\). Simplifying the fraction by dividing numerator and denominator by their greatest common divisor yields %d/%d.", opp, adj, opp, adj, num, den),
+			Explanation: fmt.Sprintf("A tangente de um ângulo é definida como a razão entre o cateto oposto e o cateto adjacente: \\(\\tan(\\theta) = \\frac{\\text{oposto}}{\\text{adjacente}}\\). Substitua os comprimentos dos lados dados %d e %d: \\(\\tan(\\theta) = \\frac{%d}{%d}\\). Simplificando a fração dividindo numerador e denominador pelo máximo divisor comum, obtém-se %d/%d.", opp, adj, opp, adj, num, den),
 			Facts:       map[string]string{"opp": strconv.Itoa(opp), "adj": strconv.Itoa(adj), "num": strconv.Itoa(num), "den": strconv.Itoa(den)},
 		}
 	}
@@ -257,9 +257,9 @@ func (g *tanDefGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	tanNum := sinNum * cosDen / tanGCD
 	tanDen := sinDen * cosNum / tanGCD
 	return generator.Problem{
-		Question:    fmt.Sprintf("For an acute angle \\(\\theta\\), if \\(\\sin(\\theta) = %d/%d\\) and \\(\\cos(\\theta) = %d/%d\\), what is \\(\\tan(\\theta)\\)?", sinNum, sinDen, cosNum, cosDen),
+		Question:    fmt.Sprintf("Para um ângulo agudo \\(\\theta\\), se \\(\\sin(\\theta) = %d/%d\\) e \\(\\cos(\\theta) = %d/%d\\), qual é \\(\\tan(\\theta)\\)?", sinNum, sinDen, cosNum, cosDen),
 		Answer:      fmt.Sprintf("%d/%d", tanNum, tanDen),
-		Explanation: fmt.Sprintf("The tangent of an angle is defined as the quotient of sine and cosine: \\(\\tan(\\theta) = \\frac{\\sin(\\theta)}{\\cos(\\theta)}\\). Substitute the given ratios: \\(\\tan(\\theta) = \\frac{%d/%d}{%d/%d} = \\frac{%d}{%d} \\times \\frac{%d}{%d}\\). Multiplying and reducing to lowest terms yields %d/%d.", sinNum, sinDen, cosNum, cosDen, sinNum, sinDen, cosDen, cosNum, tanNum, tanDen),
+		Explanation: fmt.Sprintf("A tangente de um ângulo é definida como o quociente entre o seno e o cosseno: \\(\\tan(\\theta) = \\frac{\\sin(\\theta)}{\\cos(\\theta)}\\). Substitua as razões dadas: \\(\\tan(\\theta) = \\frac{%d/%d}{%d/%d} = \\frac{%d}{%d} \\times \\frac{%d}{%d}\\). Multiplicando e reduzindo à forma irredutível, obtém-se %d/%d.", sinNum, sinDen, cosNum, cosDen, sinNum, sinDen, cosDen, cosNum, tanNum, tanDen),
 		Facts:       map[string]string{"sin_num": strconv.Itoa(sinNum), "sin_den": strconv.Itoa(sinDen), "cos_num": strconv.Itoa(cosNum), "cos_den": strconv.Itoa(cosDen), "num": strconv.Itoa(tanNum), "den": strconv.Itoa(tanDen)},
 	}
 }
@@ -287,9 +287,9 @@ func (g *reciprocalGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	recipNum := fn.den / gcdVal
 	recipDen := fn.num / gcdVal
 	return generator.Problem{
-		Question:    fmt.Sprintf("If %s = %d/%d, what is %s?", fn.name, fn.num, fn.den, fn.recip),
+		Question:    fmt.Sprintf("Se %s = %d/%d, qual é %s?", fn.name, fn.num, fn.den, fn.recip),
 		Answer:      fmt.Sprintf("%d/%d", recipNum, recipDen),
-		Explanation: fmt.Sprintf("The reciprocal of a trigonometric function is defined as one divided by that function: %s = 1/%s. Substitute the given fraction %d/%d: 1/(%d/%d) = %d/%d. Simplifying to lowest terms yields %d/%d.", fn.recip, fn.name, fn.num, fn.den, fn.num, fn.den, fn.den, fn.num, recipNum, recipDen),
+		Explanation: fmt.Sprintf("A recíproca de uma função trigonométrica é definida como um dividido por essa função: %s = 1/%s. Substitua a fração dada %d/%d: 1/(%d/%d) = %d/%d. Simplificando à forma irredutível, obtém-se %d/%d.", fn.recip, fn.name, fn.num, fn.den, fn.num, fn.den, fn.den, fn.num, recipNum, recipDen),
 		Facts:       map[string]string{"name": fn.name, "num": strconv.Itoa(fn.num), "den": strconv.Itoa(fn.den), "recip": fn.recip, "recip_num": strconv.Itoa(recipNum), "recip_den": strconv.Itoa(recipDen)},
 	}
 }
@@ -311,9 +311,9 @@ func (g *pythagoreanIDGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		cosNum := t.adj / cosGcd
 		cosDen := t.hyp / cosGcd
 		return generator.Problem{
-			Question:    fmt.Sprintf("If \\(\\sin(\\theta) = %d/%d\\), find \\(\\cos(\\theta)\\) using \\(\\sin^{2}\\theta + \\cos^{2}\\theta = 1\\) (assume \\(\\theta\\) is acute).", sinNum, sinDen),
+			Question:    fmt.Sprintf("Se \\(\\sin(\\theta) = %d/%d\\), encontre \\(\\cos(\\theta)\\) usando \\(\\sin^{2}\\theta + \\cos^{2}\\theta = 1\\) (suponha \\(\\theta\\) agudo).", sinNum, sinDen),
 			Answer:      fmt.Sprintf("%d/%d", cosNum, cosDen),
-			Explanation: fmt.Sprintf("By the Pythagorean trigonometric identity, \\(\\sin^{2}\\theta + \\cos^{2}\\theta = 1\\). Substitute \\(\\sin(\\theta) = %d/%d\\) and solve for cosine: \\(\\cos^{2}\\theta = 1 - (%d/%d)^{2} = 1 - %d/%d = %d/%d\\). Taking the principal square root for acute \\(\\theta\\) and simplifying gives \\(\\cos(\\theta) = %d/%d\\).", sinNum, sinDen, sinNum, sinDen, sinNum*sinNum, sinDen*sinDen, sinDen*sinDen-sinNum*sinNum, sinDen*sinDen, cosNum, cosDen),
+			Explanation: fmt.Sprintf("Pela identidade fundamental da trigonometria, \\(\\sin^{2}\\theta + \\cos^{2}\\theta = 1\\). Substitua \\(\\sin(\\theta) = %d/%d\\) e resolva para o cosseno: \\(\\cos^{2}\\theta = 1 - (%d/%d)^{2} = 1 - %d/%d = %d/%d\\). Extraindo a raiz quadrada principal para \\(\\theta\\) agudo e simplificando, obtém-se \\(\\cos(\\theta) = %d/%d\\).", sinNum, sinDen, sinNum, sinDen, sinNum*sinNum, sinDen*sinDen, sinDen*sinDen-sinNum*sinNum, sinDen*sinDen, cosNum, cosDen),
 			Facts:       map[string]string{"known": strconv.Itoa(sinNum) + "/" + strconv.Itoa(sinDen), "known_num": strconv.Itoa(sinNum), "known_den": strconv.Itoa(sinDen), "want": "$\\cos(\\theta)$", "sq_num": strconv.Itoa(sinNum * sinNum), "sq_den": strconv.Itoa(sinDen * sinDen), "rem_num": strconv.Itoa(sinDen*sinDen - sinNum*sinNum), "num": strconv.Itoa(cosNum), "den": strconv.Itoa(cosDen)},
 		}
 	}
@@ -324,9 +324,9 @@ func (g *pythagoreanIDGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	sinNum := t.opp / sinGcd
 	sinDen := t.hyp / sinGcd
 	return generator.Problem{
-		Question:    fmt.Sprintf("If \\(\\cos(\\theta) = %d/%d\\), find \\(\\sin(\\theta)\\) using \\(\\sin^{2}\\theta + \\cos^{2}\\theta = 1\\) (assume \\(\\theta\\) is acute).", cosNum, cosDen),
+		Question:    fmt.Sprintf("Se \\(\\cos(\\theta) = %d/%d\\), encontre \\(\\sin(\\theta)\\) usando \\(\\sin^{2}\\theta + \\cos^{2}\\theta = 1\\) (suponha \\(\\theta\\) agudo).", cosNum, cosDen),
 		Answer:      fmt.Sprintf("%d/%d", sinNum, sinDen),
-		Explanation: fmt.Sprintf("By the Pythagorean trigonometric identity, \\(\\sin^{2}\\theta + \\cos^{2}\\theta = 1\\). Substitute \\(\\cos(\\theta) = %d/%d\\) and solve for sine: \\(\\sin^{2}\\theta = 1 - (%d/%d)^{2} = 1 - %d/%d = %d/%d\\). Taking the principal square root for acute \\(\\theta\\) and simplifying gives \\(\\sin(\\theta) = %d/%d\\).", cosNum, cosDen, cosNum, cosDen, cosNum*cosNum, cosDen*cosDen, cosDen*cosDen-cosNum*cosNum, cosDen*cosDen, sinNum, sinDen),
+		Explanation: fmt.Sprintf("Pela identidade fundamental da trigonometria, \\(\\sin^{2}\\theta + \\cos^{2}\\theta = 1\\). Substitua \\(\\cos(\\theta) = %d/%d\\) e resolva para o seno: \\(\\sin^{2}\\theta = 1 - (%d/%d)^{2} = 1 - %d/%d = %d/%d\\). Extraindo a raiz quadrada principal para \\(\\theta\\) agudo e simplificando, obtém-se \\(\\sin(\\theta) = %d/%d\\).", cosNum, cosDen, cosNum, cosDen, cosNum*cosNum, cosDen*cosDen, cosDen*cosDen-cosNum*cosNum, cosDen*cosDen, sinNum, sinDen),
 		Facts:       map[string]string{"known": strconv.Itoa(cosNum) + "/" + strconv.Itoa(cosDen), "known_num": strconv.Itoa(cosNum), "known_den": strconv.Itoa(cosDen), "want": "$\\sin(\\theta)$", "sq_num": strconv.Itoa(cosNum * cosNum), "sq_den": strconv.Itoa(cosDen * cosDen), "rem_num": strconv.Itoa(cosDen*cosDen - cosNum*cosNum), "num": strconv.Itoa(sinNum), "den": strconv.Itoa(sinDen)},
 	}
 }
@@ -407,9 +407,9 @@ func (g *periodGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		fn = "cos"
 	}
 
-	q := fmt.Sprintf("For the trigonometric function \\(y = %d \\%s(%dx)\\), what is its period in degrees? (enter an integer)",
+	q := fmt.Sprintf("Para a função trigonométrica \\(y = %d \\%s(%dx)\\), qual é o seu período em graus? (digite um número inteiro)",
 		a, fn, b)
-	exp := fmt.Sprintf("The period of a standard \\(\\%s\\) function is \\(360^{\\circ}\\). The frequency multiplier \\(B = %d\\) compresses the period by a factor of %d: \\(360^{\\circ} / %d = %d^{\\circ}\\).",
+	exp := fmt.Sprintf("O período de uma função \\(\\%s\\) padrão é \\(360^{\\circ}\\). O multiplicador de frequência \\(B = %d\\) comprime o período por um fator de %d: \\(360^{\\circ} / %d = %d^{\\circ}\\).",
 		fn, b, b, b, period)
 
 	return generator.Problem{
@@ -466,9 +466,9 @@ func (g *lawSinesGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	bRounded := math.Round(b*10.0) / 10.0
 	bStr := fmt.Sprintf("%.1f", bRounded)
 	return generator.Problem{
-		Question:    fmt.Sprintf("In triangle ABC, \\(A = %d^{\\circ}\\), \\(B = %d^{\\circ}\\) and side \\(a = %d\\). Find side \\(b\\) using the law of sines.", p.A, p.B, a),
+		Question:    fmt.Sprintf("No triângulo ABC, \\(A = %d^{\\circ}\\), \\(B = %d^{\\circ}\\) e o lado \\(a = %d\\). Encontre o lado \\(b\\) usando a lei dos senos.", p.A, p.B, a),
 		Answer:      bStr,
-		Explanation: fmt.Sprintf("By the law of sines, the ratio of a side to the sine of its opposite angle is constant: \\(\\frac{a}{\\sin(A)} = \\frac{b}{\\sin(B)}\\). Rearrange to solve for side b: \\(b = \\frac{a \\sin(B)}{\\sin(A)} = \\frac{%d \\sin(%d^{\\circ})}{\\sin(%d^{\\circ})}\\). Evaluating with trigonometric values and rounding to one decimal place yields %s.", a, p.B, p.A, bStr),
+		Explanation: fmt.Sprintf("Pela lei dos senos, a razão entre um lado e o seno do ângulo oposto é constante: \\(\\frac{a}{\\sin(A)} = \\frac{b}{\\sin(B)}\\). Reorganize para resolver o lado b: \\(b = \\frac{a \\sin(B)}{\\sin(A)} = \\frac{%d \\sin(%d^{\\circ})}{\\sin(%d^{\\circ})}\\). Calculando com os valores trigonométricos e arredondando para uma casa decimal, obtém-se %s.", a, p.B, p.A, bStr),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "A": strconv.Itoa(p.A), "B": strconv.Itoa(p.B), "b": bStr},
 	}
 }
@@ -485,9 +485,9 @@ func (g *lawCosinesGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	cRounded := math.Round(cVal*10.0) / 10.0
 	cStr := fmt.Sprintf("%.1f", cRounded)
 	return generator.Problem{
-		Question:    fmt.Sprintf("In triangle ABC, \\(a = %d\\), \\(b = %d\\) and \\(C = %d^{\\circ}\\). Find side \\(c\\) using the law of cosines.", a, b, C),
+		Question:    fmt.Sprintf("No triângulo ABC, \\(a = %d\\), \\(b = %d\\) e \\(C = %d^{\\circ}\\). Encontre o lado \\(c\\) usando a lei dos cossenos.", a, b, C),
 		Answer:      cStr,
-		Explanation: fmt.Sprintf("By the law of cosines, the unknown side satisfies \\(c^{2} = a^{2} + b^{2} - 2ab\\cos(C)\\). Substitute the given parameters: \\(c^{2} = %d^{2} + %d^{2} - 2(%d)(%d)\\cos(%d^{\\circ}) = %d + %d - %d = %d\\). Taking the square root and rounding to one decimal place yields \\(c = \\sqrt{%d} \\approx %s\\).", a, b, a, b, C, a*a, b*b, crossTerm, c2, c2, cStr),
+		Explanation: fmt.Sprintf("Pela lei dos cossenos, o lado desconhecido satisfaz \\(c^{2} = a^{2} + b^{2} - 2ab\\cos(C)\\). Substitua os parâmetros dados: \\(c^{2} = %d^{2} + %d^{2} - 2(%d)(%d)\\cos(%d^{\\circ}) = %d + %d - %d = %d\\). Extraindo a raiz quadrada e arredondando para uma casa decimal, obtém-se \\(c = \\sqrt{%d} \\approx %s\\).", a, b, a, b, C, a*a, b*b, crossTerm, c2, c2, cStr),
 		Facts: map[string]string{
 			"a":      strconv.Itoa(a),
 			"b":      strconv.Itoa(b),
@@ -535,27 +535,27 @@ func (g *arctanGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		if rand.Intn(3) > 0 {
 			e := arctanExactArgs[rand.Intn(len(arctanExactArgs))]
 			return trigProb(o,
-				fmt.Sprintf("What is \\(\\arctan(%s)\\) in degrees?", e.arg),
+				fmt.Sprintf("Qual é \\(\\arctan(%s)\\) em graus?", e.arg),
 				e.deg,
-				fmt.Sprintf("\\(\\tan(%s^{\\circ}) = %s\\), so \\(\\arctan(%s) = %s^{\\circ}\\).", e.deg, e.arg, e.arg, e.deg))
+				fmt.Sprintf("\\(\\tan(%s^{\\circ}) = %s\\), logo \\(\\arctan(%s) = %s^{\\circ}\\).", e.deg, e.arg, e.arg, e.deg))
 		}
 		// arctan(x) + arctan(1/x) is a right angle for every positive x,
 		// because the two arguments are complementary slopes.
 		k := 2 + rand.Intn(19)
 		return trigProb(o,
-			fmt.Sprintf("For \\(x = %d > 0\\), what is \\(\\arctan(x) + \\arctan(1/x)\\) in degrees?", k),
+			fmt.Sprintf("Para \\(x = %d > 0\\), qual é \\(\\arctan(x) + \\arctan(1/x)\\) em graus?", k),
 			"90",
-			fmt.Sprintf("The two arguments are reciprocal slopes, so the angles are complementary: \\(\\arctan(%d) + \\arctan(1/%d) = 90^{\\circ}\\).", k, k))
+			fmt.Sprintf("Os dois argumentos são inclinações recíprocas, então os ângulos são complementares: \\(\\arctan(%d) + \\arctan(1/%d) = 90^{\\circ}\\).", k, k))
 	case 2:
 		written := []trigQA{
-			{"What is the range of \\(\\arctan(x)\\)? (in degrees)", "-90 to 90", "\\(\\arctan(x)\\) returns values in \\((-90^{\\circ}, 90^{\\circ})\\)."},
-			{"Is \\(\\arctan(x)\\) an odd function? (yes/no)", "yes", "\\(\\arctan(-x) = -\\arctan(x)\\), so it is odd."},
-			{"As \\(x \\to \\infty\\), \\(\\arctan(x)\\) approaches what value in degrees?", "90", "\\(\\lim_{x\\to\\infty} \\arctan(x) = 90^{\\circ}\\)."},
-			{"As \\(x \\to -\\infty\\), \\(\\arctan(x)\\) approaches what value in degrees?", "-90", "\\(\\lim_{x\\to-\\infty} \\arctan(x) = -90^{\\circ}\\)."},
-			{"Is \\(\\arctan(x)\\) increasing on its whole domain? (yes/no)", "yes", "Its derivative \\(1/(1+x^2)\\) is positive everywhere, so the graph never turns back."},
-			{"How many horizontal asymptotes does \\(y = \\arctan(x)\\) have? (enter a number)", "2", "The graph approaches \\(y = 90^{\\circ}\\) and \\(y = -90^{\\circ}\\), so it has two."},
-			{"What is \\(\\arctan(0)\\) in degrees?", "0", "\\(\\tan(0^{\\circ}) = 0\\), so \\(\\arctan(0) = 0^{\\circ}\\)."},
-			{"What is the derivative of \\(\\arctan(x)\\) at \\(x = 0\\)?", "1", "The derivative is \\(1/(1+x^2)\\), which equals 1 at the origin."},
+			{"Qual é o contradomínio de \\(\\arctan(x)\\)? (em graus)", "-90 a 90", "\\(\\arctan(x)\\) retorna valores em \\((-90^{\\circ}, 90^{\\circ})\\)."},
+			{"\\(\\arctan(x)\\) é uma função ímpar? (sim/não)", "sim", "\\(\\arctan(-x) = -\\arctan(x)\\), logo é ímpar."},
+			{"Quando \\(x \\to \\infty\\), \\(\\arctan(x)\\) se aproxima de qual valor em graus?", "90", "\\(\\lim_{x\\to\\infty} \\arctan(x) = 90^{\\circ}\\)."},
+			{"Quando \\(x \\to -\\infty\\), \\(\\arctan(x)\\) se aproxima de qual valor em graus?", "-90", "\\(\\lim_{x\\to-\\infty} \\arctan(x) = -90^{\\circ}\\)."},
+			{"\\(\\arctan(x)\\) é crescente em todo o seu domínio? (sim/não)", "sim", "Sua derivada \\(1/(1+x^2)\\) é positiva em todos os pontos, então o gráfico nunca volta atrás."},
+			{"Quantas assíntotas horizontais tem \\(y = \\arctan(x)\\)? (digite um número)", "2", "O gráfico se aproxima de \\(y = 90^{\\circ}\\) e \\(y = -90^{\\circ}\\), então tem duas."},
+			{"Qual é o valor de \\(\\arctan(0)\\) em graus?", "0", "\\(\\tan(0^{\\circ}) = 0\\), então \\(\\arctan(0) = 0^{\\circ}\\)."},
+			{"Qual é a derivada de \\(\\arctan(x)\\) em \\(x = 0\\)?", "1", "A derivada é \\(1/(1+x^2)\\), que é igual a 1 na origem."},
 		}
 		if rand.Intn(2) == 0 {
 			e := written[rand.Intn(len(written))]
@@ -565,19 +565,19 @@ func (g *arctanGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		// compositions that only return the principal value.
 		k := 2 + rand.Intn(23)
 		return trigProb(o,
-			fmt.Sprintf("For \\(x = %d\\), what is \\(\\tan(\\arctan(x))\\)? (enter a number)", k),
+			fmt.Sprintf("Para \\(x = %d\\), qual é o valor de \\(\\tan(\\arctan(x))\\)? (digite um número)", k),
 			strconv.Itoa(k),
-			fmt.Sprintf("\\(\\arctan\\) returns an angle whose tangent is the input, so \\(\\tan(\\arctan(%d)) = %d\\).", k, k))
+			fmt.Sprintf("\\(\\arctan\\) retorna um ângulo cuja tangente é o valor de entrada, então \\(\\tan(\\arctan(%d)) = %d\\).", k, k))
 	default:
 		written := []trigQA{
-			{"What is \\(\\arctan(1/2) + \\arctan(1/3)\\) in degrees?", "45", "The tangent-addition formula gives \\((1/2+1/3)/(1-1/6) = 1\\), so the sum is \\(45^{\\circ}\\)."},
-			{"What is \\(\\arctan(1) + \\arctan(2) + \\arctan(3)\\) in degrees?", "180", "The first two terms add to \\(108.43^{\\circ}\\), and the third brings the total to a straight angle."},
-			{"What is \\(\\arctan(1/2) + \\arctan(1/5) + \\arctan(1/8)\\) in degrees?", "45", "The tangent-addition formula applied twice leaves a tangent of 1, so the three angles total \\(45^{\\circ}\\)."},
-			{"What is \\(\\arctan(\\sqrt{3}) - \\arctan(1/\\sqrt{3})\\) in degrees?", "30", "\\(60^{\\circ} - 30^{\\circ} = 30^{\\circ}\\)."},
-			{"What is \\(\\lim_{x\\to 0} \\arctan(x)/x\\)?", "1", "Near the origin \\(\\arctan(x)\\) matches \\(x\\), so the ratio tends to 1."},
-			{"What is the derivative of \\(\\arctan(x)\\) at \\(x = 1\\)? Give an exact fraction.", "1/2", "The derivative is \\(1/(1+x^2)\\), which equals \\(1/2\\) at \\(x = 1\\)."},
-			{"If \\(\\arctan(x) = 30^{\\circ}\\), what is \\(x\\)?", "1/\\sqrt{3}", "\\(x = \\tan(30^{\\circ}) = 1/\\sqrt{3}\\)."},
-			{"How many solutions does \\(\\arctan(x) = 45^{\\circ}\\) have? (enter a number)", "1", "\\(\\arctan\\) is one-to-one, so the horizontal line meets the graph once."},
+			{"Qual é o valor de \\(\\arctan(1/2) + \\arctan(1/3)\\) em graus?", "45", "A fórmula de adição de tangentes dá \\((1/2+1/3)/(1-1/6) = 1\\), então a soma é \\(45^{\\circ}\\)."},
+			{"Qual é o valor de \\(\\arctan(1) + \\arctan(2) + \\arctan(3)\\) em graus?", "180", "Os dois primeiros termos somam \\(108.43^{\\circ}\\), e o terceiro leva o total a um ângulo raso."},
+			{"Qual é o valor de \\(\\arctan(1/2) + \\arctan(1/5) + \\arctan(1/8)\\) em graus?", "45", "A fórmula de adição de tangentes aplicada duas vezes deixa uma tangente igual a 1, então os três ângulos somam \\(45^{\\circ}\\)."},
+			{"Qual é o valor de \\(\\arctan(\\sqrt{3}) - \\arctan(1/\\sqrt{3})\\) em graus?", "30", "\\(60^{\\circ} - 30^{\\circ} = 30^{\\circ}\\)."},
+			{"Qual é o valor de \\(\\lim_{x\\to 0} \\arctan(x)/x\\)?", "1", "Perto da origem \\(\\arctan(x)\\) se aproxima de \\(x\\), então a razão tende a 1."},
+			{"Qual é a derivada de \\(\\arctan(x)\\) em \\(x = 1\\)? Dê uma fração exata.", "1/2", "A derivada é \\(1/(1+x^2)\\), que é igual a \\(1/2\\) em \\(x = 1\\)."},
+			{"Se \\(\\arctan(x) = 30^{\\circ}\\), qual é o valor de \\(x\\)?", "1/\\sqrt{3}", "\\(x = \\tan(30^{\\circ}) = 1/\\sqrt{3}\\)."},
+			{"Quantas soluções tem \\(\\arctan(x) = 45^{\\circ}\\)? (digite um número)", "1", "\\(\\arctan\\) é injetora, então a reta horizontal encontra o gráfico uma única vez."},
 		}
 		if rand.Intn(2) == 0 {
 			e := written[rand.Intn(len(written))]
@@ -585,9 +585,9 @@ func (g *arctanGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		}
 		k := 1 + rand.Intn(19)
 		return trigProb(o,
-			fmt.Sprintf("For \\(x = -%d < 0\\), what is \\(\\arctan(x) + \\arctan(1/x)\\) in degrees?", k),
+			fmt.Sprintf("Para \\(x = -%d < 0\\), qual é o valor de \\(\\arctan(x) + \\arctan(1/x)\\) em graus?", k),
 			"-90",
-			fmt.Sprintf("For a negative argument both principal angles are negative, and reciprocal slopes are still complementary: \\(\\arctan(-%d) + \\arctan(-1/%d) = -90^{\\circ}\\).", k, k))
+			fmt.Sprintf("Para um argumento negativo, ambos os ângulos principais são negativos, e as inclinações recíprocas ainda são complementares: \\(\\arctan(-%d) + \\arctan(-1/%d) = -90^{\\circ}\\).", k, k))
 	}
 }
 
@@ -623,7 +623,7 @@ func (g *rightTriangleGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		ans = fmt.Sprintf("%d/%d", opp, adj)
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("In a right triangle with sides %d, %d, %d, what is \\(\\%s\\) of the angle opposite the side of length %d? (as a fraction)", t.opp, t.adj, t.hyp, f, t.opp),
+		Question:    fmt.Sprintf("Em um triângulo retângulo com lados %d, %d, %d, qual é o \\(\\%s\\) do ângulo oposto ao lado de comprimento %d? (como fração)", t.opp, t.adj, t.hyp, f, t.opp),
 		Answer:      ans,
 		Explanation: fmt.Sprintf("SOH CAH TOA: %s(θ) = %s", f, ans),
 		Facts:       map[string]string{"fn": f, "opp": strconv.Itoa(t.opp), "adj": strconv.Itoa(adj), "hyp": strconv.Itoa(t.hyp), "val": ans},
@@ -640,7 +640,7 @@ func trigDegreeList(list string) string {
 	if len(parts) == 1 {
 		return parts[0]
 	}
-	return strings.Join(parts[:len(parts)-1], ", ") + " and " + parts[len(parts)-1]
+	return strings.Join(parts[:len(parts)-1], ", ") + " e " + parts[len(parts)-1]
 }
 
 // basic trig equations
@@ -710,9 +710,9 @@ func (g *trigEqBasicGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			}
 			e := out[rand.Intn(len(out))]
 			return generator.Problem{
-				Question:    fmt.Sprintf("How many solutions does \\(%s\\) have for \\(0^{\\circ} \\leq x < 360^{\\circ}\\)? (enter a number)", e.equation),
+				Question:    fmt.Sprintf("Quantas soluções tem \\(%s\\) para \\(0^{\\circ} \\leq x < 360^{\\circ}\\)? (digite um número)", e.equation),
 				Answer:      "0",
-				Explanation: fmt.Sprintf("The sine and cosine functions never leave \\([-1, 1]\\), so \\(%s\\) is never reached and there are no solutions.", e.equation),
+				Explanation: fmt.Sprintf("As funções seno e cosseno nunca saem de \\([-1, 1]\\), então \\(%s\\) nunca é atingido e não há soluções.", e.equation),
 				Facts:       map[string]string{"equation": e.equation, "answer": "0"},
 				KPOrdinal:   o,
 			}
@@ -720,9 +720,9 @@ func (g *trigEqBasicGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	}
 	e := pool[rand.Intn(len(pool))]
 	return generator.Problem{
-		Question: fmt.Sprintf("Solve \\(%s\\) for \\(0^{\\circ} \\leq x < 360^{\\circ}\\).", e.equation),
+		Question: fmt.Sprintf("Resolva \\(%s\\) para \\(0^{\\circ} \\leq x < 360^{\\circ}\\).", e.equation),
 		Answer:   e.answer,
-		Explanation: fmt.Sprintf("On the first turn, \\(%s\\) holds at \\(x = %s\\). These are the angles the unit circle assigns that value, and no other angle in \\([0^{\\circ}, 360^{\\circ})\\) shares it.",
+		Explanation: fmt.Sprintf("Na primeira volta, \\(%s\\) vale em \\(x = %s\\). Esses são os ângulos que o círculo trigonométrico associa a esse valor, e nenhum outro ângulo em \\([0^{\\circ}, 360^{\\circ})\\) o compartilha.",
 			e.equation, trigDegreeList(e.answer)),
 		Facts:     map[string]string{"equation": e.equation, "answer": e.answer},
 		KPOrdinal: o,
@@ -796,19 +796,19 @@ var homogeneousEquations = []homogeneousEntry{
 }
 
 var homogeneousMethods = []trigQA{
-	{"What substitution is used to solve \\(a\\sin(x) + b\\cos(x) = 0\\)?", "tan(x) = -b/a", "Divide both sides by \\(\\cos(x)\\): \\(a\\tan(x) + b = 0 \\to \\tan(x) = -b/a\\)."},
-	{"What is the general method to solve \\(a\\sin(x) + b\\cos(x) = 0\\)?", "divide by cos(x)", "Dividing by \\(\\cos(x)\\) gives \\(a\\tan(x) + b = 0\\), which can be solved for \\(x\\)."},
+	{"Qual substituição é usada para resolver \\(a\\sin(x) + b\\cos(x) = 0\\)?", "tan(x) = -b/a", "Divida ambos os lados por \\(\\cos(x)\\): \\(a\\tan(x) + b = 0 \\to \\tan(x) = -b/a\\)."},
+	{"Qual é o método geral para resolver \\(a\\sin(x) + b\\cos(x) = 0\\)?", "dividir por cos(x)", "Dividir por \\(\\cos(x)\\) dá \\(a\\tan(x) + b = 0\\), que pode ser resolvido para \\(x\\)."},
 }
 
 var homogeneousGeneral = []trigQA{
-	{"Solve \\(\\tan(x) = 1\\) for all real \\(x\\) in degrees. Enter the general solution in the form a + 180k.", "45 + 180k", "\\(\\tan\\) repeats every \\(180^{\\circ}\\), so every solution is \\(45^{\\circ}\\) plus a whole number of half-turns."},
-	{"Solve \\(\\tan(x) = \\sqrt{3}\\) for all real \\(x\\) in degrees. Enter the general solution in the form a + 180k.", "60 + 180k", "The first solution is \\(60^{\\circ}\\) and the tangent period adds \\(180^{\\circ}\\) each time."},
-	{"Solve \\(\\tan(x) = 1/\\sqrt{3}\\) for all real \\(x\\) in degrees. Enter the general solution in the form a + 180k.", "30 + 180k", "The first solution is \\(30^{\\circ}\\) and the tangent period adds \\(180^{\\circ}\\) each time."},
-	{"Solve \\(\\tan(x) = -1\\) for all real \\(x\\) in degrees. Enter the general solution in the form a + 180k.", "135 + 180k", "The first positive solution is \\(135^{\\circ}\\), and every half-turn repeats it."},
-	{"Solve \\(\\tan(x) = -\\sqrt{3}\\) for all real \\(x\\) in degrees. Enter the general solution in the form a + 180k.", "120 + 180k", "The first positive solution is \\(120^{\\circ}\\), and every half-turn repeats it."},
-	{"Solve \\(\\tan(x) = -1/\\sqrt{3}\\) for all real \\(x\\) in degrees. Enter the general solution in the form a + 180k.", "150 + 180k", "The first positive solution is \\(150^{\\circ}\\), and every half-turn repeats it."},
-	{"Solve \\(\\sin(x) = 0\\) for all real \\(x\\) in degrees. Enter the general solution in the form 180k.", "180k", "The sine vanishes at every whole number of half-turns."},
-	{"Solve \\(\\cos(x) = 0\\) for all real \\(x\\) in degrees. Enter the general solution in the form a + 180k.", "90 + 180k", "The cosine vanishes at every quarter-turn followed by whole half-turns."},
+	{"Resolva \\(\\tan(x) = 1\\) para todo \\(x\\) real em graus. Digite a solução geral na forma a + 180k.", "45 + 180k", "\\(\\tan\\) se repete a cada \\(180^{\\circ}\\), então toda solução é \\(45^{\\circ}\\) mais um número inteiro de meias-voltas."},
+	{"Resolva \\(\\tan(x) = \\sqrt{3}\\) para todo \\(x\\) real em graus. Digite a solução geral na forma a + 180k.", "60 + 180k", "A primeira solução é \\(60^{\\circ}\\) e o período da tangente acrescenta \\(180^{\\circ}\\) a cada vez."},
+	{"Resolva \\(\\tan(x) = 1/\\sqrt{3}\\) para todo \\(x\\) real em graus. Insira a solução geral na forma a + 180k.", "30 + 180k", "A primeira solução é \\(30^{\\circ}\\) e o período da tangente acrescenta \\(180^{\\circ}\\) a cada vez."},
+	{"Resolva \\(\\tan(x) = -1\\) para todo \\(x\\) real em graus. Insira a solução geral na forma a + 180k.", "135 + 180k", "A primeira solução positiva é \\(135^{\\circ}\\), e a cada meia-volta ela se repete."},
+	{"Resolva \\(\\tan(x) = -\\sqrt{3}\\) para todo \\(x\\) real em graus. Insira a solução geral na forma a + 180k.", "120 + 180k", "A primeira solução positiva é \\(120^{\\circ}\\), e a cada meia-volta ela se repete."},
+	{"Resolva \\(\\tan(x) = -1/\\sqrt{3}\\) para todo \\(x\\) real em graus. Insira a solução geral na forma a + 180k.", "150 + 180k", "A primeira solução positiva é \\(150^{\\circ}\\), e a cada meia-volta ela se repete."},
+	{"Resolva \\(\\sin(x) = 0\\) para todo \\(x\\) real em graus. Insira a solução geral na forma 180k.", "180k", "O seno se anula em todo número inteiro de meias-voltas."},
+	{"Resolva \\(\\cos(x) = 0\\) para todo \\(x\\) real em graus. Insira a solução geral na forma a + 180k.", "90 + 180k", "O cosseno se anula em cada quarto de volta seguido de meias-voltas inteiras."},
 }
 
 func (g *trigEqHomogeneousGen) Generate(ctx generator.GeneratorContext) generator.Problem {
@@ -832,9 +832,9 @@ func (g *trigEqHomogeneousGen) Generate(ctx generator.GeneratorContext) generato
 	answer := trigTurnList(e.base, turns)
 	limit := 360 * turns
 	return generator.Problem{
-		Question: fmt.Sprintf("Solve \\(%s\\) for \\(0^{\\circ} \\leq x < %d^{\\circ}\\). Enter degrees separated by commas.", e.equation, limit),
+		Question: fmt.Sprintf("Resolva \\(%s\\) para \\(0^{\\circ} \\leq x < %d^{\\circ}\\). Insira os graus separados por vírgulas.", e.equation, limit),
 		Answer:   answer,
-		Explanation: fmt.Sprintf("Dividing by \\(\\cos(x)\\) turns \\(%s\\) into \\(\\tan(x) = %s\\), whose first-turn angle is \\(%d^{\\circ}\\). The tangent repeats every \\(180^{\\circ}\\), so \\([0^{\\circ}, %d^{\\circ})\\) holds the solutions \\(x = %s\\).",
+		Explanation: fmt.Sprintf("Dividir por \\(\\cos(x)\\) transforma \\(%s\\) em \\(\\tan(x) = %s\\), cujo ângulo na primeira volta é \\(%d^{\\circ}\\). A tangente se repete a cada \\(180^{\\circ}\\), então \\([0^{\\circ}, %d^{\\circ})\\) contém as soluções \\(x = %s\\).",
 			e.equation, e.slope, e.base, limit, trigDegreeList(answer)),
 		Facts:     map[string]string{"equation": e.equation, "slope": e.slope, "base": strconv.Itoa(e.base), "turns": strconv.Itoa(turns), "answer": answer},
 		KPOrdinal: o,
@@ -849,15 +849,15 @@ func (g *sinhCoshGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	switch o {
 	case 1:
 		written := []trigQA{
-			{"What is sinh(0)? (enter a number)", "0", "sinh(0) = (e^{0} - e^{-0})/2 = (1 - 1)/2 = 0; \\(\\sinh(x) = (e^{x} - e^{-x})/2\\), the odd part of the exponential function."},
-			{"What is cosh(0)? (enter a number)", "1", "cosh(0) = (e^{0} + e^{-0})/2 = (1 + 1)/2 = 1; \\(\\cosh(x) = (e^{x} + e^{-x})/2\\), the even part of the exponential function."},
-			{"What is \\(\\cosh^{2}(x) - \\sinh^{2}(x)\\)?", "1", "\\(\\cosh^{2}(x) - \\sinh^{2}(x) = 1\\) (the hyperbolic analogue of \\(\\cos^{2}+\\sin^{2}=1\\))."},
-			{"Is \\(\\sinh(x)\\) an even or odd function?", "odd", "\\(\\sinh(-x) = -\\sinh(x)\\), so \\(\\sinh\\) is odd."},
-			{"Is \\(\\cosh(x)\\) an even or odd function?", "even", "\\(\\cosh(-x) = \\cosh(x)\\), so \\(\\cosh\\) is even."},
-			{"What is the derivative of \\(\\sinh(x)\\)?", "cosh(x)", "\\(d/dx \\sinh(x) = \\cosh(x)\\)."},
-			{"What is the derivative of \\(\\cosh(x)\\)?", "sinh(x)", "\\(d/dx \\cosh(x) = \\sinh(x)\\)."},
-			{"What is \\(\\sinh(-x)\\) in terms of \\(\\sinh(x)\\)?", "-sinh(x)", "\\(\\sinh\\) is odd, so the sign comes out."},
-			{"What is \\(\\cosh(-x)\\) in terms of \\(\\cosh(x)\\)?", "cosh(x)", "\\(\\cosh\\) is even, so the value is unchanged."},
+			{"Quanto é sinh(0)? (insira um número)", "0", "sinh(0) = (e^{0} - e^{-0})/2 = (1 - 1)/2 = 0; \\(\\sinh(x) = (e^{x} - e^{-x})/2\\), a parte ímpar da função exponencial."},
+			{"Quanto é cosh(0)? (insira um número)", "1", "cosh(0) = (e^{0} + e^{-0})/2 = (1 + 1)/2 = 1; \\(\\cosh(x) = (e^{x} + e^{-x})/2\\), a parte par da função exponencial."},
+			{"Quanto é \\(\\cosh^{2}(x) - \\sinh^{2}(x)\\)?", "1", "\\(\\cosh^{2}(x) - \\sinh^{2}(x) = 1\\) (o análogo hiperbólico de \\(\\cos^{2}+\\sin^{2}=1\\))."},
+			{"\\(\\sinh(x)\\) é uma função par ou ímpar?", "ímpar", "\\(\\sinh(-x) = -\\sinh(x)\\), então \\(\\sinh\\) é ímpar."},
+			{"\\(\\cosh(x)\\) é uma função par ou ímpar?", "par", "\\(\\cosh(-x) = \\cosh(x)\\), então \\(\\cosh\\) é par."},
+			{"Qual é a derivada de \\(\\sinh(x)\\)?", "cosh(x)", "\\(d/dx \\sinh(x) = \\cosh(x)\\)."},
+			{"Qual é a derivada de \\(\\cosh(x)\\)?", "sinh(x)", "\\(d/dx \\cosh(x) = \\sinh(x)\\)."},
+			{"Quanto é \\(\\sinh(-x)\\) em termos de \\(\\sinh(x)\\)?", "-sinh(x)", "\\(\\sinh\\) é ímpar, então o sinal sai."},
+			{"Quanto é \\(\\cosh(-x)\\) em termos de \\(\\cosh(x)\\)?", "cosh(x)", "\\(\\cosh\\) é par, então o valor não muda."},
 		}
 		if rand.Intn(2) == 0 {
 			e := written[rand.Intn(len(written))]
@@ -866,18 +866,18 @@ func (g *sinhCoshGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		// sinh(ln k) = (k - 1/k)/2, which is rational for every whole k.
 		k := 2 + rand.Intn(11)
 		return trigProb(o,
-			fmt.Sprintf("What is \\(\\sinh(\\ln %d)\\)? Give an exact fraction.", k),
+			fmt.Sprintf("Quanto é \\(\\sinh(\\ln %d)\\)? Dê uma fração exata.", k),
 			trigFrac(k*k-1, 2*k),
 			fmt.Sprintf("\\(\\sinh(\\ln %d) = (e^{\\ln %d} - e^{-\\ln %d})/2 = (%d - 1/%d)/2 = %s\\).", k, k, k, k, k, trigFrac(k*k-1, 2*k)))
 	case 2:
 		written := []trigQA{
-			{"What is \\(\\cosh^{2}(x) - \\sinh^{2}(x)\\)?", "1", "\\(\\cosh^{2}(x) - \\sinh^{2}(x) = 1\\) for every real \\(x\\)."},
-			{"What is the second derivative of \\(\\sinh(x)\\)?", "sinh(x)", "Differentiating \\(\\cosh(x)\\) returns \\(\\sinh(x)\\)."},
-			{"What is the second derivative of \\(\\cosh(x)\\)?", "cosh(x)", "Differentiating \\(\\sinh(x)\\) returns \\(\\cosh(x)\\)."},
-			{"What is the indefinite integral of \\(\\sinh(x)\\)?", "cosh(x)", "Since \\(d/dx \\cosh(x) = \\sinh(x)\\), the integral is \\(\\cosh(x) + c\\)."},
-			{"What is the indefinite integral of \\(\\cosh(x)\\)?", "sinh(x)", "Since \\(d/dx \\sinh(x) = \\cosh(x)\\), the integral is \\(\\sinh(x) + c\\)."},
-			{"What is \\(\\sinh(2x)\\) in terms of \\(\\sinh(x)\\) and \\(\\cosh(x)\\)?", "2*sinh(x)*cosh(x)", "\\(\\sinh(2x) = 2\\sinh(x)\\cosh(x)\\)."},
-			{"What is \\(\\cosh(2x)\\) in terms of \\(\\sinh(x)\\) and \\(\\cosh(x)\\)?", "cosh(x)^2 + sinh(x)^2", "\\(\\cosh(2x) = \\cosh^{2}(x) + \\sinh^{2}(x)\\)."},
+			{"Quanto é \\(\\cosh^{2}(x) - \\sinh^{2}(x)\\)?", "1", "\\(\\cosh^{2}(x) - \\sinh^{2}(x) = 1\\) para todo \\(x\\) real."},
+			{"Qual é a segunda derivada de \\(\\sinh(x)\\)?", "sinh(x)", "Derivar \\(\\cosh(x)\\) resulta em \\(\\sinh(x)\\)."},
+			{"Qual é a segunda derivada de \\(\\cosh(x)\\)?", "cosh(x)", "Derivar \\(\\sinh(x)\\) resulta em \\(\\cosh(x)\\)."},
+			{"Qual é a integral indefinida de \\(\\sinh(x)\\)?", "cosh(x)", "Como \\(d/dx \\cosh(x) = \\sinh(x)\\), a integral é \\(\\cosh(x) + c\\)."},
+			{"Qual é a integral indefinida de \\(\\cosh(x)\\)?", "sinh(x)", "Como \\(d/dx \\sinh(x) = \\cosh(x)\\), a integral é \\(\\sinh(x) + c\\)."},
+			{"Quanto é \\(\\sinh(2x)\\) em termos de \\(\\sinh(x)\\) e \\(\\cosh(x)\\)?", "2*sinh(x)*cosh(x)", "\\(\\sinh(2x) = 2\\sinh(x)\\cosh(x)\\)."},
+			{"Quanto é \\(\\cosh(2x)\\) em termos de \\(\\sinh(x)\\) e \\(\\cosh(x)\\)?", "cosh(x)^2 + sinh(x)^2", "\\(\\cosh(2x) = \\cosh^{2}(x) + \\sinh^{2}(x)\\)."},
 		}
 		if rand.Intn(2) == 0 {
 			e := written[rand.Intn(len(written))]
@@ -887,19 +887,19 @@ func (g *sinhCoshGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		k := 2 + rand.Intn(11)
 		if rand.Intn(2) == 0 {
 			return trigProb(o,
-				fmt.Sprintf("What is the derivative of \\(\\sinh(%dx)\\)?", k),
+				fmt.Sprintf("Qual é a derivada de \\(\\sinh(%dx)\\)?", k),
 				fmt.Sprintf("%d cosh(%dx)", k, k),
-				fmt.Sprintf("The chain rule multiplies by the inner coefficient %d, so the derivative is \\(%d\\cosh(%dx)\\).", k, k, k))
+				fmt.Sprintf("A regra da cadeia multiplica pelo coeficiente interno %d, então a derivada é \\(%d\\cosh(%dx)\\).", k, k, k))
 		}
 		return trigProb(o,
-			fmt.Sprintf("What is the derivative of \\(\\cosh(%dx)\\)?", k),
+			fmt.Sprintf("Qual é a derivada de \\(\\cosh(%dx)\\)?", k),
 			fmt.Sprintf("%d sinh(%dx)", k, k),
-			fmt.Sprintf("The chain rule multiplies by the inner coefficient %d, so the derivative is \\(%d\\sinh(%dx)\\).", k, k, k))
+			fmt.Sprintf("A regra da cadeia multiplica pelo coeficiente interno %d, então a derivada é \\(%d\\sinh(%dx)\\).", k, k, k))
 	default:
 		written := []trigQA{
-			{"What is \\(\\cosh(2x)\\) in terms of \\(\\cosh(x)\\) alone?", "2*cosh(x)^2 - 1", "\\(\\cosh(2x) = 2\\cosh^{2}(x) - 1\\)."},
-			{"What is \\(\\sinh(x+y)\\) in terms of the hyperbolic functions of \\(x\\) and \\(y\\)?", "sinh(x)cosh(y) + cosh(x)sinh(y)", "\\(\\sinh(x+y) = \\sinh(x)\\cosh(y) + \\cosh(x)\\sinh(y)\\)."},
-			{"What is \\(\\cosh(x+y)\\) in terms of the hyperbolic functions of \\(x\\) and \\(y\\)?", "cosh(x)cosh(y) + sinh(x)sinh(y)", "\\(\\cosh(x+y) = \\cosh(x)\\cosh(y) + \\sinh(x)\\sinh(y)\\)."},
+			{"Quanto é \\(\\cosh(2x)\\) em termos apenas de \\(\\cosh(x)\\)?", "2*cosh(x)^2 - 1", "\\(\\cosh(2x) = 2\\cosh^{2}(x) - 1\\)."},
+			{"Quanto é \\(\\sinh(x+y)\\) em termos das funções hiperbólicas de \\(x\\) e \\(y\\)?", "sinh(x)cosh(y) + cosh(x)sinh(y)", "\\(\\sinh(x+y) = \\sinh(x)\\cosh(y) + \\cosh(x)\\sinh(y)\\)."},
+			{"Quanto é \\(\\cosh(x+y)\\) em termos das funções hiperbólicas de \\(x\\) e \\(y\\)?", "cosh(x)cosh(y) + sinh(x)sinh(y)", "\\(\\cosh(x+y) = \\cosh(x)\\cosh(y) + \\sinh(x)\\sinh(y)\\)."},
 		}
 		if rand.Intn(4) == 0 {
 			e := written[rand.Intn(len(written))]
@@ -911,14 +911,14 @@ func (g *sinhCoshGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		switch rand.Intn(2) {
 		case 0:
 			return trigProb(o,
-				fmt.Sprintf("What is \\(\\cosh(\\ln %d)\\)? Give an exact fraction.", k),
+				fmt.Sprintf("Quanto é \\(\\cosh(\\ln %d)\\)? Dê uma fração exata.", k),
 				trigFrac(k*k+1, 2*k),
 				fmt.Sprintf("\\(\\cosh(\\ln %d) = (%d + 1/%d)/2 = %s\\).", k, k, k, trigFrac(k*k+1, 2*k)))
 		default:
 			sinhPart := trigFrac(k*k-1, 2*k)
 			coshPart := trigFrac(k*k+1, 2*k)
 			return trigProb(o,
-				fmt.Sprintf("If \\(\\sinh x = %s\\) and \\(\\cosh x = %s\\), what is \\(\\cosh(2x)\\)? Give an exact fraction.", sinhPart, coshPart),
+				fmt.Sprintf("Se \\(\\sinh x = %s\\) e \\(\\cosh x = %s\\), quanto é \\(\\cosh(2x)\\)? Dê uma fração exata.", sinhPart, coshPart),
 				trigFrac(k*k*k*k+1, 2*k*k),
 				fmt.Sprintf("\\(\\cosh(2x) = \\cosh^{2}(x) + \\sinh^{2}(x) = %s\\).", trigFrac(k*k*k*k+1, 2*k*k)))
 		}
@@ -933,14 +933,14 @@ func (g *tanhCothGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	switch o {
 	case 1:
 		written := []trigQA{
-			{"What is the definition of \\(\\tanh(x)\\)?", "sinh(x)/cosh(x)", "\\(\\tanh(x) = \\sinh(x)/\\cosh(x) = (e^{x} - e^{-x})/(e^{x} + e^{-x})\\)."},
-			{"What is \\(\\tanh(0)\\)?", "0", "\\(\\tanh(0) = \\sinh(0)/\\cosh(0) = 0/1 = 0\\)."},
-			{"As \\(x \\to \\infty\\), \\(\\tanh(x)\\) approaches what value?", "1", "\\(\\lim_{x\\to\\infty} \\tanh(x) = 1\\) because \\(e^{x}\\) dominates \\(e^{-x}\\)."},
-			{"As \\(x \\to -\\infty\\), \\(\\tanh(x)\\) approaches what value?", "-1", "\\(\\lim_{x\\to-\\infty} \\tanh(x) = -1\\) because \\(e^{-x}\\) dominates \\(e^{x}\\)."},
-			{"How many horizontal asymptotes does \\(y = \\tanh(x)\\) have? (enter a number)", "2", "\\(\\tanh(x)\\) maps real numbers to the open interval \\((-1, 1)\\), with horizontal asymptotes \\(y = 1\\) and \\(y = -1\\)."},
-			{"Is \\(\\tanh(x)\\) an even or odd function?", "odd", "\\(\\tanh(-x) = -\\tanh(x)\\), so \\(\\tanh\\) is odd."},
-			{"What is \\(\\tanh(-x)\\) in terms of \\(\\tanh(x)\\)?", "-tanh(x)", "\\(\\tanh\\) is odd, so the sign comes out."},
-			{"What is the limit of \\(\\tanh(x)\\) as \\(x \\to 0\\)?", "0", "The hyperbolic tangent is continuous at the origin and \\(\\tanh(0) = 0\\)."},
+			{"Qual é a definição de \\(\\tanh(x)\\)?", "sinh(x)/cosh(x)", "\\(\\tanh(x) = \\sinh(x)/\\cosh(x) = (e^{x} - e^{-x})/(e^{x} + e^{-x})\\)."},
+			{"Quanto é \\(\\tanh(0)\\)?", "0", "\\(\\tanh(0) = \\sinh(0)/\\cosh(0) = 0/1 = 0\\)."},
+			{"Quando \\(x \\to \\infty\\), \\(\\tanh(x)\\) se aproxima de qual valor?", "1", "\\(\\lim_{x\\to\\infty} \\tanh(x) = 1\\) porque \\(e^{x}\\) domina \\(e^{-x}\\)."},
+			{"Quando \\(x \\to -\\infty\\), \\(\\tanh(x)\\) se aproxima de qual valor?", "-1", "\\(\\lim_{x\\to-\\infty} \\tanh(x) = -1\\) porque \\(e^{-x}\\) domina \\(e^{x}\\)."},
+			{"Quantas assíntotas horizontais tem \\(y = \\tanh(x)\\)? (digite um número)", "2", "\\(\\tanh(x)\\) leva os números reais ao intervalo aberto \\((-1, 1)\\), com assíntotas horizontais \\(y = 1\\) e \\(y = -1\\)."},
+			{"\\(\\tanh(x)\\) é uma função par ou ímpar?", "ímpar", "\\(\\tanh(-x) = -\\tanh(x)\\), então \\(\\tanh\\) é ímpar."},
+			{"Quanto é \\(\\tanh(-x)\\) em termos de \\(\\tanh(x)\\)?", "-tanh(x)", "\\(\\tanh\\) é ímpar, então o sinal sai."},
+			{"Qual é o limite de \\(\\tanh(x)\\) quando \\(x \\to 0\\)?", "0", "A tangente hiperbólica é contínua na origem e \\(\\tanh(0) = 0\\)."},
 		}
 		if rand.Intn(2) == 0 {
 			e := written[rand.Intn(len(written))]
@@ -949,18 +949,18 @@ func (g *tanhCothGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		// tanh(ln k) = (k^2-1)/(k^2+1), which is rational for every whole k.
 		k := 2 + rand.Intn(11)
 		return trigProb(o,
-			fmt.Sprintf("What is \\(\\tanh(\\ln %d)\\)? Give an exact fraction.", k),
+			fmt.Sprintf("Quanto é \\(\\tanh(\\ln %d)\\)? Dê uma fração exata.", k),
 			trigFrac(k*k-1, k*k+1),
 			fmt.Sprintf("\\(\\tanh(\\ln %d) = (%d - 1/%d)/(%d + 1/%d) = %s\\).", k, k, k, k, k, trigFrac(k*k-1, k*k+1)))
 	case 2:
 		written := []trigQA{
-			{"What is the definition of \\(\\coth(x)\\)?", "cosh(x)/sinh(x)", "\\(\\coth(x) = \\cosh(x)/\\sinh(x) = 1/\\tanh(x)\\)."},
-			{"What is \\(\\coth(x)\\) at \\(x = 0\\)?", "undefined", "\\(\\sinh(0) = 0\\), so \\(\\coth\\) has a vertical asymptote at the origin and no value there."},
-			{"At which \\(x\\) in \\((-1, 1)\\) is \\(\\coth(x)\\) undefined? (enter a number)", "0", "\\(\\coth\\) is undefined only where \\(\\sinh(x) = 0\\), which is the single point \\(x = 0\\) in that interval."},
-			{"Is \\(\\coth(x)\\) an even or odd function?", "odd", "\\(\\coth(-x) = -\\coth(x)\\), so \\(\\coth\\) is odd."},
-			{"As \\(x \\to \\infty\\), \\(\\coth(x)\\) approaches what value?", "1", "Both \\(\\cosh(x)\\) and \\(\\sinh(x)\\) grow like \\(e^{x}/2\\), so their ratio tends to 1."},
-			{"As \\(x \\to 0^{+}\\), \\(\\coth(x)\\) approaches what value?", "+infinity", "The numerator tends to 1 while the denominator tends to zero from above."},
-			{"What is \\(1 - \\coth^{2}(x)\\)?", "-csch(x)^2", "\\(\\coth^{2}(x) - 1 = \\operatorname{csch}^{2}(x)\\), so \\(1 - \\coth^{2}(x) = -\\operatorname{csch}^{2}(x)\\)."},
+			{"Qual é a definição de \\(\\coth(x)\\)?", "cosh(x)/sinh(x)", "\\(\\coth(x) = \\cosh(x)/\\sinh(x) = 1/\\tanh(x)\\)."},
+			{"Qual é o valor de \\(\\coth(x)\\) em \\(x = 0\\)?", "indefinido", "\\(\\sinh(0) = 0\\), então \\(\\coth\\) tem uma assíntota vertical na origem e não tem valor nesse ponto."},
+			{"Em qual \\(x\\) em \\((-1, 1)\\) a função \\(\\coth(x)\\) é indefinida? (digite um número)", "0", "\\(\\coth\\) é indefinida apenas onde \\(\\sinh(x) = 0\\), que é o único ponto \\(x = 0\\) nesse intervalo."},
+			{"\\(\\coth(x)\\) é uma função par ou ímpar?", "ímpar", "\\(\\coth(-x) = -\\coth(x)\\), então \\(\\coth\\) é ímpar."},
+			{"Quando \\(x \\to \\infty\\), \\(\\coth(x)\\) se aproxima de qual valor?", "1", "Tanto \\(\\cosh(x)\\) quanto \\(\\sinh(x)\\) crescem como \\(e^{x}/2\\), então a razão entre eles tende a 1."},
+			{"Quando \\(x \\to 0^{+}\\), \\(\\coth(x)\\) se aproxima de qual valor?", "+infinito", "O numerador tende a 1 enquanto o denominador tende a zero por valores positivos."},
+			{"Qual é o valor de \\(1 - \\coth^{2}(x)\\)?", "-csch(x)^2", "\\(\\coth^{2}(x) - 1 = \\operatorname{csch}^{2}(x)\\), então \\(1 - \\coth^{2}(x) = -\\operatorname{csch}^{2}(x)\\)."},
 		}
 		if rand.Intn(2) == 0 {
 			e := written[rand.Intn(len(written))]
@@ -968,16 +968,16 @@ func (g *tanhCothGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		}
 		k := 2 + rand.Intn(11)
 		return trigProb(o,
-			fmt.Sprintf("What is \\(\\coth(\\ln %d)\\)? Give an exact fraction.", k),
+			fmt.Sprintf("Qual é o valor de \\(\\coth(\\ln %d)\\)? Dê uma fração exata.", k),
 			trigFrac(k*k+1, k*k-1),
 			fmt.Sprintf("\\(\\coth(\\ln %d) = (%d + 1/%d)/(%d - 1/%d) = %s\\).", k, k, k, k, k, trigFrac(k*k+1, k*k-1)))
 	default:
 		written := []trigQA{
-			{"What is \\(1 - \\tanh^{2}(x)\\)?", "sech(x)^2", "\\(1 - \\tanh^{2}(x) = \\operatorname{sech}^{2}(x) = 1/\\cosh^{2}(x)\\)."},
-			{"What is \\(\\tanh(x+y)\\) in terms of \\(\\tanh(x)\\) and \\(\\tanh(y)\\)?", "(tanh(x)+tanh(y))/(1+tanh(x)tanh(y))", "\\(\\tanh(x+y) = \\frac{\\tanh(x)+\\tanh(y)}{1+\\tanh(x)\\tanh(y)}\\)."},
-			{"What is \\(\\coth(x+y)\\) in terms of \\(\\coth(x)\\) and \\(\\coth(y)\\)?", "(coth(x)coth(y)+1)/(coth(x)+coth(y))", "\\(\\coth(x+y) = \\frac{\\coth(x)\\coth(y)+1}{\\coth(x)+\\coth(y)}\\)."},
-			{"What is the derivative of \\(\\tanh(x)\\)?", "sech(x)^2", "\\(d/dx \\tanh(x) = \\operatorname{sech}^{2}(x)\\)."},
-			{"What is the derivative of \\(\\coth(x)\\)?", "-csch(x)^2", "\\(d/dx \\coth(x) = -\\operatorname{csch}^{2}(x)\\)."},
+			{"Qual é o valor de \\(1 - \\tanh^{2}(x)\\)?", "sech(x)^2", "\\(1 - \\tanh^{2}(x) = \\operatorname{sech}^{2}(x) = 1/\\cosh^{2}(x)\\)."},
+			{"Qual é o valor de \\(\\tanh(x+y)\\) em termos de \\(\\tanh(x)\\) e \\(\\tanh(y)\\)?", "(tanh(x)+tanh(y))/(1+tanh(x)tanh(y))", "\\(\\tanh(x+y) = \\frac{\\tanh(x)+\\tanh(y)}{1+\\tanh(x)\\tanh(y)}\\)."},
+			{"Qual é o valor de \\(\\coth(x+y)\\) em termos de \\(\\coth(x)\\) e \\(\\coth(y)\\)?", "(coth(x)coth(y)+1)/(coth(x)+coth(y))", "\\(\\coth(x+y) = \\frac{\\coth(x)\\coth(y)+1}{\\coth(x)+\\coth(y)}\\)."},
+			{"Qual é a derivada de \\(\\tanh(x)\\)?", "sech(x)^2", "\\(d/dx \\tanh(x) = \\operatorname{sech}^{2}(x)\\)."},
+			{"Qual é a derivada de \\(\\coth(x)\\)?", "-csch(x)^2", "\\(d/dx \\coth(x) = -\\operatorname{csch}^{2}(x)\\)."},
 		}
 		if rand.Intn(4) == 0 {
 			e := written[rand.Intn(len(written))]
@@ -988,14 +988,14 @@ func (g *tanhCothGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		k := 2 + rand.Intn(11)
 		if rand.Intn(2) == 0 {
 			return trigProb(o,
-				fmt.Sprintf("What is the derivative of \\(\\tanh(%dx)\\)?", k),
+				fmt.Sprintf("Qual é a derivada de \\(\\tanh(%dx)\\)?", k),
 				fmt.Sprintf("%d sech(%dx)^2", k, k),
-				fmt.Sprintf("The chain rule multiplies by the inner coefficient %d, so the derivative is \\(%d\\operatorname{sech}^{2}(%dx)\\).", k, k, k))
+				fmt.Sprintf("A regra da cadeia multiplica pelo coeficiente interno %d, então a derivada é \\(%d\\operatorname{sech}^{2}(%dx)\\).", k, k, k))
 		}
 		return trigProb(o,
-			fmt.Sprintf("What is the derivative of \\(\\coth(%dx)\\)?", k),
+			fmt.Sprintf("Qual é a derivada de \\(\\coth(%dx)\\)?", k),
 			fmt.Sprintf("-%d csch(%dx)^2", k, k),
-			fmt.Sprintf("The chain rule multiplies by the inner coefficient %d and the derivative of coth is negative, so the answer is \\(-%d\\operatorname{csch}^{2}(%dx)\\).", k, k, k))
+			fmt.Sprintf("A regra da cadeia multiplica pelo coeficiente interno %d e a derivada de coth é negativa, então a resposta é \\(-%d\\operatorname{csch}^{2}(%dx)\\).", k, k, k))
 	}
 }
 
@@ -1007,10 +1007,10 @@ func (g *trigIdentGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	switch o {
 	case 1:
 		written := []trigQA{
-			{"Simplify \\(\\sin^{2}(x) + \\cos^{2}(x)\\).", "1", "\\(\\sin^{2}(x) + \\cos^{2}(x) = 1\\) (the Pythagorean identity)."},
-			{"Simplify \\(1 + \\cot^{2}(x)\\).", "csc(x)^2", "\\(1 + \\cot^{2}(x) = \\csc^{2}(x)\\), derived from \\(\\sin^{2}+\\cos^{2}=1\\) divided by \\(\\sin^{2}\\)."},
-			{"Simplify \\(1 + \\tan^{2}(x)\\).", "sec(x)^2", "\\(1 + \\tan^{2}(x) = \\sec^{2}(x)\\), derived from \\(\\sin^{2}+\\cos^{2}=1\\) divided by \\(\\cos^{2}\\)."},
-			{"What is 1 + tan(x)^2 at x = 45 degrees? (enter a number)", "2", "At 45 degrees, tan = 1, so 1 + tan^2 = 1 + 1 = 2; in general \\(1 + \\tan^{2}(x) = \\sec^{2}(x)\\), derived from \\(\\sin^{2}+\\cos^{2}=1\\) divided by \\(\\cos^{2}\\)."},
+			{"Simplifique \\(\\sin^{2}(x) + \\cos^{2}(x)\\).", "1", "\\(\\sin^{2}(x) + \\cos^{2}(x) = 1\\) (a identidade fundamental)."},
+			{"Simplifique \\(1 + \\cot^{2}(x)\\).", "csc(x)^2", "\\(1 + \\cot^{2}(x) = \\csc^{2}(x)\\), obtida de \\(\\sin^{2}+\\cos^{2}=1\\) dividida por \\(\\sin^{2}\\)."},
+			{"Simplifique \\(1 + \\tan^{2}(x)\\).", "sec(x)^2", "\\(1 + \\tan^{2}(x) = \\sec^{2}(x)\\), derivada de \\(\\sin^{2}+\\cos^{2}=1\\) dividida por \\(\\cos^{2}\\)."},
+			{"Qual é o valor de 1 + tan(x)^2 em x = 45 graus? (insira um número)", "2", "A 45 graus, tan = 1, então 1 + tan^2 = 1 + 1 = 2; em geral \\(1 + \\tan^{2}(x) = \\sec^{2}(x)\\), derivada de \\(\\sin^{2}+\\cos^{2}=1\\) dividida por \\(\\cos^{2}\\)."},
 		}
 		if rand.Intn(3) == 0 {
 			e := written[rand.Intn(len(written))]
@@ -1020,17 +1020,17 @@ func (g *trigIdentGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		// an exact rational square rather than a rounded decimal.
 		a, b, c := pythagoreanPair(9)
 		return trigProb(o,
-			fmt.Sprintf("If \\(\\sin(x) = %d/%d\\) and \\(x\\) is acute, what is \\(\\cos^{2}(x)\\)? Give an exact fraction.", a, c),
+			fmt.Sprintf("Se \\(\\sin(x) = %d/%d\\) e \\(x\\) é agudo, qual é \\(\\cos^{2}(x)\\)? Dê uma fração exata.", a, c),
 			trigFrac(b*b, c*c),
-			fmt.Sprintf("\\(\\cos^{2}(x) = 1 - \\sin^{2}(x) = 1 - %d/%d = %d/%d\\), which reduces to %s.",
+			fmt.Sprintf("\\(\\cos^{2}(x) = 1 - \\sin^{2}(x) = 1 - %d/%d = %d/%d\\), que se reduz a %s.",
 				a*a, c*c, c*c-a*a, c*c, trigFrac(b*b, c*c)))
 	case 2:
 		written := []trigQA{
-			{"What is \\(\\sin(-x)\\) in terms of \\(\\sin(x)\\)?", "-sin(x)", "\\(\\sin(-x) = -\\sin(x)\\) (sine is odd)."},
-			{"What is \\(\\cos(-x)\\) in terms of \\(\\cos(x)\\)?", "cos(x)", "\\(\\cos(-x) = \\cos(x)\\) (cosine is even)."},
-			{"What is \\(\\sin(2x)\\) in terms of \\(\\sin(x)\\) and \\(\\cos(x)\\)?", "2*sin(x)*cos(x)", "\\(\\sin(2x) = 2\\sin(x)\\cos(x)\\) (double angle formula)."},
-			{"What is cos(2x) at x = 90 degrees? (enter a number)", "-1", "cos(180 degrees) = -1; in general \\(\\cos(2x) = 2\\cos^{2}(x) - 1 = \\cos^{2}(x) - \\sin^{2}(x) = 1 - 2\\sin^{2}(x)\\)."},
-			{"What is \\(\\cos(2x)\\) in terms of \\(\\cos(x)\\) alone?", "2*cos(x)^2 - 1", "\\(\\cos(2x) = 2\\cos^{2}(x) - 1\\)."},
+			{"Qual é \\(\\sin(-x)\\) em termos de \\(\\sin(x)\\)?", "-sin(x)", "\\(\\sin(-x) = -\\sin(x)\\) (o seno é ímpar)."},
+			{"Qual é \\(\\cos(-x)\\) em termos de \\(\\cos(x)\\)?", "cos(x)", "\\(\\cos(-x) = \\cos(x)\\) (o cosseno é par)."},
+			{"Qual é \\(\\sin(2x)\\) em termos de \\(\\sin(x)\\) e \\(\\cos(x)\\)?", "2*sin(x)*cos(x)", "\\(\\sin(2x) = 2\\sin(x)\\cos(x)\\) (fórmula do arco duplo)."},
+			{"Qual é o valor de cos(2x) em x = 90 graus? (insira um número)", "-1", "cos(180 graus) = -1; em geral \\(\\cos(2x) = 2\\cos^{2}(x) - 1 = \\cos^{2}(x) - \\sin^{2}(x) = 1 - 2\\sin^{2}(x)\\)."},
+			{"Qual é \\(\\cos(2x)\\) em termos apenas de \\(\\cos(x)\\)?", "2*cos(x)^2 - 1", "\\(\\cos(2x) = 2\\cos^{2}(x) - 1\\)."},
 		}
 		if rand.Intn(3) == 0 {
 			e := written[rand.Intn(len(written))]
@@ -1038,17 +1038,17 @@ func (g *trigIdentGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		}
 		a, b, c := pythagoreanPair(9)
 		return trigProb(o,
-			fmt.Sprintf("If \\(\\sin(x) = %d/%d\\) and \\(x\\) is acute, what is \\(\\sin(2x)\\)? Give an exact fraction.", a, c),
+			fmt.Sprintf("Se \\(\\sin(x) = %d/%d\\) e \\(x\\) é agudo, qual é \\(\\sin(2x)\\)? Dê uma fração exata.", a, c),
 			trigFrac(2*a*b, c*c),
-			fmt.Sprintf("\\(\\sin(2x) = 2\\sin(x)\\cos(x)\\), and the triple gives \\(\\cos(x) = %d/%d\\), so the product is \\(2 \\cdot %d/%d \\cdot %d/%d = %s\\).",
+			fmt.Sprintf("\\(\\sin(2x) = 2\\sin(x)\\cos(x)\\), e o triplo dá \\(\\cos(x) = %d/%d\\), então o produto é \\(2 \\cdot %d/%d \\cdot %d/%d = %s\\).",
 				b, c, a, c, b, c, trigFrac(2*a*b, c*c)))
 	default:
 		written := []trigQA{
-			{"Simplify \\(\\sin(x)\\cos(y) + \\cos(x)\\sin(y)\\).", "sin(x+y)", "\\(\\sin(x+y) = \\sin(x)\\cos(y) + \\cos(x)\\sin(y)\\) (addition formula)."},
-			{"Simplify \\(\\cos(x)\\cos(y) - \\sin(x)\\sin(y)\\).", "cos(x+y)", "\\(\\cos(x+y) = \\cos(x)\\cos(y) - \\sin(x)\\sin(y)\\) (addition formula)."},
-			{"Simplify \\(\\sin(x)\\cos(y) - \\cos(x)\\sin(y)\\).", "sin(x-y)", "\\(\\sin(x-y) = \\sin(x)\\cos(y) - \\cos(x)\\sin(y)\\)."},
-			{"Simplify \\(\\cos(x)\\cos(y) + \\sin(x)\\sin(y)\\).", "cos(x-y)", "\\(\\cos(x-y) = \\cos(x)\\cos(y) + \\sin(x)\\sin(y)\\)."},
-			{"What is \\(\\tan(2x)\\) in terms of \\(\\tan(x)\\)?", "2*tan(x)/(1-tan(x)^2)", "\\(\\tan(2x) = \\frac{2\\tan(x)}{1-\\tan^{2}(x)}\\)."},
+			{"Simplifique \\(\\sin(x)\\cos(y) + \\cos(x)\\sin(y)\\).", "sin(x+y)", "\\(\\sin(x+y) = \\sin(x)\\cos(y) + \\cos(x)\\sin(y)\\) (fórmula de adição)."},
+			{"Simplifique \\(\\cos(x)\\cos(y) - \\sin(x)\\sin(y)\\).", "cos(x+y)", "\\(\\cos(x+y) = \\cos(x)\\cos(y) - \\sin(x)\\sin(y)\\) (fórmula de adição)."},
+			{"Simplifique \\(\\sin(x)\\cos(y) - \\cos(x)\\sin(y)\\).", "sin(x-y)", "\\(\\sin(x-y) = \\sin(x)\\cos(y) - \\cos(x)\\sin(y)\\)."},
+			{"Simplifique \\(\\cos(x)\\cos(y) + \\sin(x)\\sin(y)\\).", "cos(x-y)", "\\(\\cos(x-y) = \\cos(x)\\cos(y) + \\sin(x)\\sin(y)\\)."},
+			{"Qual é \\(\\tan(2x)\\) em termos de \\(\\tan(x)\\)?", "2*tan(x)/(1-tan(x)^2)", "\\(\\tan(2x) = \\frac{2\\tan(x)}{1-\\tan^{2}(x)}\\)."},
 		}
 		if rand.Intn(3) == 0 {
 			e := written[rand.Intn(len(written))]
@@ -1056,7 +1056,7 @@ func (g *trigIdentGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		}
 		a, b, c := pythagoreanPair(9)
 		return trigProb(o,
-			fmt.Sprintf("If \\(\\sin(x) = %d/%d\\) and \\(x\\) is acute, what is \\(\\cos(2x)\\)? Give an exact fraction.", a, c),
+			fmt.Sprintf("Se \\(\\sin(x) = %d/%d\\) e \\(x\\) é agudo, qual é \\(\\cos(2x)\\)? Dê uma fração exata.", a, c),
 			trigFrac(b*b-a*a, c*c),
 			fmt.Sprintf("\\(\\cos(2x) = \\cos^{2}(x) - \\sin^{2}(x) = %d/%d - %d/%d = %s\\).",
 				b*b, c*c, a*a, c*c, trigFrac(b*b-a*a, c*c)))
@@ -1071,10 +1071,10 @@ func (g *trigIneqGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	switch o {
 	case 1:
 		written := []trigQA{
-			{"What is the maximum value of \\(\\sin(x)\\)?", "1", "The maximum of \\(\\sin(x)\\) is 1, achieved at \\(x = 90^{\\circ}\\)."},
-			{"What is the minimum value of \\(\\sin(x)\\)?", "-1", "The minimum of \\(\\sin(x)\\) is -1, achieved at \\(x = 270^{\\circ}\\)."},
-			{"What is the maximum value of \\(\\cos(x)\\)?", "1", "The maximum of \\(\\cos(x)\\) is 1, achieved at \\(x = 0^{\\circ}\\)."},
-			{"What is the minimum value of \\(\\cos(x)\\)?", "-1", "The minimum of \\(\\cos(x)\\) is -1, achieved at \\(x = 180^{\\circ}\\)."},
+			{"Qual é o valor máximo de \\(\\sin(x)\\)?", "1", "O máximo de \\(\\sin(x)\\) é 1, atingido em \\(x = 90^{\\circ}\\)."},
+			{"Qual é o valor mínimo de \\(\\sin(x)\\)?", "-1", "O mínimo de \\(\\sin(x)\\) é -1, atingido em \\(x = 270^{\\circ}\\)."},
+			{"Qual é o valor máximo de \\(\\cos(x)\\)?", "1", "O máximo de \\(\\cos(x)\\) é 1, atingido em \\(x = 0^{\\circ}\\)."},
+			{"Qual é o valor mínimo de \\(\\cos(x)\\)?", "-1", "O mínimo de \\(\\cos(x)\\) é -1, atingido em \\(x = 180^{\\circ}\\)."},
 		}
 		if rand.Intn(2) == 0 {
 			e := written[rand.Intn(len(written))]
@@ -1086,24 +1086,24 @@ func (g *trigIneqGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		switch rand.Intn(4) {
 		case 0:
 			return trigProb(o,
-				fmt.Sprintf("What is the maximum value of \\(y = %d + \\sin(x)\\)?", k),
+				fmt.Sprintf("Qual é o valor máximo de \\(y = %d + \\sin(x)\\)?", k),
 				strconv.Itoa(k+1),
-				fmt.Sprintf("The sine never exceeds 1, so the maximum is \\(%d + 1 = %d\\).", k, k+1))
+				fmt.Sprintf("O seno nunca ultrapassa 1, então o máximo é \\(%d + 1 = %d\\).", k, k+1))
 		case 1:
 			return trigProb(o,
-				fmt.Sprintf("What is the minimum value of \\(y = %d + \\cos(x)\\)?", k),
+				fmt.Sprintf("Qual é o valor mínimo de \\(y = %d + \\cos(x)\\)?", k),
 				strconv.Itoa(k-1),
-				fmt.Sprintf("The cosine never drops below -1, so the minimum is \\(%d - 1 = %d\\).", k, k-1))
+				fmt.Sprintf("O cosseno nunca fica abaixo de -1, então o mínimo é \\(%d - 1 = %d\\).", k, k-1))
 		case 2:
 			return trigProb(o,
-				fmt.Sprintf("What is the maximum value of \\(y = %d\\sin(x)\\)?", k),
+				fmt.Sprintf("Qual é o valor máximo de \\(y = %d\\sin(x)\\)?", k),
 				strconv.Itoa(k),
-				fmt.Sprintf("The positive coefficient scales the peak of the sine, so the maximum is %d.", k))
+				fmt.Sprintf("O coeficiente positivo amplia o pico do seno, então o máximo é %d.", k))
 		default:
 			return trigProb(o,
-				fmt.Sprintf("What is the minimum value of \\(y = -%d\\cos(x)\\)?", k),
+				fmt.Sprintf("Qual é o valor mínimo de \\(y = -%d\\cos(x)\\)?", k),
 				strconv.Itoa(-k),
-				fmt.Sprintf("The cosine reaches 1 at the origin, so \\(-%d\\cos(x)\\) reaches \\(-%d\\) there.", k, k))
+				fmt.Sprintf("O cosseno atinge 1 na origem, então \\(-%d\\cos(x)\\) atinge \\(-%d\\) ali.", k, k))
 		}
 	case 2:
 		fn := []string{"\\sin", "\\cos", "\\tan"}[rand.Intn(3)]
@@ -1120,14 +1120,14 @@ func (g *trigIneqGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		default:
 			positive = angle < 90 || (angle > 180 && angle < 270)
 		}
-		word := "negative"
+		word := "negativo"
 		if positive {
-			word = "positive"
+			word = "positivo"
 		}
 		return generator.Problem{
-			Question:    fmt.Sprintf("For \\(x = %d^{\\circ}\\), is \\(%s(x)\\) positive or negative?", angle, fn),
+			Question:    fmt.Sprintf("Para \\(x = %d^{\\circ}\\), \\(%s(x)\\) é positivo ou negativo?", angle, fn),
 			Answer:      word,
-			Explanation: fmt.Sprintf("An angle of \\(%d^{\\circ}\\) terminates in quadrant %d, where \\(%s\\) is %s. The sign of a trigonometric function is fixed by the quadrant, not by the size of the angle.", angle, angle/90+1, strings.TrimPrefix(fn, "\\"), word),
+			Explanation: fmt.Sprintf("Um ângulo de \\(%d^{\\circ}\\) termina no quadrante %d, onde \\(%s\\) é %s. O sinal de uma função trigonométrica é determinado pelo quadrante, não pelo tamanho do ângulo.", angle, angle/90+1, strings.TrimPrefix(fn, "\\"), word),
 			Facts:       map[string]string{"fn": fn, "angle": strconv.Itoa(angle), "answer": word},
 			KPOrdinal:   o,
 		}
@@ -1153,9 +1153,9 @@ func (g *trigIneqGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		}
 		e := pool[rand.Intn(len(pool))]
 		return generator.Problem{
-			Question:    fmt.Sprintf("For \\(%d^{\\circ} < x < %d^{\\circ}\\), is \\(%s(x)\\) increasing, decreasing or neither?", e.lo, e.hi, e.fn),
+			Question:    fmt.Sprintf("Para \\(%d^{\\circ} < x < %d^{\\circ}\\), \\(%s(x)\\) é crescente, decrescente ou nenhum dos dois?", e.lo, e.hi, e.fn),
 			Answer:      e.behavior,
-			Explanation: fmt.Sprintf("On \\((%d^{\\circ}, %d^{\\circ})\\), \\(%s(x)\\) is %s. The sign of the derivative decides the direction, and a curve that turns inside the interval is neither increasing nor decreasing over the whole of it.", e.lo, e.hi, e.fn, e.behavior),
+			Explanation: fmt.Sprintf("Em \\((%d^{\\circ}, %d^{\\circ})\\), \\(%s(x)\\) é %s. O sinal da derivada decide a direção, e uma curva que muda de sentido dentro do intervalo não é crescente nem decrescente em todo ele.", e.lo, e.hi, e.fn, e.behavior),
 			Facts:       map[string]string{"fn": e.fn, "lo": strconv.Itoa(e.lo), "hi": strconv.Itoa(e.hi), "answer": e.behavior},
 			KPOrdinal:   o,
 		}
@@ -1177,16 +1177,16 @@ type funcEntry struct {
 // A word cannot survive the math field: report #198 recorded a whole sentence
 // with every space stripped. Numeric answers are left as typed input.
 var functionChoices = map[string][]string{
-	"odd":           {"odd", "even", "neither"},
-	"even":          {"odd", "even", "neither"},
-	"neither":       {"odd", "even", "neither"},
+	"odd":           {"ímpar", "par", "neither"},
+	"even":          {"ímpar", "par", "neither"},
+	"neither":       {"ímpar", "par", "neither"},
 	"increasing":    {"increasing", "decreasing", "neither"},
 	"decreasing":    {"increasing", "decreasing", "neither"},
-	"all reals":     {"all reals", "[-1, 1]", "[0, pi]", "(-pi/2, pi/2)"},
-	"[-pi/2,pi/2]":  {"[-pi/2,pi/2]", "[-1, 1]", "[0, pi]", "all reals"},
-	"[-pi/2, pi/2]": {"[-pi/2, pi/2]", "[-1, 1]", "[0, pi]", "all reals"},
-	"[0, pi]":       {"[0, pi]", "[-1, 1]", "all reals", "(-pi/2, pi/2)"},
-	"(0, pi)":       {"(0, pi)", "[-1, 1]", "all reals", "[0, pi]"},
+	"all reals":     {"todos os reais", "[-1, 1]", "[0, pi]", "(-pi/2, pi/2)"},
+	"[-pi/2,pi/2]":  {"[-pi/2,pi/2]", "[-1, 1]", "[0, pi]", "todos os reais"},
+	"[-pi/2, pi/2]": {"[-pi/2, pi/2]", "[-1, 1]", "[0, pi]", "todos os reais"},
+	"[0, pi]":       {"[0, pi]", "[-1, 1]", "todos os reais", "(-pi/2, pi/2)"},
+	"(0, pi)":       {"(0, pi)", "[-1, 1]", "todos os reais", "[0, pi]"},
 }
 
 func funcPool(ctx generator.GeneratorContext, easy, hard []funcEntry) generator.Problem {
@@ -1197,7 +1197,7 @@ func funcPool(ctx generator.GeneratorContext, easy, hard []funcEntry) generator.
 	}
 	e := pool[rand.Intn(len(pool))]
 	if options, ok := functionChoices[e.answer]; ok {
-		p := generator.MultipleChoice(strings.ReplaceAll(e.question, " (type one word)", ""), e.answer, options...)
+		p := generator.MultipleChoice(strings.ReplaceAll(e.question, " (digite uma palavra)", ""), e.answer, options...)
 		p.Explanation = e.exp
 		return p
 	}
@@ -1209,20 +1209,20 @@ type sineFuncGen struct{}
 
 func (g *sineFuncGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	easy := []funcEntry{
-		{"What is the period of \\(y = \\sin(x)\\)? (type like 2pi)", "2pi", "The sine wave repeats every \\(2\\pi\\) radians."},
-		{"What is the maximum value of \\(y = \\sin(x)\\)? (enter a number)", "1", "The sine function oscillates between -1 and 1; the maximum is 1."},
-		{"What is the minimum value of \\(y = \\sin(x)\\)? (enter a number)", "-1", "The sine function oscillates between -1 and 1; the minimum is -1."},
-		{"What is \\(\\sin(0)\\)? (enter a number)", "0", "\\(\\sin(0) = 0\\): the wave starts at the origin."},
-		{"Is \\(\\sin(x)\\) odd, even, or neither? (type one word)", "odd", "\\(\\sin(-x) = -\\sin(x)\\), so sine is odd."},
-		{"What is the derivative of \\(\\sin(x)\\)?", "cos(x)", "\\(d/dx \\sin(x) = \\cos(x)\\)."},
-		{"What is the indefinite integral of \\(\\sin(x)\\)?", "-cos(x)", "Since \\(d/dx(-\\cos(x)) = \\sin(x)\\), the integral is \\(-\\cos(x) + c\\)."},
-		{"What is the limit of \\(\\sin(x)/x\\) as \\(x \\to 0\\)? (enter a number)", "1", "Near the origin the sine curve matches \\(y = x\\), so the ratio tends to 1."},
+		{"Qual é o período de \\(y = \\sin(x)\\)? (digite como 2pi)", "2pi", "A onda senoidal se repete a cada \\(2\\pi\\) radianos."},
+		{"Qual é o valor máximo de \\(y = \\sin(x)\\)? (digite um número)", "1", "A função seno oscila entre -1 e 1; o máximo é 1."},
+		{"Qual é o valor mínimo de \\(y = \\sin(x)\\)? (digite um número)", "-1", "A função seno oscila entre -1 e 1; o mínimo é -1."},
+		{"Quanto é \\(\\sin(0)\\)? (digite um número)", "0", "\\(\\sin(0) = 0\\): a onda começa na origem."},
+		{"\\(\\sin(x)\\) é ímpar, par ou nenhum dos dois? (digite uma palavra)", "ímpar", "\\(\\sin(-x) = -\\sin(x)\\), então o seno é ímpar."},
+		{"Qual é a derivada de \\(\\sin(x)\\)?", "cos(x)", "\\(d/dx \\sin(x) = \\cos(x)\\)."},
+		{"Qual é a integral indefinida de \\(\\sin(x)\\)?", "-cos(x)", "Como \\(d/dx(-\\cos(x)) = \\sin(x)\\), a integral é \\(-\\cos(x) + c\\)."},
+		{"Qual é o limite de \\(\\sin(x)/x\\) quando \\(x \\to 0\\)? (digite um número)", "1", "Perto da origem a curva do seno coincide com \\(y = x\\), então a razão tende a 1."},
 	}
 	hard := []funcEntry{
-		{"What is \\(\\sin(\\pi/2)\\)? (enter a number)", "1", "\\(\\sin(\\pi/2) = 1\\): the first maximum of the wave."},
-		{"What is the second derivative of \\(\\sin(x)\\)?", "-sin(x)", "Differentiating twice: \\(\\cos(x) \\to -\\sin(x)\\)."},
-		{"What is the first term of the Maclaurin series of \\(\\sin(x)\\)?", "x", "\\(\\sin(x) = x - x^3/3! + \\cdots\\): only odd powers appear."},
-		{"What is \\(\\sin(\\pi)\\)? (enter a number)", "0", "\\(\\sin(\\pi) = 0\\): a root at every \\(n\\pi\\)."},
+		{"Quanto é \\(\\sin(\\pi/2)\\)? (digite um número)", "1", "\\(\\sin(\\pi/2) = 1\\): o primeiro máximo da onda."},
+		{"Qual é a segunda derivada de \\(\\sin(x)\\)?", "-sin(x)", "Derivando duas vezes: \\(\\cos(x) \\to -\\sin(x)\\)."},
+		{"Qual é o primeiro termo da série de Maclaurin de \\(\\sin(x)\\)?", "x", "\\(\\sin(x) = x - x^3/3! + \\cdots\\): apenas potências ímpares aparecem."},
+		{"Quanto é \\(\\sin(\\pi)\\)? (digite um número)", "0", "\\(\\sin(\\pi) = 0\\): uma raiz em cada \\(n\\pi\\)."},
 	}
 	return funcPool(ctx, easy, hard)
 }
@@ -1232,20 +1232,20 @@ type cosineFuncGen struct{}
 
 func (g *cosineFuncGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	easy := []funcEntry{
-		{"What is the period of \\(y = \\cos(x)\\)? (type like 2pi)", "2pi", "The cosine wave repeats every \\(2\\pi\\) radians."},
-		{"What is the maximum value of \\(y = \\cos(x)\\)? (enter a number)", "1", "The cosine function oscillates between -1 and 1; the maximum is 1."},
-		{"What is the minimum value of \\(y = \\cos(x)\\)? (enter a number)", "-1", "The cosine function oscillates between -1 and 1; the minimum is -1."},
-		{"What is \\(\\cos(0)\\)? (enter a number)", "1", "\\(\\cos(0) = 1\\): the wave starts at its peak."},
-		{"Is \\(\\cos(x)\\) odd, even, or neither? (type one word)", "even", "\\(\\cos(-x) = \\cos(x)\\), so cosine is even."},
-		{"What is the derivative of \\(\\cos(x)\\)?", "-sin(x)", "\\(d/dx \\cos(x) = -\\sin(x)\\)."},
-		{"What is the indefinite integral of \\(\\cos(x)\\)?", "sin(x)", "Since \\(d/dx(\\sin(x)) = \\cos(x)\\), the integral is \\(\\sin(x) + c\\)."},
-		{"What is the limit of \\((1 - \\cos(x))/x\\) as \\(x \\to 0\\)? (enter a number)", "0", "Near the origin \\(1 - \\cos(x)\\) vanishes faster than \\(x\\), so the ratio tends to 0."},
+		{"Qual é o período de \\(y = \\cos(x)\\)? (digite como 2pi)", "2pi", "A onda do cosseno se repete a cada \\(2\\pi\\) radianos."},
+		{"Qual é o valor máximo de \\(y = \\cos(x)\\)? (digite um número)", "1", "A função cosseno oscila entre -1 e 1; o máximo é 1."},
+		{"Qual é o valor mínimo de \\(y = \\cos(x)\\)? (digite um número)", "-1", "A função cosseno oscila entre -1 e 1; o mínimo é -1."},
+		{"Quanto é \\(\\cos(0)\\)? (digite um número)", "1", "\\(\\cos(0) = 1\\): a onda começa no seu pico."},
+		{"\\(\\cos(x)\\) é ímpar, par ou nenhum dos dois? (digite uma palavra)", "par", "\\(\\cos(-x) = \\cos(x)\\), então o cosseno é par."},
+		{"Qual é a derivada de \\(\\cos(x)\\)?", "-sin(x)", "\\(d/dx \\cos(x) = -\\sin(x)\\)."},
+		{"Qual é a integral indefinida de \\(\\cos(x)\\)?", "sin(x)", "Como \\(d/dx(\\sin(x)) = \\cos(x)\\), a integral é \\(\\sin(x) + c\\)."},
+		{"Qual é o limite de \\((1 - \\cos(x))/x\\) quando \\(x \\to 0\\)? (digite um número)", "0", "Perto da origem, \\(1 - \\cos(x)\\) tende a zero mais rápido que \\(x\\), então a razão tende a 0."},
 	}
 	hard := []funcEntry{
-		{"What is \\(\\cos(\\pi)\\)? (enter a number)", "-1", "\\(\\cos(\\pi) = -1\\): the first minimum of the wave."},
-		{"What is the second derivative of \\(\\cos(x)\\)?", "-cos(x)", "Differentiating twice: \\(-\\sin(x) \\to -\\cos(x)\\)."},
-		{"What is the constant term of the Maclaurin series of \\(\\cos(x)\\)? (enter a number)", "1", "\\(\\cos(x) = 1 - x^2/2! + \\cdots\\): only even powers appear."},
-		{"Evaluate the integral of \\(\\cos(x)\\) from 0 to \\(\\pi/2\\). (enter a number)", "1", "\\(\\sin(\\pi/2) - \\sin(0) = 1 - 0 = 1\\)."},
+		{"Quanto é \\(\\cos(\\pi)\\)? (digite um número)", "-1", "\\(\\cos(\\pi) = -1\\): o primeiro mínimo da onda."},
+		{"Qual é a segunda derivada de \\(\\cos(x)\\)?", "-cos(x)", "Derivando duas vezes: \\(-\\sin(x) \\to -\\cos(x)\\)."},
+		{"Qual é o termo constante da série de Maclaurin de \\(\\cos(x)\\)? (digite um número)", "1", "\\(\\cos(x) = 1 - x^2/2! + \\cdots\\): apenas potências pares aparecem."},
+		{"Calcule a integral de \\(\\cos(x)\\) de 0 a \\(\\pi/2\\). (digite um número)", "1", "\\(\\sin(\\pi/2) - \\sin(0) = 1 - 0 = 1\\)."},
 	}
 	return funcPool(ctx, easy, hard)
 }
@@ -1255,20 +1255,20 @@ type tangentFuncGen struct{}
 
 func (g *tangentFuncGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	easy := []funcEntry{
-		{"What is the period of \\(y = \\tan(x)\\)? (type like pi)", "pi", "Tangent repeats every \\(\\pi\\) radians, with one branch per period."},
-		{"What is \\(\\tan(0)\\)? (enter a number)", "0", "\\(\\tan(0) = \\sin(0)/\\cos(0) = 0/1 = 0\\)."},
-		{"Is \\(\\tan(x)\\) odd, even, or neither? (type one word)", "odd", "\\(\\tan(-x) = -\\tan(x)\\), so tangent is odd."},
-		{"What is the derivative of \\(\\tan(x)\\)?", "sec^2(x)", "\\(d/dx \\tan(x) = \\sec^{2}(x)\\)."},
-		{"What is the indefinite integral of \\(\\tan(x)\\)?", "-ln|cos(x)|", "The integral is \\(-\\ln|\\cos(x)| + c\\)."},
-		{"At which \\(x\\) in \\([0, \\pi)\\) is \\(\\tan(x)\\) undefined? (type like pi/2)", "pi/2", "Cosine vanishes at \\(\\pi/2\\), so tangent has a vertical asymptote there."},
-		{"What is the range of \\(\\tan(x)\\)? (type: all reals)", "all reals", "Each branch of tangent covers every real value."},
-		{"Is \\(\\tan(x)\\) increasing or decreasing on each branch? (type one word)", "increasing", "Tangent is strictly increasing on every interval \\((-\\pi/2 + k\\pi, \\pi/2 + k\\pi)\\)."},
+		{"Qual é o período de \\(y = \\tan(x)\\)? (digite como pi)", "pi", "A tangente se repete a cada \\(\\pi\\) radianos, com um ramo por período."},
+		{"Quanto é \\(\\tan(0)\\)? (digite um número)", "0", "\\(\\tan(0) = \\sin(0)/\\cos(0) = 0/1 = 0\\)."},
+		{"\\(\\tan(x)\\) é ímpar, par ou nenhum dos dois? (digite uma palavra)", "ímpar", "\\(\\tan(-x) = -\\tan(x)\\), então a tangente é ímpar."},
+		{"Qual é a derivada de \\(\\tan(x)\\)?", "sec^2(x)", "\\(d/dx \\tan(x) = \\sec^{2}(x)\\)."},
+		{"Qual é a integral indefinida de \\(\\tan(x)\\)?", "-ln|cos(x)|", "A integral é \\(-\\ln|\\cos(x)| + c\\)."},
+		{"Em qual \\(x\\) em \\([0, \\pi)\\) a \\(\\tan(x)\\) é indefinida? (digite como pi/2)", "pi/2", "O cosseno se anula em \\(\\pi/2\\), então a tangente tem uma assíntota vertical ali."},
+		{"Qual é o contradomínio de \\(\\tan(x)\\)? (digite: todos os reais)", "todos os reais", "Cada ramo da tangente cobre todos os valores reais."},
+		{"\\(\\tan(x)\\) é crescente ou decrescente em cada ramo? (digite uma palavra)", "increasing", "A tangente é estritamente crescente em todo intervalo \\((-\\pi/2 + k\\pi, \\pi/2 + k\\pi)\\)."},
 	}
 	hard := []funcEntry{
-		{"What is \\(\\tan(\\pi/4)\\)? (enter a number)", "1", "\\(\\tan(\\pi/4) = \\sin(\\pi/4)/\\cos(\\pi/4) = 1\\)."},
-		{"What is \\(\\tan(-\\pi/4)\\)? (enter a number)", "-1", "Tangent is odd, so \\(\\tan(-\\pi/4) = -\\tan(\\pi/4) = -1\\)."},
-		{"What is the limit of \\(\\tan(x)/x\\) as \\(x \\to 0\\)? (enter a number)", "1", "Near the origin the tangent curve matches \\(y = x\\), so the ratio tends to 1."},
-		{"What is the limit of \\(\\tan(x)\\) as \\(x \\to \\pi/2\\) from the left? (type +infinity or -infinity)", "+infinity", "From the left the cosine is positive and tends to zero, so tangent grows without bound."},
+		{"Quanto é \\(\\tan(\\pi/4)\\)? (digite um número)", "1", "\\(\\tan(\\pi/4) = \\sin(\\pi/4)/\\cos(\\pi/4) = 1\\)."},
+		{"Quanto é \\(\\tan(-\\pi/4)\\)? (digite um número)", "-1", "A tangente é ímpar, então \\(\\tan(-\\pi/4) = -\\tan(\\pi/4) = -1\\)."},
+		{"Qual é o limite de \\(\\tan(x)/x\\) quando \\(x \\to 0\\)? (digite um número)", "1", "Perto da origem a curva da tangente coincide com \\(y = x\\), então a razão tende a 1."},
+		{"Qual é o limite de \\(\\tan(x)\\) quando \\(x \\to \\pi/2\\) pela esquerda? (digite +infinito ou -infinito)", "+infinito", "Pela esquerda o cosseno é positivo e tende a zero, então a tangente cresce sem limite."},
 	}
 	return funcPool(ctx, easy, hard)
 }
@@ -1278,22 +1278,22 @@ type cotangentFuncGen struct{}
 
 func (g *cotangentFuncGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	zeros := []funcEntry{
-		{"Name a point in \\([0, \\pi]\\) where \\(\\cot(x)\\) is undefined (type 0 or pi)", "0", "Sine vanishes at 0, so cotangent has a vertical asymptote there."},
-		{"Name a point in \\([0, \\pi]\\) where \\(\\cot(x)\\) is undefined (type 0 or pi)", "pi", "Sine vanishes at \\(\\pi\\), so cotangent has a vertical asymptote there."},
+		{"Cite um ponto em \\([0, \\pi]\\) onde \\(\\cot(x)\\) não está definida (digite 0 ou pi)", "0", "O seno se anula em 0, então a cotangente tem uma assíntota vertical ali."},
+		{"Cite um ponto em \\([0, \\pi]\\) onde \\(\\cot(x)\\) não está definida (digite 0 ou pi)", "pi", "O seno se anula em \\(\\pi\\), então a cotangente tem uma assíntota vertical ali."},
 	}
 	easy := []funcEntry{
-		{"What is the period of \\(y = \\cot(x)\\)? (type like pi)", "pi", "Cotangent repeats every \\(\\pi\\) radians, with one branch per period."},
-		{"Is \\(\\cot(x)\\) odd, even, or neither? (type one word)", "odd", "\\(\\cot(-x) = -\\cot(x)\\), so cotangent is odd."},
-		{"What is the derivative of \\(\\cot(x)\\)?", "-csc^2(x)", "\\(d/dx \\cot(x) = -\\csc^{2}(x)\\)."},
-		{"What is the indefinite integral of \\(\\cot(x)\\)?", "ln|sin(x)|", "The integral is \\(\\ln|\\sin(x)| + c\\)."},
-		{"What is \\(\\cot(\\pi/2)\\)? (enter a number)", "0", "\\(\\cot(\\pi/2) = \\cos(\\pi/2)/\\sin(\\pi/2) = 0/1 = 0\\)."},
-		{"What is the range of \\(\\cot(x)\\)? (type: all reals)", "all reals", "Each branch of cotangent covers every real value."},
+		{"Qual é o período de \\(y = \\cot(x)\\)? (digite algo como pi)", "pi", "A cotangente se repete a cada \\(\\pi\\) radianos, com um ramo por período."},
+		{"\\(\\cot(x)\\) é ímpar, par ou nenhum dos dois? (digite uma palavra)", "ímpar", "\\(\\cot(-x) = -\\cot(x)\\), então a cotangente é ímpar."},
+		{"Qual é a derivada de \\(\\cot(x)\\)?", "-csc^2(x)", "\\(d/dx \\cot(x) = -\\csc^{2}(x)\\)."},
+		{"Qual é a integral indefinida de \\(\\cot(x)\\)?", "ln|sin(x)|", "A integral é \\(\\ln|\\sin(x)| + c\\)."},
+		{"Quanto é \\(\\cot(\\pi/2)\\)? (digite um número)", "0", "\\(\\cot(\\pi/2) = \\cos(\\pi/2)/\\sin(\\pi/2) = 0/1 = 0\\)."},
+		{"Qual é o contradomínio de \\(\\cot(x)\\)? (digite: todos os reais)", "todos os reais", "Cada ramo da cotangente cobre todos os valores reais."},
 	}
 	easy = append(easy, zeros...)
 	hard := []funcEntry{
-		{"What is \\(\\cot(\\pi/4)\\)? (enter a number)", "1", "\\(\\cot(\\pi/4) = \\cos(\\pi/4)/\\sin(\\pi/4) = 1\\)."},
-		{"What is the limit of \\(x\\cot(x)\\) as \\(x \\to 0\\)? (enter a number)", "1", "Since \\(\\cot(x) = \\cos(x)/\\sin(x)\\) and \\(\\sin(x)/x \\to 1\\), the product tends to 1."},
-		{"Is \\(\\cot(x)\\) increasing or decreasing on each branch? (type one word)", "decreasing", "Cotangent is strictly decreasing on every interval \\((k\\pi, \\pi + k\\pi)\\)."},
+		{"Quanto é \\(\\cot(\\pi/4)\\)? (digite um número)", "1", "\\(\\cot(\\pi/4) = \\cos(\\pi/4)/\\sin(\\pi/4) = 1\\)."},
+		{"Qual é o limite de \\(x\\cot(x)\\) quando \\(x \\to 0\\)? (digite um número)", "1", "Como \\(\\cot(x) = \\cos(x)/\\sin(x)\\) e \\(\\sin(x)/x \\to 1\\), o produto tende a 1."},
+		{"\\(\\cot(x)\\) é crescente ou decrescente em cada ramo? (digite uma palavra)", "decreasing", "A cotangente é estritamente decrescente em todo intervalo \\((k\\pi, \\pi + k\\pi)\\)."},
 	}
 	return funcPool(ctx, easy, hard)
 }
@@ -1303,23 +1303,23 @@ type secantFuncGen struct{}
 
 func (g *secantFuncGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	recips := []funcEntry{
-		{"If \\(\\cos(\\theta) = 1/2\\), what is \\(\\sec(\\theta)\\)? (enter a number)", "2", "Secant is the reciprocal of cosine: \\(1/(1/2) = 2\\)."},
-		{"If \\(\\cos(\\theta) = 1/3\\), what is \\(\\sec(\\theta)\\)? (enter a number)", "3", "Secant is the reciprocal of cosine: \\(1/(1/3) = 3\\)."},
-		{"If \\(\\cos(\\theta) = 1/4\\), what is \\(\\sec(\\theta)\\)? (enter a number)", "4", "Secant is the reciprocal of cosine: \\(1/(1/4) = 4\\)."},
-		{"If \\(\\cos(\\theta) = 1/5\\), what is \\(\\sec(\\theta)\\)? (enter a number)", "5", "Secant is the reciprocal of cosine: \\(1/(1/5) = 5\\)."},
+		{"Se \\(\\cos(\\theta) = 1/2\\), quanto é \\(\\sec(\\theta)\\)? (digite um número)", "2", "A secante é a recíproca do cosseno: \\(1/(1/2) = 2\\)."},
+		{"Se \\(\\cos(\\theta) = 1/3\\), quanto é \\(\\sec(\\theta)\\)? (digite um número)", "3", "A secante é a recíproca do cosseno: \\(1/(1/3) = 3\\)."},
+		{"Se \\(\\cos(\\theta) = 1/4\\), quanto é \\(\\sec(\\theta)\\)? (digite um número)", "4", "A secante é a recíproca do cosseno: \\(1/(1/4) = 4\\)."},
+		{"Se \\(\\cos(\\theta) = 1/5\\), quanto é \\(\\sec(\\theta)\\)? (digite um número)", "5", "A secante é a recíproca do cosseno: \\(1/(1/5) = 5\\)."},
 	}
 	easy := []funcEntry{
-		{"What is \\(\\sec(0)\\)? (enter a number)", "1", "\\(\\sec(0) = 1/\\cos(0) = 1/1 = 1\\): the least positive value."},
-		{"What is the period of \\(y = \\sec(x)\\)? (type like 2pi)", "2pi", "Secant inherits the \\(2\\pi\\) period of cosine."},
-		{"Is \\(\\sec(x)\\) odd, even, or neither? (type one word)", "even", "\\(\\sec(-x) = \\sec(x)\\), so secant is even."},
-		{"What is the derivative of \\(\\sec(x)\\)?", "sec(x)tan(x)", "\\(d/dx \\sec(x) = \\sec(x)\\tan(x)\\)."},
-		{"At which \\(x\\) in \\([0, \\pi]\\) is \\(\\sec(x)\\) undefined? (type like pi/2)", "pi/2", "Cosine vanishes at \\(\\pi/2\\), so secant has a vertical asymptote there."},
+		{"Quanto é \\(\\sec(0)\\)? (digite um número)", "1", "\\(\\sec(0) = 1/\\cos(0) = 1/1 = 1\\): o menor valor positivo."},
+		{"Qual é o período de \\(y = \\sec(x)\\)? (digite como 2pi)", "2pi", "A secante herda o período \\(2\\pi\\) do cosseno."},
+		{"\\(\\sec(x)\\) é ímpar, par ou nenhum dos dois? (digite uma palavra)", "par", "\\(\\sec(-x) = \\sec(x)\\), então a secante é par."},
+		{"Qual é a derivada de \\(\\sec(x)\\)?", "sec(x)tan(x)", "\\(d/dx \\sec(x) = \\sec(x)\\tan(x)\\)."},
+		{"Em qual \\(x\\) em \\([0, \\pi]\\) a função \\(\\sec(x)\\) é indefinida? (digite como pi/2)", "pi/2", "O cosseno se anula em \\(\\pi/2\\), então a secante tem uma assíntota vertical nesse ponto."},
 	}
 	easy = append(easy, recips...)
 	hard := []funcEntry{
-		{"What is \\(\\sec(\\pi/3)\\)? (enter a number)", "2", "\\(\\sec(\\pi/3) = 1/\\cos(\\pi/3) = 1/(1/2) = 2\\)."},
-		{"What is \\(\\sec^{2}(x) - \\tan^{2}(x)\\)? (enter a number)", "1", "Dividing \\(\\sin^{2}+\\cos^{2}=1\\) by \\(\\cos^{2}\\) gives \\(\\sec^{2} - \\tan^{2} = 1\\)."},
-		{"What is the indefinite integral of \\(\\sec(x)\\)?", "ln|sec(x)+tan(x)|", "The integral is \\(\\ln|\\sec(x)+\\tan(x)| + c\\)."},
+		{"Qual é o valor de \\(\\sec(\\pi/3)\\)? (digite um número)", "2", "\\(\\sec(\\pi/3) = 1/\\cos(\\pi/3) = 1/(1/2) = 2\\)."},
+		{"Qual é o valor de \\(\\sec^{2}(x) - \\tan^{2}(x)\\)? (digite um número)", "1", "Dividindo \\(\\sin^{2}+\\cos^{2}=1\\) por \\(\\cos^{2}\\), obtém-se \\(\\sec^{2} - \\tan^{2} = 1\\)."},
+		{"Qual é a integral indefinida de \\(\\sec(x)\\)?", "ln|sec(x)+tan(x)|", "A integral é \\(\\ln|\\sec(x)+\\tan(x)| + c\\)."},
 	}
 	return funcPool(ctx, easy, hard)
 }
@@ -1329,22 +1329,22 @@ type cosecantFuncGen struct{}
 
 func (g *cosecantFuncGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	recips := []funcEntry{
-		{"If \\(\\sin(\\theta) = 1/2\\), what is \\(\\csc(\\theta)\\)? (enter a number)", "2", "Cosecant is the reciprocal of sine: \\(1/(1/2) = 2\\)."},
-		{"If \\(\\sin(\\theta) = 1/3\\), what is \\(\\csc(\\theta)\\)? (enter a number)", "3", "Cosecant is the reciprocal of sine: \\(1/(1/3) = 3\\)."},
-		{"If \\(\\sin(\\theta) = 1/4\\), what is \\(\\csc(\\theta)\\)? (enter a number)", "4", "Cosecant is the reciprocal of sine: \\(1/(1/4) = 4\\)."},
+		{"Se \\(\\sin(\\theta) = 1/2\\), qual é o valor de \\(\\csc(\\theta)\\)? (digite um número)", "2", "A cossecante é a recíproca do seno: \\(1/(1/2) = 2\\)."},
+		{"Se \\(\\sin(\\theta) = 1/3\\), qual é o valor de \\(\\csc(\\theta)\\)? (digite um número)", "3", "A cossecante é a recíproca do seno: \\(1/(1/3) = 3\\)."},
+		{"Se \\(\\sin(\\theta) = 1/4\\), qual é o valor de \\(\\csc(\\theta)\\)? (digite um número)", "4", "A cossecante é a recíproca do seno: \\(1/(1/4) = 4\\)."},
 	}
 	easy := []funcEntry{
-		{"What is \\(\\csc(\\pi/2)\\)? (enter a number)", "1", "\\(\\csc(\\pi/2) = 1/\\sin(\\pi/2) = 1/1 = 1\\): the least positive value."},
-		{"What is the period of \\(y = \\csc(x)\\)? (type like 2pi)", "2pi", "Cosecant inherits the \\(2\\pi\\) period of sine."},
-		{"Is \\(\\csc(x)\\) odd, even, or neither? (type one word)", "odd", "\\(\\csc(-x) = -\\csc(x)\\), so cosecant is odd."},
-		{"What is the derivative of \\(\\csc(x)\\)?", "-csc(x)cot(x)", "\\(d/dx \\csc(x) = -\\csc(x)\\cot(x)\\)."},
-		{"At which \\(x\\) in \\([0, \\pi]\\) is \\(\\csc(x)\\) undefined? (type 0 or pi)", "0", "Sine vanishes at 0, so cosecant has a vertical asymptote there."},
+		{"Qual é o valor de \\(\\csc(\\pi/2)\\)? (digite um número)", "1", "\\(\\csc(\\pi/2) = 1/\\sin(\\pi/2) = 1/1 = 1\\): o menor valor positivo."},
+		{"Qual é o período de \\(y = \\csc(x)\\)? (digite como 2pi)", "2pi", "A cossecante herda o período \\(2\\pi\\) do seno."},
+		{"\\(\\csc(x)\\) é ímpar, par ou nenhum dos dois? (digite uma palavra)", "ímpar", "\\(\\csc(-x) = -\\csc(x)\\), então a cossecante é ímpar."},
+		{"Qual é a derivada de \\(\\csc(x)\\)?", "-csc(x)cot(x)", "\\(d/dx \\csc(x) = -\\csc(x)\\cot(x)\\)."},
+		{"Em qual \\(x\\) em \\([0, \\pi]\\) a função \\(\\csc(x)\\) é indefinida? (digite 0 ou pi)", "0", "O seno se anula em 0, então a cossecante tem uma assíntota vertical nesse ponto."},
 	}
 	easy = append(easy, recips...)
 	hard := []funcEntry{
-		{"What is \\(\\csc(\\pi/6)\\)? (enter a number)", "2", "\\(\\csc(\\pi/6) = 1/\\sin(\\pi/6) = 1/(1/2) = 2\\)."},
-		{"What is \\(\\csc^{2}(x) - \\cot^{2}(x)\\)? (enter a number)", "1", "Dividing \\(\\sin^{2}+\\cos^{2}=1\\) by \\(\\sin^{2}\\) gives \\(\\csc^{2} - \\cot^{2} = 1\\)."},
-		{"What is the indefinite integral of \\(\\csc(x)\\)?", "-ln|csc(x)+cot(x)|", "The integral is \\(-\\ln|\\csc(x)+\\cot(x)| + c\\)."},
+		{"Qual é o valor de \\(\\csc(\\pi/6)\\)? (digite um número)", "2", "\\(\\csc(\\pi/6) = 1/\\sin(\\pi/6) = 1/(1/2) = 2\\)."},
+		{"Qual é o valor de \\(\\csc^{2}(x) - \\cot^{2}(x)\\)? (digite um número)", "1", "Dividindo \\(\\sin^{2}+\\cos^{2}=1\\) por \\(\\sin^{2}\\), obtém-se \\(\\csc^{2} - \\cot^{2} = 1\\)."},
+		{"Qual é a integral indefinida de \\(\\csc(x)\\)?", "-ln|csc(x)+cot(x)|", "A integral é \\(-\\ln|\\csc(x)+\\cot(x)| + c\\)."},
 	}
 	return funcPool(ctx, easy, hard)
 }

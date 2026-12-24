@@ -40,7 +40,7 @@ func (g *w8TrigGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	case "arctan_sum":
 		return w8ArctanSum(kp)
 	}
-	return generator.Problem{Question: "What is 2 + 2? (enter a number)", Answer: "4", Explanation: "2 + 2 = 4."}
+	return generator.Problem{Question: "Quanto é 2 + 2? (digite um número)", Answer: "4", Explanation: "2 + 2 = 4."}
 }
 
 func w8T(o int, q, a, ex string, f map[string]string) generator.Problem {
@@ -69,16 +69,16 @@ func w8Versine(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		ans := den - cosNum
-		return w8T(kp, fmt.Sprintf("For an angle with \\(\\cos\\theta=%d/%d\\), what is \\(%d(1-\\cos\\theta)\\)? (enter a number)", cosNum, den, den), strconv.Itoa(ans),
-			fmt.Sprintf("The versine is \\(1-\\cos\\theta=(%d-%d)/%d\\), so %d times it is %d.", den, cosNum, den, den, ans), f)
+		return w8T(kp, fmt.Sprintf("Para um ângulo com \\(\\cos\\theta=%d/%d\\), quanto é \\(%d(1-\\cos\\theta)\\)? (digite um número)", cosNum, den, den), strconv.Itoa(ans),
+			fmt.Sprintf("O verseno é \\(1-\\cos\\theta=(%d-%d)/%d\\), então %d vezes ele é %d.", den, cosNum, den, den, ans), f)
 	case 2:
 		ans := den - sinNum
-		return w8T(kp, fmt.Sprintf("For the same angle with \\(\\sin\\theta=%d/%d\\), what is \\(%d(1-\\sin\\theta)\\)? (enter a number)", sinNum, den, den), strconv.Itoa(ans),
-			fmt.Sprintf("The coversine is \\(1-\\sin\\theta=(%d-%d)/%d\\), so %d times it is %d.", den, sinNum, den, den, ans), f)
+		return w8T(kp, fmt.Sprintf("Para o mesmo ângulo com \\(\\sin\\theta=%d/%d\\), quanto é \\(%d(1-\\sin\\theta)\\)? (digite um número)", sinNum, den, den), strconv.Itoa(ans),
+			fmt.Sprintf("O coverseno é \\(1-\\sin\\theta=(%d-%d)/%d\\), então %d vezes ele é %d.", den, sinNum, den, den, ans), f)
 	default:
 		ans := 2*den - sinNum - cosNum
-		return w8T(kp, fmt.Sprintf("For an angle with \\(\\sin\\theta=%d/%d\\) and \\(\\cos\\theta=%d/%d\\), what is %d times the sum versine plus coversine? (enter a number)", sinNum, den, cosNum, den, den), strconv.Itoa(ans),
-			fmt.Sprintf("The sum is \\(2-(\\sin\\theta+\\cos\\theta)=(2\\cdot%d-%d-%d)/%d\\), so %d times it is %d.", den, sinNum, cosNum, den, den, ans), f)
+		return w8T(kp, fmt.Sprintf("Para um ângulo com \\(\\sin\\theta=%d/%d\\) e \\(\\cos\\theta=%d/%d\\), quanto é %d vezes a soma do verseno com o coverseno? (digite um número)", sinNum, den, cosNum, den, den), strconv.Itoa(ans),
+			fmt.Sprintf("A soma é \\(2-(\\sin\\theta+\\cos\\theta)=(2\\cdot%d-%d-%d)/%d\\), então %d vezes ela é %d.", den, sinNum, cosNum, den, den, ans), f)
 	}
 }
 
@@ -91,19 +91,19 @@ func w8Chebyshev(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		ans := w8ChebT(n, x)
-		return w8T(kp, fmt.Sprintf("For \\(T_n(x)\\) defined by \\(T_0=1\\), \\(T_1=x\\) and \\(T_{n+1}=2xT_n-T_{n-1}\\), what is \\(T_{%d}(%d)\\)? (enter a number)", n, x), strconv.Itoa(ans),
-			fmt.Sprintf("Apply the recurrence up to \\(T_{%d}\\). At \\(x=%d\\) the value is %d.", n, x, ans), f)
+		return w8T(kp, fmt.Sprintf("Para \\(T_n(x)\\) definido por \\(T_0=1\\), \\(T_1=x\\) e \\(T_{n+1}=2xT_n-T_{n-1}\\), quanto é \\(T_{%d}(%d)\\)? (digite um número)", n, x), strconv.Itoa(ans),
+			fmt.Sprintf("Aplique a recorrência até \\(T_{%d}\\). Em \\(x=%d\\) o valor é %d.", n, x, ans), f)
 	case 2:
 		ans := 1
 		if n%2 == 1 {
 			ans = -1
 		}
-		return w8T(kp, fmt.Sprintf("What is \\(T_{%d}(-1)\\)? (enter a number)", n), strconv.Itoa(ans),
-			fmt.Sprintf("For every \\(n\\), \\(T_n(-1)=(-1)^n\\). With \\(n=%d\\) the value is %d.", n, ans), f)
+		return w8T(kp, fmt.Sprintf("Quanto é \\(T_{%d}(-1)\\)? (digite um número)", n), strconv.Itoa(ans),
+			fmt.Sprintf("Para todo \\(n\\), \\(T_n(-1)=(-1)^n\\). Com \\(n=%d\\) o valor é %d.", n, ans), f)
 	default:
 		ans := 1 << (n - 1)
-		return w8T(kp, fmt.Sprintf("What is the leading coefficient of \\(T_{%d}(x)\\)? (enter a number)", n), strconv.Itoa(ans),
-			fmt.Sprintf("The leading term of \\(T_n\\) is \\(2^{n-1}x^n\\). For \\(n=%d\\) the coefficient is \\(2^{%d}=%d\\).", n, n-1, ans), f)
+		return w8T(kp, fmt.Sprintf("Qual é o coeficiente líder de \\(T_{%d}(x)\\)? (digite um número)", n), strconv.Itoa(ans),
+			fmt.Sprintf("O termo líder de \\(T_n\\) é \\(2^{n-1}x^n\\). Para \\(n=%d\\) o coeficiente é \\(2^{%d}=%d\\).", n, n-1, ans), f)
 	}
 }
 
@@ -131,14 +131,14 @@ func w8Harmonic(kp int) generator.Problem {
 	w8TI(f, "r", r)
 	switch kp {
 	case 1:
-		return w8T(kp, fmt.Sprintf("Write \\(%d\\sin x+%d\\cos x\\) as \\(R\\sin(x+\\phi)\\). What is \\(R\\)? (enter a number)", a, b), strconv.Itoa(r),
-			fmt.Sprintf("\\(R^2=a^2+b^2=%d^2+%d^2=%d\\), so \\(R=%d\\).", a, b, a*a+b*b, r), f)
+		return w8T(kp, fmt.Sprintf("Escreva \\(%d\\sin x+%d\\cos x\\) como \\(R\\sin(x+\\phi)\\). Quanto é \\(R\\)? (digite um número)", a, b), strconv.Itoa(r),
+			fmt.Sprintf("\\(R^2=a^2+b^2=%d^2+%d^2=%d\\), então \\(R=%d\\).", a, b, a*a+b*b, r), f)
 	case 2:
-		return w8T(kp, fmt.Sprintf("For \\(%d\\sin x+%d\\cos x=R\\sin(x+\\phi)\\), what is \\(R\\cos\\phi\\)? (enter a number)", a, b), strconv.Itoa(a),
-			fmt.Sprintf("Expand \\(R\\sin(x+\\phi)\\): the sine coefficient is \\(R\\cos\\phi=%d\\).", a), f)
+		return w8T(kp, fmt.Sprintf("Para \\(%d\\sin x+%d\\cos x=R\\sin(x+\\phi)\\), quanto é \\(R\\cos\\phi\\)? (digite um número)", a, b), strconv.Itoa(a),
+			fmt.Sprintf("Expanda \\(R\\sin(x+\\phi)\\): o coeficiente do seno é \\(R\\cos\\phi=%d\\).", a), f)
 	default:
-		return w8T(kp, fmt.Sprintf("For \\(%d\\sin x+%d\\cos x\\), what is the value at \\(x=0\\)? (enter a number)", a, b), strconv.Itoa(b),
-			fmt.Sprintf("At \\(x=0\\), \\(\\sin 0=0\\) and \\(\\cos 0=1\\), so the value is %d.", b), f)
+		return w8T(kp, fmt.Sprintf("Para \\(%d\\sin x+%d\\cos x\\), qual é o valor em \\(x=0\\)? (digite um número)", a, b), strconv.Itoa(b),
+			fmt.Sprintf("Em \\(x=0\\), \\(\\sin 0=0\\) e \\(\\cos 0=1\\), então o valor é %d.", b), f)
 	}
 }
 
@@ -153,17 +153,17 @@ func w8ArctanSum(kp int) generator.Problem {
 	w8TI(f, "b", b)
 	switch kp {
 	case 1:
-		return w8T(kp, fmt.Sprintf("For \\(\\arctan %d+\\arctan %d\\), the tangent of the sum is \\((a+b)/(1-ab)\\). What is the numerator \\(a+b\\)? (enter a number)", a, b), strconv.Itoa(a+b),
-			fmt.Sprintf("The numerator is \\(%d+%d=%d\\).", a, b, a+b), f)
+		return w8T(kp, fmt.Sprintf("Para \\(\\arctan %d+\\arctan %d\\), a tangente da soma é \\((a+b)/(1-ab)\\). Qual é o numerador \\(a+b\\)? (digite um número)", a, b), strconv.Itoa(a+b),
+			fmt.Sprintf("O numerador é \\(%d+%d=%d\\).", a, b, a+b), f)
 	case 2:
-		return w8T(kp, fmt.Sprintf("For \\(\\arctan %d+\\arctan %d\\), what is the denominator \\(1-ab\\)? (enter a number)", a, b), strconv.Itoa(1-a*b),
-			fmt.Sprintf("The denominator is \\(1-%d\\cdot%d=%d\\).", a, b, 1-a*b), f)
+		return w8T(kp, fmt.Sprintf("Para \\(\\arctan %d+\\arctan %d\\), qual é o denominador \\(1-ab\\)? (digite um número)", a, b), strconv.Itoa(1-a*b),
+			fmt.Sprintf("O denominador é \\(1-%d\\cdot%d=%d\\).", a, b, 1-a*b), f)
 	default:
 		code := 0
 		if a*b >= 1 {
 			code = 1
 		}
-		return w8T(kp, fmt.Sprintf("For \\(\\arctan %d+\\arctan %d\\), enter 0 if the sum lies strictly between \\(-\\pi/2\\) and \\(\\pi/2\\), and 1 otherwise.", a, b), strconv.Itoa(code),
-			fmt.Sprintf("The tangent-addition denominator is \\(1-ab=1-%d=%d\\). The sum stays strictly inside \\((-\\pi/2,\\pi/2)\\) exactly when \\(ab<1\\). The code is %d.", a*b, 1-a*b, code), f)
+		return w8T(kp, fmt.Sprintf("Para \\(\\arctan %d+\\arctan %d\\), digite 0 se a soma estiver estritamente entre \\(-\\pi/2\\) e \\(\\pi/2\\), e 1 caso contrário.", a, b), strconv.Itoa(code),
+			fmt.Sprintf("O denominador da adição de tangentes é \\(1-ab=1-%d=%d\\). A soma permanece estritamente dentro de \\((-\\pi/2,\\pi/2)\\) exatamente quando \\(ab<1\\). O código é %d.", a*b, 1-a*b, code), f)
 	}
 }

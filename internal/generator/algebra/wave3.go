@@ -82,7 +82,7 @@ func w3Ordinal(n int) string {
 	case 3:
 		return "third"
 	default:
-		return fmt.Sprintf("%dth", n)
+		return fmt.Sprintf("%dº", n)
 	}
 }
 
@@ -108,7 +108,7 @@ func w3RootName(n int) string {
 	case 3:
 		return "cube"
 	default:
-		return fmt.Sprintf("%d-th", n)
+		return fmt.Sprintf("%d-ésimo", n)
 	}
 }
 
@@ -145,16 +145,16 @@ func (g *w3ReciprocalGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	switch kp {
 	case 1:
 		answer = strconv.Itoa(coefs[degree])
-		question = fmt.Sprintf("The reciprocal polynomial of \\(P(x) = %s\\) is \\(Q(x) = x^{4}P(1/x)\\). What is the constant term of \\(Q\\)? (enter a number)", poly)
-		explanation = fmt.Sprintf("Multiplying \\(P(1/x)\\) by \\(x^{4}\\) reverses the coefficients. The constant term of \\(Q\\) is the leading coefficient of \\(P\\), which is %d.", coefs[degree])
+		question = fmt.Sprintf("O polinômio recíproco de \\(P(x) = %s\\) é \\(Q(x) = x^{4}P(1/x)\\). Qual é o termo constante de \\(Q\\)? (digite um número)", poly)
+		explanation = fmt.Sprintf("Multiplicar \\(P(1/x)\\) por \\(x^{4}\\) inverte os coeficientes. O termo constante de \\(Q\\) é o coeficiente líder de \\(P\\), que é %d.", coefs[degree])
 	case 2:
 		answer = strconv.Itoa(sum)
-		question = fmt.Sprintf("For \\(P(x) = %s\\), what is the sum of the reciprocals of its four roots? (enter a number)", poly)
-		explanation = fmt.Sprintf("By Vieta, the product of the roots is \\(a_0/a_4\\) because the degree is even, and the sum of the reciprocal roots is \\(-a_1/a_0\\). Here that is \\(-(%d)/%d = %d\\).", coefs[1], coefs[0], sum)
+		question = fmt.Sprintf("Para \\(P(x) = %s\\), qual é a soma dos recíprocos de suas quatro raízes? (digite um número)", poly)
+		explanation = fmt.Sprintf("Pelas relações de Girard, o produto das raízes é \\(a_0/a_4\\) porque o grau é par, e a soma dos recíprocos das raízes é \\(-a_1/a_0\\). Aqui isso é \\(-(%d)/%d = %d\\).", coefs[1], coefs[0], sum)
 	default:
 		answer = strconv.Itoa(k)
-		question = fmt.Sprintf("For \\(P(x) = %s\\), what is the product of the reciprocals of its four roots? (enter a number)", poly)
-		explanation = fmt.Sprintf("The product of the four roots is \\(a_0/a_4 = %d/%d\\), because the degree is even. The product of the reciprocals is its reciprocal, \\(%d/%d = %d\\).", coefs[0], coefs[degree], coefs[degree], coefs[0], k)
+		question = fmt.Sprintf("Para \\(P(x) = %s\\), qual é o produto dos recíprocos de suas quatro raízes? (digite um número)", poly)
+		explanation = fmt.Sprintf("O produto das quatro raízes é \\(a_0/a_4 = %d/%d\\), porque o grau é par. O produto dos recíprocos é o seu recíproco, \\(%d/%d = %d\\).", coefs[0], coefs[degree], coefs[degree], coefs[0], k)
 	}
 
 	return generator.Problem{
@@ -213,16 +213,16 @@ func (g *w3PolyBoundsGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	switch kp {
 	case 1:
 		answer = strconv.Itoa(positiveDivisors)
-		question = fmt.Sprintf("For \\(P(x) = %s\\), how many positive divisors does the constant term have? Each one is a candidate for a positive integer root. (enter a number)", poly)
-		explanation = fmt.Sprintf("The constant term is %d. Its positive divisors number %d, and every integer root of a monic polynomial must divide the constant term.", constant, positiveDivisors)
+		question = fmt.Sprintf("Para \\(P(x) = %s\\), quantos divisores positivos tem o termo constante? Cada um é um candidato a raiz inteira positiva. (digite um número)", poly)
+		explanation = fmt.Sprintf("O termo constante é %d. Seus divisores positivos são %d, e toda raiz inteira de um polinômio mônico deve dividir o termo constante.", constant, positiveDivisors)
 	case 2:
 		answer = cauchy
-		question = fmt.Sprintf("For \\(P(x) = %s\\), Cauchy's bound says every real root satisfies \\(|x| < 1 + \\max |a_i|/|a_n|\\). What is that bound? (enter a number)", poly)
-		explanation = fmt.Sprintf("The largest coefficient below the leading term has magnitude %d, and the leading coefficient is %d. Cauchy's bound is \\(1 + %d/%d = %s\\), so every real root is smaller than %s in absolute value.", maxAbs, leading, maxAbs, leading, cauchy, cauchy)
+		question = fmt.Sprintf("Para \\(P(x) = %s\\), o limite de Cauchy diz que toda raiz real satisfaz \\(|x| < 1 + \\max |a_i|/|a_n|\\). Qual é esse limite? (digite um número)", poly)
+		explanation = fmt.Sprintf("O maior coeficiente abaixo do termo líder tem módulo %d, e o coeficiente líder é %d. O limite de Cauchy é \\(1 + %d/%d = %s\\), então toda raiz real é menor que %s em valor absoluto.", maxAbs, leading, maxAbs, leading, cauchy, cauchy)
 	case 3:
 		answer = strconv.Itoa(candidateTotal)
-		question = fmt.Sprintf("For \\(P(x) = %s\\), how many signed numerator and denominator pairs \\(p/q\\) does the rational root theorem produce before reducing? (enter a number)", poly)
-		explanation = fmt.Sprintf("The constant term %d has %d positive divisors and the leading coefficient %d has %d. Each pair gives a signed candidate, so there are \\(2 \\times %d \\times %d = %d\\) candidates.", constant, positiveDivisors, leading, w3DivisorCount(leading), positiveDivisors, w3DivisorCount(leading), candidateTotal)
+		question = fmt.Sprintf("Para \\(P(x) = %s\\), quantos pares com sinal de numerador e denominador \\(p/q\\) o teorema das raízes racionais produz antes de simplificar? (digite um número)", poly)
+		explanation = fmt.Sprintf("O termo constante %d tem %d divisores positivos e o coeficiente líder %d tem %d. Cada par gera um candidato com sinal, então há \\(2 \\times %d \\times %d = %d\\) candidatos.", constant, positiveDivisors, leading, w3DivisorCount(leading), positiveDivisors, w3DivisorCount(leading), candidateTotal)
 	}
 
 	return generator.Problem{
@@ -273,16 +273,16 @@ func (g *w3FuncOperationsGen) Generate(ctx generator.GeneratorContext) generator
 	switch kp {
 	case 1:
 		answer = strconv.Itoa(sum)
-		question = fmt.Sprintf("Let \\(f(x) = %s\\) and \\(g(x) = %s\\). What is \\((f+g)(%d)\\)? (enter a number)", fText, gText, x)
-		explanation = fmt.Sprintf("\\(f(%d) = %d\\) and \\(g(%d) = %d\\), so \\((f+g)(%d) = %d + (%d) = %d\\).", x, fv, x, gv, x, fv, gv, sum)
+		question = fmt.Sprintf("Sejam \\(f(x) = %s\\) e \\(g(x) = %s\\). Qual é \\((f+g)(%d)\\)? (digite um número)", fText, gText, x)
+		explanation = fmt.Sprintf("\\(f(%d) = %d\\) e \\(g(%d) = %d\\), então \\((f+g)(%d) = %d + (%d) = %d\\).", x, fv, x, gv, x, fv, gv, sum)
 	case 2:
 		answer = strconv.Itoa(difference)
-		question = fmt.Sprintf("Let \\(f(x) = %s\\) and \\(g(x) = %s\\). What is \\((f-g)(%d)\\)? (enter a number)", fText, gText, x)
-		explanation = fmt.Sprintf("\\(f(%d) = %d\\) and \\(g(%d) = %d\\), so \\((f-g)(%d) = %d - (%d) = %d\\).", x, fv, x, gv, x, fv, gv, difference)
+		question = fmt.Sprintf("Sejam \\(f(x) = %s\\) e \\(g(x) = %s\\). Qual é \\((f-g)(%d)\\)? (digite um número)", fText, gText, x)
+		explanation = fmt.Sprintf("\\(f(%d) = %d\\) e \\(g(%d) = %d\\), então \\((f-g)(%d) = %d - (%d) = %d\\).", x, fv, x, gv, x, fv, gv, difference)
 	default:
 		answer = strconv.Itoa(product)
-		question = fmt.Sprintf("Let \\(f(x) = %s\\) and \\(g(x) = %s\\). What is \\((f \\cdot g)(%d)\\)? (enter a number)", fText, gText, x)
-		explanation = fmt.Sprintf("\\(f(%d) = %d\\) and \\(g(%d) = %d\\), so \\((f \\cdot g)(%d) = (%d) \\times (%d) = %d\\).", x, fv, x, gv, x, fv, gv, product)
+		question = fmt.Sprintf("Sejam \\(f(x) = %s\\) e \\(g(x) = %s\\). Qual é \\((f \\cdot g)(%d)\\)? (digite um número)", fText, gText, x)
+		explanation = fmt.Sprintf("\\(f(%d) = %d\\) e \\(g(%d) = %d\\), então \\((f \\cdot g)(%d) = (%d) \\times (%d) = %d\\).", x, fv, x, gv, x, fv, gv, product)
 	}
 
 	return generator.Problem{
@@ -318,16 +318,16 @@ func (g *w3InverseGraphGen) Generate(ctx generator.GeneratorContext) generator.P
 	switch kp {
 	case 1:
 		answer = strconv.Itoa(x0)
-		question = fmt.Sprintf("The graph of \\(f\\) contains the point \\((%d, %d)\\). What is \\(f^{-1}(%d)\\)? (enter a number)", x0, y0, y0)
-		explanation = fmt.Sprintf("The inverse graph swaps the coordinates, so it contains \\((%d, %d)\\). Therefore \\(f^{-1}(%d) = %d\\).", y0, x0, y0, x0)
+		question = fmt.Sprintf("O gráfico de \\(f\\) contém o ponto \\((%d, %d)\\). Qual é \\(f^{-1}(%d)\\)? (digite um número)", x0, y0, y0)
+		explanation = fmt.Sprintf("O gráfico da inversa troca as coordenadas, então ele contém \\((%d, %d)\\). Portanto \\(f^{-1}(%d) = %d\\).", y0, x0, y0, x0)
 	case 2:
 		answer = strconv.Itoa(y0)
-		question = fmt.Sprintf("The graph of \\(f^{-1}\\) contains the point \\((%d, %d)\\). What is \\(f(%d)\\)? (enter a number)", y0, x0, x0)
-		explanation = fmt.Sprintf("Swapping the coordinates back puts \\((%d, %d)\\) on the graph of \\(f\\), so \\(f(%d) = %d\\).", x0, y0, x0, y0)
+		question = fmt.Sprintf("O gráfico de \\(f^{-1}\\) contém o ponto \\((%d, %d)\\). Qual é \\(f(%d)\\)? (digite um número)", y0, x0, x0)
+		explanation = fmt.Sprintf("Trocar as coordenadas de volta coloca \\((%d, %d)\\) no gráfico de \\(f\\), então \\(f(%d) = %d\\).", x0, y0, x0, y0)
 	default:
 		answer = strconv.Itoa(inverseIntercept)
-		question = fmt.Sprintf("The graph of \\(f\\) is the line of slope 1 through \\((%d, %d)\\). What is the y-intercept of the graph of \\(f^{-1}\\)? (enter a number)", x0, y0)
-		explanation = fmt.Sprintf("The line is \\(f(x) = %s\\), because \\(%d - (%d) = %d\\). Its inverse is \\(f^{-1}(x) = %s\\), whose y-intercept is %d.", formatLine(1, shift), y0, x0, shift, formatLine(1, -shift), inverseIntercept)
+		question = fmt.Sprintf("O gráfico de \\(f\\) é a reta de coeficiente angular 1 que passa por \\((%d, %d)\\). Qual é a interseção com o eixo y do gráfico de \\(f^{-1}\\)? (digite um número)", x0, y0)
+		explanation = fmt.Sprintf("A reta é \\(f(x) = %s\\), porque \\(%d - (%d) = %d\\). Sua inversa é \\(f^{-1}(x) = %s\\), cuja interseção com o eixo y é %d.", formatLine(1, shift), y0, x0, shift, formatLine(1, -shift), inverseIntercept)
 	}
 
 	return generator.Problem{
@@ -377,16 +377,16 @@ func (g *w3CompositionGraphGen) Generate(ctx generator.GeneratorContext) generat
 	switch kp {
 	case 1:
 		answer = strconv.Itoa(fOfG)
-		question = fmt.Sprintf("The functions are \\(f(x) = %s\\) and \\(g(x) = %s\\). What is \\((f \\circ g)(%d)\\)? (enter a number)", fText, gText, x)
-		explanation = fmt.Sprintf("Read the inner function first: \\(g(%d) = %d\\). Then \\(f(%d) = %d\\), so \\((f \\circ g)(%d) = %d\\).", x, gv, gv, fOfG, x, fOfG)
+		question = fmt.Sprintf("As funções são \\(f(x) = %s\\) e \\(g(x) = %s\\). Qual é \\((f \\circ g)(%d)\\)? (digite um número)", fText, gText, x)
+		explanation = fmt.Sprintf("Leia primeiro a função interna: \\(g(%d) = %d\\). Depois \\(f(%d) = %d\\), então \\((f \\circ g)(%d) = %d\\).", x, gv, gv, fOfG, x, fOfG)
 	case 2:
 		answer = strconv.Itoa(gOfF)
-		question = fmt.Sprintf("The functions are \\(f(x) = %s\\) and \\(g(x) = %s\\). What is \\((g \\circ f)(%d)\\)? (enter a number)", fText, gText, x)
-		explanation = fmt.Sprintf("Here \\(g\\) is the outer function. First \\(f(%d) = %d\\), then \\(g(%d) = %d\\), so \\((g \\circ f)(%d) = %d\\).", x, fv, fv, gOfF, x, gOfF)
+		question = fmt.Sprintf("As funções são \\(f(x) = %s\\) e \\(g(x) = %s\\). Qual é \\((g \\circ f)(%d)\\)? (digite um número)", fText, gText, x)
+		explanation = fmt.Sprintf("Aqui \\(g\\) é a função externa. Primeiro \\(f(%d) = %d\\), depois \\(g(%d) = %d\\), então \\((g \\circ f)(%d) = %d\\).", x, fv, fv, gOfF, x, gOfF)
 	default:
 		answer = strconv.Itoa(fOfF)
-		question = fmt.Sprintf("The function is \\(f(x) = %s\\). What is \\((f \\circ f)(%d)\\)? (enter a number)", fText, x)
-		explanation = fmt.Sprintf("Apply \\(f\\) twice: \\(f(%d) = %d\\), then \\(f(%d) = %d\\), so \\((f \\circ f)(%d) = %d\\).", x, fv, fv, fOfF, x, fOfF)
+		question = fmt.Sprintf("A função é \\(f(x) = %s\\). Qual é \\((f \\circ f)(%d)\\)? (digite um número)", fText, x)
+		explanation = fmt.Sprintf("Aplique \\(f\\) duas vezes: \\(f(%d) = %d\\), depois \\(f(%d) = %d\\), então \\((f \\circ f)(%d) = %d\\).", x, fv, fv, fOfF, x, fOfF)
 	}
 
 	return generator.Problem{
@@ -417,22 +417,22 @@ func (g *w3ExpRegressionGen) Generate(ctx generator.GeneratorContext) generator.
 	y2 := a * b * b
 	y3 := y2 * b
 	y4 := y3 * b
-	points := fmt.Sprintf("\\((0, %d)\\), \\((1, %d)\\), \\((2, %d)\\) and \\((3, %d)\\)", y0, y1, y2, y3)
+	points := fmt.Sprintf("\\((0, %d)\\), \\((1, %d)\\), \\((2, %d)\\) e \\((3, %d)\\)", y0, y1, y2, y3)
 
 	var question, explanation, answer string
 	switch kp {
 	case 1:
 		answer = strconv.Itoa(b)
-		question = fmt.Sprintf("An exponential regression fits \\(y = a b^{x}\\) to the points %s. What is the growth factor \\(b\\)? (enter a number)", points)
-		explanation = fmt.Sprintf("Divide consecutive values: \\(%d/%d = %d\\) and \\(%d/%d = %d\\). The constant ratio is the growth factor, so \\(b = %d\\).", y1, y0, b, y2, y1, b, b)
+		question = fmt.Sprintf("Uma regressão exponencial ajusta \\(y = a b^{x}\\) aos pontos %s. Qual é o fator de crescimento \\(b\\)? (digite um número)", points)
+		explanation = fmt.Sprintf("Divida valores consecutivos: \\(%d/%d = %d\\) e \\(%d/%d = %d\\). A razão constante é o fator de crescimento, então \\(b = %d\\).", y1, y0, b, y2, y1, b, b)
 	case 2:
 		answer = strconv.Itoa(a)
-		question = fmt.Sprintf("An exponential regression fits \\(y = a b^{x}\\) to the points %s. What is the initial value \\(a\\)? (enter a number)", points)
-		explanation = fmt.Sprintf("At \\(x = 0\\) the model gives \\(y = a b^{0} = a\\), and the point at \\(x = 0\\) has \\(y = %d\\). So \\(a = %d\\), and the growth factor is \\(b = %d\\).", y0, a, b)
+		question = fmt.Sprintf("Uma regressão exponencial ajusta \\(y = a b^{x}\\) aos pontos %s. Qual é o valor inicial \\(a\\)? (insira um número)", points)
+		explanation = fmt.Sprintf("Em \\(x = 0\\) o modelo dá \\(y = a b^{0} = a\\), e o ponto em \\(x = 0\\) tem \\(y = %d\\). Então \\(a = %d\\), e o fator de crescimento é \\(b = %d\\).", y0, a, b)
 	default:
 		answer = strconv.Itoa(y4)
-		question = fmt.Sprintf("An exponential regression fits \\(y = a b^{x}\\) to the points %s. What value does it predict at \\(x = 4\\)? (enter a number)", points)
-		explanation = fmt.Sprintf("The fit has \\(a = %d\\) and \\(b = %d\\), so at \\(x = 4\\) it predicts \\(%d \\times %d^{4} = %d\\).", a, b, a, b, y4)
+		question = fmt.Sprintf("Uma regressão exponencial ajusta \\(y = a b^{x}\\) aos pontos %s. Qual valor ela prevê em \\(x = 4\\)? (insira um número)", points)
+		explanation = fmt.Sprintf("O ajuste tem \\(a = %d\\) e \\(b = %d\\), então em \\(x = 4\\) ele prevê \\(%d \\times %d^{4} = %d\\).", a, b, a, b, y4)
 	}
 
 	return generator.Problem{
@@ -465,19 +465,19 @@ func (g *w3LogDomainGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	case 1:
 		endpoint = threshold + 1
 		answer = strconv.Itoa(endpoint)
-		question = fmt.Sprintf("What is the smallest integer in the domain of \\(f(x) = \\log_{%d}(x - %d)\\)? (enter a number)", base, threshold)
-		explanation = fmt.Sprintf("The argument must be positive: \\(x - %d > 0\\), so \\(x > %d\\). The smallest integer greater than %d is %d.", threshold, threshold, threshold, endpoint)
+		question = fmt.Sprintf("Qual é o menor inteiro no domínio de \\(f(x) = \\log_{%d}(x - %d)\\)? (insira um número)", base, threshold)
+		explanation = fmt.Sprintf("O argumento deve ser positivo: \\(x - %d > 0\\), então \\(x > %d\\). O menor inteiro maior que %d é %d.", threshold, threshold, threshold, endpoint)
 	case 2:
 		endpoint = threshold - 1
 		answer = strconv.Itoa(endpoint)
-		question = fmt.Sprintf("What is the largest integer in the domain of \\(f(x) = \\log_{%d}(%d - x)\\)? (enter a number)", base, threshold)
-		explanation = fmt.Sprintf("The argument must be positive: \\(%d - x > 0\\), so \\(x < %d\\). The largest integer below %d is %d.", threshold, threshold, threshold, endpoint)
+		question = fmt.Sprintf("Qual é o maior inteiro no domínio de \\(f(x) = \\log_{%d}(%d - x)\\)? (insira um número)", base, threshold)
+		explanation = fmt.Sprintf("O argumento deve ser positivo: \\(%d - x > 0\\), então \\(x < %d\\). O maior inteiro menor que %d é %d.", threshold, threshold, threshold, endpoint)
 	default:
 		root := int(math.Floor(math.Sqrt(float64(threshold))))
 		endpoint = root + 1
 		answer = strconv.Itoa(endpoint)
-		question = fmt.Sprintf("What is the smallest positive integer in the domain of \\(f(x) = \\log_{%d}(x^{2} - %d)\\)? (enter a number)", base, threshold)
-		explanation = fmt.Sprintf("The argument must be positive: \\(x^{2} > %d\\). Since \\(%d^{2} = %d\\) is the largest square not exceeding %d, the domain needs \\(x \\ge %d\\), and the smallest positive integer is %d.", threshold, root, root*root, threshold, endpoint, endpoint)
+		question = fmt.Sprintf("Qual é o menor inteiro positivo no domínio de \\(f(x) = \\log_{%d}(x^{2} - %d)\\)? (insira um número)", base, threshold)
+		explanation = fmt.Sprintf("O argumento deve ser positivo: \\(x^{2} > %d\\). Como \\(%d^{2} = %d\\) é o maior quadrado que não excede %d, o domínio exige \\(x \\ge %d\\), e o menor inteiro positivo é %d.", threshold, root, root*root, threshold, endpoint, endpoint)
 	}
 
 	return generator.Problem{
@@ -509,23 +509,23 @@ func (g *w3LogBaseEquationGen) Generate(ctx generator.GeneratorContext) generato
 		argumentInt = powInt(base, e)
 		argument = strconv.Itoa(argumentInt)
 		exponent = strconv.Itoa(e)
-		question = fmt.Sprintf("Solve \\(\\log_{b}(%d) = %d\\) for the base \\(b\\). (enter a number)", argumentInt, e)
-		explanation = fmt.Sprintf("Rewrite the logarithm as a power: \\(b^{%d} = %d\\). Taking the %s root gives \\(b = %d\\).", e, argumentInt, w3RootName(e), base)
+		question = fmt.Sprintf("Resolva \\(\\log_{b}(%d) = %d\\) para a base \\(b\\). (insira um número)", argumentInt, e)
+		explanation = fmt.Sprintf("Reescreva o logaritmo como uma potência: \\(b^{%d} = %d\\). Extraindo a raiz %s, obtemos \\(b = %d\\).", e, argumentInt, w3RootName(e), base)
 	case 2:
 		base = rand.Intn(4) + 2 // 2..5
 		e := rand.Intn(2) + 2   // 2..3
 		denom := powInt(base, e)
 		argument = fmt.Sprintf("1/%d", denom)
 		exponent = fmt.Sprintf("-%d", e)
-		question = fmt.Sprintf("Solve \\(\\log_{b}(1/%d) = -%d\\) for the base \\(b\\). (enter a number)", denom, e)
-		explanation = fmt.Sprintf("Rewrite the logarithm as a power: \\(b^{-%d} = 1/%d\\). Taking reciprocals gives \\(b^{%d} = %d\\), so \\(b = %d\\).", e, denom, e, denom, base)
+		question = fmt.Sprintf("Resolva \\(\\log_{b}(1/%d) = -%d\\) para a base \\(b\\). (insira um número)", denom, e)
+		explanation = fmt.Sprintf("Reescreva o logaritmo como uma potência: \\(b^{-%d} = 1/%d\\). Tomando os recíprocos, obtemos \\(b^{%d} = %d\\), então \\(b = %d\\).", e, denom, e, denom, base)
 	default:
 		argumentInt = rand.Intn(8) + 2 // 2..9
 		base = argumentInt * argumentInt
 		argument = strconv.Itoa(argumentInt)
 		exponent = "1/2"
-		question = fmt.Sprintf("Solve \\(\\log_{b}(%d) = 1/2\\) for the base \\(b\\). (enter a number)", argumentInt)
-		explanation = fmt.Sprintf("A logarithm of \\(1/2\\) means \\(b^{1/2} = %d\\). Squaring both sides gives \\(b = %d^{2} = %d\\).", argumentInt, argumentInt, base)
+		question = fmt.Sprintf("Resolva \\(\\log_{b}(%d) = 1/2\\) para a base \\(b\\). (insira um número)", argumentInt)
+		explanation = fmt.Sprintf("Um logaritmo de \\(1/2\\) significa \\(b^{1/2} = %d\\). Elevando ambos os lados ao quadrado, obtemos \\(b = %d^{2} = %d\\).", argumentInt, argumentInt, base)
 	}
 	answer = strconv.Itoa(base)
 
@@ -574,14 +574,14 @@ func (g *w3ArithmeticMeanGen) Generate(ctx generator.GeneratorContext) generator
 	var question, explanation string
 	switch kp {
 	case 1:
-		question = fmt.Sprintf("Insert one arithmetic mean between %d and %d. What is that mean? (enter a number)", first, last)
-		explanation = fmt.Sprintf("One mean creates two equal gaps across a span of %d, so the common difference is \\(%d/2 = %d\\). The mean is \\(%d + %d = %d\\).", gap, gap, difference, first, difference, answer)
+		question = fmt.Sprintf("Insira uma média aritmética entre %d e %d. Qual é essa média? (insira um número)", first, last)
+		explanation = fmt.Sprintf("Uma média cria dois intervalos iguais ao longo de um intervalo de %d, então a razão é \\(%d/2 = %d\\). A média é \\(%d + %d = %d\\).", gap, gap, difference, first, difference, answer)
 	case 2:
-		question = fmt.Sprintf("Insert %d arithmetic %s between %d and %d. What is the common difference? (enter a number)", count, terms, first, last)
-		explanation = fmt.Sprintf("There are \\(%d + 1 = %d\\) equal gaps across a span of %d, so the common difference is \\(%d/%d = %d\\).", count, count+1, gap, gap, count+1, difference)
+		question = fmt.Sprintf("Insira %d %s aritméticas entre %d e %d. Qual é a razão? (insira um número)", count, terms, first, last)
+		explanation = fmt.Sprintf("Há \\(%d + 1 = %d\\) intervalos iguais ao longo de um intervalo de %d, então a razão é \\(%d/%d = %d\\).", count, count+1, gap, gap, count+1, difference)
 	default:
-		question = fmt.Sprintf("Insert %d arithmetic %s between %d and %d. What is the %s mean? (enter a number)", count, terms, first, last, w3Ordinal(position))
-		explanation = fmt.Sprintf("The span is %d across \\(%d + 1 = %d\\) equal gaps, so the common difference is \\(%d/%d = %d\\). The %s mean is \\(%d + %d \\times %d = %d\\).", gap, count, count+1, gap, count+1, difference, w3Ordinal(position), first, position, difference, answer)
+		question = fmt.Sprintf("Insira %d %s aritméticas entre %d e %d. Qual é a %s média? (insira um número)", count, terms, first, last, w3Ordinal(position))
+		explanation = fmt.Sprintf("O intervalo é %d ao longo de \\(%d + 1 = %d\\) intervalos iguais, então a razão é \\(%d/%d = %d\\). A %s média é \\(%d + %d \\times %d = %d\\).", gap, count, count+1, gap, count+1, difference, w3Ordinal(position), first, position, difference, answer)
 	}
 
 	return generator.Problem{
@@ -629,14 +629,14 @@ func (g *w3GeometricMeanGen) Generate(ctx generator.GeneratorContext) generator.
 	var question, explanation string
 	switch kp {
 	case 1:
-		question = fmt.Sprintf("Insert one geometric mean between %d and %d. What is that mean? (enter a number)", first, last)
-		explanation = fmt.Sprintf("One mean creates two equal ratios, so the ratio is \\(\\sqrt{%d/%d} = %d\\). The mean is \\(%d \\times %d = %d\\).", last, first, ratio, first, ratio, answer)
+		question = fmt.Sprintf("Insira uma média geométrica entre %d e %d. Qual é essa média? (insira um número)", first, last)
+		explanation = fmt.Sprintf("Uma média cria duas razões iguais, então a razão é \\(\\sqrt{%d/%d} = %d\\). A média é \\(%d \\times %d = %d\\).", last, first, ratio, first, ratio, answer)
 	case 2:
-		question = fmt.Sprintf("Insert %d geometric %s between %d and %d. What is the common ratio? (enter a number)", count, terms, first, last)
-		explanation = fmt.Sprintf("There are \\(%d + 1 = %d\\) equal ratios between %d and %d, so the common ratio is \\((%d/%d)^{1/%d} = %d\\).", count, count+1, first, last, last, first, count+1, ratio)
+		question = fmt.Sprintf("Insira %d %s geométricas entre %d e %d. Qual é a razão? (insira um número)", count, terms, first, last)
+		explanation = fmt.Sprintf("Há \\(%d + 1 = %d\\) razões iguais entre %d e %d, então a razão é \\((%d/%d)^{1/%d} = %d\\).", count, count+1, first, last, last, first, count+1, ratio)
 	default:
-		question = fmt.Sprintf("Insert %d geometric %s between %d and %d. What is the %s mean? (enter a number)", count, terms, first, last, w3Ordinal(position))
-		explanation = fmt.Sprintf("The common ratio is \\((%d/%d)^{1/%d} = %d\\). The %s mean is \\(%d \\times %d^{%d} = %d\\).", last, first, count+1, ratio, w3Ordinal(position), first, ratio, position, answer)
+		question = fmt.Sprintf("Insira %d %s geométricas entre %d e %d. Qual é a %s média? (insira um número)", count, terms, first, last, w3Ordinal(position))
+		explanation = fmt.Sprintf("A razão é \\((%d/%d)^{1/%d} = %d\\). A %s média é \\(%d \\times %d^{%d} = %d\\).", last, first, count+1, ratio, w3Ordinal(position), first, ratio, position, answer)
 	}
 
 	return generator.Problem{
@@ -672,16 +672,16 @@ func (g *w3FibonacciGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	switch kp {
 	case 1:
 		answer = strconv.Itoa(fn)
-		question = fmt.Sprintf("Using the Fibonacci recurrence \\(F_1 = F_2 = 1\\) and \\(F_k = F_{k-1} + F_{k-2}\\), what is \\(F_{%d}\\)? (enter a number)", n)
-		explanation = fmt.Sprintf("Stepping the recurrence from \\(F_1 = 1\\) and \\(F_2 = 1\\) gives \\(F_{%d} = %d\\). Binet's formula produces the same integer.", n, fn)
+		question = fmt.Sprintf("Usando a recorrência de Fibonacci \\(F_1 = F_2 = 1\\) e \\(F_k = F_{k-1} + F_{k-2}\\), qual é \\(F_{%d}\\)? (insira um número)", n)
+		explanation = fmt.Sprintf("Aplicando a recorrência a partir de \\(F_1 = 1\\) e \\(F_2 = 1\\), obtemos \\(F_{%d} = %d\\). A fórmula de Binet produz o mesmo inteiro.", n, fn)
 	case 2:
 		answer = strconv.Itoa(fNextNext)
-		question = fmt.Sprintf("Two consecutive Fibonacci numbers are \\(F_{%d} = %d\\) and \\(F_{%d} = %d\\). What is \\(F_{%d}\\)? (enter a number)", n, fn, n+1, fNext, n+2)
-		explanation = fmt.Sprintf("The recurrence adds the two previous terms: \\(F_{%d} = F_{%d} + F_{%d} = %d + %d = %d\\).", n+2, n+1, n, fNext, fn, fNextNext)
+		question = fmt.Sprintf("Dois números de Fibonacci consecutivos são \\(F_{%d} = %d\\) e \\(F_{%d} = %d\\). Qual é \\(F_{%d}\\)? (insira um número)", n, fn, n+1, fNext, n+2)
+		explanation = fmt.Sprintf("A recorrência soma os dois termos anteriores: \\(F_{%d} = F_{%d} + F_{%d} = %d + %d = %d\\).", n+2, n+1, n, fNext, fn, fNextNext)
 	default:
 		answer = strconv.Itoa(sum)
-		question = fmt.Sprintf("What is the sum \\(F_1 + F_2 + \\cdots + F_{%d}\\) of the first %d Fibonacci numbers? (enter a number)", n, n)
-		explanation = fmt.Sprintf("Use \\(F_1 + F_2 + \\cdots + F_n = F_{n+2} - 1\\). With \\(n = %d\\), \\(F_{%d} = %d\\), so the sum is \\(%d - 1 = %d\\).", n, n+2, fNextNext, fNextNext, sum)
+		question = fmt.Sprintf("Qual é a soma \\(F_1 + F_2 + \\cdots + F_{%d}\\) dos primeiros %d números de Fibonacci? (insira um número)", n, n)
+		explanation = fmt.Sprintf("Use \\(F_1 + F_2 + \\cdots + F_n = F_{n+2} - 1\\). Com \\(n = %d\\), \\(F_{%d} = %d\\), então a soma é \\(%d - 1 = %d\\).", n, n+2, fNextNext, fNextNext, sum)
 	}
 
 	return generator.Problem{
@@ -735,23 +735,23 @@ func (g *w3ConicIntersectionGen) Generate(ctx generator.GeneratorContext) genera
 	switch kp {
 	case 1:
 		answer = strconv.Itoa(count)
-		question = fmt.Sprintf("How many points do the parabola \\(y = x^{2}\\) and the line \\(%s\\) have in common? (enter a number)", line)
+		question = fmt.Sprintf("Quantos pontos a parábola \\(y = x^{2}\\) e a reta \\(%s\\) têm em comum? (insira um número)", line)
 		switch count {
 		case 0:
-			explanation = fmt.Sprintf("Substitute \\(y = %s\\) into \\(y = x^{2}\\) to get \\(%s = 0\\). Its discriminant is \\((%d)^{2} + 4(%d) = %d < 0\\), so there are 0 real intersection points.", line[4:], formatQuadratic(-m, -b), m, b, d)
+			explanation = fmt.Sprintf("Substitua \\(y = %s\\) em \\(y = x^{2}\\) para obter \\(%s = 0\\). Seu discriminante é \\((%d)^{2} + 4(%d) = %d < 0\\), então há 0 pontos de interseção reais.", line[4:], formatQuadratic(-m, -b), m, b, d)
 		case 1:
-			explanation = fmt.Sprintf("Substitute \\(y = %s\\) into \\(y = x^{2}\\) to get \\(%s = 0\\). Its discriminant is \\((%d)^{2} + 4(%d) = 0\\), so the line is tangent and there is 1 intersection point.", line[4:], formatQuadratic(-m, -b), m, b)
+			explanation = fmt.Sprintf("Substitua \\(y = %s\\) em \\(y = x^{2}\\) para obter \\(%s = 0\\). Seu discriminante é \\((%d)^{2} + 4(%d) = 0\\), então a reta é tangente e há 1 ponto de interseção.", line[4:], formatQuadratic(-m, -b), m, b)
 		default:
-			explanation = fmt.Sprintf("Substitute \\(y = %s\\) into \\(y = x^{2}\\) to get \\(%s = 0\\). Its discriminant is \\((%d)^{2} + 4(%d) = %d > 0\\), so there are 2 intersection points.", line[4:], formatQuadratic(-m, -b), m, b, d)
+			explanation = fmt.Sprintf("Substitua \\(y = %s\\) em \\(y = x^{2}\\) para obter \\(%s = 0\\). Seu discriminante é \\((%d)^{2} + 4(%d) = %d > 0\\), então há 2 pontos de interseção.", line[4:], formatQuadratic(-m, -b), m, b, d)
 		}
 	case 2:
 		answer = strconv.Itoa(d)
-		question = fmt.Sprintf("The line \\(%s\\) meets the parabola \\(y = x^{2}\\) where \\(%s = 0\\). What is the discriminant of that quadratic? (enter a number)", line, formatQuadratic(-m, -b))
-		explanation = fmt.Sprintf("The quadratic is \\(%s\\). Its discriminant is \\(m^{2} + 4b = (%d)^{2} + 4(%d) = %d\\).", formatQuadratic(-m, -b), m, b, d)
+		question = fmt.Sprintf("A reta \\(%s\\) encontra a parábola \\(y = x^{2}\\) onde \\(%s = 0\\). Qual é o discriminante dessa equação do 2º grau? (insira um número)", line, formatQuadratic(-m, -b))
+		explanation = fmt.Sprintf("A equação do 2º grau é \\(%s\\). Seu discriminante é \\(m^{2} + 4b = (%d)^{2} + 4(%d) = %d\\).", formatQuadratic(-m, -b), m, b, d)
 	default:
 		answer = strconv.Itoa(m)
-		question = fmt.Sprintf("The line \\(%s\\) meets the parabola \\(y = x^{2}\\) in two points. What is the sum of their \\(x\\)-coordinates? (enter a number)", line)
-		explanation = fmt.Sprintf("The \\(x\\)-coordinates satisfy \\(%s = 0\\). By Vieta, their sum is the coefficient of \\(x\\) with the opposite sign, which is %d.", formatQuadratic(-m, -b), m)
+		question = fmt.Sprintf("A reta \\(%s\\) intersecta a parábola \\(y = x^{2}\\) em dois pontos. Qual é a soma de suas coordenadas \\(x\\)? (insira um número)", line)
+		explanation = fmt.Sprintf("As coordenadas \\(x\\) satisfazem \\(%s = 0\\). Pelas relações de Girard, a soma delas é o coeficiente de \\(x\\) com o sinal oposto, que é %d.", formatQuadratic(-m, -b), m)
 	}
 
 	return generator.Problem{
@@ -797,16 +797,16 @@ func (g *w3ConicTranslationGen) Generate(ctx generator.GeneratorContext) generat
 	switch kp {
 	case 1:
 		answer = strconv.Itoa(h)
-		question = fmt.Sprintf("The ellipse \\(%s\\) has center \\((h, k)\\). What is \\(h\\)? (enter a number)", equation)
-		explanation = fmt.Sprintf("The term \\((x - h)^{2}\\) vanishes when \\(x = h\\). The equation shows \\(%s\\), so \\(h = %d\\).", w3ShiftedSquare("x", h), h)
+		question = fmt.Sprintf("A elipse \\(%s\\) tem centro \\((h, k)\\). Qual é o valor de \\(h\\)? (insira um número)", equation)
+		explanation = fmt.Sprintf("O termo \\((x - h)^{2}\\) se anula quando \\(x = h\\). A equação mostra \\(%s\\), então \\(h = %d\\).", w3ShiftedSquare("x", h), h)
 	case 2:
 		answer = strconv.Itoa(k)
-		question = fmt.Sprintf("The ellipse \\(%s\\) has center \\((h, k)\\). What is \\(k\\)? (enter a number)", equation)
-		explanation = fmt.Sprintf("The term \\((y - k)^{2}\\) vanishes when \\(y = k\\). The equation shows \\(%s\\), so \\(k = %d\\).", w3ShiftedSquare("y", k), k)
+		question = fmt.Sprintf("A elipse \\(%s\\) tem centro \\((h, k)\\). Qual é o valor de \\(k\\)? (insira um número)", equation)
+		explanation = fmt.Sprintf("O termo \\((y - k)^{2}\\) se anula quando \\(y = k\\). A equação mostra \\(%s\\), então \\(k = %d\\).", w3ShiftedSquare("y", k), k)
 	default:
 		answer = strconv.Itoa(h + k)
-		question = fmt.Sprintf("The ellipse \\(%s\\) has center \\((h, k)\\). What is \\(h + k\\)? (enter a number)", equation)
-		explanation = fmt.Sprintf("The center is \\((%d, %d)\\), so \\(h + k = (%d) + (%d) = %d\\).", h, k, h, k, h+k)
+		question = fmt.Sprintf("A elipse \\(%s\\) tem centro \\((h, k)\\). Qual é o valor de \\(h + k\\)? (insira um número)", equation)
+		explanation = fmt.Sprintf("O centro é \\((%d, %d)\\), então \\(h + k = (%d) + (%d) = %d\\).", h, k, h, k, h+k)
 	}
 
 	return generator.Problem{
@@ -875,14 +875,14 @@ func (g *w3ConicTangentGen) Generate(ctx generator.GeneratorContext) generator.P
 	var question, explanation string
 	switch kp {
 	case 1:
-		question = fmt.Sprintf("The circle \\(x^{2} + y^{2} = %d\\) contains the point \\((%d, %d)\\). What is the slope of the tangent line at that point? (enter a number or fraction)", px*px+py*py, px, py)
-		explanation = fmt.Sprintf("The tangent to \\(x^{2} + y^{2} = r^{2}\\) at \\((x_0, y_0)\\) has slope \\(-x_0/y_0\\). Here the slope is %s. The tangent line is \\(%s\\).", slope, formatEquation(px, "x", py, "y", px*px+py*py))
+		question = fmt.Sprintf("A circunferência \\(x^{2} + y^{2} = %d\\) contém o ponto \\((%d, %d)\\). Qual é o coeficiente angular da reta tangente nesse ponto? (insira um número ou fração)", px*px+py*py, px, py)
+		explanation = fmt.Sprintf("A tangente a \\(x^{2} + y^{2} = r^{2}\\) em \\((x_0, y_0)\\) tem coeficiente angular \\(-x_0/y_0\\). Aqui o coeficiente angular é %s. A reta tangente é \\(%s\\).", slope, formatEquation(px, "x", py, "y", px*px+py*py))
 	case 2:
-		question = fmt.Sprintf("The parabola \\(y = x^{2}\\) contains the point \\((%d, %d)\\). What is the slope of the tangent line at that point? (enter a number)", px, py)
-		explanation = fmt.Sprintf("For \\(y = x^{2}\\), the derivative is \\(2x\\). At \\(x = %d\\) the slope is \\(2 \\times %d = %s\\), and the tangent is \\(y = %s\\).", px, px, slope, formatLine(2*px, -px*px))
+		question = fmt.Sprintf("A parábola \\(y = x^{2}\\) contém o ponto \\((%d, %d)\\). Qual é o coeficiente angular da reta tangente nesse ponto? (insira um número)", px, py)
+		explanation = fmt.Sprintf("Para \\(y = x^{2}\\), a derivada é \\(2x\\). Em \\(x = %d\\) o coeficiente angular é \\(2 \\times %d = %s\\), e a tangente é \\(y = %s\\).", px, px, slope, formatLine(2*px, -px*px))
 	default:
-		question = fmt.Sprintf("The parabola \\(y^{2} = 4px\\) contains the point \\((%d, %d)\\). What is the x-intercept of the tangent line at that point? (enter a number)", px, py)
-		explanation = fmt.Sprintf("At the parameter \\(t\\) the point is \\((pt^{2}, 2pt)\\), so here \\(t = %d\\) and \\(p = %d\\). The tangent \\(ty = x + pt^{2}\\) meets the x-axis at \\(x = -pt^{2} = %s\\).", param, pval, intercept)
+		question = fmt.Sprintf("A parábola \\(y^{2} = 4px\\) contém o ponto \\((%d, %d)\\). Qual é a interseção com o eixo x da reta tangente nesse ponto? (insira um número)", px, py)
+		explanation = fmt.Sprintf("No parâmetro \\(t\\) o ponto é \\((pt^{2}, 2pt)\\), então aqui \\(t = %d\\) e \\(p = %d\\). A tangente \\(ty = x + pt^{2}\\) intersecta o eixo x em \\(x = -pt^{2} = %s\\).", param, pval, intercept)
 	}
 
 	return generator.Problem{
@@ -925,16 +925,16 @@ func (g *w3MatrixInverseGen) Generate(ctx generator.GeneratorContext) generator.
 	switch kp {
 	case 1:
 		answer = strconv.Itoa(det)
-		question = fmt.Sprintf("The system is \\(%s\\) and \\(%s\\). What is the determinant of its coefficient matrix? (enter a number)", formatEquation(a, "x", b, "y", e), formatEquation(c, "x", d, "y", f))
-		explanation = fmt.Sprintf("The coefficient matrix is \\(\\begin{pmatrix}%d & %d\\\\ %d & %d\\end{pmatrix}\\), so its determinant is \\(( %d )( %d ) - ( %d )( %d ) = %d\\).", a, b, c, d, a, d, b, c, det)
+		question = fmt.Sprintf("O sistema é \\(%s\\) e \\(%s\\). Qual é o determinante de sua matriz de coeficientes? (insira um número)", formatEquation(a, "x", b, "y", e), formatEquation(c, "x", d, "y", f))
+		explanation = fmt.Sprintf("A matriz de coeficientes é \\(\\begin{pmatrix}%d & %d\\\\ %d & %d\\end{pmatrix}\\), então seu determinante é \\(( %d )( %d ) - ( %d )( %d ) = %d\\).", a, b, c, d, a, d, b, c, det)
 	case 2:
 		answer = strconv.Itoa(x0)
-		question = fmt.Sprintf("The system is \\(%s\\) and \\(%s\\). Using the inverse matrix, what is \\(x\\)? (enter a number)", formatEquation(a, "x", b, "y", e), formatEquation(c, "x", d, "y", f))
-		explanation = fmt.Sprintf("The determinant is %d, so \\(A^{-1} = \\frac{1}{%d}\\begin{pmatrix}%d & %d\\\\ %d & %d\\end{pmatrix}\\). Then \\(x = ( %d )( %d ) - ( %d )( %d )\\) divided by %d, which gives %d.", det, det, d, -b, -c, a, d, e, b, f, det, x0)
+		question = fmt.Sprintf("O sistema é \\(%s\\) e \\(%s\\). Usando a matriz inversa, qual é o valor de \\(x\\)? (insira um número)", formatEquation(a, "x", b, "y", e), formatEquation(c, "x", d, "y", f))
+		explanation = fmt.Sprintf("O determinante é %d, então \\(A^{-1} = \\frac{1}{%d}\\begin{pmatrix}%d & %d\\\\ %d & %d\\end{pmatrix}\\). Então \\(x = ( %d )( %d ) - ( %d )( %d )\\) dividido por %d, o que dá %d.", det, det, d, -b, -c, a, d, e, b, f, det, x0)
 	default:
 		answer = strconv.Itoa(y0)
-		question = fmt.Sprintf("The system is \\(%s\\) and \\(%s\\). Using the inverse matrix, what is \\(y\\)? (enter a number)", formatEquation(a, "x", b, "y", e), formatEquation(c, "x", d, "y", f))
-		explanation = fmt.Sprintf("The determinant is %d, so \\(A^{-1} = \\frac{1}{%d}\\begin{pmatrix}%d & %d\\\\ %d & %d\\end{pmatrix}\\). Then \\(y = ( %d )( %d ) - ( %d )( %d )\\) divided by %d, which gives %d.", det, det, d, -b, -c, a, a, f, c, e, det, y0)
+		question = fmt.Sprintf("O sistema é \\(%s\\) e \\(%s\\). Usando a matriz inversa, qual é o valor de \\(y\\)? (insira um número)", formatEquation(a, "x", b, "y", e), formatEquation(c, "x", d, "y", f))
+		explanation = fmt.Sprintf("O determinante é %d, então \\(A^{-1} = \\frac{1}{%d}\\begin{pmatrix}%d & %d\\\\ %d & %d\\end{pmatrix}\\). Então \\(y = ( %d )( %d ) - ( %d )( %d )\\) dividido por %d, o que dá %d.", det, det, d, -b, -c, a, a, f, c, e, det, y0)
 	}
 
 	return generator.Problem{
@@ -981,16 +981,16 @@ func (g *w3QuadraticRegressionGen) Generate(ctx generator.GeneratorContext) gene
 	switch kp {
 	case 1:
 		answer = strconv.Itoa(a)
-		question = fmt.Sprintf("A quadratic regression fits \\(y = ax^{2} + bx + c\\) to the points %s. What is \\(a\\)? (enter a number)", points)
-		explanation = fmt.Sprintf("The points lie exactly on \\(y = %s\\). Substituting them into the normal equations gives \\(a = %d\\), \\(b = %d\\) and \\(c = %d\\).", fit, a, b, c)
+		question = fmt.Sprintf("Uma regressão quadrática ajusta \\(y = ax^{2} + bx + c\\) aos pontos %s. Qual é o valor de \\(a\\)? (insira um número)", points)
+		explanation = fmt.Sprintf("Os pontos estão exatamente sobre \\(y = %s\\). Substituindo-os nas equações normais, obtém-se \\(a = %d\\), \\(b = %d\\) e \\(c = %d\\).", fit, a, b, c)
 	case 2:
 		answer = strconv.Itoa(c)
-		question = fmt.Sprintf("A quadratic regression fits \\(y = ax^{2} + bx + c\\) to the points %s. What is \\(c\\)? (enter a number)", points)
-		explanation = fmt.Sprintf("The point at \\(x = 0\\) is \\((0, %d)\\), so the constant term is \\(c = %d\\). The full fit is \\(y = %s\\).", ys[2], c, fit)
+		question = fmt.Sprintf("Uma regressão quadrática ajusta \\(y = ax^{2} + bx + c\\) aos pontos %s. Qual é o valor de \\(c\\)? (insira um número)", points)
+		explanation = fmt.Sprintf("O ponto em \\(x = 0\\) é \\((0, %d)\\), então o termo constante é \\(c = %d\\). O ajuste completo é \\(y = %s\\).", ys[2], c, fit)
 	default:
 		answer = strconv.Itoa(prediction)
-		question = fmt.Sprintf("A quadratic regression fits \\(y = ax^{2} + bx + c\\) to the points %s. What is the fitted value at \\(x = 3\\)? (enter a number)", points)
-		explanation = fmt.Sprintf("The fit is \\(y = %s\\). At \\(x = 3\\) it gives \\(%d \\times 9 + (%d) \\times 3 + (%d) = %d\\).", fit, a, b, c, prediction)
+		question = fmt.Sprintf("Uma regressão quadrática ajusta \\(y = ax^{2} + bx + c\\) aos pontos %s. Qual é o valor ajustado em \\(x = 3\\)? (insira um número)", points)
+		explanation = fmt.Sprintf("O ajuste é \\(y = %s\\). Em \\(x = 3\\) ele dá \\(%d \\times 9 + (%d) \\times 3 + (%d) = %d\\).", fit, a, b, c, prediction)
 	}
 
 	return generator.Problem{
@@ -1019,22 +1019,22 @@ func (g *w3PowerRegressionGen) Generate(ctx generator.GeneratorContext) generato
 	y2 := a * powInt(2, b)
 	y3 := a * powInt(3, b)
 	prediction := a * powInt(4, b)
-	points := fmt.Sprintf("\\((1, %d)\\), \\((2, %d)\\) and \\((3, %d)\\)", y1, y2, y3)
+	points := fmt.Sprintf("\\((1, %d)\\), \\((2, %d)\\) e \\((3, %d)\\)", y1, y2, y3)
 
 	var question, explanation, answer string
 	switch kp {
 	case 1:
 		answer = strconv.Itoa(b)
-		question = fmt.Sprintf("A power regression fits \\(y = a x^{b}\\) to the points %s. What is the exponent \\(b\\)? (enter a number)", points)
-		explanation = fmt.Sprintf("Taking logarithms gives \\(\\ln y = \\ln a + b \\ln x\\). The ratio \\(%d/%d = %d\\) is \\(2^{b}\\), and \\(%d/%d = %d\\) is \\(3^{b}\\), so \\(b = %d\\).", y2, y1, y2/y1, y3, y1, y3/y1, b)
+		question = fmt.Sprintf("Uma regressão de potência ajusta \\(y = a x^{b}\\) aos pontos %s. Qual é o expoente \\(b\\)? (insira um número)", points)
+		explanation = fmt.Sprintf("Aplicando logaritmos, obtém-se \\(\\ln y = \\ln a + b \\ln x\\). A razão \\(%d/%d = %d\\) é \\(2^{b}\\), e \\(%d/%d = %d\\) é \\(3^{b}\\), então \\(b = %d\\).", y2, y1, y2/y1, y3, y1, y3/y1, b)
 	case 2:
 		answer = strconv.Itoa(a)
-		question = fmt.Sprintf("A power regression fits \\(y = a x^{b}\\) to the points %s. What is the leading coefficient \\(a\\)? (enter a number)", points)
-		explanation = fmt.Sprintf("At \\(x = 1\\) the model gives \\(y = a\\), and the first point has \\(y = %d\\). So \\(a = %d\\), and the exponent is \\(b = %d\\).", y1, a, b)
+		question = fmt.Sprintf("Uma regressão de potência ajusta \\(y = a x^{b}\\) aos pontos %s. Qual é o coeficiente principal \\(a\\)? (insira um número)", points)
+		explanation = fmt.Sprintf("Em \\(x = 1\\) o modelo dá \\(y = a\\), e o primeiro ponto tem \\(y = %d\\). Então \\(a = %d\\), e o expoente é \\(b = %d\\).", y1, a, b)
 	default:
 		answer = strconv.Itoa(prediction)
-		question = fmt.Sprintf("A power regression fits \\(y = a x^{b}\\) to the points %s. What is the fitted value at \\(x = 4\\)? (enter a number)", points)
-		explanation = fmt.Sprintf("The fit is \\(y = %d x^{%d}\\). At \\(x = 4\\) it gives \\(%d \\times 4^{%d} = %d\\).", a, b, a, b, prediction)
+		question = fmt.Sprintf("Uma regressão de potência ajusta \\(y = a x^{b}\\) aos pontos %s. Qual é o valor ajustado em \\(x = 4\\)? (insira um número)", points)
+		explanation = fmt.Sprintf("O ajuste é \\(y = %d x^{%d}\\). Em \\(x = 4\\) ele dá \\(%d \\times 4^{%d} = %d\\).", a, b, a, b, prediction)
 	}
 
 	return generator.Problem{
@@ -1064,22 +1064,22 @@ func (g *w3LogarithmicRegressionGen) Generate(ctx generator.GeneratorContext) ge
 	y2 := a + b
 	y3 := a + 2*b
 	prediction := a + 3*b
-	points := fmt.Sprintf("\\((1, %d)\\), \\((e, %d)\\) and \\((e^{2}, %d)\\)", y1, y2, y3)
+	points := fmt.Sprintf("\\((1, %d)\\), \\((e, %d)\\) e \\((e^{2}, %d)\\)", y1, y2, y3)
 
 	var question, explanation, answer string
 	switch kp {
 	case 1:
 		answer = strconv.Itoa(b)
-		question = fmt.Sprintf("A logarithmic regression fits \\(y = a + b \\ln x\\) to the points %s. What is \\(b\\)? (enter a number)", points)
-		explanation = fmt.Sprintf("Since \\(\\ln 1 = 0\\), \\(\\ln e = 1\\) and \\(\\ln e^{2} = 2\\), the fitted values increase by \\(b\\) for each unit of \\(\\ln x\\). From %d to %d the increase is %d, so \\(b = %d\\).", y1, y2, b, b)
+		question = fmt.Sprintf("Uma regressão logarítmica ajusta \\(y = a + b \\ln x\\) aos pontos %s. Qual é o valor de \\(b\\)? (insira um número)", points)
+		explanation = fmt.Sprintf("Como \\(\\ln 1 = 0\\), \\(\\ln e = 1\\) e \\(\\ln e^{2} = 2\\), os valores ajustados aumentam em \\(b\\) para cada unidade de \\(\\ln x\\). De %d para %d o aumento é %d, então \\(b = %d\\).", y1, y2, b, b)
 	case 2:
 		answer = strconv.Itoa(a)
-		question = fmt.Sprintf("A logarithmic regression fits \\(y = a + b \\ln x\\) to the points %s. What is the intercept \\(a\\)? (enter a number)", points)
-		explanation = fmt.Sprintf("At \\(x = 1\\), \\(\\ln x = 0\\), so the model gives \\(y = a\\). The point at \\(x = 1\\) has \\(y = %d\\), so \\(a = %d\\). The coefficient is \\(b = %d\\).", y1, a, b)
+		question = fmt.Sprintf("Uma regressão logarítmica ajusta \\(y = a + b \\ln x\\) aos pontos %s. Qual é o intercepto \\(a\\)? (insira um número)", points)
+		explanation = fmt.Sprintf("Em \\(x = 1\\), \\(\\ln x = 0\\), então o modelo dá \\(y = a\\). O ponto em \\(x = 1\\) tem \\(y = %d\\), então \\(a = %d\\). O coeficiente é \\(b = %d\\).", y1, a, b)
 	default:
 		answer = strconv.Itoa(prediction)
-		question = fmt.Sprintf("A logarithmic regression fits \\(y = a + b \\ln x\\) to the points %s. What is the fitted value at \\(x = e^{3}\\)? (enter a number)", points)
-		explanation = fmt.Sprintf("The fit is \\(y = %d + %d \\ln x\\). At \\(x = e^{3}\\), \\(\\ln x = 3\\), so the prediction is \\(%d + %d \\times 3 = %d\\).", a, b, a, b, prediction)
+		question = fmt.Sprintf("Uma regressão logarítmica ajusta \\(y = a + b \\ln x\\) aos pontos %s. Qual é o valor ajustado em \\(x = e^{3}\\)? (insira um número)", points)
+		explanation = fmt.Sprintf("O ajuste é \\(y = %d + %d \\ln x\\). Em \\(x = e^{3}\\), \\(\\ln x = 3\\), então a previsão é \\(%d + %d \\times 3 = %d\\).", a, b, a, b, prediction)
 	}
 
 	return generator.Problem{

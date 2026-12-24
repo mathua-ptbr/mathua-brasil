@@ -12,7 +12,7 @@ import (
 // the generator returned r^2/2 for every angle in its list.
 func TestSegmentAreaTriangleRespectsAngle(t *testing.T) {
 	g := &trigBridgeGen{kind: "segment_area"}
-	re := regexp.MustCompile(`two sides of length (\d+) meeting at (\d+) degrees`)
+	re := regexp.MustCompile(`dois lados de comprimento (\d+) que se encontram em (\d+) graus`)
 	for i := 0; i < 400; i++ {
 		p := g.Generate(generator.GeneratorContext{KPOrdinal: 2})
 		m := re.FindStringSubmatch(p.Question)

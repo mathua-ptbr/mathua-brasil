@@ -38,7 +38,7 @@ func (g *w9PreGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	case "orthogonal_decomposition":
 		return w9OrthogonalDecomposition(kp)
 	}
-	return generator.Problem{Question: "What is 2 + 2? (enter a number)", Answer: "4", Explanation: "2 + 2 = 4."}
+	return generator.Problem{Question: "Quanto é 2 + 2? (digite um número)", Answer: "4", Explanation: "2 + 2 = 4."}
 }
 
 func w9P(o int, q, a, ex string, facts map[string]string) generator.Problem {
@@ -117,8 +117,8 @@ func w9OneToOne(kp int) generator.Problem {
 			}
 			expr = fmt.Sprintf("y=%s|%s|%s", coef, absInner, constText)
 		}
-		return w9P(kp, fmt.Sprintf("Does the graph of %s pass the horizontal-line test on all real numbers? Enter 1 for yes and 0 for no.", expr), strconv.Itoa(ans),
-			"The horizontal-line test fails when two inputs share one output. A quadratic and an absolute-value graph reflect across a vertical line, so they fail; a cubic and a nonzero linear function pass.", f)
+		return w9P(kp, fmt.Sprintf("O gráfico de %s passa no teste da reta horizontal em todos os números reais? Digite 1 para sim e 0 para não.", expr), strconv.Itoa(ans),
+			"O teste da reta horizontal falha quando duas entradas compartilham uma mesma saída. Um gráfico quadrático e um de valor absoluto se refletem em relação a uma reta vertical, então falham; um cúbico e uma função linear não nula passam.", f)
 	case 2:
 		ys := []int{w9PR(1, 6), w9PR(1, 6), w9PR(1, 6), w9PR(1, 6)}
 		seen := map[int]bool{}
@@ -135,8 +135,8 @@ func w9OneToOne(kp int) generator.Problem {
 		if distinct == len(ys) {
 			ans = 1
 		}
-		return w9P(kp, fmt.Sprintf("A table of four input-output pairs has y-values %s. Is the relation one-to-one? Enter 1 for yes and 0 for no.", w9PJoin(ys)), strconv.Itoa(ans),
-			fmt.Sprintf("The y-values have %d distinct entries among four pairs, so the relation is %s.", distinct, map[int]string{0: "not one-to-one", 1: "one-to-one"}[ans]), f)
+		return w9P(kp, fmt.Sprintf("Uma tabela de quatro pares de entrada e saída tem valores de y %s. A relação é injetora? Digite 1 para sim e 0 para não.", w9PJoin(ys)), strconv.Itoa(ans),
+			fmt.Sprintf("Os valores de y têm %d entradas distintas entre quatro pares, então a relação é %s.", distinct, map[int]string{0: "não injetora", 1: "injetora"}[ans]), f)
 	default:
 		lo := w9PR(-5, -1)
 		hi := w9PR(1, 5)
@@ -150,8 +150,8 @@ func w9OneToOne(kp int) generator.Problem {
 		if lo >= 0 || hi <= 0 {
 			ans = 1
 		}
-		return w9P(kp, fmt.Sprintf("Is f(x)=x^2 one-to-one on the interval [%d,%d]? Enter 1 for yes and 0 for no.", lo, hi), strconv.Itoa(ans),
-			"On an interval that lies entirely on one side of 0, x squared is strictly monotone. An interval that contains both a negative and a positive input has two inputs with the same square.", f)
+		return w9P(kp, fmt.Sprintf("f(x)=x^2 é injetora no intervalo [%d,%d]? Digite 1 para sim e 0 para não.", lo, hi), strconv.Itoa(ans),
+			"Em um intervalo que está inteiramente de um lado do 0, x ao quadrado é estritamente monótona. Um intervalo que contém tanto uma entrada negativa quanto uma positiva tem duas entradas com o mesmo quadrado.", f)
 	}
 }
 
@@ -176,18 +176,18 @@ func w9ComplexFactorization(kp int) generator.Problem {
 	degree := n + 2
 	switch kp {
 	case 1:
-		return w9P(kp, fmt.Sprintf("A monic polynomial has real roots %s and the complex pair %d±%di. What is the sum of all its roots? (enter a number)", w9PJoin(roots), a, b), strconv.Itoa(sum+2*a),
-			fmt.Sprintf("Add the real roots and the real parts of the complex pair: %d + 2(%d) = %d.", sum, a, sum+2*a), f)
+		return w9P(kp, fmt.Sprintf("Um polinômio mônico tem raízes reais %s e o par complexo %d±%di. Qual é a soma de todas as suas raízes? (digite um número)", w9PJoin(roots), a, b), strconv.Itoa(sum+2*a),
+			fmt.Sprintf("Some as raízes reais e as partes reais do par complexo: %d + 2(%d) = %d.", sum, a, sum+2*a), f)
 	case 2:
-		return w9P(kp, fmt.Sprintf("A monic polynomial has real roots %s and the complex pair %d±%di. What is the product of all its roots? (enter a number)", w9PJoin(roots), a, b), strconv.Itoa(prod*(a*a+b*b)),
-			fmt.Sprintf("The product of the complex pair is %d^2+%d^2=%d. Multiplying by the real roots gives %d.", a, b, a*a+b*b, prod*(a*a+b*b)), f)
+		return w9P(kp, fmt.Sprintf("Um polinômio mônico tem raízes reais %s e o par complexo %d±%di. Qual é o produto de todas as suas raízes? (digite um número)", w9PJoin(roots), a, b), strconv.Itoa(prod*(a*a+b*b)),
+			fmt.Sprintf("O produto do par complexo é %d^2+%d^2=%d. Multiplicando pelas raízes reais, obtém-se %d.", a, b, a*a+b*b, prod*(a*a+b*b)), f)
 	default:
 		realWord := "roots"
 		if n == 1 {
 			realWord = "root"
 		}
-		return w9P(kp, fmt.Sprintf("A monic polynomial has real roots %s and the complex pair %d±%di. How many linear factors does it have over the complex numbers? (enter a number)", w9PJoin(roots), a, b), strconv.Itoa(degree),
-			fmt.Sprintf("The polynomial has %d real %s and one complex pair, so its degree, and therefore its number of linear factors over C, is %d.", n, realWord, degree), f)
+		return w9P(kp, fmt.Sprintf("Um polinômio mônico tem raízes reais %s e o par complexo %d±%di. Quantos fatores lineares ele tem sobre os números complexos? (digite um número)", w9PJoin(roots), a, b), strconv.Itoa(degree),
+			fmt.Sprintf("O polinômio tem %d %s reais e um par complexo, então seu grau, e portanto seu número de fatores lineares sobre C, é %d.", n, realWord, degree), f)
 	}
 }
 
@@ -219,8 +219,8 @@ func w9OrthogonalDecomposition(kp int) generator.Problem {
 		} else if k == -1 {
 			parallel = fmt.Sprintf("-(%d,%d)", a, b)
 		}
-		return w9P(kp, fmt.Sprintf("Decompose v=(%d,%d) into a component parallel to u=(%d,%d) and a component perpendicular to u. What is the x-coordinate of the parallel component? (enter a number)", vx, vy, a, b), strconv.Itoa(k*a),
-			fmt.Sprintf("The parallel coefficient is (v·u)/(u·u). Here v·u=%d and u·u=%d, so the coefficient is %d and the parallel component is %s. Its x-coordinate is %d.", k*(a*a+b*b), a*a+b*b, k, parallel, k*a), f)
+		return w9P(kp, fmt.Sprintf("Decomponha v=(%d,%d) em uma componente paralela a u=(%d,%d) e uma componente perpendicular a u. Qual é a coordenada x da componente paralela? (digite um número)", vx, vy, a, b), strconv.Itoa(k*a),
+			fmt.Sprintf("O coeficiente paralelo é (v·u)/(u·u). Aqui v·u=%d e u·u=%d, então o coeficiente é %d e a componente paralela é %s. Sua coordenada x é %d.", k*(a*a+b*b), a*a+b*b, k, parallel, k*a), f)
 	case 2:
 		perp := fmt.Sprintf("%d(%d,%d)", m, -b, a)
 		if m == 1 {
@@ -228,8 +228,8 @@ func w9OrthogonalDecomposition(kp int) generator.Problem {
 		} else if m == -1 {
 			perp = fmt.Sprintf("-(%d,%d)", -b, a)
 		}
-		return w9P(kp, fmt.Sprintf("Decompose v=(%d,%d) into a component parallel to u=(%d,%d) and a component perpendicular to u. What is the x-coordinate of the perpendicular component? (enter a number)", vx, vy, a, b), strconv.Itoa(-m*b),
-			fmt.Sprintf("Subtract the parallel component from v. The perpendicular component is %s, whose x-coordinate is %d.", perp, -m*b), f)
+		return w9P(kp, fmt.Sprintf("Decomponha v=(%d,%d) em uma componente paralela a u=(%d,%d) e uma componente perpendicular a u. Qual é a coordenada x da componente perpendicular? (digite um número)", vx, vy, a, b), strconv.Itoa(-m*b),
+			fmt.Sprintf("Subtraia a componente paralela de v. A componente perpendicular é %s, cuja coordenada x é %d.", perp, -m*b), f)
 	default:
 		par := fmt.Sprintf("%d(%d,%d)", k, a, b)
 		if k == 1 {
@@ -237,7 +237,7 @@ func w9OrthogonalDecomposition(kp int) generator.Problem {
 		} else if k == -1 {
 			par = fmt.Sprintf("-(%d,%d)", a, b)
 		}
-		return w9P(kp, fmt.Sprintf("For v=(%d,%d) and u=(%d,%d), what is v·u? (enter a number)", vx, vy, a, b), strconv.Itoa(k*(a*a+b*b)),
-			fmt.Sprintf("Because v = %s + (%d)(%d,%d), the second vector is perpendicular to u, so v·u = %d(u·u) = %d.", par, m, -b, a, k, k*(a*a+b*b)), f)
+		return w9P(kp, fmt.Sprintf("Para v=(%d,%d) e u=(%d,%d), quanto é v·u? (digite um número)", vx, vy, a, b), strconv.Itoa(k*(a*a+b*b)),
+			fmt.Sprintf("Como v = %s + (%d)(%d,%d), o segundo vetor é perpendicular a u, então v·u = %d(u·u) = %d.", par, m, -b, a, k, k*(a*a+b*b)), f)
 	}
 }

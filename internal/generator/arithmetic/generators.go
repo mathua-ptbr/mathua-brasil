@@ -110,7 +110,7 @@ func (g *addGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	return generator.Problem{
 		Question:    fmt.Sprintf("\\(%d + %d = ?\\)", a, b),
 		Answer:      fmt.Sprintf("%d", a+b),
-		Explanation: fmt.Sprintf("Given %d + %d. Step 1: start at %d. Step 2: count up %d → %d. Answer: %d", a, b, a, b, a+b, a+b),
+		Explanation: fmt.Sprintf("Dado %d + %d. Passo 1: comece em %d. Passo 2: conte %d para frente → %d. Resposta: %d", a, b, a, b, a+b, a+b),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "sum": strconv.Itoa(a + b), "ones_a": strconv.Itoa(a % 10), "ones_b": strconv.Itoa(b % 10)},
 	}
 }
@@ -136,9 +136,9 @@ func (g *addWordGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 	items := []string{"apples", "marbles", "stickers", "crayons", "pencils"}
 	item := items[rand.Intn(len(items))]
 	return generator.Problem{
-		Question:    fmt.Sprintf("You have %d %s. Your friend gives you %d more. How many do you have now?", a, item, b),
+		Question:    fmt.Sprintf("Você tem %d %s. Seu amigo te dá %d a mais. Quantos você tem agora?", a, item, b),
 		Answer:      fmt.Sprintf("%d", a+b),
-		Explanation: fmt.Sprintf("Given %d + %d %s. Step 1: start at %d. Step 2: count up %d → %d. Answer: %d %s", a, b, item, a, b, a+b, a+b, item),
+		Explanation: fmt.Sprintf("Dado %d + %d %s. Passo 1: comece em %d. Passo 2: conte %d para frente → %d. Resposta: %d %s", a, b, item, a, b, a+b, a+b, item),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "sum": strconv.Itoa(a + b), "item": item},
 	}
 }
@@ -183,7 +183,7 @@ func (g *subBorrowGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	return generator.Problem{
 		Question:    fmt.Sprintf("\\(%d - %d = ?\\)", a, b),
 		Answer:      fmt.Sprintf("%d", a-b),
-		Explanation: fmt.Sprintf("%d - %d = %d (borrowing required)", a, b, a-b),
+		Explanation: fmt.Sprintf("%d - %d = %d (empréstimo necessário)", a, b, a-b),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "diff": strconv.Itoa(a - b), "tens_a": strconv.Itoa(tensA), "ones_a": strconv.Itoa(onesA), "tens_b": strconv.Itoa(tensB), "ones_b": strconv.Itoa(onesB), "ones_after_borrow": strconv.Itoa(onesA + 10), "ones_diff": strconv.Itoa(onesA + 10 - onesB), "tens_left": strconv.Itoa(tensA - 1 - tensB)},
 	}
 }
@@ -197,9 +197,9 @@ func (g *subWordGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 	items := []string{"candies", "pencils", "cards", "coins", "beads"}
 	item := items[rand.Intn(len(items))]
 	return generator.Problem{
-		Question:    fmt.Sprintf("You have %d %s. You give away %d. How many are left?", a, item, b),
+		Question:    fmt.Sprintf("Você tem %d %s. Você dá %d. Quantos restam?", a, item, b),
 		Answer:      fmt.Sprintf("%d", a-b),
-		Explanation: fmt.Sprintf("%d - %d = %d %s left", a, b, a-b, item),
+		Explanation: fmt.Sprintf("%d - %d = %d %s restantes", a, b, a-b, item),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "diff": strconv.Itoa(a - b), "item": item},
 	}
 }
@@ -240,10 +240,14 @@ func (g *placeValueGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	// The stem names the digit and asks for its value. Asking for "the value of
 	// the digit in the tens place" of 87 let a learner answer 8, which is the
 	// digit, and be marked wrong for a question the stem did not settle.
+	ptLabel := map[string]string{"tens": "dezenas", "hundreds": "centenas", "thousands": "milhares"}[g.label]
+	if ptLabel == "" {
+		ptLabel = g.label
+	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("In the number %d, the digit %d is in the %s place. What is the value of that digit?", n, digit, g.label),
+		Question:    fmt.Sprintf("No número %d, o algarismo %d está na ordem das %s. Qual é o valor desse algarismo?", n, digit, ptLabel),
 		Answer:      fmt.Sprintf("%d", value),
-		Explanation: fmt.Sprintf("The %s digit is %d, value = %d x %d = %d", g.label, digit, digit, placeUnit, value),
+		Explanation: fmt.Sprintf("O algarismo das %s é %d, valor = %d x %d = %d", ptLabel, digit, digit, placeUnit, value),
 		Facts:       map[string]string{"n": strconv.Itoa(n), "digit": strconv.Itoa(digit), "place_unit": strconv.Itoa(placeUnit), "value": strconv.Itoa(value), "label": g.label},
 	}
 }
@@ -262,9 +266,9 @@ func (g *roundGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	n := rand.Intn(hi-lo) + lo
 	rounded := int(math.Round(float64(n)/float64(to))) * to
 	return generator.Problem{
-		Question:    fmt.Sprintf("Round %d to the nearest %d.", n, to),
+		Question:    fmt.Sprintf("Arredonde %d para a %d mais próxima.", n, to),
 		Answer:      fmt.Sprintf("%d", rounded),
-		Explanation: fmt.Sprintf("%d rounded to nearest %d is %d.", n, to, rounded),
+		Explanation: fmt.Sprintf("%d arredondado para a %d mais próxima é %d.", n, to, rounded),
 		Facts:       map[string]string{"n": strconv.Itoa(n), "to": strconv.Itoa(to), "rounded": strconv.Itoa(rounded), "remainder": strconv.Itoa(n % to)},
 	}
 }
@@ -276,9 +280,9 @@ func (g *multConceptGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	a := rand.Intn(max(4, scale*3)) + 2
 	b := rand.Intn(max(4, scale*3)) + 2
 	return generator.Problem{
-		Question:    fmt.Sprintf("%d groups of %d = ?", a, b),
+		Question:    fmt.Sprintf("%d grupos de %d = ?", a, b),
 		Answer:      fmt.Sprintf("%d", a*b),
-		Explanation: fmt.Sprintf("%d groups of %d means %d x %d = %d", a, b, a, b, a*b),
+		Explanation: fmt.Sprintf("%d grupos de %d significa %d x %d = %d", a, b, a, b, a*b),
 		Facts:       map[string]string{"groups": strconv.Itoa(a), "per_group": strconv.Itoa(b), "total": strconv.Itoa(a * b)},
 	}
 }
@@ -341,7 +345,7 @@ func (g *multWordGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	items := []string{"stickers", "cards", "beads", "coins", "marbles"}
 	item := items[rand.Intn(len(items))]
 	return generator.Problem{
-		Question:    fmt.Sprintf("You have %d bags with %d %s each. How many %s in total?", a, b, item, item),
+		Question:    fmt.Sprintf("Você tem %d sacos com %d %s cada. Quantos %s no total?", a, b, item, item),
 		Answer:      fmt.Sprintf("%d", a*b),
 		Explanation: fmt.Sprintf("%d x %d = %d %s", a, b, a*b, item),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "total": strconv.Itoa(a * b), "item": item},
@@ -355,9 +359,9 @@ func (g *divConceptGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	b := rand.Intn(5) + 2
 	total := a * b
 	return generator.Problem{
-		Question:    fmt.Sprintf("You have %d items. You split them into %d equal groups. How many in each group?", total, a),
+		Question:    fmt.Sprintf("Você tem %d itens. Você os divide em %d grupos iguais. Quantos em cada grupo?", total, a),
 		Answer:      fmt.Sprintf("%d", b),
-		Explanation: fmt.Sprintf("%d / %d = %d in each group", total, a, b),
+		Explanation: fmt.Sprintf("%d / %d = %d em cada grupo", total, a, b),
 		Facts:       map[string]string{"total": strconv.Itoa(total), "groups": strconv.Itoa(a), "per_group": strconv.Itoa(b)},
 	}
 }
@@ -401,9 +405,9 @@ func (g *divRemainderGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	r := rand.Intn(b-1) + 1
 	a := b*(rand.Intn(divMax)+1) + r
 	return generator.Problem{
-		Question:    fmt.Sprintf("What is the remainder when %d is divided by %d?", a, b),
+		Question:    fmt.Sprintf("Qual é o resto quando %d é dividido por %d?", a, b),
 		Answer:      strconv.Itoa(r),
-		Explanation: fmt.Sprintf("%d divided by %d is %d with %d left over: %d × %d = %d, and %d − %d = %d.", a, b, a/b, r, b, a/b, (a/b)*b, a, (a/b)*b, r),
+		Explanation: fmt.Sprintf("%d dividido por %d é %d com %d sobrando: %d × %d = %d, e %d − %d = %d.", a, b, a/b, r, b, a/b, (a/b)*b, a, (a/b)*b, r),
 		Facts:       map[string]string{"dividend": strconv.Itoa(a), "divisor": strconv.Itoa(b), "quotient": strconv.Itoa(a / b), "remainder": strconv.Itoa(r), "used": strconv.Itoa((a / b) * b)},
 	}
 }
@@ -418,7 +422,7 @@ func (g *divLongGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 	return generator.Problem{
 		Question:    fmt.Sprintf("\\(%d \\div %d = ?\\)", a, b),
 		Answer:      fmt.Sprintf("%d", q),
-		Explanation: fmt.Sprintf("Given %d ÷ %d. Step 1: ask how many %ds fit in %d. Step 2: %d × %d = %d. Answer: %d", a, b, b, a, b, q, a, q),
+		Explanation: fmt.Sprintf("Dado %d ÷ %d. Passo 1: pergunte quantos %ds cabem em %d. Passo 2: %d × %d = %d. Resposta: %d", a, b, b, a, b, q, a, q),
 		Facts:       map[string]string{"dividend": strconv.Itoa(a), "divisor": strconv.Itoa(b), "quotient": strconv.Itoa(q)},
 	}
 }
@@ -435,9 +439,9 @@ func (g *divWordGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 	people := []string{"friends", "classmates", "teammates", "siblings"}
 	person := people[rand.Intn(len(people))]
 	return generator.Problem{
-		Question:    fmt.Sprintf("You have %d %s shared equally among %d %s. How many does each person get?", a, item, b, person),
+		Question:    fmt.Sprintf("Você tem %d %s compartilhados igualmente entre %d %s. Quantos cada pessoa recebe?", a, item, b, person),
 		Answer:      fmt.Sprintf("%d", q),
-		Explanation: fmt.Sprintf("%d / %d = %d %s per person", a, b, q, item),
+		Explanation: fmt.Sprintf("%d / %d = %d %s por pessoa", a, b, q, item),
 		Facts:       map[string]string{"total": strconv.Itoa(a), "people": strconv.Itoa(b), "quotient": strconv.Itoa(q), "item": item, "person": person},
 	}
 }
@@ -475,9 +479,9 @@ func (g *factorFindGen) Generate(ctx generator.GeneratorContext) generator.Probl
 		fStr[i] = strconv.Itoa(f)
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("List all factors of %d. Answer with numbers separated by commas.", n),
+		Question:    fmt.Sprintf("Liste todos os fatores de %d. Responda com números separados por vírgulas.", n),
 		Answer:      strings.Join(fStr, ","),
-		Explanation: fmt.Sprintf("Factors of %d: %v", n, factors),
+		Explanation: fmt.Sprintf("Fatores de %d: %v", n, factors),
 		Facts:       map[string]string{"n": strconv.Itoa(n), "factors": strings.Join(fStr, ", ")},
 	}
 }
@@ -486,14 +490,14 @@ func (g *factorFindGen) Grade(expected, answer string) grader.Result {
 	eSet := parseFactorSet(expected)
 	aSet := parseFactorSet(answer)
 	if eSet == nil || aSet == nil {
-		return grader.Result{Correct: false, Score: 0, Feedback: "Enter factors separated by commas, e.g. 1,2,3,6"}
+		return grader.Result{Correct: false, Score: 0, Feedback: "Digite os fatores separados por vírgulas, por exemplo 1,2,3,6"}
 	}
 	if len(eSet) != len(aSet) {
-		return grader.Result{Correct: false, Score: 0, Feedback: "Incorrect number of factors"}
+		return grader.Result{Correct: false, Score: 0, Feedback: "Quantidade de fatores incorreta"}
 	}
 	for k := range eSet {
 		if !aSet[k] {
-			return grader.Result{Correct: false, Score: 0, Feedback: "Incorrect"}
+			return grader.Result{Correct: false, Score: 0, Feedback: "Incorreto"}
 		}
 	}
 	return grader.Result{Correct: true, Score: 1}
@@ -516,7 +520,7 @@ func (g *primeFactGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		fStr[i] = strconv.Itoa(f)
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("Find the prime factorization of %d. Enter the factors separated by commas, smallest first.", n),
+		Question:    fmt.Sprintf("Encontre a fatoração em primos de %d. Digite os fatores separados por vírgulas, do menor para o maior.", n),
 		Answer:      strings.Join(fStr, ","),
 		Explanation: fmt.Sprintf("%d = %s", n, strings.Join(fStr, " x ")),
 		Facts:       map[string]string{"n": strconv.Itoa(n), "factors": strings.Join(fStr, " × ")},
@@ -558,9 +562,9 @@ func (g *gcfGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	}
 	result := mathutil.GCD(a, b)
 	return generator.Problem{
-		Question:    fmt.Sprintf("Find the GCF of %d and %d.", a, b),
+		Question:    fmt.Sprintf("Encontre o MDC de %d e %d.", a, b),
 		Answer:      fmt.Sprintf("%d", result),
-		Explanation: fmt.Sprintf("GCF(%d, %d) = %d", a, b, result),
+		Explanation: fmt.Sprintf("MDC(%d, %d) = %d", a, b, result),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "gcd": strconv.Itoa(result)},
 	}
 }
@@ -573,9 +577,9 @@ func (g *lcmGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	b := rand.Intn(max(4, scale*4)) + 2
 	l := a * b / mathutil.GCD(a, b)
 	return generator.Problem{
-		Question:    fmt.Sprintf("Find the LCM of %d and %d.", a, b),
+		Question:    fmt.Sprintf("Encontre o MMC de %d e %d.", a, b),
 		Answer:      fmt.Sprintf("%d", l),
-		Explanation: fmt.Sprintf("LCM(%d, %d) = %d", a, b, l),
+		Explanation: fmt.Sprintf("MMC(%d, %d) = %d", a, b, l),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "lcm": strconv.Itoa(l), "gcd": strconv.Itoa(mathutil.GCD(a, b))},
 	}
 }
@@ -595,7 +599,7 @@ func (g *expConceptGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	base := rand.Intn(3+scale*2) + 2
 	exp := rand.Intn(4) + 2
 	return generator.Problem{
-		Question:    fmt.Sprintf("What is the value of \\(%d^{%d}\\)?", base, exp),
+		Question:    fmt.Sprintf("Qual é o valor de \\(%d^{%d}\\)?", base, exp),
 		Answer:      fmt.Sprintf("%d", mathutil.IntPow(base, exp)),
 		Explanation: fmt.Sprintf("\\(%d^{%d} = %s = %d\\)", base, exp, strings.Repeat(fmt.Sprintf("%d \\times ", base), exp-1)+fmt.Sprintf("%d", base), mathutil.IntPow(base, exp)),
 		Facts:       map[string]string{"base": strconv.Itoa(base), "exp": strconv.Itoa(exp), "value": strconv.Itoa(mathutil.IntPow(base, exp))},
@@ -627,7 +631,7 @@ func (g *expProductRuleGen) Generate(ctx generator.GeneratorContext) generator.P
 	e1 := rand.Intn(max(3, scale*2)) + 1
 	e2 := rand.Intn(max(3, scale*2)) + 1
 	return generator.Problem{
-		Question:    fmt.Sprintf("Simplify: \\(%d^{%d} \\times %d^{%d}\\)", base, e1, base, e2),
+		Question:    fmt.Sprintf("Simplifique: \\(%d^{%d} \\times %d^{%d}\\)", base, e1, base, e2),
 		Answer:      fmt.Sprintf("%d^%d", base, e1+e2),
 		Explanation: fmt.Sprintf("\\(%d^{%d} \\times %d^{%d} = %d^{%d+%d} = %d^{%d}\\)", base, e1, base, e2, base, e1, e2, base, e1+e2),
 		Facts:       map[string]string{"base": strconv.Itoa(base), "e1": strconv.Itoa(e1), "e2": strconv.Itoa(e2), "sum_exp": strconv.Itoa(e1 + e2)},
@@ -645,7 +649,7 @@ func (g *expQuotientRuleGen) Generate(ctx generator.GeneratorContext) generator.
 		e1 = e2 + 1
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("Simplify: \\(\\frac{%d^{%d}}{%d^{%d}}\\)", base, e1, base, e2),
+		Question:    fmt.Sprintf("Simplifique: \\(\\frac{%d^{%d}}{%d^{%d}}\\)", base, e1, base, e2),
 		Answer:      fmt.Sprintf("%d^%d", base, e1-e2),
 		Explanation: fmt.Sprintf("\\(\\frac{%d^{%d}}{%d^{%d}} = %d^{%d-%d} = %d^{%d}\\)", base, e1, base, e2, base, e1, e2, base, e1-e2),
 		Facts:       map[string]string{"base": strconv.Itoa(base), "e1": strconv.Itoa(e1), "e2": strconv.Itoa(e2), "diff_exp": strconv.Itoa(e1 - e2)},
@@ -660,7 +664,7 @@ func (g *expPowerRuleGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	e1 := rand.Intn(max(3, scale*2)) + 1
 	e2 := rand.Intn(max(3, scale*2)) + 1
 	return generator.Problem{
-		Question:    fmt.Sprintf("Simplify: \\((%d^{%d})^{%d}\\)", base, e1, e2),
+		Question:    fmt.Sprintf("Simplifique: \\((%d^{%d})^{%d}\\)", base, e1, e2),
 		Answer:      fmt.Sprintf("%d^%d", base, e1*e2),
 		Explanation: fmt.Sprintf("\\((%d^{%d})^{%d} = %d^{%d \\times %d} = %d^{%d}\\)", base, e1, e2, base, e1, e2, base, e1*e2),
 		Facts:       map[string]string{"base": strconv.Itoa(base), "e1": strconv.Itoa(e1), "e2": strconv.Itoa(e2), "prod_exp": strconv.Itoa(e1 * e2)},
@@ -678,7 +682,7 @@ func (g *sqrtPerfectGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	return generator.Problem{
 		Question:    fmt.Sprintf("\\(\\sqrt{%d} =\\) ?", r*r),
 		Answer:      fmt.Sprintf("%d", r),
-		Explanation: fmt.Sprintf("\\(\\sqrt{%d} = %d\\) because \\(%d \\times %d = %d\\)", r*r, r, r, r, r*r),
+		Explanation: fmt.Sprintf("\\(\\sqrt{%d} = %d\\) porque \\(%d \\times %d = %d\\)", r*r, r, r, r, r*r),
 		Facts:       map[string]string{"r": strconv.Itoa(r), "radicand": strconv.Itoa(r * r)},
 	}
 }
@@ -688,7 +692,7 @@ type sqrtSimplifyGen struct{}
 // The answer is a coefficient and a radical, e.g. 5 sqrt(2). A numeric keypad
 // cannot produce it, which is what the two "formatting" reports were about.
 func (g *sqrtSimplifyGen) AnswerFormat() generator.AnswerFormat {
-	return generator.AnswerFormat{Hint: "Coefficient and radical, e.g. 5 sqrt(2)", InputMode: "text"}
+	return generator.AnswerFormat{Hint: "Coeficiente e radical, por exemplo 5 sqrt(2)", InputMode: "text"}
 }
 
 var sqrtPartsRe = regexp.MustCompile(`^(-?\d*)sqrt\(?(\d+)\)?$`)
@@ -740,7 +744,7 @@ func (g *sqrtSimplifyGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	b := squareFreeFactors[rand.Intn(pool)]
 	n := square * square * b
 	return generator.Problem{
-		Question:    fmt.Sprintf("Simplify: \\(\\sqrt{%d}\\)", n),
+		Question:    fmt.Sprintf("Simplifique: \\(\\sqrt{%d}\\)", n),
 		Answer:      fmt.Sprintf("%d sqrt(%d)", square, b),
 		Explanation: fmt.Sprintf("\\(\\sqrt{%d} = \\sqrt{%d \\times %d} = \\sqrt{%d} \\times \\sqrt{%d} = %d \\sqrt{%d}\\)", n, square*square, b, square*square, b, square, b),
 		Facts:       map[string]string{"n": strconv.Itoa(n), "square": strconv.Itoa(square), "b": strconv.Itoa(b)},
@@ -751,12 +755,12 @@ func (g *sqrtSimplifyGen) Grade(expected, answer string) grader.Result {
 	eCoef, eRad, eOK := sqrtParts(expected)
 	aCoef, aRad, aOK := sqrtParts(answer)
 	if !eOK || !aOK {
-		return grader.Result{Correct: false, Score: 0, Feedback: "Expected format: a sqrt(b) (e.g. 3 sqrt(2))"}
+		return grader.Result{Correct: false, Score: 0, Feedback: "Formato esperado: a sqrt(b) (por exemplo 3 sqrt(2))"}
 	}
 	if eCoef == aCoef && eRad == aRad {
 		return grader.Result{Correct: true, Score: 1}
 	}
-	return grader.Result{Correct: false, Score: 0, Feedback: "Incorrect"}
+	return grader.Result{Correct: false, Score: 0, Feedback: "Incorreto"}
 }
 
 func minInt(a, b int) int {
@@ -779,9 +783,9 @@ func (g *negNumberLineGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		a = 1
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("What is the opposite of %d?", a),
+		Question:    fmt.Sprintf("Qual é o oposto de %d?", a),
 		Answer:      fmt.Sprintf("%d", -a),
-		Explanation: fmt.Sprintf("The opposite of %d is %d.", a, -a),
+		Explanation: fmt.Sprintf("O oposto de %d é %d.", a, -a),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "opposite": strconv.Itoa(-a)},
 	}
 }
@@ -875,7 +879,7 @@ func (g *orderOpsGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		result = a + mathutil.IntPow(b, e)*c
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("Evaluate: \\(%s\\)", q),
+		Question:    fmt.Sprintf("Calcule: \\(%s\\)", q),
 		Answer:      fmt.Sprintf("%d", result),
 		Explanation: fmt.Sprintf("%s = %d (PEMDAS)", q, result),
 		Facts:       map[string]string{"q": q, "result": strconv.Itoa(result), "a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "e": strconv.Itoa(e), "shape": shape},
@@ -894,9 +898,9 @@ func (g *decIntroGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		tenths = 9
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("Write %d.%d as a mixed number.", ones, tenths),
+		Question:    fmt.Sprintf("Escreva %d.%d como um número misto.", ones, tenths),
 		Answer:      fmt.Sprintf("%d %d/10", ones, tenths),
-		Explanation: fmt.Sprintf("\\(%d.%d = %d\\ \\text{and}\\ \\frac{%d}{10}\\)", ones, tenths, ones, tenths),
+		Explanation: fmt.Sprintf("\\(%d.%d = %d\\ \\text{e}\\ \\frac{%d}{10}\\)", ones, tenths, ones, tenths),
 		Facts:       map[string]string{"ones": strconv.Itoa(ones), "tenths": strconv.Itoa(tenths)},
 	}
 }

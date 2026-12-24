@@ -32,20 +32,20 @@ func (g *piecewiseGraphGen) Generate(ctx generator.GeneratorContext) generator.P
 	case 1:
 		x = boundary - 1 - rand.Intn(3)
 		value = m1*x + b1
-		branch = "left"
+		branch = "para a esquerda"
 	case 2:
 		x = boundary + rand.Intn(3)
 		value = m2*x + b2
-		branch = "right"
+		branch = "para a direita"
 	default:
 		x = boundary
 		value = m2*x + b2
-		branch = "right"
+		branch = "para a direita"
 	}
 
-	question := fmt.Sprintf("For f(x) = %s when x < %d, and f(x) = %s when x ≥ %d, what is f(%d)? (enter a number)",
+	question := fmt.Sprintf("Para f(x) = %s quando x < %d, e f(x) = %s quando x ≥ %d, qual é f(%d)? (digite um número)",
 		formatLine(m1, b1), boundary, formatLine(m2, b2), boundary, x)
-	explanation := fmt.Sprintf("The input %d satisfies x %s %d, so use the %s branch: %s = %d.",
+	explanation := fmt.Sprintf("A entrada %d satisfaz x %s %d, então use o ramo %s: %s = %d.",
 		x, map[bool]string{true: "<", false: "≥"}[branch == "left"], boundary,
 		branch, formatLine(map[string]int{"left": m1, "right": m2}[branch], map[string]int{"left": b1, "right": b2}[branch]), value)
 
@@ -108,18 +108,18 @@ func (g *systemsGraphingGen) Generate(ctx generator.GeneratorContext) generator.
 	switch kp {
 	case 1:
 		answer = x0
-		asked = "x-coordinate"
+		asked = "coordenada x"
 	case 2:
 		answer = y0
-		asked = "y-coordinate"
+		asked = "coordenada y"
 	default:
 		answer = x0 + y0
-		asked = "sum of the coordinates"
+		asked = "soma das coordenadas"
 	}
 
-	question := fmt.Sprintf("The lines y = %s and y = %s intersect at one point. What is the %s of the intersection? (enter a number)",
+	question := fmt.Sprintf("As retas y = %s e y = %s se intersectam em um ponto. Qual é a %s da interseção? (digite um número)",
 		formatLine(m1, b1), formatLine(m2, b2), asked)
-	explanation := fmt.Sprintf("Set the expressions equal: %s = %s gives x = %d. Substituting back gives y = %d, so the point is (%d, %d).",
+	explanation := fmt.Sprintf("Iguale as expressões: %s = %s dá x = %d. Substituindo de volta, obtém-se y = %d, então o ponto é (%d, %d).",
 		formatLine(m1, b1), formatLine(m2, b2), x0, y0, x0, y0)
 
 	return generator.Problem{
@@ -168,18 +168,18 @@ func (g *cramerGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	switch kp {
 	case 1:
 		answer = a*d - b*c
-		asked = "determinant of the coefficient matrix"
+		asked = "determinante da matriz dos coeficientes"
 	case 2:
 		answer = x0
-		asked = "value of x"
+		asked = "valor de x"
 	default:
 		answer = y0
-		asked = "value of y"
+		asked = "valor de y"
 	}
 
-	question := fmt.Sprintf("For the system %s and %s, what is the %s? (enter a number)",
+	question := fmt.Sprintf("Para o sistema %s e %s, qual é a %s? (digite um número)",
 		formatEquation(a, "x", b, "y", e), formatEquation(c, "x", d, "y", f), asked)
-	explanation := fmt.Sprintf("The coefficient determinant is (%d)(%d) - (%d)(%d) = %d. Solving gives x = %d and y = %d.",
+	explanation := fmt.Sprintf("O determinante dos coeficientes é (%d)(%d) - (%d)(%d) = %d. Resolvendo, obtém-se x = %d e y = %d.",
 		a, d, b, c, a*d-b*c, x0, y0)
 
 	return generator.Problem{
@@ -270,13 +270,13 @@ func (g *polyRemainderGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	divisor := formatFactor(a)
 	switch kp {
 	case 1:
-		question = fmt.Sprintf("What is the remainder when f(x) = %s is divided by %s? (enter a number)", poly, divisor)
+		question = fmt.Sprintf("Qual é o resto quando f(x) = %s é dividido por %s? (digite um número)", poly, divisor)
 	case 2:
-		question = fmt.Sprintf("For f(x) = %s, what is f(%d)? (enter a number)", poly, a)
+		question = fmt.Sprintf("Para f(x) = %s, qual é f(%d)? (digite um número)", poly, a)
 	default:
-		question = fmt.Sprintf("By the remainder theorem, dividing f(x) = %s by %s leaves what remainder? (enter a number)", poly, divisor)
+		question = fmt.Sprintf("Pelo teorema do resto, dividir f(x) = %s por %s deixa qual resto? (digite um número)", poly, divisor)
 	}
-	explanation := fmt.Sprintf("The remainder theorem says the remainder is f(%d). Substituting gives %d.", a, remainder)
+	explanation := fmt.Sprintf("O teorema do resto diz que o resto é f(%d). Substituindo, obtém-se %d.", a, remainder)
 
 	return generator.Problem{
 		Question:    question,

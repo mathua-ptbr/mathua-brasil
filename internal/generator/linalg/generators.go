@@ -118,15 +118,15 @@ func vectorMagnitudeProblem(ctx generator.GeneratorContext) generator.Problem {
 			y = -y
 		}
 		ansStr := strconv.Itoa(mag)
-		q = fmt.Sprintf("What is the magnitude of vector \\((%d,%d)\\)?", x, y)
+		q = fmt.Sprintf("Qual é o módulo do vetor \\((%d,%d)\\)?", x, y)
 		if mag == x || mag == -x || mag == y || mag == -y || containsWord(q, ansStr) {
 			if retryable(attempt) {
 				continue
 			}
 		}
-		ex = fmt.Sprintf("Subgoal 1: State the Euclidean vector magnitude definition \\(\\|(x,y)\\| = \\sqrt{x^2 + y^2}\\).\n"+
-			"Subgoal 2: Substitute components \\(x = %d\\) and \\(y = %d\\): \\(\\sqrt{(%d)^2 + (%d)^2}\\).\n"+
-			"Subgoal 3: Evaluate squares and root: \\(\\sqrt{%d + %d} = \\sqrt{%d} = %d\\).",
+		ex = fmt.Sprintf("Subobjetivo 1: Enunciar a definição euclidiana do módulo de um vetor \\(\\|(x,y)\\| = \\sqrt{x^2 + y^2}\\).\n"+
+			"Subobjetivo 2: Substituir as componentes \\(x = %d\\) e \\(y = %d\\): \\(\\sqrt{(%d)^2 + (%d)^2}\\).\n"+
+			"Subobjetivo 3: Calcular os quadrados e a raiz: \\(\\sqrt{%d + %d} = \\sqrt{%d} = %d\\).",
 			x, y, x, y, x*x, y*y, x*x+y*y, mag)
 		break
 	}
@@ -165,7 +165,7 @@ func vectorComponentProblem(ctx generator.GeneratorContext) generator.Problem {
 		}
 		scale := smallInt(2, 4+tier)
 		wanted := x * scale
-		question := fmt.Sprintf("A vector of magnitude \\(%d\\) points in the direction of \\((%d,%d)\\). What is its \\(x\\)-component?", mag*scale, x, y)
+		question := fmt.Sprintf("Um vetor de módulo \\(%d\\) aponta na direção de \\((%d,%d)\\). Qual é a sua componente \\(x\\)?", mag*scale, x, y)
 		if containsWord(question, strconv.Itoa(wanted)) {
 			if retryable(attempt) {
 				continue
@@ -174,7 +174,7 @@ func vectorComponentProblem(ctx generator.GeneratorContext) generator.Problem {
 		return generator.Problem{
 			Question: question,
 			Answer:   strconv.Itoa(wanted),
-			Explanation: fmt.Sprintf("The direction vector \\((%d,%d)\\) has magnitude \\(%d\\). Scaling it to magnitude \\(%d\\) multiplies each component by \\(%d/%d = %d\\), so the \\(x\\)-component is \\(%d \\cdot %d = %d\\).",
+			Explanation: fmt.Sprintf("O vetor direção \\((%d,%d)\\) tem magnitude \\(%d\\). Escalá-lo para magnitude \\(%d\\) multiplica cada componente por \\(%d/%d = %d\\), então a componente \\(x\\) é \\(%d \\cdot %d = %d\\).",
 				x, y, mag, mag*scale, mag*scale, mag, scale, scale, x, wanted),
 			Facts: map[string]string{
 				"x":         strconv.Itoa(x),
@@ -211,7 +211,7 @@ func vectorOperationProblem(ctx generator.GeneratorContext) generator.Problem {
 			d = -d
 		}
 		answer := a + c
-		question := fmt.Sprintf("Given \\(\\mathbf{u}=(%d,%d)\\) and \\(\\mathbf{v}=(%d,%d)\\), what is the \\(x\\)-component of \\(\\mathbf{u}+\\mathbf{v}\\)?", a, b, c, d)
+		question := fmt.Sprintf("Dados \\(\\mathbf{u}=(%d,%d)\\) e \\(\\mathbf{v}=(%d,%d)\\), qual é a componente \\(x\\) de \\(\\mathbf{u}+\\mathbf{v}\\)?", a, b, c, d)
 		if containsWord(question, strconv.Itoa(answer)) {
 			if retryable(attempt) {
 				continue
@@ -220,7 +220,7 @@ func vectorOperationProblem(ctx generator.GeneratorContext) generator.Problem {
 		return generator.Problem{
 			Question:    question,
 			Answer:      strconv.Itoa(answer),
-			Explanation: fmt.Sprintf("Add the \\(x\\)-components: \\(%d + (%d) = %d\\). The \\(y\\)-components add independently: \\(%d + (%d) = %d\\).", a, c, answer, b, d, b+d),
+			Explanation: fmt.Sprintf("Some as componentes \\(x\\): \\(%d + (%d) = %d\\). As componentes \\(y\\) somam-se independentemente: \\(%d + (%d) = %d\\).", a, c, answer, b, d, b+d),
 			Facts: map[string]string{
 				"u1":     strconv.Itoa(a),
 				"u2":     strconv.Itoa(b),
@@ -241,7 +241,7 @@ func (g *vectorAddGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	if rand.Intn(2) == 0 {
 		sumX, sumY := a+c, b+d
 		return generator.Problem{
-			Question:    fmt.Sprintf("Add vectors: \\((%d,%d) + (%d,%d) =\\) ?", a, b, c, d),
+			Question:    fmt.Sprintf("Some os vetores: \\((%d,%d) + (%d,%d) =\\) ?", a, b, c, d),
 			Answer:      fmt.Sprintf("(%d,%d)", sumX, sumY),
 			Explanation: fmt.Sprintf("(%d,%d) + (%d,%d) = (%d,%d)", a, b, c, d, sumX, sumY),
 		}
@@ -251,7 +251,7 @@ func (g *vectorAddGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		scalar = -scalar
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("Compute scalar multiplication: \\(%d \\cdot (%d,%d) =\\) ?", scalar, a, b),
+		Question:    fmt.Sprintf("Calcule a multiplicação por escalar: \\(%d \\cdot (%d,%d) =\\) ?", scalar, a, b),
 		Answer:      fmt.Sprintf("(%d,%d)", scalar*a, scalar*b),
 		Explanation: fmt.Sprintf("%d * (%d,%d) = (%d,%d)", scalar, a, b, scalar*a, scalar*b),
 	}
@@ -283,15 +283,15 @@ func (g *vectorDotGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		}
 		dot = a*c + b*d
 		ansStr := strconv.Itoa(dot)
-		q = fmt.Sprintf("Compute the dot product \\((%d,%d) \\cdot (%d,%d)\\).", a, b, c, d)
+		q = fmt.Sprintf("Calcule o produto escalar \\((%d,%d) \\cdot (%d,%d)\\).", a, b, c, d)
 		if dot == a || dot == -a || dot == b || dot == -b || dot == c || dot == -c || dot == d || dot == -d || containsWord(q, ansStr) {
 			if retryable(attempt) {
 				continue
 			}
 		}
-		ex = fmt.Sprintf("Subgoal 1: State the definition of the dot product in \\(\\mathbb{R}^2\\): \\((u_1, u_2) \\cdot (v_1, v_2) = u_1 v_1 + u_2 v_2\\).\n"+
-			"Subgoal 2: Substitute vectors \\((%d,%d)\\) and \\((%d,%d)\\): \\((%d)(%d) + (%d)(%d)\\).\n"+
-			"Subgoal 3: Compute products and sum: \\(%d + (%d) = %d\\).",
+		ex = fmt.Sprintf("Subobjetivo 1: Enuncie a definição do produto escalar em \\(\\mathbb{R}^2\\): \\((u_1, u_2) \\cdot (v_1, v_2) = u_1 v_1 + u_2 v_2\\).\n"+
+			"Subobjetivo 2: Substitua os vetores \\((%d,%d)\\) e \\((%d,%d)\\): \\((%d)(%d) + (%d)(%d)\\).\n"+
+			"Subobjetivo 3: Calcule os produtos e some: \\(%d + (%d) = %d\\).",
 			a, b, c, d, a, c, b, d, a*c, b*d, dot)
 		break
 	}
@@ -330,9 +330,9 @@ func (g *matrixConceptGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	c := rand.Intn(cols) + 1
 	answer := m[r-1][c-1]
 	return generator.Problem{
-		Question:    fmt.Sprintf("In the matrix \\(%s\\), what is the \\((%d,%d)\\) entry?", formatMatrix(m), r, c),
+		Question:    fmt.Sprintf("Na matriz \\(%s\\), qual é a entrada \\((%d,%d)\\)?", formatMatrix(m), r, c),
 		Answer:      fmt.Sprintf("%d", answer),
-		Explanation: fmt.Sprintf("The entry at row %d, column %d is %d.", r, c, answer),
+		Explanation: fmt.Sprintf("A entrada na linha %d, coluna %d é %d.", r, c, answer),
 	}
 }
 
@@ -342,7 +342,7 @@ type matrixAddGen struct{}
 // so the field offered digits only: the syntax existed in the accepted answer
 // and nowhere in the interface.
 func (g *matrixAddGen) AnswerFormat() generator.AnswerFormat {
-	return generator.AnswerFormat{Hint: "Matrix with rows in brackets, e.g. [[1,2],[3,4]]", InputMode: "text"}
+	return generator.AnswerFormat{Hint: "Matriz com linhas entre colchetes, por exemplo [[1,2],[3,4]]", InputMode: "text"}
 }
 
 func (g *matrixAddGen) Grade(expected, userAnswer string) grader.Result {
@@ -370,9 +370,9 @@ func (g *matrixAddGen) Generate(ctx generator.GeneratorContext) generator.Proble
 			}
 		}
 		return generator.Problem{
-			Question:    fmt.Sprintf("Add matrices: \\(%s + %s =\\) ?", formatMatrix(a), formatMatrix(b)),
+			Question:    fmt.Sprintf("Some as matrizes: \\(%s + %s =\\) ?", formatMatrix(a), formatMatrix(b)),
 			Answer:      formatMatrix(sum),
-			Explanation: fmt.Sprintf("%s + %s = %s (add corresponding entries)", formatMatrix(a), formatMatrix(b), formatMatrix(sum)),
+			Explanation: fmt.Sprintf("%s + %s = %s (some as entradas correspondentes)", formatMatrix(a), formatMatrix(b), formatMatrix(sum)),
 		}
 	}
 	scalar := rand.Intn(max(1, scale)) + 2
@@ -387,7 +387,7 @@ func (g *matrixAddGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		}
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("Compute scalar multiplication: \\(%d \\cdot %s =\\) ?", scalar, formatMatrix(a)),
+		Question:    fmt.Sprintf("Calcule a multiplicação por escalar: \\(%d \\cdot %s =\\) ?", scalar, formatMatrix(a)),
 		Answer:      formatMatrix(prod),
 		Explanation: fmt.Sprintf("%d * %s = %s", scalar, formatMatrix(a), formatMatrix(prod)),
 	}
@@ -396,7 +396,7 @@ func (g *matrixAddGen) Generate(ctx generator.GeneratorContext) generator.Proble
 type matrixMultGen struct{}
 
 func (g *matrixMultGen) AnswerFormat() generator.AnswerFormat {
-	return generator.AnswerFormat{Hint: "Matrix with rows in brackets, e.g. [[1,2],[3,4]]", InputMode: "text"}
+	return generator.AnswerFormat{Hint: "Matriz com linhas entre colchetes, por exemplo [[1,2],[3,4]]", InputMode: "text"}
 }
 
 func (g *matrixMultGen) Grade(expected, userAnswer string) grader.Result {
@@ -424,7 +424,7 @@ func (g *matrixMultGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	c[1][0] = a[1][0]*b[0][0] + a[1][1]*b[1][0]
 	c[1][1] = a[1][0]*b[0][1] + a[1][1]*b[1][1]
 	return generator.Problem{
-		Question:    fmt.Sprintf("Multiply matrices: \\(%s \\times %s =\\) ?", formatMatrix(a), formatMatrix(b)),
+		Question:    fmt.Sprintf("Multiplique as matrizes: \\(%s \\times %s =\\) ?", formatMatrix(a), formatMatrix(b)),
 		Answer:      formatMatrix(c),
 		Explanation: fmt.Sprintf("%s × %s = %s", formatMatrix(a), formatMatrix(b), formatMatrix(c)),
 	}
@@ -452,11 +452,11 @@ func (g *matrixIdentityGen) Generate(ctx generator.GeneratorContext) generator.P
 			ans = v2
 		}
 		return generator.Problem{
-			Question: fmt.Sprintf("Let \\(I_2\\) be the \\(2 \\times 2\\) identity matrix and \\(v = \\begin{pmatrix} %d \\\\ %d \\end{pmatrix}\\). Find component %d of the product vector \\(I_2 v\\).", v1, v2, comp),
+			Question: fmt.Sprintf("Seja \\(I_2\\) a matriz identidade \\(2 \\times 2\\) e \\(v = \\begin{pmatrix} %d \\\\ %d \\end{pmatrix}\\). Encontre a componente %d do vetor produto \\(I_2 v\\).", v1, v2, comp),
 			Answer:   fmt.Sprintf("%d", ans),
-			Explanation: fmt.Sprintf("Subgoal 1: State the governing property of the identity matrix: \\(I_n v = v\\) for any vector \\(v\\).\n"+
-				"Subgoal 2: Substitute vector components: \\(I_2 \\begin{pmatrix} %d \\\\ %d \\end{pmatrix} = \\begin{pmatrix} %d \\\\ %d \\end{pmatrix}\\).\n"+
-				"Subgoal 3: Extract component %d, giving %d.", v1, v2, v1, v2, comp, ans),
+			Explanation: fmt.Sprintf("Subobjetivo 1: Enuncie a propriedade fundamental da matriz identidade: \\(I_n v = v\\) para qualquer vetor \\(v\\).\n"+
+				"Subobjetivo 2: Substitua as componentes do vetor: \\(I_2 \\begin{pmatrix} %d \\\\ %d \\end{pmatrix} = \\begin{pmatrix} %d \\\\ %d \\end{pmatrix}\\).\n"+
+				"Subobjetivo 3: Extraia a componente %d, obtendo %d.", v1, v2, v1, v2, comp, ans),
 		}
 	case 1:
 		// Determinant of scaled identity det(c * I_n) = c^n
@@ -470,21 +470,21 @@ func (g *matrixIdentityGen) Generate(ctx generator.GeneratorContext) generator.P
 			ans *= c
 		}
 		return generator.Problem{
-			Question: fmt.Sprintf("Find the determinant of the scaled \\(%d \\times %d\\) identity matrix \\(%d I_%d\\).", n, n, c, n),
+			Question: fmt.Sprintf("Encontre o determinante da matriz identidade escalonada \\(%d \\times %d\\) \\(%d I_%d\\).", n, n, c, n),
 			Answer:   fmt.Sprintf("%d", ans),
-			Explanation: fmt.Sprintf("Subgoal 1: State the determinant scaling identity for identity matrices: \\(\\det(c I_n) = c^n\\).\n"+
-				"Subgoal 2: Substitute dimension \\(n = %d\\) and scalar \\(c = %d\\): \\((%d)^{%d}\\).\n"+
-				"Subgoal 3: Evaluate the exponent to obtain %d.", n, c, c, n, ans),
+			Explanation: fmt.Sprintf("Subobjetivo 1: Enuncie a identidade de escalonamento do determinante para matrizes identidade: \\(\\det(c I_n) = c^n\\).\n"+
+				"Subobjetivo 2: Substitua a dimensão \\(n = %d\\) e o escalar \\(c = %d\\): \\((%d)^{%d}\\).\n"+
+				"Subobjetivo 3: Calcule a potência para obter %d.", n, c, c, n, ans),
 		}
 	case 2:
 		// Trace of identity matrix tr(I_n) = n
 		n := mathutil.ScaleInt(ctx.Difficulty, 2, 8)
 		return generator.Problem{
-			Question: fmt.Sprintf("Compute the trace of the \\(%d \\times %d\\) identity matrix \\(I_%d\\).", n, n, n),
+			Question: fmt.Sprintf("Calcule o traço da matriz identidade \\(%d \\times %d\\) \\(I_%d\\).", n, n, n),
 			Answer:   fmt.Sprintf("%d", n),
-			Explanation: fmt.Sprintf("Subgoal 1: State the trace definition as the sum of all diagonal elements: \\(\\operatorname{tr}(A) = \\sum_{i=1}^n a_{ii}\\).\n"+
-				"Subgoal 2: Substitute the diagonal elements of \\(I_%d\\), each equal to 1: \\(\\sum_{i=1}^{%d} 1\\).\n"+
-				"Subgoal 3: Evaluate the sum to find \\(\\operatorname{tr}(I_%d) = %d\\).", n, n, n, n),
+			Explanation: fmt.Sprintf("Subobjetivo 1: Enuncie a definição de traço como a soma de todos os elementos da diagonal: \\(\\operatorname{tr}(A) = \\sum_{i=1}^n a_{ii}\\).\n"+
+				"Subobjetivo 2: Substitua os elementos da diagonal de \\(I_%d\\), cada um igual a 1: \\(\\sum_{i=1}^{%d} 1\\).\n"+
+				"Subobjetivo 3: Calcule a soma para encontrar \\(\\operatorname{tr}(I_%d) = %d\\).", n, n, n, n),
 		}
 	case 3:
 		// Unimodular matrix inverse entry
@@ -506,11 +506,11 @@ func (g *matrixIdentityGen) Generate(ctx generator.GeneratorContext) generator.P
 			row, col, ans = 2, 2, inv.D
 		}
 		return generator.Problem{
-			Question: fmt.Sprintf("For the invertible matrix \\(A = %s\\) with \\(\\det(A) = 1\\), what is the \\((%d,%d)\\) entry of its inverse \\(A^{-1}\\)?", mat.LaTeX(), row, col),
+			Question: fmt.Sprintf("Para a matriz invertível \\(A = %s\\) com \\(\\det(A) = 1\\), qual é a entrada \\((%d,%d)\\) de sua inversa \\(A^{-1}\\)?", mat.LaTeX(), row, col),
 			Answer:   fmt.Sprintf("%d", ans),
-			Explanation: fmt.Sprintf("Subgoal 1: State the \\(2 \\times 2\\) matrix inverse formula: \\(A^{-1} = \\frac{1}{\\det(A)} \\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}\\).\n"+
-				"Subgoal 2: Substitute matrix parameters with \\(\\det(A) = 1\\) to construct \\(A^{-1} = %s\\).\n"+
-				"Subgoal 3: Read off entry \\((%d,%d)\\), which equals %d.", inv.LaTeX(), row, col, ans),
+			Explanation: fmt.Sprintf("Subobjetivo 1: Enuncie a fórmula da inversa de uma matriz \\(2 \\times 2\\): \\(A^{-1} = \\frac{1}{\\det(A)} \\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}\\).\n"+
+				"Subobjetivo 2: Substitua os parâmetros da matriz com \\(\\det(A) = 1\\) para construir \\(A^{-1} = %s\\).\n"+
+				"Subobjetivo 3: Leia a entrada \\((%d,%d)\\), que é igual a %d.", inv.LaTeX(), row, col, ans),
 		}
 	default:
 		// Determinant of inverse matrix reciprocal
@@ -519,11 +519,11 @@ func (g *matrixIdentityGen) Generate(ctx generator.GeneratorContext) generator.P
 			d = -d
 		}
 		return generator.Problem{
-			Question: fmt.Sprintf("If an invertible matrix \\(A\\) has \\(\\det(A) = %d\\), compute the value of \\(%d \\cdot \\det(A^{-1})\\).", d, d),
+			Question: fmt.Sprintf("Se uma matriz invertível \\(A\\) tem \\(\\det(A) = %d\\), calcule o valor de \\(%d \\cdot \\det(A^{-1})\\).", d, d),
 			Answer:   "1",
-			Explanation: fmt.Sprintf("Subgoal 1: State the determinant reciprocal rule for invertible matrices: \\(\\det(A^{-1}) = \\frac{1}{\\det(A)}\\).\n"+
-				"Subgoal 2: Substitute \\(\\det(A) = %d\\) into the identity: \\(\\det(A^{-1}) = \\frac{1}{%d}\\).\n"+
-				"Subgoal 3: Multiply by %d: \\(%d \\cdot \\frac{1}{%d} = 1\\).", d, d, d, d, d),
+			Explanation: fmt.Sprintf("Subobjetivo 1: Enuncie a regra do recíproco do determinante para matrizes invertíveis: \\(\\det(A^{-1}) = \\frac{1}{\\det(A)}\\).\n"+
+				"Subobjetivo 2: Substitua \\(\\det(A) = %d\\) na identidade: \\(\\det(A^{-1}) = \\frac{1}{%d}\\).\n"+
+				"Subobjetivo 3: Multiplique por %d: \\(%d \\cdot \\frac{1}{%d} = 1\\).", d, d, d, d, d),
 		}
 	}
 }
@@ -538,11 +538,11 @@ func (g *det2x2Gen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	d := rand.Intn(2*span+1) - span
 	det := a*d - b*c
 	return generator.Problem{
-		Question: fmt.Sprintf("Find the determinant of the matrix \\(%s\\).", formatMatrix2([][]int{{a, b}, {c, d}})),
+		Question: fmt.Sprintf("Encontre o determinante da matriz \\(%s\\).", formatMatrix2([][]int{{a, b}, {c, d}})),
 		Answer:   fmt.Sprintf("%d", det),
-		Explanation: fmt.Sprintf("Subgoal 1: State the governing formula for a \\(2 \\times 2\\) determinant: \\(\\det(A) = ad - bc\\).\n"+
-			"Subgoal 2: Substitute matrix parameters \\(a = %d, b = %d, c = %d, d = %d\\): \\((%d)(%d) - (%d)(%d)\\).\n"+
-			"Subgoal 3: Evaluate products and subtract: %d - (%d) = %d.", a, b, c, d, a, d, b, c, a*d, b*c, det),
+		Explanation: fmt.Sprintf("Subobjetivo 1: Enuncie a fórmula do determinante de uma matriz \\(2 \\times 2\\): \\(\\det(A) = ad - bc\\).\n"+
+			"Subobjetivo 2: Substitua os parâmetros da matriz \\(a = %d, b = %d, c = %d, d = %d\\): \\((%d)(%d) - (%d)(%d)\\).\n"+
+			"Subobjetivo 3: Calcule os produtos e subtraia: %d - (%d) = %d.", a, b, c, d, a, d, b, c, a*d, b*c, det),
 	}
 }
 
@@ -573,11 +573,11 @@ func (g *det3x3Gen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			}
 		}
 		return generator.Problem{
-			Question: fmt.Sprintf("Find the determinant of the matrix \\(%s\\).", matStr),
+			Question: fmt.Sprintf("Encontre o determinante da matriz \\(%s\\).", matStr),
 			Answer:   ansStr,
-			Explanation: fmt.Sprintf("Subgoal 1: State Laplace cofactor expansion along the first row: \\(\\det(A) = a(ei - fh) - b(di - fg) + c(dh - eg)\\).\n"+
-				"Subgoal 2: Substitute row entries and evaluate \\(2 \\times 2\\) minors: \\(M_{11} = %d, M_{12} = %d, M_{13} = %d\\).\n"+
-				"Subgoal 3: Combine with alternating signs: \\(%d(%d) - (%d)(%d) + (%d)(%d) = %d\\).", m11, m12, m13, a, m11, b, m12, c, m13, det),
+			Explanation: fmt.Sprintf("Subobjetivo 1: Enuncie a expansão de Laplace por cofatores ao longo da primeira linha: \\(\\det(A) = a(ei - fh) - b(di - fg) + c(dh - eg)\\).\n"+
+				"Subobjetivo 2: Substitua as entradas da linha e calcule os menores \\(2 \\times 2\\): \\(M_{11} = %d, M_{12} = %d, M_{13} = %d\\).\n"+
+				"Subobjetivo 3: Combine com sinais alternados: \\(%d(%d) - (%d)(%d) + (%d)(%d) = %d\\).", m11, m12, m13, a, m11, b, m12, c, m13, det),
 		}
 	}
 }
@@ -618,9 +618,9 @@ func (g *systemsMatrixGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	e1 := a*x + b*y
 	e2 := c*x + d*y
 	return generator.Problem{
-		Question:    fmt.Sprintf("Solve the linear system using matrices: \\(%dx + %dy = %d\\), \\(%dx + %dy = %d\\)", a, b, e1, c, d, e2),
+		Question:    fmt.Sprintf("Resolva o sistema linear usando matrizes: \\(%dx + %dy = %d\\), \\(%dx + %dy = %d\\)", a, b, e1, c, d, e2),
 		Answer:      fmt.Sprintf("(%d,%d)", x, y),
-		Explanation: fmt.Sprintf("The solution is x=%d, y=%d.", x, y),
+		Explanation: fmt.Sprintf("A solução é x=%d, y=%d.", x, y),
 	}
 }
 
@@ -653,13 +653,13 @@ func (g *cramerGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			detX := e1*d - b*e2
 			valX := detX / detA
 			ansStr := fmt.Sprintf("%d", valX)
-			q := fmt.Sprintf("Use Cramer's rule to find \\(x\\) for the linear system: \\(%dx + %dy = %d\\), \\(%dx + %dy = %d\\).", a, b, e1, c, d, e2)
+			q := fmt.Sprintf("Use a regra de Cramer para encontrar \\(x\\) no sistema linear: \\(%dx + %dy = %d\\), \\(%dx + %dy = %d\\).", a, b, e1, c, d, e2)
 			if strings.Contains(q, ansStr) || valX == e1 || valX == e2 || valX == a || valX == b || valX == c || valX == d {
 				continue
 			}
-			ex := fmt.Sprintf("Subgoal 1: State Cramer's rule for coordinate \\(x\\): \\(x = \\frac{\\det(A_x)}{\\det(A)}\\).\n"+
-				"Subgoal 2: Compute coefficient determinant \\(\\det(A) = (%d)(%d) - (%d)(%d) = %d\\) and modified determinant \\(\\det(A_x) = (%d)(%d) - (%d)(%d) = %d\\).\n"+
-				"Subgoal 3: Divide determinants: \\(x = \\frac{%d}{%d} = %d\\).", a, d, b, c, detA, e1, d, b, e2, detX, detX, detA, valX)
+			ex := fmt.Sprintf("Subobjetivo 1: Enuncie a regra de Cramer para a coordenada \\(x\\): \\(x = \\frac{\\det(A_x)}{\\det(A)}\\).\n"+
+				"Subobjetivo 2: Calcule o determinante dos coeficientes \\(\\det(A) = (%d)(%d) - (%d)(%d) = %d\\) e o determinante modificado \\(\\det(A_x) = (%d)(%d) - (%d)(%d) = %d\\).\n"+
+				"Subobjetivo 3: Divida os determinantes: \\(x = \\frac{%d}{%d} = %d\\).", a, d, b, c, detA, e1, d, b, e2, detX, detX, detA, valX)
 			return generator.Problem{
 				Question:    q,
 				Answer:      ansStr,
@@ -669,13 +669,13 @@ func (g *cramerGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		detY := a*e2 - e1*c
 		valY := detY / detA
 		ansStr := fmt.Sprintf("%d", valY)
-		q := fmt.Sprintf("Use Cramer's rule to find \\(y\\) for the linear system: \\(%dx + %dy = %d\\), \\(%dx + %dy = %d\\).", a, b, e1, c, d, e2)
+		q := fmt.Sprintf("Use a regra de Cramer para encontrar \\(y\\) no sistema linear: \\(%dx + %dy = %d\\), \\(%dx + %dy = %d\\).", a, b, e1, c, d, e2)
 		if strings.Contains(q, ansStr) || valY == e1 || valY == e2 || valY == a || valY == b || valY == c || valY == d {
 			continue
 		}
-		ex := fmt.Sprintf("Subgoal 1: State Cramer's rule for coordinate \\(y\\): \\(y = \\frac{\\det(A_y)}{\\det(A)}\\).\n"+
-			"Subgoal 2: Compute coefficient determinant \\(\\det(A) = (%d)(%d) - (%d)(%d) = %d\\) and modified determinant \\(\\det(A_y) = (%d)(%d) - (%d)(%d) = %d\\).\n"+
-			"Subgoal 3: Divide determinants: \\(y = \\frac{%d}{%d} = %d\\).", a, d, b, c, detA, a, e2, e1, c, detY, detY, detA, valY)
+		ex := fmt.Sprintf("Subobjetivo 1: Enuncie a regra de Cramer para a coordenada \\(y\\): \\(y = \\frac{\\det(A_y)}{\\det(A)}\\).\n"+
+			"Subobjetivo 2: Calcule o determinante dos coeficientes \\(\\det(A) = (%d)(%d) - (%d)(%d) = %d\\) e o determinante modificado \\(\\det(A_y) = (%d)(%d) - (%d)(%d) = %d\\).\n"+
+			"Subobjetivo 3: Divida os determinantes: \\(y = \\frac{%d}{%d} = %d\\).", a, d, b, c, detA, a, e2, e1, c, detY, detY, detA, valY)
 		return generator.Problem{
 			Question:    q,
 			Answer:      ansStr,
@@ -683,9 +683,9 @@ func (g *cramerGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		}
 	}
 	return generator.Problem{
-		Question:    "Use Cramer's rule to find \\(x\\) for the linear system: \\(2x + 1y = 7\\), \\(1x + 1y = 4\\).",
+		Question:    "Use a regra de Cramer para encontrar \\(x\\) no sistema linear: \\(2x + 1y = 7\\), \\(1x + 1y = 4\\).",
 		Answer:      "3",
-		Explanation: "det(A) = 1, det(Ax) = 3, so x = 3.",
+		Explanation: "det(A) = 1, det(Ax) = 3, logo x = 3.",
 	}
 }
 
@@ -703,9 +703,9 @@ func (g *eigenConceptGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		d := smallInt(-2, 3)
 		c := k * (lambda - d)
 		return generator.Problem{
-			Question:    fmt.Sprintf("The vector \\(v = \\begin{pmatrix} 1 \\\\ %d \\end{pmatrix}\\) is an eigenvector of matrix \\(A = \\begin{pmatrix} %d & %d \\\\ %d & %d \\end{pmatrix}\\). Find the corresponding eigenvalue \\(\\lambda\\).", k, a, b, c, d),
+			Question:    fmt.Sprintf("O vetor \\(v = \\begin{pmatrix} 1 \\\\ %d \\end{pmatrix}\\) é um autovetor da matriz \\(A = \\begin{pmatrix} %d & %d \\\\ %d & %d \\end{pmatrix}\\). Encontre o autovalor correspondente \\(\\lambda\\).", k, a, b, c, d),
 			Answer:      fmt.Sprintf("%d", lambda),
-			Explanation: fmt.Sprintf("An eigenvector satisfies \\(Av = \\lambda v\\). Computing the first component of \\(Av\\) gives \\(%d(1) + (%d)(%d) = %d\\). Therefore \\(\\lambda = %d\\).", a, b, k, lambda, lambda),
+			Explanation: fmt.Sprintf("Um autovetor satisfaz \\(Av = \\lambda v\\). Calculando a primeira componente de \\(Av\\), obtemos \\(%d(1) + (%d)(%d) = %d\\). Portanto \\(\\lambda = %d\\).", a, b, k, lambda, lambda),
 		}
 	case 1:
 		// tr(A) = lambda1 + lambda2, with A = P diag(lambda1, lambda2) P^-1 for
@@ -719,9 +719,9 @@ func (g *eigenConceptGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		d := 2*l2 - l1
 		tr := a + d
 		return generator.Problem{
-			Question:    fmt.Sprintf("The matrix \\(A = \\begin{pmatrix} %d & %d \\\\ %d & %d \\end{pmatrix}\\) has one eigenvalue \\(\\lambda_1 = %d\\). Using the trace formula \\(\\operatorname{tr}(A) = \\lambda_1 + \\lambda_2\\), compute the second eigenvalue \\(\\lambda_2\\).", a, b, c, d, l1),
+			Question:    fmt.Sprintf("A matriz \\(A = \\begin{pmatrix} %d & %d \\\\ %d & %d \\end{pmatrix}\\) tem um autovalor \\(\\lambda_1 = %d\\). Usando a fórmula do traço \\(\\operatorname{tr}(A) = \\lambda_1 + \\lambda_2\\), calcule o segundo autovalor \\(\\lambda_2\\).", a, b, c, d, l1),
 			Answer:      fmt.Sprintf("%d", l2),
-			Explanation: fmt.Sprintf("The trace of a square matrix is the sum of its eigenvalues: \\(\\operatorname{tr}(A) = %d + (%d) = %d\\). Thus \\(\\lambda_2 = \\operatorname{tr}(A) - \\lambda_1 = %d - (%d) = %d\\).", a, d, tr, tr, l1, l2),
+			Explanation: fmt.Sprintf("O traço de uma matriz quadrada é a soma de seus autovalores: \\(\\operatorname{tr}(A) = %d + (%d) = %d\\). Assim, \\(\\lambda_2 = \\operatorname{tr}(A) - \\lambda_1 = %d - (%d) = %d\\).", a, d, tr, tr, l1, l2),
 		}
 	case 2:
 		// det(A) = lambda1 * lambda2
@@ -731,9 +731,9 @@ func (g *eigenConceptGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		c := smallInt(-3, 3)
 		det := a*d - b*c
 		return generator.Problem{
-			Question:    fmt.Sprintf("For the matrix \\(A = \\begin{pmatrix} %d & %d \\\\ %d & %d \\end{pmatrix}\\), what is the product of its eigenvalues \\(\\lambda_1 \\lambda_2\\)?", a, b, c, d),
+			Question:    fmt.Sprintf("Para a matriz \\(A = \\begin{pmatrix} %d & %d \\\\ %d & %d \\end{pmatrix}\\), qual é o produto de seus autovalores \\(\\lambda_1 \\lambda_2\\)?", a, b, c, d),
 			Answer:      fmt.Sprintf("%d", det),
-			Explanation: fmt.Sprintf("The product of all eigenvalues of a matrix equals its determinant: \\(\\lambda_1 \\lambda_2 = \\det(A) = (%d)(%d) - (%d)(%d) = %d\\).", a, d, b, c, det),
+			Explanation: fmt.Sprintf("O produto de todos os autovalores de uma matriz é igual ao seu determinante: \\(\\lambda_1 \\lambda_2 = \\det(A) = (%d)(%d) - (%d)(%d) = %d\\).", a, d, b, c, det),
 		}
 	case 3:
 		// c * lambda
@@ -744,9 +744,9 @@ func (g *eigenConceptGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		c := smallInt(2, 5)
 		ans := c * lambda
 		return generator.Problem{
-			Question:    fmt.Sprintf("If matrix \\(A\\) has an eigenvalue \\(\\lambda = %d\\), what is the corresponding eigenvalue of the scaled matrix \\(%d A\\)?", lambda, c),
+			Question:    fmt.Sprintf("Se a matriz \\(A\\) tem um autovalor \\(\\lambda = %d\\), qual é o autovalor correspondente da matriz escalonada \\(%d A\\)?", lambda, c),
 			Answer:      fmt.Sprintf("%d", ans),
-			Explanation: fmt.Sprintf("For any scalar \\(c\\), the eigenvalues of \\(cA\\) are \\(c\\lambda\\). Here \\(%d \\cdot (%d) = %d\\).", c, lambda, ans),
+			Explanation: fmt.Sprintf("Para qualquer escalar \\(c\\), os autovalores de \\(cA\\) são \\(c\\lambda\\). Aqui \\(%d \\cdot (%d) = %d\\).", c, lambda, ans),
 		}
 	default:
 		// lambda + c
@@ -757,9 +757,9 @@ func (g *eigenConceptGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		}
 		ans := lambda + c
 		return generator.Problem{
-			Question:    fmt.Sprintf("If matrix \\(A\\) has an eigenvalue \\(\\lambda = %d\\), what is the corresponding eigenvalue of the shifted matrix \\(A + %d I\\)?", lambda, c),
+			Question:    fmt.Sprintf("Se a matriz \\(A\\) tem um autovalor \\(\\lambda = %d\\), qual é o autovalor correspondente da matriz deslocada \\(A + %d I\\)?", lambda, c),
 			Answer:      fmt.Sprintf("%d", ans),
-			Explanation: fmt.Sprintf("If \\(Av = \\lambda v\\), then \\((A + %d I)v = Av + %d v = (%d + %d)v = %d v\\). The eigenvalue is %d.", c, c, lambda, c, ans, ans),
+			Explanation: fmt.Sprintf("Se \\(Av = \\lambda v\\), então \\((A + %d I)v = Av + %d v = (%d + %d)v = %d v\\). O autovalor é %d.", c, c, lambda, c, ans, ans),
 		}
 	}
 }
@@ -803,12 +803,12 @@ func (g *eigenComputeGen) Generate(ctx generator.GeneratorContext) generator.Pro
 				cof := mat3.CofactorMatrix()
 				c1 := cof.Entry[0][0] + cof.Entry[1][1] + cof.Entry[2][2]
 				return generator.Problem{
-					Question: fmt.Sprintf("Find the eigenvalues of the matrix \\(%s\\). (Enter separated by commas)", mat3.LaTeX()),
+					Question: fmt.Sprintf("Encontre os autovalores da matriz \\(%s\\). (Insira separados por vírgulas)", mat3.LaTeX()),
 					Answer:   ansStr,
 					Explanation: fmt.Sprintf(
-						"The characteristic polynomial is \\(p(\\lambda) = \\det(A - \\lambda I) = -\\lambda^3 + \\operatorname{tr}(A)\\lambda^2 - c_1\\lambda + \\det(A) = 0\\). "+
-							"Here \\(\\operatorname{tr}(A) = %d\\), the principal minor sum is \\(c_1 = %d\\) and \\(\\det(A) = %d\\). "+
-							"Factoring yields \\(-(\\lambda - %d)(\\lambda - %d)(\\lambda - %d) = 0\\), giving eigenvalues %d, %d and %d.",
+						"O polinômio característico é \\(p(\\lambda) = \\det(A - \\lambda I) = -\\lambda^3 + \\operatorname{tr}(A)\\lambda^2 - c_1\\lambda + \\det(A) = 0\\). "+
+							"Aqui \\(\\operatorname{tr}(A) = %d\\), a soma dos menores principais é \\(c_1 = %d\\) e \\(\\det(A) = %d\\). "+
+							"A fatoração resulta em \\(-(\\lambda - %d)(\\lambda - %d)(\\lambda - %d) = 0\\), fornecendo os autovalores %d, %d e %d.",
 						tr, c1, det, l1, l2, l3, l1, l2, l3,
 					),
 				}
@@ -873,12 +873,12 @@ func (g *eigenComputeGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		det := a11*a22 - a12*a21
 
 		return generator.Problem{
-			Question: fmt.Sprintf("Find the eigenvalues of the matrix \\(%s\\). (Enter from least to greatest separated by a comma)", matStr),
+			Question: fmt.Sprintf("Encontre os autovalores da matriz \\(%s\\). (Insira do menor para o maior separados por vírgula)", matStr),
 			Answer:   ansStr,
 			Explanation: fmt.Sprintf(
-				"The characteristic equation is \\(\\det(A - \\lambda I) = \\lambda^2 - \\operatorname{tr}(A)\\lambda + \\det(A) = 0\\). "+
-					"Here \\(\\operatorname{tr}(A) = %d + %d = %d\\) and \\(\\det(A) = (%d)(%d) - (%d)(%d) = %d\\). "+
-					"Solving \\(\\lambda^2 - %d\\lambda + %d = (\\lambda - %d)(\\lambda - %d) = 0\\) gives eigenvalues %d and %d.",
+				"A equação característica é \\(\\det(A - \\lambda I) = \\lambda^2 - \\operatorname{tr}(A)\\lambda + \\det(A) = 0\\). "+
+					"Aqui \\(\\operatorname{tr}(A) = %d + %d = %d\\) e \\(\\det(A) = (%d)(%d) - (%d)(%d) = %d\\). "+
+					"Resolvendo \\(\\lambda^2 - %d\\lambda + %d = (\\lambda - %d)(\\lambda - %d) = 0\\), obtemos os autovalores %d e %d.",
 				a11, a22, tr, a11, a22, a12, a21, det, tr, det, l1, l2, l1, l2,
 			),
 		}
@@ -892,7 +892,7 @@ func (g *transformationsGen) Generate(ctx generator.GeneratorContext) generator.
 	a, b := rand.Intn(max(1, scale*2))+1, rand.Intn(max(1, scale*2))+1
 	x, y := rand.Intn(max(1, scale*2))-scale, rand.Intn(max(1, scale*2))-scale
 	return generator.Problem{
-		Question:    fmt.Sprintf("Under the linear transformation \\(T(x,y) = (%dx,%dy)\\), where does the point \\((%d,%d)\\) map to?", a, b, x, y),
+		Question:    fmt.Sprintf("Sob a transformação linear \\(T(x,y) = (%dx,%dy)\\), para onde o ponto \\((%d,%d)\\) é levado?", a, b, x, y),
 		Answer:      fmt.Sprintf("(%d,%d)", a*x, b*y),
 		Explanation: fmt.Sprintf("T(%d,%d) = (%d*%d, %d*%d) = (%d,%d)", x, y, a, x, b, y, a*x, b*y),
 	}
@@ -914,10 +914,10 @@ func (g *spanGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 				m := smallInt(2, 3+tier)
 				w1 := m * v1
 				w2 := m * v2
-				q := fmt.Sprintf("What is the dimension of the subspace \\(\\operatorname{span}\\{(%d,%d), (%d,%d)\\}\\) in \\(\\mathbb{R}^2\\)?", v1, v2, w1, w2)
-				ex := fmt.Sprintf("Subgoal 1: State the linear dependence criterion for span in \\(\\mathbb{R}^2\\): two non-zero vectors span a 1-dimensional line if they are proportional.\n"+
-					"Subgoal 2: Observe that vector \\((%d,%d)\\) equals %d times vector \\((%d,%d)\\).\n"+
-					"Subgoal 3: Conclude that the vectors are linearly dependent, so the subspace dimension is 1.",
+				q := fmt.Sprintf("Qual é a dimensão do subespaço \\(\\operatorname{span}\\{(%d,%d), (%d,%d)\\}\\) em \\(\\mathbb{R}^2\\)?", v1, v2, w1, w2)
+				ex := fmt.Sprintf("Subobjetivo 1: Enuncie o critério de dependência linear para o gerador em \\(\\mathbb{R}^2\\): dois vetores não nulos geram uma reta de dimensão 1 se forem proporcionais.\n"+
+					"Subobjetivo 2: Observe que o vetor \\((%d,%d)\\) é igual a %d vezes o vetor \\((%d,%d)\\).\n"+
+					"Subobjetivo 3: Conclua que os vetores são linearmente dependentes, então a dimensão do subespaço é 1.",
 					w1, w2, m, v1, v2)
 				return generator.Problem{
 					Question:    q,
@@ -934,10 +934,10 @@ func (g *spanGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			}
 			v1 := smallInt(2, 6+tier*2)
 			w2 := smallInt(2, 6+tier*2)
-			q := fmt.Sprintf("What is the dimension of the subspace \\(\\operatorname{span}\\{(%d,0), (0,%d)\\}\\) in \\(\\mathbb{R}^2\\)?", v1, w2)
-			ex := fmt.Sprintf("Subgoal 1: State the linear independence criterion for span in \\(\\mathbb{R}^2\\): two orthogonal non-zero vectors span the entire 2-dimensional space.\n"+
-				"Subgoal 2: Compute the determinant of matrix \\(\\begin{pmatrix} %d & 0 \\\\ 0 & %d \\end{pmatrix}\\), giving \\((%d)(%d) - 0 = %d \\ne 0\\).\n"+
-				"Subgoal 3: Conclude that the vectors are linearly independent, so the subspace dimension is 2.",
+			q := fmt.Sprintf("Qual é a dimensão do subespaço \\(\\operatorname{span}\\{(%d,0), (0,%d)\\}\\) em \\(\\mathbb{R}^2\\)?", v1, w2)
+			ex := fmt.Sprintf("Subobjetivo 1: Enuncie o critério de independência linear para o gerador em \\(\\mathbb{R}^2\\): dois vetores ortogonais não nulos geram todo o espaço de dimensão 2.\n"+
+				"Subobjetivo 2: Calcule o determinante da matriz \\(\\begin{pmatrix} %d & 0 \\\\ 0 & %d \\end{pmatrix}\\), obtendo \\((%d)(%d) - 0 = %d \\ne 0\\).\n"+
+				"Subobjetivo 3: Conclua que os vetores são linearmente independentes, logo a dimensão do subespaço é 2.",
 				v1, w2, v1, w2, v1*w2)
 			return generator.Problem{
 				Question:    q,
@@ -957,15 +957,15 @@ func (g *spanGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			cx := c * x
 			cy := c * y
 			ansStr := strconv.Itoa(c)
-			q := fmt.Sprintf("Find the scalar \\(c\\) such that \\((%d,%d) = c(%d,%d)\\), showing that \\((%d,%d)\\) lies in \\(\\operatorname{span}\\{(%d,%d)\\}\\).", cx, cy, x, y, cx, cy, x, y)
+			q := fmt.Sprintf("Encontre o escalar \\(c\\) tal que \\((%d,%d) = c(%d,%d)\\), mostrando que \\((%d,%d)\\) pertence a \\(\\operatorname{span}\\{(%d,%d)\\}\\).", cx, cy, x, y, cx, cy, x, y)
 			if c == x || c == y || containsWord(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the coordinate-wise scalar multiplication requirement \\((%d,%d) = c(%d,%d)\\), requiring \\(%d = c(%d)\\) and \\(%d = c(%d)\\).\n"+
-				"Subgoal 2: Solve the first coordinate equation for the scalar: \\(c = \\frac{%d}{%d}\\).\n"+
-				"Subgoal 3: Evaluate the quotient to find \\(c = %d\\).",
+			ex := fmt.Sprintf("Subobjetivo 1: Enuncie a condição de multiplicação escalar coordenada a coordenada \\((%d,%d) = c(%d,%d)\\), exigindo \\(%d = c(%d)\\) e \\(%d = c(%d)\\).\n"+
+				"Subobjetivo 2: Resolva a equação da primeira coordenada para o escalar: \\(c = \\frac{%d}{%d}\\).\n"+
+				"Subobjetivo 3: Calcule o quociente para encontrar \\(c = %d\\).",
 				cx, cy, x, y, cx, x, cy, y, cx, x, c)
 			return generator.Problem{
 				Question:    q,
@@ -987,15 +987,15 @@ func (g *spanGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			cVal := m * a
 			k := m * b
 			ansStr := strconv.Itoa(k)
-			q := fmt.Sprintf("For what integer value of \\(k\\) do the vectors \\(v = (%d,%d)\\) and \\(w = (%d,k)\\) fail to span \\(\\mathbb{R}^2\\)?", a, b, cVal)
+			q := fmt.Sprintf("Para qual valor inteiro de \\(k\\) os vetores \\(v = (%d,%d)\\) e \\(w = (%d,k)\\) deixam de gerar \\(\\mathbb{R}^2\\)?", a, b, cVal)
 			if k == a || k == b || k == cVal || containsWord(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the spanning condition: two vectors in \\(\\mathbb{R}^2\\) fail to span if and only if their determinant vanishes: \\((%d)(k) - (%d)(%d) = 0\\).\n"+
-				"Subgoal 2: Substitute parameters into the linear equation: \\(%d k - %d = 0\\), so \\(%d k = %d\\).\n"+
-				"Subgoal 3: Divide by coefficient to solve for \\(k\\): \\(k = \\frac{%d}{%d} = %d\\).",
+			ex := fmt.Sprintf("Subobjetivo 1: Enuncie a condição de geração: dois vetores em \\(\\mathbb{R}^2\\) deixam de gerar se e somente se seu determinante se anula: \\((%d)(k) - (%d)(%d) = 0\\).\n"+
+				"Subobjetivo 2: Substitua os parâmetros na equação linear: \\(%d k - %d = 0\\), logo \\(%d k = %d\\).\n"+
+				"Subobjetivo 3: Divida pelo coeficiente para resolver para \\(k\\): \\(k = \\frac{%d}{%d} = %d\\).",
 				a, b, cVal, a, b*cVal, a, b*cVal, b*cVal, a, k)
 			return generator.Problem{
 				Question:    q,
@@ -1012,10 +1012,10 @@ func (g *spanGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			// Dimension of 3 vectors with 0 in z coordinate
 			x := smallInt(2, 7+tier*3)
 			y := smallInt(2, 7+tier*3)
-			q := fmt.Sprintf("Consider vectors \\(v_1 = (1,0,0)\\), \\(v_2 = (0,1,0)\\) and \\(v_3 = (%d,%d,0)\\). What is the dimension of \\(\\operatorname{span}\\{v_1, v_2, v_3\\}\\)?", x, y)
-			ex := fmt.Sprintf("Subgoal 1: State subspace confinement: all three vectors have zero \\(z\\)-component and thus lie in the \\(xy\\)-plane.\n"+
-				"Subgoal 2: Observe that \\(v_1 = (1,0,0)\\) and \\(v_2 = (0,1,0)\\) form an orthonormal basis for the \\(xy\\)-plane, while \\(v_3 = %d v_1 + %d v_2\\) is a linear combination of them.\n"+
-				"Subgoal 3: Conclude that the span equals the 2-dimensional \\(xy\\)-plane, so the dimension is 2.",
+			q := fmt.Sprintf("Considere os vetores \\(v_1 = (1,0,0)\\), \\(v_2 = (0,1,0)\\) e \\(v_3 = (%d,%d,0)\\). Qual é a dimensão de \\(\\operatorname{span}\\{v_1, v_2, v_3\\}\\)?", x, y)
+			ex := fmt.Sprintf("Subobjetivo 1: Enuncie a restrição ao subespaço: os três vetores têm componente \\(z\\) nula e, portanto, pertencem ao plano \\(xy\\).\n"+
+				"Subobjetivo 2: Observe que \\(v_1 = (1,0,0)\\) e \\(v_2 = (0,1,0)\\) formam uma base ortonormal para o plano \\(xy\\), enquanto \\(v_3 = %d v_1 + %d v_2\\) é uma combinação linear deles.\n"+
+				"Subobjetivo 3: Conclua que o subespaço gerado é igual ao plano \\(xy\\) bidimensional, logo a dimensão é 2.",
 				x, y)
 			return generator.Problem{
 				Question:    q,
@@ -1033,15 +1033,15 @@ func (g *spanGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			n := k + smallInt(2, 4+tier)
 			ans := n - k
 			ansStr := strconv.Itoa(ans)
-			q := fmt.Sprintf("Let \\(S\\) be a subset of %d distinct standard unit basis vectors in \\(\\mathbb{R}^{%d}\\). What is the dimension of the orthogonal complement \\((\\operatorname{span}(S))^\\perp\\)?", k, n)
+			q := fmt.Sprintf("Seja \\(S\\) um subconjunto de %d vetores distintos da base canônica unitária em \\(\\mathbb{R}^{%d}\\). Qual é a dimensão do complemento ortogonal \\((\\operatorname{span}(S))^\\perp\\)?", k, n)
 			if ans == k || ans == n || containsWord(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the orthogonal complement dimension theorem: \\(\\dim(W^\\perp) = n - \\dim(W)\\) in \\(\\mathbb{R}^n\\).\n"+
-				"Subgoal 2: Substitute ambient dimension \\(n = %d\\) and span dimension \\(\\dim(\\operatorname{span}(S)) = %d\\): %d - %d.\n"+
-				"Subgoal 3: Evaluate dimension: %d.",
+			ex := fmt.Sprintf("Subobjetivo 1: Enuncie o teorema da dimensão do complemento ortogonal: \\(\\dim(W^\\perp) = n - \\dim(W)\\) em \\(\\mathbb{R}^n\\).\n"+
+				"Subobjetivo 2: Substitua a dimensão do espaço ambiente \\(n = %d\\) e a dimensão do subespaço gerado \\(\\dim(\\operatorname{span}(S)) = %d\\): %d - %d.\n"+
+				"Subobjetivo 3: Calcule a dimensão: %d.",
 				n, k, n, k, ans)
 			return generator.Problem{
 				Question:    q,
@@ -1069,15 +1069,15 @@ func (g *basisGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			n := smallInt(2, 6+tier*4)
 			ans := n + 1
 			ansStr := strconv.Itoa(ans)
-			q := fmt.Sprintf("What is the dimension of the vector space \\(\\mathcal{P}_{%d}\\) of real polynomials of degree at most %d?", n, n)
+			q := fmt.Sprintf("Qual é a dimensão do espaço vetorial \\(\\mathcal{P}_{%d}\\) dos polinômios reais de grau no máximo %d?", n, n)
 			if ans == n || containsWord(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the standard monomial basis for \\(\\mathcal{P}_{%d}\\): \\(\\{1, x, x^2, \\dots, x^{%d}\\}\\).\n"+
-				"Subgoal 2: Count the basis elements: %d degree terms plus 1 constant term: %d + 1.\n"+
-				"Subgoal 3: Conclude that \\(\\dim(\\mathcal{P}_{%d}) = %d\\).",
+			ex := fmt.Sprintf("Subobjetivo 1: Enuncie a base monomial padrão para \\(\\mathcal{P}_{%d}\\): \\(\\{1, x, x^2, \\dots, x^{%d}\\}\\).\n"+
+				"Subobjetivo 2: Conte os elementos da base: %d termos de grau mais 1 termo constante: %d + 1.\n"+
+				"Subobjetivo 3: Conclua que \\(\\dim(\\mathcal{P}_{%d}) = %d\\).",
 				n, n, n, n, n, ans)
 			return generator.Problem{
 				Question:    q,
@@ -1094,15 +1094,15 @@ func (g *basisGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			n := smallInt(2, 4+tier*2)
 			ans := m * n
 			ansStr := strconv.Itoa(ans)
-			q := fmt.Sprintf("What is the dimension of the vector space \\(\\mathcal{M}_{%d \\times %d}(\\mathbb{R})\\) of all %d-by-%d real matrices?", m, n, m, n)
+			q := fmt.Sprintf("Qual é a dimensão do espaço vetorial \\(\\mathcal{M}_{%d \\times %d}(\\mathbb{R})\\) de todas as matrizes reais %d por %d?", m, n, m, n)
 			if ans == m || ans == n || containsWord(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the standard matrix unit basis \\(E_{ij}\\) for \\(\\mathcal{M}_{%d \\times %d}(\\mathbb{R})\\).\n"+
-				"Subgoal 2: Multiply the row and column dimensions: \\((%d) \\times (%d)\\).\n"+
-				"Subgoal 3: Evaluate the product to find \\(\\dim = %d\\).",
+			ex := fmt.Sprintf("Subobjetivo 1: Enuncie a base canônica de matrizes unitárias \\(E_{ij}\\) para \\(\\mathcal{M}_{%d \\times %d}(\\mathbb{R})\\).\n"+
+				"Subobjetivo 2: Multiplique as dimensões de linha e coluna: \\((%d) \\times (%d)\\).\n"+
+				"Subobjetivo 3: Calcule o produto para encontrar \\(\\dim = %d\\).",
 				m, n, m, n, ans)
 			return generator.Problem{
 				Question:    q,
@@ -1119,15 +1119,15 @@ func (g *basisGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			n := smallInt(3, 7+tier*3)
 			ans := n - 1
 			ansStr := strconv.Itoa(ans)
-			q := fmt.Sprintf("What is the dimension of the subspace of all %d-by-%d diagonal matrices with trace zero in \\(\\mathcal{M}_{%d \\times %d}(\\mathbb{R})\\)?", n, n, n, n)
+			q := fmt.Sprintf("Qual é a dimensão do subespaço de todas as matrizes diagonais %d por %d com traço zero em \\(\\mathcal{M}_{%d \\times %d}(\\mathbb{R})\\)?", n, n, n, n)
 			if ans == n || containsWord(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the trace constraint on diagonal matrices: an \\(n \\times n\\) diagonal matrix has \\(n\\) free diagonal entries and the trace condition \\(d_{11} + \\dots + d_{nn} = 0\\) imposes 1 linear restriction.\n"+
-				"Subgoal 2: Subtract the linear restriction from total diagonal dimension: %d - 1.\n"+
-				"Subgoal 3: Evaluate dimension: %d.",
+			ex := fmt.Sprintf("Subobjetivo 1: Enuncie a restrição de traço sobre matrizes diagonais: uma matriz diagonal \\(n \\times n\\) tem \\(n\\) entradas diagonais livres e a condição de traço \\(d_{11} + \\dots + d_{nn} = 0\\) impõe 1 restrição linear.\n"+
+				"Subobjetivo 2: Subtraia a restrição linear da dimensão diagonal total: %d - 1.\n"+
+				"Subobjetivo 3: Calcule a dimensão: %d.",
 				n, ans)
 			return generator.Problem{
 				Question:    q,
@@ -1146,15 +1146,15 @@ func (g *basisGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			w1 := c1 + a*c2
 			w2 := c2
 			ansStr := strconv.Itoa(c1)
-			q := fmt.Sprintf("Given the ordered basis \\(\\mathcal{B} = \\{(1,0), (%d,1)\\}\\), find the first coordinate \\(c_1\\) of the vector \\((%d,%d)\\) with respect to \\(\\mathcal{B}\\).", a, w1, w2)
+			q := fmt.Sprintf("Dada a base ordenada \\(\\mathcal{B} = \\{(1,0), (%d,1)\\}\\), encontre a primeira coordenada \\(c_1\\) do vetor \\((%d,%d)\\) em relação a \\(\\mathcal{B}\\).", a, w1, w2)
 			if c1 == a || c1 == w1 || c1 == w2 || containsWord(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: Set up the vector equation \\(c_1(1,0) + c_2(%d,1) = (%d,%d)\\).\n"+
-				"Subgoal 2: Solve the second component for \\(c_2 = %d\\) and substitute into the first equation: \\(c_1 + (%d)(%d) = %d\\).\n"+
-				"Subgoal 3: Solve for the first coordinate: \\(c_1 = %d - %d = %d\\).",
+			ex := fmt.Sprintf("Subobjetivo 1: Monte a equação vetorial \\(c_1(1,0) + c_2(%d,1) = (%d,%d)\\).\n"+
+				"Subobjetivo 2: Resolva a segunda componente para \\(c_2 = %d\\) e substitua na primeira equação: \\(c_1 + (%d)(%d) = %d\\).\n"+
+				"Subobjetivo 3: Resolva para a primeira coordenada: \\(c_1 = %d - %d = %d\\).",
 				a, w1, w2, w2, a, w2, w1, w1, a*w2, c1)
 			return generator.Problem{
 				Question:    q,
@@ -1172,15 +1172,15 @@ func (g *basisGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			n := smallInt(2, 5+tier*2)
 			ans := n * (n + 1) / 2
 			ansStr := strconv.Itoa(ans)
-			q := fmt.Sprintf("What is the dimension of the subspace of all %d-by-%d real symmetric matrices in \\(\\mathcal{M}_{%d \\times %d}(\\mathbb{R})\\)?", n, n, n, n)
+			q := fmt.Sprintf("Qual é a dimensão do subespaço de todas as matrizes reais simétricas %d por %d em \\(\\mathcal{M}_{%d \\times %d}(\\mathbb{R})\\)?", n, n, n, n)
 			if ans == n || containsWord(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the symmetric matrix dimension theorem: \\(\\dim(\\operatorname{Sym}_n) = \\frac{n(n+1)}{2}\\).\n"+
-				"Subgoal 2: Substitute the matrix dimension \\(n = %d\\): \\(\\frac{(%d)(%d + 1)}{2} = \\frac{(%d)(%d)}{2}\\).\n"+
-				"Subgoal 3: Evaluate the product and divide by 2: \\(\\frac{%d}{2} = %d\\).",
+			ex := fmt.Sprintf("Subobjetivo 1: Enuncie o teorema da dimensão das matrizes simétricas: \\(\\dim(\\operatorname{Sym}_n) = \\frac{n(n+1)}{2}\\).\n"+
+				"Subobjetivo 2: Substitua a dimensão da matriz \\(n = %d\\): \\(\\frac{(%d)(%d + 1)}{2} = \\frac{(%d)(%d)}{2}\\).\n"+
+				"Subobjetivo 3: Calcule o produto e divida por 2: \\(\\frac{%d}{2} = %d\\).",
 				n, n, n, n, n+1, n*(n+1), ans)
 			return generator.Problem{
 				Question:    q,
@@ -1376,19 +1376,19 @@ func parseMatrix(s string) ([][]int, bool) {
 func gradeMatrix(expected, userAnswer string) grader.Result {
 	eMat, ok := parseMatrix(expected)
 	if !ok {
-		return grader.Result{Correct: false, Score: 0, Feedback: "Invalid matrix format"}
+		return grader.Result{Correct: false, Score: 0, Feedback: "Formato de matriz inválido"}
 	}
 	aMat, ok := parseMatrix(userAnswer)
 	if !ok {
-		return grader.Result{Correct: false, Score: 0, Feedback: "Invalid matrix format"}
+		return grader.Result{Correct: false, Score: 0, Feedback: "Formato de matriz inválido"}
 	}
 	if len(eMat) != len(aMat) || len(eMat[0]) != len(aMat[0]) {
-		return grader.Result{Correct: false, Score: 0, Feedback: "Matrix dimension mismatch"}
+		return grader.Result{Correct: false, Score: 0, Feedback: "Incompatibilidade de dimensões da matriz"}
 	}
 	for i := range eMat {
 		for j := range eMat[i] {
 			if eMat[i][j] != aMat[i][j] {
-				return grader.Result{Correct: false, Score: 0, Feedback: fmt.Sprintf("Mismatch at (%d,%d)", i+1, j+1)}
+				return grader.Result{Correct: false, Score: 0, Feedback: fmt.Sprintf("Incompatibilidade em (%d,%d)", i+1, j+1)}
 			}
 		}
 	}
@@ -1417,46 +1417,46 @@ func (g *diagonalizationGen) Generate(ctx generator.GeneratorContext) generator.
 					// Trace of diagonal matrix D
 					tr := l1 + l2 + l3
 					ansStr := fmt.Sprintf("%d", tr)
-					q := fmt.Sprintf("The 3x3 matrix \\(A = %s\\) is diagonalizable as \\(A = PDP^{-1}\\) with \\(D\\) diagonal. What is the trace of \\(D\\)?", mat3.LaTeX())
+					q := fmt.Sprintf("A matriz 3x3 \\(A = %s\\) é diagonalizável como \\(A = PDP^{-1}\\) com \\(D\\) diagonal. Qual é o traço de \\(D\\)?", mat3.LaTeX())
 					if strings.Contains(q, ansStr) {
 						continue
 					}
 					return generator.Problem{
 						Question: q,
 						Answer:   ansStr,
-						Explanation: fmt.Sprintf("Subgoal 1: State the similarity invariance of trace: \\(\\operatorname{tr}(D) = \\operatorname{tr}(A) = \\lambda_1 + \\lambda_2 + \\lambda_3\\).\n"+
-							"Subgoal 2: Compute the trace of \\(A\\) by summing its diagonal entries: %d + %d + %d.\n"+
-							"Subgoal 3: Evaluate the sum to find \\(\\operatorname{tr}(D) = %d\\).", mat3.Entry[0][0], mat3.Entry[1][1], mat3.Entry[2][2], tr),
+						Explanation: fmt.Sprintf("Subobjetivo 1: Enuncie a invariância do traço por semelhança: \\(\\operatorname{tr}(D) = \\operatorname{tr}(A) = \\lambda_1 + \\lambda_2 + \\lambda_3\\).\n"+
+							"Subobjetivo 2: Calcule o traço de \\(A\\) somando suas entradas diagonais: %d + %d + %d.\n"+
+							"Subobjetivo 3: Avalie a soma para encontrar \\(\\operatorname{tr}(D) = %d\\).", mat3.Entry[0][0], mat3.Entry[1][1], mat3.Entry[2][2], tr),
 					}
 				case 1:
 					// Determinant of diagonal matrix D
 					det := l1 * l2 * l3
 					ansStr := fmt.Sprintf("%d", det)
-					q := fmt.Sprintf("The 3x3 matrix \\(A = %s\\) is diagonalizable as \\(A = PDP^{-1}\\) with \\(D\\) diagonal. What is the determinant of \\(D\\)?", mat3.LaTeX())
+					q := fmt.Sprintf("A matriz 3x3 \\(A = %s\\) é diagonalizável como \\(A = PDP^{-1}\\) com \\(D\\) diagonal. Qual é o determinante de \\(D\\)?", mat3.LaTeX())
 					if strings.Contains(q, ansStr) {
 						continue
 					}
 					return generator.Problem{
 						Question: q,
 						Answer:   ansStr,
-						Explanation: fmt.Sprintf("Subgoal 1: State the similarity invariance of determinant: \\(\\det(D) = \\det(A) = \\lambda_1 \\lambda_2 \\lambda_3\\).\n"+
-							"Subgoal 2: Compute \\(\\det(A) = %d\\).\n"+
-							"Subgoal 3: Conclude that \\(\\det(D) = %d\\).", det, det),
+						Explanation: fmt.Sprintf("Subobjetivo 1: Enuncie a invariância do determinante por semelhança: \\(\\det(D) = \\det(A) = \\lambda_1 \\lambda_2 \\lambda_3\\).\n"+
+							"Subobjetivo 2: Calcule \\(\\det(A) = %d\\).\n"+
+							"Subobjetivo 3: Conclua que \\(\\det(D) = %d\\).", det, det),
 					}
 				case 2:
 					// Power trace tr(A^2)
 					ans := l1*l1 + l2*l2 + l3*l3
 					ansStr := fmt.Sprintf("%d", ans)
-					q := fmt.Sprintf("Let \\(A = PDP^{-1}\\) be a 3x3 diagonalizable matrix with diagonal matrix \\(D = \\operatorname{diag}(%d, %d, %d)\\). Compute \\(\\operatorname{tr}(A^2)\\).", l1, l2, l3)
+					q := fmt.Sprintf("Seja \\(A = PDP^{-1}\\) uma matriz 3x3 diagonalizável com matriz diagonal \\(D = \\operatorname{diag}(%d, %d, %d)\\). Calcule \\(\\operatorname{tr}(A^2)\\).", l1, l2, l3)
 					if strings.Contains(q, ansStr) {
 						continue
 					}
 					return generator.Problem{
 						Question: q,
 						Answer:   ansStr,
-						Explanation: fmt.Sprintf("Subgoal 1: State the power trace formula: \\(\\operatorname{tr}(A^2) = \\operatorname{tr}(D^2) = \\lambda_1^2 + \\lambda_2^2 + \\lambda_3^2\\).\n"+
-							"Subgoal 2: Substitute the eigenvalues: \\((%d)^2 + (%d)^2 + (%d)^2\\).\n"+
-							"Subgoal 3: Evaluate squares and sum: %d + %d + %d = %d.", l1, l2, l3, l1*l1, l2*l2, l3*l3, ans),
+						Explanation: fmt.Sprintf("Subobjetivo 1: Enuncie a fórmula do traço da potência: \\(\\operatorname{tr}(A^2) = \\operatorname{tr}(D^2) = \\lambda_1^2 + \\lambda_2^2 + \\lambda_3^2\\).\n"+
+							"Subobjetivo 2: Substitua os autovalores: \\((%d)^2 + (%d)^2 + (%d)^2\\).\n"+
+							"Subobjetivo 3: Avalie os quadrados e some: %d + %d + %d = %d.", l1, l2, l3, l1*l1, l2*l2, l3*l3, ans),
 					}
 				default:
 					// Largest eigenvalue
@@ -1468,16 +1468,16 @@ func (g *diagonalizationGen) Generate(ctx generator.GeneratorContext) generator.
 						larger = l3
 					}
 					ansStr := fmt.Sprintf("%d", larger)
-					q := fmt.Sprintf("The 3x3 matrix \\(A = %s\\) has distinct integer eigenvalues. Find its largest eigenvalue.", mat3.LaTeX())
+					q := fmt.Sprintf("A matriz 3x3 \\(A = %s\\) tem autovalores inteiros distintos. Encontre seu maior autovalor.", mat3.LaTeX())
 					if strings.Contains(q, ansStr) {
 						continue
 					}
 					return generator.Problem{
 						Question: q,
 						Answer:   ansStr,
-						Explanation: fmt.Sprintf("Subgoal 1: Compute the characteristic polynomial \\(\\det(A - \\lambda I) = 0\\) to find eigenvalues \\(\\lambda_1 = %d, \\lambda_2 = %d\\) and \\(\\lambda_3 = %d\\).\n"+
-							"Subgoal 2: Compare the eigenvalues to identify the maximum.\n"+
-							"Subgoal 3: Select the largest eigenvalue: %d.", l1, l2, l3, larger),
+						Explanation: fmt.Sprintf("Subobjetivo 1: Calcule o polinômio característico \\(\\det(A - \\lambda I) = 0\\) para encontrar os autovalores \\(\\lambda_1 = %d, \\lambda_2 = %d\\) e \\(\\lambda_3 = %d\\).\n"+
+							"Subobjetivo 2: Compare os autovalores para identificar o máximo.\n"+
+							"Subobjetivo 3: Selecione o maior autovalor: %d.", l1, l2, l3, larger),
 					}
 				}
 			}
@@ -1498,46 +1498,46 @@ func (g *diagonalizationGen) Generate(ctx generator.GeneratorContext) generator.
 			// Trace of diagonal matrix D
 			tr := l1 + l2
 			ansStr := fmt.Sprintf("%d", tr)
-			q := fmt.Sprintf("The matrix \\(A = %s\\) is diagonalizable as \\(A = PDP^{-1}\\) with \\(D\\) diagonal. What is the trace of \\(D\\)?", mat.LaTeX())
+			q := fmt.Sprintf("A matriz \\(A = %s\\) é diagonalizável como \\(A = PDP^{-1}\\) com \\(D\\) diagonal. Qual é o traço de \\(D\\)?", mat.LaTeX())
 			if strings.Contains(q, ansStr) {
 				continue
 			}
 			return generator.Problem{
 				Question: q,
 				Answer:   ansStr,
-				Explanation: fmt.Sprintf("Subgoal 1: State the similarity invariance of trace: \\(\\operatorname{tr}(D) = \\operatorname{tr}(A) = \\lambda_1 + \\lambda_2\\).\n"+
-					"Subgoal 2: Compute the trace of \\(A\\) by summing its diagonal entries: \\((%d) + (%d)\\).\n"+
-					"Subgoal 3: Evaluate the sum to find \\(\\operatorname{tr}(D) = %d\\).", mat.A, mat.D, tr),
+				Explanation: fmt.Sprintf("Subobjetivo 1: Enuncie a invariância do traço por semelhança: \\(\\operatorname{tr}(D) = \\operatorname{tr}(A) = \\lambda_1 + \\lambda_2\\).\n"+
+					"Subobjetivo 2: Calcule o traço de \\(A\\) somando suas entradas diagonais: \\((%d) + (%d)\\).\n"+
+					"Subobjetivo 3: Avalie a soma para encontrar \\(\\operatorname{tr}(D) = %d\\).", mat.A, mat.D, tr),
 			}
 		case 1:
 			// Determinant of diagonal matrix D
 			det := l1 * l2
 			ansStr := fmt.Sprintf("%d", det)
-			q := fmt.Sprintf("The matrix \\(A = %s\\) is diagonalizable as \\(A = PDP^{-1}\\) with \\(D\\) diagonal. What is the determinant of \\(D\\)?", mat.LaTeX())
+			q := fmt.Sprintf("A matriz \\(A = %s\\) é diagonalizável como \\(A = PDP^{-1}\\) com \\(D\\) diagonal. Qual é o determinante de \\(D\\)?", mat.LaTeX())
 			if strings.Contains(q, ansStr) {
 				continue
 			}
 			return generator.Problem{
 				Question: q,
 				Answer:   ansStr,
-				Explanation: fmt.Sprintf("Subgoal 1: State the similarity invariance of determinant: \\(\\det(D) = \\det(A) = \\lambda_1 \\lambda_2\\).\n"+
-					"Subgoal 2: Compute the determinant of \\(A\\): \\((%d)(%d) - (%d)(%d)\\).\n"+
-					"Subgoal 3: Evaluate products to find \\(\\det(D) = %d\\).", mat.A, mat.D, mat.B, mat.C, det),
+				Explanation: fmt.Sprintf("Subobjetivo 1: Enuncie a invariância do determinante por semelhança: \\(\\det(D) = \\det(A) = \\lambda_1 \\lambda_2\\).\n"+
+					"Subobjetivo 2: Calcule o determinante de \\(A\\): \\((%d)(%d) - (%d)(%d)\\).\n"+
+					"Subobjetivo 3: Avalie os produtos para encontrar \\(\\det(D) = %d\\).", mat.A, mat.D, mat.B, mat.C, det),
 			}
 		case 2:
 			// Power trace tr(A^2)
 			ans := l1*l1 + l2*l2
 			ansStr := fmt.Sprintf("%d", ans)
-			q := fmt.Sprintf("Let \\(A = PDP^{-1}\\) be diagonalizable with diagonal matrix \\(D = \\begin{pmatrix} %d & 0 \\\\ 0 & %d \\end{pmatrix}\\). Compute \\(\\operatorname{tr}(A^2)\\).", l1, l2)
+			q := fmt.Sprintf("Seja \\(A = PDP^{-1}\\) diagonalizável com matriz diagonal \\(D = \\begin{pmatrix} %d & 0 \\\\ 0 & %d \\end{pmatrix}\\). Calcule \\(\\operatorname{tr}(A^2)\\).", l1, l2)
 			if strings.Contains(q, ansStr) {
 				continue
 			}
 			return generator.Problem{
 				Question: q,
 				Answer:   ansStr,
-				Explanation: fmt.Sprintf("Subgoal 1: State the power trace formula: \\(\\operatorname{tr}(A^2) = \\operatorname{tr}(D^2) = \\lambda_1^2 + \\lambda_2^2\\).\n"+
-					"Subgoal 2: Substitute the eigenvalues \\(\\lambda_1 = %d\\) and \\(\\lambda_2 = %d\\): \\((%d)^2 + (%d)^2\\).\n"+
-					"Subgoal 3: Evaluate squares and sum: %d + %d = %d.", l1, l2, l1, l2, l1*l1, l2*l2, ans),
+				Explanation: fmt.Sprintf("Subobjetivo 1: Enuncie a fórmula do traço da potência: \\(\\operatorname{tr}(A^2) = \\operatorname{tr}(D^2) = \\lambda_1^2 + \\lambda_2^2\\).\n"+
+					"Subobjetivo 2: Substitua os autovalores \\(\\lambda_1 = %d\\) e \\(\\lambda_2 = %d\\): \\((%d)^2 + (%d)^2\\).\n"+
+					"Subobjetivo 3: Avalie os quadrados e some: %d + %d = %d.", l1, l2, l1, l2, l1*l1, l2*l2, ans),
 			}
 		case 3:
 			// Larger eigenvalue of diagonalizable matrix
@@ -1546,40 +1546,40 @@ func (g *diagonalizationGen) Generate(ctx generator.GeneratorContext) generator.
 				larger = l2
 			}
 			ansStr := fmt.Sprintf("%d", larger)
-			q := fmt.Sprintf("The matrix \\(A = %s\\) has distinct integer eigenvalues. Find its largest eigenvalue.", mat.LaTeX())
+			q := fmt.Sprintf("A matriz \\(A = %s\\) tem autovalores inteiros distintos. Encontre seu maior autovalor.", mat.LaTeX())
 			if strings.Contains(q, ansStr) {
 				continue
 			}
 			return generator.Problem{
 				Question: q,
 				Answer:   ansStr,
-				Explanation: fmt.Sprintf("Subgoal 1: State the characteristic equation \\(\\det(A - \\lambda I) = \\lambda^2 - \\operatorname{tr}(A)\\lambda + \\det(A) = 0\\).\n"+
-					"Subgoal 2: Substitute \\(\\operatorname{tr}(A) = %d\\) and \\(\\det(A) = %d\\) to solve for roots \\(\\lambda_1 = %d\\) and \\(\\lambda_2 = %d\\).\n"+
-					"Subgoal 3: Select the maximum root: %d.", mat.Trace(), mat.Det(), l1, l2, larger),
+				Explanation: fmt.Sprintf("Subobjetivo 1: Enuncie a equação característica \\(\\det(A - \\lambda I) = \\lambda^2 - \\operatorname{tr}(A)\\lambda + \\det(A) = 0\\).\n"+
+					"Subobjetivo 2: Substitua \\(\\operatorname{tr}(A) = %d\\) e \\(\\det(A) = %d\\) para resolver as raízes \\(\\lambda_1 = %d\\) e \\(\\lambda_2 = %d\\).\n"+
+					"Subobjetivo 3: Selecione a maior raiz: %d.", mat.Trace(), mat.Det(), l1, l2, larger),
 			}
 		default:
 			// Shifted determinant det(A - c I)
 			c := mathutil.ScaleInt(ctx.Difficulty, 1, 4)
 			ans := (l1 - c) * (l2 - c)
 			ansStr := fmt.Sprintf("%d", ans)
-			q := fmt.Sprintf("A diagonalizable matrix \\(A\\) has eigenvalues \\(\\lambda_1 = %d\\) and \\(\\lambda_2 = %d\\). Compute \\(\\det(A - %d I)\\).", l1, l2, c)
+			q := fmt.Sprintf("Uma matriz diagonalizável \\(A\\) tem autovalores \\(\\lambda_1 = %d\\) e \\(\\lambda_2 = %d\\). Calcule \\(\\det(A - %d I)\\).", l1, l2, c)
 			if strings.Contains(q, ansStr) {
 				continue
 			}
 			return generator.Problem{
 				Question: q,
 				Answer:   ansStr,
-				Explanation: fmt.Sprintf("Subgoal 1: State the spectral shift property: eigenvalues of \\(A - cI\\) are \\(\\lambda_1 - c\\) and \\(\\lambda_2 - c\\), so \\(\\det(A - cI) = (\\lambda_1 - c)(\\lambda_2 - c)\\).\n"+
-					"Subgoal 2: Substitute eigenvalues and shift scalar: \\((%d - %d)(%d - %d)\\).\n"+
-					"Subgoal 3: Multiply the shifted factors to obtain %d.", l1, c, l2, c, ans),
+				Explanation: fmt.Sprintf("Subobjetivo 1: Enuncie a propriedade do deslocamento espectral: os autovalores de \\(A - cI\\) são \\(\\lambda_1 - c\\) e \\(\\lambda_2 - c\\), logo \\(\\det(A - cI) = (\\lambda_1 - c)(\\lambda_2 - c)\\).\n"+
+					"Subobjetivo 2: Substitua os autovalores e o escalar de deslocamento: \\((%d - %d)(%d - %d)\\).\n"+
+					"Subobjetivo 3: Multiplique os fatores deslocados para obter %d.", l1, c, l2, c, ans),
 			}
 		}
 	}
 
 	return generator.Problem{
-		Question:    "Let \\(A = PDP^{-1}\\) be diagonalizable with diagonal matrix \\(D = \\begin{pmatrix} 2 & 0 \\\\ 0 & 5 \\end{pmatrix}\\). Compute \\(\\operatorname{tr}(A)\\).",
+		Question:    "Seja \\(A = PDP^{-1}\\) diagonalizável com matriz diagonal \\(D = \\begin{pmatrix} 2 & 0 \\\\ 0 & 5 \\end{pmatrix}\\). Calcule \\(\\operatorname{tr}(A)\\).",
 		Answer:      "7",
-		Explanation: "The trace of D is 2 + 5 = 7.",
+		Explanation: "O traço de D é 2 + 5 = 7.",
 	}
 }
 
@@ -1594,11 +1594,11 @@ func (g *rankGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		// Full rank 2x2 matrix via RandomUnimodular2x2
 		mat := mathutil.RandomUnimodular2x2(rng, 1+int(ctx.Difficulty*2))
 		return generator.Problem{
-			Question: fmt.Sprintf("What is the rank of matrix \\(%s\\)?", mat.LaTeX()),
+			Question: fmt.Sprintf("Qual é o posto da matriz \\(%s\\)?", mat.LaTeX()),
 			Answer:   "2",
-			Explanation: fmt.Sprintf("Subgoal 1: State the full-rank criterion: an \\(n \\times n\\) matrix has rank \\(n\\) if and only if \\(\\det(A) \\ne 0\\).\n"+
-				"Subgoal 2: Compute \\(\\det(A) = (%d)(%d) - (%d)(%d) = %d \\ne 0\\).\n"+
-				"Subgoal 3: Conclude that both rows are linearly independent, so \\(\\operatorname{rank}(A) = 2\\).", mat.A, mat.D, mat.B, mat.C, mat.Det()),
+			Explanation: fmt.Sprintf("Subobjetivo 1: Enuncie o critério de posto completo: uma matriz \\(n \\times n\\) tem posto \\(n\\) se e somente se \\(\\det(A) \\ne 0\\).\n"+
+				"Subobjetivo 2: Calcule \\(\\det(A) = (%d)(%d) - (%d)(%d) = %d \\ne 0\\).\n"+
+				"Subobjetivo 3: Concluir que ambas as linhas são linearmente independentes, logo \\(\\operatorname{rank}(A) = 2\\).", mat.A, mat.D, mat.B, mat.C, mat.Det()),
 		}
 	case 1:
 		// Rank 1 outer product 2x2 matrix
@@ -1610,11 +1610,11 @@ func (g *rankGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		}
 		m := [][]int{{u1, u2}, {k * u1, k * u2}}
 		return generator.Problem{
-			Question: fmt.Sprintf("What is the rank of matrix \\(%s\\)?", formatMatrix2(m)),
+			Question: fmt.Sprintf("Qual é o posto da matriz \\(%s\\)?", formatMatrix2(m)),
 			Answer:   "1",
-			Explanation: fmt.Sprintf("Subgoal 1: State the rank definition as the count of linearly independent rows.\n"+
-				"Subgoal 2: Observe that row 2 is a scalar multiple of row 1 (ratio %d).\n"+
-				"Subgoal 3: Conclude there is only 1 linearly independent row, so \\(\\operatorname{rank}(A) = 1\\).", k),
+			Explanation: fmt.Sprintf("Subobjetivo 1: Enunciar a definição de posto como a contagem de linhas linearmente independentes.\n"+
+				"Subobjetivo 2: Observar que a linha 2 é um múltiplo escalar da linha 1 (razão %d).\n"+
+				"Subobjetivo 3: Concluir que há apenas 1 linha linearmente independente, logo \\(\\operatorname{rank}(A) = 1\\).", k),
 		}
 	case 2:
 		// Upper triangular 3x3 matrix with controlled pivots
@@ -1629,11 +1629,11 @@ func (g *rankGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			{0, 0, pivots[2]},
 		}
 		return generator.Problem{
-			Question: fmt.Sprintf("What is the rank of the upper triangular matrix \\(%s\\)?", formatMatrix(m)),
+			Question: fmt.Sprintf("Qual é o posto da matriz triangular superior \\(%s\\)?", formatMatrix(m)),
 			Answer:   fmt.Sprintf("%d", targetRank),
-			Explanation: fmt.Sprintf("Subgoal 1: State the echelon rank property: for an upper triangular matrix, rank equals the count of nonzero diagonal pivots.\n"+
-				"Subgoal 2: Inspect diagonal entries: %d, %d and %d.\n"+
-				"Subgoal 3: Count the %d nonzero pivot(s) to determine \\(\\operatorname{rank}(A) = %d\\).", pivots[0], pivots[1], pivots[2], targetRank, targetRank),
+			Explanation: fmt.Sprintf("Subobjetivo 1: Enunciar a propriedade do posto na forma escalonada: para uma matriz triangular superior, o posto é igual à contagem de pivôs diagonais não nulos.\n"+
+				"Subobjetivo 2: Inspecionar as entradas diagonais: %d, %d e %d.\n"+
+				"Subobjetivo 3: Contar os %d pivô(s) não nulo(s) para determinar \\(\\operatorname{rank}(A) = %d\\).", pivots[0], pivots[1], pivots[2], targetRank, targetRank),
 		}
 	case 3:
 		// Rank-Nullity theorem application
@@ -1641,11 +1641,11 @@ func (g *rankGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		nullity := 1 + rand.Intn(n-1)
 		rank := n - nullity
 		return generator.Problem{
-			Question: fmt.Sprintf("Let \\(T: \\mathbb{R}^{%d} \\to \\mathbb{R}^{%d}\\) be a linear transformation with nullity \\(\\dim(\\ker(T)) = %d\\). What is the rank \\(\\dim(\\operatorname{im}(T))\\)?", n, n, nullity),
+			Question: fmt.Sprintf("Seja \\(T: \\mathbb{R}^{%d} \\to \\mathbb{R}^{%d}\\) uma transformação linear com nulidade \\(\\dim(\\ker(T)) = %d\\). Qual é o posto \\(\\dim(\\operatorname{im}(T))\\)?", n, n, nullity),
 			Answer:   fmt.Sprintf("%d", rank),
-			Explanation: fmt.Sprintf("Subgoal 1: State the Rank-Nullity Theorem: \\(\\operatorname{rank}(T) + \\operatorname{nullity}(T) = n\\), where \\(n\\) is the domain dimension.\n"+
-				"Subgoal 2: Substitute domain dimension \\(n = %d\\) and nullity = %d: \\(\\operatorname{rank}(T) + %d = %d\\).\n"+
-				"Subgoal 3: Solve for rank: \\(%d - %d = %d\\).", n, nullity, nullity, n, n, nullity, rank),
+			Explanation: fmt.Sprintf("Subobjetivo 1: Enunciar o teorema do posto e da nulidade: \\(\\operatorname{rank}(T) + \\operatorname{nullity}(T) = n\\), em que \\(n\\) é a dimensão do domínio.\n"+
+				"Subobjetivo 2: Substituir a dimensão do domínio \\(n = %d\\) e a nulidade = %d: \\(\\operatorname{rank}(T) + %d = %d\\).\n"+
+				"Subobjetivo 3: Resolver para o posto: \\(%d - %d = %d\\).", n, nullity, nullity, n, n, nullity, rank),
 		}
 	default:
 		// Collinear 3x3 rows
@@ -1656,11 +1656,11 @@ func (g *rankGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			{3 * a, 3 * b, 3 * cVal},
 		}
 		return generator.Problem{
-			Question: fmt.Sprintf("What is the rank of matrix \\(%s\\)?", formatMatrix(m)),
+			Question: fmt.Sprintf("Qual é o posto da matriz \\(%s\\)?", formatMatrix(m)),
 			Answer:   "1",
-			Explanation: fmt.Sprintf("Subgoal 1: Recall that the rank is the dimension of the subspace spanned by the row vectors.\n" +
-				"Subgoal 2: Observe that row 2 = 2 \\times row 1 and row 3 = 3 \\times row 1, meaning all rows are scalar multiples of row 1.\n" +
-				"Subgoal 3: Conclude the row space is 1-dimensional, so \\(\\operatorname{rank}(A) = 1\\)."),
+			Explanation: fmt.Sprintf("Subobjetivo 1: Lembrar que o posto é a dimensão do subespaço gerado pelos vetores linha.\n" +
+				"Subobjetivo 2: Observar que linha 2 = 2 \\times linha 1 e linha 3 = 3 \\times linha 1, ou seja, todas as linhas são múltiplos escalares da linha 1.\n" +
+				"Subobjetivo 3: Concluir que o espaço linha é 1-dimensional, logo \\(\\operatorname{rank}(A) = 1\\)."),
 		}
 	}
 }
@@ -1679,11 +1679,11 @@ func (g *cosineSimilarityGen) Generate(ctx generator.GeneratorContext) generator
 		uStr := fmt.Sprintf("(%d,%d)", a, b)
 		vStr := fmt.Sprintf("(%d,%d)", k*a, k*b)
 		return generator.Problem{
-			Question: fmt.Sprintf("Compute the cosine similarity between \\(u=%s\\) and \\(v=%s\\).", uStr, vStr),
+			Question: fmt.Sprintf("Calcule a similaridade do cosseno entre \\(u=%s\\) e \\(v=%s\\).", uStr, vStr),
 			Answer:   "1",
-			Explanation: fmt.Sprintf("Subgoal 1: State the cosine similarity formula: \\(\\cos(\\theta) = \\frac{u \\cdot v}{\\|u\\| \\|v\\|}\\).\n"+
-				"Subgoal 2: Note \\(v = %d u\\) with positive scalar \\(k = %d\\), so \\(u\\) and \\(v\\) point in the identical direction (\\(\\theta = 0\\)).\n"+
-				"Subgoal 3: Evaluate \\(\\cos(0) = 1\\).", k, k),
+			Explanation: fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula da similaridade do cosseno: \\(\\cos(\\theta) = \\frac{u \\cdot v}{\\|u\\| \\|v\\|}\\).\n"+
+				"Subobjetivo 2: Notar que \\(v = %d u\\) com escalar positivo \\(k = %d\\), logo \\(u\\) e \\(v\\) apontam na mesma direção (\\(\\theta = 0\\)).\n"+
+				"Subobjetivo 3: Calcular \\(\\cos(0) = 1\\).", k, k),
 		}
 	case 1:
 		// Anti-parallel vectors with negative scalar k < 0
@@ -1693,11 +1693,11 @@ func (g *cosineSimilarityGen) Generate(ctx generator.GeneratorContext) generator
 		uStr := fmt.Sprintf("(%d,%d)", a, b)
 		vStr := fmt.Sprintf("(%d,%d)", k*a, k*b)
 		return generator.Problem{
-			Question: fmt.Sprintf("Compute the cosine similarity between \\(u=%s\\) and \\(v=%s\\).", uStr, vStr),
+			Question: fmt.Sprintf("Calcule a similaridade do cosseno entre \\(u=%s\\) e \\(v=%s\\).", uStr, vStr),
 			Answer:   "-1",
-			Explanation: fmt.Sprintf("Subgoal 1: State the cosine similarity formula: \\(\\cos(\\theta) = \\frac{u \\cdot v}{\\|u\\| \\|v\\|}\\).\n"+
-				"Subgoal 2: Note \\(v = %d u\\) with negative scalar \\(k = %d\\), so \\(u\\) and \\(v\\) point in opposite directions (\\(\\theta = \\pi\\)).\n"+
-				"Subgoal 3: Evaluate \\(\\cos(\\pi) = -1\\).", k, k),
+			Explanation: fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula da similaridade do cosseno: \\(\\cos(\\theta) = \\frac{u \\cdot v}{\\|u\\| \\|v\\|}\\).\n"+
+				"Subobjetivo 2: Notar que \\(v = %d u\\) com escalar negativo \\(k = %d\\), logo \\(u\\) e \\(v\\) apontam em direções opostas (\\(\\theta = \\pi\\)).\n"+
+				"Subobjetivo 3: Calcular \\(\\cos(\\pi) = -1\\).", k, k),
 		}
 	case 2:
 		// Orthogonal 2D vectors (a, b) and (-b, a)
@@ -1706,11 +1706,11 @@ func (g *cosineSimilarityGen) Generate(ctx generator.GeneratorContext) generator
 		uStr := fmt.Sprintf("(%d,%d)", a, b)
 		vStr := fmt.Sprintf("(%d,%d)", -b, a)
 		return generator.Problem{
-			Question: fmt.Sprintf("Compute the cosine similarity between orthogonal vectors \\(u=%s\\) and \\(v=%s\\).", uStr, vStr),
+			Question: fmt.Sprintf("Calcule a similaridade do cosseno entre os vetores ortogonais \\(u=%s\\) e \\(v=%s\\).", uStr, vStr),
 			Answer:   "0",
-			Explanation: fmt.Sprintf("Subgoal 1: State the cosine similarity formula: \\(\\cos(\\theta) = \\frac{u \\cdot v}{\\|u\\| \\|v\\|}\\).\n"+
-				"Subgoal 2: Compute the dot product: \\(u \\cdot v = (%d)(%d) + (%d)(%d) = %d + (%d) = 0\\).\n"+
-				"Subgoal 3: Divide numerator zero by the nonzero norms to obtain \\(\\cos(\\theta) = 0\\).", a, -b, b, a, -a*b, a*b),
+			Explanation: fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula da similaridade do cosseno: \\(\\cos(\\theta) = \\frac{u \\cdot v}{\\|u\\| \\|v\\|}\\).\n"+
+				"Subobjetivo 2: Calcular o produto escalar: \\(u \\cdot v = (%d)(%d) + (%d)(%d) = %d + (%d) = 0\\).\n"+
+				"Subobjetivo 3: Dividir o numerador zero pelas normas não nulas para obter \\(\\cos(\\theta) = 0\\).", a, -b, b, a, -a*b, a*b),
 		}
 	case 3:
 		// Orthogonal 3D vectors
@@ -1720,20 +1720,20 @@ func (g *cosineSimilarityGen) Generate(ctx generator.GeneratorContext) generator
 		uStr := fmt.Sprintf("(%d,0,0)", a)
 		vStr := fmt.Sprintf("(0,%d,%d)", b, cVal)
 		return generator.Problem{
-			Question: fmt.Sprintf("Compute the cosine similarity between vectors \\(u=%s\\) and \\(v=%s\\).", uStr, vStr),
+			Question: fmt.Sprintf("Calcule a similaridade do cosseno entre os vetores \\(u=%s\\) e \\(v=%s\\).", uStr, vStr),
 			Answer:   "0",
-			Explanation: fmt.Sprintf("Subgoal 1: State the cosine similarity formula: \\(\\cos(\\theta) = \\frac{u \\cdot v}{\\|u\\| \\|v\\|}\\).\n"+
-				"Subgoal 2: Compute dot product: \\((%d)(0) + (0)(%d) + (0)(%d) = 0\\).\n"+
-				"Subgoal 3: Evaluate \\(\\frac{0}{\\|u\\| \\|v\\|} = 0\\).", a, b, cVal),
+			Explanation: fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula da similaridade do cosseno: \\(\\cos(\\theta) = \\frac{u \\cdot v}{\\|u\\| \\|v\\|}\\).\n"+
+				"Subobjetivo 2: Calcular o produto escalar: \\((%d)(0) + (0)(%d) + (0)(%d) = 0\\).\n"+
+				"Subobjetivo 3: Calcular \\(\\frac{0}{\\|u\\| \\|v\\|} = 0\\).", a, b, cVal),
 		}
 	default:
 		// Identical standard unit vectors
 		return generator.Problem{
-			Question: "Compute the cosine similarity between unit vectors \\(u=(1,0)\\) and \\(v=(1,0)\\).",
+			Question: "Calcule a similaridade do cosseno entre os vetores unitários \\(u=(1,0)\\) e \\(v=(1,0)\\).",
 			Answer:   "1",
-			Explanation: "Subgoal 1: State the cosine similarity formula for identical unit vectors: \\(\\cos(\\theta) = \\frac{u \\cdot v}{\\|u\\| \\|v\\|}\\).\n" +
-				"Subgoal 2: Compute \\(u \\cdot v = (1)(1) + (0)(0) = 1\\) and \\(\\|u\\| = 1, \\|v\\| = 1\\).\n" +
-				"Subgoal 3: Evaluate \\(\\frac{1}{1 \\times 1} = 1\\).",
+			Explanation: "Subobjetivo 1: Enunciar a fórmula da similaridade do cosseno para vetores unitários idênticos: \\(\\cos(\\theta) = \\frac{u \\cdot v}{\\|u\\| \\|v\\|}\\).\n" +
+				"Subobjetivo 2: Calcular \\(u \\cdot v = (1)(1) + (0)(0) = 1\\) e \\(\\|u\\| = 1, \\|v\\| = 1\\).\n" +
+				"Subobjetivo 3: Calcular \\(\\frac{1}{1 \\times 1} = 1\\).",
 		}
 	}
 }
@@ -1752,7 +1752,7 @@ func parametricEquation(start, direction int) string {
 }
 
 func (g *parametricGen) AnswerFormat() generator.AnswerFormat {
-	return generator.AnswerFormat{Hint: "Both equations, e.g. x=3-2t, y=2+t", InputMode: "text"}
+	return generator.AnswerFormat{Hint: "Ambas as equações, por exemplo x=3-2t, y=2+t", InputMode: "text"}
 }
 
 func (g *parametricGen) Generate(ctx generator.GeneratorContext) generator.Problem {
@@ -1776,13 +1776,13 @@ func (g *parametricGen) Generate(ctx generator.GeneratorContext) generator.Probl
 		if rand.Intn(2) == 0 {
 			dy = -dy
 		}
-		q = fmt.Sprintf("Find the parametric equations for the line through \\((%d,%d)\\) with direction vector \\((%d,%d)\\).", x0, y0, dx, dy)
+		q = fmt.Sprintf("Encontre as equações paramétricas da reta que passa por \\((%d,%d)\\) com vetor diretor \\((%d,%d)\\).", x0, y0, dx, dy)
 		xEq := parametricEquation(x0, dx)
 		yEq := parametricEquation(y0, dy)
 		ans = fmt.Sprintf("x=%s,y=%s", xEq, yEq)
-		ex = fmt.Sprintf("Subgoal 1: State the vector form of a line: \\(\\mathbf{r}(t) = \\mathbf{r}_0 + t \\mathbf{v}\\).\n"+
-			"Subgoal 2: Substitute initial point \\((%d,%d)\\) and direction vector \\((%d,%d)\\): \\((x,y) = (%d,%d) + t(%d,%d)\\).\n"+
-			"Subgoal 3: Separate into coordinate equations: \\(x = %s\\) and \\(y = %s\\).",
+		ex = fmt.Sprintf("Subobjetivo 1: Enunciar a forma vetorial de uma reta: \\(\\mathbf{r}(t) = \\mathbf{r}_0 + t \\mathbf{v}\\).\n"+
+			"Subobjetivo 2: Substituir o ponto inicial \\((%d,%d)\\) e o vetor diretor \\((%d,%d)\\): \\((x,y) = (%d,%d) + t(%d,%d)\\).\n"+
+			"Subobjetivo 3: Separar em equações de coordenadas: \\(x = %s\\) e \\(y = %s\\).",
 			x0, y0, dx, dy, x0, y0, dx, dy, xEq, yEq)
 		break
 	}
@@ -1817,15 +1817,15 @@ func (g *innerProductGen) Generate(ctx generator.GeneratorContext) generator.Pro
 			v2 := smallInt(1, 4+tier*2)
 			ans := w1*u1*v1 + w2*u2*v2
 			ansStr := strconv.Itoa(ans)
-			q := fmt.Sprintf("Compute the weighted inner product \\(\\langle u, v \\rangle = %d u_1 v_1 + %d u_2 v_2\\) for \\(u = (%d,%d)\\) and \\(v = (%d,%d)\\).", w1, w2, u1, u2, v1, v2)
+			q := fmt.Sprintf("Calcule o produto interno ponderado \\(\\langle u, v \\rangle = %d u_1 v_1 + %d u_2 v_2\\) para \\(u = (%d,%d)\\) e \\(v = (%d,%d)\\).", w1, w2, u1, u2, v1, v2)
 			if ans == w1 || ans == w2 || ans == u1 || ans == u2 || ans == v1 || ans == v2 || containsWord(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the weighted inner product definition: \\(\\langle u, v \\rangle = %d u_1 v_1 + %d u_2 v_2\\).\n"+
-				"Subgoal 2: Substitute components: \\((%d)(%d)(%d) + (%d)(%d)(%d)\\).\n"+
-				"Subgoal 3: Evaluate products and sum: %d + %d = %d.",
+			ex := fmt.Sprintf("Subobjetivo 1: Enunciar a definição do produto interno ponderado: \\(\\langle u, v \\rangle = %d u_1 v_1 + %d u_2 v_2\\).\n"+
+				"Subobjetivo 2: Substituir as componentes: \\((%d)(%d)(%d) + (%d)(%d)(%d)\\).\n"+
+				"Subobjetivo 3: Calcular os produtos e a soma: %d + %d = %d.",
 				w1, w2, w1, u1, v1, w2, u2, v2, w1*u1*v1, w2*u2*v2, ans)
 			return generator.Problem{
 				Question:    q,
@@ -1849,15 +1849,15 @@ func (g *innerProductGen) Generate(ctx generator.GeneratorContext) generator.Pro
 			c := m * b
 			k := -m * a
 			ansStr := strconv.Itoa(k)
-			q := fmt.Sprintf("For what integer value of \\(k\\) are the vectors \\(u = (%d,%d)\\) and \\(v = (%d,k)\\) orthogonal under the standard dot product?", a, b, c)
+			q := fmt.Sprintf("Para qual valor inteiro de \\(k\\) os vetores \\(u = (%d,%d)\\) e \\(v = (%d,k)\\) são ortogonais sob o produto escalar padrão?", a, b, c)
 			if k == a || k == -a || k == b || k == -b || k == c || k == -c || containsWord(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the orthogonality condition under dot product: \\(u \\cdot v = (%d)(%d) + (%d)(k) = 0\\).\n"+
-				"Subgoal 2: Set up linear equation: %d + %d k = 0, so %d k = -%d.\n"+
-				"Subgoal 3: Divide by coefficient to solve: \\(k = \\frac{-%d}{%d} = %d\\).",
+			ex := fmt.Sprintf("Subobjetivo 1: Enuncie a condição de ortogonalidade sob o produto escalar: \\(u \\cdot v = (%d)(%d) + (%d)(k) = 0\\).\n"+
+				"Subobjetivo 2: Monte a equação linear: %d + %d k = 0, logo %d k = -%d.\n"+
+				"Subobjetivo 3: Divida pelo coeficiente para resolver: \\(k = \\frac{-%d}{%d} = %d\\).",
 				a, c, b, a*c, b, b, a*c, a*c, b, k)
 			return generator.Problem{
 				Question:    q,
@@ -1880,15 +1880,15 @@ func (g *innerProductGen) Generate(ctx generator.GeneratorContext) generator.Pro
 			v2 := smallInt(1, 4+tier)
 			ans := d1*u1*v1 + d2*u2*v2
 			ansStr := strconv.Itoa(ans)
-			q := fmt.Sprintf("For the diagonal matrix \\(A = \\begin{pmatrix} %d & 0 \\\\ 0 & %d \\end{pmatrix}\\), compute the induced inner product \\(\\langle u, v \\rangle_A = u^T A v\\) for \\(u = (%d,%d)\\) and \\(v = (%d,%d)\\).", d1, d2, u1, u2, v1, v2)
+			q := fmt.Sprintf("Para a matriz diagonal \\(A = \\begin{pmatrix} %d & 0 \\\\ 0 & %d \\end{pmatrix}\\), calcule o produto interno induzido \\(\\langle u, v \\rangle_A = u^T A v\\) para \\(u = (%d,%d)\\) e \\(v = (%d,%d)\\).", d1, d2, u1, u2, v1, v2)
 			if ans == d1 || ans == d2 || ans == u1 || ans == u2 || ans == v1 || ans == v2 || containsWord(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the matrix-induced inner product definition: \\(\\langle u, v \\rangle_A = u^T A v\\).\n"+
-				"Subgoal 2: Expand quadratic form for diagonal \\(A\\): \\((%d)(%d)(%d) + (%d)(%d)(%d)\\).\n"+
-				"Subgoal 3: Compute products and sum: %d + %d = %d.",
+			ex := fmt.Sprintf("Subobjetivo 1: Enuncie a definição de produto interno induzido por matriz: \\(\\langle u, v \\rangle_A = u^T A v\\).\n"+
+				"Subobjetivo 2: Expanda a forma quadrática para \\(A\\) diagonal: \\((%d)(%d)(%d) + (%d)(%d)(%d)\\).\n"+
+				"Subobjetivo 3: Calcule os produtos e some: %d + %d = %d.",
 				d1, u1, v1, d2, u2, v2, d1*u1*v1, d2*u2*v2, ans)
 			return generator.Problem{
 				Question:    q,
@@ -1911,15 +1911,15 @@ func (g *innerProductGen) Generate(ctx generator.GeneratorContext) generator.Pro
 			b := smallInt(2, 5+tier*2)
 			ans := m * b
 			ansStr := strconv.Itoa(ans)
-			q := fmt.Sprintf("On the vector space of polynomials with inner product \\(\\langle f, g \\rangle = \\int_0^1 f(x) g(x) \\, dx\\), compute \\(\\langle %d x, %d \\rangle\\).", a, b)
+			q := fmt.Sprintf("No espaço vetorial dos polinômios com produto interno \\(\\langle f, g \\rangle = \\int_0^1 f(x) g(x) \\, dx\\), calcule \\(\\langle %d x, %d \\rangle\\).", a, b)
 			if ans == a || ans == b || containsWord(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the polynomial inner product integral: \\(\\langle f, g \\rangle = \\int_0^1 (%d x)(%d) \\, dx = %d \\int_0^1 x \\, dx\\).\n"+
-				"Subgoal 2: Evaluate the antiderivative at unit limits: \\(%d \\left[\\frac{x^2}{2}\\right]_0^1 = %d \\left(\\frac{1}{2}\\right)\\).\n"+
-				"Subgoal 3: Compute product: \\(%d \\times \\frac{1}{2} = %d\\).",
+			ex := fmt.Sprintf("Subobjetivo 1: Enuncie a integral do produto interno de polinômios: \\(\\langle f, g \\rangle = \\int_0^1 (%d x)(%d) \\, dx = %d \\int_0^1 x \\, dx\\).\n"+
+				"Subobjetivo 2: Calcule a primitiva nos limites unitários: \\(%d \\left[\\frac{x^2}{2}\\right]_0^1 = %d \\left(\\frac{1}{2}\\right)\\).\n"+
+				"Subobjetivo 3: Calcule o produto: \\(%d \\times \\frac{1}{2} = %d\\).",
 				a, b, a*b, a*b, a*b, a*b, ans)
 			return generator.Problem{
 				Question:    q,
@@ -1941,15 +1941,15 @@ func (g *innerProductGen) Generate(ctx generator.GeneratorContext) generator.Pro
 			u2 := m * v2
 			dot := u1*v1 + u2*v2
 			ansStr := strconv.Itoa(m)
-			q := fmt.Sprintf("Find the scalar projection coefficient \\(c = \\frac{\\langle u, v \\rangle}{\\langle v, v \\rangle}\\) of \\(u = (%d,%d)\\) onto \\(v = (%d,%d)\\) under the standard dot product.", u1, u2, v1, v2)
+			q := fmt.Sprintf("Encontre o coeficiente de projeção escalar \\(c = \\frac{\\langle u, v \\rangle}{\\langle v, v \\rangle}\\) de \\(u = (%d,%d)\\) sobre \\(v = (%d,%d)\\) sob o produto escalar padrão.", u1, u2, v1, v2)
 			if m == u1 || m == u2 || m == v1 || m == v2 || containsWord(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the projection coefficient definition: \\(c = \\frac{\\langle u, v \\rangle}{\\|v\\|^2}\\).\n"+
-				"Subgoal 2: Compute inner products: \\(\\langle u, v \\rangle = (%d)(%d) + (%d)(%d) = %d\\) and \\(\\|v\\|^2 = (%d)^2 + (%d)^2 = %d\\).\n"+
-				"Subgoal 3: Divide inner products: \\(c = \\frac{%d}{%d} = %d\\).",
+			ex := fmt.Sprintf("Subobjetivo 1: Enuncie a definição do coeficiente de projeção: \\(c = \\frac{\\langle u, v \\rangle}{\\|v\\|^2}\\).\n"+
+				"Subobjetivo 2: Calcule os produtos internos: \\(\\langle u, v \\rangle = (%d)(%d) + (%d)(%d) = %d\\) e \\(\\|v\\|^2 = (%d)^2 + (%d)^2 = %d\\).\n"+
+				"Subobjetivo 3: Divida os produtos internos: \\(c = \\frac{%d}{%d} = %d\\).",
 				u1, v1, u2, v2, dot, v1, v2, vNormSq, dot, vNormSq, m)
 			return generator.Problem{
 				Question:    q,
@@ -1981,15 +1981,15 @@ func (g *luGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			u33 := smallInt(2, 4+tier)
 			ans := u11 * u22 * u33
 			ansStr := strconv.Itoa(ans)
-			q := fmt.Sprintf("An \\(n \\times n\\) matrix \\(A\\) has LU factorization \\(A = LU\\) where \\(L\\) is unit lower triangular and \\(U\\) has diagonal entries %d, %d and %d. Compute \\(\\det(A)\\).", u11, u22, u33)
+			q := fmt.Sprintf("Uma matriz \\(n \\times n\\) \\(A\\) tem fatoração LU \\(A = LU\\) em que \\(L\\) é triangular inferior unitária e \\(U\\) tem entradas diagonais %d, %d e %d. Calcule \\(\\det(A)\\).", u11, u22, u33)
 			if ans == u11 || ans == u22 || ans == u33 || containsWord(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the determinant factorization property: \\(\\det(A) = \\det(L)\\det(U)\\), with \\(\\det(L) = 1\\) for unit triangular \\(L\\).\n"+
-				"Subgoal 2: Substitute upper triangular diagonal entries into the product formula: \\((%d)(%d)(%d)\\).\n"+
-				"Subgoal 3: Multiply the diagonal entries: \\(\\det(A) = %d \\times %d \\times %d = %d\\).",
+			ex := fmt.Sprintf("Subobjetivo 1: Enuncie a propriedade de fatoração do determinante: \\(\\det(A) = \\det(L)\\det(U)\\), com \\(\\det(L) = 1\\) para \\(L\\) triangular unitária.\n"+
+				"Subobjetivo 2: Substitua as entradas diagonais da triangular superior na fórmula do produto: \\((%d)(%d)(%d)\\).\n"+
+				"Subobjetivo 3: Multiplique as entradas diagonais: \\(\\det(A) = %d \\times %d \\times %d = %d\\).",
 				u11, u22, u33, u11, u22, u33, ans)
 			return generator.Problem{
 				Question:    q,
@@ -2009,15 +2009,15 @@ func (g *luGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			y2 := smallInt(2, 5+tier*2)
 			b2 := l21*b1 + y2
 			ansStr := strconv.Itoa(y2)
-			q := fmt.Sprintf("In solving \\(Ax = b\\) via \\(A = LU\\), solve \\(Ly = b\\) for \\(y_2\\) where \\(L = \\begin{pmatrix} 1 & 0 \\\\ %d & 1 \\end{pmatrix}\\) and \\(b = \\begin{pmatrix} %d \\\\ %d \\end{pmatrix}\\).", l21, b1, b2)
+			q := fmt.Sprintf("Ao resolver \\(Ax = b\\) via \\(A = LU\\), resolva \\(Ly = b\\) para \\(y_2\\) em que \\(L = \\begin{pmatrix} 1 & 0 \\\\ %d & 1 \\end{pmatrix}\\) e \\(b = \\begin{pmatrix} %d \\\\ %d \\end{pmatrix}\\).", l21, b1, b2)
 			if y2 == l21 || y2 == b1 || y2 == b2 || containsWord(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the forward substitution equations: \\(y_1 = b_1 = %d\\) and \\(%d y_1 + y_2 = b_2 = %d\\).\n"+
-				"Subgoal 2: Substitute \\(y_1 = %d\\) into the second row equation: \\((%d)(%d) + y_2 = %d\\), so \\(%d + y_2 = %d\\).\n"+
-				"Subgoal 3: Subtract to solve for \\(y_2\\): \\(y_2 = %d - %d = %d\\).",
+			ex := fmt.Sprintf("Subobjetivo 1: Enuncie as equações da substituição direta: \\(y_1 = b_1 = %d\\) e \\(%d y_1 + y_2 = b_2 = %d\\).\n"+
+				"Subobjetivo 2: Substitua \\(y_1 = %d\\) na equação da segunda linha: \\((%d)(%d) + y_2 = %d\\), logo \\(%d + y_2 = %d\\).\n"+
+				"Subobjetivo 3: Subtraia para resolver \\(y_2\\): \\(y_2 = %d - %d = %d\\).",
 				b1, l21, b2, b1, l21, b1, b2, l21*b1, b2, b2, l21*b1, y2)
 			return generator.Problem{
 				Question:    q,
@@ -2040,15 +2040,15 @@ func (g *luGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			x1 := smallInt(2, 5+tier*2)
 			y1 := u11*x1 + u12*x2
 			ansStr := strconv.Itoa(x2)
-			q := fmt.Sprintf("In the back substitution stage of solving \\(Ax = b\\), solve \\(Ux = y\\) for \\(x_2\\) where \\(U = \\begin{pmatrix} %d & %d \\\\ 0 & %d \\end{pmatrix}\\) and \\(y = \\begin{pmatrix} %d \\\\ %d \\end{pmatrix}\\).", u11, u12, u22, y1, y2)
+			q := fmt.Sprintf("Na etapa de substituição reversa da resolução de \\(Ax = b\\), resolva \\(Ux = y\\) para \\(x_2\\) em que \\(U = \\begin{pmatrix} %d & %d \\\\ 0 & %d \\end{pmatrix}\\) e \\(y = \\begin{pmatrix} %d \\\\ %d \\end{pmatrix}\\).", u11, u12, u22, y1, y2)
 			if x2 == u11 || x2 == u12 || x2 == u22 || x2 == y1 || x2 == y2 || containsWord(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the second row equation in upper-triangular system: \\(%d x_2 = y_2 = %d\\).\n"+
-				"Subgoal 2: Set up the division by pivot entry: \\(x_2 = \\frac{%d}{%d}\\).\n"+
-				"Subgoal 3: Evaluate the quotient to obtain \\(x_2 = %d\\).",
+			ex := fmt.Sprintf("Subobjetivo 1: Enuncie a equação da segunda linha no sistema triangular superior: \\(%d x_2 = y_2 = %d\\).\n"+
+				"Subobjetivo 2: Monte a divisão pelo pivô: \\(x_2 = \\frac{%d}{%d}\\).\n"+
+				"Subobjetivo 3: Calcule o quociente para obter \\(x_2 = %d\\).",
 				u22, y2, y2, u22, x2)
 			return generator.Problem{
 				Question:    q,
@@ -2071,15 +2071,15 @@ func (g *luGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			a12 := smallInt(2, 5+tier)
 			a22 := smallInt(2, 6+tier*2)
 			ansStr := strconv.Itoa(m)
-			q := fmt.Sprintf("In computing the LU factorization \\(A = LU\\) of \\(A = \\begin{pmatrix} %d & %d \\\\ %d & %d \\end{pmatrix}\\) without pivoting, what is the entry \\(l_{21}\\) of the unit lower triangular factor \\(L\\)?", a11, a12, a21, a22)
+			q := fmt.Sprintf("Ao calcular a fatoração LU \\(A = LU\\) de \\(A = \\begin{pmatrix} %d & %d \\\\ %d & %d \\end{pmatrix}\\) sem pivoteamento, qual é a entrada \\(l_{21}\\) do fator triangular inferior unitário \\(L\\)?", a11, a12, a21, a22)
 			if m == a11 || m == a12 || m == a21 || m == a22 || containsWord(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the elimination row multiplier formula: \\(l_{21} = \\frac{a_{21}}{a_{11}}\\).\n"+
-				"Subgoal 2: Substitute first column entries \\(a_{21} = %d\\) and pivot \\(a_{11} = %d\\): \\(\\frac{%d}{%d}\\).\n"+
-				"Subgoal 3: Evaluate the quotient to find \\(l_{21} = %d\\).",
+			ex := fmt.Sprintf("Subobjetivo 1: Enuncie a fórmula do multiplicador de linha da eliminação: \\(l_{21} = \\frac{a_{21}}{a_{11}}\\).\n"+
+				"Subobjetivo 2: Substitua as entradas da primeira coluna \\(a_{21} = %d\\) e o pivô \\(a_{11} = %d\\): \\(\\frac{%d}{%d}\\).\n"+
+				"Subobjetivo 3: Calcule o quociente para encontrar \\(l_{21} = %d\\).",
 				a21, a11, a21, a11, m)
 			return generator.Problem{
 				Question:    q,
@@ -2104,15 +2104,15 @@ func (g *luGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			a21 := l21 * u11
 			a22 := l21*u12 + u22
 			ansStr := strconv.Itoa(u22)
-			q := fmt.Sprintf("In computing the LU factorization \\(A = LU\\) of \\(A = \\begin{pmatrix} %d & %d \\\\ %d & %d \\end{pmatrix}\\) where \\(L = \\begin{pmatrix} 1 & 0 \\\\ %d & 1 \\end{pmatrix}\\), what is the diagonal entry \\(u_{22}\\)?", a11, a12, a21, a22, l21)
+			q := fmt.Sprintf("Ao calcular a fatoração LU \\(A = LU\\) de \\(A = \\begin{pmatrix} %d & %d \\\\ %d & %d \\end{pmatrix}\\) em que \\(L = \\begin{pmatrix} 1 & 0 \\\\ %d & 1 \\end{pmatrix}\\), qual é a entrada diagonal \\(u_{22}\\)?", a11, a12, a21, a22, l21)
 			if u22 == a11 || u22 == a12 || u22 == a21 || u22 == a22 || u22 == l21 || containsWord(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the matrix product identity for entry \\((2,2)\\): \\(a_{22} = l_{21} u_{12} + u_{22}\\).\n"+
-				"Subgoal 2: Substitute known matrix values: \\(%d = (%d)(%d) + u_{22} = %d + u_{22}\\).\n"+
-				"Subgoal 3: Subtract to solve for \\(u_{22}\\): \\(u_{22} = %d - %d = %d\\).",
+			ex := fmt.Sprintf("Subobjetivo 1: Enuncie a identidade do produto de matrizes para a entrada \\((2,2)\\): \\(a_{22} = l_{21} u_{12} + u_{22}\\).\n"+
+				"Subobjetivo 2: Substitua os valores conhecidos da matriz: \\(%d = (%d)(%d) + u_{22} = %d + u_{22}\\).\n"+
+				"Subobjetivo 3: Subtraia para resolver \\(u_{22}\\): \\(u_{22} = %d - %d = %d\\).",
 				a22, l21, u12, l21*u12, a22, l21*u12, u22)
 			return generator.Problem{
 				Question:    q,
@@ -2154,15 +2154,15 @@ func (g *qrGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		switch mode {
 		case 0:
 			ansStr := strconv.Itoa(r)
-			q := fmt.Sprintf("The first column of real matrix \\(A\\) is \\(a_1 = \\begin{pmatrix} %d \\\\ %d \\end{pmatrix}\\). In the QR decomposition \\(A = QR\\), find the diagonal entry \\(r_{11} = \\|a_1\\|\\).", a, b)
+			q := fmt.Sprintf("A primeira coluna da matriz real \\(A\\) é \\(a_1 = \\begin{pmatrix} %d \\\\ %d \\end{pmatrix}\\). Na decomposição QR \\(A = QR\\), encontre a entrada diagonal \\(r_{11} = \\|a_1\\|\\).", a, b)
 			if r == a || r == -a || r == b || r == -b || strings.Contains(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the first column norm property in QR factorization: \\(r_{11} = \\|a_1\\| = \\sqrt{a_{11}^2 + a_{21}^2}\\).\n"+
-				"Subgoal 2: Substitute column entries: \\(\\sqrt{(%d)^2 + (%d)^2} = \\sqrt{%d + %d}\\).\n"+
-				"Subgoal 3: Evaluate square root to obtain diagonal entry: \\(\\sqrt{%d} = %d\\).",
+			ex := fmt.Sprintf("Subobjetivo 1: Enuncie a propriedade da norma da primeira coluna na fatoração QR: \\(r_{11} = \\|a_1\\| = \\sqrt{a_{11}^2 + a_{21}^2}\\).\n"+
+				"Subobjetivo 2: Substitua as entradas da coluna: \\(\\sqrt{(%d)^2 + (%d)^2} = \\sqrt{%d + %d}\\).\n"+
+				"Subobjetivo 3: Calcule a raiz quadrada para obter a entrada diagonal: \\(\\sqrt{%d} = %d\\).",
 				a, b, a*a, b*b, a*a+b*b, r)
 			return generator.Problem{
 				Question:    q,
@@ -2177,15 +2177,15 @@ func (g *qrGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		case 1:
 			r12 := u * r
 			ansStr := strconv.Itoa(r12)
-			q := fmt.Sprintf("Consider matrix \\(A = \\begin{pmatrix} %d & %d \\\\ %d & %d \\end{pmatrix}\\) with columns \\(a_1\\) and \\(a_2\\). In the QR factorization \\(A = QR\\), compute the upper entry \\(r_{12} = q_1^T a_2\\).", a, c, b, d)
+			q := fmt.Sprintf("Considere a matriz \\(A = \\begin{pmatrix} %d & %d \\\\ %d & %d \\end{pmatrix}\\) com colunas \\(a_1\\) e \\(a_2\\). Na fatoração QR \\(A = QR\\), calcule a entrada superior \\(r_{12} = q_1^T a_2\\).", a, c, b, d)
 			if r12 == a || r12 == -a || r12 == b || r12 == -b || r12 == c || r12 == -c || r12 == d || r12 == -d || strings.Contains(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the Gram-Schmidt projection formula for \\(r_{12}\\): \\(r_{12} = q_1 \\cdot a_2 = \\frac{1}{r_{11}} (a_1 \\cdot a_2)\\).\n"+
-				"Subgoal 2: Compute inner product with first column norm \\(r_{11} = %d\\): \\(\\frac{1}{%d} ((%d)(%d) + (%d)(%d)) = \\frac{%d}{%d}\\).\n"+
-				"Subgoal 3: Evaluate the quotient to obtain \\(r_{12} = %d\\).",
+			ex := fmt.Sprintf("Meta 1: Enuncie a fórmula da projeção de Gram-Schmidt para \\(r_{12}\\): \\(r_{12} = q_1 \\cdot a_2 = \\frac{1}{r_{11}} (a_1 \\cdot a_2)\\).\n"+
+				"Meta 2: Calcule o produto interno com a norma da primeira coluna \\(r_{11} = %d\\): \\(\\frac{1}{%d} ((%d)(%d) + (%d)(%d)) = \\frac{%d}{%d}\\).\n"+
+				"Meta 3: Calcule o quociente para obter \\(r_{12} = %d\\).",
 				r, r, a, c, b, d, a*c+b*d, r, r12)
 			return generator.Problem{
 				Question:    q,
@@ -2202,15 +2202,15 @@ func (g *qrGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		case 2:
 			r22 := v * r
 			ansStr := strconv.Itoa(r22)
-			q := fmt.Sprintf("Consider matrix \\(A = \\begin{pmatrix} %d & %d \\\\ %d & %d \\end{pmatrix}\\). In the QR decomposition \\(A = QR\\) with positive diagonal entries, find \\(r_{22}\\).", a, c, b, d)
+			q := fmt.Sprintf("Considere a matriz \\(A = \\begin{pmatrix} %d & %d \\\\ %d & %d \\end{pmatrix}\\). Na decomposição QR \\(A = QR\\) com entradas diagonais positivas, encontre \\(r_{22}\\).", a, c, b, d)
 			if r22 == a || r22 == -a || r22 == b || r22 == -b || r22 == c || r22 == -c || r22 == d || r22 == -d || strings.Contains(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the second diagonal entry definition: \\(r_{22} = \\|a_2 - r_{12} q_1\\|\\).\n"+
-				"Subgoal 2: Compute orthogonal component \\(v_2 = \\begin{pmatrix} %d \\\\ %d \\end{pmatrix}\\) and take its Euclidean length: \\(\\sqrt{(%d)^2 + (%d)^2}\\).\n"+
-				"Subgoal 3: Evaluate norm to obtain \\(r_{22} = %d\\).",
+			ex := fmt.Sprintf("Meta 1: Enuncie a definição da segunda entrada diagonal: \\(r_{22} = \\|a_2 - r_{12} q_1\\|\\).\n"+
+				"Meta 2: Calcule a componente ortogonal \\(v_2 = \\begin{pmatrix} %d \\\\ %d \\end{pmatrix}\\) e tome seu comprimento euclidiano: \\(\\sqrt{(%d)^2 + (%d)^2}\\).\n"+
+				"Meta 3: Calcule a norma para obter \\(r_{22} = %d\\).",
 				-v*b, v*a, -v*b, v*a, r22)
 			return generator.Problem{
 				Question:    q,
@@ -2230,15 +2230,15 @@ func (g *qrGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			d3 := smallInt(2, 4+tier)
 			detR := d1 * d2 * d3
 			ansStr := strconv.Itoa(detR)
-			q := fmt.Sprintf("A \\(3 \\times 3\\) matrix \\(A\\) has QR decomposition \\(A = QR\\), where \\(Q\\) is an orthogonal matrix with \\(\\det(Q) = 1\\) and \\(R\\) has diagonal entries %d, %d and %d. Find \\(\\det(A)\\).", d1, d2, d3)
+			q := fmt.Sprintf("Uma matriz \\(3 \\times 3\\) \\(A\\) tem decomposição QR \\(A = QR\\), em que \\(Q\\) é uma matriz ortogonal com \\(\\det(Q) = 1\\) e \\(R\\) tem entradas diagonais %d, %d e %d. Encontre \\(\\det(A)\\).", d1, d2, d3)
 			if detR == d1 || detR == d2 || detR == d3 || containsWord(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the determinant product formula: \\(\\det(A) = \\det(Q) \\det(R)\\).\n"+
-				"Subgoal 2: Compute triangular determinant \\(\\det(R) = (%d)(%d)(%d)\\) and substitute \\(\\det(Q) = 1\\).\n"+
-				"Subgoal 3: Multiply factors: \\(\\det(A) = 1 \\times (%d \\times %d \\times %d) = %d\\).",
+			ex := fmt.Sprintf("Meta 1: Enuncie a fórmula do produto dos determinantes: \\(\\det(A) = \\det(Q) \\det(R)\\).\n"+
+				"Meta 2: Calcule o determinante triangular \\(\\det(R) = (%d)(%d)(%d)\\) e substitua \\(\\det(Q) = 1\\).\n"+
+				"Meta 3: Multiplique os fatores: \\(\\det(A) = 1 \\times (%d \\times %d \\times %d) = %d\\).",
 				d1, d2, d3, d1, d2, d3, detR)
 			return generator.Problem{
 				Question:    q,
@@ -2260,15 +2260,15 @@ func (g *qrGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			c2 := r22 * x2
 			c1 := r11*x1 + r12*x2
 			ansStr := strconv.Itoa(x1)
-			q := fmt.Sprintf("To solve the least-squares problem \\(Ax = b\\) via QR decomposition \\(Rx = Q^T b\\), let \\(R = \\begin{pmatrix} %d & %d \\\\ 0 & %d \\end{pmatrix}\\) and \\(Q^T b = \\begin{pmatrix} %d \\\\ %d \\end{pmatrix}\\). Find \\(x_1\\).", r11, r12, r22, c1, c2)
+			q := fmt.Sprintf("Para resolver o problema de mínimos quadrados \\(Ax = b\\) via decomposição QR \\(Rx = Q^T b\\), seja \\(R = \\begin{pmatrix} %d & %d \\\\ 0 & %d \\end{pmatrix}\\) e \\(Q^T b = \\begin{pmatrix} %d \\\\ %d \\end{pmatrix}\\). Encontre \\(x_1\\).", r11, r12, r22, c1, c2)
 			if x1 == r11 || x1 == r12 || x1 == r22 || x1 == c1 || x1 == c2 || containsWord(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the back substitution equations: \\(%d x_2 = %d\\) and \\(%d x_1 + %d x_2 = %d\\).\n"+
-				"Subgoal 2: Solve the second row for \\(x_2 = \\frac{%d}{%d} = %d\\) and substitute into row 1: \\(%d x_1 + (%d)(%d) = %d\\).\n"+
-				"Subgoal 3: Isolate and solve for \\(x_1\\): \\(%d x_1 = %d - %d = %d\\), so \\(x_1 = \\frac{%d}{%d} = %d\\).",
+			ex := fmt.Sprintf("Meta 1: Enuncie as equações da substituição regressiva: \\(%d x_2 = %d\\) e \\(%d x_1 + %d x_2 = %d\\).\n"+
+				"Meta 2: Resolva a segunda linha para \\(x_2 = \\frac{%d}{%d} = %d\\) e substitua na linha 1: \\(%d x_1 + (%d)(%d) = %d\\).\n"+
+				"Meta 3: Isole e resolva para \\(x_1\\): \\(%d x_1 = %d - %d = %d\\), logo \\(x_1 = \\frac{%d}{%d} = %d\\).",
 				r22, c2, r11, r12, c1, c2, r22, x2, r11, r12, x2, c1, r11, c1, r12*x2, c1-r12*x2, c1-r12*x2, r11, x1)
 			return generator.Problem{
 				Question:    q,
@@ -2302,15 +2302,15 @@ func (g *svdGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			sig1 := a + b
 			ansStr := strconv.Itoa(sig1)
 			matStr := formatMatrix2([][]int{{a, b}, {b, a}})
-			q := fmt.Sprintf("Find the largest singular value \\(\\sigma_1\\) of the matrix \\(A = %s\\).", matStr)
+			q := fmt.Sprintf("Encontre o maior valor singular \\(\\sigma_1\\) da matriz \\(A = %s\\).", matStr)
 			if containsWord(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: Form the Gramian matrix \\(A^T A = %s\\).\n"+
-				"Subgoal 2: Compute its eigenvalues \\(\\lambda_1 = (%d + %d)^2 = %d\\) and \\(\\lambda_2 = (%d - %d)^2 = %d\\).\n"+
-				"Subgoal 3: Evaluate the principal square root \\(\\sigma_1 = \\sqrt{%d} = %d\\).",
+			ex := fmt.Sprintf("Meta 1: Forme a matriz de Gram \\(A^T A = %s\\).\n"+
+				"Meta 2: Calcule seus autovalores \\(\\lambda_1 = (%d + %d)^2 = %d\\) e \\(\\lambda_2 = (%d - %d)^2 = %d\\).\n"+
+				"Meta 3: Calcule a raiz quadrada principal \\(\\sigma_1 = \\sqrt{%d} = %d\\).",
 				formatMatrix2([][]int{{a*a + b*b, 2 * a * b}, {2 * a * b, a*a + b*b}}),
 				a, b, sig1*sig1, a, b, (a-b)*(a-b),
 				sig1*sig1, sig1)
@@ -2331,15 +2331,15 @@ func (g *svdGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			ans := a + b
 			ansStr := strconv.Itoa(ans)
 			matStr := formatMatrix2([][]int{{a, b}, {b, a}})
-			q := fmt.Sprintf("Find the spectral norm \\(\\|A\\|_2\\) of the matrix \\(A = %s\\).", matStr)
+			q := fmt.Sprintf("Encontre a norma espectral \\(\\|A\\|_2\\) da matriz \\(A = %s\\).", matStr)
 			if containsWord(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: Recall that the matrix 2-norm equals its maximum singular value: \\(\\|A\\|_2 = \\sigma_{\\max}(A)\\).\n"+
-				"Subgoal 2: For symmetric \\(A = %s\\), the eigenvalues of \\(A^T A\\) are \\((%d + %d)^2 = %d\\) and \\((%d - %d)^2 = %d\\).\n"+
-				"Subgoal 3: Take the principal square root of the maximum eigenvalue: \\(\\|A\\|_2 = %d\\).",
+			ex := fmt.Sprintf("Meta 1: Lembre-se de que a norma 2 de matriz é igual ao seu maior valor singular: \\(\\|A\\|_2 = \\sigma_{\\max}(A)\\).\n"+
+				"Meta 2: Para \\(A = %s\\) simétrica, os autovalores de \\(A^T A\\) são \\((%d + %d)^2 = %d\\) e \\((%d - %d)^2 = %d\\).\n"+
+				"Meta 3: Tome a raiz quadrada principal do maior autovalor: \\(\\|A\\|_2 = %d\\).",
 				matStr, a, b, ans*ans, a, b, (a-b)*(a-b), ans)
 			return generator.Problem{
 				Question:    q,
@@ -2360,15 +2360,15 @@ func (g *svdGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			frobSq := a*a + b*b + c*c + d*d
 			ansStr := strconv.Itoa(frobSq)
 			matStr := formatMatrix2([][]int{{a, b}, {c, d}})
-			q := fmt.Sprintf("Compute the squared Frobenius norm \\(\\|A\\|_F^2\\) of the matrix \\(A = %s\\).", matStr)
+			q := fmt.Sprintf("Calcule a norma de Frobenius ao quadrado \\(\\|A\\|_F^2\\) da matriz \\(A = %s\\).", matStr)
 			if containsWord(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the Frobenius norm entrywise formula: \\(\\|A\\|_F^2 = \\sum_{i,j} a_{ij}^2\\).\n"+
-				"Subgoal 2: Sum the squares of all matrix entries: \\((%d)^2 + (%d)^2 + (%d)^2 + (%d)^2 = %d + %d + %d + %d\\).\n"+
-				"Subgoal 3: Evaluate the sum to find \\(\\|A\\|_F^2 = %d\\).",
+			ex := fmt.Sprintf("Meta 1: Enuncie a fórmula entrada a entrada da norma de Frobenius: \\(\\|A\\|_F^2 = \\sum_{i,j} a_{ij}^2\\).\n"+
+				"Meta 2: Some os quadrados de todas as entradas da matriz: \\((%d)^2 + (%d)^2 + (%d)^2 + (%d)^2 = %d + %d + %d + %d\\).\n"+
+				"Meta 3: Calcule a soma para encontrar \\(\\|A\\|_F^2 = %d\\).",
 				a, b, c, d, a*a, b*b, c*c, d*d, frobSq)
 			return generator.Problem{
 				Question:    q,
@@ -2398,7 +2398,7 @@ func (g *svdGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			p := pairs[rand.Intn(len(pairs))]
 			ansStr := strconv.Itoa(p.k)
 			matStr := formatMatrix2([][]int{{p.a, p.b}, {p.b, p.a}})
-			q := fmt.Sprintf("Find the 2-norm condition number \\(\\kappa_2(A) = \\frac{\\sigma_{\\max}}{\\sigma_{\\min}}\\) of the matrix \\(A = %s\\).", matStr)
+			q := fmt.Sprintf("Encontre o número de condição 2 \\(\\kappa_2(A) = \\frac{\\sigma_{\\max}}{\\sigma_{\\min}}\\) da matriz \\(A = %s\\).", matStr)
 			if containsWord(q, ansStr) {
 				if retryable(attempt) {
 					continue
@@ -2406,9 +2406,9 @@ func (g *svdGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			}
 			sigMax := p.a + p.b
 			sigMin := p.a - p.b
-			ex := fmt.Sprintf("Subgoal 1: Find singular values of \\(A\\): \\(\\sigma_{\\max} = %d + %d = %d\\) and \\(\\sigma_{\\min} = %d - %d = %d\\).\n"+
-				"Subgoal 2: Substitute into condition number formula: \\(\\kappa_2(A) = \\frac{%d}{%d}\\).\n"+
-				"Subgoal 3: Evaluate the quotient to find \\(\\kappa_2(A) = %d\\).",
+			ex := fmt.Sprintf("Meta 1: Encontre os valores singulares de \\(A\\): \\(\\sigma_{\\max} = %d + %d = %d\\) e \\(\\sigma_{\\min} = %d - %d = %d\\).\n"+
+				"Meta 2: Substitua na fórmula do número de condição: \\(\\kappa_2(A) = \\frac{%d}{%d}\\).\n"+
+				"Meta 3: Calcule o quociente para encontrar \\(\\kappa_2(A) = %d\\).",
 				p.a, p.b, sigMax, p.a, p.b, sigMin, sigMax, sigMin, p.k)
 			return generator.Problem{
 				Question:    q,
@@ -2443,15 +2443,15 @@ func (g *svdGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			}
 			ansStr := strconv.Itoa(rank)
 			matStr := formatMatrix2([][]int{{a, b}, {c, d}})
-			q := fmt.Sprintf("How many non-zero singular values does the matrix \\(A = %s\\) have?", matStr)
+			q := fmt.Sprintf("Quantos valores singulares não nulos tem a matriz \\(A = %s\\)?", matStr)
 			if containsWord(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the SVD rank theorem: the number of non-zero singular values equals the matrix rank \\(\\operatorname{rank}(A)\\).\n"+
-				"Subgoal 2: Determine matrix determinant: \\(\\det(A) = (%d)(%d) - (%d)(%d) = %d\\).\n"+
-				"Subgoal 3: Conclude that \\(\\operatorname{rank}(A) = %d\\), so there are %d non-zero singular values.",
+			ex := fmt.Sprintf("Meta 1: Enuncie o teorema do posto da SVD: o número de valores singulares não nulos é igual ao posto da matriz \\(\\operatorname{rank}(A)\\).\n"+
+				"Meta 2: Determine o determinante da matriz: \\(\\det(A) = (%d)(%d) - (%d)(%d) = %d\\).\n"+
+				"Meta 3: Conclua que \\(\\operatorname{rank}(A) = %d\\), logo há %d valores singulares não nulos.",
 				a, d, b, c, a*d-b*c, rank, rank)
 			return generator.Problem{
 				Question:    q,
@@ -2487,15 +2487,15 @@ func (g *jordanGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 						det = lambda * lambda * lambda
 					}
 					ansStr := strconv.Itoa(det)
-					q := fmt.Sprintf("Compute the determinant \\(\\det(A)\\) of the matrix \\(A = %s\\).", mat3.LaTeX())
+					q := fmt.Sprintf("Calcule o determinante \\(\\det(A)\\) da matriz \\(A = %s\\).", mat3.LaTeX())
 					if strings.Contains(q, ansStr) || strings.Contains(q, strings.TrimPrefix(ansStr, "-")) {
 						if retryable(attempt) {
 							continue
 						}
 					}
-					ex := fmt.Sprintf("Subgoal 1: State that the determinant is similarity-invariant: \\(\\det(A) = \\det(J)\\), the product of the diagonal eigenvalues.\n"+
-						"Subgoal 2: Multiply the diagonal entries of the Jordan canonical form: \\((%d)(%d)(%d)\\).\n"+
-						"Subgoal 3: Evaluate the product to find \\(\\det(A) = %d\\).",
+					ex := fmt.Sprintf("Meta 1: Enuncie que o determinante é invariante por semelhança: \\(\\det(A) = \\det(J)\\), o produto dos autovalores da diagonal.\n"+
+						"Meta 2: Multiplique as entradas diagonais da forma canônica de Jordan: \\((%d)(%d)(%d)\\).\n"+
+						"Meta 3: Calcule o produto para encontrar \\(\\det(A) = %d\\).",
 						lambda, lambda, mu, det)
 					return generator.Problem{
 						Question:    q,
@@ -2512,18 +2512,18 @@ func (g *jordanGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 						trSq = 3 * lambda * lambda
 					}
 					ansStr := strconv.Itoa(trSq)
-					q := fmt.Sprintf("For the matrix \\(A = %s\\) with Jordan canonical form eigenvalues \\(\\lambda_1 = %d, \\lambda_2 = %d\\) and \\(\\lambda_3 = %d\\), compute \\(\\operatorname{tr}(A^2)\\).", mat3.LaTeX(), lambda, lambda, mu)
+					q := fmt.Sprintf("Para a matriz \\(A = %s\\) com autovalores da forma canônica de Jordan \\(\\lambda_1 = %d, \\lambda_2 = %d\\) e \\(\\lambda_3 = %d\\), calcule \\(\\operatorname{tr}(A^2)\\).", mat3.LaTeX(), lambda, lambda, mu)
 					if singleBlock {
-						q = fmt.Sprintf("For the matrix \\(A = %s\\) with eigenvalue \\(\\lambda = %d\\) of algebraic multiplicity 3, compute \\(\\operatorname{tr}(A^2)\\).", mat3.LaTeX(), lambda)
+						q = fmt.Sprintf("Para a matriz \\(A = %s\\) com autovalor \\(\\lambda = %d\\) de multiplicidade algébrica 3, calcule \\(\\operatorname{tr}(A^2)\\).", mat3.LaTeX(), lambda)
 					}
 					if strings.Contains(q, ansStr) || strings.Contains(q, strings.TrimPrefix(ansStr, "-")) {
 						if retryable(attempt) {
 							continue
 						}
 					}
-					ex := fmt.Sprintf("Subgoal 1: State that the trace of \\(A^2\\) equals the sum of squares of its eigenvalues: \\(\\operatorname{tr}(A^2) = \\sum \\lambda_i^2\\).\n"+
-						"Subgoal 2: Substitute the eigenvalues into the sum of squares.\n"+
-						"Subgoal 3: Evaluate the sum to find \\(\\operatorname{tr}(A^2) = %d\\).", trSq)
+					ex := fmt.Sprintf("Meta 1: Enuncie que o traço de \\(A^2\\) é igual à soma dos quadrados de seus autovalores: \\(\\operatorname{tr}(A^2) = \\sum \\lambda_i^2\\).\n"+
+						"Meta 2: Substitua os autovalores na soma dos quadrados.\n"+
+						"Meta 3: Calcule a soma para encontrar \\(\\operatorname{tr}(A^2) = %d\\).", trSq)
 					return generator.Problem{
 						Question:    q,
 						Answer:      ansStr,
@@ -2536,15 +2536,15 @@ func (g *jordanGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 					// Trace of A
 					tr := mat3.Trace()
 					ansStr := strconv.Itoa(tr)
-					q := fmt.Sprintf("Compute the trace \\(\\operatorname{tr}(A)\\) of the matrix \\(A = %s\\).", mat3.LaTeX())
+					q := fmt.Sprintf("Calcule o traço \\(\\operatorname{tr}(A)\\) da matriz \\(A = %s\\).", mat3.LaTeX())
 					if strings.Contains(q, ansStr) || strings.Contains(q, strings.TrimPrefix(ansStr, "-")) {
 						if retryable(attempt) {
 							continue
 						}
 					}
-					ex := fmt.Sprintf("Subgoal 1: State the trace property: \\(\\operatorname{tr}(A)\\) is the sum of the main diagonal entries.\n"+
-						"Subgoal 2: Sum the diagonal entries: %d + %d + %d.\n"+
-						"Subgoal 3: Evaluate the sum to find \\(\\operatorname{tr}(A) = %d\\).",
+					ex := fmt.Sprintf("Meta 1: Enuncie a propriedade do traço: \\(\\operatorname{tr}(A)\\) é a soma das entradas da diagonal principal.\n"+
+						"Meta 2: Some as entradas da diagonal: %d + %d + %d.\n"+
+						"Meta 3: Calcule a soma para encontrar \\(\\operatorname{tr}(A) = %d\\).",
 						mat3.Entry[0][0], mat3.Entry[1][1], mat3.Entry[2][2], tr)
 					return generator.Problem{
 						Question:    q,
@@ -2573,15 +2573,15 @@ func (g *jordanGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 				{0, 0, l3},
 			}
 			matStr := formatMatrix3(mat)
-			q := fmt.Sprintf("Compute the trace \\(\\operatorname{tr}(J)\\) of the upper-triangular Jordan form matrix \\(J = %s\\).", matStr)
+			q := fmt.Sprintf("Calcule o traço \\(\\operatorname{tr}(J)\\) da matriz triangular superior na forma de Jordan \\(J = %s\\).", matStr)
 			if strings.Contains(q, ansStr) || strings.Contains(q, strings.TrimPrefix(ansStr, "-")) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the trace property: \\(\\operatorname{tr}(J)\\) is the sum of all diagonal entries.\n"+
-				"Subgoal 2: Sum the diagonal entries: %d + %d + %d.\n"+
-				"Subgoal 3: Evaluate the sum to find \\(\\operatorname{tr}(J) = %d\\).",
+			ex := fmt.Sprintf("Meta 1: Enuncie a propriedade do traço: \\(\\operatorname{tr}(J)\\) é a soma de todas as entradas da diagonal.\n"+
+				"Meta 2: Some as entradas da diagonal: %d + %d + %d.\n"+
+				"Meta 3: Calcule a soma para encontrar \\(\\operatorname{tr}(J) = %d\\).",
 				l1, l2, l3, tr)
 			return generator.Problem{
 				Question:    q,
@@ -2607,15 +2607,15 @@ func (g *jordanGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 				{0, 0, l3},
 			}
 			matStr := formatMatrix3(mat)
-			q := fmt.Sprintf("Find the determinant \\(\\det(J)\\) of the upper-triangular matrix in Jordan canonical form \\(J = %s\\).", matStr)
+			q := fmt.Sprintf("Encontre o determinante \\(\\det(J)\\) da matriz triangular superior na forma canônica de Jordan \\(J = %s\\).", matStr)
 			if strings.Contains(q, ansStr) || strings.Contains(q, strings.TrimPrefix(ansStr, "-")) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the triangular determinant property: \\(\\det(J)\\) is the product of all diagonal entries.\n"+
-				"Subgoal 2: Multiply diagonal entries: (%d)(%d)(%d).\n"+
-				"Subgoal 3: Evaluate the product to find \\(\\det(J) = %d\\).",
+			ex := fmt.Sprintf("Meta 1: Enuncie a propriedade do determinante triangular: \\(\\det(J)\\) é o produto de todas as entradas da diagonal.\n"+
+				"Meta 2: Multiplique as entradas da diagonal: (%d)(%d)(%d).\n"+
+				"Meta 3: Calcule o produto para encontrar \\(\\det(J) = %d\\).",
 				l1, l2, l3, detA)
 			return generator.Problem{
 				Question:    q,
@@ -2635,15 +2635,15 @@ func (g *jordanGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			defect := alg - geom
 			eig := smallInt(2, 5+tier)
 			ansStr := strconv.Itoa(defect)
-			q := fmt.Sprintf("An eigenspace for eigenvalue \\(\\lambda = %d\\) has algebraic multiplicity %d and geometric multiplicity %d. How many generalized eigenvectors that are not ordinary eigenvectors are needed to complete a Jordan chain basis for this eigenspace?", eig, alg, geom)
+			q := fmt.Sprintf("Um autoespaço para o autovalor \\(\\lambda = %d\\) tem multiplicidade algébrica %d e multiplicidade geométrica %d. Quantos autovetores generalizados que não são autovetores comuns são necessários para completar uma base de cadeia de Jordan para esse autoespaço?", eig, alg, geom)
 			if defect == eig || defect == alg || defect == geom || strings.Contains(q, ansStr) || strings.Contains(q, strings.TrimPrefix(ansStr, "-")) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the defect formula for generalized eigenvectors: \\(\\text{defect} = \\text{algebraic multiplicity} - \\text{geometric multiplicity}\\).\n"+
-				"Subgoal 2: Substitute multiplicities: %d - %d.\n"+
-				"Subgoal 3: Evaluate the difference to find %d non-ordinary generalized eigenvector(s) needed.",
+			ex := fmt.Sprintf("Meta 1: Enuncie a fórmula do defeito para autovetores generalizados: \\(\\text{defeito} = \\text{multiplicidade algébrica} - \\text{multiplicidade geométrica}\\).\n"+
+				"Meta 2: Substitua as multiplicidades: %d - %d.\n"+
+				"Meta 3: Calcule a diferença para encontrar %d autovetor(es) generalizado(s) não comum(ns) necessário(s).",
 				alg, geom, defect)
 			return generator.Problem{
 				Question:    q,
@@ -2676,15 +2676,15 @@ func (g *subspaceGen) Generate(ctx generator.GeneratorContext) generator.Problem
 			d2 := d12 + smallInt(1, 3+tier*2)
 			ans := d1 + d2 - d12
 			ansStr := strconv.Itoa(ans)
-			q := fmt.Sprintf("Two subspaces \\(U\\) and \\(W\\) of a vector space satisfy \\(\\dim(U) = %d\\), \\(\\dim(W) = %d\\) and \\(\\dim(U \\cap W) = %d\\). What is \\(\\dim(U + W)\\)?", d1, d2, d12)
+			q := fmt.Sprintf("Dois subespaços \\(U\\) e \\(W\\) de um espaço vetorial satisfazem \\(\\dim(U) = %d\\), \\(\\dim(W) = %d\\) e \\(\\dim(U \\cap W) = %d\\). Qual é \\(\\dim(U + W)\\)?", d1, d2, d12)
 			if ans == d1 || ans == d2 || ans == d12 || containsWord(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State Grassmann's dimension formula: \\(\\dim(U + W) = \\dim(U) + \\dim(W) - \\dim(U \\cap W)\\).\n"+
-				"Subgoal 2: Substitute dimensions: \\((%d) + (%d) - (%d)\\).\n"+
-				"Subgoal 3: Evaluate arithmetic: %d + %d - %d = %d.",
+			ex := fmt.Sprintf("Meta 1: Enuncie a fórmula da dimensão de Grassmann: \\(\\dim(U + W) = \\dim(U) + \\dim(W) - \\dim(U \\cap W)\\).\n"+
+				"Meta 2: Substitua as dimensões: \\((%d) + (%d) - (%d)\\).\n"+
+				"Meta 3: Calcule a aritmética: %d + %d - %d = %d.",
 				d1, d2, d12, d1, d2, d12, ans)
 			return generator.Problem{
 				Question:    q,
@@ -2703,15 +2703,15 @@ func (g *subspaceGen) Generate(ctx generator.GeneratorContext) generator.Problem
 			d2 := smallInt(2, 5+tier*2)
 			ans := d1 + d2
 			ansStr := strconv.Itoa(ans)
-			q := fmt.Sprintf("If \\(V = U \\oplus W\\) is the direct sum of subspaces \\(U\\) and \\(W\\) with \\(\\dim(U) = %d\\) and \\(\\dim(W) = %d\\), what is \\(\\dim(V)\\)?", d1, d2)
+			q := fmt.Sprintf("Se \\(V = U \\oplus W\\) é a soma direta dos subespaços \\(U\\) e \\(W\\) com \\(\\dim(U) = %d\\) e \\(\\dim(W) = %d\\), qual é \\(\\dim(V)\\)?", d1, d2)
 			if ans == d1 || ans == d2 || containsWord(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the direct sum dimension theorem: \\(\\dim(U \\oplus W) = \\dim(U) + \\dim(W)\\).\n"+
-				"Subgoal 2: Substitute subspace dimensions: \\((%d) + (%d)\\).\n"+
-				"Subgoal 3: Sum dimensions to find \\(\\dim(V) = %d\\).",
+			ex := fmt.Sprintf("Meta 1: Enuncie o teorema da dimensão da soma direta: \\(\\dim(U \\oplus W) = \\dim(U) + \\dim(W)\\).\n"+
+				"Meta 2: Substitua as dimensões dos subespaços: \\((%d) + (%d)\\).\n"+
+				"Meta 3: Some as dimensões para encontrar \\(\\dim(V) = %d\\).",
 				d1, d2, ans)
 			return generator.Problem{
 				Question:    q,
@@ -2729,15 +2729,15 @@ func (g *subspaceGen) Generate(ctx generator.GeneratorContext) generator.Problem
 			dimW := smallInt(1, n-2)
 			ans := n - dimW
 			ansStr := strconv.Itoa(ans)
-			q := fmt.Sprintf("In \\(\\mathbb{R}^{%d}\\), let \\(W\\) be a subspace of dimension %d. What is the dimension of the orthogonal complement \\(W^\\perp\\)?", n, dimW)
+			q := fmt.Sprintf("Em \\(\\mathbb{R}^{%d}\\), seja \\(W\\) um subespaço de dimensão %d. Qual é a dimensão do complemento ortogonal \\(W^\\perp\\)?", n, dimW)
 			if ans == n || ans == dimW || containsWord(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the orthogonal complement dimension theorem: \\(\\dim(W) + \\dim(W^\\perp) = n\\).\n"+
-				"Subgoal 2: Substitute ambient dimension \\(n = %d\\) and subspace dimension \\(\\dim(W) = %d\\): \\((%d) - (%d)\\).\n"+
-				"Subgoal 3: Subtract to evaluate \\(\\dim(W^\\perp) = %d\\).",
+			ex := fmt.Sprintf("Meta 1: Enuncie o teorema da dimensão do complemento ortogonal: \\(\\dim(W) + \\dim(W^\\perp) = n\\).\n"+
+				"Meta 2: Substitua a dimensão do espaço ambiente \\(n = %d\\) e a dimensão do subespaço \\(\\dim(W) = %d\\): \\((%d) - (%d)\\).\n"+
+				"Meta 3: Subtraia para calcular \\(\\dim(W^\\perp) = %d\\).",
 				n, dimW, n, dimW, ans)
 			return generator.Problem{
 				Question:    q,
@@ -2754,15 +2754,15 @@ func (g *subspaceGen) Generate(ctx generator.GeneratorContext) generator.Problem
 			n := smallInt(4, 8+tier*3)
 			ans := n - 1
 			ansStr := strconv.Itoa(ans)
-			q := fmt.Sprintf("What is the dimension of the subspace in \\(\\mathbb{R}^{%d}\\) defined by the single equation \\(x_1 + x_2 + \\dots + x_{%d} = 0\\)?", n, n)
+			q := fmt.Sprintf("Qual é a dimensão do subespaço em \\(\\mathbb{R}^{%d}\\) definido pela única equação \\(x_1 + x_2 + \\dots + x_{%d} = 0\\)?", n, n)
 			if ans == n || containsWord(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the hyperplane codimension theorem: a single non-trivial homogeneous linear equation defines a subspace of codimension 1.\n"+
-				"Subgoal 2: Subtract 1 constraint from ambient dimension \\(n = %d\\): %d - 1.\n"+
-				"Subgoal 3: Evaluate dimension: %d.",
+			ex := fmt.Sprintf("Meta 1: Enuncie o teorema da codimensão do hiperplano: uma única equação linear homogênea não trivial define um subespaço de codimensão 1.\n"+
+				"Meta 2: Subtraia 1 restrição da dimensão do espaço ambiente \\(n = %d\\): %d - 1.\n"+
+				"Subobjetivo 3: Calcule a dimensão: %d.",
 				n, n, ans)
 			return generator.Problem{
 				Question:    q,
@@ -2779,15 +2779,15 @@ func (g *subspaceGen) Generate(ctx generator.GeneratorContext) generator.Problem
 			k := smallInt(2, n-2)
 			ans := n - k
 			ansStr := strconv.Itoa(ans)
-			q := fmt.Sprintf("What is the dimension of the subspace in \\(\\mathbb{R}^{%d}\\) defined by %d linearly independent homogeneous linear equations?", n, k)
+			q := fmt.Sprintf("Qual é a dimensão do subespaço em \\(\\mathbb{R}^{%d}\\) definido por %d equações lineares homogêneas linearmente independentes?", n, k)
 			if ans == n || ans == k || containsWord(q, ansStr) {
 				if retryable(attempt) {
 					continue
 				}
 			}
-			ex := fmt.Sprintf("Subgoal 1: State the constraint codimension theorem: \\(k\\) linearly independent constraints reduce dimension by \\(k\\): \\(\\dim = n - k\\).\n"+
-				"Subgoal 2: Substitute ambient dimension \\(n = %d\\) and constraint count \\(k = %d\\): %d - %d.\n"+
-				"Subgoal 3: Subtract to evaluate dimension: %d.",
+			ex := fmt.Sprintf("Meta 1: Enuncie o teorema da codimensão das restrições: \\(k\\) restrições linearmente independentes reduzem a dimensão em \\(k\\): \\(\\dim = n - k\\).\n"+
+				"Meta 2: Substitua a dimensão do espaço ambiente \\(n = %d\\) e o número de restrições \\(k = %d\\): %d - %d.\n"+
+				"Meta 3: Subtraia para calcular a dimensão: %d.",
 				n, k, n, k, ans)
 			return generator.Problem{
 				Question:    q,

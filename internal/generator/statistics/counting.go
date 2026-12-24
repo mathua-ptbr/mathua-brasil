@@ -50,7 +50,7 @@ func countStatVerdicts(lead string, pool []statVerdict) generator.Problem {
 		for i, v := range chosen {
 			parts[i] = fmt.Sprintf("(%c) %s", 'a'+i, v.label)
 		}
-		question = fmt.Sprintf("%s %s (enter a number)", lead, strings.Join(parts, " "))
+		question = fmt.Sprintf("%s %s (digite um número)", lead, strings.Join(parts, " "))
 		if !strings.Contains(question, fmt.Sprintf("%d", count)) {
 			break
 		}
@@ -58,9 +58,9 @@ func countStatVerdicts(lead string, pool []statVerdict) generator.Problem {
 
 	notes := make([]string, len(chosen))
 	for i, v := range chosen {
-		verdict := "false"
+		verdict := "falso"
 		if v.yes {
-			verdict = "true"
+			verdict = "verdadeiro"
 		}
 		notes[i] = fmt.Sprintf("%s: %s. %s", v.label, verdict, v.note)
 	}
@@ -68,95 +68,95 @@ func countStatVerdicts(lead string, pool []statVerdict) generator.Problem {
 	return generator.Problem{
 		Question:    question,
 		Answer:      fmt.Sprintf("%d", count),
-		Explanation: fmt.Sprintf("Exactly %d of the %d statements are true. %s", count, statDraw, strings.Join(notes, " ")),
+		Explanation: fmt.Sprintf("Exatamente %d das %d afirmações são verdadeiras. %s", count, statDraw, strings.Join(notes, " ")),
 		Facts:       map[string]string{"count": fmt.Sprintf("%d", count)},
 	}
 }
 
 func hypothesisProblem() generator.Problem {
 	pool := []statVerdict{
-		{"The null hypothesis is the default claim that the test examines.", true, "It is the baseline the data are compared against."},
-		{"The alternative hypothesis is the claim accepted when the null is rejected.", true, "It states the departure the test has power to detect."},
-		{"The significance level alpha caps the Type I error rate.", true, "Alpha is fixed before the data arrive."},
-		{"A one-sided test concentrates its rejection region in one tail.", true, "This buys power in that direction and ignores the other."},
-		{"The test statistic standardises the estimate against the null value.", true, "A z or t statistic measures the gap in standard-error units."},
-		{"A p-value below alpha leads to rejecting the null.", true, "The result falls in the rejection region at that level."},
-		{"The null hypothesis often states that there is no effect or no difference.", true, "This is the usual baseline in a significance test."},
-		{"Hypotheses are chosen before the data are examined.", true, "Choosing after seeing the data invalidates the p-value."},
-		{"The null hypothesis is the claim the researcher hopes to prove.", false, "That is usually the alternative; the null is the baseline."},
-		{"The alternative hypothesis is always two-sided.", false, "It can be one-sided when only one direction matters."},
-		{"Alpha is the probability that the null hypothesis is true.", false, "Alpha is an error rate chosen by the researcher, not a posterior probability."},
-		{"The p-value is the probability that the null hypothesis is true.", false, "It is computed assuming the null and measures compatibility with it."},
-		{"A larger alpha makes rejecting the null harder.", false, "A larger alpha widens the rejection region and makes rejection easier."},
-		{"The test statistic measures the size of the sample.", false, "It measures the distance between the estimate and the null value."},
-		{"A one-sided test doubles the Type I error rate.", false, "It keeps alpha fixed and moves the whole rejection region to one tail."},
-		{"Hypotheses may be changed after seeing the data.", false, "That is p-hacking and destroys the meaning of the p-value."},
+		{"A hipótese nula é a afirmação padrão que o teste examina.", true, "É a linha de base com a qual os dados são comparados."},
+		{"A hipótese alternativa é a afirmação aceita quando a nula é rejeitada.", true, "Ela indica o afastamento que o teste tem poder para detectar."},
+		{"O nível de significância alfa limita a taxa de erro de tipo I.", true, "Alfa é fixado antes de os dados chegarem."},
+		{"Um teste unilateral concentra sua região de rejeição em uma cauda.", true, "Isso aumenta o poder naquela direção e ignora a outra."},
+		{"A estatística de teste padroniza a estimativa em relação ao valor nulo.", true, "Uma estatística z ou t mede a diferença em unidades de erro padrão."},
+		{"Um valor-p abaixo de alfa leva à rejeição da hipótese nula.", true, "O resultado cai na região de rejeição nesse nível."},
+		{"A hipótese nula frequentemente afirma que não há efeito ou diferença.", true, "Esta é a linha de base usual em um teste de significância."},
+		{"As hipóteses são escolhidas antes de os dados serem examinados.", true, "Escolher depois de ver os dados invalida o valor-p."},
+		{"A hipótese nula é a afirmação que o pesquisador espera provar.", false, "Isso geralmente é a alternativa; a nula é a linha de base."},
+		{"A hipótese alternativa é sempre bilateral.", false, "Ela pode ser unilateral quando apenas uma direção importa."},
+		{"Alfa é a probabilidade de que a hipótese nula seja verdadeira.", false, "Alfa é uma taxa de erro escolhida pelo pesquisador, não uma probabilidade a posteriori."},
+		{"O valor-p é a probabilidade de que a hipótese nula seja verdadeira.", false, "Ele é calculado assumindo a hipótese nula e mede a compatibilidade com ela."},
+		{"Um alfa maior torna a rejeição da hipótese nula mais difícil.", false, "Um alfa maior amplia a região de rejeição e torna a rejeição mais fácil."},
+		{"A estatística de teste mede o tamanho da amostra.", false, "Ela mede a distância entre a estimativa e o valor nulo."},
+		{"Um teste unilateral dobra a taxa de erro de tipo I.", false, "Ele mantém alfa fixo e move toda a região de rejeição para uma cauda."},
+		{"As hipóteses podem ser alteradas depois de ver os dados.", false, "Isso é p-hacking e destrói o significado do valor-p."},
 	}
-	return countStatVerdicts("How many of these statements about hypothesis tests are true?", pool)
+	return countStatVerdicts("Quantas dessas afirmações sobre testes de hipóteses são verdadeiras?", pool)
 }
 
 func pValueProblem() generator.Problem {
 	pool := []statVerdict{
-		{"A p-value is the probability under the null of data at least as extreme as observed.", true, "The calculation assumes the null hypothesis."},
-		{"A small p-value is evidence against the null hypothesis.", true, "Unlikely data count against the model that made them unlikely."},
-		{"A p-value below alpha leads to rejecting the null.", true, "The observed result lies in the rejection region."},
-		{"A two-sided p-value counts both tails of the null distribution.", true, "Departures in either direction count as evidence."},
-		{"A p-value is not the probability that the null is true.", true, "It conditions on the null rather than assigning it a probability."},
-		{"A result with p equal to 0.20 at alpha 0.05 leads to failing to reject the null.", true, "The p-value lies above the threshold."},
-		{"The p-value is computed from the test statistic and its null distribution.", true, "It is a tail probability of that distribution."},
-		{"A smaller p-value is stronger evidence against the null.", true, "More extreme data are less compatible with the null."},
-		{"A p-value is the probability that the null hypothesis is true.", false, "That is a common misinterpretation; the p-value conditions on the null."},
-		{"A p-value is the probability that the alternative hypothesis is true.", false, "The p-value says nothing directly about the alternative."},
-		{"A p-value above alpha proves that the null is true.", false, "Failing to reject is not the same as proving the null."},
-		{"A two-sided p-value counts only the upper tail.", false, "Both tails contribute to a two-sided p-value."},
-		{"A p-value measures the size of the effect.", false, "A tiny effect in a large sample can still produce a small p-value."},
-		{"A result with p equal to 0.03 at alpha 0.05 is not statistically significant.", false, "It is below alpha and therefore significant at that level."},
-		{"The p-value is the same quantity as alpha.", false, "Alpha is chosen in advance; the p-value is computed from the data."},
-		{"A large p-value proves that the alternative is false.", false, "It only means the data are compatible with the null."},
+		{"Um valor-p é a probabilidade, sob a hipótese nula, de dados pelo menos tão extremos quanto os observados.", true, "O cálculo assume a hipótese nula."},
+		{"Um valor-p pequeno é evidência contra a hipótese nula.", true, "Dados improváveis contam contra o modelo que os tornou improváveis."},
+		{"Um valor-p abaixo de alfa leva à rejeição da hipótese nula.", true, "O resultado observado está na região de rejeição."},
+		{"Um valor-p bilateral conta as duas caudas da distribuição nula.", true, "Desvios em qualquer direção contam como evidência."},
+		{"Um valor-p não é a probabilidade de a hipótese nula ser verdadeira.", true, "Ele condiciona à hipótese nula em vez de atribuir-lhe uma probabilidade."},
+		{"Um resultado com p igual a 0,20 em alfa 0,05 leva a não rejeitar a hipótese nula.", true, "O valor-p está acima do limiar."},
+		{"O valor-p é calculado a partir da estatística de teste e de sua distribuição nula.", true, "É uma probabilidade de cauda dessa distribuição."},
+		{"Um valor-p menor é evidência mais forte contra a hipótese nula.", true, "Dados mais extremos são menos compatíveis com a hipótese nula."},
+		{"Um valor-p é a probabilidade de a hipótese nula ser verdadeira.", false, "Essa é uma interpretação equivocada comum; o valor-p condiciona à hipótese nula."},
+		{"Um valor-p é a probabilidade de a hipótese alternativa ser verdadeira.", false, "O valor-p não diz nada diretamente sobre a hipótese alternativa."},
+		{"Um valor-p acima de alfa prova que a hipótese nula é verdadeira.", false, "Não rejeitar não é o mesmo que provar a hipótese nula."},
+		{"Um valor-p bilateral conta apenas a cauda superior.", false, "Ambas as caudas contribuem para um valor-p bilateral."},
+		{"Um valor-p mede o tamanho do efeito.", false, "Um efeito minúsculo em uma amostra grande ainda pode produzir um valor-p pequeno."},
+		{"Um resultado com p igual a 0,03 em alfa 0,05 não é estatisticamente significativo.", false, "Ele está abaixo de alfa e, portanto, é significativo nesse nível."},
+		{"O valor-p é a mesma quantidade que alfa.", false, "Alfa é escolhido antecipadamente; o valor-p é calculado a partir dos dados."},
+		{"Um valor-p grande prova que a hipótese alternativa é falsa.", false, "Ele apenas significa que os dados são compatíveis com a hipótese nula."},
 	}
-	return countStatVerdicts("How many of these statements about p-values are true?", pool)
+	return countStatVerdicts("Quantas dessas afirmações sobre valores-p são verdadeiras?", pool)
 }
 
 func typeErrorProblem() generator.Problem {
 	pool := []statVerdict{
-		{"A Type I error rejects a true null hypothesis.", true, "This is the false alarm, occurring at rate alpha."},
-		{"A Type II error fails to reject a false null hypothesis.", true, "This is the missed detection."},
-		{"Power is one minus the Type II error rate.", true, "Power measures the chance of detecting a real effect."},
-		{"Lowering alpha while holding the sample size fixed raises the Type II error rate.", true, "A stricter threshold makes missed detections more likely."},
-		{"Power increases when the sample size increases.", true, "More data shrink the standard error."},
-		{"Power increases when the effect size increases.", true, "A larger signal is easier to distinguish from noise."},
-		{"The Type I error rate is alpha.", true, "Alpha is defined as the maximum false alarm rate."},
-		{"Power is the probability of rejecting a false null hypothesis.", true, "This is the complement of the Type II error rate."},
-		{"A Type I error fails to reject a false null hypothesis.", false, "That is a Type II error."},
-		{"A Type II error rejects a true null hypothesis.", false, "That is a Type I error."},
-		{"Power is equal to alpha.", false, "Power is one minus beta, not the significance level."},
-		{"Lowering alpha lowers both kinds of error.", false, "It trades fewer Type I errors for more Type II errors."},
-		{"Power falls when the sample size increases.", false, "More data increase power."},
-		{"Power falls when the effect size increases.", false, "A larger effect is easier to detect."},
-		{"The Type I error rate is beta.", false, "Beta is the Type II error rate."},
-		{"Power is the probability of accepting a true null hypothesis.", false, "Power concerns rejecting a false null."},
+		{"Um erro de tipo I rejeita uma hipótese nula verdadeira.", true, "Este é o alarme falso, que ocorre à taxa alfa."},
+		{"Um erro de tipo II não rejeita uma hipótese nula falsa.", true, "Esta é a detecção perdida."},
+		{"O poder é um menos a taxa de erro de tipo II.", true, "O poder mede a chance de detectar um efeito real."},
+		{"Diminuir alfa mantendo o tamanho da amostra fixo aumenta a taxa de erro de tipo II.", true, "Um limiar mais rigoroso torna as detecções perdidas mais prováveis."},
+		{"O poder aumenta quando o tamanho da amostra aumenta.", true, "Mais dados reduzem o erro padrão."},
+		{"O poder aumenta quando o tamanho do efeito aumenta.", true, "Um sinal maior é mais fácil de distinguir do ruído."},
+		{"A taxa de erro de tipo I é alfa.", true, "Alfa é definido como a taxa máxima de falso alarme."},
+		{"O poder é a probabilidade de rejeitar uma hipótese nula falsa.", true, "Este é o complemento da taxa de erro de tipo II."},
+		{"Um erro de tipo I deixa de rejeitar uma hipótese nula falsa.", false, "Isso é um erro de tipo II."},
+		{"Um erro de tipo II rejeita uma hipótese nula verdadeira.", false, "Isso é um erro de tipo I."},
+		{"O poder é igual a alfa.", false, "O poder é um menos beta, não o nível de significância."},
+		{"Reduzir alfa diminui os dois tipos de erro.", false, "Isso troca menos erros de tipo I por mais erros de tipo II."},
+		{"O poder cai quando o tamanho da amostra aumenta.", false, "Mais dados aumentam o poder."},
+		{"O poder cai quando o tamanho de efeito aumenta.", false, "Um efeito maior é mais fácil de detectar."},
+		{"A taxa de erro de tipo I é beta.", false, "Beta é a taxa de erro de tipo II."},
+		{"O poder é a probabilidade de aceitar uma hipótese nula verdadeira.", false, "O poder diz respeito a rejeitar uma hipótese nula falsa."},
 	}
-	return countStatVerdicts("How many of these statements about errors and power are true?", pool)
+	return countStatVerdicts("Quantas dessas afirmações sobre erros e poder são verdadeiras?", pool)
 }
 
 func nonparametricProblem() generator.Problem {
 	pool := []statVerdict{
-		{"The sign test uses the binomial distribution with probability one half under the null.", true, "Each pair is equally likely to favour either side."},
-		{"The sign test uses only the signs of the differences.", true, "Discarding magnitudes makes it robust to outliers."},
-		{"Rank-based tests are robust to outliers.", true, "A few extreme values cannot move ranks far."},
-		{"The Wilcoxon signed-rank test uses the ranks of the absolute differences.", true, "Ranks retain some magnitude information."},
-		{"Nonparametric tests make fewer distributional assumptions.", true, "They do not require a normal population."},
-		{"The Mann-Whitney test compares two independent samples by rank.", true, "It is the rank analogue of the two-sample t test."},
-		{"A nonparametric test usually has less power when its parametric assumptions hold.", true, "Fewer assumptions cost efficiency when the model is correct."},
-		{"Permutation tests rely on exchangeability under the null.", true, "Labels are shuffled to build the null distribution."},
-		{"The sign test uses the normal distribution under the null.", false, "It uses the binomial distribution with probability one half."},
-		{"The sign test uses the magnitudes of the differences.", false, "It uses only their signs."},
-		{"Rank-based tests require a normal population.", false, "They are designed to avoid that requirement."},
-		{"The Wilcoxon signed-rank test uses only the signs.", false, "It ranks the absolute differences."},
-		{"Nonparametric tests make no assumptions at all.", false, "They still assume independent observations and a meaningful null."},
-		{"A nonparametric test is always more powerful than a parametric test.", false, "It usually loses power when the parametric model holds."},
-		{"The Mann-Whitney test is a paired test.", false, "It compares two independent samples."},
-		{"Permutation tests require normally distributed data.", false, "They require exchangeability, not normality."},
+		{"O teste dos sinais usa a distribuição binomial com probabilidade um meio sob a hipótese nula.", true, "Cada par tem a mesma probabilidade de favorecer qualquer um dos lados."},
+		{"O teste dos sinais usa apenas os sinais das diferenças.", true, "Descartar as magnitudes o torna robusto a valores atípicos."},
+		{"Testes baseados em postos são robustos a valores atípicos.", true, "Alguns valores extremos não conseguem deslocar muito os postos."},
+		{"O teste de postos sinalizados de Wilcoxon usa os postos das diferenças absolutas.", true, "Os postos retêm alguma informação de magnitude."},
+		{"Testes não paramétricos fazem menos suposições distribucionais.", true, "Eles não exigem uma população normal."},
+		{"O teste de Mann-Whitney compara duas amostras independentes por postos.", true, "É o análogo por postos do teste t para duas amostras."},
+		{"Um teste não paramétrico geralmente tem menos poder quando suas suposições paramétricas são válidas.", true, "Menos suposições custam eficiência quando o modelo está correto."},
+		{"Testes de permutação dependem da permutabilidade sob a hipótese nula.", true, "Os rótulos são embaralhados para construir a distribuição nula."},
+		{"O teste dos sinais usa a distribuição normal sob a hipótese nula.", false, "Ele usa a distribuição binomial com probabilidade um meio."},
+		{"O teste dos sinais usa as magnitudes das diferenças.", false, "Ele usa apenas os sinais delas."},
+		{"Testes baseados em postos exigem uma população normal.", false, "Eles são projetados para evitar esse requisito."},
+		{"O teste de postos sinalizados de Wilcoxon usa apenas os sinais.", false, "Ele ordena as diferenças absolutas."},
+		{"Testes não paramétricos não fazem nenhuma suposição.", false, "Eles ainda supõem observações independentes e uma hipótese nula significativa."},
+		{"Um teste não paramétrico é sempre mais poderoso que um teste paramétrico.", false, "Ele geralmente perde poder quando o modelo paramétrico é válido."},
+		{"O teste de Mann-Whitney é um teste pareado.", false, "Ele compara duas amostras independentes."},
+		{"Testes de permutação exigem dados com distribuição normal.", false, "Eles exigem permutabilidade, não normalidade."},
 	}
-	return countStatVerdicts("How many of these statements about nonparametric tests are true?", pool)
+	return countStatVerdicts("Quantas dessas afirmações sobre testes não paramétricos são verdadeiras?", pool)
 }

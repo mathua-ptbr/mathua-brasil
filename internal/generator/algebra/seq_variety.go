@@ -32,7 +32,7 @@ func algDistinct(correct string, candidates ...string) []string {
 		seen[c] = true
 		out = append(out, c)
 	}
-	for _, c := range []string{"0", "1", "-1", "none of these"} {
+	for _, c := range []string{"0", "1", "-1", "nenhuma dessas"} {
 		if len(out) == 3 {
 			break
 		}
@@ -75,22 +75,22 @@ func inverseDomainClaims() []algMCClaim {
 	preimageAnswer := fmt.Sprintf("%d", p)
 	return []algMCClaim{
 		{
-			q:           fmt.Sprintf("If f has domain [%d, %d) and range [%d, %d], what is the domain of its inverse?", a, b, c, d),
+			q:           fmt.Sprintf("Se f tem domínio [%d, %d) e imagem [%d, %d], qual é o domínio de sua inversa?", a, b, c, d),
 			correct:     rangeAnswer,
-			distractors: algDistinct(rangeAnswer, fmt.Sprintf("[%d, %d)", a, b), "[0, infinity)", fmt.Sprintf("[%d, %d]", c, c)),
-			reason:      "The inverse takes the outputs of f as its inputs, so its domain is the range of f.",
+			distractors: algDistinct(rangeAnswer, fmt.Sprintf("[%d, %d)", a, b), "[0, infinito)", fmt.Sprintf("[%d, %d]", c, c)),
+			reason:      "A inversa toma as saídas de f como entradas, então seu domínio é a imagem de f.",
 		},
 		{
-			q:           fmt.Sprintf("If f(x) = x^2 is restricted to the interval [0, %d], what is the domain of its inverse?", base),
+			q:           fmt.Sprintf("Se f(x) = x^2 é restrita ao intervalo [0, %d], qual é o domínio de sua inversa?", base),
 			correct:     squareAnswer,
-			distractors: algDistinct(squareAnswer, fmt.Sprintf("[0, %d]", base), "(-infinity, infinity)", fmt.Sprintf("[0, %d]", 2*base)),
-			reason:      fmt.Sprintf("On that interval the values of x^2 run from 0 to %d, so the inverse is defined exactly there.", base*base),
+			distractors: algDistinct(squareAnswer, fmt.Sprintf("[0, %d]", base), "(-infinito, infinito)", fmt.Sprintf("[0, %d]", 2*base)),
+			reason:      fmt.Sprintf("Nesse intervalo, os valores de x^2 vão de 0 a %d, então a inversa está definida exatamente aí.", base*base),
 		},
 		{
-			q:           fmt.Sprintf("A one-to-one function satisfies f(%d) = %d. What is f^{-1}(%d)?", p, q, q),
+			q:           fmt.Sprintf("Uma função injetora satisfaz f(%d) = %d. Qual é f^{-1}(%d)?", p, q, q),
 			correct:     preimageAnswer,
 			distractors: algDistinct(preimageAnswer, fmt.Sprintf("%d", q), "-1", fmt.Sprintf("%d", p+q)),
-			reason:      fmt.Sprintf("The inverse sends the output %d back to the input that produced it, which is %d.", q, p),
+			reason:      fmt.Sprintf("A inversa leva a saída %d de volta à entrada que a produziu, que é %d.", q, p),
 		},
 	}
 }
@@ -106,22 +106,22 @@ func logGraphClaims() []algMCClaim {
 	atValue := fmt.Sprintf("%d", powInt(base, value))
 	return []algMCClaim{
 		{
-			q:           fmt.Sprintf("The graph of y = log_%d(x - %d) has a vertical asymptote at which value of x?", base, h),
+			q:           fmt.Sprintf("O gráfico de y = log_%d(x - %d) tem uma assíntota vertical em qual valor de x?", base, h),
 			correct:     asymptote,
 			distractors: algDistinct(asymptote, "0", fmt.Sprintf("%d", base), fmt.Sprintf("%d", -h)),
-			reason:      fmt.Sprintf("The logarithm is undefined at x - %d = 0, so the graph blows up there.", h),
+			reason:      fmt.Sprintf("O logaritmo é indefinido em x - %d = 0, então o gráfico explode aí.", h),
 		},
 		{
-			q:           fmt.Sprintf("The graph of y = log_%d(x)%s passes through which point?", base, signedConst(k)),
+			q:           fmt.Sprintf("O gráfico de y = log_%d(x)%s passa por qual ponto?", base, signedConst(k)),
 			correct:     through,
 			distractors: algDistinct(through, fmt.Sprintf("(%d, 1)", k), fmt.Sprintf("(0, %d)", k), "(0, 1)"),
-			reason:      fmt.Sprintf("At x = 1 the logarithm is 0, so the height is the constant %d.", k),
+			reason:      fmt.Sprintf("Em x = 1 o logaritmo é 0, então a altura é a constante %d.", k),
 		},
 		{
-			q:           fmt.Sprintf("For y = log_%d(x), at which x does y equal %d?", base, value),
+			q:           fmt.Sprintf("Para y = log_%d(x), em qual x temos y igual a %d?", base, value),
 			correct:     atValue,
 			distractors: algDistinct(atValue, fmt.Sprintf("%d", base*value), fmt.Sprintf("%d", value), fmt.Sprintf("%d", base+value)),
-			reason:      fmt.Sprintf("log_%d(x) = %d means x = %d^%d = %d.", base, value, base, value, powInt(base, value)),
+			reason:      fmt.Sprintf("log_%d(x) = %d significa x = %d^%d = %d.", base, value, base, value, powInt(base, value)),
 		},
 	}
 }
@@ -137,22 +137,22 @@ func inductionClaims() []algMCClaim {
 	sumFirst := fmt.Sprintf("%d", n*(2*first+(n-1)*step)/2)
 	return []algMCClaim{
 		{
-			q:           fmt.Sprintf("A sequence has a_1 = %d and increases by %d at each step. What is a_%d?", first, step, n),
+			q:           fmt.Sprintf("Uma sequência tem a_1 = %d e aumenta %d a cada passo. Qual é a_%d?", first, step, n),
 			correct:     nthTerm,
 			distractors: algDistinct(nthTerm, fmt.Sprintf("%d", first+n*step), fmt.Sprintf("%d", first+(n-1))),
-			reason:      fmt.Sprintf("The induction step adds the common difference %d exactly %d times, giving %d + %d * %d.", step, n-1, first, n-1, step),
+			reason:      fmt.Sprintf("O passo de indução soma a razão %d exatamente %d vezes, dando %d + %d * %d.", step, n-1, first, n-1, step),
 		},
 		{
-			q:           "In an induction that proves a formula for the sum of the first n terms, the step from m to m + 1 adds which single term?",
+			q:           "Em uma indução que prova uma fórmula para a soma dos n primeiros termos, o passo de m para m + 1 soma qual único termo?",
 			correct:     nextTerm,
 			distractors: algDistinct(nextTerm, fmt.Sprintf("%d", m), "m", fmt.Sprintf("%d", m+2)),
-			reason:      fmt.Sprintf("Going from the sum of the first %d terms to the first %d adds the term numbered %d.", m, m+1, m+1),
+			reason:      fmt.Sprintf("Passar da soma dos %d primeiros termos para os %d primeiros adiciona o termo de número %d.", m, m+1, m+1),
 		},
 		{
-			q:           fmt.Sprintf("An arithmetic sequence starts at %d and increases by %d. What is the sum of its first %d terms?", first, step, n),
+			q:           fmt.Sprintf("Uma progressão aritmética começa em %d e aumenta %d. Qual é a soma dos seus %d primeiros termos?", first, step, n),
 			correct:     sumFirst,
 			distractors: algDistinct(sumFirst, fmt.Sprintf("%d", n*first), fmt.Sprintf("%d", n*(2*first+(n-1)*step))),
-			reason:      fmt.Sprintf("The sum is n(2a + (n-1)d)/2, which with n = %d, a = %d and d = %d is %s.", n, first, step, sumFirst),
+			reason:      fmt.Sprintf("A soma é n(2a + (n-1)d)/2, que com n = %d, a = %d e d = %d é %s.", n, first, step, sumFirst),
 		},
 	}
 }
@@ -169,22 +169,22 @@ func matrixClaims() []algMCClaim {
 	determinant := fmt.Sprintf("%d", 1-a*c)
 	return []algMCClaim{
 		{
-			q:           fmt.Sprintf("A system of %d equations in %d unknowns has an augmented matrix with how many columns?", rows, cols),
+			q:           fmt.Sprintf("Um sistema de %d equações em %d incógnitas tem uma matriz aumentada com quantas colunas?", rows, cols),
 			correct:     columns,
 			distractors: algDistinct(columns, fmt.Sprintf("%d", cols), fmt.Sprintf("%d", rows), fmt.Sprintf("%d", rows*cols)),
-			reason:      "The augmented matrix holds one column per unknown plus a final column for the constants.",
+			reason:      "A matriz aumentada tem uma coluna por incógnita mais uma coluna final para os termos constantes.",
 		},
 		{
-			q:           fmt.Sprintf("The coefficient matrix of a system with %d equations and %d unknowns has how many rows?", rows, cols),
+			q:           fmt.Sprintf("A matriz dos coeficientes de um sistema com %d equações e %d incógnitas tem quantas linhas?", rows, cols),
 			correct:     fmt.Sprintf("%d", rows),
 			distractors: algDistinct(fmt.Sprintf("%d", rows), fmt.Sprintf("%d", cols), fmt.Sprintf("%d", cols+1), fmt.Sprintf("%d", rows*cols)),
-			reason:      "Each equation contributes one row, whatever the number of unknowns.",
+			reason:      "Cada equação contribui com uma linha, qualquer que seja o número de incógnitas.",
 		},
 		{
-			q:           fmt.Sprintf("What is the determinant of the coefficient matrix of x + %d y = %d and %d x + y = %d?", a, rhs1, c, rhs2),
+			q:           fmt.Sprintf("Qual é o determinante da matriz dos coeficientes de x + %d y = %d e %d x + y = %d?", a, rhs1, c, rhs2),
 			correct:     determinant,
 			distractors: algDistinct(determinant, fmt.Sprintf("%d", a*c), fmt.Sprintf("%d", 1+a*c), "-1"),
-			reason:      fmt.Sprintf("The determinant of [[1, %d], [%d, 1]] is 1*1 - %d*%d = %s.", a, c, a, c, determinant),
+			reason:      fmt.Sprintf("O determinante de [[1, %d], [%d, 1]] é 1*1 - %d*%d = %s.", a, c, a, c, determinant),
 		},
 	}
 }
@@ -206,22 +206,22 @@ func computedDirichletClaims() []algMCClaim {
 	s := r + 1 + rand.Intn(5)
 	return []algMCClaim{
 		{
-			q:           fmt.Sprintf("What is D(%d/%d) for the Dirichlet function, 1 on rationals and 0 on irrationals?", r, s),
+			q:           fmt.Sprintf("Qual é D(%d/%d) para a função de Dirichlet, 1 nos racionais e 0 nos irracionais?", r, s),
 			correct:     "1",
-			reason:      fmt.Sprintf("%d/%d is rational, so D takes the value 1 there.", r, s),
+			reason:      fmt.Sprintf("%d/%d é racional, então D assume o valor 1 aí.", r, s),
 			distractors: []string{"0", "1/2", "2"},
 		},
 		{
-			q:           fmt.Sprintf("Where is the Dirichlet function continuous when tested at x = sqrt(%d)?", r+1),
+			q:           fmt.Sprintf("Onde a função de Dirichlet é contínua quando testada em x = sqrt(%d)?", r+1),
 			correct:     "nowhere",
-			reason:      "The Dirichlet function is discontinuous at every real number, rational or irrational.",
-			distractors: []string{"everywhere", "at the rationals only", "at the irrationals only"},
+			reason:      "A função de Dirichlet é descontínua em todo número real, racional ou irracional.",
+			distractors: []string{"everywhere", "apenas nos racionais", "apenas nos irracionais"},
 		},
 		{
-			q:           fmt.Sprintf("How many intervals of the form [%d, %d] admit a Riemann integral of the Dirichlet function?", r, s),
-			correct:     "none",
-			reason:      "On any interval the upper sum is the width and the lower sum is 0, so the two never meet.",
-			distractors: []string{"all of them", "only those of integer length", "only those starting at zero"},
+			q:           fmt.Sprintf("Quantos intervalos da forma [%d, %d] admitem uma integral de Riemann da função de Dirichlet?", r, s),
+			correct:     "nenhum",
+			reason:      "Em qualquer intervalo a soma superior é a largura e a soma inferior é 0, então as duas nunca se encontram.",
+			distractors: []string{"todos eles", "apenas aqueles de comprimento inteiro", "apenas aqueles que começam em zero"},
 		},
 	}
 }
@@ -233,28 +233,28 @@ func computedTransformationClaims() []algMCClaim {
 	m := 2 + rand.Intn(4)
 	return []algMCClaim{
 		{
-			q:           fmt.Sprintf("Compared with the graph of y = f(x), the graph of y = f(x) + %d is...", k),
-			correct:     fmt.Sprintf("shifted up %d units", k),
-			distractors: algDistinct(fmt.Sprintf("shifted up %d units", k), fmt.Sprintf("shifted down %d units", k), fmt.Sprintf("shifted right %d units", k), fmt.Sprintf("stretched vertically by a factor of %d", k)),
-			reason:      fmt.Sprintf("Adding %d outside the function raises every output by %d, so the graph moves up by that amount.", k, k),
+			q:           fmt.Sprintf("Comparado com o gráfico de y = f(x), o gráfico de y = f(x) + %d é...", k),
+			correct:     fmt.Sprintf("deslocado %d unidades para cima", k),
+			distractors: algDistinct(fmt.Sprintf("deslocado %d unidades para cima", k), fmt.Sprintf("deslocado %d unidades para baixo", k), fmt.Sprintf("deslocado %d unidades para a direita", k), fmt.Sprintf("esticado verticalmente por um fator de %d", k)),
+			reason:      fmt.Sprintf("Somar %d fora da função eleva cada saída em %d, então o gráfico sobe nessa quantidade.", k, k),
 		},
 		{
-			q:           fmt.Sprintf("The graph of y = f(x - %d) is the graph of y = f(x)...", k),
-			correct:     fmt.Sprintf("shifted right %d units", k),
-			distractors: algDistinct(fmt.Sprintf("shifted right %d units", k), fmt.Sprintf("shifted left %d units", k), fmt.Sprintf("shifted up %d units", k), fmt.Sprintf("stretched horizontally by a factor of %d", k)),
-			reason:      fmt.Sprintf("The input %d now produces the output the argument 0 produced before, so the graph moves right by %d.", k, k),
+			q:           fmt.Sprintf("O gráfico de y = f(x - %d) é o gráfico de y = f(x)...", k),
+			correct:     fmt.Sprintf("deslocado %d unidades para a direita", k),
+			distractors: algDistinct(fmt.Sprintf("deslocado %d unidades para a direita", k), fmt.Sprintf("deslocado %d unidades para a esquerda", k), fmt.Sprintf("deslocado %d unidades para cima", k), fmt.Sprintf("esticado horizontalmente por um fator de %d", k)),
+			reason:      fmt.Sprintf("A entrada %d agora produz a saída que o argumento 0 produzia antes, então o gráfico se move %d para a direita.", k, k),
 		},
 		{
-			q:           fmt.Sprintf("The graph of y = f(%dx) is the graph of y = f(x)...", m),
-			correct:     fmt.Sprintf("compressed horizontally by a factor of %d", m),
-			distractors: algDistinct(fmt.Sprintf("compressed horizontally by a factor of %d", m), fmt.Sprintf("stretched horizontally by a factor of %d", m), fmt.Sprintf("compressed vertically by a factor of %d", m), fmt.Sprintf("shifted right %d units", m)),
-			reason:      fmt.Sprintf("Multiplying the input by %d makes each output occur %d times sooner, which squeezes the graph horizontally.", m, m),
+			q:           fmt.Sprintf("O gráfico de y = f(%dx) é o gráfico de y = f(x)...", m),
+			correct:     fmt.Sprintf("comprimido horizontalmente por um fator de %d", m),
+			distractors: algDistinct(fmt.Sprintf("comprimido horizontalmente por um fator de %d", m), fmt.Sprintf("esticado horizontalmente por um fator de %d", m), fmt.Sprintf("comprimido verticalmente por um fator de %d", m), fmt.Sprintf("deslocado %d unidades para a direita", m)),
+			reason:      fmt.Sprintf("Multiplicar a entrada por %d faz cada saída ocorrer %d vezes mais cedo, o que comprime o gráfico horizontalmente.", m, m),
 		},
 		{
-			q:           fmt.Sprintf("The graph of y = f(x) - %d is the graph of y = f(x)...", k),
-			correct:     fmt.Sprintf("shifted down %d units", k),
-			distractors: algDistinct(fmt.Sprintf("shifted down %d units", k), fmt.Sprintf("shifted up %d units", k), fmt.Sprintf("shifted left %d units", k), fmt.Sprintf("stretched vertically by a factor of %d", k)),
-			reason:      fmt.Sprintf("Subtracting %d outside the function lowers every output by %d, so the graph moves down.", k, k),
+			q:           fmt.Sprintf("O gráfico de y = f(x) - %d é o gráfico de y = f(x)...", k),
+			correct:     fmt.Sprintf("deslocado %d unidades para baixo", k),
+			distractors: algDistinct(fmt.Sprintf("deslocado %d unidades para baixo", k), fmt.Sprintf("deslocado %d unidades para cima", k), fmt.Sprintf("deslocado %d unidades para a esquerda", k), fmt.Sprintf("esticado verticalmente por um fator de %d", k)),
+			reason:      fmt.Sprintf("Subtrair %d fora da função diminui cada saída em %d, então o gráfico se move para baixo.", k, k),
 		},
 	}
 }

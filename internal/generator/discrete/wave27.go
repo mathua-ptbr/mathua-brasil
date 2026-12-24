@@ -127,7 +127,7 @@ func (g *w27Gen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	case "nonconstructive":
 		return w27Nonconstructive(kp)
 	}
-	return w27P(kp, "What is 2 + 2? (enter a number)", "4", "2 + 2 = 4.", nil)
+	return w27P(kp, "Quanto é 2 + 2? (digite um número)", "4", "2 + 2 = 4.", nil)
 }
 
 func w27N(lo, hi int) int { return lo + rand.Intn(hi-lo+1) }
@@ -166,11 +166,11 @@ func w27QuickSort(o int) generator.Problem {
 	w27I(f, "n", n)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("Quicksort's worst case on %d elements compares every pair. How many comparisons is that?", n), strconv.Itoa(n*(n-1)/2), "Every pair is compared once.", f)
+		return w27P(o, fmt.Sprintf("O pior caso do quicksort em %d elementos compara cada par. Quantas comparações são essas?", n), strconv.Itoa(n*(n-1)/2), "Cada par é comparado uma vez.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("Balanced quicksort on %d elements recurses to what base-two depth?", n), strconv.Itoa(w27CeilLog2(n)), "Halving until one element remains.", f)
+		return w27P(o, fmt.Sprintf("O quicksort balanceado em %d elementos recursa até qual profundidade na base dois?", n), strconv.Itoa(w27CeilLog2(n)), "Dividindo pela metade até restar um elemento.", f)
 	default:
-		return w27P(o, fmt.Sprintf("Quicksort's worst-case recursion on %d elements has what stack depth?", n), strconv.Itoa(n), "The worst case removes one element per level.", f)
+		return w27P(o, fmt.Sprintf("A recursão do pior caso do quicksort em %d elementos tem qual profundidade de pilha?", n), strconv.Itoa(n), "O pior caso remove um elemento por nível.", f)
 	}
 }
 
@@ -180,11 +180,11 @@ func w27MergeSort(o int) generator.Problem {
 	w27I(f, "n", n)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("Merge sort on %d elements has how many levels of halving?", n), strconv.Itoa(w27CeilLog2(n)), "Each level halves the problem size.", f)
+		return w27P(o, fmt.Sprintf("O mergesort em %d elementos tem quantos níveis de divisão pela metade?", n), strconv.Itoa(w27CeilLog2(n)), "Cada nível divide o tamanho do problema pela metade.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("Merge sort on %d elements performs how many merges in total?", n), strconv.Itoa(n-1), "Each merge reduces the number of runs by one.", f)
+		return w27P(o, fmt.Sprintf("O mergesort em %d elementos realiza quantas intercalações no total?", n), strconv.Itoa(n-1), "Cada intercalação reduz o número de sequências em um.", f)
 	default:
-		return w27P(o, fmt.Sprintf("Merge sort on %d elements copies how many elements per level?", n), strconv.Itoa(n), "Every level touches every element once.", f)
+		return w27P(o, fmt.Sprintf("O mergesort em %d elementos copia quantos elementos por nível?", n), strconv.Itoa(n), "Cada nível percorre todos os elementos uma vez.", f)
 	}
 }
 
@@ -194,11 +194,11 @@ func w27BinarySearch(o int) generator.Problem {
 	w27I(f, "n", n)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("Binary search over %d sorted items needs at most how many comparisons?", n), strconv.Itoa(w27CeilLog2(n)), "Each comparison halves the interval.", f)
+		return w27P(o, fmt.Sprintf("A busca binária em %d itens ordenados precisa de no máximo quantas comparações?", n), strconv.Itoa(w27CeilLog2(n)), "Cada comparação divide o intervalo pela metade.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("A binary search halves an interval of %d items. How many halvings are needed in the worst case?", n), strconv.Itoa(w27CeilLog2(n)), "The interval shrinks to one item.", f)
+		return w27P(o, fmt.Sprintf("Uma busca binária divide pela metade um intervalo de %d itens. Quantas divisões pela metade são necessárias no pior caso?", n), strconv.Itoa(w27CeilLog2(n)), "O intervalo se reduz a um único item.", f)
 	default:
-		return w27P(o, fmt.Sprintf("Binary search on an array of %d items may return which largest index?", n), strconv.Itoa(n-1), "Indices start at zero.", f)
+		return w27P(o, fmt.Sprintf("A busca binária em um vetor de %d itens pode retornar qual maior índice?", n), strconv.Itoa(n-1), "Os índices começam em zero.", f)
 	}
 }
 
@@ -210,11 +210,11 @@ func w27Dijkstra(o int) generator.Problem {
 	w27I(f, "m", m)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("Dijkstra's algorithm has %d vertices to finalise. How many vertices are extracted?", n), strconv.Itoa(n), "Every vertex is extracted once.", f)
+		return w27P(o, fmt.Sprintf("O algoritmo de Dijkstra tem %d vértices para finalizar. Quantos vértices são extraídos?", n), strconv.Itoa(n), "Cada vértice é extraído uma vez.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("A graph processed by Dijkstra has %d edges. How many edge relaxations may it attempt?", m), strconv.Itoa(m), "Each edge is relaxed from its settled endpoint.", f)
+		return w27P(o, fmt.Sprintf("Um grafo processado por Dijkstra tem %d arestas. Quantos relaxamentos de aresta ele pode tentar?", m), strconv.Itoa(m), "Cada aresta é relaxada a partir de seu extremo já fixado.", f)
 	default:
-		return w27P(o, fmt.Sprintf("Dijkstra's algorithm settles %d vertices one at a time. How many settlement steps are there?", n), strconv.Itoa(n), "One step per vertex.", f)
+		return w27P(o, fmt.Sprintf("O algoritmo de Dijkstra fixa %d vértices um de cada vez. Quantos passos de fixação existem?", n), strconv.Itoa(n), "Um passo por vértice.", f)
 	}
 }
 
@@ -224,11 +224,11 @@ func w27Huffman(o int) generator.Problem {
 	w27I(f, "n", n)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("A Huffman code has %d symbols. How many leaf nodes does its tree have?", n), strconv.Itoa(n), "One leaf per symbol.", f)
+		return w27P(o, fmt.Sprintf("Um código de Huffman tem %d símbolos. Quantos nós folha tem sua árvore?", n), strconv.Itoa(n), "Uma folha por símbolo.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("A Huffman tree with %d leaves has how many internal nodes?", n), strconv.Itoa(n-1), "A binary tree with L leaves has L-1 internal nodes.", f)
+		return w27P(o, fmt.Sprintf("Uma árvore de Huffman com %d folhas tem quantos nós internos?", n), strconv.Itoa(n-1), "Uma árvore binária com L folhas tem L-1 nós internos.", f)
 	default:
-		return w27P(o, fmt.Sprintf("A Huffman tree with %d leaves has how many nodes in total?", n), strconv.Itoa(2*n-1), "Leaves plus internal nodes.", f)
+		return w27P(o, fmt.Sprintf("Uma árvore de Huffman com %d folhas tem quantos nós no total?", n), strconv.Itoa(2*n-1), "Folhas mais nós internos.", f)
 	}
 }
 
@@ -240,11 +240,11 @@ func w27Backtracking(o int) generator.Problem {
 	w27I(f, "k", k)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("Backtracking searches a decision tree of depth %d. How deep is the recursion?", n), strconv.Itoa(n), "One level per decision.", f)
+		return w27P(o, fmt.Sprintf("O backtracking busca em uma árvore de decisão de profundidade %d. Qual é a profundidade da recursão?", n), strconv.Itoa(n), "Um nível por decisão.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("A search tree has depth %d and %d choices per level. How many leaves does it have?", n, k), strconv.Itoa(w27Pow(k, n)), "Each level multiplies the leaves.", f)
+		return w27P(o, fmt.Sprintf("Uma árvore de busca tem profundidade %d e %d escolhas por nível. Quantas folhas ela tem?", n, k), strconv.Itoa(w27Pow(k, n)), "Cada nível multiplica as folhas.", f)
 	default:
-		return w27P(o, fmt.Sprintf("A decision point offers %d choices. How many branches leave it?", k), strconv.Itoa(k), "One branch per choice.", f)
+		return w27P(o, fmt.Sprintf("Um ponto de decisão oferece %d escolhas. Quantos ramos saem dele?", k), strconv.Itoa(k), "Um ramo por escolha.", f)
 	}
 }
 
@@ -254,11 +254,11 @@ func w27BranchBound(o int) generator.Problem {
 	w27I(f, "n", n)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("Branch and bound explores a tree of depth %d and prunes one branch per level. How many levels are explored?", n), strconv.Itoa(n), "Every level is visited before pruning.", f)
+		return w27P(o, fmt.Sprintf("O branch and bound explora uma árvore de profundidade %d e poda um ramo por nível. Quantos níveis são explorados?", n), strconv.Itoa(n), "Cada nível é visitado antes da poda.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("A branch-and-bound node has %d children. How many bounds are evaluated?", n), strconv.Itoa(n), "One bound per child.", f)
+		return w27P(o, fmt.Sprintf("Um nó de branch-and-bound tem %d filhos. Quantos limitantes são avaliados?", n), strconv.Itoa(n), "Um limitante por filho.", f)
 	default:
-		return w27P(o, fmt.Sprintf("A bound prunes a subtree at depth %d. What is the smallest number of nodes that bound can remove?", n), "1", "A pruned subtree contains its root.", f)
+		return w27P(o, fmt.Sprintf("Um limitante poda uma subárvore na profundidade %d. Qual é o menor número de nós que esse limitante pode remover?", n), "1", "Uma subárvore podada contém sua raiz.", f)
 	}
 }
 
@@ -272,11 +272,11 @@ func w27Convolutional(o int) generator.Problem {
 	w27I(f, "k", k)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("A convolutional code has constraint length %d. How many input bits influence one output window?", k), strconv.Itoa(k), "The constraint length counts the window.", f)
+		return w27P(o, fmt.Sprintf("Um código convolucional tem comprimento de restrição %d. Quantos bits de entrada influenciam uma janela de saída?", k), strconv.Itoa(k), "O comprimento de restrição conta a janela.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("A convolutional encoder has memory %d. How many previous input bits are retained?", k), strconv.Itoa(k), "Memory is the number of stored bits.", f)
+		return w27P(o, fmt.Sprintf("Um codificador convolucional tem memória %d. Quantos bits de entrada anteriores são retidos?", k), strconv.Itoa(k), "Memória é o número de bits armazenados.", f)
 	default:
-		return w27P(o, fmt.Sprintf("An encoder with %d memory bits has how many states?", k), strconv.Itoa(w27Pow(2, k)), "Each memory bit doubles the states.", f)
+		return w27P(o, fmt.Sprintf("Um codificador com %d bits de memória tem quantos estados?", k), strconv.Itoa(w27Pow(2, k)), "Cada bit de memória dobra os estados.", f)
 	}
 }
 
@@ -288,11 +288,11 @@ func w27LDPC(o int) generator.Problem {
 	w27I(f, "m", m)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("An LDPC code has %d parity-check rows. How many checks are performed?", m), strconv.Itoa(m), "One check per row.", f)
+		return w27P(o, fmt.Sprintf("Um código LDPC tem %d linhas de verificação de paridade. Quantas verificações são realizadas?", m), strconv.Itoa(m), "Uma verificação por linha.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("A code of block length %d has %d parity checks. How many information bits remain?", n, m), strconv.Itoa(n-m), "Information bits are the block length minus the checks.", f)
+		return w27P(o, fmt.Sprintf("Um código de comprimento de bloco %d tem %d verificações de paridade. Quantos bits de informação restam?", n, m), strconv.Itoa(n-m), "Os bits de informação são o comprimento do bloco menos as verificações.", f)
 	default:
-		return w27P(o, fmt.Sprintf("A parity-check matrix has %d rows. How many parity equations does it represent?", m), strconv.Itoa(m), "One equation per row.", f)
+		return w27P(o, fmt.Sprintf("Uma matriz de verificação de paridade tem %d linhas. Quantas equações de paridade ela representa?", m), strconv.Itoa(m), "Uma equação por linha.", f)
 	}
 }
 
@@ -304,11 +304,11 @@ func w27BCH(o int) generator.Problem {
 	w27I(f, "n", n)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("A BCH code corrects %d errors. How many errors may it correct per block?", t), strconv.Itoa(t), "The design distance gives the correction count.", f)
+		return w27P(o, fmt.Sprintf("Um código BCH corrige %d erros. Quantos erros ele pode corrigir por bloco?", t), strconv.Itoa(t), "A distância de projeto fornece a quantidade de correção.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("A BCH code with designed distance %d uses how many parity symbols at minimum?", 2*t+1), strconv.Itoa(2*t), "The minimum distance exceeds twice the correction count.", f)
+		return w27P(o, fmt.Sprintf("Um código BCH com distância de projeto %d usa quantos símbolos de paridade no mínimo?", 2*t+1), strconv.Itoa(2*t), "A distância mínima excede o dobro da quantidade de correção.", f)
 	default:
-		return w27P(o, fmt.Sprintf("A BCH code has block length %d. How many symbols are in one block?", n), strconv.Itoa(n), "The block length counts the symbols.", f)
+		return w27P(o, fmt.Sprintf("Um código BCH tem comprimento de bloco %d. Quantos símbolos há em um bloco?", n), strconv.Itoa(n), "O comprimento do bloco conta os símbolos.", f)
 	}
 }
 
@@ -320,11 +320,11 @@ func w27Singleton(o int) generator.Problem {
 	w27I(f, "k", k)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("The Singleton bound for a code of length %d with %d information symbols gives distance at most what value?", n, k), strconv.Itoa(n-k+1), "The bound is n-k+1.", f)
+		return w27P(o, fmt.Sprintf("A cota de Singleton para um código de comprimento %d com %d símbolos de informação dá distância no máximo igual a qual valor?", n, k), strconv.Itoa(n-k+1), "A cota é n-k+1.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("A code of length %d carries %d information symbols. How many redundant symbols does it have?", n, k), strconv.Itoa(n-k), "Redundancy is the difference.", f)
+		return w27P(o, fmt.Sprintf("Um código de comprimento %d carrega %d símbolos de informação. Quantos símbolos redundantes ele tem?", n, k), strconv.Itoa(n-k), "A redundância é a diferença.", f)
 	default:
-		return w27P(o, fmt.Sprintf("An MDS code of length %d meets the Singleton bound with equality. How many symbols separate the distance from the redundancy?", n), "1", "Distance equals redundancy plus one.", f)
+		return w27P(o, fmt.Sprintf("Um código MDS de comprimento %d atinge a cota de Singleton com igualdade. Quantos símbolos separam a distância da redundância?", n), "1", "A distância é igual à redundância mais um.", f)
 	}
 }
 
@@ -334,11 +334,11 @@ func w27Space(o int) generator.Problem {
 	w27I(f, "n", n)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("An algorithm stores %d values. How many cells does its working memory use?", n), strconv.Itoa(n), "One cell per value.", f)
+		return w27P(o, fmt.Sprintf("Um algoritmo armazena %d valores. Quantas células sua memória de trabalho usa?", n), strconv.Itoa(n), "Uma célula por valor.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("A logarithmic-space algorithm runs on an input of size %d. What is the base-two logarithm rounded up?", n), strconv.Itoa(w27CeilLog2(n)), "Logarithmic space counts bits.", f)
+		return w27P(o, fmt.Sprintf("Um algoritmo de espaço logarítmico executa sobre uma entrada de tamanho %d. Qual é o logaritmo na base dois arredondado para cima?", n), strconv.Itoa(w27CeilLog2(n)), "O espaço logarítmico conta bits.", f)
 	default:
-		return w27P(o, fmt.Sprintf("An input of %d bits is read once. How many input bits must be stored?", n), strconv.Itoa(n), "Streaming algorithms keep the input only once.", f)
+		return w27P(o, fmt.Sprintf("Uma entrada de %d bits é lida uma vez. Quantos bits de entrada devem ser armazenados?", n), strconv.Itoa(n), "Algoritmos de streaming mantêm a entrada apenas uma vez.", f)
 	}
 }
 
@@ -348,11 +348,11 @@ func w27Hierarchy(o int) generator.Problem {
 	w27I(f, "n", n)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("The time hierarchy theorem compares time %d with time %d log %d. How many logarithmic factors are added?", n, n, n), "1", "One logarithmic factor separates the classes.", f)
+		return w27P(o, fmt.Sprintf("O teorema da hierarquia de tempo compara o tempo %d com o tempo %d log %d. Quantos fatores logarítmicos são adicionados?", n, n, n), "1", "Um fator logarítmico separa as classes.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("The time hierarchy theorem separates two time classes at input size %d. How many classes does it compare?", n), "2", "The theorem compares a smaller and a larger time class.", f)
+		return w27P(o, fmt.Sprintf("O teorema da hierarquia de tempo separa duas classes de tempo no tamanho de entrada %d. Quantas classes ele compara?", n), "2", "O teorema compara uma classe de tempo menor e uma maior.", f)
 	default:
-		return w27P(o, fmt.Sprintf("A separation at input size %d is strict when the larger bound exceeds the smaller. Enter 1 when the classes are distinct.", n), "1", "More time buys strictly more problems.", f)
+		return w27P(o, fmt.Sprintf("Uma separação no tamanho de entrada %d é estrita quando o limite maior excede o menor. Digite 1 quando as classes são distintas.", n), "1", "Mais tempo compra estritamente mais problemas.", f)
 	}
 }
 
@@ -362,11 +362,11 @@ func w27CoNP(o int) generator.Problem {
 	w27I(f, "n", n)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("A language in coNP has complements whose certificates are checked for %d inputs. How many languages are complemented?", n), strconv.Itoa(n), "One complement per language.", f)
+		return w27P(o, fmt.Sprintf("Uma linguagem em coNP tem complementos cujos certificados são verificados para %d entradas. Quantas linguagens são complementadas?", n), strconv.Itoa(n), "Um complemento por linguagem.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("A coNP certificate for an input of size %d is verified in how many passes over the certificate?", n), "1", "Verification is one polynomial pass.", f)
+		return w27P(o, fmt.Sprintf("Um certificado coNP para uma entrada de tamanho %d é verificado em quantas passagens sobre o certificado?", n), "1", "A verificação é uma passagem polinomial.", f)
 	default:
-		return w27P(o, fmt.Sprintf("coNP is the complement class of NP for an input of size %d. How many classes are paired in that definition?", n), "2", "NP and coNP are two classes.", f)
+		return w27P(o, fmt.Sprintf("coNP é a classe complementar de NP para uma entrada de tamanho %d. Quantas classes são emparelhadas nessa definição?", n), "2", "NP e coNP são duas classes.", f)
 	}
 }
 
@@ -378,11 +378,11 @@ func w27PSPACE(o int) generator.Problem {
 	w27I(f, "n", n)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("A polynomial-space machine uses n to the power %d cells on input size %d. What is the exponent?", k, n), strconv.Itoa(k), "The exponent is fixed.", f)
+		return w27P(o, fmt.Sprintf("Uma máquina de espaço polinomial usa n elevado a %d células sobre entrada de tamanho %d. Qual é o expoente?", k, n), strconv.Itoa(k), "O expoente é fixo.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("A quantified Boolean formula with %d quantifier alternations is evaluated in polynomial space. How many alternation types are there?", k), "2", "Quantifiers are universal or existential.", f)
+		return w27P(o, fmt.Sprintf("Uma fórmula booleana quantificada com %d alternâncias de quantificadores é avaliada em espaço polinomial. Quantos tipos de alternância existem?", k), "2", "Os quantificadores são universais ou existenciais.", f)
 	default:
-		return w27P(o, fmt.Sprintf("A PSPACE computation on input size %d has a polynomial bound of degree %d. How many terms can the polynomial have at most?", n, k), strconv.Itoa(k+1), "A degree k polynomial has k+1 coefficients.", f)
+		return w27P(o, fmt.Sprintf("Uma computação em PSPACE com tamanho de entrada %d tem um limite polinomial de grau %d. Quantos termos o polinômio pode ter no máximo?", n, k), strconv.Itoa(k+1), "Um polinômio de grau k tem k+1 coeficientes.", f)
 	}
 }
 
@@ -394,11 +394,11 @@ func w27Approx(o int) generator.Problem {
 	w27I(f, "n", n)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("An approximation guarantee is a factor of %d. What factor multiplies the optimum?", r), strconv.Itoa(r), "The guarantee is the ratio.", f)
+		return w27P(o, fmt.Sprintf("Uma garantia de aproximação é um fator de %d. Qual fator multiplica o ótimo?", r), strconv.Itoa(r), "A garantia é a razão.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("A 2-approximation on an instance with %d items returns a value within what factor of optimal?", n), "2", "The factor is fixed by the algorithm.", f)
+		return w27P(o, fmt.Sprintf("Uma 2-aproximação em uma instância com %d itens retorna um valor dentro de qual fator do ótimo?", n), "2", "O fator é fixado pelo algoritmo.", f)
 	default:
-		return w27P(o, fmt.Sprintf("A scheme with approximation ratio %d is run on %d instances. How many ratios are computed?", n, n), strconv.Itoa(n), "One ratio per instance.", f)
+		return w27P(o, fmt.Sprintf("Um esquema com razão de aproximação %d é executado em %d instâncias. Quantas razões são calculadas?", n, n), strconv.Itoa(n), "Uma razão por instância.", f)
 	}
 }
 
@@ -410,11 +410,11 @@ func w27FPT(o int) generator.Problem {
 	w27I(f, "n", n)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("An FPT algorithm runs in f(k) n^c with parameter %d. What is the parameter value?", k), strconv.Itoa(k), "The parameter is k.", f)
+		return w27P(o, fmt.Sprintf("Um algoritmo FPT é executado em f(k) n^c com parâmetro %d. Qual é o valor do parâmetro?", k), strconv.Itoa(k), "O parâmetro é k.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("An FPT runtime of f(%d) n^c confines the exponential cost to the parameter. What is the parameter?", k), strconv.Itoa(k), "The exponent is a function of k.", f)
+		return w27P(o, fmt.Sprintf("Um tempo de execução FPT de f(%d) n^c confina o custo exponencial ao parâmetro. Qual é o parâmetro?", k), strconv.Itoa(k), "O expoente é uma função de k.", f)
 	default:
-		return w27P(o, fmt.Sprintf("An FPT algorithm on %d vertices with parameter %d has polynomial degree c. How many constant factors multiply the polynomial?", n, k), "1", "The polynomial factor is n to a constant power.", f)
+		return w27P(o, fmt.Sprintf("Um algoritmo FPT em %d vértices com parâmetro %d tem grau polinomial c. Quantos fatores constantes multiplicam o polinômio?", n, k), "1", "O fator polinomial é n elevado a uma potência constante.", f)
 	}
 }
 
@@ -424,11 +424,11 @@ func w27Homogeneous(o int) generator.Problem {
 	w27I(f, "k", k)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("A homogeneous linear recurrence has %d previous terms. What is its order?", k), strconv.Itoa(k), "The order counts the previous terms.", f)
+		return w27P(o, fmt.Sprintf("Uma relação de recorrência linear homogênea tem %d termos anteriores. Qual é a sua ordem?", k), strconv.Itoa(k), "A ordem conta os termos anteriores.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("A homogeneous recurrence of order %d needs how many initial conditions?", k), strconv.Itoa(k), "One condition per order.", f)
+		return w27P(o, fmt.Sprintf("Uma recorrência homogênea de ordem %d precisa de quantas condições iniciais?", k), strconv.Itoa(k), "Uma condição por ordem.", f)
 	default:
-		return w27P(o, fmt.Sprintf("A homogeneous recurrence of order %d has a characteristic polynomial of what degree?", k), strconv.Itoa(k), "The characteristic degree equals the order.", f)
+		return w27P(o, fmt.Sprintf("Uma recorrência homogênea de ordem %d tem um polinômio característico de qual grau?", k), strconv.Itoa(k), "O grau característico é igual à ordem.", f)
 	}
 }
 
@@ -440,11 +440,11 @@ func w27Characteristic(o int) generator.Problem {
 	w27I(f, "m", m)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("A characteristic polynomial has %d distinct roots. How many independent exponential solutions does it give?", r), strconv.Itoa(r), "One solution per distinct root.", f)
+		return w27P(o, fmt.Sprintf("Um polinômio característico tem %d raízes distintas. Quantas soluções exponenciais independentes ele fornece?", r), strconv.Itoa(r), "Uma solução por raiz distinta.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("A root of multiplicity %d contributes a polynomial factor of what degree?", m), strconv.Itoa(m-1), "Multiplicity m gives degree m-1.", f)
+		return w27P(o, fmt.Sprintf("Uma raiz de multiplicidade %d contribui com um fator polinomial de qual grau?", m), strconv.Itoa(m-1), "A multiplicidade m dá grau m-1.", f)
 	default:
-		return w27P(o, fmt.Sprintf("A characteristic polynomial of degree %d has how many roots counted with multiplicity?", r), strconv.Itoa(r), "Degree counts roots with multiplicity.", f)
+		return w27P(o, fmt.Sprintf("Um polinômio característico de grau %d tem quantas raízes contadas com multiplicidade?", r), strconv.Itoa(r), "O grau conta as raízes com multiplicidade.", f)
 	}
 }
 
@@ -456,11 +456,11 @@ func w27Nonhomogeneous(o int) generator.Problem {
 	w27I(f, "d", d)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("A nonhomogeneous recurrence of order %d has how many particular solutions in its general solution?", k), "1", "One particular solution is added to the homogeneous part.", f)
+		return w27P(o, fmt.Sprintf("Uma recorrência não homogênea de ordem %d tem quantas soluções particulares em sua solução geral?", k), "1", "Uma solução particular é adicionada à parte homogênea.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("The homogeneous part of a recurrence has order %d. How many arbitrary constants does it contain?", k), strconv.Itoa(k), "One constant per order.", f)
+		return w27P(o, fmt.Sprintf("A parte homogênea de uma recorrência tem ordem %d. Quantas constantes arbitrárias ela contém?", k), strconv.Itoa(k), "Uma constante por ordem.", f)
 	default:
-		return w27P(o, fmt.Sprintf("A forcing term is a polynomial of degree %d. How many coefficients does the trial solution have?", d), strconv.Itoa(d+1), "A degree d polynomial has d+1 coefficients.", f)
+		return w27P(o, fmt.Sprintf("Um termo forçante é um polinômio de grau %d. Quantos coeficientes tem a solução tentativa?", d), strconv.Itoa(d+1), "Um polinômio de grau d tem d+1 coeficientes.", f)
 	}
 }
 
@@ -470,11 +470,11 @@ func w27Zeckendorf(o int) generator.Problem {
 	w27I(f, "n", n)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("A Zeckendorf representation uses %d Fibonacci numbers. How many summands are there?", n), strconv.Itoa(n), "One summand per chosen number.", f)
+		return w27P(o, fmt.Sprintf("Uma representação de Zeckendorf usa %d números de Fibonacci. Quantas parcelas existem?", n), strconv.Itoa(n), "Uma parcela por número escolhido.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("A Zeckendorf representation of %d uses non-consecutive Fibonacci numbers. How many consecutive pairs may appear?", n), "0", "No two chosen numbers are adjacent.", f)
+		return w27P(o, fmt.Sprintf("Uma representação de Zeckendorf de %d usa números de Fibonacci não consecutivos. Quantos pares consecutivos podem aparecer?", n), "0", "Dois números escolhidos não são adjacentes.", f)
 	default:
-		return w27P(o, fmt.Sprintf("Every positive integer at most %d has how many Zeckendorf representations?", n), "1", "The representation is unique.", f)
+		return w27P(o, fmt.Sprintf("Todo inteiro positivo no máximo %d tem quantas representações de Zeckendorf?", n), "1", "A representação é única.", f)
 	}
 }
 
@@ -484,11 +484,11 @@ func w27ContinuedFraction(o int) generator.Problem {
 	w27I(f, "n", n)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("A continued fraction is truncated after %d terms. How many convergents does the truncation produce?", n), strconv.Itoa(n), "One convergent per term.", f)
+		return w27P(o, fmt.Sprintf("Uma fração continuada é truncada após %d termos. Quantos convergentes o truncamento produz?", n), strconv.Itoa(n), "Um convergente por termo.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("A continued fraction has %d partial quotients. How many partial quotients are recorded?", n), strconv.Itoa(n), "One quotient per term.", f)
+		return w27P(o, fmt.Sprintf("Uma fração continuada tem %d quocientes parciais. Quantos quocientes parciais são registrados?", n), strconv.Itoa(n), "Um quociente por termo.", f)
 	default:
-		return w27P(o, fmt.Sprintf("Consecutive convergents of a continued fraction with %d terms have a determinant of what absolute value?", n), "1", "The determinant identity gives one.", f)
+		return w27P(o, fmt.Sprintf("Convergentes consecutivos de uma fração continuada com %d termos têm determinante de qual valor absoluto?", n), "1", "A identidade do determinante dá um.", f)
 	}
 }
 
@@ -500,11 +500,11 @@ func w27Ackermann(o int) generator.Problem {
 	w27I(f, "n", n)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("The Ackermann function A(%d,%d) is defined by how many recursive branches?", m, n), "2", "One branch reduces the first argument, one the second.", f)
+		return w27P(o, fmt.Sprintf("A função de Ackermann A(%d,%d) é definida por quantos ramos recursivos?", m, n), "2", "Um ramo reduz o primeiro argumento, outro o segundo.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("The Ackermann function A(%d,%d) takes how many arguments?", m, n), "2", "Ackermann is a two-argument function.", f)
+		return w27P(o, fmt.Sprintf("A função de Ackermann A(%d,%d) recebe quantos argumentos?", m, n), "2", "Ackermann é uma função de dois argumentos.", f)
 	default:
-		return w27P(o, fmt.Sprintf("Evaluating A(%d,%d) nests calls until the first argument reaches zero. What value of the first argument ends the recursion?", m, n), "0", "The base case has first argument zero.", f)
+		return w27P(o, fmt.Sprintf("Avaliar A(%d,%d) aninha chamadas até o primeiro argumento chegar a zero. Qual valor do primeiro argumento encerra a recursão?", m, n), "0", "O caso base tem primeiro argumento zero.", f)
 	}
 }
 
@@ -516,11 +516,11 @@ func w27Cardinality(o int) generator.Problem {
 	w27I(f, "m", m)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("A finite set has %d elements. How many subsets does it have?", n), strconv.Itoa(w27Pow(2, n)), "Each element is in or out.", f)
+		return w27P(o, fmt.Sprintf("Um conjunto finito tem %d elementos. Quantos subconjuntos ele tem?", n), strconv.Itoa(w27Pow(2, n)), "Cada elemento está dentro ou fora.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("Set A has %d elements and set B has %d. How many ordered pairs does A times B contain?", n, m), strconv.Itoa(n*m), "Multiply the sizes.", f)
+		return w27P(o, fmt.Sprintf("O conjunto A tem %d elementos e o conjunto B tem %d. Quantos pares ordenados A vezes B contém?", n, m), strconv.Itoa(n*m), "Multiplique os tamanhos.", f)
 	default:
-		return w27P(o, fmt.Sprintf("A finite set has %d elements. What is its cardinality?", n), strconv.Itoa(n), "Cardinality counts the elements.", f)
+		return w27P(o, fmt.Sprintf("Um conjunto finito tem %d elementos. Qual é a sua cardinalidade?", n), strconv.Itoa(n), "A cardinalidade conta os elementos.", f)
 	}
 }
 
@@ -532,11 +532,11 @@ func w27Cartesian(o int) generator.Problem {
 	w27I(f, "m", m)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("A product set is built from sets of sizes %d and %d. How many pairs does it contain?", n, m), strconv.Itoa(n*m), "The product has n times m pairs.", f)
+		return w27P(o, fmt.Sprintf("Um conjunto produto é construído a partir de conjuntos de tamanhos %d e %d. Quantos pares ele contém?", n, m), strconv.Itoa(n*m), "O produto tem n vezes m pares.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("An ordered pair built from a set of size %d has how many coordinates?", n), "2", "A pair has two coordinates.", f)
+		return w27P(o, fmt.Sprintf("Um par ordenado construído a partir de um conjunto de tamanho %d tem quantas coordenadas?", n), "2", "Um par tem duas coordenadas.", f)
 	default:
-		return w27P(o, fmt.Sprintf("The power set of a product of size %d has how many members?", n*m), strconv.Itoa(w27Pow(2, n*m)), "A set of size k has 2^k subsets.", f)
+		return w27P(o, fmt.Sprintf("O conjunto das partes de um produto de tamanho %d tem quantos membros?", n*m), strconv.Itoa(w27Pow(2, n*m)), "Um conjunto de tamanho k tem 2^k subconjuntos.", f)
 	}
 }
 
@@ -546,11 +546,11 @@ func w27Classes(o int) generator.Problem {
 	w27I(f, "k", k)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("A set is partitioned into %d equivalence classes. How many classes are there?", k), strconv.Itoa(k), "The partition lists every class.", f)
+		return w27P(o, fmt.Sprintf("Um conjunto é particionado em %d classes de equivalência. Quantas classes existem?", k), strconv.Itoa(k), "A partição lista todas as classes.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("An equivalence relation partitions its set into %d blocks. How many parts does the partition have?", k), strconv.Itoa(k), "One part per class.", f)
+		return w27P(o, fmt.Sprintf("Uma relação de equivalência particiona seu conjunto em %d blocos. Quantas partes a partição tem?", k), strconv.Itoa(k), "Uma parte por classe.", f)
 	default:
-		return w27P(o, fmt.Sprintf("Every element of a set with %d classes is related to itself. How many reflexive pairs per element?", k), "1", "Reflexivity relates an element to itself once.", f)
+		return w27P(o, fmt.Sprintf("Todo elemento de um conjunto com %d classes está relacionado consigo mesmo. Quantos pares reflexivos por elemento?", k), "1", "A reflexividade relaciona um elemento consigo mesmo uma vez.", f)
 	}
 }
 
@@ -560,11 +560,11 @@ func w27Lattice(o int) generator.Problem {
 	w27I(f, "n", n)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("A lattice has %d elements. How many elements belong to it?", n), strconv.Itoa(n), "The order is the element count.", f)
+		return w27P(o, fmt.Sprintf("Um reticulado tem %d elementos. Quantos elementos pertencem a ele?", n), strconv.Itoa(n), "A ordem é a contagem de elementos.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("Each pair in a lattice of %d elements has a join and a meet. How many binary operations does that define?", n), "2", "Join and meet are two operations.", f)
+		return w27P(o, fmt.Sprintf("Cada par em um reticulado de %d elementos tem um ínfimo e um supremo. Quantas operações binárias isso define?", n), "2", "Ínfimo e supremo são duas operações.", f)
 	default:
-		return w27P(o, fmt.Sprintf("A bounded lattice has %d bounds. How many bounds are there?", n), "2", "A bottom and a top.", f)
+		return w27P(o, fmt.Sprintf("Um reticulado limitado tem %d limites. Quantos limites existem?", n), "2", "Um mínimo e um máximo.", f)
 	}
 }
 
@@ -574,11 +574,11 @@ func w27Invariant(o int) generator.Problem {
 	w27I(f, "n", n)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("A loop invariant is checked before and after each of %d iterations. How many checks does that make?", n), strconv.Itoa(2*n), "Two checks per iteration.", f)
+		return w27P(o, fmt.Sprintf("Um invariante de laço é verificado antes e depois de cada uma das %d iterações. Quantas verificações isso faz?", n), strconv.Itoa(2*n), "Duas verificações por iteração.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("A loop invariant holds initially and after every one of %d iterations. How many invariant states are proved?", n+1), strconv.Itoa(n+1), "The initial state plus one per iteration.", f)
+		return w27P(o, fmt.Sprintf("Um invariante de laço vale inicialmente e após cada uma das %d iterações. Quantos estados invariantes são provados?", n+1), strconv.Itoa(n+1), "O estado inicial mais um por iteração.", f)
 	default:
-		return w27P(o, fmt.Sprintf("An invariant is preserved by each of %d loop bodies. How many preservation steps are proved?", n), strconv.Itoa(n), "One step per iteration.", f)
+		return w27P(o, fmt.Sprintf("Um invariante é preservado por cada um dos %d corpos de laço. Quantos passos de preservação são provados?", n), strconv.Itoa(n), "Um passo por iteração.", f)
 	}
 }
 
@@ -588,11 +588,11 @@ func w27Diagonal(o int) generator.Problem {
 	w27I(f, "n", n)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("Cantor's diagonal argument changes the %d-th digit of the %d-th listed number. How many digits are inspected?", n, n), strconv.Itoa(n), "One digit per listed number.", f)
+		return w27P(o, fmt.Sprintf("O argumento diagonal de Cantor altera o %d-ésimo dígito do %d-ésimo número listado. Quantos dígitos são inspecionados?", n, n), strconv.Itoa(n), "Um dígito por número listado.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("The diagonal construction differs from a listing of %d numbers at how many positions?", n), strconv.Itoa(n), "It differs at every diagonal position.", f)
+		return w27P(o, fmt.Sprintf("A construção diagonal difere de uma listagem de %d números em quantas posições?", n), strconv.Itoa(n), "Ela difere em todas as posições diagonais.", f)
 	default:
-		return w27P(o, fmt.Sprintf("Cantor's argument with %d listed numbers shows the reals cannot be listed. Enter 1 when the reals are uncountable.", n), "1", "No listing exhausts the reals.", f)
+		return w27P(o, fmt.Sprintf("O argumento de Cantor com %d números listados mostra que os reais não podem ser listados. Digite 1 quando os reais são não enumeráveis.", n), "1", "Nenhuma listagem esgota os reais.", f)
 	}
 }
 
@@ -602,11 +602,11 @@ func w27Descent(o int) generator.Problem {
 	w27I(f, "k", k)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("An infinite descent proof constructs a strictly decreasing sequence of %d natural numbers. How many steps may it descend?", k), strconv.Itoa(k), "It descends while remaining non-negative.", f)
+		return w27P(o, fmt.Sprintf("Uma prova por descida infinita constrói uma sequência estritamente decrescente de %d números naturais. Quantos passos ela pode descer?", k), strconv.Itoa(k), "Ela desce enquanto permanece não negativa.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("A strictly decreasing sequence of %d natural numbers has how many infinite tails?", k), "0", "Well-ordering forbids an infinite descent.", f)
+		return w27P(o, fmt.Sprintf("Uma sequência estritamente decrescente de %d números naturais tem quantas caudas infinitas?", k), "0", "A boa ordenação proíbe uma descida infinita.", f)
 	default:
-		return w27P(o, fmt.Sprintf("A descent argument reduces the counterexample after %d steps. How many steps are taken before the contradiction?", k), strconv.Itoa(k), "One reduction per step.", f)
+		return w27P(o, fmt.Sprintf("Um argumento de descida reduz o contraexemplo após %d passos. Quantos passos são dados antes da contradição?", k), strconv.Itoa(k), "Uma redução por passo.", f)
 	}
 }
 
@@ -616,11 +616,11 @@ func w27Constructive(o int) generator.Problem {
 	w27I(f, "n", n)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("A constructive proof exhibits one witness for each of %d cases. How many witnesses are produced?", n), strconv.Itoa(n), "One witness per case.", f)
+		return w27P(o, fmt.Sprintf("Uma prova construtiva exibe uma testemunha para cada um dos %d casos. Quantas testemunhas são produzidas?", n), strconv.Itoa(n), "Uma testemunha por caso.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("A constructive existence proof builds %d objects. How many objects are constructed?", n), strconv.Itoa(n), "The proof builds each object.", f)
+		return w27P(o, fmt.Sprintf("Uma prova construtiva de existência constrói %d objetos. Quantos objetos são construídos?", n), strconv.Itoa(n), "A prova constrói cada objeto.", f)
 	default:
-		return w27P(o, fmt.Sprintf("A construction runs for %d steps and returns one object. How many objects are returned?", n), "1", "The algorithm returns a single witness.", f)
+		return w27P(o, fmt.Sprintf("Uma construção executa por %d passos e retorna um objeto. Quantos objetos são retornados?", n), "1", "O algoritmo retorna uma única testemunha.", f)
 	}
 }
 
@@ -630,10 +630,10 @@ func w27Nonconstructive(o int) generator.Problem {
 	w27I(f, "n", n)
 	switch o {
 	case 1:
-		return w27P(o, fmt.Sprintf("A nonconstructive proof shows existence by contradiction over %d cases. How many witnesses are exhibited?", n), "0", "Existence is shown without a witness.", f)
+		return w27P(o, fmt.Sprintf("Uma prova não construtiva mostra a existência por contradição sobre %d casos. Quantas testemunhas são exibidas?", n), "0", "A existência é mostrada sem uma testemunha.", f)
 	case 2:
-		return w27P(o, fmt.Sprintf("A nonconstructive argument assumes the negation and derives a contradiction in %d steps. How many contradictions are derived?", n), "1", "A single contradiction suffices.", f)
+		return w27P(o, fmt.Sprintf("Um argumento não construtivo assume a negação e deriva uma contradição em %d passos. Quantas contradições são derivadas?", n), "1", "Uma única contradição é suficiente.", f)
 	default:
-		return w27P(o, fmt.Sprintf("A counting argument shows that %d objects cannot all avoid a property. How many objects must have the property at least?", n), "1", "At least one object has it.", f)
+		return w27P(o, fmt.Sprintf("Um argumento de contagem mostra que %d objetos não podem todos evitar uma propriedade. Quantos objetos devem ter a propriedade no mínimo?", n), "1", "Pelo menos um objeto a tem.", f)
 	}
 }

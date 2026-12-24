@@ -66,13 +66,13 @@ func TestProbTheoremsBatch_CognitiveScaffolding(t *testing.T) {
 			if prob.Answer == "" {
 				t.Fatalf("%s produced empty answer at difficulty %f", id, diff)
 			}
-			if !strings.Contains(prob.Explanation, "Subgoal 1:") {
+			if (!strings.Contains(prob.Explanation, "Subobjetivo 1:") && !strings.Contains(prob.Explanation, "Meta 1:")) {
 				t.Fatalf("%s missing Subgoal 1 in explanation: %s", id, prob.Explanation)
 			}
-			if !strings.Contains(prob.Explanation, "Subgoal 2:") {
+			if (!strings.Contains(prob.Explanation, "Subobjetivo 2:") && !strings.Contains(prob.Explanation, "Meta 2:")) {
 				t.Fatalf("%s missing Subgoal 2 in explanation: %s", id, prob.Explanation)
 			}
-			if !strings.Contains(prob.Explanation, "Subgoal 3:") {
+			if (!strings.Contains(prob.Explanation, "Subobjetivo 3:") && !strings.Contains(prob.Explanation, "Meta 3:")) {
 				t.Fatalf("%s missing Subgoal 3 in explanation: %s", id, prob.Explanation)
 			}
 		}

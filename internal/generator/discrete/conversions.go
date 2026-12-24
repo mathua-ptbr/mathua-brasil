@@ -60,8 +60,8 @@ func (g *starsBarsConvertedGen) Generate(ctx generator.GeneratorContext) generat
 			parts[i] = fmt.Sprintf("x_%d", i+1)
 		}
 		varSum := strings.Join(parts, " + ")
-		q = fmt.Sprintf("How many non-negative integer solutions are there to \\(%s = %d\\)? (where each \\(x_i \\ge 0\\))", varSum, n)
-		exp = fmt.Sprintf("Using stars and bars for non-negative integers, the number of solutions is \\(\\binom{n + k - 1}{k - 1} = \\binom{%d + %d - 1}{%d - 1} = \\binom{%d}{%d} = %d\\).",
+		q = fmt.Sprintf("Quantas soluções inteiras não negativas existem para \\(%s = %d\\)? (onde cada \\(x_i \\ge 0\\))", varSum, n)
+		exp = fmt.Sprintf("Usando estrelas e barras para inteiros não negativos, o número de soluções é \\(\\binom{n + k - 1}{k - 1} = \\binom{%d + %d - 1}{%d - 1} = \\binom{%d}{%d} = %d\\).",
 			n, k, k, n+k-1, k-1, ans)
 
 	case 1:
@@ -73,23 +73,23 @@ func (g *starsBarsConvertedGen) Generate(ctx generator.GeneratorContext) generat
 			parts[i] = fmt.Sprintf("x_%d", i+1)
 		}
 		varSum := strings.Join(parts, " + ")
-		q = fmt.Sprintf("How many positive integer solutions are there to \\(%s = %d\\)? (where each \\(x_i \\ge 1\\))", varSum, n)
-		exp = fmt.Sprintf("Using stars and bars for positive integers (substituting \\(y_i = x_i - 1 \\ge 0\\)), the number of solutions is \\(\\binom{n - 1}{k - 1} = \\binom{%d - 1}{%d - 1} = \\binom{%d}{%d} = %d\\).",
+		q = fmt.Sprintf("Quantas soluções inteiras positivas existem para \\(%s = %d\\)? (onde cada \\(x_i \\ge 1\\))", varSum, n)
+		exp = fmt.Sprintf("Usando estrelas e barras para inteiros positivos (substituindo \\(y_i = x_i - 1 \\ge 0\\)), o número de soluções é \\(\\binom{n - 1}{k - 1} = \\binom{%d - 1}{%d - 1} = \\binom{%d}{%d} = %d\\).",
 			n, k, n-1, k-1, ans)
 
 	case 2:
 		n = 3 + rand.Intn(int(3+ctx.Difficulty*6))
 		ans = nCr(n+k-1, k-1)
-		q = fmt.Sprintf("How many ways can %d identical balls be distributed into %d distinct boxes (boxes may be empty)?", n, k)
-		exp = fmt.Sprintf("Distributing %d identical objects into %d distinct bins with empty bins allowed corresponds to stars and bars with \\(n = %d\\) stars and \\(k - 1 = %d\\) bars: \\(\\binom{%d}{%d} = %d\\).",
+		q = fmt.Sprintf("De quantas maneiras %d bolas idênticas podem ser distribuídas em %d caixas distintas (as caixas podem ficar vazias)?", n, k)
+		exp = fmt.Sprintf("Distribuir %d objetos idênticos em %d caixas distintas com caixas vazias permitidas corresponde a estrelas e barras com \\(n = %d\\) estrelas e \\(k - 1 = %d\\) barras: \\(\\binom{%d}{%d} = %d\\).",
 			n, k, n, k-1, n+k-1, k-1, ans)
 
 	case 3:
 		posOnly = true
 		n = k + 1 + rand.Intn(int(2+ctx.Difficulty*5))
 		ans = nCr(n-1, k-1)
-		q = fmt.Sprintf("How many ways can %d identical books be distributed among %d students so that every student receives at least one book?", n, k)
-		exp = fmt.Sprintf("Giving 1 book to each of the %d students leaves %d books to distribute freely among %d students. By stars and bars, this is \\(\\binom{n - 1}{k - 1} = \\binom{%d - 1}{%d - 1} = \\binom{%d}{%d} = %d\\).",
+		q = fmt.Sprintf("De quantas maneiras %d livros idênticos podem ser distribuídos entre %d estudantes de modo que cada estudante receba pelo menos um livro?", n, k)
+		exp = fmt.Sprintf("Dar 1 livro a cada um dos %d estudantes deixa %d livros para distribuir livremente entre %d estudantes. Por estrelas e barras, isso é \\(\\binom{n - 1}{k - 1} = \\binom{%d - 1}{%d - 1} = \\binom{%d}{%d} = %d\\).",
 			k, n-k, k, n, k, n-1, k-1, ans)
 	}
 
@@ -122,8 +122,8 @@ func (g *pigeonholeConvertedGen) Generate(ctx generator.GeneratorContext) genera
 		m := 2 + rand.Intn(int(2+ctx.Difficulty*3))
 		ans := k*(m-1) + 1
 		items := []string{"socks", "marbles", "cards", "tokens"}[rand.Intn(4)]
-		q = fmt.Sprintf("A drawer contains %s of %d different colors. What is the minimum number of %s you must draw in the dark to guarantee at least %d of the same color?", items, k, items, m)
-		exp = fmt.Sprintf("By the generalized pigeonhole principle, the worst-case scenario draws \\(%d \\times (%d - 1) = %d\\) %s without any color reaching %d. Drawing one more forces a color to have %d %s: \\(%d \\times (%d - 1) + 1 = %d\\).",
+		q = fmt.Sprintf("Uma gaveta contém %s de %d cores diferentes. Qual é o número mínimo de %s que você deve retirar no escuro para garantir pelo menos %d da mesma cor?", items, k, items, m)
+		exp = fmt.Sprintf("Pelo princípio generalizado da casa dos pombos, o pior cenário retira \\(%d \\times (%d - 1) = %d\\) %s sem que nenhuma cor atinja %d. Retirar mais um força uma cor a ter %d %s: \\(%d \\times (%d - 1) + 1 = %d\\).",
 			k, m, k*(m-1), items, m, m, items, k, m, ans)
 		ansStr = strconv.Itoa(ans)
 		facts = map[string]string{
@@ -138,8 +138,8 @@ func (g *pigeonholeConvertedGen) Generate(ctx generator.GeneratorContext) genera
 		rem := 1 + rand.Intn(k-1)
 		n := mult*k + rem
 		ans := (n + k - 1) / k
-		q = fmt.Sprintf("If %d pigeons are placed into %d pigeonholes, what is the minimum number of pigeons that the most occupied pigeonhole must contain?", n, k)
-		exp = fmt.Sprintf("By the pigeonhole principle, if \\(n = %d\\) items are placed into \\(k = %d\\) boxes, at least one box must contain at least \\(\\lceil n / k \\rceil = \\lceil %d / %d \\rceil = %d\\) items.",
+		q = fmt.Sprintf("Se %d pombos são colocados em %d casas de pombos, qual é o número mínimo de pombos que a casa mais ocupada deve conter?", n, k)
+		exp = fmt.Sprintf("Pelo princípio da casa dos pombos, se \\(n = %d\\) itens são colocados em \\(k = %d\\) caixas, pelo menos uma caixa deve conter pelo menos \\(\\lceil n / k \\rceil = \\lceil %d / %d \\rceil = %d\\) itens.",
 			n, k, n, k, ans)
 		ansStr = strconv.Itoa(ans)
 		facts = map[string]string{
@@ -151,8 +151,8 @@ func (g *pigeonholeConvertedGen) Generate(ctx generator.GeneratorContext) genera
 	case 2:
 		mod := 3 + rand.Intn(int(4+ctx.Difficulty*8))
 		ans := mod + 1
-		q = fmt.Sprintf("How many integers must be chosen to guarantee that at least two of them have the same remainder when divided by %d?", mod)
-		exp = fmt.Sprintf("There are %d possible remainders modulo %d (namely \\(0, 1, \\dots, %d\\)). By the pigeonhole principle, choosing \\(%d + 1 = %d\\) integers guarantees that at least two share the same remainder.",
+		q = fmt.Sprintf("Quantos inteiros devem ser escolhidos para garantir que pelo menos dois deles tenham o mesmo resto quando divididos por %d?", mod)
+		exp = fmt.Sprintf("Existem %d restos possíveis módulo %d (a saber, \\(0, 1, \\dots, %d\\)). Pelo princípio da casa dos pombos, escolher \\(%d + 1 = %d\\) inteiros garante que pelo menos dois compartilhem o mesmo resto.",
 			mod, mod, mod-1, mod, ans)
 		ansStr = strconv.Itoa(ans)
 		facts = map[string]string{
@@ -187,8 +187,8 @@ func (g *inclusionExclusionConvertedGen) Generate(ctx generator.GeneratorContext
 		a := onlyA + both
 		b := onlyB + both
 		union := a + b - both
-		q = fmt.Sprintf("If \\(|A| = %d\\), \\(|B| = %d\\), and \\(|A \\cap B| = %d\\), find \\(|A \\cup B|\\).", a, b, both)
-		exp = fmt.Sprintf("By the principle of inclusion-exclusion for two sets, \\(|A \\cup B| = |A| + |B| - |A \\cap B| = %d + %d - %d = %d\\).", a, b, both, union)
+		q = fmt.Sprintf("Se \\(|A| = %d\\), \\(|B| = %d\\) e \\(|A \\cap B| = %d\\), encontre \\(|A \\cup B|\\).", a, b, both)
+		exp = fmt.Sprintf("Pelo princípio da inclusão-exclusão para dois conjuntos, \\(|A \\cup B| = |A| + |B| - |A \\cap B| = %d + %d - %d = %d\\).", a, b, both, union)
 		ansStr = strconv.Itoa(union)
 		facts = map[string]string{"setA": strconv.Itoa(a), "setB": strconv.Itoa(b), "intersection": strconv.Itoa(both), "answer": ansStr}
 
@@ -199,8 +199,8 @@ func (g *inclusionExclusionConvertedGen) Generate(ctx generator.GeneratorContext
 		a := onlyA + both
 		b := onlyB + both
 		union := a + b - both
-		q = fmt.Sprintf("If \\(|A| = %d\\), \\(|B| = %d\\), and \\(|A \\cup B| = %d\\), find \\(|A \\cap B|\\).", a, b, union)
-		exp = fmt.Sprintf("Rearranging the inclusion-exclusion formula \\(|A \\cup B| = |A| + |B| - |A \\cap B|\\) yields \\(|A \\cap B| = |A| + |B| - |A \\cup B| = %d + %d - %d = %d\\).", a, b, union, both)
+		q = fmt.Sprintf("Se \\(|A| = %d\\), \\(|B| = %d\\) e \\(|A \\cup B| = %d\\), encontre \\(|A \\cap B|\\).", a, b, union)
+		exp = fmt.Sprintf("Reorganizando a fórmula da inclusão-exclusão \\(|A \\cup B| = |A| + |B| - |A \\cap B|\\), obtém-se \\(|A \\cap B| = |A| + |B| - |A \\cup B| = %d + %d - %d = %d\\).", a, b, union, both)
 		ansStr = strconv.Itoa(both)
 		facts = map[string]string{"setA": strconv.Itoa(a), "setB": strconv.Itoa(b), "union": strconv.Itoa(union), "answer": ansStr}
 
@@ -208,8 +208,8 @@ func (g *inclusionExclusionConvertedGen) Generate(ctx generator.GeneratorContext
 		both := 2 + rand.Intn(int(3+ctx.Difficulty*5))
 		onlyA := 3 + rand.Intn(int(4+ctx.Difficulty*8))
 		a := onlyA + both
-		q = fmt.Sprintf("If \\(|A| = %d\\) and \\(|A \\cap B| = %d\\), how many elements are in \\(A\\) but not in \\(B\\) (that is, \\(|A \\setminus B|\\))?", a, both)
-		exp = fmt.Sprintf("The set difference \\(|A \\setminus B| = |A| - |A \\cap B| = %d - %d = %d\\).", a, both, onlyA)
+		q = fmt.Sprintf("Se \\(|A| = %d\\) e \\(|A \\cap B| = %d\\), quantos elementos estão em \\(A\\) mas não em \\(B\\) (ou seja, \\(|A \\setminus B|\\))?", a, both)
+		exp = fmt.Sprintf("A diferença de conjuntos \\(|A \\setminus B| = |A| - |A \\cap B| = %d - %d = %d\\).", a, both, onlyA)
 		ansStr = strconv.Itoa(onlyA)
 		facts = map[string]string{"setA": strconv.Itoa(a), "intersection": strconv.Itoa(both), "answer": ansStr}
 
@@ -224,8 +224,8 @@ func (g *inclusionExclusionConvertedGen) Generate(ctx generator.GeneratorContext
 		multQ := N / qVal
 		multBoth := N / pq
 		ans := N - multP - multQ + multBoth
-		q = fmt.Sprintf("How many positive integers less than or equal to %d are divisible by neither %d nor %d?", N, p, qVal)
-		exp = fmt.Sprintf("Let \\(A\\) be integers \\(\\le %d\\) divisible by %d (\\(|A| = \\lfloor %d/%d \\rfloor = %d\\)), and \\(B\\) be integers divisible by %d (\\(|B| = \\lfloor %d/%d \\rfloor = %d\\)). Their intersection \\(A \\cap B\\) is divisible by %d (\\(|A \\cap B| = \\lfloor %d/%d \\rfloor = %d\\)). By inclusion-exclusion, the count divisible by neither is \\(%d - (%d + %d - %d) = %d\\).",
+		q = fmt.Sprintf("Quantos inteiros positivos menores ou iguais a %d são divisíveis nem por %d nem por %d?", N, p, qVal)
+		exp = fmt.Sprintf("Seja \\(A\\) o conjunto dos inteiros \\(\\le %d\\) divisíveis por %d (\\(|A| = \\lfloor %d/%d \\rfloor = %d\\)) e \\(B\\) o conjunto dos inteiros divisíveis por %d (\\(|B| = \\lfloor %d/%d \\rfloor = %d\\)). A interseção \\(A \\cap B\\) é formada pelos divisíveis por %d (\\(|A \\cap B| = \\lfloor %d/%d \\rfloor = %d\\)). Pela inclusão-exclusão, a contagem dos divisíveis por nenhum dos dois é \\(%d - (%d + %d - %d) = %d\\).",
 			N, p, N, p, multP, qVal, N, qVal, multQ, pq, N, pq, multBoth, N, multP, multQ, multBoth, ans)
 		ansStr = strconv.Itoa(ans)
 		facts = map[string]string{"N": strconv.Itoa(N), "p": strconv.Itoa(p), "q": strconv.Itoa(qVal), "answer": ansStr}

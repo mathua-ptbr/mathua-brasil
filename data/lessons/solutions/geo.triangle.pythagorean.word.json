@@ -12,8 +12,8 @@
     },
     {
       "fact": "unknown",
-      "say": "A raiz quadrada dá [[unknown]] pés para o [[side]]."
+      "say": "A raiz quadrada dá [[unknown]] metros para a [[side]]."
     }
   ],
-  "answer": "O [[side]] mede [[unknown]] pés."
+  "answer": "A [[side]] mede [[unknown]] metros."
 }

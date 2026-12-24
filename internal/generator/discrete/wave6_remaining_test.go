@@ -248,7 +248,7 @@ func w6RemTestDiscreteAnswer(t *testing.T, kind string, kp int, p generator.Prob
 	case "decidability":
 		if kp == 1 {
 			switch p.Facts["language"] {
-			case "a^n b^n", "prime numbers", "the set of binary palindromes", "the emptiness problem for DFAs", "the equivalence problem for DFAs", "the set of strings of even length":
+			case "a^n b^n", "números primos", "o conjunto dos palíndromos binários", "o problema da vacuidade para AFDs", "o problema da equivalência para AFDs", "o conjunto das cadeias de comprimento par":
 				return 1
 			default:
 				return 0

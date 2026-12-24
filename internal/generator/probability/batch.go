@@ -103,8 +103,8 @@ func (g *inclusionExclusionGen) Generate(ctx generator.GeneratorContext) generat
 	}
 
 	answer := decimal6(float64(a+b-ab) / float64(n))
-	question := fmt.Sprintf("A sample space has %d equally likely outcomes. Event A has %d outcomes, event B has %d, and A ∩ B has %d. What is P(A ∪ B)? (enter a decimal)", n, a, b, ab)
-	explanation := fmt.Sprintf("Subgoal 1: State governing formula. By inclusion-exclusion P(A ∪ B) = P(A) + P(B) − P(A ∩ B).\nSubgoal 2: Substitute parameters. Substitute total outcomes %d, |A| = %d, |B| = %d and |A ∩ B| = %d.\nSubgoal 3: Evaluate and simplify. P(A ∪ B) = (%d + %d − %d)/%d = %s.", n, a, b, ab, a, b, ab, n, answer)
+	question := fmt.Sprintf("Um espaço amostral tem %d resultados igualmente prováveis. O evento A tem %d resultados, o evento B tem %d, e A ∩ B tem %d. Qual é P(A ∪ B)? (insira um decimal)", n, a, b, ab)
+	explanation := fmt.Sprintf("Meta 1: Enunciar a fórmula que rege o problema. Pela inclusão-exclusão, P(A ∪ B) = P(A) + P(B) − P(A ∩ B).\nMeta 2: Substituir os parâmetros. Substitua o total de resultados %d, |A| = %d, |B| = %d e |A ∩ B| = %d.\nMeta 3: Calcular e simplificar. P(A ∪ B) = (%d + %d − %d)/%d = %s.", n, a, b, ab, a, b, ab, n, answer)
 
 	return generator.Problem{
 		Question:    question,
@@ -161,8 +161,8 @@ func (g *multiplicationGen) Generate(ctx generator.GeneratorContext) generator.P
 	b := 1 + rand.Intn(a-1)
 
 	answer := decimal6(float64(b) / float64(n))
-	question := fmt.Sprintf("An experiment has %d equally likely outcomes. Event A has %d of them, and among those A-outcomes %d also lie in event B. What is P(A ∩ B)? (enter a decimal)", n, a, b)
-	explanation := fmt.Sprintf("Subgoal 1: State governing formula. By the multiplication rule P(A ∩ B) = P(A)·P(B | A).\nSubgoal 2: Substitute parameters. P(A) = %d/%d and P(B | A) = %d/%d.\nSubgoal 3: Evaluate and simplify. Multiplying gives P(A ∩ B) = (%d/%d)(%d/%d) = %d/%d = %s.", a, n, b, a, a, n, b, a, b, n, answer)
+	question := fmt.Sprintf("Um experimento tem %d resultados igualmente prováveis. O evento A tem %d deles, e entre esses resultados de A, %d também pertencem ao evento B. Qual é P(A ∩ B)? (insira um decimal)", n, a, b)
+	explanation := fmt.Sprintf("Meta 1: Enunciar a fórmula que rege o problema. Pela regra da multiplicação, P(A ∩ B) = P(A)·P(B | A).\nMeta 2: Substituir os parâmetros. P(A) = %d/%d e P(B | A) = %d/%d.\nMeta 3: Calcular e simplificar. Multiplicando, obtém-se P(A ∩ B) = (%d/%d)(%d/%d) = %d/%d = %s.", a, n, b, a, a, n, b, a, b, n, answer)
 
 	return generator.Problem{
 		Question:    question,
@@ -198,8 +198,8 @@ func (g *bayesGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	scale := math.Pow(10, places)
 	answer := decimal6(math.Round(pa/(pa+pb)*scale) / scale)
 
-	question := fmt.Sprintf("Two boxes are equally likely to be chosen. Box one holds %d red marbles out of %d; box two holds %d red out of %d. A red marble is drawn. What is P(box one | red)? (enter a decimal)", aA, tA, aB, tB)
-	explanation := fmt.Sprintf("Subgoal 1: State governing formula. By Bayes' theorem with equal priors, P(box one | red) = P(red | box one) / (P(red | box one) + P(red | box two)).\nSubgoal 2: Substitute parameters. Substitute conditional probabilities %d/%d and %d/%d.\nSubgoal 3: Evaluate and simplify. Evaluating the ratio yields (%d/%d)/((%d/%d) + (%d/%d)) = %s.", aA, tA, aB, tB, aA, tA, aA, tA, aB, tB, answer)
+	question := fmt.Sprintf("Duas caixas têm a mesma probabilidade de serem escolhidas. A caixa um contém %d bolinhas vermelhas de um total de %d; a caixa dois contém %d vermelhas de um total de %d. Uma bolinha vermelha é retirada. Qual é P(caixa um | vermelha)? (insira um decimal)", aA, tA, aB, tB)
+	explanation := fmt.Sprintf("Meta 1: Enunciar a fórmula que rege o problema. Pelo teorema de Bayes com prioris iguais, P(caixa um | vermelha) = P(vermelha | caixa um) / (P(vermelha | caixa um) + P(vermelha | caixa dois)).\nMeta 2: Substituir os parâmetros. Substitua as probabilidades condicionais %d/%d e %d/%d.\nMeta 3: Calcular e simplificar. Calculando a razão, obtém-se (%d/%d)/((%d/%d) + (%d/%d)) = %s.", aA, tA, aB, tB, aA, tA, aA, tA, aB, tB, answer)
 
 	return generator.Problem{
 		Question:    question,
@@ -255,12 +255,12 @@ func (g *pmfGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		reason  string
 	}
 	claims := []claim{
-		{weights: []int{2, 4, 6, 8}, index: 4, reason: "The weights sum to 20, so the last one has probability 8/20 = 0.4."},
-		{weights: []int{1, 1, 2}, index: 3, reason: "They sum to 4, so the third is 2/4 = 0.5."},
-		{weights: []int{3, 5, 2}, index: 1, reason: "They sum to 10, so the first is 3/10 = 0.3."},
-		{weights: []int{2, 3, 5}, index: 2, reason: "They sum to 10, so the second is 3/10 = 0.3."},
-		{weights: []int{4, 6, 10}, index: 1, reason: "They sum to 20, so the first is 4/20 = 0.2."},
-		{weights: []int{5, 3, 2, 10}, index: 4, reason: "They sum to 20, so the fourth is 10/20 = 0.5."},
+		{weights: []int{2, 4, 6, 8}, index: 4, reason: "Os pesos somam 20, então o último tem probabilidade 8/20 = 0,4."},
+		{weights: []int{1, 1, 2}, index: 3, reason: "Eles somam 4, então o terceiro é 2/4 = 0,5."},
+		{weights: []int{3, 5, 2}, index: 1, reason: "Eles somam 10, então o primeiro é 3/10 = 0,3."},
+		{weights: []int{2, 3, 5}, index: 2, reason: "Eles somam 10, então o segundo é 3/10 = 0,3."},
+		{weights: []int{4, 6, 10}, index: 1, reason: "Eles somam 20, então o primeiro é 4/20 = 0,2."},
+		{weights: []int{5, 3, 2, 10}, index: 4, reason: "Eles somam 20, então o quarto é 10/20 = 0,5."},
 	}
 	c := claims[rand.Intn(len(claims))]
 	total := 0
@@ -274,11 +274,11 @@ func (g *pmfGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		parts[i] = strconv.Itoa(w)
 	}
 	return generator.Problem{
-		Question: "A discrete random variable X has probabilities proportional to the weights " +
-			strings.Join(parts, ", ") + " on its outcomes. What is the probability of the outcome with weight " +
-			strconv.Itoa(weight) + "? (enter a decimal)",
+		Question: "Uma variável aleatória discreta X tem probabilidades proporcionais aos pesos " +
+			strings.Join(parts, ", ") + " em seus resultados. Qual é a probabilidade do resultado com peso " +
+			strconv.Itoa(weight) + "? (insira um decimal)",
 		Answer:      answer,
-		Explanation: "A mass function must sum to one, so each weight is divided by the total: " + c.reason,
+		Explanation: "Uma função de probabilidade deve somar um, então cada peso é dividido pelo total: " + c.reason,
 		Facts: map[string]string{
 			"weights": strings.Join(parts, ","), "index": strconv.Itoa(c.index),
 			"total": strconv.Itoa(total), "weight": strconv.Itoa(weight), "answer": answer,
@@ -298,7 +298,7 @@ func (g *pdfGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		reason string
 	}
 	claims := []claim{
-		{a: "0.5", reason: "Integrating 2x from 0 to 0.5 gives 0.5² = 0.25."},
+		{a: "0.5", reason: "Integrar 2x de 0 a 0,5 dá 0,5² = 0,25."},
 		{a: "0.3", reason: "0.3² = 0.09."},
 		{a: "0.8", reason: "0.8² = 0.64."},
 		{a: "0.9", reason: "0.9² = 0.81."},
@@ -309,10 +309,10 @@ func (g *pdfGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	a, _ := strconv.ParseFloat(c.a, 64)
 	answer := decimal6(a * a)
 	return generator.Problem{
-		Question: "A continuous random variable X has density f(x) = 2x on the interval [0, 1]. " +
-			"What is P(X ≤ " + c.a + ")? (enter a decimal)",
+		Question: "Uma variável aleatória contínua X tem densidade f(x) = 2x no intervalo [0, 1]. " +
+			"Qual é P(X ≤ " + c.a + ")? (insira um decimal)",
 		Answer:      answer,
-		Explanation: "P(X ≤ a) is the integral of 2x from 0 to a, which is a²; " + c.reason,
+		Explanation: "P(X ≤ a) é a integral de 2x de 0 a a, que é a²; " + c.reason,
 		Facts:       map[string]string{"a": c.a, "answer": answer},
 	}
 }
@@ -351,11 +351,11 @@ func (g *expectationGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		wts[i] = strconv.Itoa(c.weights[i])
 	}
 	return generator.Problem{
-		Question: "A discrete random variable X takes the values " + strings.Join(vals, ", ") +
-			" with probabilities proportional to the weights " + strings.Join(wts, ", ") +
-			" (the weights sum to " + strconv.Itoa(c.den) + "). What is E[X²]? (enter a decimal)",
+		Question: "Uma variável aleatória discreta X assume os valores " + strings.Join(vals, ", ") +
+			" com probabilidades proporcionais aos pesos " + strings.Join(wts, ", ") +
+			" (os pesos somam " + strconv.Itoa(c.den) + "). Qual é E[X²]? (insira um decimal)",
 		Answer: answer,
-		Explanation: "The law of the unconscious statistician gives E[g(X)] = Σ g(x)p(x), so E[X²] = Σ x²p(x); " +
+		Explanation: "A lei do estatístico inconsciente dá E[g(X)] = Σ g(x)p(x), então E[X²] = Σ x²p(x); " +
 			c.reason,
 		Facts: map[string]string{
 			"values": strings.Join(vals, ","), "weights": strings.Join(wts, ","),
@@ -380,7 +380,7 @@ func (g *mgfGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		reason string
 	}
 	claims := []claim{
-		{a: 2, b: 2, reason: "Writing M(t) = e^{μt + σ²t²/2} reads σ² = 2b = 4."},
+		{a: 2, b: 2, reason: "Escrevendo M(t) = e^{μt + σ²t²/2}, lê-se σ² = 2b = 4."},
 		{a: 3, b: 1, reason: "σ² = 2b = 2."},
 		{a: 5, b: 3, reason: "σ² = 2b = 6."},
 		{a: 1, b: 2, reason: "σ² = 2b = 4."},
@@ -390,10 +390,10 @@ func (g *mgfGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	c := claims[rand.Intn(len(claims))]
 	answer := strconv.Itoa(2 * c.b)
 	return generator.Problem{
-		Question: "A random variable has moment generating function M(t) = e^{" + strconv.Itoa(c.a) +
-			"t + " + strconv.Itoa(c.b) + "t²}. What is Var(X)? (enter a number)",
+		Question: "Uma variável aleatória tem função geradora de momentos M(t) = e^{" + strconv.Itoa(c.a) +
+			"t + " + strconv.Itoa(c.b) + "t²}. Qual é Var(X)? (insira um número)",
 		Answer: answer,
-		Explanation: "The exponent has the form μt + σ²t²/2, so the coefficient of t² is σ²/2 and σ² = 2b; " +
+		Explanation: "O expoente tem a forma μt + σ²t²/2, então o coeficiente de t² é σ²/2 e σ² = 2b; " +
 			c.reason,
 		Facts: map[string]string{
 			"a": strconv.Itoa(c.a), "b": strconv.Itoa(c.b), "answer": answer,
@@ -428,8 +428,8 @@ func (g *transformGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	v, _ := strconv.ParseFloat(vStr, 64)
 	answer := decimal6(float64(c*c) * v)
 
-	question := fmt.Sprintf("A random variable X has variance %s. What is the variance of the transformed variable Y = %dX? (enter a number)", vStr, c)
-	explanation := fmt.Sprintf("Subgoal 1: State governing formula. Scaling a random variable by constant c scales its variance quadratically: Var(cX) = c^2·Var(X).\nSubgoal 2: Substitute parameters. Set scale factor c = %d and base variance Var(X) = %s.\nSubgoal 3: Evaluate and simplify. Var(%dX) = %d^2 · %s = %d · %s = %s.", c, vStr, c, c, vStr, c*c, vStr, answer)
+	question := fmt.Sprintf("Uma variável aleatória X tem variância %s. Qual é a variância da variável transformada Y = %dX? (insira um número)", vStr, c)
+	explanation := fmt.Sprintf("Meta 1: Enunciar a fórmula que rege o problema. Multiplicar uma variável aleatória por uma constante c escala sua variância quadraticamente: Var(cX) = c^2·Var(X).\nMeta 2: Substituir os parâmetros. Defina o fator de escala c = %d e a variância base Var(X) = %s.\nMeta 3: Calcular e simplificar. Var(%dX) = %d^2 · %s = %d · %s = %s.", c, vStr, c, c, vStr, c*c, vStr, answer)
 
 	return generator.Problem{
 		Question:    question,
@@ -457,8 +457,8 @@ func (g *orderStatsGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	x, _ := strconv.ParseFloat(xStr, 64)
 	answer := decimal6(pow(x, n))
 
-	question := fmt.Sprintf("Let %d independent observations be uniform on [0, 1]. What is P(maximum ≤ %s)? (enter a decimal)", n, xStr)
-	explanation := fmt.Sprintf("Subgoal 1: State governing formula. The sample maximum X_{(n)} satisfies P(X_{(n)} ≤ x) = (F(x))^n for i.i.d. observations.\nSubgoal 2: Substitute parameters. For %d uniform observations on [0, 1], F(x) = x with threshold x = %s.\nSubgoal 3: Evaluate and simplify. P(maximum ≤ %s) = (%s)^%d = %s.", n, xStr, xStr, xStr, n, answer)
+	question := fmt.Sprintf("Sejam %d observações independentes uniformes em [0, 1]. Qual é P(máximo ≤ %s)? (insira um decimal)", n, xStr)
+	explanation := fmt.Sprintf("Meta 1: Enunciar a fórmula que rege o problema. O máximo amostral X_{(n)} satisfaz P(X_{(n)} ≤ x) = (F(x))^n para observações i.i.d.\nMeta 2: Substituir os parâmetros. Para %d observações uniformes em [0, 1], F(x) = x com limiar x = %s.\nMeta 3: Calcular e simplificar. P(máximo ≤ %s) = (%s)^%d = %s.", n, xStr, xStr, xStr, n, answer)
 
 	return generator.Problem{
 		Question:    question,
@@ -521,8 +521,8 @@ func (g *markovGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	p := pool[rand.Intn(len(pool))]
 	answer := decimal6(float64(p.mean) / float64(p.a))
 
-	question := fmt.Sprintf("A nonnegative random variable has mean %d. By Markov's inequality, what is the upper bound on P(X ≥ %d)? (enter a decimal)", p.mean, p.a)
-	explanation := fmt.Sprintf("Subgoal 1: State governing formula. Markov's inequality bounds tail probabilities of nonnegative random variables by P(X ≥ a) ≤ E[X]/a.\nSubgoal 2: Substitute parameters. Substitute expectation E[X] = %d and tail threshold a = %d.\nSubgoal 3: Evaluate and simplify. P(X ≥ %d) ≤ %d/%d = %s.", p.mean, p.a, p.a, p.mean, p.a, answer)
+	question := fmt.Sprintf("Uma variável aleatória não negativa tem média %d. Pela desigualdade de Markov, qual é o limite superior de P(X ≥ %d)? (insira um decimal)", p.mean, p.a)
+	explanation := fmt.Sprintf("Meta 1: Enunciar a fórmula que rege o problema. A desigualdade de Markov limita as probabilidades de cauda de variáveis aleatórias não negativas por P(X ≥ a) ≤ E[X]/a.\nMeta 2: Substituir os parâmetros. Substitua a esperança E[X] = %d e o limiar de cauda a = %d.\nMeta 3: Calcular e simplificar. P(X ≥ %d) ≤ %d/%d = %s.", p.mean, p.a, p.a, p.mean, p.a, answer)
 
 	return generator.Problem{
 		Question:    question,
@@ -569,8 +569,8 @@ func (g *chebyshevGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	p := pool[rand.Intn(len(pool))]
 	answer := decimal6(float64(p.sigma*p.sigma) / float64(p.d*p.d))
 
-	question := fmt.Sprintf("A random variable has standard deviation %d. Chebyshev's inequality bounds P(|X − μ| ≥ %d) by what value? (enter a decimal)", p.sigma, p.d)
-	explanation := fmt.Sprintf("Subgoal 1: State governing formula. Chebyshev's inequality bounds departure from the mean by P(|X − μ| ≥ d) ≤ σ^2/d^2.\nSubgoal 2: Substitute parameters. Substitute standard deviation σ = %d and distance d = %d.\nSubgoal 3: Evaluate and simplify. P(|X − μ| ≥ %d) ≤ %d^2/%d^2 = %d/%d = %s.", p.sigma, p.d, p.d, p.sigma, p.d, p.sigma*p.sigma, p.d*p.d, answer)
+	question := fmt.Sprintf("Uma variável aleatória tem desvio padrão %d. A desigualdade de Chebyshev limita P(|X − μ| ≥ %d) por qual valor? (insira um decimal)", p.sigma, p.d)
+	explanation := fmt.Sprintf("Meta 1: Enunciar a fórmula que rege o problema. A desigualdade de Chebyshev limita o afastamento da média por P(|X − μ| ≥ d) ≤ σ^2/d^2.\nMeta 2: Substituir os parâmetros. Substitua o desvio padrão σ = %d e a distância d = %d.\nMeta 3: Calcular e simplificar. P(|X − μ| ≥ %d) ≤ %d^2/%d^2 = %d/%d = %s.", p.sigma, p.d, p.d, p.sigma, p.d, p.sigma*p.sigma, p.d*p.d, answer)
 
 	return generator.Problem{
 		Question:    question,
@@ -637,8 +637,8 @@ func (g *cltGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	z := float64(c.x-c.n*c.mu) / (float64(c.sigma) * sqrtInt(c.n))
 	answer := decimal6(z)
 
-	question := fmt.Sprintf("The sum S of n independent copies of a variable with mean μ and variance σ² is standardised as z = (x − nμ)/(σ√n). For n = %d, μ = %d, σ = %d and x = %d, what is z? (enter a number)", c.n, c.mu, c.sigma, c.x)
-	explanation := fmt.Sprintf("Subgoal 1: State governing formula. The central limit theorem standardises sample sums by z = (x − nμ)/(σ√n).\nSubgoal 2: Substitute parameters. Substitute n = %d, μ = %d, σ = %d and observed sum x = %d.\nSubgoal 3: Evaluate and simplify. Evaluating the standardisation gives z = (%d − %d)/(%d · %d) = %s.", c.n, c.mu, c.sigma, c.x, c.x, c.n*c.mu, c.sigma, int(sqrtInt(c.n)), answer)
+	question := fmt.Sprintf("A soma S de n cópias independentes de uma variável com média μ e variância σ² é padronizada como z = (x − nμ)/(σ√n). Para n = %d, μ = %d, σ = %d e x = %d, qual é z? (insira um número)", c.n, c.mu, c.sigma, c.x)
+	explanation := fmt.Sprintf("Meta 1: Enunciar a fórmula que rege o problema. O teorema central do limite padroniza as somas amostrais por z = (x − nμ)/(σ√n).\nMeta 2: Substituir os parâmetros. Substitua n = %d, μ = %d, σ = %d e a soma observada x = %d.\nMeta 3: Calcular e simplificar. Calculando a padronização, obtém-se z = (%d − %d)/(%d · %d) = %s.", c.n, c.mu, c.sigma, c.x, c.x, c.n*c.mu, c.sigma, int(sqrtInt(c.n)), answer)
 
 	return generator.Problem{
 		Question:    question,
@@ -686,8 +686,8 @@ func (g *totalProbabilityGen) Generate(ctx generator.GeneratorContext) generator
 		float64(w2)/float64(total)*float64(a2)/float64(t2)
 	answer := decimal6(totalProb)
 
-	question := fmt.Sprintf("Two boxes are chosen with probabilities proportional to the weights %d and %d. Box one yields the event with probability %d/%d, box two with probability %d/%d. What is the total probability of the event? (enter a decimal)", w1, w2, a1, t1, a2, t2)
-	explanation := fmt.Sprintf("Subgoal 1: State governing formula. The law of total probability averages conditional probabilities with prior weights: P(E) = (w1/(w1+w2))·P(E | B1) + (w2/(w1+w2))·P(E | B2).\nSubgoal 2: Substitute parameters. Substitute weights %d and %d alongside event rates %d/%d and %d/%d.\nSubgoal 3: Evaluate and simplify. P(E) = (%d/%d)(%d/%d) + (%d/%d)(%d/%d) = %s.", w1, w2, a1, t1, a2, t2, w1, total, a1, t1, w2, total, a2, t2, answer)
+	question := fmt.Sprintf("Duas caixas são escolhidas com probabilidades proporcionais aos pesos %d e %d. A caixa um produz o evento com probabilidade %d/%d, a caixa dois com probabilidade %d/%d. Qual é a probabilidade total do evento? (insira um decimal)", w1, w2, a1, t1, a2, t2)
+	explanation := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o problema. A lei da probabilidade total calcula a média das probabilidades condicionais com os pesos a priori: P(E) = (w1/(w1+w2))·P(E | B1) + (w2/(w1+w2))·P(E | B2).\nSubobjetivo 2: Substituir os parâmetros. Substitua os pesos %d e %d juntamente com as taxas do evento %d/%d e %d/%d.\nSubobjetivo 3: Calcular e simplificar. P(E) = (%d/%d)(%d/%d) + (%d/%d)(%d/%d) = %s.", w1, w2, a1, t1, a2, t2, w1, total, a1, t1, w2, total, a2, t2, answer)
 
 	return generator.Problem{
 		Question:    question,
@@ -715,12 +715,12 @@ func (g *jointPMFGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		reason  string
 	}
 	claims := []claim{
-		{weights: []int{1, 2, 3, 4}, index: 3, reason: "The weights sum to 10 and the pair (1, 0) carries 3, so the mass is 3/10 = 0.3."},
-		{weights: []int{2, 2, 1, 5}, index: 4, reason: "They sum to 10 and (1, 1) carries 5, so 5/10 = 0.5."},
-		{weights: []int{3, 3, 1, 3}, index: 2, reason: "They sum to 10 and (0, 1) carries 3, so 3/10 = 0.3."},
-		{weights: []int{4, 1, 1, 4}, index: 3, reason: "They sum to 10 and (1, 0) carries 1, so 1/10 = 0.1."},
-		{weights: []int{5, 2, 2, 1}, index: 1, reason: "They sum to 10 and (0, 0) carries 5, so 5/10 = 0.5."},
-		{weights: []int{1, 1, 2, 6}, index: 2, reason: "They sum to 10 and (0, 1) carries 1, so 1/10 = 0.1."},
+		{weights: []int{1, 2, 3, 4}, index: 3, reason: "Os pesos somam 10 e o par (1, 0) carrega 3, então a massa é 3/10 = 0,3."},
+		{weights: []int{2, 2, 1, 5}, index: 4, reason: "Eles somam 10 e (1, 1) carrega 5, então 5/10 = 0,5."},
+		{weights: []int{3, 3, 1, 3}, index: 2, reason: "Eles somam 10 e (0, 1) carrega 3, então 3/10 = 0,3."},
+		{weights: []int{4, 1, 1, 4}, index: 3, reason: "Eles somam 10 e (1, 0) carrega 1, então 1/10 = 0,1."},
+		{weights: []int{5, 2, 2, 1}, index: 1, reason: "Eles somam 10 e (0, 0) carrega 5, então 5/10 = 0,5."},
+		{weights: []int{1, 1, 2, 6}, index: 2, reason: "Eles somam 10 e (0, 1) carrega 1, então 1/10 = 0,1."},
 	}
 	c := claims[rand.Intn(len(claims))]
 	total := 0
@@ -735,11 +735,11 @@ func (g *jointPMFGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		parts[i] = strconv.Itoa(w)
 	}
 	return generator.Problem{
-		Question: "A joint mass function on the four pairs (0,0), (0,1), (1,0) and (1,1) is proportional to the weights " +
-			strings.Join(parts, ", ") + " in that order. What is P(X = " + strconv.Itoa(pair[0]) +
-			", Y = " + strconv.Itoa(pair[1]) + ")? (enter a decimal)",
+		Question: "Uma função de massa conjunta sobre os quatro pares (0,0), (0,1), (1,0) e (1,1) é proporcional aos pesos " +
+			strings.Join(parts, ", ") + " nessa ordem. Qual é P(X = " + strconv.Itoa(pair[0]) +
+			", Y = " + strconv.Itoa(pair[1]) + ")? (insira um decimal)",
 		Answer:      answer,
-		Explanation: "A joint mass function sums to one over its support, so each weight is divided by the total; " + c.reason,
+		Explanation: "Uma função de massa conjunta soma um sobre seu suporte, então cada peso é dividido pelo total; " + c.reason,
 		Facts: map[string]string{
 			"weights": strings.Join(parts, ","), "index": strconv.Itoa(c.index),
 			"total": strconv.Itoa(total), "weight": strconv.Itoa(weight),
@@ -760,21 +760,21 @@ func (g *poissonProcessGen) Generate(ctx generator.GeneratorContext) generator.P
 		reason string
 	}
 	claims := []claim{
-		{m: 2, k: 1, reason: "e^(-2)·2^1/1! = 0.270671 to six places."},
-		{m: 3, k: 2, reason: "e^(-3)·3^2/2! = 0.224042 to six places."},
-		{m: 1, k: 0, reason: "e^(-1) = 0.367879 to six places."},
-		{m: 4, k: 4, reason: "e^(-4)·4^4/4! = 0.195367 to six places."},
-		{m: 2, k: 2, reason: "e^(-2)·2^2/2! = 0.270671 to six places."},
-		{m: 3, k: 0, reason: "e^(-3) = 0.049787 to six places."},
+		{m: 2, k: 1, reason: "e^(-2)·2^1/1! = 0,270671 com seis casas decimais."},
+		{m: 3, k: 2, reason: "e^(-3)·3^2/2! = 0,224042 com seis casas decimais."},
+		{m: 1, k: 0, reason: "e^(-1) = 0,367879 com seis casas decimais."},
+		{m: 4, k: 4, reason: "e^(-4)·4^4/4! = 0,195367 com seis casas decimais."},
+		{m: 2, k: 2, reason: "e^(-2)·2^2/2! = 0,270671 com seis casas decimais."},
+		{m: 3, k: 0, reason: "e^(-3) = 0,049787 com seis casas decimais."},
 	}
 	c := claims[rand.Intn(len(claims))]
 	answer := decimal6(math.Exp(-float64(c.m)) * pow(float64(c.m), c.k) / factF(c.k))
 	return generator.Problem{
-		Question: "In a Poisson process the number of arrivals in a fixed interval has mean " +
-			strconv.Itoa(c.m) + ". What is the probability of exactly " + strconv.Itoa(c.k) +
-			" arrivals? (round to six decimals)",
+		Question: "Em um processo de Poisson, o número de chegadas em um intervalo fixo tem média " +
+			strconv.Itoa(c.m) + ". Qual é a probabilidade de exatamente " + strconv.Itoa(c.k) +
+			" chegadas? (arredonde para seis casas decimais)",
 		Answer: answer,
-		Explanation: "The count in an interval is Poisson with mean equal to the rate times the length, so " +
+		Explanation: "A contagem em um intervalo é de Poisson com média igual à taxa vezes o comprimento, então " +
 			"P(N = k) = e^(-m)·m^k/k!; " + c.reason,
 		Facts: map[string]string{
 			"m": strconv.Itoa(c.m), "k": strconv.Itoa(c.k), "answer": answer,

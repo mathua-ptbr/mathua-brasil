@@ -73,7 +73,7 @@ func (g *w8ArithRemainingGen) Generate(ctx generator.GeneratorContext) generator
 	case "change":
 		return w8Change(kp)
 	}
-	return generator.Problem{Question: "What is 2 + 2? (enter a number)", Answer: "4", Explanation: "2 + 2 = 4."}
+	return generator.Problem{Question: "Quanto é 2 + 2? (digite um número)", Answer: "4", Explanation: "2 + 2 = 4."}
 }
 
 func w8RGCD(a, b int) int {
@@ -125,24 +125,24 @@ func w8BaseFive(kp int) generator.Problem {
 	w8RI(f, "n", n)
 	switch kp {
 	case 1:
-		return w8R(kp, fmt.Sprintf("What is the base-five numeral \\(%s_5\\) in decimal? (enter a number)", numeral), strconv.Itoa(n),
-			fmt.Sprintf("The place values are powers of five. The digits of %s evaluate to %d.", numeral, n), f)
+		return w8R(kp, fmt.Sprintf("Qual é o numeral de base cinco \\(%s_5\\) em decimal? (digite um número)", numeral), strconv.Itoa(n),
+			fmt.Sprintf("Os valores posicionais são potências de cinco. Os algarismos de %s resultam em %d.", numeral, n), f)
 	case 2:
 		p := 1
 		for p*5 <= n {
 			p *= 5
 		}
 		w8RI(f, "power", p)
-		return w8R(kp, fmt.Sprintf("What is the largest power of five that is at most %d? (enter a number)", n), strconv.Itoa(p),
-			fmt.Sprintf("Multiply by five until the next power would exceed %d. The largest power is %d.", n, p), f)
+		return w8R(kp, fmt.Sprintf("Qual é a maior potência de cinco que é no máximo %d? (digite um número)", n), strconv.Itoa(p),
+			fmt.Sprintf("Multiplique por cinco até que a próxima potência ultrapasse %d. A maior potência é %d.", n, p), f)
 	default:
 		sum := 0
 		for _, r := range numeral {
 			sum += int(r - '0')
 		}
 		w8RI(f, "digit_sum", sum)
-		return w8R(kp, fmt.Sprintf("What is the sum of the digits of the base-five numeral \\(%s_5\\)? (enter a number)", numeral), strconv.Itoa(sum),
-			fmt.Sprintf("The digits of %s add to %d.", numeral, sum), f)
+		return w8R(kp, fmt.Sprintf("Qual é a soma dos algarismos do numeral de base cinco \\(%s_5\\)? (digite um número)", numeral), strconv.Itoa(sum),
+			fmt.Sprintf("Os algarismos de %s somam %d.", numeral, sum), f)
 	}
 }
 
@@ -166,13 +166,13 @@ func w8Roman(kp int) generator.Problem {
 	w8RI(f, "n", n)
 	switch kp {
 	case 1:
-		return w8R(kp, fmt.Sprintf("What is the value of the Roman numeral %s? (enter a number)", roman), strconv.Itoa(n),
-			fmt.Sprintf("Read the numeral from left to right with subtractive pairs. %s is %d.", roman, n), f)
+		return w8R(kp, fmt.Sprintf("Qual é o valor do numeral romano %s? (digite um número)", roman), strconv.Itoa(n),
+			fmt.Sprintf("Leia o numeral da esquerda para a direita com pares subtrativos. %s é %d.", roman, n), f)
 	case 2:
 		count := strings.Count(roman, "X")
 		w8RI(f, "x_count", count)
-		return w8R(kp, fmt.Sprintf("How many X symbols are in the Roman numeral %s? (enter a number)", roman), strconv.Itoa(count),
-			fmt.Sprintf("Count the letter X in %s: there %s %d.", roman, map[bool]string{true: "is", false: "are"}[count == 1], count), f)
+		return w8R(kp, fmt.Sprintf("Quantos símbolos X há no numeral romano %s? (digite um número)", roman), strconv.Itoa(count),
+			fmt.Sprintf("Conte a letra X em %s: %s %d.", roman, map[bool]string{true: "é", false: "são"}[count == 1], count), f)
 	default:
 		code := 0
 		for _, pair := range []string{"IV", "IX", "XL", "XC", "CD", "CM"} {
@@ -182,8 +182,8 @@ func w8Roman(kp int) generator.Problem {
 			}
 		}
 		w8RI(f, "subtractive", code)
-		return w8R(kp, fmt.Sprintf("Does the Roman numeral %s use a subtractive pair? Enter 1 for yes and 0 for no.", roman), strconv.Itoa(code),
-			fmt.Sprintf("A subtractive pair is one of IV, IX, XL, XC, CD or CM. The answer for %s is %d.", roman, code), f)
+		return w8R(kp, fmt.Sprintf("O numeral romano %s usa um par subtrativo? Digite 1 para sim e 0 para não.", roman), strconv.Itoa(code),
+			fmt.Sprintf("Um par subtrativo é um dos seguintes: IV, IX, XL, XC, CD ou CM. A resposta para %s é %d.", roman, code), f)
 	}
 }
 
@@ -197,14 +197,14 @@ func w8Tally(kp int) generator.Problem {
 	w8RI(f, "remainder", rem)
 	switch kp {
 	case 1:
-		return w8R(kp, fmt.Sprintf("A tally has %d complete groups of five and %d extra marks. How many marks is that? (enter a number)", groups, rem), strconv.Itoa(n),
+		return w8R(kp, fmt.Sprintf("Uma contagem por agrupamento tem %d grupos completos de cinco e %d marcas extras. Quantas marcas são no total? (digite um número)", groups, rem), strconv.Itoa(n),
 			fmt.Sprintf("\\(%d\\times5+%d=%d\\).", groups, rem, n), f)
 	case 2:
-		return w8R(kp, fmt.Sprintf("How many complete groups of five are in a tally of %d marks? (enter a number)", n), strconv.Itoa(groups),
-			fmt.Sprintf("\\(%d/5=%d\\) complete groups, with %d %s left over.", n, groups, rem, map[bool]string{true: "mark", false: "marks"}[rem == 1]), f)
+		return w8R(kp, fmt.Sprintf("Quantos grupos completos de cinco há em uma contagem por agrupamento de %d marcas? (digite um número)", n), strconv.Itoa(groups),
+			fmt.Sprintf("\\(%d/5=%d\\) grupos completos, com %d %s restantes.", n, groups, rem, map[bool]string{true: "mark", false: "marks"}[rem == 1]), f)
 	default:
-		return w8R(kp, fmt.Sprintf("After grouping %d tally marks into fives, how many marks are left over? (enter a number)", n), strconv.Itoa(rem),
-			fmt.Sprintf("\\(%d=%d\\times5+%d\\), so the remainder is %d.", n, groups, rem, rem), f)
+		return w8R(kp, fmt.Sprintf("Depois de agrupar %d marcas de contagem em grupos de cinco, quantas marcas restam? (digite um número)", n), strconv.Itoa(rem),
+			fmt.Sprintf("\\(%d=%d\\times5+%d\\), então o resto é %d.", n, groups, rem, rem), f)
 	}
 }
 
@@ -216,14 +216,14 @@ func w8DoublingHalving(kp int) generator.Problem {
 	w8RI(f, "b", b)
 	switch kp {
 	case 1:
-		return w8R(kp, fmt.Sprintf("Use the double of %d to find \\(%d+%d\\). (enter a number)", a, a, a+1), strconv.Itoa(2*a+1),
-			fmt.Sprintf("This is a near double: \\(%d+%d=2\\times%d+1=%d\\).", a, a+1, a, 2*a+1), f)
+		return w8R(kp, fmt.Sprintf("Use o dobro de %d para encontrar \\(%d+%d\\). (digite um número)", a, a, a+1), strconv.Itoa(2*a+1),
+			fmt.Sprintf("Este é um quase dobro: \\(%d+%d=2\\times%d+1=%d\\).", a, a+1, a, 2*a+1), f)
 	case 2:
-		return w8R(kp, fmt.Sprintf("What is half of %d? (enter a number)", 2*a), strconv.Itoa(a),
-			fmt.Sprintf("Half of \\(2\\times%d\\) is %d.", a, a), f)
+		return w8R(kp, fmt.Sprintf("Qual é a metade de %d? (digite um número)", 2*a), strconv.Itoa(a),
+			fmt.Sprintf("A metade de \\(2\\times%d\\) é %d.", a, a), f)
 	default:
-		return w8R(kp, fmt.Sprintf("Use doubling and halving to compute \\(%d\\times%d\\). What is the product? (enter a number)", a, b), strconv.Itoa(a*b),
-			fmt.Sprintf("Double one factor while halving the other until the halving is easy. The product is %d.", a*b), f)
+		return w8R(kp, fmt.Sprintf("Use a estratégia de dobrar e dividir pela metade para calcular \\(%d\\times%d\\). Qual é o produto? (digite um número)", a, b), strconv.Itoa(a*b),
+			fmt.Sprintf("Dobre um fator enquanto divide o outro pela metade até que a divisão pela metade seja fácil. O produto é %d.", a*b), f)
 	}
 }
 
@@ -238,13 +238,13 @@ func w8Compensation(kp int) generator.Problem {
 	w8RI(f, "delta", delta)
 	switch kp {
 	case 1:
-		return w8R(kp, fmt.Sprintf("To add %d to %d by compensation, first add 10. How much must be subtracted? (enter a number)", delta, a), strconv.Itoa(10-delta),
-			fmt.Sprintf("Adding 10 overshoots by \\(10-%d=%d\\).", delta, 10-delta), f)
+		return w8R(kp, fmt.Sprintf("Para somar %d a %d por compensação, primeiro some 10. Quanto deve ser subtraído? (digite um número)", delta, a), strconv.Itoa(10-delta),
+			fmt.Sprintf("Somar 10 ultrapassa em \\(10-%d=%d\\).", delta, 10-delta), f)
 	case 2:
-		return w8R(kp, fmt.Sprintf("What is \\(%d+%d\\)? (enter a number)", a, delta), strconv.Itoa(a+delta),
-			fmt.Sprintf("Add ten to get %d, then subtract %d to get %d.", a+10, 10-delta, a+delta), f)
+		return w8R(kp, fmt.Sprintf("Quanto é \\(%d+%d\\)? (digite um número)", a, delta), strconv.Itoa(a+delta),
+			fmt.Sprintf("Some dez para obter %d, depois subtraia %d para obter %d.", a+10, 10-delta, a+delta), f)
 	default:
-		return w8R(kp, fmt.Sprintf("Adding 10 to %d gives what? (enter a number)", a), strconv.Itoa(a+10),
+		return w8R(kp, fmt.Sprintf("Somar 10 a %d dá quanto? (digite um número)", a), strconv.Itoa(a+10),
 			fmt.Sprintf("\\(%d+10=%d\\).", a, a+10), f)
 	}
 }
@@ -255,14 +255,14 @@ func w8NearDoubles(kp int) generator.Problem {
 	w8RI(f, "a", a)
 	switch kp {
 	case 1:
-		return w8R(kp, fmt.Sprintf("Use the double of %d to find \\(%d+%d\\). (enter a number)", a, a, a+1), strconv.Itoa(2*a+1),
-			fmt.Sprintf("This is a near double: \\(%d+%d=2\\times%d+1=%d\\).", a, a+1, a, 2*a+1), f)
+		return w8R(kp, fmt.Sprintf("Use o dobro de %d para encontrar \\(%d+%d\\). (digite um número)", a, a, a+1), strconv.Itoa(2*a+1),
+			fmt.Sprintf("Este é um quase dobro: \\(%d+%d=2\\times%d+1=%d\\).", a, a+1, a, 2*a+1), f)
 	case 2:
-		return w8R(kp, fmt.Sprintf("Use a near double to find \\(%d+%d\\). (enter a number)", a+1, a+2), strconv.Itoa(2*a+3),
+		return w8R(kp, fmt.Sprintf("Use um quase dobro para encontrar \\(%d+%d\\). (digite um número)", a+1, a+2), strconv.Itoa(2*a+3),
 			fmt.Sprintf("\\(%d+%d=2\\times%d+1=%d\\).", a+1, a+2, a+1, 2*a+3), f)
 	default:
-		return w8R(kp, fmt.Sprintf("How much more than the double of %d is \\(%d+%d\\)? (enter a number)", a, a, a+1), "1",
-			fmt.Sprintf("\\(%d+%d\\) is one more than \\(2\\times%d\\).", a, a+1, a), f)
+		return w8R(kp, fmt.Sprintf("Quanto mais que o dobro de %d é \\(%d+%d\\)? (digite um número)", a, a, a+1), "1",
+			fmt.Sprintf("\\(%d+%d\\) é um a mais que \\(2\\times%d\\).", a, a+1, a), f)
 	}
 }
 
@@ -278,14 +278,14 @@ func w8PartialQuotients(kp int) generator.Problem {
 	w8RI(f, "remainder", rem)
 	switch kp {
 	case 1:
-		return w8R(kp, fmt.Sprintf("In the partial-quotients division of %d by %d, what is the final quotient? (enter a number)", dividend, divisor), strconv.Itoa(q),
-			fmt.Sprintf("\\(%d=%d\\times%d+%d\\), so the quotient is %d.", dividend, divisor, q, rem, q), f)
+		return w8R(kp, fmt.Sprintf("Na divisão por quocientes parciais de %d por %d, qual é o quociente final? (digite um número)", dividend, divisor), strconv.Itoa(q),
+			fmt.Sprintf("\\(%d=%d\\times%d+%d\\), então o quociente é %d.", dividend, divisor, q, rem, q), f)
 	case 2:
-		return w8R(kp, fmt.Sprintf("What is the remainder when %d is divided by %d? (enter a number)", dividend, divisor), strconv.Itoa(rem),
-			fmt.Sprintf("\\(%d=%d\\times%d+%d\\), so the remainder is %d.", dividend, divisor, q, rem, rem), f)
+		return w8R(kp, fmt.Sprintf("Qual é o resto quando %d é dividido por %d? (digite um número)", dividend, divisor), strconv.Itoa(rem),
+			fmt.Sprintf("\\(%d=%d\\times%d+%d\\), então o resto é %d.", dividend, divisor, q, rem, rem), f)
 	default:
-		return w8R(kp, fmt.Sprintf("What is \\(%d\\times%d\\) in the partial-quotients work for %d divided by %d? (enter a number)", divisor, q, dividend, divisor), strconv.Itoa(divisor*q),
-			fmt.Sprintf("\\(%d\\times%d=%d\\), leaving remainder %d.", divisor, q, divisor*q, rem), f)
+		return w8R(kp, fmt.Sprintf("Qual é \\(%d\\times%d\\) no cálculo por quocientes parciais para %d dividido por %d? (digite um número)", divisor, q, dividend, divisor), strconv.Itoa(divisor*q),
+			fmt.Sprintf("\\(%d\\times%d=%d\\), deixando resto %d.", divisor, q, divisor*q, rem), f)
 	}
 }
 
@@ -297,14 +297,14 @@ func w8AreaModel(kp int) generator.Problem {
 	w8RI(f, "b", b)
 	switch kp {
 	case 1:
-		return w8R(kp, fmt.Sprintf("A rectangle has side lengths %d and %d. What is its area? (enter a number)", a, b), strconv.Itoa(a*b),
+		return w8R(kp, fmt.Sprintf("Um retângulo tem lados de comprimento %d e %d. Qual é a sua área? (digite um número)", a, b), strconv.Itoa(a*b),
 			fmt.Sprintf("\\(%d\\times%d=%d\\).", a, b, a*b), f)
 	case 2:
-		return w8R(kp, fmt.Sprintf("A rectangle has area %d and one side length %d. What is the other side length? (enter a number)", a*b, a), strconv.Itoa(b),
+		return w8R(kp, fmt.Sprintf("Um retângulo tem área %d e um lado de comprimento %d. Qual é o comprimento do outro lado? (digite um número)", a*b, a), strconv.Itoa(b),
 			fmt.Sprintf("\\(%d/%d=%d\\).", a*b, a, b), f)
 	default:
-		return w8R(kp, fmt.Sprintf("What is the missing factor in \\(%d\\times\\square=%d\\)? (enter a number)", a, a*b), strconv.Itoa(b),
-			fmt.Sprintf("The missing factor is \\(%d/%d=%d\\).", a*b, a, b), f)
+		return w8R(kp, fmt.Sprintf("Qual é o fator que falta em \\(%d\\times\\square=%d\\)? (digite um número)", a, a*b), strconv.Itoa(b),
+			fmt.Sprintf("O fator que falta é \\(%d/%d=%d\\).", a*b, a, b), f)
 	}
 }
 
@@ -324,14 +324,14 @@ func w8Lattice(kp int) generator.Problem {
 	w8RI(f, "units", units)
 	switch kp {
 	case 1:
-		return w8R(kp, fmt.Sprintf("For lattice multiplication of %d by %d, what is the cross-diagonal sum \\(t w+u v\\)? (enter a number)", a, b), strconv.Itoa(cross),
-			fmt.Sprintf("The cross terms are \\(%d\\times%d+%d\\times%d=%d\\).", t, w, u, v, cross), f)
+		return w8R(kp, fmt.Sprintf("Para a multiplicação em grade de %d por %d, qual é a soma da diagonal cruzada \\(t w+u v\\)? (digite um número)", a, b), strconv.Itoa(cross),
+			fmt.Sprintf("Os termos cruzados são \\(%d\\times%d+%d\\times%d=%d\\).", t, w, u, v, cross), f)
 	case 2:
-		return w8R(kp, fmt.Sprintf("For lattice multiplication of %d by %d, what is the units-diagonal sum \\(u w\\)? (enter a number)", a, b), strconv.Itoa(units),
-			fmt.Sprintf("The units term is \\(%d\\times%d=%d\\).", u, w, units), f)
+		return w8R(kp, fmt.Sprintf("Para a multiplicação em grade de %d por %d, qual é a soma da diagonal das unidades \\(u w\\)? (digite um número)", a, b), strconv.Itoa(units),
+			fmt.Sprintf("O termo das unidades é \\(%d\\times%d=%d\\).", u, w, units), f)
 	default:
-		return w8R(kp, fmt.Sprintf("Use lattice multiplication to compute \\(%d\\times%d\\). What is the product? (enter a number)", a, b), strconv.Itoa(a*b),
-			fmt.Sprintf("The lattice diagonals combine to \\(%d\\times%d=%d\\).", a, b, a*b), f)
+		return w8R(kp, fmt.Sprintf("Use a multiplicação em grade para calcular \\(%d\\times%d\\). Qual é o produto? (digite um número)", a, b), strconv.Itoa(a*b),
+			fmt.Sprintf("As diagonais da grade se combinam para dar \\(%d\\times%d=%d\\).", a, b, a*b), f)
 	}
 }
 
@@ -341,14 +341,14 @@ func w8SquareNumbers(kp int) generator.Problem {
 	w8RI(f, "n", n)
 	switch kp {
 	case 1:
-		return w8R(kp, fmt.Sprintf("What is \\(%d^2\\)? (enter a number)", n), strconv.Itoa(n*n),
+		return w8R(kp, fmt.Sprintf("Qual é \\(%d^2\\)? (digite um número)", n), strconv.Itoa(n*n),
 			fmt.Sprintf("\\(%d\\times%d=%d\\).", n, n, n*n), f)
 	case 2:
-		return w8R(kp, fmt.Sprintf("What is \\(\\sqrt{%d}\\)? (enter a number)", n*n), strconv.Itoa(n),
-			fmt.Sprintf("\\(%d\\times%d=%d\\), so the square root is %d.", n, n, n*n, n), f)
+		return w8R(kp, fmt.Sprintf("Qual é \\(\\sqrt{%d}\\)? (digite um número)", n*n), strconv.Itoa(n),
+			fmt.Sprintf("\\(%d\\times%d=%d\\), então a raiz quadrada é %d.", n, n, n*n, n), f)
 	default:
-		return w8R(kp, fmt.Sprintf("What is the difference \\(( %d+1)^2-%d^2\\)? (enter a number)", n, n), strconv.Itoa(2*n+1),
-			fmt.Sprintf("The difference of consecutive squares is \\(2n+1=2\\times%d+1=%d\\).", n, 2*n+1), f)
+		return w8R(kp, fmt.Sprintf("Qual é a diferença \\(( %d+1)^2-%d^2\\)? (digite um número)", n, n), strconv.Itoa(2*n+1),
+			fmt.Sprintf("A diferença de quadrados consecutivos é \\(2n+1=2\\times%d+1=%d\\).", n, 2*n+1), f)
 	}
 }
 
@@ -358,14 +358,14 @@ func w8TriangularNumbers(kp int) generator.Problem {
 	w8RI(f, "n", n)
 	switch kp {
 	case 1:
-		return w8R(kp, fmt.Sprintf("What is the %dth triangular number \\(T_{%d}\\)? (enter a number)", n, n), strconv.Itoa(n*(n+1)/2),
-			fmt.Sprintf("Triangular numbers count the dots in a triangle with n rows: \\(T_n=n(n+1)/2=%d\\times%d/2=%d\\).", n, n+1, n*(n+1)/2), f)
+		return w8R(kp, fmt.Sprintf("Qual é o %dº número triangular \\(T_{%d}\\)? (digite um número)", n, n), strconv.Itoa(n*(n+1)/2),
+			fmt.Sprintf("Os números triangulares contam os pontos em um triângulo com n linhas: \\(T_n=n(n+1)/2=%d\\times%d/2=%d\\).", n, n+1, n*(n+1)/2), f)
 	case 2:
-		return w8R(kp, fmt.Sprintf("The triangular number %d has which index? (enter a number)", n*(n+1)/2), strconv.Itoa(n),
-			fmt.Sprintf("Solve \\(k(k+1)/2=%d\\). The positive integer solution is %d.", n*(n+1)/2, n), f)
+		return w8R(kp, fmt.Sprintf("O número triangular %d tem qual índice? (digite um número)", n*(n+1)/2), strconv.Itoa(n),
+			fmt.Sprintf("Resolva \\(k(k+1)/2=%d\\). A solução inteira positiva é %d.", n*(n+1)/2, n), f)
 	default:
-		return w8R(kp, fmt.Sprintf("What is the sum of the first %d positive integers? (enter a number)", n), strconv.Itoa(n*(n+1)/2),
-			fmt.Sprintf("The sum is the triangular number \\(T_{%d}=%d\\).", n, n*(n+1)/2), f)
+		return w8R(kp, fmt.Sprintf("Qual é a soma dos primeiros %d inteiros positivos? (digite um número)", n), strconv.Itoa(n*(n+1)/2),
+			fmt.Sprintf("A soma é o número triangular \\(T_{%d}=%d\\).", n, n*(n+1)/2), f)
 	}
 }
 
@@ -379,14 +379,14 @@ func w8Factorial(kp int) generator.Problem {
 	w8RI(f, "n", n)
 	switch kp {
 	case 1:
-		return w8R(kp, fmt.Sprintf("What is \\(%d!\\)? (enter a number)", n), strconv.Itoa(fact),
+		return w8R(kp, fmt.Sprintf("Quanto é \\(%d!\\)? (digite um número)", n), strconv.Itoa(fact),
 			fmt.Sprintf("\\(%d!=1\\times2\\times\\cdots\\times%d=%d\\).", n, n, fact), f)
 	case 2:
-		return w8R(kp, fmt.Sprintf("What is \\(%d!/(%d-1)!\\)? (enter a number)", n, n), strconv.Itoa(n),
-			fmt.Sprintf("All factors except %d cancel, leaving %d.", n, n), f)
+		return w8R(kp, fmt.Sprintf("Quanto é \\(%d!/(%d-1)!\\)? (digite um número)", n, n), strconv.Itoa(n),
+			fmt.Sprintf("Todos os fatores exceto %d se cancelam, restando %d.", n, n), f)
 	default:
-		return w8R(kp, fmt.Sprintf("What is \\(%d!/(%d-2)!\\)? (enter a number)", n, n), strconv.Itoa(n*(n-1)),
-			fmt.Sprintf("The last two factors remain: \\(%d\\times%d=%d\\).", n, n-1, n*(n-1)), f)
+		return w8R(kp, fmt.Sprintf("Quanto é \\(%d!/(%d-2)!\\)? (digite um número)", n, n), strconv.Itoa(n*(n-1)),
+			fmt.Sprintf("Os dois últimos fatores permanecem: \\(%d\\times%d=%d\\).", n, n-1, n*(n-1)), f)
 	}
 }
 
@@ -402,14 +402,14 @@ func w8GCFLCM(kp int) generator.Problem {
 	w8RI(f, "lcm", l)
 	switch kp {
 	case 1:
-		return w8R(kp, fmt.Sprintf("What is the greatest common factor of %d and %d? (enter a number)", a, b), strconv.Itoa(g),
-			fmt.Sprintf("The largest integer dividing both %d and %d is %d.", a, b, g), f)
+		return w8R(kp, fmt.Sprintf("Qual é o máximo divisor comum de %d e %d? (digite um número)", a, b), strconv.Itoa(g),
+			fmt.Sprintf("O maior inteiro que divide tanto %d quanto %d é %d.", a, b, g), f)
 	case 2:
-		return w8R(kp, fmt.Sprintf("What is the least common multiple of %d and %d? (enter a number)", a, b), strconv.Itoa(l),
+		return w8R(kp, fmt.Sprintf("Qual é o mínimo múltiplo comum de %d e %d? (digite um número)", a, b), strconv.Itoa(l),
 			fmt.Sprintf("\\(\\operatorname{lcm}(%d,%d)=%d\\times%d/%d=%d\\).", a, b, a, b, g, l), f)
 	default:
-		return w8R(kp, fmt.Sprintf("For %d and %d, what is \\(\\gcd\\times\\operatorname{lcm}\\)? (enter a number)", a, b), strconv.Itoa(a*b),
-			fmt.Sprintf("The product of the gcd and lcm is the product of the numbers: \\(%d\\times%d=%d\\).", a, b, a*b), f)
+		return w8R(kp, fmt.Sprintf("Para %d e %d, quanto é \\(\\gcd\\times\\operatorname{lcm}\\)? (digite um número)", a, b), strconv.Itoa(a*b),
+			fmt.Sprintf("O produto do mdc e do mmc é o produto dos números: \\(%d\\times%d=%d\\).", a, b, a*b), f)
 	}
 }
 
@@ -423,14 +423,14 @@ func w8Elapsed(kp int) generator.Problem {
 	w8RI(f, "end", end)
 	switch kp {
 	case 1:
-		return w8R(kp, fmt.Sprintf("An event starts at %02d:%02d and ends at %02d:%02d. How many minutes does it last? (enter a number)", start/60, start%60, end/60, end%60), strconv.Itoa(duration),
-			fmt.Sprintf("From %02d:%02d to %02d:%02d is %d minutes.", start/60, start%60, end/60, end%60, duration), f)
+		return w8R(kp, fmt.Sprintf("Um evento começa às %02d:%02d e termina às %02d:%02d. Quantos minutos ele dura? (digite um número)", start/60, start%60, end/60, end%60), strconv.Itoa(duration),
+			fmt.Sprintf("De %02d:%02d até %02d:%02d são %d minutos.", start/60, start%60, end/60, end%60, duration), f)
 	case 2:
-		return w8R(kp, fmt.Sprintf("An event starts at %02d:%02d and lasts %d minutes. What is the end time in minutes after midnight? (enter a number)", start/60, start%60, duration), strconv.Itoa(end),
-			fmt.Sprintf("\\(%d+%d=%d\\) minutes after midnight.", start, duration, end), f)
+		return w8R(kp, fmt.Sprintf("Um evento começa às %02d:%02d e dura %d minutos. Qual é o horário de término em minutos após a meia-noite? (digite um número)", start/60, start%60, duration), strconv.Itoa(end),
+			fmt.Sprintf("\\(%d+%d=%d\\) minutos após a meia-noite.", start, duration, end), f)
 	default:
-		return w8R(kp, fmt.Sprintf("An event ends at %02d:%02d after lasting %d minutes. What was the start time in minutes after midnight? (enter a number)", end/60, end%60, duration), strconv.Itoa(start),
-			fmt.Sprintf("\\(%d-%d=%d\\) minutes after midnight.", end, duration, start), f)
+		return w8R(kp, fmt.Sprintf("Um evento termina às %02d:%02d após durar %d minutos. Qual era o horário de início em minutos após a meia-noite? (digite um número)", end/60, end%60, duration), strconv.Itoa(start),
+			fmt.Sprintf("\\(%d-%d=%d\\) minutos após a meia-noite.", end, duration, start), f)
 	}
 }
 
@@ -444,13 +444,13 @@ func w8Change(kp int) generator.Problem {
 	w8RI(f, "change", change)
 	switch kp {
 	case 1:
-		return w8R(kp, fmt.Sprintf("An item costs $%d.%02d and the customer pays $%d.%02d. What is the change in cents? (enter a number)", price/100, price%100, paid/100, paid%100), strconv.Itoa(change),
-			fmt.Sprintf("\\(%d-%d=%d\\) cents.", paid, price, change), f)
+		return w8R(kp, fmt.Sprintf("Um item custa $%d.%02d e o cliente paga $%d.%02d. Qual é o troco em centavos? (digite um número)", price/100, price%100, paid/100, paid%100), strconv.Itoa(change),
+			fmt.Sprintf("\\(%d-%d=%d\\) centavos.", paid, price, change), f)
 	case 2:
-		return w8R(kp, fmt.Sprintf("The change is %d cents. How many quarters is that? (enter a number)", change), strconv.Itoa(change/25),
-			fmt.Sprintf("\\(%d/25=%d\\) quarters, with %d cents left over.", change, change/25, change%25), f)
+		return w8R(kp, fmt.Sprintf("O troco é %d centavos. Quantas moedas de 25 centavos são? (digite um número)", change), strconv.Itoa(change/25),
+			fmt.Sprintf("\\(%d/25=%d\\) moedas de 25 centavos, com %d centavos sobrando.", change, change/25, change%25), f)
 	default:
-		return w8R(kp, fmt.Sprintf("An item costs $%d.%02d and the change is %d cents. How much did the customer pay, in cents? (enter a number)", price/100, price%100, change), strconv.Itoa(paid),
-			fmt.Sprintf("\\(%d+%d=%d\\) cents.", price, change, paid), f)
+		return w8R(kp, fmt.Sprintf("Um item custa $%d.%02d e o troco é %d centavos. Quanto o cliente pagou, em centavos? (digite um número)", price/100, price%100, change), strconv.Itoa(paid),
+			fmt.Sprintf("\\(%d+%d=%d\\) centavos.", price, change, paid), f)
 	}
 }

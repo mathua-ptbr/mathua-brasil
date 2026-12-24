@@ -43,7 +43,7 @@ func (g *w6DiscreteGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	case "dynamic_programming":
 		return w6DP(kp)
 	}
-	return generator.Problem{Question: "What is 2 + 2? (enter a number)", Answer: "4", Explanation: "2 + 2 = 4."}
+	return generator.Problem{Question: "Quanto é 2 + 2? (digite um número)", Answer: "4", Explanation: "2 + 2 = 4."}
 }
 
 func w6D(o int, q, a, ex string, facts map[string]string) generator.Problem {
@@ -226,8 +226,8 @@ func w6NFA(kp int) generator.Problem {
 				}
 			}
 		}
-		return w6D(kp, fmt.Sprintf("A nondeterministic finite automaton has states 0..%d, start 0, accepting states %s, transitions %s, and epsilon edges %s. How many nonempty reachable subset states does the subset construction produce?", n-1, w6DJoin(accept), f["transitions"], f["epsilon"]), strconv.Itoa(len(seen)),
-			fmt.Sprintf("Start from the epsilon closure of 0. Explore the closure of every move on a and b. The reachable subset states number %d.", len(seen)), f)
+		return w6D(kp, fmt.Sprintf("Um autômato finito não determinístico tem estados 0..%d, início 0, estados de aceitação %s, transições %s e arestas épsilon %s. Quantos estados de subconjunto alcançáveis não vazios a construção de subconjuntos produz?", n-1, w6DJoin(accept), f["transitions"], f["epsilon"]), strconv.Itoa(len(seen)),
+			fmt.Sprintf("Comece do fecho épsilon de 0. Explore o fecho de cada movimento em a e b. Os estados de subconjunto alcançáveis somam %d.", len(seen)), f)
 	case 2:
 		length := w6DR(2, 4)
 		word := make([]byte, length)
@@ -255,8 +255,8 @@ func w6NFA(kp int) generator.Problem {
 			}
 		}
 		f["string"] = string(word)
-		return w6D(kp, fmt.Sprintf("For the NFA with states 0..%d, start 0, accepting states %s, transitions %s, and epsilon edges %s, is the string %q accepted? Enter 1 for yes and 0 for no.", n-1, w6DJoin(accept), f["transitions"], f["epsilon"], string(word)), strconv.Itoa(accepted),
-			fmt.Sprintf("Simulate the NFA on %q using epsilon closures. The string is %s.", string(word), map[int]string{0: "rejected", 1: "accepted"}[accepted]), f)
+		return w6D(kp, fmt.Sprintf("Para o AFN com estados 0..%d, início 0, estados de aceitação %s, transições %s e arestas épsilon %s, a cadeia %q é aceita? Digite 1 para sim e 0 para não.", n-1, w6DJoin(accept), f["transitions"], f["epsilon"], string(word)), strconv.Itoa(accepted),
+			fmt.Sprintf("Simule o AFN sobre %q usando fechos épsilon. A cadeia é %s.", string(word), map[int]string{0: "rejected", 1: "accepted"}[accepted]), f)
 	default:
 		target := w6DR(0, n-1)
 		closure := w6NFAClosure([]int{target}, nfa)
@@ -265,8 +265,8 @@ func w6NFA(kp int) generator.Problem {
 		if len(closure) == 1 {
 			noun = "state"
 		}
-		return w6D(kp, fmt.Sprintf("For the NFA with epsilon edges %s, what is the size of the epsilon closure of state %d?", f["epsilon"], target), strconv.Itoa(len(closure)),
-			fmt.Sprintf("Follow epsilon edges from %d. The closure contains %d %s.", target, len(closure), noun), f)
+		return w6D(kp, fmt.Sprintf("Para o AFN com arestas épsilon %s, qual é o tamanho do fecho épsilon do estado %d?", f["epsilon"], target), strconv.Itoa(len(closure)),
+			fmt.Sprintf("Siga as arestas épsilon a partir de %d. O fecho contém %d %s.", target, len(closure), noun), f)
 	}
 }
 
@@ -373,8 +373,8 @@ func w6Regex(kp int) generator.Problem {
 		length := w6DR(2, 4)
 		w6DI(f, "length", length)
 		ans := w6DFACount(trans, accept, length)
-		return w6D(kp, fmt.Sprintf("A DFA has states 0..%d, start 0, accepting states %s and transitions %s. How many strings of length exactly %d does it accept?", n-1, w6DJoin(acceptList), f["transitions"], length), strconv.Itoa(ans),
-			fmt.Sprintf("Propagate the count of words through the DFA for %d steps and add the accepting states. The count is %d.", length, ans), f)
+		return w6D(kp, fmt.Sprintf("Um AFD tem estados 0..%d, início 0, estados de aceitação %s e transições %s. Quantas cadeias de comprimento exatamente %d ele aceita?", n-1, w6DJoin(acceptList), f["transitions"], length), strconv.Itoa(ans),
+			fmt.Sprintf("Propague a contagem de palavras pelo AFD por %d passos e some os estados de aceitação. A contagem é %d.", length, ans), f)
 	case 2:
 		length := w6DR(2, 4)
 		word := make([]byte, length)
@@ -387,8 +387,8 @@ func w6Regex(kp int) generator.Problem {
 		}
 		f["string"] = string(word)
 		ans := w6DFAAccepts(trans, accept, string(word))
-		return w6D(kp, fmt.Sprintf("For the DFA with states 0..%d, start 0, accepting states %s and transitions %s, is %q accepted? Enter 1 for yes and 0 for no.", n-1, w6DJoin(acceptList), f["transitions"], string(word)), strconv.Itoa(ans),
-			fmt.Sprintf("Run the DFA on %q and inspect the final state. The string is %s.", string(word), map[int]string{0: "rejected", 1: "accepted"}[ans]), f)
+		return w6D(kp, fmt.Sprintf("Para o AFD com estados 0..%d, início 0, estados de aceitação %s e transições %s, %q é aceita? Digite 1 para sim e 0 para não.", n-1, w6DJoin(acceptList), f["transitions"], string(word)), strconv.Itoa(ans),
+			fmt.Sprintf("Execute o AFD sobre %q e inspecione o estado final. A cadeia é %s.", string(word), map[int]string{0: "rejected", 1: "accepted"}[ans]), f)
 	default:
 		length := w6DR(2, 4)
 		w6DI(f, "length", length)
@@ -396,8 +396,8 @@ func w6Regex(kp int) generator.Problem {
 		for l := 0; l <= length; l++ {
 			total += w6DFACount(trans, accept, l)
 		}
-		return w6D(kp, fmt.Sprintf("For the DFA with states 0..%d, start 0, accepting states %s and transitions %s, how many strings of length at most %d does it accept?", n-1, w6DJoin(acceptList), f["transitions"], length), strconv.Itoa(total),
-			fmt.Sprintf("Sum the accepted counts for lengths 0 through %d. The total is %d.", length, total), f)
+		return w6D(kp, fmt.Sprintf("Para o AFD com estados 0..%d, início 0, estados de aceitação %s e transições %s, quantas cadeias de comprimento no máximo %d ele aceita?", n-1, w6DJoin(acceptList), f["transitions"], length), strconv.Itoa(total),
+			fmt.Sprintf("Some as contagens aceitas para comprimentos de 0 a %d. O total é %d.", length, total), f)
 	}
 }
 
@@ -436,8 +436,8 @@ func w6LinearCode(kp int) generator.Problem {
 	w6DI(f, "codeword", cw)
 	switch kp {
 	case 1:
-		return w6D(kp, fmt.Sprintf("The Hamming [7,4] code has generator matrix with rows 1000110, 0100101, 0010011 and 0001111. Encode the 4-bit message %04b. Enter the 7-bit codeword as an integer.", msg), strconv.Itoa(cw),
-			fmt.Sprintf("The first four bits repeat the message and the last three are the parity checks. The codeword is %07b, which is %d.", cw, cw), f)
+		return w6D(kp, fmt.Sprintf("O código de Hamming [7,4] tem matriz geradora com linhas 1000110, 0100101, 0010011 e 0001111. Codifique a mensagem de 4 bits %04b. Insira a palavra-código de 7 bits como um inteiro.", msg), strconv.Itoa(cw),
+			fmt.Sprintf("Os primeiros quatro bits repetem a mensagem e os três últimos são as verificações de paridade. A palavra-código é %07b, que é %d.", cw, cw), f)
 	case 2:
 		msg2 := rand.Intn(16)
 		for msg2 == msg {
@@ -447,15 +447,15 @@ func w6LinearCode(kp int) generator.Problem {
 		w6DI(f, "message2", msg2)
 		w6DI(f, "codeword2", cw2)
 		d := w6HammingDistance(cw, cw2)
-		return w6D(kp, fmt.Sprintf("For the Hamming [7,4] code, encode messages %04b and %04b. What is the Hamming distance between the two codewords?", msg, msg2), strconv.Itoa(d),
-			fmt.Sprintf("The codewords are %07b and %07b. They differ in %d positions.", cw, cw2, d), f)
+		return w6D(kp, fmt.Sprintf("Para o código de Hamming [7,4], codifique as mensagens %04b e %04b. Qual é a distância de Hamming entre as duas palavras-código?", msg, msg2), strconv.Itoa(d),
+			fmt.Sprintf("As palavras-código são %07b e %07b. Elas diferem em %d posições.", cw, cw2, d), f)
 	default:
 		bit := rand.Intn(7)
 		received := cw ^ (1 << bit)
 		w6DI(f, "received", received)
 		w6DI(f, "flipped_bit", bit)
-		return w6D(kp, fmt.Sprintf("A Hamming [7,4] codeword was transmitted and exactly one bit was flipped, giving the 7-bit word %07b. What was the original 4-bit message, as an integer from 0 to 15?", received), strconv.Itoa(msg),
-			fmt.Sprintf("Compare the received word with the 16 codewords. The unique codeword at distance 1 is %07b, whose message is %04b, or %d.", cw, msg, msg), f)
+		return w6D(kp, fmt.Sprintf("Uma palavra-código de Hamming [7,4] foi transmitida e exatamente um bit foi invertido, resultando na palavra de 7 bits %07b. Qual era a mensagem original de 4 bits, como um inteiro de 0 a 15?", received), strconv.Itoa(msg),
+			fmt.Sprintf("Compare a palavra recebida com as 16 palavras-código. A única palavra-código a distância 1 é %07b, cuja mensagem é %04b, ou %d.", cw, msg, msg), f)
 	}
 }
 
@@ -513,15 +513,15 @@ func w6DP(kp int) generator.Problem {
 		if ans == 1 {
 			noun = "coin"
 		}
-		return w6D(kp, fmt.Sprintf("With unlimited coins of denominations %s, let dp[t] be the minimum number of coins needed to make t. What is dp[%d]?", w6DJoin(coins), t), strconv.Itoa(ans),
-			fmt.Sprintf("Build dp from 1 to %d. The minimum for %d is %d %s.", t, t, ans, noun), f)
+		return w6D(kp, fmt.Sprintf("Com moedas ilimitadas de denominações %s, seja dp[t] o número mínimo de moedas necessárias para formar t. Qual é dp[%d]?", w6DJoin(coins), t), strconv.Itoa(ans),
+			fmt.Sprintf("Construa dp de 1 a %d. O mínimo para %d é %d %s.", t, t, ans, noun), f)
 	case 2:
 		ans := w6MinCoins(coins, target)
-		return w6D(kp, fmt.Sprintf("With unlimited coins of denominations %s, what is the minimum number of coins needed to make %d?", w6DJoin(coins), target), strconv.Itoa(ans),
-			fmt.Sprintf("The dynamic program for the minimum coin count gives %d coins for %d.", ans, target), f)
+		return w6D(kp, fmt.Sprintf("Com moedas ilimitadas de denominações %s, qual é o número mínimo de moedas necessárias para formar %d?", w6DJoin(coins), target), strconv.Itoa(ans),
+			fmt.Sprintf("A programação dinâmica para o número mínimo de moedas dá %d moedas para %d.", ans, target), f)
 	default:
 		ans := w6CountWays(coins, target)
-		return w6D(kp, fmt.Sprintf("With unlimited coins of denominations %s, how many ways are there to make %d? The order of the coins does not matter.", w6DJoin(coins), target), strconv.Itoa(ans),
-			fmt.Sprintf("Use the unbounded-coin recurrence and treat each denomination in turn. The count is %d.", ans), f)
+		return w6D(kp, fmt.Sprintf("Com moedas ilimitadas de denominações %s, quantas maneiras existem de formar %d? A ordem das moedas não importa.", w6DJoin(coins), target), strconv.Itoa(ans),
+			fmt.Sprintf("Use a recorrência de moedas ilimitadas e trate cada denominação por vez. A contagem é %d.", ans), f)
 	}
 }

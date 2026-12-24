@@ -30,9 +30,9 @@ func (g *logisticRegressionGen) Generate(ctx generator.GeneratorContext) generat
 	case 1:
 		ans := math.Log(p / (1 - p))
 		return generator.Problem{
-			Question:    fmt.Sprintf("A binary outcome has success probability %s. What is its log-odds? (enter a decimal)", statTopupDecimal(p)),
+			Question:    fmt.Sprintf("Um resultado binário tem probabilidade de sucesso %s. Qual é o logaritmo natural das chances? (insira um decimal)", statTopupDecimal(p)),
 			Answer:      statTopupDecimal(ans),
-			Explanation: fmt.Sprintf("The odds are p/(1-p) = %s, and the natural logarithm of that value is %s.", statTopupDecimal(p/(1-p)), statTopupDecimal(ans)),
+			Explanation: fmt.Sprintf("As chances são p/(1-p) = %s, e o logaritmo natural desse valor é %s.", statTopupDecimal(p/(1-p)), statTopupDecimal(ans)),
 			KPOrdinal:   o,
 			Facts:       map[string]string{"answer": statTopupDecimal(ans)},
 		}
@@ -40,18 +40,18 @@ func (g *logisticRegressionGen) Generate(ctx generator.GeneratorContext) generat
 		z := float64(-2 + rand.Intn(5))
 		ans := 1 / (1 + math.Exp(-z))
 		return generator.Problem{
-			Question:    fmt.Sprintf("A logistic model produces the linear score %s. What probability does the sigmoid give? (enter a decimal)", statTopupDecimal(z)),
+			Question:    fmt.Sprintf("Um modelo logístico produz o escore linear %s. Qual probabilidade a sigmoide fornece? (insira um decimal)", statTopupDecimal(z)),
 			Answer:      statTopupDecimal(ans),
-			Explanation: fmt.Sprintf("The sigmoid 1/(1+e^(-z)) at z = %s is %s.", statTopupDecimal(z), statTopupDecimal(ans)),
+			Explanation: fmt.Sprintf("A sigmoide 1/(1+e^(-z)) em z = %s é %s.", statTopupDecimal(z), statTopupDecimal(ans)),
 			KPOrdinal:   o,
 			Facts:       map[string]string{"answer": statTopupDecimal(ans)},
 		}
 	default:
 		ans := p / (1 - p)
 		return generator.Problem{
-			Question:    fmt.Sprintf("A binary outcome has success probability %s. What are the odds of success? (enter a decimal)", statTopupDecimal(p)),
+			Question:    fmt.Sprintf("Um resultado binário tem probabilidade de sucesso %s. Quais são as chances de sucesso? (insira um decimal)", statTopupDecimal(p)),
 			Answer:      statTopupDecimal(ans),
-			Explanation: fmt.Sprintf("The odds are p/(1-p): %s divided by %s equals %s.", statTopupDecimal(p), statTopupDecimal(1-p), statTopupDecimal(ans)),
+			Explanation: fmt.Sprintf("As chances são p/(1-p): %s dividido por %s é igual a %s.", statTopupDecimal(p), statTopupDecimal(1-p), statTopupDecimal(ans)),
 			KPOrdinal:   o,
 			Facts:       map[string]string{"answer": statTopupDecimal(ans)},
 		}

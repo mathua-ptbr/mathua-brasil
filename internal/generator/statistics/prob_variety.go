@@ -23,41 +23,41 @@ func (g *sampleSpaceGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	case 0:
 		sides := 4 + rand.Intn(17)
 		return generator.Problem{
-			Question:    fmt.Sprintf("A die has %d faces. How many outcomes are in the sample space when rolling it once?", sides),
+			Question:    fmt.Sprintf("Um dado tem %d faces. Quantos resultados há no espaço amostral ao lançá-lo uma vez?", sides),
 			Answer:      strconv.Itoa(sides),
-			Explanation: fmt.Sprintf("Each face is one outcome, so the sample space has %d elements.", sides),
+			Explanation: fmt.Sprintf("Cada face é um resultado, então o espaço amostral tem %d elementos.", sides),
 		}
 	case 1:
 		flips := 1 + rand.Intn(5)
 		n := 1 << flips
 		return generator.Problem{
-			Question:    fmt.Sprintf("A coin is flipped %d times. How many outcomes are in the sample space?", flips),
+			Question:    fmt.Sprintf("Uma moeda é lançada %d vezes. Quantos resultados há no espaço amostral?", flips),
 			Answer:      strconv.Itoa(n),
-			Explanation: fmt.Sprintf("Each flip doubles the count, so %d flips give 2^%d = %d ordered outcomes.", flips, flips, n),
+			Explanation: fmt.Sprintf("Cada lançamento dobra a contagem, então %d lançamentos dão 2^%d = %d resultados ordenados.", flips, flips, n),
 		}
 	case 2:
 		sides := 4 + rand.Intn(9)
 		n := 2 * sides
 		return generator.Problem{
-			Question:    fmt.Sprintf("A die with %d sides is rolled and a coin is flipped. How many outcomes are in the sample space?", sides),
+			Question:    fmt.Sprintf("Um dado com %d lados é lançado e uma moeda é jogada. Quantos resultados há no espaço amostral?", sides),
 			Answer:      strconv.Itoa(n),
-			Explanation: fmt.Sprintf("The die gives %d outcomes and the coin gives 2, so by the product rule there are %d.", sides, n),
+			Explanation: fmt.Sprintf("O dado fornece %d resultados e a moeda fornece 2, então pelo princípio multiplicativo há %d.", sides, n),
 		}
 	case 3:
 		suits := 2 + rand.Intn(3)
 		ranks := 6 + rand.Intn(8)
 		n := suits * ranks
 		return generator.Problem{
-			Question:    fmt.Sprintf("A deck has %d suits and %d ranks. How many distinct cards are there?", suits, ranks),
+			Question:    fmt.Sprintf("Um baralho tem %d naipes e %d valores. Quantas cartas distintas existem?", suits, ranks),
 			Answer:      strconv.Itoa(n),
-			Explanation: fmt.Sprintf("Every suit carries every rank, so the deck holds %d times %d = %d cards.", suits, ranks, n),
+			Explanation: fmt.Sprintf("Cada naipe contém cada valor, então o baralho tem %d vezes %d = %d cartas.", suits, ranks, n),
 		}
 	default:
 		sections := 3 + rand.Intn(10)
 		return generator.Problem{
-			Question:    fmt.Sprintf("A spinner has %d equally likely sections. How many outcomes are in the sample space of one spin?", sections),
+			Question:    fmt.Sprintf("Um ponteiro giratório tem %d setores igualmente prováveis. Quantos resultados há no espaço amostral de um giro?", sections),
 			Answer:      strconv.Itoa(sections),
-			Explanation: fmt.Sprintf("Each section is one outcome, so there are %d.", sections),
+			Explanation: fmt.Sprintf("Cada setor é um resultado, então há %d.", sections),
 		}
 	}
 }
@@ -92,10 +92,10 @@ func (g *chiSquareTestGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	}
 	obs := strings.Join(obsParts, ", ")
 	return generator.Problem{
-		Question: fmt.Sprintf("A goodness-of-fit test compares observed counts %s with %d expected counts of %d each. What is chi-square = sum (O - E)^2/E?", obs, k, expected),
+		Question: fmt.Sprintf("Um teste de aderência compara as contagens observadas %s com %d contagens esperadas de %d cada. Qual é o qui-quadrado = soma (O - E)^2/E?", obs, k, expected),
 		Answer:   statTrim(chi),
 		Explanation: fmt.Sprintf(
-			"Subtract the expected count from each observed count, square it and divide by %d. The squared differences are %s, so the sum is %s.",
+			"Subtraia a contagem esperada de cada contagem observada, eleve ao quadrado e divida por %d. As diferenças ao quadrado são %s, então a soma é %s.",
 			expected, joinStrings(parts), statTrim(chi)),
 		Facts: map[string]string{
 			"k":        strconv.Itoa(k),

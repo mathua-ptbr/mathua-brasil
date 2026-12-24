@@ -62,8 +62,8 @@ func (g *marginalGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	}
 
 	p := generator.Problem{
-		Question: "A joint mass function on the four pairs (0,0), (0,1), (1,0) and (1,1) is proportional to the weights " +
-			strings.Join(parts, ", ") + " in that order. What is the marginal P(X = 1)? (enter a decimal)",
+		Question: "Uma função de massa conjunta sobre os quatro pares (0,0), (0,1), (1,0) e (1,1) é proporcional aos pesos " +
+			strings.Join(parts, ", ") + " nessa ordem. Qual é a marginal P(X = 1)? (insira um decimal)",
 		Answer: answer,
 		Facts: map[string]string{
 			"weights": strings.Join(parts, ","),
@@ -71,7 +71,7 @@ func (g *marginalGen) Generate(ctx generator.GeneratorContext) generator.Problem
 			"answer":  answer,
 		},
 	}
-	p.Explanation = fmt.Sprintf("Subgoal 1: State governing formula. The marginal probability P(X = 1) is found by summing joint probabilities across all values of Y: P(X = 1) = P(X = 1, Y = 0) + P(X = 1, Y = 1) = (w10 + w11) / T.\nSubgoal 2: Substitute parameters. The weights corresponding to X = 1 are w10 = %d and w11 = %d out of total weight T = %d.\nSubgoal 3: Evaluate and simplify. P(X = 1) = (%d + %d) / %d = %d/%d = %s.",
+	p.Explanation = fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o problema. A probabilidade marginal P(X = 1) é obtida somando as probabilidades conjuntas sobre todos os valores de Y: P(X = 1) = P(X = 1, Y = 0) + P(X = 1, Y = 1) = (w10 + w11) / T.\nSubobjetivo 2: Substituir os parâmetros. Os pesos correspondentes a X = 1 são w10 = %d e w11 = %d de um peso total T = %d.\nSubobjetivo 3: Calcular e simplificar. P(X = 1) = (%d + %d) / %d = %d/%d = %s.",
 		w10, w11, total, w10, w11, total, w10+w11, total, answer)
 	return p
 }
@@ -100,7 +100,7 @@ func (g *jointDensityGen) Generate(ctx generator.GeneratorContext) generator.Pro
 
 	answer := decimal6(float64(x) / float64(a) * float64(y) / float64(b))
 	p := generator.Problem{
-		Question: fmt.Sprintf("A pair (X, Y) is uniform on the rectangle from 0 to %d in x and 0 to %d in y. What is P(X ≤ %d and Y ≤ %d)? (enter a decimal)",
+		Question: fmt.Sprintf("Um par (X, Y) é uniforme no retângulo de 0 a %d em x e de 0 a %d em y. Qual é P(X ≤ %d e Y ≤ %d)? (insira um decimal)",
 			a, b, x, y),
 		Answer: answer,
 		Facts: map[string]string{
@@ -111,7 +111,7 @@ func (g *jointDensityGen) Generate(ctx generator.GeneratorContext) generator.Pro
 			"answer": answer,
 		},
 	}
-	p.Explanation = fmt.Sprintf("Subgoal 1: State governing formula. For a uniform distribution on the rectangle [0, a] × [0, b], coordinates X and Y are independent with uniform marginals, so P(X ≤ x and Y ≤ y) = (x/a) · (y/b).\nSubgoal 2: Substitute parameters. Substitute bounds a = %d and b = %d with evaluated thresholds x = %d and y = %d.\nSubgoal 3: Evaluate and simplify. P(X ≤ %d and Y ≤ %d) = (%d/%d) · (%d/%d) = %d/%d = %s.",
+	p.Explanation = fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o problema. Para uma distribuição uniforme no retângulo [0, a] × [0, b], as coordenadas X e Y são independentes com marginais uniformes, então P(X ≤ x e Y ≤ y) = (x/a) · (y/b).\nSubobjetivo 2: Substituir os parâmetros. Substitua os limites a = %d e b = %d com os valores avaliados x = %d e y = %d.\nSubobjetivo 3: Calcular e simplificar. P(X ≤ %d e Y ≤ %d) = (%d/%d) · (%d/%d) = %d/%d = %s.",
 		a, b, x, y, x, y, x, a, y, b, x*y, a*b, answer)
 	return p
 }
@@ -171,8 +171,8 @@ func (g *conditionalGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	}
 
 	p := generator.Problem{
-		Question: "A joint mass function on the four pairs (0,0), (0,1), (1,0) and (1,1) is proportional to the weights " +
-			strings.Join(parts, ", ") + " in that order. What is E[X | Y = " + strconv.Itoa(y) + "]? (enter a decimal)",
+		Question: "Uma função de massa conjunta sobre os quatro pares (0,0), (0,1), (1,0) e (1,1) é proporcional aos pesos " +
+			strings.Join(parts, ", ") + " nessa ordem. Qual é E[X | Y = " + strconv.Itoa(y) + "]? (insira um decimal)",
 		Answer: answer,
 		Facts: map[string]string{
 			"weights": strings.Join(parts, ","),
@@ -180,7 +180,7 @@ func (g *conditionalGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			"answer":  answer,
 		},
 	}
-	p.Explanation = fmt.Sprintf("Subgoal 1: State governing formula. Conditioning on Y = %d fixes the column Y = %d. For a binary indicator variable X ∈ {0, 1}, the conditional expectation is E[X | Y = %d] = P(X = 1 | Y = %d) = w_{1%d} / (w_{0%d} + w_{1%d}).\nSubgoal 2: Substitute parameters. For column Y = %d, the weights are w_{0%d} = %d and w_{1%d} = %d.\nSubgoal 3: Evaluate and simplify. E[X | Y = %d] = %d / (%d + %d) = %d/%d = %s.",
+	p.Explanation = fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o problema. Condicionar a Y = %d fixa a coluna Y = %d. Para uma variável indicadora binária X ∈ {0, 1}, a esperança condicional é E[X | Y = %d] = P(X = 1 | Y = %d) = w_{1%d} / (w_{0%d} + w_{1%d}).\nSubobjetivo 2: Substituir os parâmetros. Para a coluna Y = %d, os pesos são w_{0%d} = %d e w_{1%d} = %d.\nSubobjetivo 3: Calcular e simplificar. E[X | Y = %d] = %d / (%d + %d) = %d/%d = %s.",
 		y, y, y, y, y, y, y, y, y, weights[y], y, num, y, num, weights[y], num, num, den, answer)
 	return p
 }
@@ -219,7 +219,7 @@ func (g *totalExpectationGen) Generate(ctx generator.GeneratorContext) generator
 	answer := decimal6((1-p)*float64(ca) + p*float64(cb))
 
 	pb := generator.Problem{
-		Question: fmt.Sprintf("A variable Y takes the values zero and one with P(Y = 1) = %d/%d. Given Y, the conditional mean of X is %d when Y is zero and %d when Y is one. What is E[X]? (enter a decimal)",
+		Question: fmt.Sprintf("Uma variável Y assume os valores zero e um com P(Y = 1) = %d/%d. Dado Y, a média condicional de X é %d quando Y é zero e %d quando Y é um. Qual é E[X]? (insira um decimal)",
 			pn, pd, ca, cb),
 		Answer: answer,
 		Facts: map[string]string{
@@ -230,7 +230,7 @@ func (g *totalExpectationGen) Generate(ctx generator.GeneratorContext) generator
 			"answer": answer,
 		},
 	}
-	pb.Explanation = fmt.Sprintf("Subgoal 1: State governing formula. By the law of total expectation, E[X] = E[E[X | Y]] = P(Y = 0) · E[X | Y = 0] + P(Y = 1) · E[X | Y = 1].\nSubgoal 2: Substitute parameters. The probabilities are P(Y = 0) = %d/%d and P(Y = 1) = %d/%d with conditional expectations E[X | Y = 0] = %d and E[X | Y = 1] = %d.\nSubgoal 3: Evaluate and simplify. E[X] = (%d/%d)(%d) + (%d/%d)(%d) = %s.",
+	pb.Explanation = fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o problema. Pela lei da esperança total, E[X] = E[E[X | Y]] = P(Y = 0) · E[X | Y = 0] + P(Y = 1) · E[X | Y = 1].\nSubobjetivo 2: Substituir os parâmetros. As probabilidades são P(Y = 0) = %d/%d e P(Y = 1) = %d/%d com esperanças condicionais E[X | Y = 0] = %d e E[X | Y = 1] = %d.\nSubobjetivo 3: Calcular e simplificar. E[X] = (%d/%d)(%d) + (%d/%d)(%d) = %s.",
 		pd-pn, pd, pn, pd, ca, cb, pd-pn, pd, ca, pn, pd, cb, answer)
 	return pb
 }
@@ -258,7 +258,7 @@ func (g *totalVarianceGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	answer := decimal6(within + between)
 
 	p := generator.Problem{
-		Question: fmt.Sprintf("A variable Y takes the values zero and one with equal probability. Given Y, the conditional mean of X is %d or %d and the conditional variance is %d or %d. What is Var(X)? (enter a decimal)",
+		Question: fmt.Sprintf("Uma variável Y assume os valores zero e um com igual probabilidade. Dado Y, a média condicional de X é %d ou %d e a variância condicional é %d ou %d. Qual é Var(X)? (insira um decimal)",
 			m0, m1, v0, v1),
 		Answer: answer,
 		Facts: map[string]string{
@@ -269,7 +269,7 @@ func (g *totalVarianceGen) Generate(ctx generator.GeneratorContext) generator.Pr
 			"answer": answer,
 		},
 	}
-	p.Explanation = fmt.Sprintf("Subgoal 1: State governing formula. The law of total variance (Eve's law) partitions variance as Var(X) = E[Var(X | Y)] + Var(E[X | Y]).\nSubgoal 2: Substitute parameters. Since Y takes states 0 and 1 with probability 1/2 each, E[Var(X | Y)] = (%d + %d)/2 = %s and Var(E[X | Y]) = (%d - %d)²/4 = %s.\nSubgoal 3: Evaluate and simplify. Var(X) = %s + %s = %s.",
+	p.Explanation = fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o problema. A lei da variância total (lei de Eve) decompõe a variância como Var(X) = E[Var(X | Y)] + Var(E[X | Y]).\nSubobjetivo 2: Substituir os parâmetros. Como Y assume os estados 0 e 1 com probabilidade 1/2 cada, E[Var(X | Y)] = (%d + %d)/2 = %s e Var(E[X | Y]) = (%d - %d)²/4 = %s.\nSubobjetivo 3: Calcular e simplificar. Var(X) = %s + %s = %s.",
 		v0, v1, decimal6(within), m0, m1, decimal6(between), decimal6(within), decimal6(between), answer)
 	return p
 }
@@ -321,8 +321,8 @@ func (g *covarianceGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	}
 
 	p := generator.Problem{
-		Question: "A joint mass function on the four pairs (0,0), (0,1), (1,0) and (1,1) is proportional to the weights " +
-			strings.Join(parts, ", ") + " in that order. What is Cov(X, Y) = E[XY] − E[X]E[Y]? (enter a decimal)",
+		Question: "Uma função de massa conjunta sobre os quatro pares (0,0), (0,1), (1,0) e (1,1) é proporcional aos pesos " +
+			strings.Join(parts, ", ") + " nessa ordem. Qual é Cov(X, Y) = E[XY] − E[X]E[Y]? (insira um decimal)",
 		Answer: answer,
 		Facts: map[string]string{
 			"weights": strings.Join(parts, ","),
@@ -330,7 +330,7 @@ func (g *covarianceGen) Generate(ctx generator.GeneratorContext) generator.Probl
 			"answer":  answer,
 		},
 	}
-	p.Explanation = fmt.Sprintf("Subgoal 1: State governing formula. For indicator variables, Cov(X, Y) = E[XY] - E[X]E[Y] = (w11/T) - ((w10 + w11)/T)((w01 + w11)/T) = (w11 · T - (w10 + w11)(w01 + w11)) / T².\nSubgoal 2: Substitute parameters. Total weight T = %d, joint weight w11 = %d, marginal weight for X is %d and marginal weight for Y is %d.\nSubgoal 3: Evaluate and simplify. Cov(X, Y) = (%d · %d - %d · %d) / %d² = (%d - %d) / %d = %d/%d = %s.",
+	p.Explanation = fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o problema. Para variáveis indicadoras, Cov(X, Y) = E[XY] - E[X]E[Y] = (w11/T) - ((w10 + w11)/T)((w01 + w11)/T) = (w11 · T - (w10 + w11)(w01 + w11)) / T².\nSubobjetivo 2: Substituir os parâmetros. Peso total T = %d, peso conjunto w11 = %d, peso marginal de X é %d e peso marginal de Y é %d.\nSubobjetivo 3: Calcular e simplificar. Cov(X, Y) = (%d · %d - %d · %d) / %d² = (%d - %d) / %d = %d/%d = %s.",
 		total, w11, w10+w11, w01+w11, w11, total, w10+w11, w01+w11, total, w11*total, (w10+w11)*(w01+w11), total*total, num, total*total, answer)
 	return p
 }
@@ -366,7 +366,7 @@ func (g *correlationGen) Generate(ctx generator.GeneratorContext) generator.Prob
 
 	answer := decimal6(float64(cov) / float64(sx*sy))
 	p := generator.Problem{
-		Question: fmt.Sprintf("X and Y have covariance %d and standard deviations %d and %d. What is their correlation? (enter a decimal)",
+		Question: fmt.Sprintf("X e Y têm covariância %d e desvios padrão %d e %d. Qual é a correlação entre eles? (insira um decimal)",
 			cov, sx, sy),
 		Answer: answer,
 		Facts: map[string]string{
@@ -376,7 +376,7 @@ func (g *correlationGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			"answer": answer,
 		},
 	}
-	p.Explanation = fmt.Sprintf("Subgoal 1: State governing formula. The Pearson correlation coefficient is defined as ρ = Cov(X, Y) / (σX · σY).\nSubgoal 2: Substitute parameters. Substitute Cov(X, Y) = %d, σX = %d and σY = %d.\nSubgoal 3: Evaluate and simplify. ρ = %d / (%d · %d) = %d/%d = %s.",
+	p.Explanation = fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o problema. O coeficiente de correlação de Pearson é definido como ρ = Cov(X, Y) / (σX · σY).\nSubobjetivo 2: Substituir os parâmetros. Substitua Cov(X, Y) = %d, σX = %d e σY = %d.\nSubobjetivo 3: Calcular e simplificar. ρ = %d / (%d · %d) = %d/%d = %s.",
 		cov, sx, sy, cov, sx, sy, cov, sx*sy, answer)
 	return p
 }
@@ -460,7 +460,7 @@ func (g *deltaMethodGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	var derivStr, evalDerivStr string
 
 	if fn == "square" {
-		label = "x squared"
+		label = "x ao quadrado"
 		switch tier {
 		case 0:
 			mu = 1 + rand.Intn(4)
@@ -478,7 +478,7 @@ func (g *deltaMethodGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		derivStr = "g'(x) = 2x"
 		evalDerivStr = fmt.Sprintf("g'(%d) = 2(%d) = %d", mu, mu, derivVal)
 	} else {
-		label = "the square root of x"
+		label = "a raiz quadrada de x"
 		var muChoices []int
 		switch tier {
 		case 0:
@@ -499,7 +499,7 @@ func (g *deltaMethodGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	}
 
 	p := generator.Problem{
-		Question: fmt.Sprintf("A sample mean of n observations has mean μ = %d and variance σ² = %d. The delta method gives the asymptotic variance of g(sample mean) as σ² times the square of the derivative of g at μ. For g(x) equal to %s, what is that asymptotic variance? (enter a decimal)",
+		Question: fmt.Sprintf("A média amostral de n observações tem média μ = %d e variância σ² = %d. O método delta fornece a variância assintótica de g(média amostral) como σ² vezes o quadrado da derivada de g em μ. Para g(x) igual a %s, qual é essa variância assintótica? (insira um decimal)",
 			mu, sig*sig, label),
 		Answer: answer,
 		Facts: map[string]string{
@@ -509,7 +509,7 @@ func (g *deltaMethodGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			"answer": answer,
 		},
 	}
-	p.Explanation = fmt.Sprintf("Subgoal 1: State governing formula. The delta method states that the asymptotic variance of g(X̄_n) is [g'(μ)]² · σ².\nSubgoal 2: Substitute parameters. For g(x) equal to %s, the derivative is %s, which evaluated at μ = %d gives %s with base variance σ² = %d.\nSubgoal 3: Evaluate and simplify. The asymptotic variance is [g'(%d)]² · %d = %s.",
+	p.Explanation = fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o problema. O método delta afirma que a variância assintótica de g(X̄_n) é [g'(μ)]² · σ².\nSubobjetivo 2: Substituir os parâmetros. Para g(x) igual a %s, a derivada é %s, que avaliada em μ = %d dá %s com variância base σ² = %d.\nSubobjetivo 3: Calcular e simplificar. A variância assintótica é [g'(%d)]² · %d = %s.",
 		label, derivStr, mu, evalDerivStr, sig*sig, mu, sig*sig, answer)
 	return p
 }
@@ -551,7 +551,7 @@ func (g *characteristicMomentsGen) Generate(ctx generator.GeneratorContext) gene
 	answer := decimal6(p * (1 - p))
 
 	pb := generator.Problem{
-		Question: fmt.Sprintf("A random variable X takes the value zero with probability 1 − p and one with probability p, so its characteristic function is (1 − p) + p e^{it}. For p = %d/%d, what is Var(X)? (enter a decimal)",
+		Question: fmt.Sprintf("Uma variável aleatória X assume o valor zero com probabilidade 1 − p e um com probabilidade p, então sua função característica é (1 − p) + p e^{it}. Para p = %d/%d, qual é Var(X)? (insira um decimal)",
 			pn, pd),
 		Answer: answer,
 		Facts: map[string]string{
@@ -560,7 +560,7 @@ func (g *characteristicMomentsGen) Generate(ctx generator.GeneratorContext) gene
 			"answer": answer,
 		},
 	}
-	pb.Explanation = fmt.Sprintf("Subgoal 1: State governing formula. Derivatives of the characteristic function at the origin evaluate moments: E[X] = -i φ'(0) = p and E[X²] = -φ''(0) = p, giving Var(X) = E[X²] - (E[X])² = p(1 - p).\nSubgoal 2: Substitute parameters. Substitute success probability p = %d/%d, so failure probability is 1 - p = %d/%d.\nSubgoal 3: Evaluate and simplify. Var(X) = (%d/%d)(%d/%d) = %d/%d = %s.",
+	pb.Explanation = fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula geral. As derivadas da função característica na origem avaliam os momentos: E[X] = -i φ'(0) = p e E[X²] = -φ''(0) = p, dando Var(X) = E[X²] - (E[X])² = p(1 - p).\nSubobjetivo 2: Substituir os parâmetros. Substitua a probabilidade de sucesso p = %d/%d, então a probabilidade de fracasso é 1 - p = %d/%d.\nSubobjetivo 3: Calcular e simplificar. Var(X) = (%d/%d)(%d/%d) = %d/%d = %s.",
 		pn, pd, pd-pn, pd, pn, pd, pd-pn, pd, pn*(pd-pn), pd*pd, answer)
 	return pb
 }
@@ -632,7 +632,7 @@ func (g *markovChainGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	answer := decimal6(v00*v01 + v01*v11)
 
 	p := generator.Problem{
-		Question: fmt.Sprintf("A two-state Markov chain has P(state 0 to state 0) = %s, P(state 0 to state 1) = %s and P(state 1 to state 1) = %s. What is the two-step probability P(X_2 = 1 | X_0 = 0)? (enter a decimal)",
+		Question: fmt.Sprintf("Uma cadeia de Markov de dois estados tem P(estado 0 para estado 0) = %s, P(estado 0 para estado 1) = %s e P(estado 1 para estado 1) = %s. Qual é a probabilidade em dois passos P(X_2 = 1 | X_0 = 0)? (insira um decimal)",
 			p00, p01, p11),
 		Answer: answer,
 		Facts: map[string]string{
@@ -642,7 +642,7 @@ func (g *markovChainGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			"answer": answer,
 		},
 	}
-	p.Explanation = fmt.Sprintf("Subgoal 1: State governing formula. By the Chapman-Kolmogorov equations, the two-step transition probability sums over the intermediate state X_1: P(X_2 = 1 | X_0 = 0) = P(0 → 0)P(0 → 1) + P(0 → 1)P(1 → 1) = P_00 · P_01 + P_01 · P_11.\nSubgoal 2: Substitute parameters. Substitute transition probabilities P_00 = %s, P_01 = %s and P_11 = %s.\nSubgoal 3: Evaluate and simplify. P(X_2 = 1 | X_0 = 0) = (%s)(%s) + (%s)(%s) = %s + %s = %s.",
+	p.Explanation = fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula geral. Pelas equações de Chapman-Kolmogorov, a probabilidade de transição em dois passos soma sobre o estado intermediário X_1: P(X_2 = 1 | X_0 = 0) = P(0 → 0)P(0 → 1) + P(0 → 1)P(1 → 1) = P_00 · P_01 + P_01 · P_11.\nSubobjetivo 2: Substituir os parâmetros. Substitua as probabilidades de transição P_00 = %s, P_01 = %s e P_11 = %s.\nSubobjetivo 3: Calcular e simplificar. P(X_2 = 1 | X_0 = 0) = (%s)(%s) + (%s)(%s) = %s + %s = %s.",
 		p00, p01, p11, p00, p01, p01, p11, decimal6(v00*v01), decimal6(v01*v11), answer)
 	return p
 }
@@ -691,7 +691,7 @@ func (g *transitionMatrixGen) Generate(ctx generator.GeneratorContext) generator
 	answer := decimal6(vPi0*v01 + vPi1*v11)
 
 	p := generator.Problem{
-		Question: fmt.Sprintf("A chain starts with P(X_0 = 0) = %s and P(X_0 = 1) = %s. Its one-step probabilities are P(state 0 to state 1) = %s and P(state 1 to state 1) = %s. What is P(X_1 = 1)? (enter a decimal)",
+		Question: fmt.Sprintf("Uma cadeia começa com P(X_0 = 0) = %s e P(X_0 = 1) = %s. Suas probabilidades em um passo são P(estado 0 para estado 1) = %s e P(estado 1 para estado 1) = %s. Qual é P(X_1 = 1)? (insira um decimal)",
 			pi0, pi1, p01, p11),
 		Answer: answer,
 		Facts: map[string]string{
@@ -702,7 +702,7 @@ func (g *transitionMatrixGen) Generate(ctx generator.GeneratorContext) generator
 			"answer": answer,
 		},
 	}
-	p.Explanation = fmt.Sprintf("Subgoal 1: State governing formula. The state distribution after one transition is obtained by multiplying the initial distribution by the transition matrix: P(X_1 = 1) = P(X_0 = 0)P(0 → 1) + P(X_0 = 1)P(1 → 1) = π_0 · P_01 + π_1 · P_11.\nSubgoal 2: Substitute parameters. Substitute initial probabilities π_0 = %s and π_1 = %s with transition rates P_01 = %s and P_11 = %s.\nSubgoal 3: Evaluate and simplify. P(X_1 = 1) = (%s)(%s) + (%s)(%s) = %s + %s = %s.",
+	p.Explanation = fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula geral. A distribuição de estados após uma transição é obtida multiplicando a distribuição inicial pela matriz de transição: P(X_1 = 1) = P(X_0 = 0)P(0 → 1) + P(X_0 = 1)P(1 → 1) = π_0 · P_01 + π_1 · P_11.\nSubobjetivo 2: Substituir os parâmetros. Substitua as probabilidades iniciais π_0 = %s e π_1 = %s com as taxas de transição P_01 = %s e P_11 = %s.\nSubobjetivo 3: Calcular e simplificar. P(X_1 = 1) = (%s)(%s) + (%s)(%s) = %s + %s = %s.",
 		pi0, pi1, p01, p11, pi0, p01, pi1, p11, decimal6(vPi0*v01), decimal6(vPi1*v11), answer)
 	return p
 }
@@ -746,7 +746,7 @@ func (g *stationaryGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	answer := decimal6(up / sumVal)
 
 	p := generator.Problem{
-		Question: fmt.Sprintf("A two-state Markov chain has P(state 0 to state 1) = %s and P(state 1 to state 0) = %s. What is the stationary probability of state 1? (enter a decimal)",
+		Question: fmt.Sprintf("Uma cadeia de Markov de dois estados tem P(estado 0 para estado 1) = %s e P(estado 1 para estado 0) = %s. Qual é a probabilidade estacionária do estado 1? (insira um decimal)",
 			p01, p10),
 		Answer: answer,
 		Facts: map[string]string{
@@ -755,7 +755,7 @@ func (g *stationaryGen) Generate(ctx generator.GeneratorContext) generator.Probl
 			"answer": answer,
 		},
 	}
-	p.Explanation = fmt.Sprintf("Subgoal 1: State governing formula. The stationary distribution balances flow between states: π_0 · P_01 = π_1 · P_10. Since π_0 + π_1 = 1, substituting π_0 = 1 - π_1 yields π_1 = P_01 / (P_01 + P_10).\nSubgoal 2: Substitute parameters. Substitute transition probabilities P_01 = %s and P_10 = %s.\nSubgoal 3: Evaluate and simplify. π_1 = %s / (%s + %s) = %s / %s = %s.",
+	p.Explanation = fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula geral. A distribuição estacionária equilibra o fluxo entre os estados: π_0 · P_01 = π_1 · P_10. Como π_0 + π_1 = 1, substituindo π_0 = 1 - π_1 obtém-se π_1 = P_01 / (P_01 + P_10).\nSubobjetivo 2: Substituir os parâmetros. Substitua as probabilidades de transição P_01 = %s e P_10 = %s.\nSubobjetivo 3: Calcular e simplificar. π_1 = %s / (%s + %s) = %s / %s = %s.",
 		p01, p10, p01, p01, p10, p01, decimal6(sumVal), answer)
 	return p
 }
@@ -791,7 +791,7 @@ func (g *randomWalkGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	answer := decimal6(4 * float64(n) * p * (1 - p))
 
 	pb := generator.Problem{
-		Question: fmt.Sprintf("A random walk takes a step of plus one with probability p = %d/%d and minus one otherwise. What is Var(S_n) after n = %d steps? (enter a decimal)",
+		Question: fmt.Sprintf("Uma caminhada aleatória dá um passo de mais um com probabilidade p = %d/%d e menos um caso contrário. Qual é Var(S_n) após n = %d passos? (insira um decimal)",
 			pn, pd, n),
 		Answer: answer,
 		Facts: map[string]string{
@@ -801,7 +801,7 @@ func (g *randomWalkGen) Generate(ctx generator.GeneratorContext) generator.Probl
 			"answer": answer,
 		},
 	}
-	pb.Explanation = fmt.Sprintf("Subgoal 1: State governing formula. A single step X_1 takes values ±1 with probability p and 1 - p, having variance Var(X_1) = 1 - (2p - 1)² = 4p(1 - p). For n independent identically distributed steps, Var(S_n) = n · Var(X_1) = 4np(1 - p).\nSubgoal 2: Substitute parameters. Substitute number of steps n = %d with step success probability p = %d/%d and failure probability 1 - p = %d/%d.\nSubgoal 3: Evaluate and simplify. Var(S_n) = 4(%d)(%d/%d)(%d/%d) = %s.",
+	pb.Explanation = fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula geral. Um único passo X_1 assume valores ±1 com probabilidade p e 1 - p, tendo variância Var(X_1) = 1 - (2p - 1)² = 4p(1 - p). Para n passos independentes e identicamente distribuídos, Var(S_n) = n · Var(X_1) = 4np(1 - p).\nSubobjetivo 2: Substituir os parâmetros. Substitua o número de passos n = %d com a probabilidade de sucesso do passo p = %d/%d e a probabilidade de fracasso 1 - p = %d/%d.\nSubobjetivo 3: Calcular e simplificar. Var(S_n) = 4(%d)(%d/%d)(%d/%d) = %s.",
 		n, pn, pd, pd-pn, pd, n, pn, pd, pd-pn, pd, answer)
 	return pb
 }

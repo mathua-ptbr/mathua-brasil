@@ -141,9 +141,9 @@ func (g *w11bFuncNotationGen) Generate(ctx generator.GeneratorContext) generator
 			w11bI(facts, "b", b)
 			w11bI(facts, "x", k)
 			return w11bP(o,
-				fmt.Sprintf("For the function f(x) = %dx + %d, what is f(%d)? (enter a number)", a, b, k),
+				fmt.Sprintf("Para a função f(x) = %dx + %d, qual é f(%d)? (digite um número)", a, b, k),
 				strconv.Itoa(ans),
-				fmt.Sprintf("Substitute x = %d: f(%d) = %d(%d) + %d = %d.", k, k, a, k, b, ans),
+				fmt.Sprintf("Substitua x = %d: f(%d) = %d(%d) + %d = %d.", k, k, a, k, b, ans),
 				facts)
 		case 2:
 			k := 2 + rand.Intn(5)
@@ -158,9 +158,9 @@ func (g *w11bFuncNotationGen) Generate(ctx generator.GeneratorContext) generator
 			w11bI(facts, "b", b)
 			w11bI(facts, "x", -k)
 			return w11bP(o,
-				fmt.Sprintf("For the function f(x) = %dx + %d, what is f(-%d)? (enter a number)", a, b, k),
+				fmt.Sprintf("Para a função f(x) = %dx + %d, qual é f(-%d)? (digite um número)", a, b, k),
 				strconv.Itoa(ans),
-				fmt.Sprintf("Substitute x = -%d: f(-%d) = %d(-%d) + %d = %d.", k, k, a, k, b, ans),
+				fmt.Sprintf("Substitua x = -%d: f(-%d) = %d(-%d) + %d = %d.", k, k, a, k, b, ans),
 				facts)
 		default:
 			b := 1 + rand.Intn(9)
@@ -169,9 +169,9 @@ func (g *w11bFuncNotationGen) Generate(ctx generator.GeneratorContext) generator
 			w11bI(facts, "b", b)
 			w11bI(facts, "x", x)
 			return w11bP(o,
-				fmt.Sprintf("For the function f(x) = %dx + %d, which input x makes f(x) = %d? (enter a number)", a, b, value),
+				fmt.Sprintf("Para a função f(x) = %dx + %d, qual entrada x faz f(x) = %d? (digite um número)", a, b, value),
 				strconv.Itoa(x),
-				fmt.Sprintf("Solve %dx + %d = %d. Subtract %d and divide by %d: x = %d.", a, b, value, b, a, x),
+				fmt.Sprintf("Resolva %dx + %d = %d. Subtraia %d e divida por %d: x = %d.", a, b, value, b, a, x),
 				facts)
 		}
 	})
@@ -196,9 +196,9 @@ func (g *w11bFuncRuleGen) Generate(ctx generator.GeneratorContext) generator.Pro
 			w11bI(facts, "a", a)
 			w11bI(facts, "b", b)
 			return w11bP(o,
-				fmt.Sprintf("A table follows a linear rule. Its rows are (1, %d), (2, %d) and (3, %d). What is the output when the input is 4? (enter a number)", y1, y2, y3),
+				fmt.Sprintf("Uma tabela segue uma regra linear. Suas linhas são (1, %d), (2, %d) e (3, %d). Qual é a saída quando a entrada é 4? (digite um número)", y1, y2, y3),
 				strconv.Itoa(ans),
-				fmt.Sprintf("The outputs rise by %d for each step of 1, so the multiplier is %d. Working back, the starting value is %d. At x = 4, y = %d x 4 + %d = %d.", a, a, b, a, b, ans),
+				fmt.Sprintf("As saídas aumentam %d a cada passo de 1, então o multiplicador é %d. Trabalhando de trás para frente, o valor inicial é %d. Em x = 4, y = %d x 4 + %d = %d.", a, a, b, a, b, ans),
 				facts)
 		case 2:
 			a := 5 + rand.Intn(11)
@@ -207,9 +207,9 @@ func (g *w11bFuncRuleGen) Generate(ctx generator.GeneratorContext) generator.Pro
 			w11bI(facts, "a", a)
 			w11bI(facts, "b", b)
 			return w11bP(o,
-				fmt.Sprintf("A table follows a linear rule. Its rows are (1, %d), (2, %d) and (3, %d). What is the multiplier in the rule y = ax + b? (enter a number)", y1, y2, y3),
+				fmt.Sprintf("Uma tabela segue uma regra linear. Suas linhas são (1, %d), (2, %d) e (3, %d). Qual é o multiplicador na regra y = ax + b? (digite um número)", y1, y2, y3),
 				strconv.Itoa(a),
-				fmt.Sprintf("The outputs rise by %d each time the input rises by 1, so the multiplier is %d.", y2-y1, a),
+				fmt.Sprintf("As saídas aumentam %d cada vez que a entrada aumenta 1, então o multiplicador é %d.", y2-y1, a),
 				facts)
 		default:
 			a := 2 + rand.Intn(5)
@@ -218,9 +218,9 @@ func (g *w11bFuncRuleGen) Generate(ctx generator.GeneratorContext) generator.Pro
 			w11bI(facts, "a", a)
 			w11bI(facts, "b", b)
 			return w11bP(o,
-				fmt.Sprintf("A table follows a linear rule. Its rows are (1, %d), (2, %d) and (3, %d). What is the starting value, the output when the input is 0? (enter a number)", y1, y2, y3),
+				fmt.Sprintf("Uma tabela segue uma regra linear. Suas linhas são (1, %d), (2, %d) e (3, %d). Qual é o valor inicial, a saída quando a entrada é 0? (digite um número)", y1, y2, y3),
 				strconv.Itoa(b),
-				fmt.Sprintf("The multiplier is %d, so from the row (1, %d) the starting value is %d - %d = %d.", a, y1, y1, a, b),
+				fmt.Sprintf("O multiplicador é %d, então a partir da linha (1, %d) o valor inicial é %d - %d = %d.", a, y1, y1, a, b),
 				facts)
 		}
 	})
@@ -260,14 +260,14 @@ func (g *w11bBothSidesGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		w11bI(facts, "b", b)
 		w11bI(facts, "c", c)
 		w11bI(facts, "d", d)
-		q := fmt.Sprintf("Solve for x: %s. (enter a number)", w11bEquation(a, b, c, d))
+		q := fmt.Sprintf("Resolva para x: %s. (digite um número)", w11bEquation(a, b, c, d))
 		if o == 2 {
-			q = fmt.Sprintf("Find the value of x in %s. (enter a number)", w11bEquation(a, b, c, d))
+			q = fmt.Sprintf("Encontre o valor de x em %s. (digite um número)", w11bEquation(a, b, c, d))
 		}
 		if o == 3 {
-			q = fmt.Sprintf("Solve the equation %s, where one side has a subtraction. (enter a number)", w11bEquation(a, b, c, d))
+			q = fmt.Sprintf("Resolva a equação %s, em que um dos lados tem uma subtração. (digite um número)", w11bEquation(a, b, c, d))
 		}
-		ex := fmt.Sprintf("Collect x on one side: (%d - %d)x = %d - %d, so %dx = %d and x = %d.", a, c, d, b, a-c, d-b, x)
+		ex := fmt.Sprintf("Reúna os x em um lado: (%d - %d)x = %d - %d, então %dx = %d e x = %d.", a, c, d, b, a-c, d-b, x)
 		return w11bP(o, q, strconv.Itoa(x), ex, facts)
 	})
 }
@@ -292,9 +292,9 @@ func (g *w11bDistributeGen) Generate(ctx generator.GeneratorContext) generator.P
 			w11bI(facts, "c", c)
 			w11bI(facts, "d", 0)
 			return w11bP(o,
-				fmt.Sprintf("Solve for x: %d(x + %d) = %d. (enter a number)", a, b, c),
+				fmt.Sprintf("Resolva para x: %d(x + %d) = %d. (digite um número)", a, b, c),
 				strconv.Itoa(x),
-				fmt.Sprintf("Divide both sides by %d: x + %d = %d. Subtract %d: x = %d.", a, b, c/a, b, x),
+				fmt.Sprintf("Divida ambos os lados por %d: x + %d = %d. Subtraia %d: x = %d.", a, b, c/a, b, x),
 				facts)
 		case 2:
 			b := -(2 + rand.Intn(8))
@@ -303,9 +303,9 @@ func (g *w11bDistributeGen) Generate(ctx generator.GeneratorContext) generator.P
 			w11bI(facts, "c", c)
 			w11bI(facts, "d", 0)
 			return w11bP(o,
-				fmt.Sprintf("Solve for x: %d(x - %d) = %d. (enter a number)", a, -b, c),
+				fmt.Sprintf("Resolva para x: %d(x - %d) = %d. (digite um número)", a, -b, c),
 				strconv.Itoa(x),
-				fmt.Sprintf("Divide both sides by %d: x - %d = %d. Add %d: x = %d.", a, -b, c/a, -b, x),
+				fmt.Sprintf("Divida ambos os lados por %d: x - %d = %d. Some %d: x = %d.", a, -b, c/a, -b, x),
 				facts)
 		default:
 			b := 1 + rand.Intn(9)
@@ -316,9 +316,9 @@ func (g *w11bDistributeGen) Generate(ctx generator.GeneratorContext) generator.P
 			w11bI(facts, "c", c)
 			w11bI(facts, "d", d)
 			return w11bP(o,
-				fmt.Sprintf("Solve for x: %d(x + %d) + %d = %d. (enter a number)", a, b, d, e),
+				fmt.Sprintf("Resolva para x: %d(x + %d) + %d = %d. (digite um número)", a, b, d, e),
 				strconv.Itoa(x),
-				fmt.Sprintf("Subtract %d from both sides: %d(x + %d) = %d. Divide by %d: x + %d = %d, so x = %d.", d, a, b, c, a, b, c/a, x),
+				fmt.Sprintf("Subtraia %d de ambos os lados: %d(x + %d) = %d. Divida por %d: x + %d = %d, então x = %d.", d, a, b, c, a, b, c/a, x),
 				facts)
 		}
 	})
@@ -348,9 +348,9 @@ func (g *w11bProportionGen) Generate(ctx generator.GeneratorContext) generator.P
 			w11bI(facts, "c", c)
 			w11bI(facts, "s", 0)
 			return w11bP(o,
-				fmt.Sprintf("Solve for x: x/%d = %d/%d. (enter a number)", a, b, c),
+				fmt.Sprintf("Resolva para x: x/%d = %d/%d. (digite um número)", a, b, c),
 				strconv.Itoa(x),
-				fmt.Sprintf("Cross multiply: x times %d equals %d times %d. Then x = %d / %d = %d.", c, a, b, a*b, c, x),
+				fmt.Sprintf("Multiplique em cruz: x vezes %d é igual a %d vezes %d. Então x = %d / %d = %d.", c, a, b, a*b, c, x),
 				facts)
 		case 2:
 			b := 2 + rand.Intn(5)
@@ -366,9 +366,9 @@ func (g *w11bProportionGen) Generate(ctx generator.GeneratorContext) generator.P
 			w11bI(facts, "c", c)
 			w11bI(facts, "s", 0)
 			return w11bP(o,
-				fmt.Sprintf("Solve for x: %d/x = %d/%d. (enter a number)", a, b, c),
+				fmt.Sprintf("Resolva para x: %d/x = %d/%d. (digite um número)", a, b, c),
 				strconv.Itoa(x),
-				fmt.Sprintf("Cross multiply: %d times %d equals %d times x. Then x = %d / %d = %d.", a, c, b, a*c, b, x),
+				fmt.Sprintf("Multiplique em cruz: %d vezes %d é igual a %d vezes x. Então x = %d / %d = %d.", a, c, b, a*c, b, x),
 				facts)
 		default:
 			a := 2 + rand.Intn(5)
@@ -382,9 +382,9 @@ func (g *w11bProportionGen) Generate(ctx generator.GeneratorContext) generator.P
 			w11bI(facts, "c", c)
 			w11bI(facts, "s", s)
 			return w11bP(o,
-				fmt.Sprintf("Solve for x: (x + %d)/%d = %d/%d. (enter a number)", s, a, b, c),
+				fmt.Sprintf("Resolva para x: (x + %d)/%d = %d/%d. (digite um número)", s, a, b, c),
 				strconv.Itoa(x),
-				fmt.Sprintf("Cross multiply: (x + %d) times %d equals %d times %d. So x + %d = %d and x = %d.", s, c, a, b, s, a*b/c, x),
+				fmt.Sprintf("Multiplique em cruz: (x + %d) vezes %d é igual a %d vezes %d. Então x + %d = %d e x = %d.", s, c, a, b, s, a*b/c, x),
 				facts)
 		}
 	})
@@ -411,8 +411,8 @@ func (g *w11bNoSolutionGen) Generate(ctx generator.GeneratorContext) generator.P
 			b = 2 + rand.Intn(8)
 			d = 2 + rand.Intn(8)
 			ans = 1
-			q = fmt.Sprintf("How many solutions does the equation %s have? Enter zero when there is no solution, one when there is exactly one solution and two when every number is a solution. (enter a number)", w11bEquation(a, b, c, d))
-			ex = fmt.Sprintf("Subtract %dx from both sides: (%d - %d)x = %d - %d. The coefficient of x is not zero, so there is exactly one solution.", c, a, c, d, b)
+			q = fmt.Sprintf("Quantas soluções tem a equação %s? Digite zero quando não houver solução, um quando houver exatamente uma solução e dois quando todo número for solução. (digite um número)", w11bEquation(a, b, c, d))
+			ex = fmt.Sprintf("Subtraia %dx de ambos os lados: (%d - %d)x = %d - %d. O coeficiente de x não é zero, então há exatamente uma solução.", c, a, c, d, b)
 		case 2:
 			a = 2 + rand.Intn(8)
 			c = a
@@ -422,16 +422,16 @@ func (g *w11bNoSolutionGen) Generate(ctx generator.GeneratorContext) generator.P
 				d = 2 + rand.Intn(8)
 			}
 			ans = 0
-			q = fmt.Sprintf("How many solutions does the equation %s have? Enter zero when there is no solution, one when there is exactly one solution and two when every number is a solution. (enter a number)", w11bEquation(a, b, c, d))
-			ex = fmt.Sprintf("Subtract %dx from both sides: 0 = %d - %d, which is false, so no value of x works.", c, d, b)
+			q = fmt.Sprintf("Quantas soluções tem a equação %s? Digite zero quando não houver solução, um quando houver exatamente uma solução e dois quando todo número for solução. (digite um número)", w11bEquation(a, b, c, d))
+			ex = fmt.Sprintf("Subtraia %dx de ambos os lados: 0 = %d - %d, o que é falso, então nenhum valor de x funciona.", c, d, b)
 		default:
 			a = 3 + rand.Intn(7)
 			b = 3 + rand.Intn(7)
 			c = a
 			d = b
 			ans = 2
-			q = fmt.Sprintf("How many solutions does the equation %s have? Enter zero when there is no solution, one when there is exactly one solution and two when every number is a solution. (enter a number)", w11bEquation(a, b, c, d))
-			ex = "Both sides are identical, so every value of x is a solution."
+			q = fmt.Sprintf("Quantas soluções tem a equação %s? Digite zero quando não houver solução, um quando houver exatamente uma solução e dois quando todo número for solução. (digite um número)", w11bEquation(a, b, c, d))
+			ex = "Os dois lados são idênticos, então todo valor de x é solução."
 		}
 		w11bI(facts, "a", a)
 		w11bI(facts, "b", b)
@@ -457,14 +457,14 @@ func (g *w11bCompoundGen) Generate(ctx generator.GeneratorContext) generator.Pro
 			lo = 2 + rand.Intn(29)
 			hi = lo + 2 + rand.Intn(21)
 			ans = hi - lo - 1
-			q = fmt.Sprintf("How many integers x satisfy %d < x < %d? (enter a number)", lo, hi)
-			ex = fmt.Sprintf("The integers strictly between %d and %d run from %d to %d, which is %d numbers.", lo, hi, lo+1, hi-1, ans)
+			q = fmt.Sprintf("Quantos inteiros x satisfazem %d < x < %d? (digite um número)", lo, hi)
+			ex = fmt.Sprintf("Os inteiros estritamente entre %d e %d vão de %d a %d, o que dá %d números.", lo, hi, lo+1, hi-1, ans)
 		case 2:
 			lo = 2 + rand.Intn(29)
 			hi = lo + 2 + rand.Intn(21)
 			ans = hi - lo + 1
-			q = fmt.Sprintf("How many integers x satisfy %d ≤ x ≤ %d? (enter a number)", lo, hi)
-			ex = fmt.Sprintf("Count both endpoints: %d - %d + 1 = %d.", hi, lo, ans)
+			q = fmt.Sprintf("Quantos inteiros x satisfazem %d ≤ x ≤ %d? (digite um número)", lo, hi)
+			ex = fmt.Sprintf("Conte os dois extremos: %d - %d + 1 = %d.", hi, lo, ans)
 		default:
 			n = 20 + rand.Intn(41)
 			inside := 1 + rand.Intn(15)
@@ -472,8 +472,8 @@ func (g *w11bCompoundGen) Generate(ctx generator.GeneratorContext) generator.Pro
 			lo = 2 + rand.Intn(maxLo-1)
 			hi = lo + inside + 1
 			ans = n - inside
-			q = fmt.Sprintf("How many integers x with 1 ≤ x ≤ %d lie outside the open interval %d < x < %d? (enter a number)", n, lo, hi)
-			ex = fmt.Sprintf("The integers inside the open interval number %d - %d - 1 = %d, so outside it in the range 1 to %d there are %d - %d = %d.", hi, lo, inside, n, n, inside, ans)
+			q = fmt.Sprintf("Quantos inteiros x com 1 ≤ x ≤ %d ficam fora do intervalo aberto %d < x < %d? (digite um número)", n, lo, hi)
+			ex = fmt.Sprintf("Os inteiros dentro do intervalo aberto são %d - %d - 1 = %d, então fora dele, no intervalo de 1 a %d, há %d - %d = %d.", hi, lo, inside, n, n, inside, ans)
 		}
 		w11bI(facts, "lo", lo)
 		w11bI(facts, "hi", hi)
@@ -495,19 +495,19 @@ func (g *w11bAbsoluteGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		switch o {
 		case 1:
 			a = 2 + rand.Intn(5)
-			q = fmt.Sprintf("How many integer values of x satisfy |x| < %d? (enter a number)", a)
+			q = fmt.Sprintf("Quantos valores inteiros de x satisfazem |x| < %d? (digite um número)", a)
 		case 2:
 			a = 7 + rand.Intn(5)
-			q = fmt.Sprintf("Count the integers x that satisfy |x| < %d. (enter a number)", a)
+			q = fmt.Sprintf("Conte os inteiros x que satisfazem |x| < %d. (digite um número)", a)
 		default:
 			a = 12 + rand.Intn(7)
-			q = fmt.Sprintf("What is the number of integers x with |x| < %d? (enter a number)", a)
+			q = fmt.Sprintf("Qual é o número de inteiros x com |x| < %d? (digite um número)", a)
 		}
 		ans := 2*a - 1
 		facts := map[string]string{}
 		w11bI(facts, "a", a)
 		return w11bP(o, q, strconv.Itoa(ans),
-			fmt.Sprintf("The integers run from -%d to %d, which is %d values.", a-1, a-1, ans), facts)
+			fmt.Sprintf("Os inteiros vão de -%d a %d, o que dá %d valores.", a-1, a-1, ans), facts)
 	})
 }
 
@@ -533,21 +533,21 @@ func (g *w11bIneqCheckGen) Generate(ctx generator.GeneratorContext) generator.Pr
 			slack := 1 + rand.Intn(9)
 			c = a*x + b + slack
 			ans = 1
-			q = fmt.Sprintf("Check whether x = %d satisfies %dx + %d < %d. Enter one when the statement is true and zero when it is false. (enter a number)", x, a, b, c)
+			q = fmt.Sprintf("Verifique se x = %d satisfaz %dx + %d < %d. Digite um quando a afirmação for verdadeira e zero quando for falsa. (digite um número)", x, a, b, c)
 		case 2:
 			base := a*x + b
 			slack := 1 + rand.Intn(base-1)
 			c = base - slack
 			ans = 0
-			q = fmt.Sprintf("Test the value x = %d in the inequality %dx + %d < %d. Enter one when the statement is true and zero when it is false. (enter a number)", x, a, b, c)
+			q = fmt.Sprintf("Teste o valor x = %d na inequação %dx + %d < %d. Digite um quando a afirmação for verdadeira e zero quando for falsa. (digite um número)", x, a, b, c)
 		default:
 			c = a*x + b
 			ans = 0
-			q = fmt.Sprintf("For x = %d the two sides of %dx + %d = %d are equal. Is the inequality %dx + %d < %d true? Enter one when the statement is true and zero when it is false. (enter a number)", x, a, b, c, a, b, c)
+			q = fmt.Sprintf("Para x = %d, os dois lados de %dx + %d = %d são iguais. A inequação %dx + %d < %d é verdadeira? Digite um quando a afirmação for verdadeira e zero quando for falsa. (digite um número)", x, a, b, c, a, b, c)
 		}
 		w11bI(facts, "c", c)
 		return w11bP(o, q, strconv.Itoa(ans),
-			fmt.Sprintf("Substitute x = %d: %d(%d) + %d = %d. Compare that with %d.", x, a, x, b, a*x+b, c), facts)
+			fmt.Sprintf("Substitua x = %d: %d(%d) + %d = %d. Compare isso com %d.", x, a, x, b, a*x+b, c), facts)
 	})
 }
 
@@ -569,17 +569,17 @@ func w11bUnitProblem(o int, cases [3]w11bUnitCase) generator.Problem {
 	facts := map[string]string{}
 	w11bI(facts, "quantity", quantity)
 	w11bI(facts, "factor", c.factor)
-	q := fmt.Sprintf("%s How many %s is that? (1 %s = %d %s) (enter a number)",
+	q := fmt.Sprintf("%s Quantos %s são? (1 %s = %d %s) (digite um número)",
 		fmt.Sprintf(c.sentence, quantity), c.targetPlural, c.fromSingular, c.factor, c.targetPlural)
 	return w11bP(o, q, strconv.Itoa(ans),
-		fmt.Sprintf("Multiply the quantity by the conversion factor: %d x %d = %d %s.", quantity, c.factor, ans, c.targetPlural),
+		fmt.Sprintf("Multiplique a quantidade pelo fator de conversão: %d x %d = %d %s.", quantity, c.factor, ans, c.targetPlural),
 		facts)
 }
 
 var w11bCapacityCases = [3]w11bUnitCase{
-	{"A caterer has %d gallons of lemonade.", "gallon", "cups", 16},
-	{"A recipe uses %d quarts of stock.", "quart", "cups", 4},
-	{"A tank holds %d gallons of water.", "gallon", "quarts", 4},
+	{"Um fornecedor de buffet tem %d galões de limonada.", "gallon", "cups", 16},
+	{"Uma receita usa %d quartos de caldo.", "quart", "cups", 4},
+	{"Um tanque comporta %d galões de água.", "gallon", "quarts", 4},
 }
 
 type w11bCapacityGen struct{}
@@ -589,9 +589,9 @@ func (g *w11bCapacityGen) Generate(ctx generator.GeneratorContext) generator.Pro
 }
 
 var w11bWeightCases = [3]w11bUnitCase{
-	{"A parcel weighs %d pounds.", "pound", "ounces", 16},
-	{"A bag of flour has a mass of %d kilograms.", "kilogram", "grams", 1000},
-	{"A small truck carries %d tons of gravel.", "ton", "pounds", 2000},
+	{"Um pacote pesa %d libras.", "pound", "ounces", 16},
+	{"Um saco de farinha tem massa de %d quilogramas.", "kilogram", "grams", 1000},
+	{"Um caminhão pequeno transporta %d toneladas de cascalho.", "ton", "pounds", 2000},
 }
 
 type w11bWeightGen struct{}
@@ -601,9 +601,9 @@ func (g *w11bWeightGen) Generate(ctx generator.GeneratorContext) generator.Probl
 }
 
 var w11bAreaUnitsCases = [3]w11bUnitCase{
-	{"A garden measures %d square yards.", "square yard", "square feet", 9},
-	{"A tile measures %d square meters.", "square meter", "square centimeters", 10000},
-	{"A sheet of metal measures %d square feet.", "square foot", "square inches", 144},
+	{"Um jardim mede %d jardas quadradas.", "jarda quadrada", "pés quadrados", 9},
+	{"Um azulejo mede %d metros quadrados.", "metro quadrado", "centímetros quadrados", 10000},
+	{"Uma chapa de metal mede %d pés quadrados.", "pé quadrado", "polegadas quadradas", 144},
 }
 
 type w11bAreaUnitsGen struct{}
@@ -627,22 +627,22 @@ func (g *w11bPowersOfTenGen) Generate(ctx generator.GeneratorContext) generator.
 			n = rand.Intn(5)
 			// "ten" rather than "10" keeps the base from printing the
 			// answer when the exponent is 1.
-			q = fmt.Sprintf("What is ten raised to the power %d? (enter a number)", n)
+			q = fmt.Sprintf("Quanto é dez elevado à potência %d? (digite um número)", n)
 		case 2:
 			n = 5 + rand.Intn(5)
-			q = fmt.Sprintf("Write 10^%d as an ordinary number. (enter a number)", n)
+			q = fmt.Sprintf("Escreva 10^%d como um número comum. (digite um número)", n)
 		default:
 			n = 10 + rand.Intn(5)
-			q = fmt.Sprintf("A power of ten is written 10^%d. What is its value? (enter a number)", n)
+			q = fmt.Sprintf("Uma potência de dez é escrita como 10^%d. Qual é o seu valor? (digite um número)", n)
 		}
 		ans := w11bPow(10, n)
 		facts := map[string]string{}
 		w11bI(facts, "exponent", n)
-		ex := fmt.Sprintf("10^%d is a 1 followed by %d zeros, which is %d.", n, n, ans)
+		ex := fmt.Sprintf("10^%d é um 1 seguido de %d zeros, que é %d.", n, n, ans)
 		if n == 0 {
-			ex = "Any nonzero number raised to the power 0 equals 1."
+			ex = "Qualquer número diferente de zero elevado à potência 0 é igual a 1."
 		} else if n == 1 {
-			ex = "The first power of ten is ten itself, so 10^1 = 10."
+			ex = "A primeira potência de dez é o próprio dez, então 10^1 = 10."
 		}
 		return w11bP(o, q, strconv.Itoa(ans), ex, facts)
 	})
@@ -661,20 +661,20 @@ func (g *w11bExpandedFormGen) Generate(ctx generator.GeneratorContext) generator
 		switch o {
 		case 1:
 			base, exp = 2, 3+rand.Intn(5)
-			q = fmt.Sprintf("What is the value of 2^%d? (enter a number)", exp)
+			q = fmt.Sprintf("Qual é o valor de 2^%d? (digite um número)", exp)
 		case 2:
 			base, exp = 3, 2+rand.Intn(8)
-			q = fmt.Sprintf("A power is written 3^%d. What is its value? (enter a number)", exp)
+			q = fmt.Sprintf("Uma potência é escrita como 3^%d. Qual é o seu valor? (digite um número)", exp)
 		default:
 			base, exp = 4+rand.Intn(2), 2+rand.Intn(5)
-			q = fmt.Sprintf("Evaluate %d^%d. (enter a number)", base, exp)
+			q = fmt.Sprintf("Calcule %d^%d. (digite um número)", base, exp)
 		}
 		ans := w11bPow(base, exp)
 		facts := map[string]string{}
 		w11bI(facts, "base", base)
 		w11bI(facts, "exponent", exp)
 		return w11bP(o, q, strconv.Itoa(ans),
-			fmt.Sprintf("The exponent says how many copies of %d to multiply: %d^%d = %d.", base, base, exp, ans), facts)
+			fmt.Sprintf("O expoente indica quantas cópias de %d devem ser multiplicadas: %d^%d = %d.", base, base, exp, ans), facts)
 	})
 }
 
@@ -696,16 +696,16 @@ func (g *w11bSubtractNegativeGen) Generate(ctx generator.GeneratorContext) gener
 		switch o {
 		case 1:
 			ans = a + b
-			q = fmt.Sprintf("Compute %d - (-%d). (enter a number)", a, b)
-			ex = fmt.Sprintf("Subtracting a negative is the same as adding: %d - (-%d) = %d + %d = %d.", a, b, a, b, ans)
+			q = fmt.Sprintf("Calcule %d - (-%d). (digite um número)", a, b)
+			ex = fmt.Sprintf("Subtrair um número negativo é o mesmo que somar: %d - (-%d) = %d + %d = %d.", a, b, a, b, ans)
 		case 2:
 			ans = b - a
-			q = fmt.Sprintf("Compute -%d - (-%d). (enter a number)", a, b)
-			ex = fmt.Sprintf("Subtracting a negative is the same as adding: -%d - (-%d) = -%d + %d = %d.", a, b, a, b, ans)
+			q = fmt.Sprintf("Calcule -%d - (-%d). (digite um número)", a, b)
+			ex = fmt.Sprintf("Subtrair um número negativo é o mesmo que somar: -%d - (-%d) = -%d + %d = %d.", a, b, a, b, ans)
 		default:
 			ans = -(a + b)
-			q = fmt.Sprintf("Compute -%d - %d. (enter a number)", a, b)
-			ex = fmt.Sprintf("Both terms are negative, so add their sizes and keep the minus sign: -%d - %d = %d.", a, b, ans)
+			q = fmt.Sprintf("Calcule -%d - %d. (digite um número)", a, b)
+			ex = fmt.Sprintf("Ambos os termos são negativos, então some seus valores absolutos e mantenha o sinal de menos: -%d - %d = %d.", a, b, ans)
 		}
 		return w11bP(o, q, strconv.Itoa(ans), ex, facts)
 	})

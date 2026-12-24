@@ -86,7 +86,7 @@ func (g *w6DiscreteRemainingGen) Generate(ctx generator.GeneratorContext) genera
 	case "greedy":
 		return w6Greedy(kp)
 	}
-	return generator.Problem{Question: "What is 2 + 2? (enter a number)", Answer: "4", Explanation: "2 + 2 = 4."}
+	return generator.Problem{Question: "Quanto é 2 + 2? (digite um número)", Answer: "4", Explanation: "2 + 2 = 4."}
 }
 
 func w6DM(o int, q, a, ex string, f map[string]string) generator.Problem {
@@ -112,14 +112,14 @@ func w6Pumping(kp int) generator.Problem {
 	w6DRemInt(f, "states", n)
 	switch kp {
 	case 1:
-		return w6DM(kp, fmt.Sprintf("A deterministic finite automaton has %d states. What pumping length does the pumping lemma guarantee?", n), strconv.Itoa(n),
-			"The pumping lemma can use the number of states as its pumping length.", f)
+		return w6DM(kp, fmt.Sprintf("Um autômato finito determinístico tem %d estados. Qual comprimento de bombeamento o lema do bombeamento garante?", n), strconv.Itoa(n),
+			"O lema do bombeamento pode usar o número de estados como seu comprimento de bombeamento.", f)
 	case 2:
-		return w6DM(kp, fmt.Sprintf("For the word a^%d b^%d, how many starting positions can the pumped block have inside the first %d letters?", n, n, n), strconv.Itoa(n),
-			"The pumping lemma lets the pumped block start at any of the first p positions.", f)
+		return w6DM(kp, fmt.Sprintf("Para a palavra a^%d b^%d, quantas posições iniciais o bloco bombeado pode ter dentro das primeiras %d letras?", n, n, n), strconv.Itoa(n),
+			"O lema do bombeamento permite que o bloco bombeado comece em qualquer uma das primeiras p posições.", f)
 	default:
-		return w6DM(kp, fmt.Sprintf("In the proof that {a^k b^k} is not regular, pump a^%d b^%d once more on the a-block. By how much do the numbers of a and b then differ?", n, n), strconv.Itoa(n),
-			"Pumping the a-block changes only the a count, so the imbalance is the pumped amount.", f)
+		return w6DM(kp, fmt.Sprintf("Na prova de que {a^k b^k} não é regular, bombeie a^%d b^%d mais uma vez no bloco de a. Em quanto diferem então as quantidades de a e b?", n, n), strconv.Itoa(n),
+			"Bombear o bloco de a altera apenas a contagem de a, então o desequilíbrio é a quantidade bombeada.", f)
 	}
 }
 
@@ -128,11 +128,11 @@ func w6CFG(kp int) generator.Problem {
 	f := map[string]string{"n": strconv.Itoa(n), "grammar": "S -> aSb | epsilon"}
 	switch kp {
 	case 1:
-		return w6DM(kp, fmt.Sprintf("For the grammar S -> aSb | epsilon, how many derivation steps produce a^%d b^%d?", n, n), strconv.Itoa(n+1),
-			"Each matched pair uses one S -> aSb step and the final step uses S -> epsilon.", f)
+		return w6DM(kp, fmt.Sprintf("Para a gramática S -> aSb | epsilon, quantos passos de derivação produzem a^%d b^%d?", n, n), strconv.Itoa(n+1),
+			"Cada par correspondido usa um passo S -> aSb e o passo final usa S -> epsilon.", f)
 	case 2:
-		return w6DM(kp, fmt.Sprintf("For the grammar S -> aSb | epsilon, how many internal nodes does the parse tree for a^%d b^%d have?", n, n), strconv.Itoa(n),
-			"There is one internal S node for each matched pair.", f)
+		return w6DM(kp, fmt.Sprintf("Para a gramática S -> aSb | epsilon, quantos nós internos tem a árvore de derivação para a^%d b^%d?", n, n), strconv.Itoa(n),
+			"Há um nó S interno para cada par correspondido.", f)
 	default:
 		m := w6RemPick(1, 6)
 		f["m"] = strconv.Itoa(m)
@@ -140,8 +140,8 @@ func w6CFG(kp int) generator.Problem {
 		if n == m {
 			ok = 1
 		}
-		return w6DM(kp, fmt.Sprintf("Does the grammar S -> aSb | epsilon generate a^%d b^%d? Enter 1 for yes and 0 for no.", n, m), strconv.Itoa(ok),
-			"The grammar generates exactly the words with equal numbers of a and b.", f)
+		return w6DM(kp, fmt.Sprintf("A gramática S -> aSb | epsilon gera a^%d b^%d? Insira 1 para sim e 0 para não.", n, m), strconv.Itoa(ok),
+			"A gramática gera exatamente as palavras com números iguais de a e b.", f)
 	}
 }
 
@@ -151,14 +151,14 @@ func w6PDA(kp int) generator.Problem {
 	f := map[string]string{"n": strconv.Itoa(n), "m": strconv.Itoa(m)}
 	switch kp {
 	case 1:
-		return w6DM(kp, fmt.Sprintf("A pushdown automaton reads a^%d b^%d by pushing on every a and popping on every b. How many pushes occur before the first pop?", n, m), strconv.Itoa(n),
-			"Every a is pushed before the first b is read.", f)
+		return w6DM(kp, fmt.Sprintf("Um autômato de pilha lê a^%d b^%d empilhando a cada a e desempilhando a cada b. Quantos empilhamentos ocorrem antes do primeiro desempilhamento?", n, m), strconv.Itoa(n),
+			"Cada a é empilhado antes de o primeiro b ser lido.", f)
 	case 2:
-		return w6DM(kp, fmt.Sprintf("For the same PDA reading a^%d b^%d, how many pops occur in total?", n, m), strconv.Itoa(minInt(n, m)),
-			"A pop occurs only when a b is read and the stack is nonempty.", f)
+		return w6DM(kp, fmt.Sprintf("Para o mesmo autômato de pilha lendo a^%d b^%d, quantos desempilhamentos ocorrem no total?", n, m), strconv.Itoa(minInt(n, m)),
+			"Um desempilhamento ocorre apenas quando um b é lido e a pilha não está vazia.", f)
 	default:
-		return w6DM(kp, fmt.Sprintf("For the same PDA reading a^%d b^%d, what is the final stack height?", n, m), strconv.Itoa(absInt(n-m)),
-			"The stack height is the number of pushes minus pops.", f)
+		return w6DM(kp, fmt.Sprintf("Para o mesmo autômato de pilha lendo a^%d b^%d, qual é a altura final da pilha?", n, m), strconv.Itoa(absInt(n-m)),
+			"A altura da pilha é o número de empilhamentos menos os desempilhamentos.", f)
 	}
 }
 
@@ -181,36 +181,36 @@ func w6Turing(kp int) generator.Problem {
 	f := map[string]string{"n": strconv.Itoa(n), "ones": strconv.Itoa(ones)}
 	switch kp {
 	case 1:
-		return w6DM(kp, fmt.Sprintf("A Turing machine scans %d tape cells from left to right and halts on the next blank. How many transitions does it make?", n), strconv.Itoa(n+1),
-			"There is one transition per cell plus the transition that reads the blank and halts.", f)
+		return w6DM(kp, fmt.Sprintf("Uma máquina de Turing varre %d células da fita da esquerda para a direita e para na próxima célula em branco. Quantas transições ela faz?", n), strconv.Itoa(n+1),
+			"Há uma transição por célula mais a transição que lê o branco e para.", f)
 	case 2:
-		return w6DM(kp, fmt.Sprintf("The machine flips every one of the %d cells it scans. How many cells does it flip?", n), strconv.Itoa(n),
-			"Each of the n scanned cells is flipped once.", f)
+		return w6DM(kp, fmt.Sprintf("A máquina inverte cada uma das %d células que varre. Quantas células ela inverte?", n), strconv.Itoa(n),
+			"Cada uma das n células varridas é invertida uma vez.", f)
 	default:
-		return w6DM(kp, fmt.Sprintf("A tape of %d cells contains %d ones. After flipping every cell, how many ones remain?", n, ones), strconv.Itoa(n-ones),
-			"Flipping every cell changes each one to zero and each zero to one, so n minus the original ones remain.", f)
+		return w6DM(kp, fmt.Sprintf("Uma fita de %d células contém %d uns. Após inverter cada célula, quantos uns restam?", n, ones), strconv.Itoa(n-ones),
+			"Inverter cada célula transforma cada um em zero e cada zero em um, então restam n menos os uns originais.", f)
 	}
 }
 
 func w6Decidability(kp int) generator.Problem {
-	names := []string{"a^n b^n", "the halting problem", "prime numbers", "the set of all Turing machines that halt on themselves", "the set of binary palindromes", "the emptiness problem for DFAs", "the equivalence problem for DFAs", "the acceptance problem for Turing machines", "the set of strings of even length", "the Post correspondence problem"}
+	names := []string{"a^n b^n", "o problema da parada", "números primos", "o conjunto de todas as máquinas de Turing que param sobre si mesmas", "o conjunto dos palíndromos binários", "o problema da vacuidade para AFDs", "o problema da equivalência para AFDs", "o problema da aceitação para máquinas de Turing", "o conjunto das cadeias de comprimento par", "o problema da correspondência de Post"}
 	codes := []int{1, 0, 1, 0, 1, 1, 1, 0, 1, 0}
 	i := rand.Intn(len(names))
 	f := map[string]string{"language": names[i]}
 	switch kp {
 	case 1:
-		return w6DM(kp, fmt.Sprintf("Classify the language %q: enter 1 for decidable and 0 for undecidable.", names[i]), strconv.Itoa(codes[i]),
-			"The classification follows from whether a finite algorithm decides membership for every input.", f)
+		return w6DM(kp, fmt.Sprintf("Classifique a linguagem %q: digite 1 para decidível e 0 para indecidível.", names[i]), strconv.Itoa(codes[i]),
+			"A classificação decorre de se um algoritmo finito decide a pertinência para toda entrada.", f)
 	case 2:
 		n := w6RemPick(2, 9)
 		f["steps"] = strconv.Itoa(n)
-		return w6DM(kp, fmt.Sprintf("A reduction from A to B runs in %d steps per input. If B is decidable, is A necessarily decidable? Enter 1 for yes and 0 for no.", n), "1",
-			"Compose the reduction with the decider for B.", f)
+		return w6DM(kp, fmt.Sprintf("Uma redução de A para B executa em %d passos por entrada. Se B é decidível, A é necessariamente decidível? Digite 1 para sim e 0 para não.", n), "1",
+			"Componha a redução com o decisor para B.", f)
 	default:
 		n := w6RemPick(2, 9)
 		f["pair"] = strconv.Itoa(n)
-		return w6DM(kp, fmt.Sprintf("For decidable languages L_%d and its complement, is the complement decidable? Enter 1 for yes and 0 for no.", n), "1",
-			"Swap the accepting and rejecting states of the decider.", f)
+		return w6DM(kp, fmt.Sprintf("Para linguagens decidíveis L_%d e seu complemento, o complemento é decidível? Digite 1 para sim e 0 para não.", n), "1",
+			"Troque os estados de aceitação e rejeição do decisor.", f)
 	}
 }
 
@@ -221,16 +221,16 @@ func w6Halting(kp int) generator.Problem {
 	case 1:
 		k := w6RemPick(1, 9)
 		f["case"] = strconv.Itoa(k)
-		return w6DM(kp, fmt.Sprintf("In case %d of the diagonal argument for the halting problem, a program loops exactly when its own code halts. What truth value does the construction force? Enter 1 for contradiction and 0 for consistent.", k), "1",
-			"The construction makes the hypothetical decider wrong on its own code.", f)
+		return w6DM(kp, fmt.Sprintf("No caso %d do argumento diagonal para o problema da parada, um programa entra em laço exatamente quando seu próprio código para. Que valor-verdade a construção força? Digite 1 para contradição e 0 para consistente.", k), "1",
+			"A construção torna o decisor hipotético errado sobre seu próprio código.", f)
 	case 2:
 		k := w6RemPick(2, 9)
 		f["overhead"] = strconv.Itoa(k)
-		return w6DM(kp, fmt.Sprintf("A reduction from the halting problem to problem B adds %d steps per simulated step. If a decider for B uses %d steps, how many steps does the composed decider use?", k, n), strconv.Itoa(k*n),
-			"Multiply the reduction overhead by the decider's step count.", f)
+		return w6DM(kp, fmt.Sprintf("Uma redução do problema da parada para o problema B adiciona %d passos por passo simulado. Se um decisor para B usa %d passos, quantos passos o decisor composto usa?", k, n), strconv.Itoa(k*n),
+			"Multiplique a sobrecarga da redução pelo número de passos do decisor.", f)
 	default:
-		return w6DM(kp, fmt.Sprintf("Is halting decidable for programs that run at most %d steps? Enter 1 for yes and 0 for no.", n), "1",
-			"A simulator can run the program for n steps and stop; no unbounded search is needed.", f)
+		return w6DM(kp, fmt.Sprintf("A parada é decidível para programas que executam no máximo %d passos? Digite 1 para sim e 0 para não.", n), "1",
+			"Um simulador pode executar o programa por n passos e parar; nenhuma busca ilimitada é necessária.", f)
 	}
 }
 
@@ -239,18 +239,18 @@ func w6Reduction(kp int) generator.Problem {
 	f := map[string]string{"clauses": strconv.Itoa(n)}
 	switch kp {
 	case 1:
-		return w6DM(kp, fmt.Sprintf("The standard reduction from 3-SAT with %d clauses to the clique problem creates how many clause-vertices?", n), strconv.Itoa(3*n),
-			"Each clause contributes one vertex per literal.", f)
+		return w6DM(kp, fmt.Sprintf("A redução padrão de 3-SAT com %d cláusulas para o problema do clique cria quantos vértices-cláusula?", n), strconv.Itoa(3*n),
+			"Cada cláusula contribui com um vértice por literal.", f)
 	case 2:
-		return w6DM(kp, fmt.Sprintf("For a satisfiable 3-SAT instance with %d clauses, what clique size does the reduction guarantee?", n), strconv.Itoa(n),
-			"Choose one true literal from each clause; the chosen vertices form a clique of size equal to the number of clauses.", f)
+		return w6DM(kp, fmt.Sprintf("Para uma instância satisfatível de 3-SAT com %d cláusulas, que tamanho de clique a redução garante?", n), strconv.Itoa(n),
+			"Escolha um literal verdadeiro de cada cláusula; os vértices escolhidos formam um clique de tamanho igual ao número de cláusulas.", f)
 	default:
 		a := w6RemPick(2, 6)
 		b := w6RemPick(2, 6)
 		f["factor1"] = strconv.Itoa(a)
 		f["factor2"] = strconv.Itoa(b)
-		return w6DM(kp, fmt.Sprintf("Two reductions have overhead factors %d and %d. What is the overhead factor of their composition?", a, b), strconv.Itoa(a*b),
-			"The factors multiply under composition.", f)
+		return w6DM(kp, fmt.Sprintf("Duas reduções têm fatores de sobrecarga %d e %d. Qual é o fator de sobrecarga da composição delas?", a, b), strconv.Itoa(a*b),
+			"Os fatores se multiplicam sob composição.", f)
 	}
 }
 
@@ -296,8 +296,8 @@ func w6SAT(kp int) generator.Problem {
 	f := map[string]string{"formula": formula}
 	switch kp {
 	case 1:
-		return w6DM(kp, fmt.Sprintf("How many of the 8 truth assignments satisfy the 3-variable formula %s? (enter a number)", formula), strconv.Itoa(countSat()),
-			"Enumerate the 8 assignments and check every clause.", f)
+		return w6DM(kp, fmt.Sprintf("Quantas das 8 atribuições de verdade satisfazem a fórmula de 3 variáveis %s? (digite um número)", formula), strconv.Itoa(countSat()),
+			"Enumere as 8 atribuições e verifique cada cláusula.", f)
 	case 2:
 		mask := rand.Intn(8)
 		f["assignment"] = strconv.Itoa(mask)
@@ -314,8 +314,8 @@ func w6SAT(kp int) generator.Problem {
 				ok++
 			}
 		}
-		return w6DM(kp, fmt.Sprintf("For formula %s, how many clauses does the assignment with bit mask %d satisfy?", formula, mask), strconv.Itoa(ok),
-			"Evaluate each clause under the assignment encoded by the mask.", f)
+		return w6DM(kp, fmt.Sprintf("Para a fórmula %s, quantas cláusulas a atribuição com máscara de bits %d satisfaz?", formula, mask), strconv.Itoa(ok),
+			"Avalie cada cláusula sob a atribuição codificada pela máscara.", f)
 	default:
 		best := 0
 		for mask := 0; mask < 8; mask++ {
@@ -336,8 +336,8 @@ func w6SAT(kp int) generator.Problem {
 				best = ok
 			}
 		}
-		return w6DM(kp, fmt.Sprintf("For formula %s, what is the maximum number of clauses satisfied by any truth assignment?", formula), strconv.Itoa(best),
-			"Check all 8 assignments and take the largest clause count.", f)
+		return w6DM(kp, fmt.Sprintf("Para a fórmula %s, qual é o número máximo de cláusulas satisfeitas por alguma atribuição de verdade?", formula), strconv.Itoa(best),
+			"Verifique todas as 8 atribuições e tome a maior contagem de cláusulas.", f)
 	}
 }
 
@@ -346,16 +346,16 @@ func w6NPComplete(kp int) generator.Problem {
 	f := map[string]string{"k": strconv.Itoa(k)}
 	switch kp {
 	case 1:
-		return w6DM(kp, fmt.Sprintf("A proposed certificate for a graph clique of size %d lists %d vertices. How many edges must the verifier check to confirm the clique?", k, k), strconv.Itoa(k*(k-1)/2),
-			"Every pair of the k vertices must be checked.", f)
+		return w6DM(kp, fmt.Sprintf("Um certificado proposto para um clique de tamanho %d em um grafo lista %d vértices. Quantas arestas o verificador deve checar para confirmar o clique?", k, k), strconv.Itoa(k*(k-1)/2),
+			"Cada par dos k vértices deve ser verificado.", f)
 	case 2:
-		return w6DM(kp, fmt.Sprintf("For a reduction that asks for a clique of size %d, does a clique of that size imply the original formula is satisfiable? Enter 1 for yes and 0 for no.", k), "1",
-			"The reduction preserves yes instances and no instances.", f)
+		return w6DM(kp, fmt.Sprintf("Para uma redução que pede um clique de tamanho %d, um clique desse tamanho implica que a fórmula original é satisfatível? Digite 1 para sim e 0 para não.", k), "1",
+			"A redução preserva instâncias sim e instâncias não.", f)
 	default:
 		k2 := w6RemPick(3, 12)
 		f["k"] = strconv.Itoa(k2)
-		return w6DM(kp, fmt.Sprintf("Classify the clique problem for a graph on k=%d: enter 1 for P, 2 for NP-complete and 0 for unknown.", k2), "2",
-			"Clique is NP-complete.", f)
+		return w6DM(kp, fmt.Sprintf("Classifique o problema do clique para um grafo com k=%d: digite 1 para P, 2 para NP-completo e 0 para desconhecido.", k2), "2",
+			"O problema do clique é NP-completo.", f)
 	}
 }
 
@@ -364,14 +364,14 @@ func w6CookLevin(kp int) generator.Problem {
 	f := map[string]string{"n": strconv.Itoa(n)}
 	switch kp {
 	case 1:
-		return w6DM(kp, fmt.Sprintf("A Cook-Levin tableau has %d time steps and %d tape cells. How many cells are in the tableau?", n, n), strconv.Itoa(n*n),
-			"The tableau is a time-by-space grid.", f)
+		return w6DM(kp, fmt.Sprintf("Um tableau de Cook-Levin tem %d passos de tempo e %d células de fita. Quantas células há no tableau?", n, n), strconv.Itoa(n*n),
+			"O tableau é uma grade de tempo por espaço.", f)
 	case 2:
-		return w6DM(kp, fmt.Sprintf("For a tableau with %d rows and %d columns, how many cell variables are needed?", n, n), strconv.Itoa(n*n),
-			"One Boolean variable is used for each cell.", f)
+		return w6DM(kp, fmt.Sprintf("Para um tableau com %d linhas e %d colunas, quantas variáveis de célula são necessárias?", n, n), strconv.Itoa(n*n),
+			"Uma variável booleana é usada para cada célula.", f)
 	default:
-		return w6DM(kp, fmt.Sprintf("Each of the %d rows in a Cook-Levin tableau contributes one initial, one accepting and one transition clause group. How many groups are listed?", n), strconv.Itoa(3*n),
-			"Three clause groups per row.", f)
+		return w6DM(kp, fmt.Sprintf("Cada uma das %d linhas em um tableau de Cook-Levin contribui com um grupo de cláusulas inicial, um de aceitação e um de transição. Quantos grupos são listados?", n), strconv.Itoa(3*n),
+			"Três grupos de cláusulas por linha.", f)
 	}
 }
 
@@ -381,14 +381,14 @@ func w6GeneratorMatrix(kp int) generator.Problem {
 	f := map[string]string{"message": strconv.Itoa(m), "matrix": "1000110,0100101,0010011,0001111"}
 	switch kp {
 	case 1:
-		return w6DM(kp, fmt.Sprintf("For the [7,4] Hamming code, encode message integer %d. Enter the codeword as an integer.", m), strconv.Itoa(w6HammingCodeword(m)),
-			"Write the four message bits, then append the three parity bits.", f)
+		return w6DM(kp, fmt.Sprintf("Para o código de Hamming [7,4], codifique a mensagem inteira %d. Insira a palavra-código como um inteiro.", m), strconv.Itoa(w6HammingCodeword(m)),
+			"Escreva os quatro bits de mensagem e, em seguida, acrescente os três bits de paridade.", f)
 	case 2:
-		return w6DM(kp, fmt.Sprintf("For message integer %d in the [7,4] Hamming code, what is the code dimension k?", m), "4",
-			"The code has four message positions and three parity positions.", f)
+		return w6DM(kp, fmt.Sprintf("Para a mensagem inteira %d no código de Hamming [7,4], qual é a dimensão do código k?", m), "4",
+			"O código tem quatro posições de mensagem e três posições de paridade.", f)
 	default:
-		return w6DM(kp, fmt.Sprintf("For message integer %d in the [7,4] Hamming code, how many parity-check equations are there?", m), "3",
-			"The parity-check matrix has n-k = 3 rows.", f)
+		return w6DM(kp, fmt.Sprintf("Para a mensagem inteira %d no código de Hamming [7,4], quantas equações de verificação de paridade existem?", m), "3",
+			"A matriz de verificação de paridade tem n-k = 3 linhas.", f)
 	}
 }
 
@@ -401,14 +401,14 @@ func w6CyclicCode(kp int) generator.Problem {
 		word := w6RemPick(1, 127)
 		f["word"] = strconv.Itoa(word)
 		rot := ((word << 1) & 127) | ((word >> 6) & 1)
-		return w6DM(kp, fmt.Sprintf("In a cyclic code of length %d, rotate the 7-bit word %d one position left. Enter the resulting integer.", n, word), strconv.Itoa(rot),
-			"Move the leftmost bit to the right end.", f)
+		return w6DM(kp, fmt.Sprintf("Em um código cíclico de comprimento %d, rotacione a palavra de 7 bits %d uma posição para a esquerda. Insira o inteiro resultante.", n, word), strconv.Itoa(rot),
+			"Mova o bit mais à esquerda para a extremidade direita.", f)
 	case 2:
-		return w6DM(kp, fmt.Sprintf("A cyclic code has generator polynomial of degree %d. How many parity bits does it add to each message?", r), strconv.Itoa(r),
-			"The degree of the generator polynomial is the number of parity bits.", f)
+		return w6DM(kp, fmt.Sprintf("Um código cíclico tem polinômio gerador de grau %d. Quantos bits de paridade ele adiciona a cada mensagem?", r), strconv.Itoa(r),
+			"O grau do polinômio gerador é o número de bits de paridade.", f)
 	default:
-		return w6DM(kp, fmt.Sprintf("A cyclic code of length %d has generator polynomial degree %d. What is the message length k?", n, r), strconv.Itoa(n-r),
-			"Subtract the parity length from the code length.", f)
+		return w6DM(kp, fmt.Sprintf("Um código cíclico de comprimento %d tem polinômio gerador de grau %d. Qual é o comprimento da mensagem k?", n, r), strconv.Itoa(n-r),
+			"Subtraia o comprimento de paridade do comprimento do código.", f)
 	}
 }
 
@@ -422,14 +422,14 @@ func w6ReedSolomon(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		val := (a0 + a1*i + a2*i*i) % p
-		return w6DM(kp, fmt.Sprintf("A Reed-Solomon code over F_%d evaluates f(x)=%d+%dx+%dx^2 at x=%d. What is the value modulo %d?", p, a0, a1, a2, i, p), strconv.Itoa(val),
-			"Substitute x and reduce modulo p.", f)
+		return w6DM(kp, fmt.Sprintf("Um código Reed-Solomon sobre F_%d avalia f(x)=%d+%dx+%dx^2 em x=%d. Qual é o valor módulo %d?", p, a0, a1, a2, i, p), strconv.Itoa(val),
+			"Substitua x e reduza módulo p.", f)
 	case 2:
-		return w6DM(kp, fmt.Sprintf("A Reed-Solomon code has length %d and dimension %d. What is its minimum distance?", n, k), strconv.Itoa(n-k+1),
-			"The minimum distance is n-k+1.", f)
+		return w6DM(kp, fmt.Sprintf("Um código Reed-Solomon tem comprimento %d e dimensão %d. Qual é a sua distância mínima?", n, k), strconv.Itoa(n-k+1),
+			"A distância mínima é n-k+1.", f)
 	default:
-		return w6DM(kp, fmt.Sprintf("A Reed-Solomon code of length %d and dimension %d has minimum distance %d. How many errors can it correct?", n, k, n-k+1), strconv.Itoa((n-k)/2),
-			"Correct floor((d-1)/2) errors.", f)
+		return w6DM(kp, fmt.Sprintf("Um código Reed-Solomon de comprimento %d e dimensão %d tem distância mínima %d. Quantos erros ele pode corrigir?", n, k, n-k+1), strconv.Itoa((n-k)/2),
+			"Corrija floor((d-1)/2) erros.", f)
 	}
 }
 
@@ -439,16 +439,16 @@ func w6Rook(kp int) generator.Problem {
 	f := map[string]string{"m": strconv.Itoa(m), "n": strconv.Itoa(n)}
 	switch kp {
 	case 1:
-		return w6DM(kp, fmt.Sprintf("On a %d by %d board, how many ways are there to place one rook?", m, n), strconv.Itoa(m*n),
-			"Choose any of the m*n cells.", f)
+		return w6DM(kp, fmt.Sprintf("Em um tabuleiro %d por %d, de quantas maneiras podemos colocar uma torre?", m, n), strconv.Itoa(m*n),
+			"Escolha qualquer uma das m*n células.", f)
 	case 2:
-		return w6DM(kp, fmt.Sprintf("On a %d by %d board, how many ways are there to place two nonattacking rooks?", m, n), strconv.Itoa(m*(m-1)*n*(n-1)/2),
-			"Choose two rows and two columns, then pair them in two ways.", f)
+		return w6DM(kp, fmt.Sprintf("Em um tabuleiro %d por %d, de quantas maneiras podemos colocar duas torres que não se atacam?", m, n), strconv.Itoa(m*(m-1)*n*(n-1)/2),
+			"Escolha duas linhas e duas colunas e, em seguida, emparelhe-as de duas maneiras.", f)
 	default:
 		d := w6RemPick(3, 9)
 		f["d"] = strconv.Itoa(d)
-		return w6DM(kp, fmt.Sprintf("How many permutations of %d items have no fixed point?", d), strconv.Itoa(derange(d)),
-			"This is the derangement count, the rook-polynomial inclusion-exclusion on the forbidden diagonal.", f)
+		return w6DM(kp, fmt.Sprintf("Quantas permutações de %d itens não têm ponto fixo?", d), strconv.Itoa(derange(d)),
+			"Esta é a contagem de desarranjos, a inclusão-exclusão do polinômio de torres na diagonal proibida.", f)
 	}
 }
 
@@ -473,21 +473,21 @@ func w6Young(kp int) generator.Problem {
 	f := map[string]string{"shape": w6DJoin(shape), "n": strconv.Itoa(n)}
 	switch kp {
 	case 1:
-		return w6DM(kp, fmt.Sprintf("How many boxes does the Young diagram with row lengths %s have?", w6DJoin(shape)), strconv.Itoa(n),
-			"Add the row lengths.", f)
+		return w6DM(kp, fmt.Sprintf("Quantas caixas tem o diagrama de Young com comprimentos de linha %s?", w6DJoin(shape)), strconv.Itoa(n),
+			"Some os comprimentos das linhas.", f)
 	case 2:
 		row := rand.Intn(len(shape))
 		col := rand.Intn(shape[row])
 		f["row"] = strconv.Itoa(row)
 		f["col"] = strconv.Itoa(col)
 		hook := (shape[row] - col) + countBelow(shape, row, col)
-		return w6DM(kp, fmt.Sprintf("For the shape %s, what is the hook length of the cell in row %d, column %d (zero-indexed)?", w6DJoin(shape), row, col), strconv.Itoa(hook),
-			"The hook length is the number of cells to the right plus below plus one.", f)
+		return w6DM(kp, fmt.Sprintf("Para a forma %s, qual é o comprimento do gancho da célula na linha %d, coluna %d (indexado a partir de zero)?", w6DJoin(shape), row, col), strconv.Itoa(hook),
+			"O comprimento do gancho é o número de células à direita mais abaixo mais um.", f)
 	default:
 		count := youngCount(shape)
 		f["count"] = strconv.Itoa(count)
-		return w6DM(kp, fmt.Sprintf("How many standard Young tableaux have shape %s?", w6DJoin(shape)), strconv.Itoa(count),
-			"The hook-length formula gives the count.", f)
+		return w6DM(kp, fmt.Sprintf("Quantos tableaux de Young padrão têm forma %s?", w6DJoin(shape)), strconv.Itoa(count),
+			"A fórmula do comprimento do gancho fornece a contagem.", f)
 	}
 }
 
@@ -530,14 +530,14 @@ func w6QBinomial(kp int) generator.Problem {
 	f := map[string]string{"n": strconv.Itoa(n), "k": strconv.Itoa(k)}
 	switch kp {
 	case 1:
-		return w6DM(kp, fmt.Sprintf("Evaluate the Gaussian binomial coefficient [%d choose %d]_q at q=2.", n, k), strconv.Itoa(qBinom(n, k)),
-			"Use the recurrence [n choose k]_q = [n-1 choose k]_q + q^(n-k)[n-1 choose k-1]_q.", f)
+		return w6DM(kp, fmt.Sprintf("Avalie o coeficiente binomial gaussiano [%d escolha %d]_q em q=2.", n, k), strconv.Itoa(qBinom(n, k)),
+			"Use a recorrência [n escolha k]_q = [n-1 escolha k]_q + q^(n-k)[n-1 escolha k-1]_q.", f)
 	case 2:
-		return w6DM(kp, fmt.Sprintf("How many lattice paths go from (0,0) to (%d,%d) using right and up steps?", k, n-k), strconv.Itoa(binom6(n, k)),
-			"The Gaussian binomial at q=1 counts these paths.", f)
+		return w6DM(kp, fmt.Sprintf("Quantos caminhos de rede vão de (0,0) a (%d,%d) usando passos para a direita e para cima?", k, n-k), strconv.Itoa(binom6(n, k)),
+			"O binomial gaussiano em q=1 conta esses caminhos.", f)
 	default:
-		return w6DM(kp, fmt.Sprintf("What is the value of [%d choose %d]_q at q=0?", n, k), "1",
-			"At q=0 every Gaussian binomial coefficient is 1.", f)
+		return w6DM(kp, fmt.Sprintf("Qual é o valor de [%d escolha %d]_q em q=0?", n, k), "1",
+			"Em q=0, todo coeficiente binomial gaussiano é 1.", f)
 	}
 }
 
@@ -600,14 +600,14 @@ func w6PermutationStats(kp int) generator.Problem {
 	f := map[string]string{"n": strconv.Itoa(n), "permutation": w6DJoin(perm)}
 	switch kp {
 	case 1:
-		return w6DM(kp, fmt.Sprintf("What is the inversion number of the permutation %s?", w6DJoin(perm)), strconv.Itoa(inv),
-			"Count pairs i<j with p_i>p_j.", f)
+		return w6DM(kp, fmt.Sprintf("Qual é o número de inversões da permutação %s?", w6DJoin(perm)), strconv.Itoa(inv),
+			"Conte os pares i<j com p_i>p_j.", f)
 	case 2:
-		return w6DM(kp, fmt.Sprintf("What is the major index of the permutation %s?", w6DJoin(perm)), strconv.Itoa(major),
-			"Sum the positions i with p_i>p_{i+1}.", f)
+		return w6DM(kp, fmt.Sprintf("Qual é o índice principal da permutação %s?", w6DJoin(perm)), strconv.Itoa(major),
+			"Some as posições i com p_i>p_{i+1}.", f)
 	default:
-		return w6DM(kp, fmt.Sprintf("How many permutations of %d items have exactly one inversion?", n), strconv.Itoa(n-1),
-			"A single inversion is a descent of adjacent values in one position.", f)
+		return w6DM(kp, fmt.Sprintf("Quantas permutações de %d itens têm exatamente uma inversão?", n), strconv.Itoa(n-1),
+			"Uma única inversão é uma descida de valores adjacentes em uma posição.", f)
 	}
 }
 
@@ -619,18 +619,18 @@ func w6Schur(kp int) generator.Problem {
 	case 1:
 		c := w6RemPick(0, 6)
 		f["offset"] = strconv.Itoa(c)
-		return w6DM(kp, fmt.Sprintf("What is the Schur number S(%d) plus %d?", r, c), strconv.Itoa(s+c),
-			"S(2)=5, S(3)=14 and S(4)=45; add the stated offset.", f)
+		return w6DM(kp, fmt.Sprintf("Qual é o número de Schur S(%d) mais %d?", r, c), strconv.Itoa(s+c),
+			"S(2)=5, S(3)=14 e S(4)=45; some o deslocamento indicado.", f)
 	case 2:
 		c := w6RemPick(0, 6)
 		f["offset"] = strconv.Itoa(c)
-		return w6DM(kp, fmt.Sprintf("What is the largest n for which [1,n] has a valid %d-coloring with no monochromatic x+y=z, plus %d?", r, c), strconv.Itoa(s-1+c),
-			"The largest such n is S(r)-1; add the stated offset.", f)
+		return w6DM(kp, fmt.Sprintf("Qual é o maior n para o qual [1,n] tem uma %d-coloração válida sem x+y=z monocromático, mais %d?", r, c), strconv.Itoa(s-1+c),
+			"O maior n desse tipo é S(r)-1; some o deslocamento indicado.", f)
 	default:
 		n := w6RemPick(4, 10)
 		f["n"] = strconv.Itoa(n)
-		return w6DM(kp, fmt.Sprintf("In the 2-coloring of [1,%d] that colors odd numbers red and even numbers blue, how many monochromatic Schur triples are there?", n), strconv.Itoa(countSchur(n)),
-			"Check x+y=z with x,y,z all the same color.", f)
+		return w6DM(kp, fmt.Sprintf("Na 2-coloração de [1,%d] que colore números ímpares de vermelho e pares de azul, quantas triplas de Schur monocromáticas existem?", n), strconv.Itoa(countSchur(n)),
+			"Verifique x+y=z com x,y,z todos da mesma cor.", f)
 	}
 }
 
@@ -657,18 +657,18 @@ func w6Greedy(kp int) generator.Problem {
 	f := map[string]string{"target": strconv.Itoa(target)}
 	switch kp {
 	case 1:
-		return w6DM(kp, fmt.Sprintf("For coins {1,3,4} and target %d, how many coins does the greedy algorithm use?", target), strconv.Itoa(g),
-			"Take as many 4s as possible, then 3s, then 1s.", f)
+		return w6DM(kp, fmt.Sprintf("Para moedas {1,3,4} e alvo %d, quantas moedas o algoritmo guloso usa?", target), strconv.Itoa(g),
+			"Pegue o máximo possível de 4s, depois 3s, depois 1s.", f)
 	case 2:
-		return w6DM(kp, fmt.Sprintf("For coins {1,3,4} and target %d, what is the minimum number of coins?", target), strconv.Itoa(opt),
-			"Dynamic programming finds the optimum.", f)
+		return w6DM(kp, fmt.Sprintf("Para moedas {1,3,4} e alvo %d, qual é o número mínimo de moedas?", target), strconv.Itoa(opt),
+			"A programação dinâmica encontra o ótimo.", f)
 	default:
 		ok := 0
 		if g == opt {
 			ok = 1
 		}
-		return w6DM(kp, fmt.Sprintf("For coins {1,3,4} and target %d, is the greedy algorithm optimal? Enter 1 for yes and 0 for no.", target), strconv.Itoa(ok),
-			"Compare the greedy count with the dynamic-programming optimum.", f)
+		return w6DM(kp, fmt.Sprintf("Para moedas {1,3,4} e alvo %d, o algoritmo guloso é ótimo? Digite 1 para sim e 0 para não.", target), strconv.Itoa(ok),
+			"Compare a contagem gulosa com o ótimo da programação dinâmica.", f)
 	}
 }
 

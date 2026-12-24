@@ -28,14 +28,14 @@ func TestVectorConceptGenFollowsTheKnowledgePoint(t *testing.T) {
 
 	for i := 0; i < 40; i++ {
 		p := g.Generate(generator.GeneratorContext{Difficulty: 0.5, KPOrdinal: 1})
-		if !strings.Contains(p.Question, "magnitude of vector") {
+		if !strings.Contains(p.Question, "módulo do vetor") {
 			t.Fatalf("KP1 question is not a magnitude prompt: %q", p.Question)
 		}
 	}
 
 	for i := 0; i < 40; i++ {
 		p := g.Generate(generator.GeneratorContext{Difficulty: 0.5, KPOrdinal: 2})
-		if !strings.Contains(p.Question, "points in the direction of") {
+		if !strings.Contains(p.Question, "aponta na direção de") {
 			t.Fatalf("KP2 question does not ask for a component from a direction: %q", p.Question)
 		}
 		x, _ := strconv.Atoi(p.Facts["x"])

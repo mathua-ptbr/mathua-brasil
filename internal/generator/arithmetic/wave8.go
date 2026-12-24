@@ -38,7 +38,7 @@ func (g *w8ArithGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 	case "partial_products":
 		return w8PartialProducts(kp)
 	}
-	return generator.Problem{Question: "What is 2 + 2? (enter a number)", Answer: "4", Explanation: "2 + 2 = 4."}
+	return generator.Problem{Question: "Quanto é 2 + 2? (digite um número)", Answer: "4", Explanation: "2 + 2 = 4."}
 }
 
 func w8A(o int, q, a, ex string, f map[string]string) generator.Problem {
@@ -95,7 +95,7 @@ func w8Binary(kp int) generator.Problem {
 		}
 
 		explanation := fmt.Sprintf(
-			"Reading from right to left: %s. Adding the results gives \\(%s = %d\\).",
+			"Lendo da direita para a esquerda: %s. Somando os resultados obtém-se \\(%s = %d\\).",
 			strings.Join(steps, ", "),
 			strings.Join(values, " + "),
 			n,
@@ -103,7 +103,7 @@ func w8Binary(kp int) generator.Problem {
 
 		return w8A(
 			kp,
-			fmt.Sprintf("What is the binary numeral \\(%s_2\\) in decimal? (enter a number)", bin),
+			fmt.Sprintf("Qual é o numeral binário \\(%s_2\\) em decimal? (digite um número)", bin),
 			strconv.Itoa(n),
 			explanation,
 			f,
@@ -127,14 +127,14 @@ func w8Binary(kp int) generator.Problem {
 		w8AI(f, "power", ans)
 
 		explanation := fmt.Sprintf(
-			"Double 1 repeatedly: \\(%s\\). Since \\(%d \\le %d\\) and \\(%d > %d\\), the largest power of two is %d.",
+			"Dobre 1 repetidamente: \\(%s\\). Como \\(%d \\le %d\\) e \\(%d > %d\\), a maior potência de dois é %d.",
 			strings.Join(seq, ", "),
 			ans, n, p, n, ans,
 		)
 
 		return w8A(
 			kp,
-			fmt.Sprintf("What is the largest power of two that is at most %d? (enter a number)", n),
+			fmt.Sprintf("Qual é a maior potência de dois que é no máximo %d? (digite um número)", n),
 			strconv.Itoa(ans),
 			explanation,
 			f,
@@ -152,12 +152,12 @@ func w8Binary(kp int) generator.Problem {
 		for m := n; m > 0; m >>= 1 {
 			rem := m & 1
 			bits += rem
-			divSteps = append(divSteps, fmt.Sprintf("\\(%d \\div 2 = %d\\) remainder %d", m, m>>1, rem))
+			divSteps = append(divSteps, fmt.Sprintf("\\(%d \\div 2 = %d\\) resto %d", m, m>>1, rem))
 		}
 		w8AI(f, "ones", bits)
 
 		explanation := fmt.Sprintf(
-			"Halve repeatedly: %s. Reading the remainders from bottom to top gives \\(%s_2\\), which has %d ones.",
+			"Divida pela metade repetidamente: %s. Lendo os restos de baixo para cima obtém-se \\(%s_2\\), que tem %d uns.",
 			strings.Join(divSteps, "; "),
 			bin,
 			bits,
@@ -165,7 +165,7 @@ func w8Binary(kp int) generator.Problem {
 
 		return w8A(
 			kp,
-			fmt.Sprintf("How many 1 bits are in the binary expansion of %d? (enter a number)", n),
+			fmt.Sprintf("Quantos bits 1 há na expansão binária de %d? (digite um número)", n),
 			strconv.Itoa(bits),
 			explanation,
 			f,
@@ -181,14 +181,14 @@ func w8MakingTen(kp int) generator.Problem {
 	w8AI(f, "b", b)
 	switch kp {
 	case 1:
-		return w8A(kp, fmt.Sprintf("How many more than %d are needed to make 10? (enter a number)", a), strconv.Itoa(10-a),
-			fmt.Sprintf("The missing addend is \\(10-%d=%d\\).", a, 10-a), f)
+		return w8A(kp, fmt.Sprintf("Quanto falta a %d para chegar a 10? (digite um número)", a), strconv.Itoa(10-a),
+			fmt.Sprintf("A parcela que falta é \\(10-%d=%d\\).", a, 10-a), f)
 	case 2:
-		return w8A(kp, fmt.Sprintf("What is \\(%d+%d\\)? (enter a number)", a, b), strconv.Itoa(a+b),
-			fmt.Sprintf("Make ten first: \\(%d+%d=10\\), then add the remaining \\(%d-%d=%d\\). The total is %d.", a, 10-a, b, 10-a, b-(10-a), a+b), f)
+		return w8A(kp, fmt.Sprintf("Quanto é \\(%d+%d\\)? (digite um número)", a, b), strconv.Itoa(a+b),
+			fmt.Sprintf("Faça dez primeiro: \\(%d+%d=10\\), depois some o restante \\(%d-%d=%d\\). O total é %d.", a, 10-a, b, 10-a, b-(10-a), a+b), f)
 	default:
-		return w8A(kp, fmt.Sprintf("After making ten from %d, how much of %d remains above ten? (enter a number)", a, b), strconv.Itoa(a+b-10),
-			fmt.Sprintf("The amount above ten is \\(%d+%d-10=%d\\).", a, b, a+b-10), f)
+		return w8A(kp, fmt.Sprintf("Depois de fazer dez a partir de %d, quanto de %d resta acima de dez? (digite um número)", a, b), strconv.Itoa(a+b-10),
+			fmt.Sprintf("A quantidade acima de dez é \\(%d+%d-10=%d\\).", a, b, a+b-10), f)
 	}
 }
 
@@ -208,13 +208,13 @@ func w8PartialProducts(kp int) generator.Problem {
 	w8AI(f, "w", w)
 	switch kp {
 	case 1:
-		return w8A(kp, fmt.Sprintf("For \\(%d\\times%d\\), split only %d into %d0 + %d. What is the tens partial product \\(%d0\\times%d\\)? (enter a number)", a, b, a, t, u, t, b), strconv.Itoa(10*t*b),
-			fmt.Sprintf("Only %d splits: its tens part is %d0, while %d stays whole, so \\(%d0\\times%d=%d\\).", a, t, b, t, b, 10*t*b), f)
+		return w8A(kp, fmt.Sprintf("Para \\(%d\\times%d\\), decomponha apenas %d em %d0 + %d. Qual é o produto parcial das dezenas \\(%d0\\times%d\\)? (digite um número)", a, b, a, t, u, t, b), strconv.Itoa(10*t*b),
+			fmt.Sprintf("Apenas %d se decompõe: sua parte das dezenas é %d0, enquanto %d permanece inteiro, então \\(%d0\\times%d=%d\\).", a, t, b, t, b, 10*t*b), f)
 	case 2:
-		return w8A(kp, fmt.Sprintf("For \\(%d\\times%d\\), what is the ones partial product \\(%d\\times%d\\)? (enter a number)", a, b, u, b), strconv.Itoa(u*b),
-			fmt.Sprintf("The ones digit of %d is %d, so the partial product is \\(%d\\times%d=%d\\).", a, u, u, b, u*b), f)
+		return w8A(kp, fmt.Sprintf("Para \\(%d\\times%d\\), qual é o produto parcial das unidades \\(%d\\times%d\\)? (digite um número)", a, b, u, b), strconv.Itoa(u*b),
+			fmt.Sprintf("O algarismo das unidades de %d é %d, então o produto parcial é \\(%d\\times%d=%d\\).", a, u, u, b, u*b), f)
 	default:
-		return w8A(kp, fmt.Sprintf("What is \\(%d\\times%d\\)? (enter a number)", a, b), strconv.Itoa(a*b),
-			fmt.Sprintf("Add the partial products: \\(%d0\\times%d=%d\\) and \\(%d\\times%d=%d\\), giving %d.", t, b, 10*t*b, u, b, u*b, a*b), f)
+		return w8A(kp, fmt.Sprintf("Quanto é \\(%d\\times%d\\)? (digite um número)", a, b), strconv.Itoa(a*b),
+			fmt.Sprintf("Some os produtos parciais: \\(%d0\\times%d=%d\\) e \\(%d\\times%d=%d\\), obtendo %d.", t, b, 10*t*b, u, b, u*b, a*b), f)
 	}
 }

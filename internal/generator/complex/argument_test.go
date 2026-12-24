@@ -61,35 +61,35 @@ func TestArgumentGen_Properties(t *testing.T) {
 
 		switch deg {
 		case 0:
-			if !strings.Contains(quad, "positive real") {
+			if !strings.Contains(quad, "eixo real positivo") {
 				t.Errorf("deg 0 expected positive real axis, got %s", quad)
 			}
 		case 90:
-			if !strings.Contains(quad, "positive imaginary") {
+			if !strings.Contains(quad, "eixo imaginário positivo") {
 				t.Errorf("deg 90 expected positive imaginary axis, got %s", quad)
 			}
 		case 180:
-			if !strings.Contains(quad, "negative real") {
+			if !strings.Contains(quad, "eixo real negativo") {
 				t.Errorf("deg 180 expected negative real axis, got %s", quad)
 			}
 		case 270:
-			if !strings.Contains(quad, "negative imaginary") {
+			if !strings.Contains(quad, "eixo imaginário negativo") {
 				t.Errorf("deg 270 expected negative imaginary axis, got %s", quad)
 			}
 		case 30, 45, 60:
-			if !strings.Contains(quad, "quadrant 1") {
+			if !strings.Contains(quad, "quadrante 1") {
 				t.Errorf("deg %d expected quadrant 1, got %s", deg, quad)
 			}
 		case 120, 135, 150:
-			if !strings.Contains(quad, "quadrant 2") {
+			if !strings.Contains(quad, "quadrante 2") {
 				t.Errorf("deg %d expected quadrant 2, got %s", deg, quad)
 			}
 		case 210, 225, 240:
-			if !strings.Contains(quad, "quadrant 3") {
+			if !strings.Contains(quad, "quadrante 3") {
 				t.Errorf("deg %d expected quadrant 3, got %s", deg, quad)
 			}
 		case 300, 315, 330:
-			if !strings.Contains(quad, "quadrant 4") {
+			if !strings.Contains(quad, "quadrante 4") {
 				t.Errorf("deg %d expected quadrant 4, got %s", deg, quad)
 			}
 		default:

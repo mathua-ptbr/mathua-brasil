@@ -29,7 +29,7 @@ func (g *w6StatGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	case "multiple_comparisons":
 		return w6MultipleComparisons(kp)
 	}
-	return generator.Problem{Question: "What is 2 + 2? (enter a number)", Answer: "4", Explanation: "2 + 2 = 4."}
+	return generator.Problem{Question: "Quanto é 2 + 2? (digite um número)", Answer: "4", Explanation: "2 + 2 = 4."}
 }
 
 func w6S(o int, q, a, ex string, facts map[string]string) generator.Problem {
@@ -77,15 +77,15 @@ func w6MultipleComparisons(kp int) generator.Problem {
 			}
 		}
 		w6SI(f, "bonferroni_count", count)
-		return w6S(kp, fmt.Sprintf("A study tests m=%d hypotheses at family-wise alpha=5%%. The p-values in hundredths, sorted, are %s. Using the Bonferroni correction, how many hypotheses are rejected? (enter a number)", m, w6SJoin(pv)), strconv.Itoa(count),
-			fmt.Sprintf("The Bonferroni threshold is 5/m percent, so a p-value in hundredths is rejected when p*m <= 5. The count is %d.", count), f)
+		return w6S(kp, fmt.Sprintf("Um estudo testa m=%d hipóteses com alfa global de 5%%. Os valores-p em centésimos, ordenados, são %s. Usando a correção de Bonferroni, quantas hipóteses são rejeitadas? (insira um número)", m, w6SJoin(pv)), strconv.Itoa(count),
+			fmt.Sprintf("O limiar de Bonferroni é 5/m por cento, então um valor-p em centésimos é rejeitado quando p*m <= 5. A contagem é %d.", count), f)
 	case 2:
 		alpha := w6SR(1, 10)
 		w6SI(f, "alpha_percent", alpha)
 		bound := alpha * m
 		w6SI(f, "familywise_bound", bound)
-		return w6S(kp, fmt.Sprintf("For m=%d independent tests, each at level %d%%, what is the Bonferroni family-wise error bound in percent? (enter a number)", m, alpha), strconv.Itoa(bound),
-			fmt.Sprintf("Bonferroni uses %d/m percent per test. Across m=%d tests the bound is %d percent.", alpha, m, bound), f)
+		return w6S(kp, fmt.Sprintf("Para m=%d testes independentes, cada um ao nível de %d%%, qual é o limite de Bonferroni para o erro global em por cento? (insira um número)", m, alpha), strconv.Itoa(bound),
+			fmt.Sprintf("Bonferroni usa %d/m por cento por teste. Ao longo de m=%d testes o limite é %d por cento.", alpha, m, bound), f)
 	default:
 		count := 0
 		for i, p := range pv {
@@ -94,7 +94,7 @@ func w6MultipleComparisons(kp int) generator.Problem {
 			}
 		}
 		w6SI(f, "bh_count", count)
-		return w6S(kp, fmt.Sprintf("For m=%d tests at target false-discovery rate 5%%, the sorted p-values in hundredths are %s. Using the Benjamini-Hochberg step-up rule, how many hypotheses are rejected? (enter a number)", m, w6SJoin(pv)), strconv.Itoa(count),
-			fmt.Sprintf("Compare p_i*m with 5i and take the largest i that satisfies the inequality. The rejection count is %d.", count), f)
+		return w6S(kp, fmt.Sprintf("Para m=%d testes com taxa de falsas descobertas alvo de 5%%, os valores-p ordenados em centésimos são %s. Usando a regra step-up de Benjamini-Hochberg, quantas hipóteses são rejeitadas? (insira um número)", m, w6SJoin(pv)), strconv.Itoa(count),
+			fmt.Sprintf("Compare p_i*m com 5i e tome o maior i que satisfaz a desigualdade. A contagem de rejeições é %d.", count), f)
 	}
 }

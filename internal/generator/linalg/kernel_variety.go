@@ -67,10 +67,10 @@ func (g *kernelGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	}
 
 	return generator.Problem{
-		Question: fmt.Sprintf("The linear map T(x) = Ax has matrix A = %s. What is the dimension of the kernel of T? (enter a number)", strings.Join(rowText, ", ")),
+		Question: fmt.Sprintf("A transformação linear T(x) = Ax tem matriz A = %s. Qual é a dimensão do núcleo de T? (digite um número)", strings.Join(rowText, ", ")),
 		Answer:   strconv.Itoa(n - rank),
 		Explanation: fmt.Sprintf(
-			"Row reduction leaves %d independent rows, so the rank is %d. Rank-nullity gives nullity %d - %d = %d.",
+			"O escalonamento deixa %d linhas independentes, então o posto é %d. O teorema do posto e da nulidade dá nulidade %d - %d = %d.",
 			rank, rank, n, rank, n-rank),
 		Facts: map[string]string{"rows": strings.Join(rowFacts, ";"), "n": strconv.Itoa(n), "answer": strconv.Itoa(n - rank)},
 	}

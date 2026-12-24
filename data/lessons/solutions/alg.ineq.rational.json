@@ -1,6 +1,6 @@
 {
   "concept": "alg.ineq.rational",
-  "setup": "Você quer o número inteiro [[extreme]] x tal que 1/(x − [[a]]) [[relation]] 0.",
+  "setup": "Você quer o [[extreme]] número inteiro x tal que 1/(x − [[a]]) [[relation]] 0.",
   "steps": [
     {
       "fact": "positive_branch",

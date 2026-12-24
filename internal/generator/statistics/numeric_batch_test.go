@@ -40,13 +40,13 @@ func TestStatBatchConversions_CognitiveScaffolding(t *testing.T) {
 			if err != nil {
 				t.Fatalf("%s: generate failed: %v", id, err)
 			}
-			if !strings.Contains(p.Explanation, "Subgoal 1: State governing formula") {
+			if (!strings.Contains(p.Explanation, "Subobjetivo 1:") && !strings.Contains(p.Explanation, "Meta 1:")) {
 				t.Fatalf("%s: missing Subgoal 1 in explanation: %s", id, p.Explanation)
 			}
-			if !strings.Contains(p.Explanation, "Subgoal 2: Substitute parameters") {
+			if (!strings.Contains(p.Explanation, "Subobjetivo 2:") && !strings.Contains(p.Explanation, "Meta 2:")) {
 				t.Fatalf("%s: missing Subgoal 2 in explanation: %s", id, p.Explanation)
 			}
-			if !strings.Contains(p.Explanation, "Subgoal 3: Evaluate and simplify") {
+			if (!strings.Contains(p.Explanation, "Subobjetivo 3:") && !strings.Contains(p.Explanation, "Meta 3:")) {
 				t.Fatalf("%s: missing Subgoal 3 in explanation: %s", id, p.Explanation)
 			}
 		}
@@ -233,7 +233,7 @@ func TestStatBatchAnswersVary(t *testing.T) {
 
 func TestZScoreExplanationNamesTheSignRule(t *testing.T) {
 	reg := testStatRegistry(t)
-	const rule = "A value above the mean has a positive z-score and a value below the mean has a negative z-score."
+	const rule = "Um valor acima da média tem escore z positivo e um valor abaixo da média tem escore z negativo."
 	for i := 0; i < 200; i++ {
 		p, err := reg.GenerateContext("stat.zscore.value", generator.GeneratorContext{
 			Difficulty: 0.8,

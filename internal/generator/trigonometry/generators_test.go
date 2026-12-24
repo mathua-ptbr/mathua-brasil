@@ -49,7 +49,7 @@ func TestTrigDefinitionQuestionsNameTheAngle(t *testing.T) {
 	for _, gen := range []generator.Generator{&sinCosDefGen{}, &tanDefGen{}} {
 		for i := 0; i < 100; i++ {
 			p := gen.Generate(generator.GeneratorContext{Difficulty: rand.Float64()})
-			if !strings.Contains(p.Question, "acute angle") {
+			if !strings.Contains(p.Question, "ângulo agudo") {
 				t.Fatalf("question does not identify the acute angle: %q", p.Question)
 			}
 			if strings.Contains(p.Question, "with opposite =") || strings.Contains(p.Question, "with adjacent =") {
@@ -178,7 +178,7 @@ func TestFuncGensHardGating(t *testing.T) {
 	hardOnly := map[string]string{
 		"trig.func.sine":      "-sin(x)",
 		"trig.func.cosine":    "-cos(x)",
-		"trig.func.tangent":   "+infinity",
+		"trig.func.tangent":   "+infinito",
 		"trig.func.cotangent": "decreasing",
 		"trig.func.secant":    "ln|sec(x)+tan(x)|",
 		"trig.func.cosecant":  "-ln|csc(x)+cot(x)|",

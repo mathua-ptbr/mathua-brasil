@@ -99,9 +99,9 @@ func (g *periodicityGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	b := divisors[rand.Intn(len(divisors))]
 	period := 360 / b
 	return generator.Problem{
-		Question: fmt.Sprintf("The function \\(f(x) = \\sin(%d x)\\) is periodic. What is its period, in degrees?", b),
+		Question: fmt.Sprintf("A função \\(f(x) = \\sin(%d x)\\) é periódica. Qual é o seu período, em graus?", b),
 		Answer:   strconv.Itoa(period),
-		Explanation: fmt.Sprintf("A sine wave repeats every \\(360^{\\circ}\\) before the argument is scaled. Scaling the argument by %d makes the wave complete %d cycles in that span, so one cycle takes \\(360^{\\circ}/%d = %d^{\\circ}\\). Multiplying the input compresses the graph horizontally and shortens the period, which is why the period is a division rather than a multiplication.",
+		Explanation: fmt.Sprintf("Uma onda senoidal se repete a cada \\(360^{\\circ}\\) antes de o argumento ser escalado. Escalar o argumento por %d faz a onda completar %d ciclos nesse intervalo, então um ciclo leva \\(360^{\\circ}/%d = %d^{\\circ}\\). Multiplicar a entrada comprime o gráfico horizontalmente e encurta o período, por isso o período é uma divisão e não uma multiplicação.",
 			b, b, b, period),
 		Facts: map[string]string{"b": strconv.Itoa(b), "answer": strconv.Itoa(period)},
 	}
@@ -122,9 +122,9 @@ func (g *angularVelocityGen) Generate(ctx generator.GeneratorContext) generator.
 	}
 	rate := 360 * revs / t
 	return generator.Problem{
-		Question: fmt.Sprintf("A wheel turns %d complete revolutions in %d seconds. What is its angular speed, in degrees per second?", revs, t),
+		Question: fmt.Sprintf("Uma roda dá %d voltas completas em %d segundos. Qual é a sua velocidade angular, em graus por segundo?", revs, t),
 		Answer:   strconv.Itoa(rate),
-		Explanation: fmt.Sprintf("One complete revolution sweeps \\(360^{\\circ}\\), so %d revolutions sweep \\(%d \\times 360^{\\circ} = %d^{\\circ}\\). Dividing that angle by the %d seconds gives \\(%d^{\\circ}\\) per second. Angular speed measures the angle swept per unit time and is independent of the radius, while linear speed along the rim is the angular speed times the radius.",
+		Explanation: fmt.Sprintf("Uma volta completa varre \\(360^{\\circ}\\), então %d voltas varrem \\(%d \\times 360^{\\circ} = %d^{\\circ}\\). Dividir esse ângulo pelos %d segundos dá \\(%d^{\\circ}\\) por segundo. A velocidade angular mede o ângulo varrido por unidade de tempo e é independente do raio, enquanto a velocidade linear ao longo da borda é a velocidade angular vezes o raio.",
 			revs, revs, 360*revs, t, rate),
 		Facts: map[string]string{"revs": strconv.Itoa(revs), "seconds": strconv.Itoa(t), "answer": strconv.Itoa(rate)},
 	}
@@ -143,22 +143,22 @@ func (g *bearingsGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	var bearing int
 	switch quadrant {
 	case 0:
-		description = fmt.Sprintf("north %d degrees east", theta)
+		description = fmt.Sprintf("%d graus a nordeste", theta)
 		bearing = theta
 	case 1:
-		description = fmt.Sprintf("south %d degrees east", theta)
+		description = fmt.Sprintf("%d graus a sudeste", theta)
 		bearing = 180 - theta
 	case 2:
-		description = fmt.Sprintf("south %d degrees west", theta)
+		description = fmt.Sprintf("%d graus a sudoeste", theta)
 		bearing = 180 + theta
 	default:
-		description = fmt.Sprintf("north %d degrees west", theta)
+		description = fmt.Sprintf("%d graus a noroeste", theta)
 		bearing = 360 - theta
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("A ship travels on the heading %s. What is the bearing of that course, in degrees measured clockwise from north?", description),
+		Question: fmt.Sprintf("Um navio viaja no rumo %s. Qual é a direção (bearing) desse curso, em graus medidos no sentido horário a partir do norte?", description),
 		Answer:   strconv.Itoa(bearing),
-		Explanation: fmt.Sprintf("A bearing is measured clockwise from north, so north is 0 degrees, east is 90, south is 180 and west is 270. The course %s lies %d degrees from the nearer north-south line on that side, which places it at %d degrees. Writing the bearing as a single clockwise angle removes the ambiguity that a compass phrase leaves open.",
+		Explanation: fmt.Sprintf("Uma direção (bearing) é medida no sentido horário a partir do norte, então o norte é 0 grau, o leste é 90, o sul é 180 e o oeste é 270. O curso %s fica a %d graus da linha norte-sul mais próxima desse lado, o que o coloca em %d graus. Escrever a direção como um único ângulo no sentido horário elimina a ambiguidade que uma frase de bússola deixa em aberto.",
 			description, theta, bearing),
 		Facts: map[string]string{"theta": strconv.Itoa(theta), "quadrant": strconv.Itoa(quadrant), "answer": strconv.Itoa(bearing)},
 	}
@@ -211,9 +211,9 @@ func (g *powerReductionGen) Generate(ctx generator.GeneratorContext) generator.P
 	// sin^2 t = (1 - cos 2t)/2 = (den - num)/(2 den)
 	answer := trigFrac(cosDen-cosNum, 2*cosDen)
 	return generator.Problem{
-		Question: fmt.Sprintf("If \\(\\cos(2\\theta) = %s\\), what is \\(\\sin^2\\theta\\)? Give an exact fraction.", trigFrac(cosNum, cosDen)),
+		Question: fmt.Sprintf("Se \\(\\cos(2\\theta) = %s\\), qual é \\(\\sin^2\\theta\\)? Dê uma fração exata.", trigFrac(cosNum, cosDen)),
 		Answer:   answer,
-		Explanation: fmt.Sprintf("The power-reduction identity is \\(\\sin^2\\theta = (1 - \\cos(2\\theta))/2\\). Substituting the given value gives \\((1 - %s)/2 = %s\\). The identity is the double-angle formula solved for the squared sine, and it is what turns an even power of a sine into a first power of a cosine for integration.",
+		Explanation: fmt.Sprintf("A fórmula de redução de potência é \\(\\sin^2\\theta = (1 - \\cos(2\\theta))/2\\). Substituir o valor dado dá \\((1 - %s)/2 = %s\\). A identidade é a fórmula do arco duplo resolvida para o seno ao quadrado, e é o que transforma uma potência par de um seno em uma potência um de um cosseno para integração.",
 			trigFrac(cosNum, cosDen), answer),
 		Facts:     map[string]string{"cos_num": strconv.Itoa(cosNum), "cos_den": strconv.Itoa(cosDen), "answer": answer},
 		KPOrdinal: o,
@@ -263,9 +263,9 @@ func (g *hyperbolicInverseGen) Generate(ctx generator.GeneratorContext) generato
 	}
 	answer := trigFrac(hyp, adj)
 	return generator.Problem{
-		Question: fmt.Sprintf("If \\(\\sinh x = %d/%d\\) and \\(x\\) is positive, what is \\(\\cosh x\\)? Give an exact fraction.", opp, adj),
+		Question: fmt.Sprintf("Se \\(\\sinh x = %d/%d\\) e \\(x\\) é positivo, qual é \\(\\cosh x\\)? Dê uma fração exata.", opp, adj),
 		Answer:   answer,
-		Explanation: fmt.Sprintf("The hyperbolic identity gives \\(\\cosh^2 x = 1 + \\sinh^2 x = 1 + %d/%d = %d/%d\\), so \\(\\cosh x = %s\\). The positive root is taken because the hyperbolic cosine is at least one for every real input, and the triple %d, %d, %d is the arithmetic that makes the root exact.",
+		Explanation: fmt.Sprintf("A identidade hiperbólica dá \\(\\cosh^2 x = 1 + \\sinh^2 x = 1 + %d/%d = %d/%d\\), então \\(\\cosh x = %s\\). Toma-se a raiz positiva porque o cosseno hiperbólico é pelo menos um para todo valor real de entrada, e o terno %d, %d, %d é a aritmética que torna a raiz exata.",
 			opp*opp, adj*adj, hyp*hyp, adj*adj, answer, opp, adj, hyp),
 		Facts:     map[string]string{"opp": strconv.Itoa(opp), "adj": strconv.Itoa(adj), "hyp": strconv.Itoa(hyp), "answer": answer},
 		KPOrdinal: o,
@@ -298,9 +298,9 @@ func (g *polarGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	}
 	x := r * c.cosNum / c.cosDen
 	return generator.Problem{
-		Question: fmt.Sprintf("A point has polar coordinates \\(r = %d\\) and \\(\\theta = %d^{\\circ}\\). What is its x-coordinate in rectangular coordinates?", r, c.theta),
+		Question: fmt.Sprintf("Um ponto tem coordenadas polares \\(r = %d\\) e \\(\\theta = %d^{\\circ}\\). Qual é a sua coordenada x em coordenadas retangulares?", r, c.theta),
 		Answer:   strconv.Itoa(x),
-		Explanation: fmt.Sprintf("The conversion from polar to rectangular is \\(x = r\\cos\\theta\\) and \\(y = r\\sin\\theta\\). Here \\(x = %d \\cdot \\cos(%d^{\\circ}) = %d \\cdot %s = %d\\). The radius is a distance from the origin, so it is never negative, while the angle carries the direction and therefore the sign of each coordinate.",
+		Explanation: fmt.Sprintf("A conversão de polar para retangular é \\(x = r\\cos\\theta\\) e \\(y = r\\sin\\theta\\). Aqui \\(x = %d \\cdot \\cos(%d^{\\circ}) = %d \\cdot %s = %d\\). O raio é uma distância a partir da origem, então nunca é negativo, enquanto o ângulo carrega a direção e, portanto, o sinal de cada coordenada.",
 			r, c.theta, r, trigFrac(c.cosNum, c.cosDen), x),
 		Facts: map[string]string{"r": strconv.Itoa(r), "theta": strconv.Itoa(c.theta), "cos_num": strconv.Itoa(c.cosNum), "cos_den": strconv.Itoa(c.cosDen), "answer": strconv.Itoa(x)},
 	}
@@ -343,17 +343,17 @@ func (g *projectionGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	// v = (3, 4) has length 5, so the scalar projection is (3 u1 + 4 u2)/5.
 	num := 3*u1 + 4*u2
 	answer := num / 5
-	question := fmt.Sprintf("What is the scalar projection of the vector \\(\\mathbf{u} = (%d, %d)\\) onto the vector \\(\\mathbf{v} = (3, 4)\\)?", u1, u2)
+	question := fmt.Sprintf("Qual é a projeção escalar do vetor \\(\\mathbf{u} = (%d, %d)\\) sobre o vetor \\(\\mathbf{v} = (3, 4)\\)?", u1, u2)
 	if o == 2 {
-		question = fmt.Sprintf("Find the component of \\(\\mathbf{u} = (%d, %d)\\) in the direction of \\(\\mathbf{v} = (3, 4)\\).", u1, u2)
+		question = fmt.Sprintf("Encontre a componente de \\(\\mathbf{u} = (%d, %d)\\) na direção de \\(\\mathbf{v} = (3, 4)\\).", u1, u2)
 	}
 	if o == 3 {
-		question = fmt.Sprintf("What is the signed length of the shadow that \\(\\mathbf{u} = (%d, %d)\\) casts on the line through \\(\\mathbf{v} = (3, 4)\\)?", u1, u2)
+		question = fmt.Sprintf("Qual é o comprimento com sinal da sombra que \\(\\mathbf{u} = (%d, %d)\\) projeta sobre a reta que passa por \\(\\mathbf{v} = (3, 4)\\)?", u1, u2)
 	}
 	return generator.Problem{
 		Question: question,
 		Answer:   strconv.Itoa(answer),
-		Explanation: fmt.Sprintf("The scalar projection is the dot product divided by the length of \\(\\mathbf{v}\\): \\((%d)(3) + (%d)(4) = %d\\), and the length of \\(\\mathbf{v}\\) is \\(\\sqrt{9 + 16} = 5\\), so the projection is \\(%d/5 = %d\\). The sign of the result says whether \\(\\mathbf{u}\\) points along \\(\\mathbf{v}\\) or against it.",
+		Explanation: fmt.Sprintf("A projeção escalar é o produto escalar dividido pelo módulo de \\(\\mathbf{v}\\): \\((%d)(3) + (%d)(4) = %d\\), e o módulo de \\(\\mathbf{v}\\) é \\(\\sqrt{9 + 16} = 5\\), então a projeção é \\(%d/5 = %d\\). O sinal do resultado indica se \\(\\mathbf{u}\\) aponta no mesmo sentido de \\(\\mathbf{v}\\) ou no sentido contrário.",
 			u1, u2, num, num, answer),
 		Facts:     map[string]string{"u1": strconv.Itoa(u1), "u2": strconv.Itoa(u2), "answer": strconv.Itoa(answer)},
 		KPOrdinal: o,

@@ -61,14 +61,14 @@ func (g *independenceCountGen) Generate(ctx generator.GeneratorContext) generato
 	}
 	answer := strconv.Itoa(rank)
 
-	subgoal1 := "Subgoal 1: State governing formula. The number of linearly independent vectors in a set equals the dimension of their span, which is the rank of the matrix formed by placing the vectors as rows."
-	subgoal2 := fmt.Sprintf("Subgoal 2: Substitute parameters. Placing vectors v_1 = (%d,%d,%d), v_2 = (%d,%d,%d) and v_3 = (%d,%d,%d) into rows, row echelon reduction reveals %d non-zero pivot rows.",
+	subgoal1 := "Subobjetivo 1: Enunciar a fórmula que rege o problema. O número de vetores linearmente independentes em um conjunto é igual à dimensão do subespaço por eles gerado, que é o posto da matriz formada ao colocar os vetores como linhas."
+	subgoal2 := fmt.Sprintf("Subobjetivo 2: Substituir os parâmetros. Colocando os vetores v_1 = (%d,%d,%d), v_2 = (%d,%d,%d) e v_3 = (%d,%d,%d) nas linhas, o escalonamento por linhas revela %d linhas pivô não nulas.",
 		vs[0][0], vs[0][1], vs[0][2], vs[1][0], vs[1][1], vs[1][2], vs[2][0], vs[2][1], vs[2][2], rank)
-	subgoal3 := fmt.Sprintf("Subgoal 3: Evaluate and simplify. The row rank is %d, so exactly %s of the vectors are linearly independent.",
+	subgoal3 := fmt.Sprintf("Subobjetivo 3: Calcular e simplificar. O posto linha é %d, então exatamente %s dos vetores são linearmente independentes.",
 		rank, answer)
 
 	return generator.Problem{
-		Question: fmt.Sprintf("How many of the vectors \\((%d,%d,%d)\\), \\((%d,%d,%d)\\) and \\((%d,%d,%d)\\) are linearly independent?",
+		Question: fmt.Sprintf("Quantos dos vetores \\((%d,%d,%d)\\), \\((%d,%d,%d)\\) e \\((%d,%d,%d)\\) são linearmente independentes?",
 			vs[0][0], vs[0][1], vs[0][2], vs[1][0], vs[1][1], vs[1][2], vs[2][0], vs[2][1], vs[2][2]),
 		Answer:      answer,
 		Explanation: strings.Join([]string{subgoal1, subgoal2, subgoal3}, " "),
@@ -99,14 +99,14 @@ func (g *rankNullityGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		}
 	}
 
-	subgoal1 := "Subgoal 1: State governing formula. The rank-nullity theorem states that for any m x n matrix, the rank plus the nullity (dimension of the null space) equals the number of columns: rank(A) + nullity(A) = n."
-	subgoal2 := fmt.Sprintf("Subgoal 2: Substitute parameters. For a matrix with %d columns and rank %d, the relation gives %d + nullity(A) = %d.",
+	subgoal1 := "Subobjetivo 1: Enunciar a fórmula que rege o problema. O teorema do posto e da nulidade afirma que, para qualquer matriz m x n, o posto mais a nulidade (dimensão do espaço nulo) é igual ao número de colunas: posto(A) + nulidade(A) = n."
+	subgoal2 := fmt.Sprintf("Subobjetivo 2: Substituir os parâmetros. Para uma matriz com %d colunas e posto %d, a relação fornece %d + nulidade(A) = %d.",
 		cols, rank, rank, cols)
-	subgoal3 := fmt.Sprintf("Subgoal 3: Evaluate and simplify. Subtracting gives nullity(A) = %d - %d = %s.",
+	subgoal3 := fmt.Sprintf("Subobjetivo 3: Calcular e simplificar. Subtraindo, obtém-se nulidade(A) = %d - %d = %s.",
 		cols, rank, answer)
 
 	return generator.Problem{
-		Question:    fmt.Sprintf("A matrix has %d rows and %d columns with rank %d. What is the dimension of its null space?", rows, cols, rank),
+		Question:    fmt.Sprintf("Uma matriz tem %d linhas e %d colunas com posto %d. Qual é a dimensão do seu espaço nulo?", rows, cols, rank),
 		Answer:      answer,
 		Explanation: strings.Join([]string{subgoal1, subgoal2, subgoal3}, " "),
 		Facts: map[string]string{
@@ -142,14 +142,14 @@ func (g *inverse2x2Gen) Generate(ctx generator.GeneratorContext) generator.Probl
 		}
 	}
 
-	subgoal1 := "Subgoal 1: State governing formula. The inverse of an invertible 2x2 matrix A = [[a, b], [c, d]] is given by A^{-1} = (1 / det(A)) [[d, -b], [-c, a]]."
-	subgoal2 := fmt.Sprintf("Subgoal 2: Substitute parameters. For matrix entries a = %d, b = %d, c = %d, d = %d and determinant det(A) = %d, the top-left entry of the adjugate matrix is d = %d.",
+	subgoal1 := "Subobjetivo 1: Enunciar a fórmula que rege o problema. A inversa de uma matriz 2x2 invertível A = [[a, b], [c, d]] é dada por A^{-1} = (1 / det(A)) [[d, -b], [-c, a]]."
+	subgoal2 := fmt.Sprintf("Subobjetivo 2: Substituir os parâmetros. Para as entradas da matriz a = %d, b = %d, c = %d, d = %d e determinante det(A) = %d, a entrada superior esquerda da matriz adjunta é d = %d.",
 		a, b, c, d, det, d)
-	subgoal3 := fmt.Sprintf("Subgoal 3: Evaluate and simplify. Dividing by the determinant gives entry (A^{-1})_{11} = %d / %d = %s.",
+	subgoal3 := fmt.Sprintf("Subobjetivo 3: Calcular e simplificar. Dividindo pelo determinante, obtém-se a entrada (A^{-1})_{11} = %d / %d = %s.",
 		d, det, answer)
 
 	return generator.Problem{
-		Question:    fmt.Sprintf("The matrix \\(A = \\begin{pmatrix} %d & %d \\\\ %d & %d \\end{pmatrix}\\) has determinant %d, so it is invertible. What is the entry in the first row and first column of \\(A^{-1}\\)?", a, b, c, d, det),
+		Question:    fmt.Sprintf("A matriz \\(A = \\begin{pmatrix} %d & %d \\\\ %d & %d \\end{pmatrix}\\) tem determinante %d, logo é invertível. Qual é a entrada na primeira linha e primeira coluna de \\(A^{-1}\\)?", a, b, c, d, det),
 		Answer:      answer,
 		Explanation: strings.Join([]string{subgoal1, subgoal2, subgoal3}, " "),
 		Facts: map[string]string{
@@ -201,14 +201,14 @@ func (g *eigenTraceGen) Generate(ctx generator.GeneratorContext) generator.Probl
 		}
 	}
 
-	subgoal1 := "Subgoal 1: State governing formula. The trace of a square matrix equals the sum of its eigenvalues: tr(A) = \\sum \\lambda_i = \\lambda_1 + \\lambda_2."
-	subgoal2 := fmt.Sprintf("Subgoal 2: Substitute parameters. Given trace tr(A) = %d and first eigenvalue \\lambda_1 = %d, the relation is %d + \\lambda_2 = %d.",
+	subgoal1 := "Subobjetivo 1: Enunciar a fórmula que rege o problema. O traço de uma matriz quadrada é igual à soma de seus autovalores: tr(A) = \\sum \\lambda_i = \\lambda_1 + \\lambda_2."
+	subgoal2 := fmt.Sprintf("Subobjetivo 2: Substituir os parâmetros. Dados o traço tr(A) = %d e o primeiro autovalor \\lambda_1 = %d, a relação é %d + \\lambda_2 = %d.",
 		trace, l1, l1, trace)
-	subgoal3 := fmt.Sprintf("Subgoal 3: Evaluate and simplify. Subtracting yields the other eigenvalue \\lambda_2 = %d - %d = %s.",
+	subgoal3 := fmt.Sprintf("Subobjetivo 3: Calcular e simplificar. Subtraindo, obtém-se o outro autovalor \\lambda_2 = %d - %d = %s.",
 		trace, l1, answer)
 
 	return generator.Problem{
-		Question:    fmt.Sprintf("A two-by-two matrix has trace %d and one of its eigenvalues is %d. What is the other eigenvalue?", trace, l1),
+		Question:    fmt.Sprintf("Uma matriz dois por dois tem traço %d e um de seus autovalores é %d. Qual é o outro autovalor?", trace, l1),
 		Answer:      answer,
 		Explanation: strings.Join([]string{subgoal1, subgoal2, subgoal3}, " "),
 		Facts: map[string]string{
@@ -257,14 +257,14 @@ func (g *eigenDetProductGen) Generate(ctx generator.GeneratorContext) generator.
 		}
 	}
 
-	subgoal1 := "Subgoal 1: State governing formula. The determinant of a square matrix equals the product of its eigenvalues: det(A) = \\prod \\lambda_i = \\lambda_1 \\lambda_2."
-	subgoal2 := fmt.Sprintf("Subgoal 2: Substitute parameters. Given determinant det(A) = %d and known eigenvalue \\lambda_1 = %d, the equation is (%d) * \\lambda_2 = %d.",
+	subgoal1 := "Subobjetivo 1: Enunciar a fórmula que rege o problema. O determinante de uma matriz quadrada é igual ao produto de seus autovalores: det(A) = \\prod \\lambda_i = \\lambda_1 \\lambda_2."
+	subgoal2 := fmt.Sprintf("Subobjetivo 2: Substituir os parâmetros. Dados o determinante det(A) = %d e o autovalor conhecido \\lambda_1 = %d, a equação é (%d) * \\lambda_2 = %d.",
 		det, l1, l1, det)
-	subgoal3 := fmt.Sprintf("Subgoal 3: Evaluate and simplify. Dividing gives other eigenvalue \\lambda_2 = %d / %d = %s.",
+	subgoal3 := fmt.Sprintf("Subobjetivo 3: Calcular e simplificar. Dividindo, obtém-se o outro autovalor \\lambda_2 = %d / %d = %s.",
 		det, l1, answer)
 
 	return generator.Problem{
-		Question:    fmt.Sprintf("A two-by-two matrix has determinant %d and one of its eigenvalues is %d. What is the other eigenvalue?", det, l1),
+		Question:    fmt.Sprintf("Uma matriz dois por dois tem determinante %d e um de seus autovalores é %d. Qual é o outro autovalor?", det, l1),
 		Answer:      answer,
 		Explanation: strings.Join([]string{subgoal1, subgoal2, subgoal3}, " "),
 		Facts: map[string]string{
@@ -317,14 +317,14 @@ func (g *projectionCoeffGen) Generate(ctx generator.GeneratorContext) generator.
 	}
 
 	dot := a1*b1 + a2*b2
-	subgoal1 := "Subgoal 1: State governing formula. The orthogonal projection coefficient c of vector a onto non-zero vector b is given by c = (a \\cdot b) / (b \\cdot b)."
-	subgoal2 := fmt.Sprintf("Subgoal 2: Substitute parameters. For a = (%d,%d) and b = (%d,%d), the dot product is a \\cdot b = (%d)(%d) + (%d)(%d) = %d and squared norm is b \\cdot b = %d^2 + %d^2 = %d.",
+	subgoal1 := "Subobjetivo 1: Enunciar a fórmula que rege o problema. O coeficiente de projeção ortogonal c do vetor a sobre o vetor não nulo b é dado por c = (a \\cdot b) / (b \\cdot b)."
+	subgoal2 := fmt.Sprintf("Subobjetivo 2: Substituir os parâmetros. Para a = (%d,%d) e b = (%d,%d), o produto escalar é a \\cdot b = (%d)(%d) + (%d)(%d) = %d e a norma ao quadrado é b \\cdot b = %d^2 + %d^2 = %d.",
 		a1, a2, b1, b2, a1, b1, a2, b2, dot, b1, b2, bb)
-	subgoal3 := fmt.Sprintf("Subgoal 3: Evaluate and simplify. Dividing yields scalar c = %d / %d = %s.",
+	subgoal3 := fmt.Sprintf("Subobjetivo 3: Calcular e simplificar. Dividindo, obtém-se o escalar c = %d / %d = %s.",
 		dot, bb, answer)
 
 	return generator.Problem{
-		Question:    fmt.Sprintf("Find the scalar \\(c\\) such that \\(c(%d,%d)\\) is the projection of \\((%d,%d)\\) onto \\((%d,%d)\\).", b1, b2, a1, a2, b1, b2),
+		Question:    fmt.Sprintf("Encontre o escalar \\(c\\) tal que \\(c(%d,%d)\\) seja a projeção de \\((%d,%d)\\) sobre \\((%d,%d)\\).", b1, b2, a1, a2, b1, b2),
 		Answer:      answer,
 		Explanation: strings.Join([]string{subgoal1, subgoal2, subgoal3}, " "),
 		Facts: map[string]string{
@@ -388,13 +388,13 @@ func (g *normSquaredGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		facts[fmt.Sprintf("v%d", i+1)] = strconv.Itoa(v[i])
 	}
 
-	subgoal1 := "Subgoal 1: State governing formula. The squared Euclidean norm of a vector v is equal to the sum of its squared components: \\|v\\|^2 = \\sum v_i^2."
-	subgoal2 := fmt.Sprintf("Subgoal 2: Substitute parameters. For vector v = (%s), substituting components gives %s.",
+	subgoal1 := "Subobjetivo 1: Enunciar a fórmula que rege o problema. A norma euclidiana ao quadrado de um vetor v é igual à soma dos quadrados de suas componentes: \\|v\\|^2 = \\sum v_i^2."
+	subgoal2 := fmt.Sprintf("Subobjetivo 2: Substituir os parâmetros. Para o vetor v = (%s), substituindo as componentes, obtém-se %s.",
 		strings.Join(vStrs, ", "), strings.Join(sqStrs, " + "))
-	subgoal3 := fmt.Sprintf("Subgoal 3: Evaluate and simplify. Evaluating the sum of squares yields \\|v\\|^2 = %s.",
+	subgoal3 := fmt.Sprintf("Subobjetivo 3: Calcular e simplificar. Calculando a soma dos quadrados, obtém-se \\|v\\|^2 = %s.",
 		answer)
 
-	qStr := fmt.Sprintf("Find the squared length \\(\\|v\\|^2\\) of the vector \\(v = (%s)\\).", strings.Join(vStrs, ", "))
+	qStr := fmt.Sprintf("Encontre o comprimento ao quadrado \\(\\|v\\|^2\\) do vetor \\(v = (%s)\\).", strings.Join(vStrs, ", "))
 
 	return generator.Problem{
 		Question:    qStr,
@@ -435,14 +435,14 @@ func (g *detScaleGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		}
 	}
 
-	subgoal1 := "Subgoal 1: State governing formula. For a 2x2 rotation-scaling matrix A = [[a, -b], [b, a]], the determinant is det(A) = (a)(a) - (-b)(b) = a^2 + b^2."
-	subgoal2 := fmt.Sprintf("Subgoal 2: Substitute parameters. For matrix entries a = %d and b = %d, substituting into the determinant gives (%d)^2 + (%d)^2.",
+	subgoal1 := "Subobjetivo 1: Enunciar a fórmula que rege o problema. Para uma matriz 2x2 de rotação-escala A = [[a, -b], [b, a]], o determinante é det(A) = (a)(a) - (-b)(b) = a^2 + b^2."
+	subgoal2 := fmt.Sprintf("Subobjetivo 2: Substituir os parâmetros. Para as entradas da matriz a = %d e b = %d, substituindo no determinante, obtém-se (%d)^2 + (%d)^2.",
 		a, b, a, b)
-	subgoal3 := fmt.Sprintf("Subgoal 3: Evaluate and simplify. Evaluating the sum of squares yields det(A) = %d + %d = %s.",
+	subgoal3 := fmt.Sprintf("Subobjetivo 3: Calcular e simplificar. Calculando a soma dos quadrados, obtém-se det(A) = %d + %d = %s.",
 		a*a, b*b, answer)
 
 	return generator.Problem{
-		Question:    fmt.Sprintf("Find the determinant of \\(\\begin{pmatrix} %d & %d \\\\ %d & %d \\end{pmatrix}\\).", a, -b, b, a),
+		Question:    fmt.Sprintf("Encontre o determinante de \\(\\begin{pmatrix} %d & %d \\\\ %d & %d \\end{pmatrix}\\).", a, -b, b, a),
 		Answer:      answer,
 		Explanation: strings.Join([]string{subgoal1, subgoal2, subgoal3}, " "),
 		Facts: map[string]string{

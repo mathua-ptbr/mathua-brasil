@@ -118,7 +118,7 @@ func (g *w12Gen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	case "divisor_count":
 		return w12DivisorCount(kp)
 	}
-	return generator.Problem{Question: "What is 2 + 2? (enter a number)", Answer: "4", Explanation: "2 + 2 = 4.", KPOrdinal: kp}
+	return generator.Problem{Question: "Quanto é 2 + 2? (digite um número)", Answer: "4", Explanation: "2 + 2 = 4.", KPOrdinal: kp}
 }
 
 func w12R(lo, hi int) int {
@@ -150,8 +150,8 @@ func w12AddThree(kp int) generator.Problem {
 	w12I(f, "b", b)
 	w12I(f, "c", c)
 	sum := a + b + c
-	return w12P(kp, fmt.Sprintf("What is %d + %d + %d? (enter a number)", a, b, c),
-		strconv.Itoa(sum), fmt.Sprintf("%d + %d = %d, then %d + %d = %d.", a, b, a+b, a+b, c, sum), f)
+	return w12P(kp, fmt.Sprintf("Quanto é %d + %d + %d? (digite um número)", a, b, c),
+		strconv.Itoa(sum), fmt.Sprintf("%d + %d = %d, então %d + %d = %d.", a, b, a+b, a+b, c, sum), f)
 }
 
 func w12AddFour(kp int) generator.Problem {
@@ -167,8 +167,8 @@ func w12AddFour(kp int) generator.Problem {
 	f := map[string]string{}
 	w12I(f, "a", a)
 	w12I(f, "b", b)
-	return w12P(kp, fmt.Sprintf("What is %d + %d? (enter a number)", a, b),
-		strconv.Itoa(a+b), fmt.Sprintf("Line up the places and add: %d + %d = %d.", a, b, a+b), f)
+	return w12P(kp, fmt.Sprintf("Quanto é %d + %d? (digite um número)", a, b),
+		strconv.Itoa(a+b), fmt.Sprintf("Alinhe as ordens e some: %d + %d = %d.", a, b, a+b), f)
 }
 
 func w12AddRegroup(kp int) generator.Problem {
@@ -187,8 +187,8 @@ func w12AddRegroup(kp int) generator.Problem {
 	f := map[string]string{}
 	w12I(f, "a", a)
 	w12I(f, "b", b)
-	return w12P(kp, fmt.Sprintf("What is %d + %d? (enter a number)", a, b),
-		strconv.Itoa(a+b), fmt.Sprintf("The units add to %d, so carry one ten. The tens add to %d plus the carry, so carry one hundred. The total is %d.", u1+u2, t1+t2, a+b), f)
+	return w12P(kp, fmt.Sprintf("Quanto é %d + %d? (digite um número)", a, b),
+		strconv.Itoa(a+b), fmt.Sprintf("As unidades somam %d, então vai uma dezena. As dezenas somam %d mais o transporte, então vai uma centena. O total é %d.", u1+u2, t1+t2, a+b), f)
 }
 
 func w12SubFour(kp int) generator.Problem {
@@ -204,8 +204,8 @@ func w12SubFour(kp int) generator.Problem {
 	f := map[string]string{}
 	w12I(f, "a", a)
 	w12I(f, "b", b)
-	return w12P(kp, fmt.Sprintf("What is %d - %d? (enter a number)", a, b),
-		strconv.Itoa(a-b), fmt.Sprintf("Subtract place by place: %d - %d = %d.", a, b, a-b), f)
+	return w12P(kp, fmt.Sprintf("Quanto é %d - %d? (digite um número)", a, b),
+		strconv.Itoa(a-b), fmt.Sprintf("Subtraia ordem por ordem: %d - %d = %d.", a, b, a-b), f)
 }
 
 func w12SubRegroup(kp int) generator.Problem {
@@ -224,8 +224,8 @@ func w12SubRegroup(kp int) generator.Problem {
 	f := map[string]string{}
 	w12I(f, "a", a)
 	w12I(f, "b", b)
-	return w12P(kp, fmt.Sprintf("What is %d - %d? (enter a number)", a, b),
-		strconv.Itoa(a-b), fmt.Sprintf("The units need a borrow and the tens need a borrow too. After regrouping, %d - %d = %d.", a, b, a-b), f)
+	return w12P(kp, fmt.Sprintf("Quanto é %d - %d? (digite um número)", a, b),
+		strconv.Itoa(a-b), fmt.Sprintf("As unidades precisam de um empréstimo e as dezenas também. Após o reagrupamento, %d - %d = %d.", a, b, a-b), f)
 }
 
 func w12SubMissing(kp int) generator.Problem {
@@ -242,8 +242,8 @@ func w12SubMissing(kp int) generator.Problem {
 	f := map[string]string{}
 	w12I(f, "a", a)
 	w12I(f, "c", c)
-	return w12P(kp, fmt.Sprintf("%d - ? = %d. What is the missing number? (enter a number)", a, c),
-		strconv.Itoa(b), fmt.Sprintf("Subtract the result from the starting number: %d - %d = %d.", a, c, b), f)
+	return w12P(kp, fmt.Sprintf("%d - ? = %d. Qual é o número que falta? (digite um número)", a, c),
+		strconv.Itoa(b), fmt.Sprintf("Subtraia o resultado do número inicial: %d - %d = %d.", a, c, b), f)
 }
 
 func w12MultThreeTwo(kp int) generator.Problem {
@@ -259,8 +259,8 @@ func w12MultThreeTwo(kp int) generator.Problem {
 	f := map[string]string{}
 	w12I(f, "a", a)
 	w12I(f, "b", b)
-	return w12P(kp, fmt.Sprintf("What is %d x %d? (enter a number)", a, b),
-		strconv.Itoa(a*b), fmt.Sprintf("Split %d into tens and units, multiply each part by %d, then add: %d x %d = %d.", b, a, a, b, a*b), f)
+	return w12P(kp, fmt.Sprintf("Quanto é %d x %d? (digite um número)", a, b),
+		strconv.Itoa(a*b), fmt.Sprintf("Separe %d em dezenas e unidades, multiplique cada parte por %d e depois some: %d x %d = %d.", b, a, a, b, a*b), f)
 }
 
 func w12MultPowers(kp int) generator.Problem {
@@ -280,8 +280,8 @@ func w12MultPowers(kp int) generator.Problem {
 	f := map[string]string{}
 	w12I(f, "n", n)
 	w12I(f, "k", k)
-	return w12P(kp, fmt.Sprintf("What is %d x %d? (enter a number)", n, p),
-		strconv.Itoa(n*p), fmt.Sprintf("Multiplying by %d appends %d zero(s): %d x %d = %d.", p, k, n, p, n*p), f)
+	return w12P(kp, fmt.Sprintf("Quanto é %d x %d? (digite um número)", n, p),
+		strconv.Itoa(n*p), fmt.Sprintf("Multiplicar por %d acrescenta %d zero(s): %d x %d = %d.", p, k, n, p, n*p), f)
 }
 
 func w12MultThreeThree(kp int) generator.Problem {
@@ -300,8 +300,8 @@ func w12MultThreeThree(kp int) generator.Problem {
 	f := map[string]string{}
 	w12I(f, "a", a)
 	w12I(f, "b", b)
-	return w12P(kp, fmt.Sprintf("What is %d x %d? (enter a number)", a, b),
-		strconv.Itoa(a*b), fmt.Sprintf("Use partial products: %d x %d = %d.", a, b, a*b), f)
+	return w12P(kp, fmt.Sprintf("Quanto é %d x %d? (digite um número)", a, b),
+		strconv.Itoa(a*b), fmt.Sprintf("Use produtos parciais: %d x %d = %d.", a, b, a*b), f)
 }
 
 func w12DivThree(kp int) generator.Problem {
@@ -318,8 +318,8 @@ func w12DivThree(kp int) generator.Problem {
 	f := map[string]string{}
 	w12I(f, "dividend", dividend)
 	w12I(f, "divisor", d)
-	return w12P(kp, fmt.Sprintf("What is %d / %d? (enter a number)", dividend, d),
-		strconv.Itoa(q), fmt.Sprintf("Because %d x %d = %d, the quotient is %d.", d, q, dividend, q), f)
+	return w12P(kp, fmt.Sprintf("Quanto é %d / %d? (digite um número)", dividend, d),
+		strconv.Itoa(q), fmt.Sprintf("Como %d x %d = %d, o quociente é %d.", d, q, dividend, q), f)
 }
 
 func w12DivAverage(kp int) generator.Problem {
@@ -342,8 +342,8 @@ func w12DivAverage(kp int) generator.Problem {
 	w12I(f, "n3", n3)
 	w12I(f, "n4", n4)
 	sum := n1 + n2 + n3 + n4
-	return w12P(kp, fmt.Sprintf("What is the mean of %d, %d, %d and %d? (enter a number)", n1, n2, n3, n4),
-		strconv.Itoa(m), fmt.Sprintf("The four numbers add to %d. Dividing by 4 gives %d.", sum, m), f)
+	return w12P(kp, fmt.Sprintf("Qual é a média de %d, %d, %d e %d? (digite um número)", n1, n2, n3, n4),
+		strconv.Itoa(m), fmt.Sprintf("Os quatro números somam %d. Dividir por 4 dá %d.", sum, m), f)
 }
 
 func w12DivMissing(kp int) generator.Problem {
@@ -362,8 +362,8 @@ func w12DivMissing(kp int) generator.Problem {
 	w12I(f, "divisor", d)
 	w12I(f, "quotient", q)
 	w12I(f, "remainder", r)
-	return w12P(kp, fmt.Sprintf("A division has divisor %d, quotient %d and remainder %d. What is the dividend? (enter a number)", d, q, r),
-		strconv.Itoa(dividend), fmt.Sprintf("Multiply the divisor by the quotient, then add the remainder: %d x %d + %d = %d.", d, q, r, dividend), f)
+	return w12P(kp, fmt.Sprintf("Uma divisão tem divisor %d, quociente %d e resto %d. Qual é o dividendo? (digite um número)", d, q, r),
+		strconv.Itoa(dividend), fmt.Sprintf("Multiplique o divisor pelo quociente e some o resto: %d x %d + %d = %d.", d, q, r, dividend), f)
 }
 
 func w12EstimateCompatible(kp int) generator.Problem {
@@ -396,8 +396,8 @@ func w12EstimateCompatible(kp int) generator.Problem {
 	w12I(f, "dividend", dividend)
 	w12I(f, "divisor", divisor)
 	w12I(f, "friendly", friendly)
-	return w12P(kp, fmt.Sprintf("Estimate %d / %d by using the compatible number %d. What is the estimated quotient? (enter a number)", dividend, divisor, friendly),
-		strconv.Itoa(q), fmt.Sprintf("Treat the divisor as %d. %d / %d is the same as %d / %d, which is %d, so the estimate is %d.", friendly, dividend, friendly, dividend/scale, friendly/scale, q, q), f)
+	return w12P(kp, fmt.Sprintf("Estime %d / %d usando o número compatível %d. Qual é o quociente estimado? (digite um número)", dividend, divisor, friendly),
+		strconv.Itoa(q), fmt.Sprintf("Trate o divisor como %d. %d / %d é o mesmo que %d / %d, que é %d, então a estimativa é %d.", friendly, dividend, friendly, dividend/scale, friendly/scale, q, q), f)
 }
 
 func w12EstimateReason(kp int) generator.Problem {
@@ -418,8 +418,8 @@ func w12EstimateReason(kp int) generator.Problem {
 	w12I(f, "a", a)
 	w12I(f, "b", b)
 	w12I(f, "unit", unit)
-	return w12P(kp, fmt.Sprintf("Estimate %d + %d by rounding each number to the nearest %d. What is the estimated sum? (enter a number)", a, b, unit),
-		strconv.Itoa(est), fmt.Sprintf("%d rounds to %d and %d rounds to %d, so the estimate is %d.", a, round(a), b, round(b), est), f)
+	return w12P(kp, fmt.Sprintf("Estime %d + %d arredondando cada número para a %d mais próxima. Qual é a soma estimada? (digite um número)", a, b, unit),
+		strconv.Itoa(est), fmt.Sprintf("%d arredonda para %d e %d arredonda para %d, então a estimativa é %d.", a, round(a), b, round(b), est), f)
 }
 
 func w12OrderExponents(kp int) generator.Problem {
@@ -434,8 +434,8 @@ func w12OrderExponents(kp int) generator.Problem {
 			p *= b
 		}
 		answer = a + p
-		q = fmt.Sprintf("What is %d + %d^%d? (enter a number)", a, b, c)
-		ex = fmt.Sprintf("The power first: %d^%d = %d. Then %d + %d = %d.", b, c, p, a, p, answer)
+		q = fmt.Sprintf("Quanto é %d + %d^%d? (digite um número)", a, b, c)
+		ex = fmt.Sprintf("A potência primeiro: %d^%d = %d. Depois %d + %d = %d.", b, c, p, a, p, answer)
 	case 2:
 		a, b, c, d = w12R(10, 40), w12R(2, 5), w12R(2, 3), w12R(2, 6)
 		p := 1
@@ -443,8 +443,8 @@ func w12OrderExponents(kp int) generator.Problem {
 			p *= b
 		}
 		answer = a + p*d
-		q = fmt.Sprintf("What is %d + %d^%d x %d? (enter a number)", a, b, c, d)
-		ex = fmt.Sprintf("The power first: %d^%d = %d. Then %d x %d = %d, and %d + %d = %d.", b, c, p, p, d, p*d, a, p*d, answer)
+		q = fmt.Sprintf("Quanto é %d + %d^%d x %d? (digite um número)", a, b, c, d)
+		ex = fmt.Sprintf("A potência primeiro: %d^%d = %d. Depois %d x %d = %d, e %d + %d = %d.", b, c, p, p, d, p*d, a, p*d, answer)
 	default:
 		a, b, c, d = w12R(2, 9), w12R(2, 9), w12R(2, 3), w12R(1, 50)
 		base := a + b
@@ -453,8 +453,8 @@ func w12OrderExponents(kp int) generator.Problem {
 			p *= base
 		}
 		answer = p - d
-		q = fmt.Sprintf("What is (%d + %d)^%d - %d? (enter a number)", a, b, c, d)
-		ex = fmt.Sprintf("Brackets first: %d + %d = %d. Then %d^%d = %d, and %d - %d = %d.", a, b, base, base, c, p, p, d, answer)
+		q = fmt.Sprintf("Quanto é (%d + %d)^%d - %d? (digite um número)", a, b, c, d)
+		ex = fmt.Sprintf("Os colchetes primeiro: %d + %d = %d. Depois %d^%d = %d, e %d - %d = %d.", a, b, base, base, c, p, p, d, answer)
 	}
 	f := map[string]string{}
 	w12I(f, "a", a)
@@ -477,7 +477,7 @@ func w12NegTemperature(kp int) generator.Problem {
 	f := map[string]string{}
 	w12I(f, "start", start)
 	w12I(f, "change", change)
-	return w12P(kp, fmt.Sprintf("The temperature starts at %d degrees and changes by %d degrees. What is the final temperature? (enter a number)", start, change),
+	return w12P(kp, fmt.Sprintf("A temperatura começa em %d graus e varia %d graus. Qual é a temperatura final? (digite um número)", start, change),
 		strconv.Itoa(start+change), fmt.Sprintf("%d + (%d) = %d.", start, change, start+change), f)
 }
 
@@ -494,8 +494,8 @@ func w12NegElevation(kp int) generator.Problem {
 	f := map[string]string{}
 	w12I(f, "high", high)
 	w12I(f, "low", low)
-	return w12P(kp, fmt.Sprintf("A peak is %d metres above sea level and a valley is %d metres below sea level. How many metres apart are they? (enter a number)", high, low),
-		strconv.Itoa(high-low), fmt.Sprintf("Subtract the lower elevation from the higher one: %d - (%d) = %d.", high, low, high-low), f)
+	return w12P(kp, fmt.Sprintf("Um pico está %d metros acima do nível do mar e um vale está %d metros abaixo do nível do mar. Quantos metros eles estão distantes? (digite um número)", high, low),
+		strconv.Itoa(high-low), fmt.Sprintf("Subtraia a elevação menor da maior: %d - (%d) = %d.", high, low, high-low), f)
 }
 
 func w12OrderBrackets(kp int) generator.Problem {
@@ -514,8 +514,8 @@ func w12OrderBrackets(kp int) generator.Problem {
 	w12I(f, "b", b)
 	w12I(f, "c", c)
 	w12I(f, "d", d)
-	return w12P(kp, fmt.Sprintf("What is (%d + %d) x %d - %d? (enter a number)", a, b, c, d),
-		strconv.Itoa(answer), fmt.Sprintf("Brackets first: %d + %d = %d. Then %d x %d = %d, and %d - %d = %d.", a, b, a+b, a+b, c, (a+b)*c, (a+b)*c, d, answer), f)
+	return w12P(kp, fmt.Sprintf("Quanto é (%d + %d) x %d - %d? (digite um número)", a, b, c, d),
+		strconv.Itoa(answer), fmt.Sprintf("Os colchetes primeiro: %d + %d = %d. Depois %d x %d = %d, e %d - %d = %d.", a, b, a+b, a+b, c, (a+b)*c, (a+b)*c, d, answer), f)
 }
 
 func w12OrderNegatives(kp int) generator.Problem {
@@ -525,16 +525,16 @@ func w12OrderNegatives(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		answer = -a + b*c - d
-		q = fmt.Sprintf("What is -%d + %d x %d - %d? Use the order of operations. (enter a number)", a, b, c, d)
-		ex = fmt.Sprintf("Multiply first: %d x %d = %d. Then -%d + %d - %d = %d.", b, c, b*c, a, b*c, d, answer)
+		q = fmt.Sprintf("Quanto é -%d + %d x %d - %d? Use a ordem das operações. (digite um número)", a, b, c, d)
+		ex = fmt.Sprintf("Multiplique primeiro: %d x %d = %d. Depois -%d + %d - %d = %d.", b, c, b*c, a, b*c, d, answer)
 	case 2:
 		answer = (a-b)*c + d
-		q = fmt.Sprintf("What is (%d - %d) x %d + %d? (enter a number)", a, b, c, d)
-		ex = fmt.Sprintf("Brackets first: %d - %d = %d. Then %d x %d + %d = %d.", a, b, a-b, a-b, c, d, answer)
+		q = fmt.Sprintf("Quanto é (%d - %d) x %d + %d? (digite um número)", a, b, c, d)
+		ex = fmt.Sprintf("Os colchetes primeiro: %d - %d = %d. Depois %d x %d + %d = %d.", a, b, a-b, a-b, c, d, answer)
 	default:
 		answer = a - (b+c)*d
-		q = fmt.Sprintf("What is %d - (%d + %d) x %d? (enter a number)", a, b, c, d)
-		ex = fmt.Sprintf("Brackets first: %d + %d = %d. Then %d x %d = %d, and %d - %d = %d.", b, c, b+c, b+c, d, (b+c)*d, a, (b+c)*d, answer)
+		q = fmt.Sprintf("Quanto é %d - (%d + %d) x %d? (digite um número)", a, b, c, d)
+		ex = fmt.Sprintf("Os colchetes primeiro: %d + %d = %d. Depois %d x %d = %d, e %d - %d = %d.", b, c, b+c, b+c, d, (b+c)*d, a, (b+c)*d, answer)
 	}
 	f := map[string]string{}
 	w12I(f, "a", a)
@@ -558,8 +558,8 @@ func w12WordUnitRate(kp int) generator.Problem {
 	f := map[string]string{}
 	w12I(f, "items", n)
 	w12I(f, "cost", cost)
-	return w12P(kp, fmt.Sprintf("%d identical items cost %d cents. What is the cost of one item in cents? (enter a number)", n, cost),
-		strconv.Itoa(unit), fmt.Sprintf("Divide the total cost by the number of items: %d / %d = %d cents.", cost, n, unit), f)
+	return w12P(kp, fmt.Sprintf("%d itens idênticos custam %d centavos. Qual é o custo de um item em centavos? (digite um número)", n, cost),
+		strconv.Itoa(unit), fmt.Sprintf("Divida o custo total pelo número de itens: %d / %d = %d centavos.", cost, n, unit), f)
 }
 
 func w12WordComparison(kp int) generator.Problem {
@@ -575,8 +575,8 @@ func w12WordComparison(kp int) generator.Problem {
 	f := map[string]string{}
 	w12I(f, "first", a)
 	w12I(f, "second", b)
-	return w12P(kp, fmt.Sprintf("One shelf holds %d books and another holds %d books. How many more books does the first shelf hold? (enter a number)", a, b),
-		strconv.Itoa(a-b), fmt.Sprintf("Subtract the smaller count from the larger: %d - %d = %d.", a, b, a-b), f)
+	return w12P(kp, fmt.Sprintf("Uma prateleira comporta %d livros e outra comporta %d livros. Quantos livros a mais a primeira prateleira comporta? (digite um número)", a, b),
+		strconv.Itoa(a-b), fmt.Sprintf("Subtraia a contagem menor da maior: %d - %d = %d.", a, b, a-b), f)
 }
 
 func w12DecCompare(kp int) generator.Problem {
@@ -598,8 +598,8 @@ func w12DecCompare(kp int) generator.Problem {
 	f := map[string]string{}
 	w12I(f, "a", a)
 	w12I(f, "b", b)
-	return w12P(kp, fmt.Sprintf("How much larger is %d hundredths than %d hundredths? Enter the difference in hundredths. (enter a number)", a, b),
-		strconv.Itoa(a-b), fmt.Sprintf("Subtract: %d - %d = %d hundredths.", a, b, a-b), f)
+	return w12P(kp, fmt.Sprintf("Quanto %d centésimos é maior que %d centésimos? Digite a diferença em centésimos. (digite um número)", a, b),
+		strconv.Itoa(a-b), fmt.Sprintf("Subtraia: %d - %d = %d centésimos.", a, b, a-b), f)
 }
 
 func w12DecAdd(kp int) generator.Problem {
@@ -615,8 +615,8 @@ func w12DecAdd(kp int) generator.Problem {
 	f := map[string]string{}
 	w12I(f, "a", a)
 	w12I(f, "b", b)
-	return w12P(kp, fmt.Sprintf("What is %d hundredths plus %d hundredths? Enter the sum in hundredths. (enter a number)", a, b),
-		strconv.Itoa(a+b), fmt.Sprintf("%d + %d = %d hundredths.", a, b, a+b), f)
+	return w12P(kp, fmt.Sprintf("Quanto é %d centésimos mais %d centésimos? Digite a soma em centésimos. (digite um número)", a, b),
+		strconv.Itoa(a+b), fmt.Sprintf("%d + %d = %d centésimos.", a, b, a+b), f)
 }
 
 func w12MoneyTotal(kp int) generator.Problem {
@@ -634,8 +634,8 @@ func w12MoneyTotal(kp int) generator.Problem {
 	w12I(f, "p2", p2)
 	w12I(f, "p3", p3)
 	total := p1 + p2 + p3
-	return w12P(kp, fmt.Sprintf("Three items cost %d, %d and %d cents. What is the total in cents? (enter a number)", p1, p2, p3),
-		strconv.Itoa(total), fmt.Sprintf("%d + %d + %d = %d cents.", p1, p2, p3, total), f)
+	return w12P(kp, fmt.Sprintf("Três itens custam %d, %d e %d centavos. Qual é o total em centavos? (digite um número)", p1, p2, p3),
+		strconv.Itoa(total), fmt.Sprintf("%d + %d + %d = %d centavos.", p1, p2, p3, total), f)
 }
 
 func w12MoneyDiscount(kp int) generator.Problem {
@@ -654,8 +654,8 @@ func w12MoneyDiscount(kp int) generator.Problem {
 	f := map[string]string{}
 	w12I(f, "price", price)
 	w12I(f, "percent", percent)
-	return w12P(kp, fmt.Sprintf("An item costs %d cents and is discounted by %d percent. What is the discount in cents? (enter a number)", price, percent),
-		strconv.Itoa(discount), fmt.Sprintf("%d percent of %d cents is %d x %d / 100 = %d cents.", percent, price, price, percent, discount), f)
+	return w12P(kp, fmt.Sprintf("Um item custa %d centavos e tem desconto de %d por cento. Qual é o desconto em centavos? (digite um número)", price, percent),
+		strconv.Itoa(discount), fmt.Sprintf("%d por cento de %d centavos é %d x %d / 100 = %d centavos.", percent, price, price, percent, discount), f)
 }
 
 func w12MoneyUnitPrice(kp int) generator.Problem {
@@ -672,8 +672,8 @@ func w12MoneyUnitPrice(kp int) generator.Problem {
 	f := map[string]string{}
 	w12I(f, "total", total)
 	w12I(f, "items", n)
-	return w12P(kp, fmt.Sprintf("%d items cost %d cents in total. What is the unit price in cents? (enter a number)", n, total),
-		strconv.Itoa(unit), fmt.Sprintf("Divide the total by the count: %d / %d = %d cents.", total, n, unit), f)
+	return w12P(kp, fmt.Sprintf("%d itens custam %d centavos no total. Qual é o preço unitário em centavos? (digite um número)", n, total),
+		strconv.Itoa(unit), fmt.Sprintf("Divida o total pela quantidade: %d / %d = %d centavos.", total, n, unit), f)
 }
 
 func w12TimeConvert(kp int) generator.Problem {
@@ -690,8 +690,8 @@ func w12TimeConvert(kp int) generator.Problem {
 	w12I(f, "hours", h)
 	w12I(f, "minutes", m)
 	total := h*60 + m
-	return w12P(kp, fmt.Sprintf("How many minutes are in %d hours and %d minutes? (enter a number)", h, m),
-		strconv.Itoa(total), fmt.Sprintf("%d hours is %d minutes, and adding %d gives %d minutes.", h, h*60, m, total), f)
+	return w12P(kp, fmt.Sprintf("Quantos minutos há em %d horas e %d minutos? (digite um número)", h, m),
+		strconv.Itoa(total), fmt.Sprintf("%d horas são %d minutos, e adicionar %d dá %d minutos.", h, h*60, m, total), f)
 }
 
 func w12TimeDuration(kp int) generator.Problem {
@@ -710,8 +710,8 @@ func w12TimeDuration(kp int) generator.Problem {
 	f := map[string]string{}
 	w12I(f, "start", start)
 	w12I(f, "end", end)
-	return w12P(kp, fmt.Sprintf("An activity starts at minute %d of the day and ends at minute %d. How many minutes does it last? (enter a number)", start, end),
-		strconv.Itoa(end-start), fmt.Sprintf("Subtract the start from the end: %d - %d = %d minutes.", end, start, end-start), f)
+	return w12P(kp, fmt.Sprintf("Uma atividade começa no minuto %d do dia e termina no minuto %d. Quantos minutos ela dura? (digite um número)", start, end),
+		strconv.Itoa(end-start), fmt.Sprintf("Subtraia o início do fim: %d - %d = %d minutos.", end, start, end-start), f)
 }
 
 func w12TimePace(kp int) generator.Problem {
@@ -728,8 +728,8 @@ func w12TimePace(kp int) generator.Problem {
 	f := map[string]string{}
 	w12I(f, "minutes", minutes)
 	w12I(f, "distance", distance)
-	return w12P(kp, fmt.Sprintf("A runner covers %d kilometres in %d minutes. What is the pace in minutes per kilometre? (enter a number)", distance, minutes),
-		strconv.Itoa(pace), fmt.Sprintf("Divide the time by the distance: %d / %d = %d minutes per kilometre.", minutes, distance, pace), f)
+	return w12P(kp, fmt.Sprintf("Um corredor percorre %d quilômetros em %d minutos. Qual é o ritmo em minutos por quilômetro? (digite um número)", distance, minutes),
+		strconv.Itoa(pace), fmt.Sprintf("Divida o tempo pela distância: %d / %d = %d minutos por quilômetro.", minutes, distance, pace), f)
 }
 
 func w12DivisorCount(kp int) generator.Problem {
@@ -745,8 +745,8 @@ func w12DivisorCount(kp int) generator.Problem {
 	divisors := w12Divisors(n)
 	f := map[string]string{}
 	w12I(f, "n", n)
-	return w12P(kp, fmt.Sprintf("How many positive divisors does %d have? (enter a number)", n),
-		strconv.Itoa(len(divisors)), fmt.Sprintf("The divisors of %d are %s, so there are %d.", n, w12JoinDivisors(divisors), len(divisors)), f)
+	return w12P(kp, fmt.Sprintf("Quantos divisores positivos %d tem? (digite um número)", n),
+		strconv.Itoa(len(divisors)), fmt.Sprintf("Os divisores de %d são %s, então há %d.", n, w12JoinDivisors(divisors), len(divisors)), f)
 }
 
 // w12Divisors lists the positive divisors of n in ascending order. Report 492
@@ -778,5 +778,5 @@ func w12JoinDivisors(divisors []int) string {
 	if len(parts) < 2 {
 		return strings.Join(parts, "")
 	}
-	return strings.Join(parts[:len(parts)-1], ", ") + " and " + parts[len(parts)-1]
+	return strings.Join(parts[:len(parts)-1], ", ") + " e " + parts[len(parts)-1]
 }

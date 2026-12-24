@@ -33,7 +33,7 @@ func (g *poissonDistributionGen) Generate(ctx generator.GeneratorContext) genera
 		k := rand.Intn(5)
 		p := math.Exp(-float64(lambda)) * math.Pow(float64(lambda), float64(k)) / float64(factorialInt(k))
 		return generator.Problem{
-			Question:    fmt.Sprintf("A Poisson random variable has rate %d. What is P(X = %d)? (enter a decimal)", lambda, k),
+			Question:    fmt.Sprintf("Uma variável aleatória de Poisson tem taxa %d. Qual é P(X = %d)? (insira um decimal)", lambda, k),
 			Answer:      probDecimal4(p),
 			Explanation: fmt.Sprintf("P(X = %d) = e^(-%d) * %d^%d / %d! = %s.", k, lambda, lambda, k, k, probDecimal4(p)),
 			Facts:       map[string]string{"lambda": strconv.Itoa(lambda), "k": strconv.Itoa(k), "answer": probDecimal4(p)},
@@ -45,16 +45,16 @@ func (g *poissonDistributionGen) Generate(ctx generator.GeneratorContext) genera
 			kind = "variance"
 		}
 		return generator.Problem{
-			Question:    fmt.Sprintf("A Poisson random variable has rate %d. What is its %s? (enter a number)", lambda, kind),
+			Question:    fmt.Sprintf("Uma variável aleatória de Poisson tem taxa %d. Qual é a sua %s? (insira um número)", lambda, kind),
 			Answer:      strconv.Itoa(lambda),
-			Explanation: fmt.Sprintf("For a Poisson variable the mean and the variance both equal the rate, so the %s is %d.", kind, lambda),
+			Explanation: fmt.Sprintf("Para uma variável de Poisson, a média e a variância são ambas iguais à taxa, então a %s é %d.", kind, lambda),
 			Facts:       map[string]string{"lambda": strconv.Itoa(lambda), "kind": kind, "answer": strconv.Itoa(lambda)},
 			KPOrdinal:   ctx.KPOrdinal,
 		}
 	default:
 		p := 1 - math.Exp(-float64(lambda))
 		return generator.Problem{
-			Question:    fmt.Sprintf("A Poisson random variable has rate %d. What is P(X >= 1)? (enter a decimal)", lambda),
+			Question:    fmt.Sprintf("Uma variável aleatória de Poisson tem taxa %d. Qual é P(X >= 1)? (insira um decimal)", lambda),
 			Answer:      probDecimal4(p),
 			Explanation: fmt.Sprintf("P(X >= 1) = 1 - P(X = 0) = 1 - e^(-%d) = %s.", lambda, probDecimal4(p)),
 			Facts:       map[string]string{"lambda": strconv.Itoa(lambda), "answer": probDecimal4(p)},
@@ -89,7 +89,7 @@ func (g *normalDistributionGen) Generate(ctx generator.GeneratorContext) generat
 		x := mu + d*sigma
 		z := float64(d)
 		return generator.Problem{
-			Question:    fmt.Sprintf("A normal variable has mean %d and standard deviation %d. What is the z score of x = %d? (enter a number)", mu, sigma, x),
+			Question:    fmt.Sprintf("Uma variável normal tem média %d e desvio padrão %d. Qual é o escore z de x = %d? (insira um número)", mu, sigma, x),
 			Answer:      probDecimal(z),
 			Explanation: fmt.Sprintf("z = (x - mu) / sigma = (%d - %d) / %d = %s.", x, mu, sigma, probDecimal(z)),
 			Facts:       map[string]string{"mu": strconv.Itoa(mu), "sigma": strconv.Itoa(sigma), "x": strconv.Itoa(x), "answer": probDecimal(z)},
@@ -107,9 +107,9 @@ func (g *normalDistributionGen) Generate(ctx generator.GeneratorContext) generat
 			where = "outside"
 		}
 		return generator.Problem{
-			Question:    fmt.Sprintf("Using the empirical rule, what percent of a normal distribution lies %s %d standard deviations of the mean? (enter a number)", where, k),
+			Question:    fmt.Sprintf("Usando a regra empírica, qual porcentagem de uma distribuição normal está %s %d desvios padrão da média? (insira um número)", where, k),
 			Answer:      percent,
-			Explanation: fmt.Sprintf("The empirical rule gives about %s percent %s %d standard deviations.", percent, where, k),
+			Explanation: fmt.Sprintf("A regra empírica dá cerca de %s por cento %s %d desvios padrão.", percent, where, k),
 			Facts:       map[string]string{"k": strconv.Itoa(k), "where": where, "answer": percent},
 			KPOrdinal:   ctx.KPOrdinal,
 		}
@@ -117,9 +117,9 @@ func (g *normalDistributionGen) Generate(ctx generator.GeneratorContext) generat
 		k := 1 + rand.Intn(3)
 		x := mu + k*sigma
 		return generator.Problem{
-			Question:    fmt.Sprintf("A normal variable has mean %d and standard deviation %d. What is the upper endpoint of the interval within %d standard deviations? (enter a number)", mu, sigma, k),
+			Question:    fmt.Sprintf("Uma variável normal tem média %d e desvio padrão %d. Qual é o extremo superior do intervalo dentro de %d desvios padrão? (insira um número)", mu, sigma, k),
 			Answer:      strconv.Itoa(x),
-			Explanation: fmt.Sprintf("The upper endpoint is mu + %d sigma = %d + %d * %d = %d.", k, mu, k, sigma, x),
+			Explanation: fmt.Sprintf("O extremo superior é mu + %d sigma = %d + %d * %d = %d.", k, mu, k, sigma, x),
 			Facts:       map[string]string{"mu": strconv.Itoa(mu), "sigma": strconv.Itoa(sigma), "k": strconv.Itoa(k), "answer": strconv.Itoa(x)},
 			KPOrdinal:   ctx.KPOrdinal,
 		}
@@ -140,18 +140,18 @@ func (g *skewKurtosisGen) Generate(ctx generator.GeneratorContext) generator.Pro
 			code int
 		}
 		shapes := []shape{
-			{"A distribution has a long right tail and its mean exceeds its median.", 1},
-			{"A distribution has a long left tail and its median exceeds its mean.", -1},
-			{"A distribution is symmetric about its centre.", 0},
-			{"Most observations sit near the low end with a few very large values.", 1},
-			{"Most observations sit near the high end with a few very small values.", -1},
-			{"The mean and median coincide and the two tails mirror each other.", 0},
+			{"Uma distribuição tem uma cauda longa à direita e sua média excede sua mediana.", 1},
+			{"Uma distribuição tem uma cauda longa à esquerda e sua mediana excede sua média.", -1},
+			{"Uma distribuição é simétrica em relação ao seu centro.", 0},
+			{"A maioria das observações fica próxima do extremo inferior, com alguns valores muito grandes.", 1},
+			{"A maioria das observações fica próxima do extremo superior, com alguns valores muito pequenos.", -1},
+			{"A média e a mediana coincidem e as duas caudas se espelham.", 0},
 		}
 		s := shapes[rand.Intn(len(shapes))]
 		return generator.Problem{
-			Question:    fmt.Sprintf("%s What is the sign of the skewness? Enter 1 for positive, -1 for negative or 0 for zero.", s.text),
+			Question:    fmt.Sprintf("%s Qual é o sinal da assimetria? Insira 1 para positiva, -1 para negativa ou 0 para zero.", s.text),
 			Answer:      strconv.Itoa(s.code),
-			Explanation: fmt.Sprintf("The described shape has skewness sign %d.", s.code),
+			Explanation: fmt.Sprintf("A forma descrita tem sinal de assimetria %d.", s.code),
 			Facts:       map[string]string{"answer": strconv.Itoa(s.code)},
 			KPOrdinal:   ctx.KPOrdinal,
 		}
@@ -161,18 +161,18 @@ func (g *skewKurtosisGen) Generate(ctx generator.GeneratorContext) generator.Pro
 			val  string
 		}
 		ds := []dist{
-			{"the normal distribution", "0"},
-			{"the uniform distribution on an interval", "-1.2"},
-			{"the exponential distribution", "6"},
-			{"the Bernoulli distribution with p = 0.5", "-2"},
-			{"the Laplace distribution", "3"},
-			{"the Poisson distribution with rate 2", "0.5"},
+			{"a distribuição normal", "0"},
+			{"a distribuição uniforme em um intervalo", "-1.2"},
+			{"a distribuição exponencial", "6"},
+			{"a distribuição de Bernoulli com p = 0.5", "-2"},
+			{"a distribuição de Laplace", "3"},
+			{"a distribuição de Poisson com taxa 2", "0.5"},
 		}
 		d := ds[rand.Intn(len(ds))]
 		return generator.Problem{
-			Question:    fmt.Sprintf("What is the excess kurtosis of %s? (enter a decimal)", d.name),
+			Question:    fmt.Sprintf("Qual é a curtose em excesso de %s? (insira um decimal)", d.name),
 			Answer:      d.val,
-			Explanation: fmt.Sprintf("The standardised kurtosis of %s gives excess kurtosis %s.", d.name, d.val),
+			Explanation: fmt.Sprintf("A curtose padronizada de %s dá curtose em excesso %s.", d.name, d.val),
 			Facts:       map[string]string{"answer": d.val},
 			KPOrdinal:   ctx.KPOrdinal,
 		}
@@ -182,9 +182,9 @@ func (g *skewKurtosisGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		s, _ := strconv.ParseFloat(skew, 64)
 		mu3 := s * math.Pow(float64(sigma), 3)
 		return generator.Problem{
-			Question:    fmt.Sprintf("A distribution has skewness %s and standard deviation %d. What is its third central moment? (enter a number)", skew, sigma),
+			Question:    fmt.Sprintf("Uma distribuição tem assimetria %s e desvio padrão %d. Qual é o seu terceiro momento central? (insira um número)", skew, sigma),
 			Answer:      probDecimal(mu3),
-			Explanation: fmt.Sprintf("Skewness is mu3 / sigma^3, so mu3 = %s * %d^3 = %s.", skew, sigma, probDecimal(mu3)),
+			Explanation: fmt.Sprintf("A assimetria é mu3 / sigma^3, então mu3 = %s * %d^3 = %s.", skew, sigma, probDecimal(mu3)),
 			Facts:       map[string]string{"skew": skew, "sigma": strconv.Itoa(sigma), "answer": probDecimal(mu3)},
 			KPOrdinal:   ctx.KPOrdinal,
 		}
@@ -205,18 +205,18 @@ func (g *conditionalDensityGen) Generate(ctx generator.GeneratorContext) generat
 		a := rand.Intn(5)
 		val := 1 / float64(width)
 		return generator.Problem{
-			Question:    fmt.Sprintf("X is uniform on the interval from %d to %d given Y = y. What is the conditional density f(x | y)? (enter a decimal)", a, a+width),
+			Question:    fmt.Sprintf("X é uniforme no intervalo de %d a %d dado Y = y. Qual é a densidade condicional f(x | y)? (insira um decimal)", a, a+width),
 			Answer:      probDecimal4(val),
-			Explanation: fmt.Sprintf("A uniform density on an interval of width %d has height 1/%d = %s.", width, width, probDecimal4(val)),
+			Explanation: fmt.Sprintf("Uma densidade uniforme em um intervalo de largura %d tem altura 1/%d = %s.", width, width, probDecimal4(val)),
 			Facts:       map[string]string{"width": strconv.Itoa(width), "lo": strconv.Itoa(a), "answer": probDecimal4(val)},
 			KPOrdinal:   ctx.KPOrdinal,
 		}
 	case 2:
 		mean := float64(y) / 2
 		return generator.Problem{
-			Question:    fmt.Sprintf("Given Y = %d, X is uniform on the interval from 0 to %d. What is E[X | Y = %d]? (enter a number)", y, y, y),
+			Question:    fmt.Sprintf("Dado Y = %d, X é uniforme no intervalo de 0 a %d. Qual é E[X | Y = %d]? (insira um número)", y, y, y),
 			Answer:      probDecimal(mean),
-			Explanation: fmt.Sprintf("The midpoint of [0, %d] is %d / 2 = %s.", y, y, probDecimal(mean)),
+			Explanation: fmt.Sprintf("O ponto médio de [0, %d] é %d / 2 = %s.", y, y, probDecimal(mean)),
 			Facts:       map[string]string{"y": strconv.Itoa(y), "answer": probDecimal(mean)},
 			KPOrdinal:   ctx.KPOrdinal,
 		}
@@ -224,9 +224,9 @@ func (g *conditionalDensityGen) Generate(ctx generator.GeneratorContext) generat
 		c := 1 + rand.Intn(y)
 		p := float64(c) / float64(y)
 		return generator.Problem{
-			Question:    fmt.Sprintf("Given Y = %d, X is uniform on [0, %d]. What is P(X <= %d | Y = %d)? (enter a decimal)", y, y, c, y),
+			Question:    fmt.Sprintf("Dado Y = %d, X é uniforme em [0, %d]. Qual é P(X <= %d | Y = %d)? (insira um decimal)", y, y, c, y),
 			Answer:      probDecimal4(p),
-			Explanation: fmt.Sprintf("The conditional probability is the interval length %d divided by %d, which is %s.", c, y, probDecimal4(p)),
+			Explanation: fmt.Sprintf("A probabilidade condicional é o comprimento do intervalo %d dividido por %d, que é %s.", c, y, probDecimal4(p)),
 			Facts:       map[string]string{"y": strconv.Itoa(y), "c": strconv.Itoa(c), "answer": probDecimal4(p)},
 			KPOrdinal:   ctx.KPOrdinal,
 		}
@@ -247,20 +247,20 @@ func (g *pgfGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			p0   string
 		}
 		ms := []model{
-			{"a Bernoulli variable with success probability 0.3", "0.7"},
-			{"a Bernoulli variable with success probability 0.5", "0.5"},
-			{"a Bernoulli variable with success probability 0.8", "0.2"},
-			{"a geometric variable with success probability 0.25", "0.25"},
-			{"a geometric variable with success probability 0.5", "0.5"},
-			{"a Poisson variable with rate 1", "0.3679"},
-			{"a Poisson variable with rate 2", "0.1353"},
-			{"a Poisson variable with rate 3", "0.0498"},
+			{"uma variável de Bernoulli com probabilidade de sucesso 0.3", "0.7"},
+			{"uma variável de Bernoulli com probabilidade de sucesso 0.5", "0.5"},
+			{"uma variável de Bernoulli com probabilidade de sucesso 0,8", "0.2"},
+			{"uma variável geométrica com probabilidade de sucesso 0,25", "0.25"},
+			{"uma variável geométrica com probabilidade de sucesso 0,5", "0.5"},
+			{"uma variável de Poisson com taxa 1", "0.3679"},
+			{"uma variável de Poisson com taxa 2", "0.1353"},
+			{"uma variável de Poisson com taxa 3", "0.0498"},
 		}
 		m := ms[rand.Intn(len(ms))]
 		return generator.Problem{
-			Question:    fmt.Sprintf("For %s, what is G(0) = P(X = 0)? (enter a decimal)", m.name),
+			Question:    fmt.Sprintf("Para %s, qual é G(0) = P(X = 0)? (insira um decimal)", m.name),
 			Answer:      m.p0,
-			Explanation: fmt.Sprintf("G(0) keeps only the constant term of the generating function, so it is P(X = 0) = %s.", m.p0),
+			Explanation: fmt.Sprintf("G(0) mantém apenas o termo constante da função geradora, então é P(X = 0) = %s.", m.p0),
 			Facts:       map[string]string{"answer": m.p0},
 			KPOrdinal:   ctx.KPOrdinal,
 		}
@@ -271,20 +271,20 @@ func (g *pgfGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		var name string
 		switch kind {
 		case 0:
-			name = fmt.Sprintf("a Bernoulli variable with p = %.1f", p)
+			name = fmt.Sprintf("uma variável de Bernoulli com p = %.1f", p)
 			mean = p
 		case 1:
-			name = fmt.Sprintf("a geometric variable with p = %.1f", p)
+			name = fmt.Sprintf("uma variável geométrica com p = %.1f", p)
 			mean = (1 - p) / p
 		default:
 			lambda := 1 + rand.Intn(5)
-			name = fmt.Sprintf("a Poisson variable with rate %d", lambda)
+			name = fmt.Sprintf("uma variável de Poisson com taxa %d", lambda)
 			mean = float64(lambda)
 		}
 		return generator.Problem{
-			Question:    fmt.Sprintf("For %s, use G'(1) to find the mean. (enter a decimal)", name),
+			Question:    fmt.Sprintf("Para %s, use G'(1) para encontrar a média. (insira um decimal)", name),
 			Answer:      probDecimal(mean),
-			Explanation: fmt.Sprintf("The derivative of the generating function at 1 is the mean, which is %s.", probDecimal(mean)),
+			Explanation: fmt.Sprintf("A derivada da função geradora em 1 é a média, que é %s.", probDecimal(mean)),
 			Facts:       map[string]string{"answer": probDecimal(mean)},
 			KPOrdinal:   ctx.KPOrdinal,
 		}
@@ -294,16 +294,16 @@ func (g *pgfGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		var variance float64
 		var name string
 		if kind == 0 {
-			name = fmt.Sprintf("a Bernoulli variable with p = %.1f", p)
+			name = fmt.Sprintf("uma variável de Bernoulli com p = %.1f", p)
 			variance = p * (1 - p)
 		} else {
-			name = fmt.Sprintf("a geometric variable with p = %.1f", p)
+			name = fmt.Sprintf("uma variável geométrica com p = %.1f", p)
 			variance = (1 - p) / (p * p)
 		}
 		return generator.Problem{
-			Question:    fmt.Sprintf("For %s, what is the variance? (enter a decimal)", name),
+			Question:    fmt.Sprintf("Para %s, qual é a variância? (insira um decimal)", name),
 			Answer:      probDecimal4(variance),
-			Explanation: fmt.Sprintf("Using factorial moments from the generating function gives variance %s.", probDecimal4(variance)),
+			Explanation: fmt.Sprintf("Usando os momentos fatoriais da função geradora, obtém-se a variância %s.", probDecimal4(variance)),
 			Facts:       map[string]string{"answer": probDecimal4(variance)},
 			KPOrdinal:   ctx.KPOrdinal,
 		}
@@ -321,9 +321,9 @@ func (g *recurrenceGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	case 1:
 		self := []string{"0.25", "0.4", "0.5", "0.6", "0.75"}[rand.Intn(5)]
 		return generator.Problem{
-			Question:    fmt.Sprintf("A Markov chain has one-step transition probability P(i, i) = %s. What is the one-step return probability to state i? (enter a decimal)", self),
+			Question:    fmt.Sprintf("Uma cadeia de Markov tem probabilidade de transição em um passo P(i, i) = %s. Qual é a probabilidade de retorno em um passo ao estado i? (insira um decimal)", self),
 			Answer:      self,
-			Explanation: fmt.Sprintf("The one-step return probability is the diagonal entry P(i, i) = %s.", self),
+			Explanation: fmt.Sprintf("A probabilidade de retorno em um passo é a entrada diagonal P(i, i) = %s.", self),
 			Facts:       map[string]string{"answer": self},
 			KPOrdinal:   ctx.KPOrdinal,
 		}
@@ -332,9 +332,9 @@ func (g *recurrenceGen) Generate(ctx generator.GeneratorContext) generator.Probl
 		p, _ := strconv.ParseFloat(pi, 64)
 		mean := 1 / p
 		return generator.Problem{
-			Question:    fmt.Sprintf("An irreducible positive recurrent chain has stationary probability %s for state i. What is the expected return time to i? (enter a number)", pi),
+			Question:    fmt.Sprintf("Uma cadeia irredutível recorrente positiva tem probabilidade estacionária %s para o estado i. Qual é o tempo médio de retorno a i? (insira um número)", pi),
 			Answer:      probDecimal(mean),
-			Explanation: fmt.Sprintf("The expected return time is 1 / pi_i = 1 / %s = %s.", pi, probDecimal(mean)),
+			Explanation: fmt.Sprintf("O tempo médio de retorno é 1 / pi_i = 1 / %s = %s.", pi, probDecimal(mean)),
 			Facts:       map[string]string{"pi": pi, "answer": probDecimal(mean)},
 			KPOrdinal:   ctx.KPOrdinal,
 		}
@@ -345,7 +345,7 @@ func (g *recurrenceGen) Generate(ctx generator.GeneratorContext) generator.Probl
 		bv, _ := strconv.ParseFloat(b, 64)
 		val := av*av + (1-av)*(1-bv)
 		return generator.Problem{
-			Question:    fmt.Sprintf("A two-state chain has P(1,1) = %s and P(2,1) = %s. What is the two-step return probability to state 1? (enter a decimal)", a, b),
+			Question:    fmt.Sprintf("Uma cadeia de dois estados tem P(1,1) = %s e P(2,1) = %s. Qual é a probabilidade de retorno em dois passos ao estado 1? (insira um decimal)", a, b),
 			Answer:      probDecimal4(val),
 			Explanation: fmt.Sprintf("(P^2)(1,1) = P(1,1)P(1,1) + P(1,2)P(2,1) = %s * %s + %s * %s = %s.", a, a, probDecimal(1-av), b, probDecimal4(val)),
 			Facts:       map[string]string{"answer": probDecimal4(val)},
@@ -366,27 +366,27 @@ func (g *stoppingGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	switch probBridgeOrdinal(ctx) {
 	case 1:
 		return generator.Problem{
-			Question:    fmt.Sprintf("A martingale starts at %d and is stopped at a bounded stopping time T. What is E[X_T]? (enter a number)", k),
+			Question:    fmt.Sprintf("Um martingal começa em %d e é parado em um tempo de parada limitado T. Qual é E[X_T]? (insira um número)", k),
 			Answer:      strconv.Itoa(k),
-			Explanation: fmt.Sprintf("Optional stopping gives E[X_T] = E[X_0] = %d when its hypotheses hold.", k),
+			Explanation: fmt.Sprintf("A parada opcional dá E[X_T] = E[X_0] = %d quando suas hipóteses valem.", k),
 			Facts:       map[string]string{"start": strconv.Itoa(k), "answer": strconv.Itoa(k)},
 			KPOrdinal:   ctx.KPOrdinal,
 		}
 	case 2:
 		val := k * (n - k)
 		return generator.Problem{
-			Question:    fmt.Sprintf("A symmetric random walk starts at %d and stops at 0 or %d. What is the expected number of steps until absorption? (enter a number)", k, n),
+			Question:    fmt.Sprintf("Uma caminhada aleatória simétrica começa em %d e para em 0 ou %d. Qual é o número esperado de passos até a absorção? (insira um número)", k, n),
 			Answer:      strconv.Itoa(val),
-			Explanation: fmt.Sprintf("The expected absorption time is k(N - k) = %d * %d = %d.", k, n-k, val),
+			Explanation: fmt.Sprintf("O tempo esperado de absorção é k(N - k) = %d * %d = %d.", k, n-k, val),
 			Facts:       map[string]string{"k": strconv.Itoa(k), "n": strconv.Itoa(n), "answer": strconv.Itoa(val)},
 			KPOrdinal:   ctx.KPOrdinal,
 		}
 	default:
 		p := float64(k) / float64(n)
 		return generator.Problem{
-			Question:    fmt.Sprintf("A symmetric random walk starts at %d and stops at 0 or %d. What is the probability it reaches %d before 0? (enter a decimal)", k, n, n),
+			Question:    fmt.Sprintf("Uma caminhada aleatória simétrica começa em %d e para em 0 ou %d. Qual é a probabilidade de atingir %d antes de 0? (insira um decimal)", k, n, n),
 			Answer:      probDecimal4(p),
-			Explanation: fmt.Sprintf("The hitting probability is k / N = %d / %d = %s.", k, n, probDecimal4(p)),
+			Explanation: fmt.Sprintf("A probabilidade de atingir é k / N = %d / %d = %s.", k, n, probDecimal4(p)),
 			Facts:       map[string]string{"k": strconv.Itoa(k), "n": strconv.Itoa(n), "answer": probDecimal4(p)},
 			KPOrdinal:   ctx.KPOrdinal,
 		}
@@ -411,18 +411,18 @@ func (g *multivariateTransformGen) Generate(ctx generator.GeneratorContext) gene
 	switch probBridgeOrdinal(ctx) {
 	case 1:
 		return generator.Problem{
-			Question:    fmt.Sprintf("A linear map has matrix [[%d, %d], [%d, %d]]. What is the absolute value of its Jacobian determinant? (enter a number)", a, b, c, d),
+			Question:    fmt.Sprintf("Uma transformação linear tem matriz [[%d, %d], [%d, %d]]. Qual é o valor absoluto do seu determinante jacobiano? (insira um número)", a, b, c, d),
 			Answer:      strconv.Itoa(absInt(det)),
-			Explanation: fmt.Sprintf("The determinant is %d * %d - %d * %d = %d, whose absolute value is %d.", a, d, b, c, det, absInt(det)),
+			Explanation: fmt.Sprintf("O determinante é %d * %d - %d * %d = %d, cujo valor absoluto é %d.", a, d, b, c, det, absInt(det)),
 			Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "d": strconv.Itoa(d), "answer": strconv.Itoa(absInt(det))},
 			KPOrdinal:   ctx.KPOrdinal,
 		}
 	case 2:
 		val := 1 / float64(absInt(det))
 		return generator.Problem{
-			Question:    fmt.Sprintf("A uniform density of 1 on the unit square is mapped by a matrix with determinant %d. What is the density on the image region? (enter a decimal)", absInt(det)),
+			Question:    fmt.Sprintf("Uma densidade uniforme de 1 no quadrado unitário é transformada por uma matriz com determinante %d. Qual é a densidade na região imagem? (insira um decimal)", absInt(det)),
 			Answer:      probDecimal4(val),
-			Explanation: fmt.Sprintf("Densities scale by 1 / |det|, so the new density is 1 / %d = %s.", absInt(det), probDecimal4(val)),
+			Explanation: fmt.Sprintf("As densidades escalam por 1 / |det|, então a nova densidade é 1 / %d = %s.", absInt(det), probDecimal4(val)),
 			Facts:       map[string]string{"det": strconv.Itoa(absInt(det)), "answer": probDecimal4(val)},
 			KPOrdinal:   ctx.KPOrdinal,
 		}
@@ -431,9 +431,9 @@ func (g *multivariateTransformGen) Generate(ctx generator.GeneratorContext) gene
 		q := 1 + rand.Intn(4)
 		j := absInt(p * q)
 		return generator.Problem{
-			Question:    fmt.Sprintf("The map u = %d x and v = %d y has Jacobian determinant %d. What is the absolute determinant used in the density formula? (enter a number)", p, q, p*q),
+			Question:    fmt.Sprintf("A transformação u = %d x e v = %d y tem determinante jacobiano %d. Qual é o determinante absoluto usado na fórmula da densidade? (insira um número)", p, q, p*q),
 			Answer:      strconv.Itoa(j),
-			Explanation: fmt.Sprintf("The determinant of the diagonal map is %d * %d = %d.", p, q, p*q),
+			Explanation: fmt.Sprintf("O determinante da transformação diagonal é %d * %d = %d.", p, q, p*q),
 			Facts:       map[string]string{"answer": strconv.Itoa(j)},
 			KPOrdinal:   ctx.KPOrdinal,
 		}
@@ -460,7 +460,7 @@ func (g *integralTransformGen) Generate(ctx generator.GeneratorContext) generato
 	case 1:
 		f := 1 - math.Exp(-float64(lambda*x))
 		return generator.Problem{
-			Question:    fmt.Sprintf("An exponential variable has rate %d. What is F(%d)? (enter a decimal)", lambda, x),
+			Question:    fmt.Sprintf("Uma variável exponencial tem taxa %d. Qual é F(%d)? (insira um decimal)", lambda, x),
 			Answer:      probDecimal4(f),
 			Explanation: fmt.Sprintf("F(x) = 1 - e^(-lambda x) = 1 - e^(-%d * %d) = %s.", lambda, x, probDecimal4(f)),
 			Facts:       map[string]string{"lambda": strconv.Itoa(lambda), "x": strconv.Itoa(x), "answer": probDecimal4(f)},
@@ -469,9 +469,9 @@ func (g *integralTransformGen) Generate(ctx generator.GeneratorContext) generato
 	case 2:
 		u := []string{"0.2", "0.35", "0.5", "0.7", "0.9"}[rand.Intn(5)]
 		return generator.Problem{
-			Question:    fmt.Sprintf("U = F(X) is the probability integral transform of a continuous variable. What is P(U <= %s)? (enter a decimal)", u),
+			Question:    fmt.Sprintf("U = F(X) é a transformação integral de probabilidade de uma variável contínua. Qual é P(U <= %s)? (insira um decimal)", u),
 			Answer:      u,
-			Explanation: fmt.Sprintf("The transform makes U uniform on [0, 1], so P(U <= %s) = %s.", u, u),
+			Explanation: fmt.Sprintf("A transformação faz U ser uniforme em [0, 1], então P(U <= %s) = %s.", u, u),
 			Facts:       map[string]string{"u": u, "answer": u},
 			KPOrdinal:   ctx.KPOrdinal,
 		}
@@ -480,7 +480,7 @@ func (g *integralTransformGen) Generate(ctx generator.GeneratorContext) generato
 		uv, _ := strconv.ParseFloat(u, 64)
 		v := -math.Log(1-uv) / float64(lambda)
 		return generator.Problem{
-			Question:    fmt.Sprintf("An exponential variable has rate %d. Use the inverse transform with U = %s. What is the simulated value? (enter a decimal)", lambda, u),
+			Question:    fmt.Sprintf("Uma variável exponencial tem taxa %d. Use a transformação inversa com U = %s. Qual é o valor simulado? (insira um decimal)", lambda, u),
 			Answer:      probDecimal4(v),
 			Explanation: fmt.Sprintf("x = -ln(1 - U) / lambda = -ln(%s) / %d = %s.", probDecimal(1-uv), lambda, probDecimal4(v)),
 			Facts:       map[string]string{"lambda": strconv.Itoa(lambda), "u": u, "answer": probDecimal4(v)},

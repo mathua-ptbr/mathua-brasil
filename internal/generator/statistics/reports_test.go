@@ -14,7 +14,7 @@ func TestNormalZScoreExplanationMatchesQuestion(t *testing.T) {
 	g := &normalDistGen{}
 	for i := 0; i < 500; i++ {
 		p := g.Generate(generator.GeneratorContext{})
-		if !strings.Contains(p.Question, "z-score") {
+		if !strings.Contains(p.Question, "escore z") {
 			continue
 		}
 		if !strings.Contains(p.Explanation, "20/10") {
@@ -63,12 +63,12 @@ func TestMeasurementLevelsStemNamesEveryQualifyingLevel(t *testing.T) {
 	gen := &measurementLevelsGen{}
 	for seed := int64(1); seed <= 100; seed++ {
 		p := gen.Generate(generator.GeneratorContext{Difficulty: 0.5, Seed: seed, KPOrdinal: 2})
-		if !strings.Contains(p.Question, "at the ordinal level or higher (ordinal, interval or ratio)") {
+		if !strings.Contains(p.Question, "no nível ordinal ou superior (ordinal, intervalar ou razão)") {
 			t.Fatalf("seed %d: stem does not name the qualifying levels: %q", seed, p.Question)
 		}
 		count := 0
 		for _, field := range strings.Split(p.Explanation, ";") {
-			i := strings.LastIndex(field, ": level ")
+			i := strings.LastIndex(field, ": nível ")
 			if i < 0 {
 				continue
 			}

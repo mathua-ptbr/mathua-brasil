@@ -69,14 +69,14 @@ func (g *propositionsGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		reason    string
 	}
 	table := []entry{
-		{"2 + 2 = 4", "yes", "It is a declarative statement with a definite truth value (true)."},
-		{"The sky is blue.", "yes", "It is a declarative statement with a definite truth value (true)."},
-		{"x is large.", "no", "It is ambiguous, 'large' is not well-defined without context."},
-		{"5 is an even number.", "yes", "It is a declarative statement with a definite truth value (false)."},
-		{"What time is it?", "no", "It is a question, not a declarative statement."},
-		{"Please sit down.", "no", "It is a command, not a declarative statement."},
-		{"1 + 1 = 3", "yes", "It is a declarative statement with a definite truth value (false)."},
-		{"This sentence is false.", "no", "It is a paradox, it cannot have a consistent truth value."},
+		{"2 + 2 = 4", "sim", "É uma declaração declarativa com um valor-verdade definido (verdadeiro)."},
+		{"O céu é azul.", "sim", "É uma declaração declarativa com um valor-verdade definido (verdadeiro)."},
+		{"x é grande.", "não", "É ambíguo, 'grande' não está bem definido sem contexto."},
+		{"5 é um número par.", "sim", "É uma declaração declarativa com um valor-verdade definido (falso)."},
+		{"Que horas são?", "não", "É uma pergunta, não uma declaração declarativa."},
+		{"Por favor, sente-se.", "não", "É um comando, não uma declaração declarativa."},
+		{"1 + 1 = 3", "sim", "É uma declaração declarativa com um valor-verdade definido (falso)."},
+		{"Esta frase é falsa.", "não", "É um paradoxo, não pode ter um valor-verdade consistente."},
 	}
 	// Production question: count propositions in a random sample of 3-5
 	// statements, so every draw has a typed numeric answer.
@@ -85,15 +85,15 @@ func (g *propositionsGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	count := 0
 	parts := make([]string, k)
 	for i, j := range idx {
-		if table[j].isProp == "yes" {
+		if table[j].isProp == "sim" {
 			count++
 		}
 		parts[i] = fmt.Sprintf("(%s) '%s'", string(rune('a'+i)), table[j].statement)
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("How many of these are propositions? %s (enter a number)", strings.Join(parts, " ")),
+		Question:    fmt.Sprintf("Quantas destas são proposições? %s (digite um número)", strings.Join(parts, " ")),
 		Answer:      fmt.Sprintf("%d", count),
-		Explanation: fmt.Sprintf("%d of the %d statements are declarative with a definite truth value.", count, k),
+		Explanation: fmt.Sprintf("%d das %d declarações são declarativas com um valor-verdade definido.", count, k),
 	}
 }
 
@@ -107,19 +107,19 @@ func (g *connectivesGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		fn   func(p, q bool) bool
 	}
 	conns := []conn{
-		{"p AND q", func(p, q bool) bool { return p && q }},
-		{"p OR q", func(p, q bool) bool { return p || q }},
+		{"p E q", func(p, q bool) bool { return p && q }},
+		{"p OU q", func(p, q bool) bool { return p || q }},
 		{"p NAND q", func(p, q bool) bool { return !(p && q) }},
 		{"p NOR q", func(p, q bool) bool { return !(p || q) }},
 		{"p XOR q", func(p, q bool) bool { return p != q }},
-		{"NOT p", func(p, q bool) bool { return !p }},
+		{"NÃO p", func(p, q bool) bool { return !p }},
 		{"p -> q", func(p, q bool) bool { return !p || q }},
 		{"p <-> q", func(p, q bool) bool { return p == q }},
-		{"NOT q", func(p, q bool) bool { return !q }},
-		{"p AND NOT q", func(p, q bool) bool { return p && !q }},
-		{"NOT p AND q", func(p, q bool) bool { return !p && q }},
-		{"NOT p OR q", func(p, q bool) bool { return !p || q }},
-		{"p OR NOT q", func(p, q bool) bool { return p || !q }},
+		{"NÃO q", func(p, q bool) bool { return !q }},
+		{"p E NÃO q", func(p, q bool) bool { return p && !q }},
+		{"NÃO p E q", func(p, q bool) bool { return !p && q }},
+		{"NÃO p OU q", func(p, q bool) bool { return !p || q }},
+		{"p OU NÃO q", func(p, q bool) bool { return p || !q }},
 		{"p XNOR q", func(p, q bool) bool { return p == q }},
 	}
 	c := conns[rand.Intn(len(conns))]
@@ -132,17 +132,17 @@ func (g *connectivesGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		}
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("Of the four assignments of p and q, for how many is %s true? (enter a number)", c.expr),
+		Question:    fmt.Sprintf("Das quatro atribuições de p e q, para quantas %s é verdadeira? (digite um número)", c.expr),
 		Answer:      strconv.Itoa(count),
-		Explanation: fmt.Sprintf("Exactly %d of the four assignments make %s true.", count, c.expr),
+		Explanation: fmt.Sprintf("Exatamente %d das quatro atribuições tornam %s verdadeira.", count, c.expr),
 	}
 }
 
 func boolStr(b bool) string {
 	if b {
-		return "true"
+		return "verdadeiro"
 	}
-	return "false"
+	return "falso"
 }
 
 // ----- 3. truth_tables -----
@@ -155,9 +155,9 @@ func (g *truthTablesGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		description string
 	}
 	exprs := []expr{
-		{"p AND q", "\\(p \\land q\\)"},
-		{"p OR q", "\\(p \\lor q\\)"},
-		{"NOT p", "\\(\\lnot p\\)"},
+		{"p E q", "\\(p \\land q\\)"},
+		{"p OU q", "\\(p \\lor q\\)"},
+		{"NÃO p", "\\(\\lnot p\\)"},
 		{"p XOR q", "\\(p \\oplus q\\)"},
 	}
 	e := exprs[rand.Intn(len(exprs))]
@@ -190,22 +190,22 @@ func (g *truthTablesGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	switch rand.Intn(3) {
 	case 0:
 		return generator.Problem{
-			Question:    fmt.Sprintf("How many rows are in a truth table for %s?", e.description),
+			Question:    fmt.Sprintf("Quantas linhas há em uma tabela-verdade para %s?", e.description),
 			Answer:      fmt.Sprintf("%d", rows),
-			Explanation: fmt.Sprintf("With %d variable(s), there are 2^%d = %d rows.", vars, vars, rows),
+			Explanation: fmt.Sprintf("Com %d variável(is), há 2^%d = %d linhas.", vars, vars, rows),
 		}
 	case 1:
 		return generator.Problem{
-			Question:    fmt.Sprintf("How many of the %d rows in the truth table for %s are true?", rows, e.description),
+			Question:    fmt.Sprintf("Quantas das %d linhas na tabela-verdade para %s são verdadeiras?", rows, e.description),
 			Answer:      fmt.Sprintf("%d", trueRows),
-			Explanation: fmt.Sprintf("%s is true in %d of the %d rows.", e.description, trueRows, rows),
+			Explanation: fmt.Sprintf("%s é verdadeira em %d das %d linhas.", e.description, trueRows, rows),
 		}
 	default:
 		falseRows := rows - trueRows
 		return generator.Problem{
-			Question:    fmt.Sprintf("How many of the %d rows in the truth table for %s are false?", rows, e.description),
+			Question:    fmt.Sprintf("Quantas das %d linhas na tabela-verdade para %s são falsas?", rows, e.description),
 			Answer:      fmt.Sprintf("%d", falseRows),
-			Explanation: fmt.Sprintf("%s is false in %d of the %d rows.", e.description, falseRows, rows),
+			Explanation: fmt.Sprintf("%s é falsa em %d das %d linhas.", e.description, falseRows, rows),
 		}
 	}
 }
@@ -234,7 +234,7 @@ func (g *quantifiersGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		{func(x int) bool { return x > 5 }, "> 5"},
 		{func(x int) bool { return x < 10 }, "< 10"},
 		{func(x int) bool { return x == 0 }, "= 0"},
-		{func(x int) bool { return x%2 == 0 }, "is even"},
+		{func(x int) bool { return x%2 == 0 }, "é par"},
 	}
 	e := entries[rand.Intn(len(entries))]
 	count := 0
@@ -244,9 +244,9 @@ func (g *quantifiersGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		}
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("How many elements of %s satisfy x %s? (enter a number)", setStr, e.desc),
+		Question:    fmt.Sprintf("Quantos elementos de %s satisfazem x %s? (digite um número)", setStr, e.desc),
 		Answer:      strconv.Itoa(count),
-		Explanation: fmt.Sprintf("Counting the elements of %s with x %s gives %d.", setStr, e.desc, count),
+		Explanation: fmt.Sprintf("Contando os elementos de %s com x %s obtém-se %d.", setStr, e.desc, count),
 	}
 }
 
@@ -369,24 +369,24 @@ func (g *vennGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	}
 	questions := []qType{
 		{
-			fmt.Sprintf("Given \\(|A|=%d\\), \\(|B|=%d\\), \\(|A \\cap B|=%d\\), \\(|U|=%d\\), how many elements are in \\(A \\cup B\\)?", s.a, s.b, s.both, s.universe),
+			fmt.Sprintf("Dados \\(|A|=%d\\), \\(|B|=%d\\), \\(|A \\cap B|=%d\\), \\(|U|=%d\\), quantos elementos há em \\(A \\cup B\\)?", s.a, s.b, s.both, s.universe),
 			unionSize,
 			fmt.Sprintf("|A∪B| = |A| + |B| − |A∩B| = %d + %d − %d = %d", s.a, s.b, s.both, unionSize),
 		},
 		{
-			fmt.Sprintf("Given \\(|A|=%d\\), \\(|B|=%d\\), \\(|A \\cap B|=%d\\), \\(|U|=%d\\), how many elements are in the complement of \\(A \\cup B\\)?", s.a, s.b, s.both, s.universe),
+			fmt.Sprintf("Dados \\(|A|=%d\\), \\(|B|=%d\\), \\(|A \\cap B|=%d\\), \\(|U|=%d\\), quantos elementos há no complemento de \\(A \\cup B\\)?", s.a, s.b, s.both, s.universe),
 			compUnion,
 			fmt.Sprintf("|(A∪B)'| = |U| − |A∪B| = %d − %d = %d", s.universe, unionSize, compUnion),
 		},
 		{
-			fmt.Sprintf("Given \\(|A|=%d\\), \\(|B|=%d\\), \\(|A \\cap B|=%d\\), how many elements are in \\(A\\) only (not in \\(B\\))?", s.a, s.b, s.both),
+			fmt.Sprintf("Dados \\(|A|=%d\\), \\(|B|=%d\\), \\(|A \\cap B|=%d\\), quantos elementos há apenas em \\(A\\) (não em \\(B\\))?", s.a, s.b, s.both),
 			onlyA,
-			fmt.Sprintf("|A only| = |A| − |A∩B| = %d − %d = %d", s.a, s.both, onlyA),
+			fmt.Sprintf("|A apenas| = |A| − |A∩B| = %d − %d = %d", s.a, s.both, onlyA),
 		},
 		{
-			fmt.Sprintf("Given \\(|A|=%d\\), \\(|B|=%d\\), \\(|A \\cap B|=%d\\), how many elements are in \\(B\\) only (not in \\(A\\))?", s.a, s.b, s.both),
+			fmt.Sprintf("Dados \\(|A|=%d\\), \\(|B|=%d\\), \\(|A \\cap B|=%d\\), quantos elementos há apenas em \\(B\\) (não em \\(A\\))?", s.a, s.b, s.both),
 			onlyB,
-			fmt.Sprintf("|B only| = |B| − |A∩B| = %d − %d = %d", s.b, s.both, onlyB),
+			fmt.Sprintf("|B apenas| = |B| − |A∩B| = %d − %d = %d", s.b, s.both, onlyB),
 		},
 	}
 
@@ -434,9 +434,9 @@ func (g *combinationsGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		combo    combo
 	}
 	scenarios := []scenario{
-		{"How many ways to choose %d toppings from %d?", combo{}},
-		{"How many ways to select %d students from a group of %d?", combo{}},
-		{"How many committees of %d can be formed from %d people?", combo{}},
+		{"De quantas maneiras podemos escolher %d coberturas entre %d?", combo{}},
+		{"De quantas maneiras podemos selecionar %d alunos de um grupo de %d?", combo{}},
+		{"Quantas comissões de %d podem ser formadas a partir de %d pessoas?", combo{}},
 	}
 
 	si := scenarios[rand.Intn(len(scenarios))]
@@ -507,7 +507,7 @@ func (g *graphBasicsGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	for i, e := range edges {
 		edgeStrs[i] = fmt.Sprintf("%s-%s", vertices[e.from], vertices[e.to])
 	}
-	graphDesc := fmt.Sprintf("Vertices: %s. Edges: %s",
+	graphDesc := fmt.Sprintf("Vértices: %s. Arestas: %s",
 		strings.Join(vertices, ","), strings.Join(edgeStrs, ","))
 
 	type qType struct {
@@ -517,14 +517,14 @@ func (g *graphBasicsGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	}
 	questions := []qType{
 		{
-			fmt.Sprintf("A graph has vertices {%s} and edges {%s}. How many vertices does it have?", strings.Join(vertices, ","), strings.Join(edgeStrs, ",")),
+			fmt.Sprintf("Um grafo tem vértices {%s} e arestas {%s}. Quantos vértices ele tem?", strings.Join(vertices, ","), strings.Join(edgeStrs, ",")),
 			fmt.Sprintf("%d", n),
-			fmt.Sprintf("The graph has %d vertices: %s", n, strings.Join(vertices, ", ")),
+			fmt.Sprintf("O grafo tem %d vértices: %s", n, strings.Join(vertices, ", ")),
 		},
 		{
-			fmt.Sprintf("A graph has vertices {%s} and edges {%s}. How many edges does it have?", strings.Join(vertices, ","), strings.Join(edgeStrs, ",")),
+			fmt.Sprintf("Um grafo tem vértices {%s} e arestas {%s}. Quantas arestas ele tem?", strings.Join(vertices, ","), strings.Join(edgeStrs, ",")),
 			fmt.Sprintf("%d", len(edges)),
-			fmt.Sprintf("The graph has %d edges: %s", len(edges), strings.Join(edgeStrs, ", ")),
+			fmt.Sprintf("O grafo tem %d arestas: %s", len(edges), strings.Join(edgeStrs, ", ")),
 		},
 	}
 	vIdx := rand.Intn(n)
@@ -533,9 +533,9 @@ func (g *graphBasicsGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		deg += adj[vIdx][j]
 	}
 	questions = append(questions, qType{
-		fmt.Sprintf("In a graph with %s, what is the degree of vertex %s?", graphDesc, vertices[vIdx]),
+		fmt.Sprintf("Em um grafo com %s, qual é o grau do vértice %s?", graphDesc, vertices[vIdx]),
 		fmt.Sprintf("%d", deg),
-		fmt.Sprintf("Vertex %s is connected to %d edge(s).", vertices[vIdx], deg),
+		fmt.Sprintf("O vértice %s está conectado a %d aresta(s).", vertices[vIdx], deg),
 	})
 
 	q := questions[rand.Intn(len(questions))]
@@ -671,15 +671,15 @@ func (g *graphPathsGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	case 0:
 		if dist[n-1] == -1 {
 			return generator.Problem{
-				Question:    fmt.Sprintf("In the graph with edges %s, what is the length of the shortest path from %s to %s? (enter -1 if there is no path)", graphStr, src, dst),
+				Question:    fmt.Sprintf("No grafo com arestas %s, qual é o comprimento do caminho mais curto de %s a %s? (digite -1 se não houver caminho)", graphStr, src, dst),
 				Answer:      "-1",
-				Explanation: fmt.Sprintf("There is no path from %s to %s (the graph is disconnected).", src, dst),
+				Explanation: fmt.Sprintf("Não há caminho de %s a %s (o grafo é desconexo).", src, dst),
 			}
 		}
 		return generator.Problem{
-			Question:    fmt.Sprintf("In the graph with edges %s, what is the length of the shortest path from %s to %s?", graphStr, src, dst),
+			Question:    fmt.Sprintf("No grafo com arestas %s, qual é o comprimento do caminho mais curto de %s a %s?", graphStr, src, dst),
 			Answer:      fmt.Sprintf("%d", dist[n-1]),
-			Explanation: fmt.Sprintf("The shortest path is %s (%d edges).", pathStr, dist[n-1]),
+			Explanation: fmt.Sprintf("O caminho mais curto é %s (%d arestas).", pathStr, dist[n-1]),
 		}
 	case 1:
 		var parts []string
@@ -693,15 +693,15 @@ func (g *graphPathsGen) Generate(ctx generator.GeneratorContext) generator.Probl
 			parts = append(parts, "{"+strings.Join(vs, ", ")+"}")
 		}
 		return generator.Problem{
-			Question:    fmt.Sprintf("How many connected components does the graph with edges %s have? (enter a number)", graphStr),
+			Question:    fmt.Sprintf("Quantas componentes conexas tem o grafo com arestas %s? (digite um número)", graphStr),
 			Answer:      fmt.Sprintf("%d", ncomp),
-			Explanation: fmt.Sprintf("The components are %s, so there are %d.", strings.Join(parts, " and "), ncomp),
+			Explanation: fmt.Sprintf("As componentes são %s, então há %d.", strings.Join(parts, " e "), ncomp),
 		}
 	default:
 		return generator.Problem{
-			Question:    fmt.Sprintf("In the graph with edges %s, how many vertices are in the connected component that contains %s?", graphStr, src),
+			Question:    fmt.Sprintf("No grafo com arestas %s, quantos vértices há na componente conexa que contém %s?", graphStr, src),
 			Answer:      fmt.Sprintf("%d", compSize),
-			Explanation: fmt.Sprintf("The component containing %s has %d vertices.", src, compSize),
+			Explanation: fmt.Sprintf("A componente que contém %s tem %d vértices.", src, compSize),
 		}
 	}
 }
@@ -714,16 +714,16 @@ func (g *treesGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	n := 2 + rand.Intn(39)
 	if rand.Intn(2) == 0 {
 		return generator.Problem{
-			Question:    fmt.Sprintf("A tree has %d vertices. How many edges does it have?", n),
+			Question:    fmt.Sprintf("Uma árvore tem %d vértices. Quantas arestas ela tem?", n),
 			Answer:      strconv.Itoa(n - 1),
-			Explanation: fmt.Sprintf("A tree with n vertices always has n-1 edges: %d - 1 = %d, because a connected acyclic graph on n vertices has exactly n-1 edges.", n, n-1),
+			Explanation: fmt.Sprintf("Uma árvore com n vértices sempre tem n-1 arestas: %d - 1 = %d, pois um grafo conexo e acíclico com n vértices tem exatamente n-1 arestas.", n, n-1),
 			Facts:       map[string]string{"vertices": strconv.Itoa(n), "edges": strconv.Itoa(n - 1)},
 		}
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("A tree has %d edges. How many vertices does it have?", n-1),
+		Question:    fmt.Sprintf("Uma árvore tem %d arestas. Quantos vértices ela tem?", n-1),
 		Answer:      strconv.Itoa(n),
-		Explanation: fmt.Sprintf("A tree with m edges has m+1 vertices: %d + 1 = %d.", n-1, n),
+		Explanation: fmt.Sprintf("Uma árvore com m arestas tem m+1 vértices: %d + 1 = %d.", n-1, n),
 		Facts:       map[string]string{"vertices": strconv.Itoa(n), "edges": strconv.Itoa(n - 1)},
 	}
 }
@@ -763,14 +763,14 @@ func (g *binomialTheoremGen) Generate(ctx generator.GeneratorContext) generator.
 	if rand.Intn(2) == 0 {
 		e := entries[rand.Intn(len(entries))]
 		return generator.Problem{
-			Question:    fmt.Sprintf("Using the binomial theorem, what is the coefficient of \\(x^{%d} y^{%d}\\) in \\((x+y)^{%d}\\)?", e.k, e.n-e.k, e.n),
+			Question:    fmt.Sprintf("Usando o teorema binomial, qual é o coeficiente de \\(x^{%d} y^{%d}\\) em \\((x+y)^{%d}\\)?", e.k, e.n-e.k, e.n),
 			Answer:      fmt.Sprintf("%d", e.coeff),
 			Explanation: fmt.Sprintf("C(%d,%d) = %d!/(%d!(%d-%d)!) = %d", e.n, e.k, e.n, e.k, e.n, e.k, e.coeff),
 		}
 	}
 	e2 := entries[rand.Intn(len(entries))]
 	return generator.Problem{
-		Question:    fmt.Sprintf("What is \\(C(%d,%d)\\) in the expansion of \\((x+y)^{%d}\\)?", e2.n, e2.k, e2.n),
+		Question:    fmt.Sprintf("Qual é \\(C(%d,%d)\\) na expansão de \\((x+y)^{%d}\\)?", e2.n, e2.k, e2.n),
 		Answer:      fmt.Sprintf("%d", e2.coeff),
 		Explanation: fmt.Sprintf("C(%d,%d) = %d", e2.n, e2.k, e2.coeff),
 	}
@@ -812,17 +812,17 @@ func (g *pigeonholeGen) Generate(ctx generator.GeneratorContext) generator.Probl
 		e string
 	}
 	easy := []entry{
-		{"Among 13 people, how many must share a birth month? (enter a number)", "2", "13 pigeons, 12 holes: ceil(13/12) = 2 share a month."},
-		{"Among 25 people, how many must share a birth month? (enter a number)", "3", "ceil(25/12) = 3: 2 per month holds only 24 < 25."},
-		{"If 30 students get 4 possible grades, how many must share a grade? (enter a number)", "8", "ceil(30/4) = 8: 7 per grade holds only 28 < 30."},
-		{"If 10 socks are black or white, what is the largest k so that k socks must share a color? (enter a number)", "5", "Worst case splits 5-5, so 5 of one color is guaranteed but 6 is not."},
-		{"Among 5 points in a unit square, must two be within √2/2? (yes/no)", "yes", "Partition square into 4 quarters (side 0.5); 5 pigeons → one quarter has 2 points, diagonal √2/2."},
-		{"If 10 socks are either black or white, must 6 be same color? (yes/no)", "no", "Worst case 5-5 split, so 10 does not guarantee 6 of one color (need 11)."},
+		{"Entre 13 pessoas, quantas devem compartilhar um mês de nascimento? (digite um número)", "2", "13 pombos, 12 casas: ceil(13/12) = 2 compartilham um mês."},
+		{"Entre 25 pessoas, quantas devem compartilhar um mês de nascimento? (digite um número)", "3", "ceil(25/12) = 3: 2 por mês comporta apenas 24 < 25."},
+		{"Se 30 alunos recebem 4 notas possíveis, quantos devem compartilhar uma nota? (digite um número)", "8", "ceil(30/4) = 8: 7 por nota comporta apenas 28 < 30."},
+		{"Se 10 meias são pretas ou brancas, qual é o maior k tal que k meias devem compartilhar uma cor? (digite um número)", "5", "O pior caso divide 5-5, então 5 de uma cor é garantido, mas 6 não é."},
+		{"Entre 5 pontos em um quadrado unitário, dois devem estar a uma distância de √2/2? (sim/não)", "sim", "Divida o quadrado em 4 quadrantes (lado 0,5); 5 pombos → um quadrante tem 2 pontos, diagonal √2/2."},
+		{"Se 10 meias são pretas ou brancas, 6 devem ser da mesma cor? (sim/não)", "não", "Pior caso divide 5-5, então 10 não garante 6 de uma cor (precisa de 11)."},
 	}
 	hard := []entry{
-		{"What is ⌈100/12⌉? (enter a number)", "9", "Ceiling of 100/12 ≈8.33 →9 pigeons in one hole."},
-		{"Among n+1 integers, must two have same remainder mod n? (yes/no)", "yes", "n possible remainders, n+1 numbers → pigeonhole."},
-		{"If 30 students have 4 possible grades, must ≥8 share a grade? (yes/no)", "yes", "⌈30/4⌉=8."},
+		{"Quanto é ⌈100/12⌉? (digite um número)", "9", "Teto de 100/12 ≈8,33 →9 pombos em um buraco."},
+		{"Entre n+1 inteiros, dois devem ter o mesmo resto mod n? (sim/não)", "sim", "n restos possíveis, n+1 números → princípio da casa dos pombos."},
+		{"Se 30 alunos têm 4 notas possíveis, ≥8 devem compartilhar uma nota? (sim/não)", "sim", "⌈30/4⌉=8."},
 	}
 	pool := easy
 	if scale > 3 {
@@ -858,16 +858,16 @@ func (g *starsBarsGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		e string
 	}
 	easy := []entry{
-		{"How many nonnegative solutions to x1+x2=3? (enter a number)", "4", "C(3+2-1,2-1)=C(4,1)=4: (3,0),(2,1),(1,2),(0,3)."},
-		{"How many nonnegative solutions to x1+x2=4? (enter a number)", "5", "C(4+2-1,2-1)=C(5,1)=5: x1 = 0..4 with x2 forced."},
-		{"How many solutions to x1+x2+x3=2 with xi≥0? (enter a number)", "6", "C(2+3-1,3-1)=C(4,2)=6."},
-		{"How many ways to put 2 identical balls into 2 boxes? (enter a number)", "3", "C(2+2-1,2-1)=C(3,1)=3: (2,0),(1,1),(0,2)."},
-		{"Does stars and bars count distributions of n identical objects into k boxes? (yes/no)", "yes", "C(n+k-1,k-1)."},
+		{"Quantas soluções não negativas tem x1+x2=3? (digite um número)", "4", "C(3+2-1,2-1)=C(4,1)=4: (3,0),(2,1),(1,2),(0,3)."},
+		{"Quantas soluções não negativas tem x1+x2=4? (digite um número)", "5", "C(4+2-1,2-1)=C(5,1)=5: x1 = 0..4 com x2 forçado."},
+		{"Quantas soluções tem x1+x2+x3=2 com xi≥0? (digite um número)", "6", "C(2+3-1,3-1)=C(4,2)=6."},
+		{"De quantas maneiras podemos colocar 2 bolas idênticas em 2 caixas? (digite um número)", "3", "C(2+2-1,2-1)=C(3,1)=3: (2,0),(1,1),(0,2)."},
+		{"Estrelas e barras conta distribuições de n objetos idênticos em k caixas? (sim/não)", "sim", "C(n+k-1,k-1)."},
 	}
 	hard := []entry{
-		{"How many solutions to x1+x2+x3=5 with xi≥1? (enter a number)", "6", "Set yi=xi-1: y1+y2+y3=2 → C(4,2)=6."},
-		{"How many ways to put 4 identical balls into 3 boxes? (enter a number)", "15", "C(4+3-1,3-1)=C(6,2)=15."},
-		{"Does stars and bars use C(n+k-1,k-1)? (yes/no)", "yes", "Formula."},
+		{"Quantas soluções tem x1+x2+x3=5 com xi≥1? (digite um número)", "6", "Faça yi=xi-1: y1+y2+y3=2 → C(4,2)=6."},
+		{"De quantas maneiras podemos colocar 4 bolas idênticas em 3 caixas? (digite um número)", "15", "C(4+3-1,3-1)=C(6,2)=15."},
+		{"Estrelas e barras usa C(n+k-1,k-1)? (sim/não)", "sim", "Fórmula."},
 	}
 	pool := easy
 	if scale > 3 {
@@ -899,17 +899,17 @@ func (g *inclusionExclusionGen) Generate(ctx generator.GeneratorContext) generat
 		e string
 	}
 	easy := []entry{
-		{"For |A|=3,|B|=4,|A∩B|=1, what is |A∪B|? (enter a number)", "6", "|A∪B|=|A|+|B|-|A∩B|=3+4-1=6."},
-		{"For |A|=5,|B|=4,|A∩B|=2, what is |A∪B|? (enter a number)", "7", "|A∪B|=5+4-2=7."},
-		{"For |A|=8,|B|=12,|A∩B|=3, what is |A∪B|? (enter a number)", "17", "|A∪B|=8+12-3=17."},
-		{"How many integers ≤6 are divisible by neither 2 nor 3? (enter a number)", "2", "6-floor(6/2)-floor(6/3)+floor(6/6)=6-3-2+1=2 (1 and 5)."},
-		{"Does |A∪B|=|A|+|B|-|A∩B|? (yes/no)", "yes", "Two sets: add both, subtract the double-counted overlap."},
-		{"Is |A∪B| = |A|+|B| for overlapping sets? (yes/no)", "no", "Overlapping sets double-count the intersection; subtract it once."},
+		{"Para |A|=3,|B|=4,|A∩B|=1, quanto é |A∪B|? (digite um número)", "6", "|A∪B|=|A|+|B|-|A∩B|=3+4-1=6."},
+		{"Para |A|=5,|B|=4,|A∩B|=2, quanto é |A∪B|? (digite um número)", "7", "|A∪B|=5+4-2=7."},
+		{"Para |A|=8,|B|=12,|A∩B|=3, quanto é |A∪B|? (digite um número)", "17", "|A∪B|=8+12-3=17."},
+		{"Quantos inteiros ≤6 não são divisíveis nem por 2 nem por 3? (digite um número)", "2", "6-floor(6/2)-floor(6/3)+floor(6/6)=6-3-2+1=2 (1 e 5)."},
+		{"|A∪B|=|A|+|B|-|A∩B|? (sim/não)", "sim", "Dois conjuntos: some ambos, subtraia a interseção contada duas vezes."},
+		{"|A∪B| = |A|+|B| para conjuntos com interseção? (sim/não)", "não", "Conjuntos com interseção contam a interseção duas vezes; subtraia-a uma vez."},
 	}
 	hard := []entry{
-		{"How many integers ≤10 not divisible by 2 or 3? (enter a number)", "3", "10 - floor(10/2)-floor(10/3)+floor(10/6)=3 (1,5,7)."},
-		{"Does derangement count use inclusion-exclusion? (yes/no)", "yes", "Count permutations with no fixed point."},
-		{"Is principle: |∪ Ai| = Σ|Ai| - Σ|Ai∩Aj| + ...? (yes/no)", "yes", "General formula."},
+		{"Quantos inteiros ≤10 não são divisíveis por 2 nem por 3? (digite um número)", "3", "10 - floor(10/2)-floor(10/3)+floor(10/6)=3 (1,5,7)."},
+		{"A contagem de desarranjos usa o princípio da inclusão-exclusão? (sim/não)", "sim", "Conte permutações sem ponto fixo."},
+		{"O princípio é: |∪ Ai| = Σ|Ai| - Σ|Ai∩Aj| + ...? (sim/não)", "sim", "Fórmula geral."},
 	}
 	pool := easy
 	if scale > 3 {

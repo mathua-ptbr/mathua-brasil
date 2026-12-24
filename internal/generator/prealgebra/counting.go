@@ -18,22 +18,22 @@ func rationalCountProblem() generator.Problem {
 		note     string
 	}
 	pool := []value{
-		{`\sqrt{2}`, false, "the square root of a non-square integer is irrational"},
-		{`\pi`, false, "pi has a non-repeating, non-terminating decimal expansion"},
-		{`\sqrt{5}`, false, "5 is not a perfect square"},
-		{`e`, false, "e is transcendental, so it is irrational"},
-		{`\sqrt{7}`, false, "7 is not a perfect square"},
-		{`0.101101110\ldots`, false, "the decimal neither terminates nor repeats"},
-		{`\sqrt[3]{2}`, false, "the cube root of 2 is irrational"},
-		{`\sqrt{11}`, false, "11 is not a perfect square"},
-		{`\frac{3}{4}`, true, "a ratio of two integers"},
-		{`0.75`, true, "it terminates, so it equals 3/4"},
-		{`0.333\ldots`, true, "it repeats, so it equals 1/3"},
-		{`-7`, true, "an integer is a ratio over 1"},
-		{`\sqrt{9}`, true, "the square root is 3, an integer"},
-		{`\frac{5}{2}`, true, "a ratio of two integers"},
-		{`0.121212\ldots`, true, "it repeats, so it is rational"},
-		{`\sqrt{16}`, true, "the square root is 4, an integer"},
+		{`\sqrt{2}`, false, "a raiz quadrada de um inteiro que não é quadrado perfeito é irracional"},
+		{`\pi`, false, "pi tem uma expansão decimal não repetitiva e não terminante"},
+		{`\sqrt{5}`, false, "5 não é um quadrado perfeito"},
+		{`e`, false, "e é transcendente, então é irracional"},
+		{`\sqrt{7}`, false, "7 não é um quadrado perfeito"},
+		{`0.101101110\ldots`, false, "o decimal não termina nem se repete"},
+		{`\sqrt[3]{2}`, false, "a raiz cúbica de 2 é irracional"},
+		{`\sqrt{11}`, false, "11 não é um quadrado perfeito"},
+		{`\frac{3}{4}`, true, "uma razão de dois inteiros"},
+		{`0.75`, true, "ele termina, então é igual a 3/4"},
+		{`0.333\ldots`, true, "ele se repete, então é igual a 1/3"},
+		{`-7`, true, "um inteiro é uma razão sobre 1"},
+		{`\sqrt{9}`, true, "a raiz quadrada é 3, um inteiro"},
+		{`\frac{5}{2}`, true, "uma razão de dois inteiros"},
+		{`0.121212\ldots`, true, "ele se repete, então é racional"},
+		{`\sqrt{16}`, true, "a raiz quadrada é 4, um inteiro"},
 	}
 	answer := rand.Intn(9)
 	var yes, no []value
@@ -71,13 +71,13 @@ func rationalCountProblem() generator.Problem {
 		notes[i] = fmt.Sprintf("%s: %s, %s.", v.text, verdict, v.note)
 	}
 	var b strings.Builder
-	b.WriteString("How many of these numbers are rational? ")
+	b.WriteString("Quantos desses números são racionais? ")
 	b.WriteString(strings.Join(parts, "\n"))
-	b.WriteString(" (enter a number)")
+	b.WriteString(" (digite um número)")
 	return generator.Problem{
 		Question:    b.String(),
 		Answer:      fmt.Sprintf("%d", answer),
-		Explanation: fmt.Sprintf("Exactly %d of the eight numbers are rational. %s", answer, strings.Join(notes, " ")),
+		Explanation: fmt.Sprintf("Exatamente %d dos oito números são racionais. %s", answer, strings.Join(notes, " ")),
 		Facts:       map[string]string{"count": fmt.Sprintf("%d", answer)},
 	}
 }
@@ -90,17 +90,17 @@ func propertyValueProblem(ctx generator.GeneratorContext) generator.Problem {
 	case 0:
 		k := 2 + rand.Intn(10+scale)
 		return generator.Problem{
-			Question:    fmt.Sprintf("What number must be added to %d to get 0? (enter a number)", k),
+			Question:    fmt.Sprintf("Que número deve ser adicionado a %d para obter 0? (digite um número)", k),
 			Answer:      fmt.Sprintf("%d", -k),
-			Explanation: fmt.Sprintf("The additive inverse of %d is %d, because %d + (%d) = 0.", k, -k, k, -k),
+			Explanation: fmt.Sprintf("O inverso aditivo de %d é %d, porque %d + (%d) = 0.", k, -k, k, -k),
 			Facts:       map[string]string{"k": fmt.Sprintf("%d", k), "answer": fmt.Sprintf("%d", -k)},
 		}
 	case 1:
 		k := 2 + rand.Intn(10+scale)
 		return generator.Problem{
-			Question:    fmt.Sprintf("Using the multiplicative identity, what is %d times 1? (enter a number)", k),
+			Question:    fmt.Sprintf("Usando a identidade multiplicativa, quanto é %d vezes 1? (digite um número)", k),
 			Answer:      fmt.Sprintf("%d", k),
-			Explanation: fmt.Sprintf("Multiplying by 1 leaves the number unchanged, so %d times 1 is %d.", k, k),
+			Explanation: fmt.Sprintf("Multiplicar por 1 deixa o número inalterado, então %d vezes 1 é %d.", k, k),
 			Facts:       map[string]string{"k": fmt.Sprintf("%d", k), "answer": fmt.Sprintf("%d", k)},
 		}
 	case 2:
@@ -109,18 +109,18 @@ func propertyValueProblem(ctx generator.GeneratorContext) generator.Problem {
 		c := 2 + rand.Intn(6+scale)
 		value := a * (b + c)
 		return generator.Problem{
-			Question:    fmt.Sprintf("Using the distributive property, what is %d(%d + %d)? (enter a number)", a, b, c),
+			Question:    fmt.Sprintf("Usando a propriedade distributiva, quanto é %d(%d + %d)? (digite um número)", a, b, c),
 			Answer:      fmt.Sprintf("%d", value),
-			Explanation: fmt.Sprintf("Distribute %d over the sum: %d times %d plus %d times %d equals %d.", a, a, b, a, c, value),
+			Explanation: fmt.Sprintf("Distribua %d sobre a soma: %d vezes %d mais %d vezes %d é igual a %d.", a, a, b, a, c, value),
 			Facts:       map[string]string{"a": fmt.Sprintf("%d", a), "b": fmt.Sprintf("%d", b), "c": fmt.Sprintf("%d", c), "answer": fmt.Sprintf("%d", value)},
 		}
 	default:
 		a := 2 + rand.Intn(15+scale)
 		b := 2 + rand.Intn(15+scale)
 		return generator.Problem{
-			Question:    fmt.Sprintf("If %d + %d = %d + x, what is x? (enter a number)", a, b, b),
+			Question:    fmt.Sprintf("Se %d + %d = %d + x, quanto é x? (digite um número)", a, b, b),
 			Answer:      fmt.Sprintf("%d", a),
-			Explanation: fmt.Sprintf("Addition is commutative, so %d + %d equals %d + %d and x is %d.", a, b, b, a, a),
+			Explanation: fmt.Sprintf("A adição é comutativa, então %d + %d é igual a %d + %d e x é %d.", a, b, b, a, a),
 			Facts:       map[string]string{"a": fmt.Sprintf("%d", a), "b": fmt.Sprintf("%d", b), "answer": fmt.Sprintf("%d", a)},
 		}
 	}
@@ -149,15 +149,15 @@ func betterBuyProblem() generator.Problem {
 	if diff < 0 {
 		diff = -diff
 	}
-	better := "Package 1"
+	better := "Pacote 1"
 	if unit2 < unit1 {
-		better = "Package 2"
+		better = "Pacote 2"
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("Package 1: %d oz for %s dollars. Package 2: %d oz for %s dollars. How many cents per ounce cheaper is the better buy? (enter a number)",
+		Question: fmt.Sprintf("Pacote 1: %d g por %s reais. Pacote 2: %d g por %s reais. Quantos centavos por grama mais barato é a melhor compra? (digite um número)",
 			size1, price1, size2, price2),
 		Answer: fmt.Sprintf("%d", diff),
-		Explanation: fmt.Sprintf("Package 1 costs %s cents per ounce and Package 2 costs %s cents per ounce, so %s is cheaper by %d cents per ounce.",
+		Explanation: fmt.Sprintf("O Pacote 1 custa %s centavos por grama e o Pacote 2 custa %s centavos por grama, então %s é mais barato em %d centavos por grama.",
 			moneyCents(unit1), moneyCents(unit2), better, diff),
 		Facts: map[string]string{
 			"size_1": fmt.Sprintf("%d", size1), "price_1": price1, "unit_1": moneyCents(unit1),
@@ -198,11 +198,11 @@ func inequalityIntegerProblem() generator.Problem {
 		endpoint = "open"
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("How many integers from %d to %d inclusive satisfy \\(x %s %d\\)? (enter a number)",
+		Question: fmt.Sprintf("Quantos inteiros de %d a %d inclusive satisfazem \\(x %s %d\\)? (digite um número)",
 			low, high, map[string]string{">": ">", ">=": `\ge`, "<": "<", "<=": `\le`}[symbol], bound),
 		Answer: fmt.Sprintf("%d", count),
-		Explanation: fmt.Sprintf("The graph uses an %s circle at %d and shades to the %s. Counting the integers from %d to %d that satisfy the inequality gives %d.",
-			endpoint, bound, map[bool]string{true: "right", false: "left"}[symbol == ">" || symbol == ">="], low, high, count),
+		Explanation: fmt.Sprintf("O gráfico usa um círculo %s em %d e sombreia para a %s. Contando os inteiros de %d a %d que satisfazem a inequação, obtém-se %d.",
+			endpoint, bound, map[bool]string{true: "direita", false: "esquerda"}[symbol == ">" || symbol == ">="], low, high, count),
 		Facts: map[string]string{
 			"bound": fmt.Sprintf("%d", bound), "symbol": symbol, "low": fmt.Sprintf("%d", low),
 			"high": fmt.Sprintf("%d", high), "answer": fmt.Sprintf("%d", count),

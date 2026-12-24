@@ -75,7 +75,7 @@ func TestCircleAnswersCarryTwoDecimalPlaces(t *testing.T) {
 		t.Run(tc.name, func(t *testing.T) {
 			for i := 0; i < 100; i++ {
 				p := tc.gen.Generate(generator.GeneratorContext{Difficulty: rand.Float64(), Seed: rand.Int63()})
-				if !strings.Contains(p.Question, "two decimal places") {
+				if !strings.Contains(p.Question, "duas casas decimais") {
 					t.Fatalf("question does not state the precision: %q", p.Question)
 				}
 				if !strings.Contains(p.Answer, ".") || len(p.Answer)-strings.Index(p.Answer, ".") != 3 {

@@ -93,7 +93,7 @@ func (g *w3LinalgGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	case "determinant_lemma":
 		return w3DeterminantLemma(kp)
 	}
-	return generator.Problem{Question: "What is 2 + 2? (enter a number)", Answer: "4", Explanation: "2 + 2 = 4."}
+	return generator.Problem{Question: "Quanto é 2 + 2? (digite um número)", Answer: "4", Explanation: "2 + 2 = 4."}
 }
 
 func w3L(o int, q, a, ex string, facts map[string]string) generator.Problem {
@@ -176,18 +176,18 @@ func w3MatrixPowers(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		ra, _, _, _ := w3LMatPow2(a, b, c, d, 2) // aislop-ignore-line ai-slop/swallowed-exception -- four matrix entries, not an error
-		return w3L(kp, fmt.Sprintf("For \\(A=%s\\), what is the (1,1) entry of \\(A^2\\)? (enter a number)", w3LMat(a, b, c, d)), strconv.Itoa(ra),
-			fmt.Sprintf("Multiply row 1 of A by column 1 of A: \\((%d)(%d)+(%d)(%d)=%d\\).", a, a, b, c, ra), f)
+		return w3L(kp, fmt.Sprintf("Para \\(A=%s\\), qual é a entrada (1,1) de \\(A^2\\)? (digite um número)", w3LMat(a, b, c, d)), strconv.Itoa(ra),
+			fmt.Sprintf("Multiplique a linha 1 de A pela coluna 1 de A: \\((%d)(%d)+(%d)(%d)=%d\\).", a, a, b, c, ra), f)
 	case 2:
 		ra, _, _, rd := w3LMatPow2(a, b, c, d, 3)
-		return w3L(kp, fmt.Sprintf("For \\(A=%s\\), what is \\(\\operatorname{tr}(A^3)\\)? (enter a number)", w3LMat(a, b, c, d)), strconv.Itoa(ra+rd),
-			fmt.Sprintf("Compute \\(A^3\\) and add its diagonal entries. The trace is %d.", ra+rd), f)
+		return w3L(kp, fmt.Sprintf("Para \\(A=%s\\), qual é \\(\\operatorname{tr}(A^3)\\)? (digite um número)", w3LMat(a, b, c, d)), strconv.Itoa(ra+rd),
+			fmt.Sprintf("Calcule \\(A^3\\) e some suas entradas diagonais. O traço é %d.", ra+rd), f)
 	default:
 		k := w3LR(4, 6)
 		_, rb, _, _ := w3LMatPow2(a, b, c, d, k) // aislop-ignore-line ai-slop/swallowed-exception -- four matrix entries, not an error
 		w3LI(f, "power", k)
-		return w3L(kp, fmt.Sprintf("For \\(A=%s\\), what is the (1,2) entry of \\(A^{%d}\\)? (enter a number)", w3LMat(a, b, c, d), k), strconv.Itoa(rb),
-			fmt.Sprintf("Multiply the matrix by itself %d times, or use the recurrence for the entries. The (1,2) entry is %d.", k, rb), f)
+		return w3L(kp, fmt.Sprintf("Para \\(A=%s\\), qual é a entrada (1,2) de \\(A^{%d}\\)? (digite um número)", w3LMat(a, b, c, d), k), strconv.Itoa(rb),
+			fmt.Sprintf("Multiplique a matriz por ela mesma %d vezes, ou use a recorrência para as entradas. A entrada (1,2) é %d.", k, rb), f)
 	}
 }
 
@@ -205,24 +205,24 @@ func w3Nilpotent(kp int) generator.Problem {
 	ra, rb, rc, rd := w3LMatPow2(a, b, c, d, 2)
 	switch kp {
 	case 1:
-		return w3L(kp, fmt.Sprintf("For \\(A=%s\\), what is the (1,1) entry of \\(A^2\\)? (enter a number)", w3LMat(a, b, c, d)), strconv.Itoa(ra),
-			fmt.Sprintf("Multiply the matrix by itself. The (1,1) entry is %d.", ra), f)
+		return w3L(kp, fmt.Sprintf("Para \\(A=%s\\), qual é a entrada (1,1) de \\(A^2\\)? (digite um número)", w3LMat(a, b, c, d)), strconv.Itoa(ra),
+			fmt.Sprintf("Multiplique a matriz por ela mesma. A entrada (1,1) é %d.", ra), f)
 	case 2:
 		idx := 1
 		if !(a == 0 && b == 0 && c == 0 && d == 0) {
 			idx = 2
 		}
 		w3LI(f, "nilpotency_index", idx)
-		return w3L(kp, fmt.Sprintf("For \\(A=%s\\), what is the nilpotency index (the least positive \\(k\\) with \\(A^k=0\\))? (enter a number)", w3LMat(a, b, c, d)), strconv.Itoa(idx),
-			fmt.Sprintf("The matrix has trace 0 and determinant 0, so its square is the zero matrix. The least such power is %d.", idx), f)
+		return w3L(kp, fmt.Sprintf("Para \\(A=%s\\), qual é o índice de nilpotência (o menor \\(k\\) positivo com \\(A^k=0\\))? (digite um número)", w3LMat(a, b, c, d)), strconv.Itoa(idx),
+			fmt.Sprintf("A matriz tem traço 0 e determinante 0, então seu quadrado é a matriz nula. A menor potência desse tipo é %d.", idx), f)
 	default:
 		is := 1
 		if !(ra == 0 && rb == 0 && rc == 0 && rd == 0) {
 			is = 0
 		}
 		w3LI(f, "nilpotent", is)
-		return w3L(kp, fmt.Sprintf("Is \\(A=%s\\) nilpotent? Enter 1 for yes and 0 for no.", w3LMat(a, b, c, d)), strconv.Itoa(is),
-			fmt.Sprintf("A 2x2 matrix with trace 0 and determinant 0 is nilpotent: \\(A^2=0\\). The answer is %d.", is), f)
+		return w3L(kp, fmt.Sprintf("\\(A=%s\\) é nilpotente? Digite 1 para sim e 0 para não.", w3LMat(a, b, c, d)), strconv.Itoa(is),
+			fmt.Sprintf("Uma matriz 2x2 com traço 0 e determinante 0 é nilpotente: \\(A^2=0\\). A resposta é %d.", is), f)
 	}
 }
 
@@ -239,19 +239,19 @@ func w3Idempotent(kp int) generator.Problem {
 	ra, rb, rc, rd := w3LMatPow2(a, b, c, d, 2)
 	switch kp {
 	case 1:
-		return w3L(kp, fmt.Sprintf("For the idempotent matrix \\(A=%s\\), what is the (2,2) entry of \\(A^2\\)? (enter a number)", w3LMat(a, b, c, d)), strconv.Itoa(rd),
-			fmt.Sprintf("Because \\(A^2=A\\), the (2,2) entry of \\(A^2\\) is the (2,2) entry of A, which is %d.", rd), f)
+		return w3L(kp, fmt.Sprintf("Para a matriz idempotente \\(A=%s\\), qual é a entrada (2,2) de \\(A^2\\)? (digite um número)", w3LMat(a, b, c, d)), strconv.Itoa(rd),
+			fmt.Sprintf("Como \\(A^2=A\\), a entrada (2,2) de \\(A^2\\) é a entrada (2,2) de A, que é %d.", rd), f)
 	case 2:
-		return w3L(kp, fmt.Sprintf("For the idempotent matrix \\(A=%s\\), what is \\(\\operatorname{tr}(A)\\)? (enter a number)", w3LMat(a, b, c, d)), strconv.Itoa(a+d),
-			fmt.Sprintf("Add the diagonal entries: \\(%d+%d=%d\\).", a, d, a+d), f)
+		return w3L(kp, fmt.Sprintf("Para a matriz idempotente \\(A=%s\\), qual é \\(\\operatorname{tr}(A)\\)? (digite um número)", w3LMat(a, b, c, d)), strconv.Itoa(a+d),
+			fmt.Sprintf("Some as entradas da diagonal: \\(%d+%d=%d\\).", a, d, a+d), f)
 	default:
 		is := 1
 		if !(ra == a && rb == b && rc == c && rd == d) {
 			is = 0
 		}
 		w3LI(f, "idempotent", is)
-		return w3L(kp, fmt.Sprintf("Is \\(A=%s\\) idempotent, meaning \\(A^2=A\\)? Enter 1 for yes and 0 for no.", w3LMat(a, b, c, d)), strconv.Itoa(is),
-			fmt.Sprintf("Square the matrix and compare every entry with A. The answer is %d.", is), f)
+		return w3L(kp, fmt.Sprintf("\\(A=%s\\) é idempotente, ou seja, \\(A^2=A\\)? Digite 1 para sim e 0 para não.", w3LMat(a, b, c, d)), strconv.Itoa(is),
+			fmt.Sprintf("Eleve a matriz ao quadrado e compare cada entrada com A. A resposta é %d.", is), f)
 	}
 }
 
@@ -264,14 +264,14 @@ func w3Elementary(kp int) generator.Problem {
 	w3LI(f, "k", k)
 	switch kp {
 	case 1:
-		return w3L(kp, fmt.Sprintf("For \\(E=%s\\), what is \\(\\det(E)\\)? (enter a number)", w3LMat(a, b, c, d)), strconv.Itoa(w3LDet(a, b, c, d)),
-			fmt.Sprintf("Adding a multiple of one row to another does not change the determinant, so \\(\\det(E)=1\\)."), f)
+		return w3L(kp, fmt.Sprintf("Para \\(E=%s\\), qual é \\(\\det(E)\\)? (digite um número)", w3LMat(a, b, c, d)), strconv.Itoa(w3LDet(a, b, c, d)),
+			fmt.Sprintf("Somar um múltiplo de uma linha a outra não altera o determinante, então \\(\\det(E)=1\\)."), f)
 	case 2:
-		return w3L(kp, fmt.Sprintf("For \\(E=%s\\), what is the (2,1) entry? (enter a number)", w3LMat(a, b, c, d)), strconv.Itoa(c),
-			fmt.Sprintf("The elementary matrix records the row operation: its (2,1) entry is %d.", c), f)
+		return w3L(kp, fmt.Sprintf("Para \\(E=%s\\), qual é a entrada (2,1)? (digite um número)", w3LMat(a, b, c, d)), strconv.Itoa(c),
+			fmt.Sprintf("A matriz elementar registra a operação de linha: sua entrada (2,1) é %d.", c), f)
 	default:
-		return w3L(kp, fmt.Sprintf("For \\(E=%s\\), what is \\(\\operatorname{tr}(E)\\)? (enter a number)", w3LMat(a, b, c, d)), strconv.Itoa(a+d),
-			fmt.Sprintf("Add the diagonal entries: \\(%d+%d=%d\\).", a, d, a+d), f)
+		return w3L(kp, fmt.Sprintf("Para \\(E=%s\\), qual é \\(\\operatorname{tr}(E)\\)? (digite um número)", w3LMat(a, b, c, d)), strconv.Itoa(a+d),
+			fmt.Sprintf("Some as entradas da diagonal: \\(%d+%d=%d\\).", a, d, a+d), f)
 	}
 }
 
@@ -285,15 +285,15 @@ func w3Block(kp int) generator.Problem {
 	detB := w3LDet(e, f2, g, h)
 	switch kp {
 	case 1:
-		return w3L(kp, fmt.Sprintf("The block-diagonal matrix \\(M=\\begin{pmatrix}A&0\\\\0&B\\end{pmatrix}\\) has \\(A=%s\\) and \\(B=%s\\). What is \\(\\det(M)\\)? (enter a number)", w3LMat(a, b, c, d), w3LMat(e, f2, g, h)), strconv.Itoa(detA*detB),
-			fmt.Sprintf("The determinant of a block-diagonal matrix is the product of the block determinants: \\((%d)(%d)=%d\\).", detA, detB, detA*detB), f)
+		return w3L(kp, fmt.Sprintf("A matriz diagonal em blocos \\(M=\\begin{pmatrix}A&0\\\\0&B\\end{pmatrix}\\) tem \\(A=%s\\) e \\(B=%s\\). Qual é \\(\\det(M)\\)? (digite um número)", w3LMat(a, b, c, d), w3LMat(e, f2, g, h)), strconv.Itoa(detA*detB),
+			fmt.Sprintf("O determinante de uma matriz diagonal em blocos é o produto dos determinantes dos blocos: \\((%d)(%d)=%d\\).", detA, detB, detA*detB), f)
 	case 2:
-		return w3L(kp, fmt.Sprintf("For the block-diagonal matrix with \\(A=%s\\) and \\(B=%s\\), what is the trace of the whole matrix? (enter a number)", w3LMat(a, b, c, d), w3LMat(e, f2, g, h)), strconv.Itoa(a+d+e+h),
-			fmt.Sprintf("The trace is the sum of the diagonal entries of both blocks: \\((%d)+(%d)+(%d)+(%d)=%d\\).", a, d, e, h, a+d+e+h), f)
+		return w3L(kp, fmt.Sprintf("Para a matriz diagonal em blocos com \\(A=%s\\) e \\(B=%s\\), qual é o traço da matriz inteira? (digite um número)", w3LMat(a, b, c, d), w3LMat(e, f2, g, h)), strconv.Itoa(a+d+e+h),
+			fmt.Sprintf("O traço é a soma das entradas da diagonal de ambos os blocos: \\((%d)+(%d)+(%d)+(%d)=%d\\).", a, d, e, h, a+d+e+h), f)
 	default:
 		ra, _, _, _ := w3LMatMul2(a, b, c, d, a, b, c, d) // aislop-ignore-line ai-slop/swallowed-exception -- four matrix entries, not an error
-		return w3L(kp, fmt.Sprintf("For the block matrix \\(M=\\begin{pmatrix}A&0\\\\0&B\\end{pmatrix}\\) with \\(A=%s\\) and \\(B=%s\\), what is the (1,1) entry of \\(M^2\\)? (enter a number)", w3LMat(a, b, c, d), w3LMat(e, f2, g, h)), strconv.Itoa(ra),
-			fmt.Sprintf("The (1,1) block of \\(M^2\\) is \\(A^2\\), and its (1,1) entry is %d.", ra), f)
+		return w3L(kp, fmt.Sprintf("Para a matriz em blocos \\(M=\\begin{pmatrix}A&0\\\\0&B\\end{pmatrix}\\) com \\(A=%s\\) e \\(B=%s\\), qual é a entrada (1,1) de \\(M^2\\)? (digite um número)", w3LMat(a, b, c, d), w3LMat(e, f2, g, h)), strconv.Itoa(ra),
+			fmt.Sprintf("O bloco (1,1) de \\(M^2\\) é \\(A^2\\), e sua entrada (1,1) é %d.", ra), f)
 	}
 }
 
@@ -317,15 +317,15 @@ func w3Permutation(kp int) generator.Problem {
 	w3LI(f, "sign", sign)
 	switch kp {
 	case 1:
-		return w3L(kp, fmt.Sprintf("The permutation matrix for \\(\\sigma=%v\\) sends row \\(i\\) to column \\(\\sigma(i)\\). What is its determinant? (enter a number)", perm), strconv.Itoa(sign),
-			fmt.Sprintf("The determinant is the sign of the permutation. With %d inversions, the sign is %d.", inv, sign), f)
+		return w3L(kp, fmt.Sprintf("A matriz de permutação para \\(\\sigma=%v\\) envia a linha \\(i\\) para a coluna \\(\\sigma(i)\\). Qual é o seu determinante? (digite um número)", perm), strconv.Itoa(sign),
+			fmt.Sprintf("O determinante é o sinal da permutação. Com %d inversões, o sinal é %d.", inv, sign), f)
 	case 2:
-		return w3L(kp, fmt.Sprintf("How many inversions does the permutation \\(\\sigma=%v\\) have? (enter a number)", perm), strconv.Itoa(inv),
+		return w3L(kp, fmt.Sprintf("Quantas inversões tem a permutação \\(\\sigma=%v\\)? (digite um número)", perm), strconv.Itoa(inv),
 			func() string {
 				if inv == 1 {
-					return "There is 1 inversion."
+					return "Há 1 inversão."
 				}
-				return fmt.Sprintf("There are %d inversions.", inv)
+				return fmt.Sprintf("Há %d inversões.", inv)
 			}(), f)
 	default:
 		i := w3LR(0, 2)
@@ -334,8 +334,8 @@ func w3Permutation(kp int) generator.Problem {
 		f["vector"] = fmt.Sprintf("%d,%d,%d", x[0], x[1], x[2])
 		// (Px)_i = x_{perm[i]}.
 		ans := x[perm[i]]
-		return w3L(kp, fmt.Sprintf("For \\(\\sigma=%v\\) and \\(x=(%d,%d,%d)\\), what is component %d of \\(P_\\sigma x\\)? (enter a number)", perm, x[0], x[1], x[2], i+1), strconv.Itoa(ans),
-			fmt.Sprintf("A permutation matrix permutes coordinates: component %d of \\(P_\\sigma x\\) is \\(x_{\\sigma(%d)}=x_{%d}=%d\\).", i+1, i+1, perm[i]+1, ans), f)
+		return w3L(kp, fmt.Sprintf("Para \\(\\sigma=%v\\) e \\(x=(%d,%d,%d)\\), qual é a componente %d de \\(P_\\sigma x\\)? (digite um número)", perm, x[0], x[1], x[2], i+1), strconv.Itoa(ans),
+			fmt.Sprintf("Uma matriz de permutação permuta as coordenadas: a componente %d de \\(P_\\sigma x\\) é \\(x_{\\sigma(%d)}=x_{%d}=%d\\).", i+1, i+1, perm[i]+1, ans), f)
 	}
 }
 
@@ -357,14 +357,14 @@ func w3MatrixNorm(kp int) generator.Problem {
 	}
 	switch kp {
 	case 1:
-		return w3L(kp, fmt.Sprintf("For \\(A=%s\\), what is the induced 1-norm \\(\\|A\\|_1\\)? (enter a number)", w3LMat(a, b, c, d)), strconv.Itoa(one),
-			fmt.Sprintf("The 1-norm is the largest absolute column sum. The column sums are %d and %d, so the norm is %d.", col1, col2, one), f)
+		return w3L(kp, fmt.Sprintf("Para \\(A=%s\\), qual é a norma 1 induzida \\(\\|A\\|_1\\)? (digite um número)", w3LMat(a, b, c, d)), strconv.Itoa(one),
+			fmt.Sprintf("A norma 1 é a maior soma absoluta das colunas. As somas das colunas são %d e %d, então a norma é %d.", col1, col2, one), f)
 	case 2:
-		return w3L(kp, fmt.Sprintf("For \\(A=%s\\), what is the induced infinity norm \\(\\|A\\|_\\infty\\)? (enter a number)", w3LMat(a, b, c, d)), strconv.Itoa(inf),
-			fmt.Sprintf("The infinity norm is the largest absolute row sum. The row sums are %d and %d, so the norm is %d.", row1, row2, inf), f)
+		return w3L(kp, fmt.Sprintf("Para \\(A=%s\\), qual é a norma infinito induzida \\(\\|A\\|_\\infty\\)? (digite um número)", w3LMat(a, b, c, d)), strconv.Itoa(inf),
+			fmt.Sprintf("A norma infinito é a maior soma absoluta das linhas. As somas das linhas são %d e %d, então a norma é %d.", row1, row2, inf), f)
 	default:
-		return w3L(kp, fmt.Sprintf("For \\(A=%s\\), what is the squared Frobenius norm \\(\\|A\\|_F^2\\)? (enter a number)", w3LMat(a, b, c, d)), strconv.Itoa(a*a+b*b+c*c+d*d),
-			fmt.Sprintf("Square every entry and add: \\((%d)^2+(%d)^2+(%d)^2+(%d)^2=%d\\).", a, b, c, d, a*a+b*b+c*c+d*d), f)
+		return w3L(kp, fmt.Sprintf("Para \\(A=%s\\), qual é a norma de Frobenius ao quadrado \\(\\|A\\|_F^2\\)? (digite um número)", w3LMat(a, b, c, d)), strconv.Itoa(a*a+b*b+c*c+d*d),
+			fmt.Sprintf("Eleve cada entrada ao quadrado e some: \\((%d)^2+(%d)^2+(%d)^2+(%d)^2=%d\\).", a, b, c, d, a*a+b*b+c*c+d*d), f)
 	}
 }
 
@@ -413,11 +413,11 @@ func w3Pseudoinverse(kp int) generator.Problem {
 				ans = vals[i]
 			}
 		}
-		return w3L(kp, fmt.Sprintf("For the diagonal matrix \\(D=\\operatorname{diag}(%d,%d,%d)\\), what is diagonal entry %d of the pseudoinverse \\(D^+\\)? (enter a number)", vals[0], vals[1], vals[2], i+1), strconv.Itoa(ans),
-			fmt.Sprintf("The pseudoinverse inverts each nonzero diagonal entry and leaves zero entries zero. The requested entry is %d.", ans), f)
+		return w3L(kp, fmt.Sprintf("Para a matriz diagonal \\(D=\\operatorname{diag}(%d,%d,%d)\\), qual é a entrada diagonal %d da pseudoinversa \\(D^+\\)? (digite um número)", vals[0], vals[1], vals[2], i+1), strconv.Itoa(ans),
+			fmt.Sprintf("A pseudoinversa inverte cada entrada diagonal não nula e deixa as entradas nulas iguais a zero. A entrada pedida é %d.", ans), f)
 	case 2:
-		return w3L(kp, fmt.Sprintf("For the diagonal matrix \\(D=\\operatorname{diag}(%d,%d,%d)\\), what is the rank? (enter a number)", vals[0], vals[1], vals[2]), strconv.Itoa(rank),
-			fmt.Sprintf("The rank is the number of nonzero diagonal entries: %d.", rank), f)
+		return w3L(kp, fmt.Sprintf("Para a matriz diagonal \\(D=\\operatorname{diag}(%d,%d,%d)\\), qual é o posto? (digite um número)", vals[0], vals[1], vals[2]), strconv.Itoa(rank),
+			fmt.Sprintf("O posto é o número de entradas diagonais não nulas: %d.", rank), f)
 	default:
 		ans := 0
 		for _, v := range vals {
@@ -425,8 +425,8 @@ func w3Pseudoinverse(kp int) generator.Problem {
 				ans++
 			}
 		}
-		return w3L(kp, fmt.Sprintf("For the diagonal matrix \\(D=\\operatorname{diag}(%d,%d,%d)\\), what is \\(\\operatorname{tr}(DD^+)\\)? (enter a number)", vals[0], vals[1], vals[2]), strconv.Itoa(ans),
-			fmt.Sprintf("Each nonzero diagonal entry contributes 1 to \\(DD^+\\), and each zero contributes 0. The trace is %d.", ans), f)
+		return w3L(kp, fmt.Sprintf("Para a matriz diagonal \\(D=\\operatorname{diag}(%d,%d,%d)\\), quanto é \\(\\operatorname{tr}(DD^+)\\)? (digite um número)", vals[0], vals[1], vals[2]), strconv.Itoa(ans),
+			fmt.Sprintf("Cada entrada diagonal não nula contribui com 1 para \\(DD^+\\), e cada zero contribui com 0. O traço é %d.", ans), f)
 	}
 }
 
@@ -442,14 +442,14 @@ func w3Cholesky(kp int) generator.Problem {
 	w3LI(f, "r", r)
 	switch kp {
 	case 1:
-		return w3L(kp, fmt.Sprintf("The Cholesky factor of \\(A=%s\\) is \\(L=\\begin{pmatrix}p&0\\\\q&r\\end{pmatrix}\\). What is \\(p\\)? (enter a number)", w3LMat(a, b, c, d)), strconv.Itoa(p),
-			fmt.Sprintf("\\(p^2\\) is the (1,1) entry of A, so \\(p=%d\\).", p), f)
+		return w3L(kp, fmt.Sprintf("O fator de Cholesky de \\(A=%s\\) é \\(L=\\begin{pmatrix}p&0\\\\q&r\\end{pmatrix}\\). Quanto é \\(p\\)? (digite um número)", w3LMat(a, b, c, d)), strconv.Itoa(p),
+			fmt.Sprintf("\\(p^2\\) é a entrada (1,1) de A, então \\(p=%d\\).", p), f)
 	case 2:
-		return w3L(kp, fmt.Sprintf("The Cholesky factor of \\(A=%s\\) is \\(L=\\begin{pmatrix}p&0\\\\q&r\\end{pmatrix}\\). What is \\(q\\)? (enter a number)", w3LMat(a, b, c, d)), strconv.Itoa(q),
-			fmt.Sprintf("The (2,1) entry of A is \\(pq\\), and \\(p=%d\\), so \\(q=%d\\).", p, q), f)
+		return w3L(kp, fmt.Sprintf("O fator de Cholesky de \\(A=%s\\) é \\(L=\\begin{pmatrix}p&0\\\\q&r\\end{pmatrix}\\). Quanto é \\(q\\)? (digite um número)", w3LMat(a, b, c, d)), strconv.Itoa(q),
+			fmt.Sprintf("A entrada (2,1) de A é \\(pq\\), e \\(p=%d\\), então \\(q=%d\\).", p, q), f)
 	default:
-		return w3L(kp, fmt.Sprintf("For \\(A=%s\\), what is \\(\\det(A)\\)? (enter a number)", w3LMat(a, b, c, d)), strconv.Itoa(a*d-b*c),
-			fmt.Sprintf("For this positive-definite matrix, \\(\\det(A)=(pr)^2\\), which is %d.", a*d-b*c), f)
+		return w3L(kp, fmt.Sprintf("Para \\(A=%s\\), quanto é \\(\\det(A)\\)? (digite um número)", w3LMat(a, b, c, d)), strconv.Itoa(a*d-b*c),
+			fmt.Sprintf("Para esta matriz positiva definida, \\(\\det(A)=(pr)^2\\), que é %d.", a*d-b*c), f)
 	}
 }
 
@@ -468,19 +468,19 @@ func w3SchurComplement(kp int) generator.Problem {
 	w3LI(f, "schur", comp)
 	switch kp {
 	case 1:
-		return w3L(kp, fmt.Sprintf("For the block matrix \\(M=\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}\\) with \\(a=%d\\), \\(b=%d\\), \\(c=%d\\), \\(d=%d\\), what is the Schur complement \\(d-ca^{-1}b\\)? (enter a number)", a, b, c, d), strconv.Itoa(comp),
-			fmt.Sprintf("The 1x1 block form gives \\(d-ca^{-1}b=%d-(%d)(%d)/(%d)=%d\\).", d, c, b, a, comp), f)
+		return w3L(kp, fmt.Sprintf("Para a matriz em blocos \\(M=\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}\\) com \\(a=%d\\), \\(b=%d\\), \\(c=%d\\), \\(d=%d\\), quanto é o complemento de Schur \\(d-ca^{-1}b\\)? (digite um número)", a, b, c, d), strconv.Itoa(comp),
+			fmt.Sprintf("A forma em bloco 1x1 dá \\(d-ca^{-1}b=%d-(%d)(%d)/(%d)=%d\\).", d, c, b, a, comp), f)
 	case 2:
-		return w3L(kp, fmt.Sprintf("For \\(M=%s\\), what is \\(\\det(M)\\)? (enter a number)", w3LMat(a, b, c, d)), strconv.Itoa(a*comp),
-			fmt.Sprintf("The determinant is \\(a\\) times the Schur complement: \\((%d)(%d)=%d\\).", a, comp, a*comp), f)
+		return w3L(kp, fmt.Sprintf("Para \\(M=%s\\), quanto é \\(\\det(M)\\)? (digite um número)", w3LMat(a, b, c, d)), strconv.Itoa(a*comp),
+			fmt.Sprintf("O determinante é \\(a\\) vezes o complemento de Schur: \\((%d)(%d)=%d\\).", a, comp, a*comp), f)
 	default:
 		is := 0
 		if comp != 0 {
 			is = 1
 		}
 		w3LI(f, "invertible", is)
-		return w3L(kp, fmt.Sprintf("For \\(M=%s\\), is the matrix invertible? Enter 1 for yes and 0 for no.", w3LMat(a, b, c, d)), strconv.Itoa(is),
-			fmt.Sprintf("The matrix is invertible exactly when its determinant \\(a(d-ca^{-1}b)\\) is nonzero. Here the answer is %d.", is), f)
+		return w3L(kp, fmt.Sprintf("Para \\(M=%s\\), a matriz é invertível? Digite 1 para sim e 0 para não.", w3LMat(a, b, c, d)), strconv.Itoa(is),
+			fmt.Sprintf("A matriz é invertível exatamente quando seu determinante \\(a(d-ca^{-1}b)\\) é não nulo. Aqui a resposta é %d.", is), f)
 	}
 }
 
@@ -493,15 +493,15 @@ func w3TraceIdentities(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		ra, _, _, rd := w3LMatMul2(a, b, c, d, e, f2, g, h)
-		return w3L(kp, fmt.Sprintf("For \\(A=%s\\) and \\(B=%s\\), what is \\(\\operatorname{tr}(AB)\\)? (enter a number)", w3LMat(a, b, c, d), w3LMat(e, f2, g, h)), strconv.Itoa(ra+rd),
-			fmt.Sprintf("The trace of a product is \\(\\sum_{i,j}A_{ij}B_{ji}\\). Here it is %d.", ra+rd), f)
+		return w3L(kp, fmt.Sprintf("Para \\(A=%s\\) e \\(B=%s\\), quanto é \\(\\operatorname{tr}(AB)\\)? (digite um número)", w3LMat(a, b, c, d), w3LMat(e, f2, g, h)), strconv.Itoa(ra+rd),
+			fmt.Sprintf("O traço de um produto é \\(\\sum_{i,j}A_{ij}B_{ji}\\). Aqui é %d.", ra+rd), f)
 	case 2:
 		ra, _, _, rd := w3LMatMul2(a, b, c, d, a, b, c, d)
-		return w3L(kp, fmt.Sprintf("For \\(A=%s\\), what is \\(\\operatorname{tr}(A^2)\\)? (enter a number)", w3LMat(a, b, c, d)), strconv.Itoa(ra+rd),
-			fmt.Sprintf("Square A and add its diagonal entries. The trace is %d.", ra+rd), f)
+		return w3L(kp, fmt.Sprintf("Para \\(A=%s\\), quanto é \\(\\operatorname{tr}(A^2)\\)? (digite um número)", w3LMat(a, b, c, d)), strconv.Itoa(ra+rd),
+			fmt.Sprintf("Eleve A ao quadrado e some suas entradas diagonais. O traço é %d.", ra+rd), f)
 	default:
-		return w3L(kp, fmt.Sprintf("For \\(A=%s\\) and \\(B=%s\\), what is \\(\\operatorname{tr}(A+B)\\)? (enter a number)", w3LMat(a, b, c, d), w3LMat(e, f2, g, h)), strconv.Itoa(a+d+e+h),
-			fmt.Sprintf("Trace is linear: \\(\\operatorname{tr}(A+B)=%d+%d=%d\\).", a+d, e+h, a+d+e+h), f)
+		return w3L(kp, fmt.Sprintf("Para \\(A=%s\\) e \\(B=%s\\), quanto é \\(\\operatorname{tr}(A+B)\\)? (digite um número)", w3LMat(a, b, c, d), w3LMat(e, f2, g, h)), strconv.Itoa(a+d+e+h),
+			fmt.Sprintf("O traço é linear: \\(\\operatorname{tr}(A+B)=%d+%d=%d\\).", a+d, e+h, a+d+e+h), f)
 	}
 }
 
@@ -518,14 +518,14 @@ func w3RankFactorization(kp int) generator.Problem {
 	w3LI(f, "v2", v2)
 	switch kp {
 	case 1:
-		return w3L(kp, fmt.Sprintf("The matrix \\(A=%s\\) has rank-one factorisation \\(A=uv^T\\) with \\(u=(%d,%d)\\) and \\(v=(%d,%d)\\). What is \\(\\operatorname{rank}(A)\\)? (enter a number)", w3LMat(a, b, c, d), u1, u2, v1, v2), "1",
-			"The outer product of two nonzero vectors has rank 1.", f)
+		return w3L(kp, fmt.Sprintf("A matriz \\(A=%s\\) tem fatoração de posto um \\(A=uv^T\\) com \\(u=(%d,%d)\\) e \\(v=(%d,%d)\\). Quanto é \\(\\operatorname{rank}(A)\\)? (digite um número)", w3LMat(a, b, c, d), u1, u2, v1, v2), "1",
+			"O produto externo de dois vetores não nulos tem posto 1.", f)
 	case 2:
-		return w3L(kp, fmt.Sprintf("For \\(A=uv^T\\) with \\(u=(%d,%d)\\) and \\(v=(%d,%d)\\), what is \\(\\operatorname{tr}(A)\\)? (enter a number)", u1, u2, v1, v2), strconv.Itoa(a+d),
-			fmt.Sprintf("The trace of \\(uv^T\\) is the dot product \\(u\\cdot v=%d\\).", a+d), f)
+		return w3L(kp, fmt.Sprintf("Para \\(A=uv^T\\) com \\(u=(%d,%d)\\) e \\(v=(%d,%d)\\), quanto é \\(\\operatorname{tr}(A)\\)? (digite um número)", u1, u2, v1, v2), strconv.Itoa(a+d),
+			fmt.Sprintf("O traço de \\(uv^T\\) é o produto escalar \\(u\\cdot v=%d\\).", a+d), f)
 	default:
-		return w3L(kp, fmt.Sprintf("For \\(A=uv^T\\) with \\(u=(%d,%d)\\) and \\(v=(%d,%d)\\), what is the sum of all four entries of A? (enter a number)", u1, u2, v1, v2), strconv.Itoa(a+b+c+d),
-			fmt.Sprintf("The entries sum to \\((u_1+u_2)(v_1+v_2)=%d\\).", a+b+c+d), f)
+		return w3L(kp, fmt.Sprintf("Para \\(A=uv^T\\) com \\(u=(%d,%d)\\) e \\(v=(%d,%d)\\), quanto é a soma das quatro entradas de A? (digite um número)", u1, u2, v1, v2), strconv.Itoa(a+b+c+d),
+			fmt.Sprintf("As entradas somam \\((u_1+u_2)(v_1+v_2)=%d\\).", a+b+c+d), f)
 	}
 }
 
@@ -542,15 +542,15 @@ func w3OuterProduct(kp int) generator.Problem {
 		i, j := w3LR(0, 2), w3LR(0, 2)
 		w3LI(f, "row", i+1)
 		w3LI(f, "col", j+1)
-		return w3L(kp, fmt.Sprintf("For \\(u=%s\\) and \\(v=%s\\), what is the (%d,%d) entry of \\(uv^T\\)? (enter a number)", w3LVec(u), w3LVec(v), i+1, j+1), strconv.Itoa(u[i]*v[j]),
-			fmt.Sprintf("The (i,j) entry of an outer product is \\(u_i v_j=(%d)(%d)=%d\\).", u[i], v[j], u[i]*v[j]), f)
+		return w3L(kp, fmt.Sprintf("Para \\(u=%s\\) e \\(v=%s\\), quanto é a entrada (%d,%d) de \\(uv^T\\)? (digite um número)", w3LVec(u), w3LVec(v), i+1, j+1), strconv.Itoa(u[i]*v[j]),
+			fmt.Sprintf("A entrada (i,j) de um produto externo é \\(u_i v_j=(%d)(%d)=%d\\).", u[i], v[j], u[i]*v[j]), f)
 	case 2:
 		dot := u[0]*v[0] + u[1]*v[1] + u[2]*v[2]
-		return w3L(kp, fmt.Sprintf("For \\(u=%s\\) and \\(v=%s\\), what is \\(\\operatorname{tr}(uv^T)\\)? (enter a number)", w3LVec(u), w3LVec(v)), strconv.Itoa(dot),
-			fmt.Sprintf("The trace of an outer product is \\(u\\cdot v=%d\\).", dot), f)
+		return w3L(kp, fmt.Sprintf("Para \\(u=%s\\) e \\(v=%s\\), quanto é \\(\\operatorname{tr}(uv^T)\\)? (digite um número)", w3LVec(u), w3LVec(v)), strconv.Itoa(dot),
+			fmt.Sprintf("O traço de um produto externo é \\(u\\cdot v=%d\\).", dot), f)
 	default:
-		return w3L(kp, fmt.Sprintf("For nonzero \\(u=%s\\) and \\(v=%s\\), what is \\(\\operatorname{rank}(uv^T)\\)? (enter a number)", w3LVec(u), w3LVec(v)), "1",
-			"Every nonzero outer product is a rank-one matrix.", f)
+		return w3L(kp, fmt.Sprintf("Para \\(u=%s\\) e \\(v=%s\\) não nulos, quanto é \\(\\operatorname{rank}(uv^T)\\)? (digite um número)", w3LVec(u), w3LVec(v)), "1",
+			"Todo produto externo não nulo é uma matriz de posto um.", f)
 	}
 }
 
@@ -567,14 +567,14 @@ func w3Hadamard(kp int) generator.Problem {
 		w3LI(f, "col", j+1)
 		valsA := [][]int{{a, b}, {c, d}}
 		valsB := [][]int{{e, f2}, {g, h}}
-		return w3L(kp, fmt.Sprintf("For \\(A=%s\\) and \\(B=%s\\), what is the (%d,%d) entry of the Hadamard product \\(A\\circ B\\)? (enter a number)", w3LMat(a, b, c, d), w3LMat(e, f2, g, h), i+1, j+1), strconv.Itoa(valsA[i][j]*valsB[i][j]),
-			fmt.Sprintf("The Hadamard product multiplies corresponding entries: \\((%d)(%d)=%d\\).", valsA[i][j], valsB[i][j], valsA[i][j]*valsB[i][j]), f)
+		return w3L(kp, fmt.Sprintf("Para \\(A=%s\\) e \\(B=%s\\), quanto é a entrada (%d,%d) do produto de Hadamard \\(A\\circ B\\)? (digite um número)", w3LMat(a, b, c, d), w3LMat(e, f2, g, h), i+1, j+1), strconv.Itoa(valsA[i][j]*valsB[i][j]),
+			fmt.Sprintf("O produto de Hadamard multiplica as entradas correspondentes: \\((%d)(%d)=%d\\).", valsA[i][j], valsB[i][j], valsA[i][j]*valsB[i][j]), f)
 	case 2:
-		return w3L(kp, fmt.Sprintf("For \\(A=%s\\) and \\(B=%s\\), what is \\(\\operatorname{tr}(A\\circ B)\\)? (enter a number)", w3LMat(a, b, c, d), w3LMat(e, f2, g, h)), strconv.Itoa(a*e+d*h),
-			fmt.Sprintf("Only diagonal entries contribute: \\((%d)(%d)+(%d)(%d)=%d\\).", a, e, d, h, a*e+d*h), f)
+		return w3L(kp, fmt.Sprintf("Para \\(A=%s\\) e \\(B=%s\\), quanto é \\(\\operatorname{tr}(A\\circ B)\\)? (digite um número)", w3LMat(a, b, c, d), w3LMat(e, f2, g, h)), strconv.Itoa(a*e+d*h),
+			fmt.Sprintf("Apenas as entradas diagonais contribuem: \\((%d)(%d)+(%d)(%d)=%d\\).", a, e, d, h, a*e+d*h), f)
 	default:
-		return w3L(kp, fmt.Sprintf("For \\(A=%s\\) and \\(B=%s\\), what is the sum of the four entries of \\(A\\circ B\\)? (enter a number)", w3LMat(a, b, c, d), w3LMat(e, f2, g, h)), strconv.Itoa(a*e+b*f2+c*g+d*h),
-			fmt.Sprintf("The entries of the Hadamard product are %d, %d, %d, %d; their sum is %d.", a*e, b*f2, c*g, d*h, a*e+b*f2+c*g+d*h), f)
+		return w3L(kp, fmt.Sprintf("Para \\(A=%s\\) e \\(B=%s\\), quanto é a soma das quatro entradas de \\(A\\circ B\\)? (digite um número)", w3LMat(a, b, c, d), w3LMat(e, f2, g, h)), strconv.Itoa(a*e+b*f2+c*g+d*h),
+			fmt.Sprintf("As entradas do produto de Hadamard são %d, %d, %d, %d; sua soma é %d.", a*e, b*f2, c*g, d*h, a*e+b*f2+c*g+d*h), f)
 	}
 }
 
@@ -586,14 +586,14 @@ func w3Kronecker(kp int) generator.Problem {
 	w3LSetMatrix(f, "B", e, f2, g, h)
 	switch kp {
 	case 1:
-		return w3L(kp, fmt.Sprintf("For \\(A=%s\\) and \\(B=%s\\), both 2x2, what is the dimension of the square matrix \\(A\\otimes B\\)? (enter a number)", w3LMat(a, b, c, d), w3LMat(e, f2, g, h)), "4",
-			"The Kronecker product of an \\(m\\times n\\) matrix and a \\(p\\times q\\) matrix has dimensions \\((mp)\\times(nq)\\), here 4x4.", f)
+		return w3L(kp, fmt.Sprintf("Para \\(A=%s\\) e \\(B=%s\\), ambas 2x2, qual é a dimensão da matriz quadrada \\(A\\otimes B\\)? (digite um número)", w3LMat(a, b, c, d), w3LMat(e, f2, g, h)), "4",
+			"O produto de Kronecker de uma matriz \\(m\\times n\\) e uma matriz \\(p\\times q\\) tem dimensões \\((mp)\\times(nq)\\), aqui 4x4.", f)
 	case 2:
-		return w3L(kp, fmt.Sprintf("For \\(A=%s\\) and \\(B=%s\\), what is the (1,1) entry of \\(A\\otimes B\\)? (enter a number)", w3LMat(a, b, c, d), w3LMat(e, f2, g, h)), strconv.Itoa(a*e),
-			fmt.Sprintf("The (1,1) entry is \\(a_{11}b_{11}=(%d)(%d)=%d\\).", a, e, a*e), f)
+		return w3L(kp, fmt.Sprintf("Para \\(A=%s\\) e \\(B=%s\\), qual é a entrada (1,1) de \\(A\\otimes B\\)? (digite um número)", w3LMat(a, b, c, d), w3LMat(e, f2, g, h)), strconv.Itoa(a*e),
+			fmt.Sprintf("A entrada (1,1) é \\(a_{11}b_{11}=(%d)(%d)=%d\\).", a, e, a*e), f)
 	default:
-		return w3L(kp, fmt.Sprintf("For \\(A=%s\\) and \\(B=%s\\), what is \\(\\operatorname{tr}(A\\otimes B)\\)? (enter a number)", w3LMat(a, b, c, d), w3LMat(e, f2, g, h)), strconv.Itoa((a+d)*(e+h)),
-			fmt.Sprintf("The trace of a Kronecker product is the product of traces: \\((%d)(%d)=%d\\).", a+d, e+h, (a+d)*(e+h)), f)
+		return w3L(kp, fmt.Sprintf("Para \\(A=%s\\) e \\(B=%s\\), qual é \\(\\operatorname{tr}(A\\otimes B)\\)? (digite um número)", w3LMat(a, b, c, d), w3LMat(e, f2, g, h)), strconv.Itoa((a+d)*(e+h)),
+			fmt.Sprintf("O traço de um produto de Kronecker é o produto dos traços: \\((%d)(%d)=%d\\).", a+d, e+h, (a+d)*(e+h)), f)
 	}
 }
 
@@ -609,14 +609,14 @@ func w3Vandermonde(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		det := (y - x) * (z - x) * (z - y)
-		return w3L(kp, fmt.Sprintf("For the Vandermonde matrix with nodes %d, %d and %d, what is its determinant? (enter a number)", x, y, z), strconv.Itoa(det),
-			fmt.Sprintf("The Vandermonde determinant is \\((y-x)(z-x)(z-y)=%d\\).", det), f)
+		return w3L(kp, fmt.Sprintf("Para a matriz de Vandermonde com nós %d, %d e %d, qual é o seu determinante? (digite um número)", x, y, z), strconv.Itoa(det),
+			fmt.Sprintf("O determinante de Vandermonde é \\((y-x)(z-x)(z-y)=%d\\).", det), f)
 	case 2:
-		return w3L(kp, fmt.Sprintf("For the Vandermonde matrix with nodes %d, %d and %d, what is the (2,3) entry? (enter a number)", x, y, z), strconv.Itoa(z*z),
-			fmt.Sprintf("Rows use powers 0,1,2. The (2,3) entry is \\(z^2=%d\\).", z*z), f)
+		return w3L(kp, fmt.Sprintf("Para a matriz de Vandermonde com nós %d, %d e %d, qual é a entrada (2,3)? (digite um número)", x, y, z), strconv.Itoa(z*z),
+			fmt.Sprintf("As linhas usam potências 0,1,2. A entrada (2,3) é \\(z^2=%d\\).", z*z), f)
 	default:
-		return w3L(kp, fmt.Sprintf("For the Vandermonde matrix with nodes %d, %d and %d (all distinct), what is its rank? (enter a number)", x, y, z), "3",
-			"Distinct nodes give a nonzero Vandermonde determinant, so the 3x3 matrix has rank 3.", f)
+		return w3L(kp, fmt.Sprintf("Para a matriz de Vandermonde com nós %d, %d e %d (todos distintos), qual é o seu posto? (digite um número)", x, y, z), "3",
+			"Nós distintos dão um determinante de Vandermonde não nulo, então a matriz 3x3 tem posto 3.", f)
 	}
 }
 
@@ -630,14 +630,14 @@ func w3Companion(kp int) generator.Problem {
 	w3LI(f, "c", c)
 	switch kp {
 	case 1:
-		return w3L(kp, fmt.Sprintf("For the companion matrix \\(C=%s\\), what is \\(\\det(C)\\)? (enter a number)", w3LMat(a, bb, cc, d)), strconv.Itoa(c),
-			fmt.Sprintf("The determinant of \\(\\begin{pmatrix}0&1\\\\-c&-b\\end{pmatrix}\\) is \\(c=%d\\).", c), f)
+		return w3L(kp, fmt.Sprintf("Para a matriz companheira \\(C=%s\\), qual é \\(\\det(C)\\)? (digite um número)", w3LMat(a, bb, cc, d)), strconv.Itoa(c),
+			fmt.Sprintf("O determinante de \\(\\begin{pmatrix}0&1\\\\-c&-b\\end{pmatrix}\\) é \\(c=%d\\).", c), f)
 	case 2:
-		return w3L(kp, fmt.Sprintf("For the companion matrix \\(C=%s\\), what is \\(\\operatorname{tr}(C)\\)? (enter a number)", w3LMat(a, bb, cc, d)), strconv.Itoa(-b),
-			fmt.Sprintf("The trace is \\(0+(-b)=%d\\).", -b), f)
+		return w3L(kp, fmt.Sprintf("Para a matriz companheira \\(C=%s\\), qual é \\(\\operatorname{tr}(C)\\)? (digite um número)", w3LMat(a, bb, cc, d)), strconv.Itoa(-b),
+			fmt.Sprintf("O traço é \\(0+(-b)=%d\\).", -b), f)
 	default:
-		return w3L(kp, fmt.Sprintf("The companion matrix \\(C=%s\\) has characteristic polynomial \\(\\lambda^2+b\\lambda+c\\). What is its constant term \\(c\\)? (enter a number)", w3LMat(a, bb, cc, d)), strconv.Itoa(c),
-			fmt.Sprintf("The constant term is the determinant, which is %d.", c), f)
+		return w3L(kp, fmt.Sprintf("A matriz companheira \\(C=%s\\) tem polinômio característico \\(\\lambda^2+b\\lambda+c\\). Qual é o seu termo constante \\(c\\)? (digite um número)", w3LMat(a, bb, cc, d)), strconv.Itoa(c),
+			fmt.Sprintf("O termo constante é o determinante, que é %d.", c), f)
 	}
 }
 
@@ -651,14 +651,14 @@ func w3Circulant(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		det := a*a*a + b*b*b + c*c*c - 3*a*b*c
-		return w3L(kp, fmt.Sprintf("For the circulant matrix with first row \\((a,b,c)=(%d,%d,%d)\\), what is its determinant? (enter a number)", a, b, c), strconv.Itoa(det),
-			fmt.Sprintf("A 3x3 circulant has determinant \\(a^3+b^3+c^3-3abc=%d\\).", det), f)
+		return w3L(kp, fmt.Sprintf("Para a matriz circulante com primeira linha \\((a,b,c)=(%d,%d,%d)\\), qual é o seu determinante? (digite um número)", a, b, c), strconv.Itoa(det),
+			fmt.Sprintf("Uma circulante 3x3 tem determinante \\(a^3+b^3+c^3-3abc=%d\\).", det), f)
 	case 2:
-		return w3L(kp, fmt.Sprintf("For the circulant matrix with first row \\((a,b,c)=(%d,%d,%d)\\), what is its trace? (enter a number)", a, b, c), strconv.Itoa(3*a),
-			fmt.Sprintf("Every diagonal entry of a circulant with first row \\((a,b,c)\\) is \\(a\\), so the trace is \\(3a=%d\\).", 3*a), f)
+		return w3L(kp, fmt.Sprintf("Para a matriz circulante com primeira linha \\((a,b,c)=(%d,%d,%d)\\), qual é o seu traço? (digite um número)", a, b, c), strconv.Itoa(3*a),
+			fmt.Sprintf("Toda entrada diagonal de uma circulante com primeira linha \\((a,b,c)\\) é \\(a\\), então o traço é \\(3a=%d\\).", 3*a), f)
 	default:
-		return w3L(kp, fmt.Sprintf("For the circulant matrix with first row \\((a,b,c)=(%d,%d,%d)\\), what is the (1,2) entry? (enter a number)", a, b, c), strconv.Itoa(b),
-			fmt.Sprintf("The first row is \\((a,b,c)\\), so the (1,2) entry is \\(b=%d\\).", b), f)
+		return w3L(kp, fmt.Sprintf("Para a matriz circulante com primeira linha \\((a,b,c)=(%d,%d,%d)\\), qual é a entrada (1,2)? (digite um número)", a, b, c), strconv.Itoa(b),
+			fmt.Sprintf("A primeira linha é \\((a,b,c)\\), então a entrada (1,2) é \\(b=%d\\).", b), f)
 	}
 }
 
@@ -679,11 +679,11 @@ func w3Householder(kp int) generator.Problem {
 		w3LI(f, "v1", v[0])
 		w3LI(f, "v2", v[1])
 		if kp == 2 {
-			return w3L(kp, fmt.Sprintf("For the Householder reflection defined by \\(v=(%d,%d)\\), what is \\(\\det(H)\\)? (enter a number)", v[0], v[1]), "-1",
-				"A Householder reflection is an orthogonal reflection, so its determinant is -1.", f)
+			return w3L(kp, fmt.Sprintf("Para a reflexão de Householder definida por \\(v=(%d,%d)\\), qual é \\(\\det(H)\\)? (digite um número)", v[0], v[1]), "-1",
+				"Uma reflexão de Householder é uma reflexão ortogonal, então seu determinante é -1.", f)
 		}
-		return w3L(kp, fmt.Sprintf("For the Householder reflection defined by \\(v=(%d,%d)\\), is \\(H\\) symmetric? Enter 1 for yes and 0 for no.", v[0], v[1]), "1",
-			"A Householder matrix is symmetric: \\(H^T=H\\). The answer is 1.", f)
+		return w3L(kp, fmt.Sprintf("Para a reflexão de Householder definida por \\(v=(%d,%d)\\), \\(H\\) é simétrica? Digite 1 para sim e 0 para não.", v[0], v[1]), "1",
+			"Uma matriz de Householder é simétrica: \\(H^T=H\\). A resposta é 1.", f)
 	}
 	// For the reflected-component family, keep v among the four directions
 	// whose Householder matrix has integer entries.
@@ -703,19 +703,19 @@ func w3Householder(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		ans := h11*x + h12*y
-		return w3L(kp, fmt.Sprintf("The Householder reflection for \\(v=(%d,%d)\\) is \\(H=%s\\). What is the first component of \\(H(x,y)\\) for \\((x,y)=(%d,%d)\\)? (enter a number)", v[0], v[1], w3LMat(h11, h12, h21, h22), x, y), strconv.Itoa(ans),
-			fmt.Sprintf("Multiply the first row of H by the vector: \\((%d)(%d)+(%d)(%d)=%d\\).", h11, x, h12, y, ans), f)
+		return w3L(kp, fmt.Sprintf("A reflexão de Householder para \\(v=(%d,%d)\\) é \\(H=%s\\). Qual é a primeira componente de \\(H(x,y)\\) para \\((x,y)=(%d,%d)\\)? (digite um número)", v[0], v[1], w3LMat(h11, h12, h21, h22), x, y), strconv.Itoa(ans),
+			fmt.Sprintf("Multiplique a primeira linha de H pelo vetor: \\((%d)(%d)+(%d)(%d)=%d\\).", h11, x, h12, y, ans), f)
 	case 2:
-		return w3L(kp, fmt.Sprintf("The Householder reflection for \\(v=(%d,%d)\\) is \\(H=%s\\). What is \\(\\det(H)\\)? (enter a number)", v[0], v[1], w3LMat(h11, h12, h21, h22)), strconv.Itoa(w3LDet(h11, h12, h21, h22)),
-			"A Householder reflection is an orthogonal reflection, so its determinant is -1.", f)
+		return w3L(kp, fmt.Sprintf("A reflexão de Householder para \\(v=(%d,%d)\\) é \\(H=%s\\). Qual é \\(\\det(H)\\)? (digite um número)", v[0], v[1], w3LMat(h11, h12, h21, h22)), strconv.Itoa(w3LDet(h11, h12, h21, h22)),
+			"Uma reflexão de Householder é uma reflexão ortogonal, então seu determinante é -1.", f)
 	default:
 		is := 1
 		if h12 != h21 {
 			is = 0
 		}
 		w3LI(f, "symmetric", is)
-		return w3L(kp, fmt.Sprintf("The Householder reflection for \\(v=(%d,%d)\\) is \\(H=%s\\). Is H symmetric? Enter 1 for yes and 0 for no.", v[0], v[1], w3LMat(h11, h12, h21, h22)), strconv.Itoa(is),
-			fmt.Sprintf("A Householder matrix is symmetric: \\(H^T=H\\). The answer is %d.", is), f)
+		return w3L(kp, fmt.Sprintf("A reflexão de Householder para \\(v=(%d,%d)\\) é \\(H=%s\\). H é simétrica? Digite 1 para sim e 0 para não.", v[0], v[1], w3LMat(h11, h12, h21, h22)), strconv.Itoa(is),
+			fmt.Sprintf("Uma matriz de Householder é simétrica: \\(H^T=H\\). A resposta é %d.", is), f)
 	}
 }
 
@@ -747,15 +747,15 @@ func w3Givens(kp int) generator.Problem {
 	g22 := g11
 	switch kp {
 	case 1:
-		return w3L(kp, fmt.Sprintf("For the Givens matrix \\(G=\\begin{pmatrix}%s&%s\\\\%s&%s\\end{pmatrix}\\), what is \\(\\det(G)\\)? (enter a number)", g11, g12, g21, g22), "1",
-			"A Givens rotation is an orthogonal rotation, so its determinant is 1.", f)
+		return w3L(kp, fmt.Sprintf("Para a matriz de Givens \\(G=\\begin{pmatrix}%s&%s\\\\%s&%s\\end{pmatrix}\\), qual é \\(\\det(G)\\)? (digite um número)", g11, g12, g21, g22), "1",
+			"Uma rotação de Givens é uma rotação ortogonal, então seu determinante é 1.", f)
 	case 2:
-		return w3L(kp, fmt.Sprintf("For the Givens matrix \\(G=\\begin{pmatrix}%s&%s\\\\%s&%s\\end{pmatrix}\\), what is the (2,1) entry of \\(%dG\\)? (enter a number)", g11, g12, g21, g22, k), strconv.Itoa(s),
-			fmt.Sprintf("Multiply every entry by %d: the (2,1) entry becomes \\(s=%d\\).", k, s), f)
+		return w3L(kp, fmt.Sprintf("Para a matriz de Givens \\(G=\\begin{pmatrix}%s&%s\\\\%s&%s\\end{pmatrix}\\), qual é a entrada (2,1) de \\(%dG\\)? (digite um número)", g11, g12, g21, g22, k), strconv.Itoa(s),
+			fmt.Sprintf("Multiplique cada entrada por %d: a entrada (2,1) se torna \\(s=%d\\).", k, s), f)
 	default:
 		ans := c*x - s*y
-		return w3L(kp, fmt.Sprintf("For the Givens rotation \\(G=\\begin{pmatrix}%s&%s\\\\%s&%s\\end{pmatrix}\\) and \\((x,y)=(%d,%d)\\), what is %d times the first component of \\(G(x,y)\\)? (enter a number)", g11, g12, g21, g22, x, y, k), strconv.Itoa(ans),
-			fmt.Sprintf("The first component is \\((%d)(%d)-(%d)(%d)\\) divided by %d, so %d times it is %d.", c, x, s, y, k, k, ans), f)
+		return w3L(kp, fmt.Sprintf("Para a rotação de Givens \\(G=\\begin{pmatrix}%s&%s\\\\%s&%s\\end{pmatrix}\\) e \\((x,y)=(%d,%d)\\), qual é %d vezes a primeira componente de \\(G(x,y)\\)? (digite um número)", g11, g12, g21, g22, x, y, k), strconv.Itoa(ans),
+			fmt.Sprintf("A primeira componente é \\((%d)(%d)-(%d)(%d)\\) dividida por %d, então %d vezes ela é %d.", c, x, s, y, k, k, ans), f)
 	}
 }
 
@@ -778,16 +778,16 @@ func w3DeterminantLemma(kp int) generator.Problem {
 	detNew := detA * (1 + scalar)
 	switch kp {
 	case 1:
-		return w3L(kp, fmt.Sprintf("For \\(A=\\operatorname{diag}(%d,%d)\\), \\(u=(%d,%d)\\) and \\(v=(%d,%d)\\), what is \\(v^T A^{-1}u\\)? (enter a number)", a, d, u1, u2, v1, v2), strconv.Itoa(scalar),
-			fmt.Sprintf("\\(A^{-1}=\\operatorname{diag}(1/%d,1/%d)\\), so the product is \\((%d)(%d)/(%d) + (%d)(%d)/(%d) = %d\\).", a, d, v1, u1, a, v2, u2, d, scalar), f)
+		return w3L(kp, fmt.Sprintf("Para \\(A=\\operatorname{diag}(%d,%d)\\), \\(u=(%d,%d)\\) e \\(v=(%d,%d)\\), qual é \\(v^T A^{-1}u\\)? (digite um número)", a, d, u1, u2, v1, v2), strconv.Itoa(scalar),
+			fmt.Sprintf("\\(A^{-1}=\\operatorname{diag}(1/%d,1/%d)\\), então o produto é \\((%d)(%d)/(%d) + (%d)(%d)/(%d) = %d\\).", a, d, v1, u1, a, v2, u2, d, scalar), f)
 	case 2:
-		return w3L(kp, fmt.Sprintf("For \\(A=\\operatorname{diag}(%d,%d)\\), \\(u=(%d,%d)\\) and \\(v=(%d,%d)\\), what is \\(\\det(A+uv^T)\\)? (enter a number)", a, d, u1, u2, v1, v2), strconv.Itoa(detNew),
-			fmt.Sprintf("The matrix determinant lemma gives \\(\\det(A)(1+v^TA^{-1}u)=%d\\cdot(1+(%d))=%d\\).", detA, scalar, detNew), f)
+		return w3L(kp, fmt.Sprintf("Para \\(A=\\operatorname{diag}(%d,%d)\\), \\(u=(%d,%d)\\) e \\(v=(%d,%d)\\), qual é \\(\\det(A+uv^T)\\)? (digite um número)", a, d, u1, u2, v1, v2), strconv.Itoa(detNew),
+			fmt.Sprintf("O lema do determinante de matrizes dá \\(\\det(A)(1+v^TA^{-1}u)=%d\\cdot(1+(%d))=%d\\).", detA, scalar, detNew), f)
 	default:
 		diff := detNew - detA
 		w3LI(f, "difference", diff)
-		return w3L(kp, fmt.Sprintf("For \\(A=\\operatorname{diag}(%d,%d)\\), \\(u=(%d,%d)\\) and \\(v=(%d,%d)\\), by how much does the determinant change when the rank-one term \\(uv^T\\) is added? (enter a number)", a, d, u1, u2, v1, v2), strconv.Itoa(diff),
-			fmt.Sprintf("The new determinant is %d and the old determinant is %d, so the change is %d.", detNew, detA, diff), f)
+		return w3L(kp, fmt.Sprintf("Para \\(A=\\operatorname{diag}(%d,%d)\\), \\(u=(%d,%d)\\) e \\(v=(%d,%d)\\), em quanto o determinante muda quando o termo de posto um \\(uv^T\\) é adicionado? (digite um número)", a, d, u1, u2, v1, v2), strconv.Itoa(diff),
+			fmt.Sprintf("O novo determinante é %d e o antigo determinante é %d, então a mudança é %d.", detNew, detA, diff), f)
 	}
 }
 

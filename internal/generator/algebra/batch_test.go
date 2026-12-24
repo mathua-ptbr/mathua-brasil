@@ -432,7 +432,7 @@ func TestBatchCubesCoverBothSigns(t *testing.T) {
 		p := sample(t, reg, "alg.factor.cubes", i)
 		kind := p.Facts["kind"]
 		seen[kind]++
-		if !strings.Contains(p.Question, "quadratic factor") {
+		if !strings.Contains(p.Question, "fator quadrático") {
 			t.Fatalf("%s: the question does not say which factor it wants", p.Question)
 		}
 		if p.Answer != p.Facts["quadratic"] {
@@ -715,13 +715,13 @@ func TestBatchConicClassesMatchTheEquations(t *testing.T) {
 		p := sample(t, reg, "alg.conic.classify", i)
 		class := ""
 		switch {
-		case strings.Contains(p.Question, "represent a circle"):
+		case strings.Contains(p.Question, "representam uma circunferência"):
 			class = "circle"
-		case strings.Contains(p.Question, "represent an ellipse"):
+		case strings.Contains(p.Question, "representam uma elipse"):
 			class = "ellipse"
-		case strings.Contains(p.Question, "represent a parabola"):
+		case strings.Contains(p.Question, "representam uma parábola"):
 			class = "parabola"
-		case strings.Contains(p.Question, "represent a hyperbola"):
+		case strings.Contains(p.Question, "representam uma hipérbole"):
 			class = "hyperbola"
 		}
 		if class == "" {

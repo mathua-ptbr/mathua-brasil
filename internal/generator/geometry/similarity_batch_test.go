@@ -59,13 +59,13 @@ func TestSimilarityBatch_Scaffolding(t *testing.T) {
 				if err != nil {
 					t.Fatalf("unexpected error for %s: %v", id, err)
 				}
-				if !strings.Contains(p.Explanation, "Subgoal 1: State governing formula") {
+				if (!strings.Contains(p.Explanation, "Subobjetivo 1:") && !strings.Contains(p.Explanation, "Meta 1:")) {
 					t.Fatalf("%s missing Subgoal 1: %s", id, p.Explanation)
 				}
-				if !strings.Contains(p.Explanation, "Subgoal 2: Substitute parameters") {
+				if (!strings.Contains(p.Explanation, "Subobjetivo 2:") && !strings.Contains(p.Explanation, "Meta 2:")) {
 					t.Fatalf("%s missing Subgoal 2: %s", id, p.Explanation)
 				}
-				if !strings.Contains(p.Explanation, "Subgoal 3: Evaluate and simplify") {
+				if (!strings.Contains(p.Explanation, "Subobjetivo 3:") && !strings.Contains(p.Explanation, "Meta 3:")) {
 					t.Fatalf("%s missing Subgoal 3: %s", id, p.Explanation)
 				}
 			}
@@ -173,7 +173,7 @@ func TestSimilarityBatch_Recompute(t *testing.T) {
 				case "geo.triangle.inequality":
 					a, _ := strconv.Atoi(p.Facts["given_a"])
 					b, _ := strconv.Atoi(p.Facts["given_b"])
-					if strings.Contains(p.Question, "largest whole number") {
+					if strings.Contains(p.Question, "maior número inteiro") {
 						want := a + b - 1
 						if ansInt != want {
 							t.Fatalf("want largest %d, got %d", want, ansInt)

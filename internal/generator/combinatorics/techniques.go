@@ -53,9 +53,9 @@ func (g *vandermondeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	r := 1 + pick(a+b)
 	v := choose(a+b, r)
 	return generator.Problem{
-		Question: fmt.Sprintf("Evaluate \\(\\sum_{i=0}^{%d} \\binom{%d}{i}\\binom{%d}{%d-i}\\), taking a binomial coefficient to be zero when its lower index falls outside \\(0 \\le i \\le n\\).", r, a, b, r),
+		Question: fmt.Sprintf("Calcule \\(\\sum_{i=0}^{%d} \\binom{%d}{i}\\binom{%d}{%d-i}\\), considerando um coeficiente binomial igual a zero quando seu índice inferior estiver fora de \\(0 \\le i \\le n\\).", r, a, b, r),
 		Answer:   fmt.Sprintf("%d", v),
-		Explanation: fmt.Sprintf("Vandermonde's identity evaluates the convolution of two binomial rows as a single one: the sum is C(%d+%d, %d) = C(%d, %d) = %d.",
+		Explanation: fmt.Sprintf("A identidade de Vandermonde avalia a convolução de duas linhas binomiais como uma única: a soma é C(%d+%d, %d) = C(%d, %d) = %d.",
 			a, b, r, a+b, r, v),
 		Facts: map[string]string{"value": fmt.Sprintf("%d", v)},
 	}
@@ -72,9 +72,9 @@ func (g *doubleCountingGen) Generate(ctx generator.GeneratorContext) generator.P
 		n := 2 + rand.Intn(29) // 2..30
 		value := 1 << uint(n-1)
 		return generator.Problem{
-			Question: fmt.Sprintf("How many of the subsets of a set with %d elements contain a particular one of those elements?", n),
+			Question: fmt.Sprintf("Quantos dos subconjuntos de um conjunto com %d elementos contêm um elemento específico entre esses?", n),
 			Answer:   fmt.Sprintf("%d", value),
-			Explanation: fmt.Sprintf("Every subset of the other %d elements can be extended by the fixed element, giving 2^%d = %d subsets. As a check, each of the %d elements lies in the same number of subsets, so double counting gives %d x %d pairs in total.",
+			Explanation: fmt.Sprintf("Todo subconjunto dos outros %d elementos pode ser estendido pelo elemento fixo, resultando em 2^%d = %d subconjuntos. Como verificação, cada um dos %d elementos pertence ao mesmo número de subconjuntos, então a contagem dupla dá %d x %d pares no total.",
 				n-1, n-1, value, n, n, value),
 			Facts:     map[string]string{"n": fmt.Sprintf("%d", n), "subsets": fmt.Sprintf("%d", value), "value": fmt.Sprintf("%d", value)},
 			KPOrdinal: kp,
@@ -84,9 +84,9 @@ func (g *doubleCountingGen) Generate(ctx generator.GeneratorContext) generator.P
 		k := 1 + rand.Intn(n-1)
 		value := choose(n-1, k-1)
 		return generator.Problem{
-			Question: fmt.Sprintf("How many %d-element subsets of a set with %d elements contain a particular one of those elements?", k, n),
+			Question: fmt.Sprintf("Quantos subconjuntos de %d elementos de um conjunto com %d elementos contêm um elemento específico entre esses?", k, n),
 			Answer:   fmt.Sprintf("%d", value),
-			Explanation: fmt.Sprintf("A %d-element subset that contains the fixed element is completed by choosing %d of the other %d elements, so the count is C(%d, %d) = %d.",
+			Explanation: fmt.Sprintf("Um subconjunto de %d elementos que contém o elemento fixo é completado escolhendo %d dos outros %d elementos, então a contagem é C(%d, %d) = %d.",
 				k, k-1, n-1, n-1, k-1, value),
 			Facts:     map[string]string{"n": fmt.Sprintf("%d", n), "k": fmt.Sprintf("%d", k), "value": fmt.Sprintf("%d", value)},
 			KPOrdinal: kp,
@@ -95,9 +95,9 @@ func (g *doubleCountingGen) Generate(ctx generator.GeneratorContext) generator.P
 		n := 1 + rand.Intn(24) // 1..24
 		value := n * (1 << uint(n-1))
 		return generator.Problem{
-			Question:    fmt.Sprintf("Sum the sizes of every subset of a set with %d elements. What is the total?", n),
+			Question:    fmt.Sprintf("Some os tamanhos de todos os subconjuntos de um conjunto com %d elementos. Qual é o total?", n),
 			Answer:      fmt.Sprintf("%d", value),
-			Explanation: fmt.Sprintf("Count the pairs (element, subset containing it) two ways. Each of the %d elements lies in 2^%d subsets, giving %d x %d = %d pairs, and each subset contributes its own size to the same total.", n, n-1, n, 1<<uint(n-1), value),
+			Explanation: fmt.Sprintf("Conte os pares (elemento, subconjunto que o contém) de duas maneiras. Cada um dos %d elementos pertence a 2^%d subconjuntos, resultando em %d x %d = %d pares, e cada subconjunto contribui com seu próprio tamanho para o mesmo total.", n, n-1, n, 1<<uint(n-1), value),
 			Facts:       map[string]string{"n": fmt.Sprintf("%d", n), "sum": fmt.Sprintf("%d", value), "value": fmt.Sprintf("%d", value)},
 			KPOrdinal:   kp,
 		}
@@ -115,9 +115,9 @@ func (g *surjectionGen) Generate(ctx generator.GeneratorContext) generator.Probl
 		m := n + 1 + rand.Intn(6)
 		total := ontoCount(m, n)
 		return generator.Problem{
-			Question: fmt.Sprintf("How many functions from a set with %d elements onto a set with %d elements are there?", m, n),
+			Question: fmt.Sprintf("Quantas funções sobrejetoras de um conjunto com %d elementos em um conjunto com %d elementos existem?", m, n),
 			Answer:   fmt.Sprintf("%d", total),
-			Explanation: fmt.Sprintf("All %d^%d functions, minus the ones missing at least one image: inclusion and exclusion over the %d images gives %d onto functions.",
+			Explanation: fmt.Sprintf("Todas as %d^%d funções, menos as que não atingem pelo menos uma imagem: inclusão e exclusão sobre as %d imagens dá %d funções sobrejetoras.",
 				n, m, n, total),
 			Facts:     map[string]string{"n": fmt.Sprintf("%d", n), "m": fmt.Sprintf("%d", m), "onto": fmt.Sprintf("%d", total), "value": fmt.Sprintf("%d", total)},
 			KPOrdinal: kp,
@@ -127,9 +127,9 @@ func (g *surjectionGen) Generate(ctx generator.GeneratorContext) generator.Probl
 		m := 2 + rand.Intn(7) // 2..8
 		value := pow(n-1, m)
 		return generator.Problem{
-			Question: fmt.Sprintf("How many functions from a set with %d elements to a set with %d elements miss one particular image?", m, n),
+			Question: fmt.Sprintf("Quantas funções de um conjunto com %d elementos em um conjunto com %d elementos não atingem uma imagem específica?", m, n),
 			Answer:   fmt.Sprintf("%d", value),
-			Explanation: fmt.Sprintf("Fixing one image as forbidden leaves %d images for each of the %d elements, so the count is %d^%d = %d.",
+			Explanation: fmt.Sprintf("Fixar uma imagem como proibida deixa %d imagens para cada um dos %d elementos, então a contagem é %d^%d = %d.",
 				n-1, m, n-1, m, value),
 			Facts:     map[string]string{"n": fmt.Sprintf("%d", n), "m": fmt.Sprintf("%d", m), "value": fmt.Sprintf("%d", value)},
 			KPOrdinal: kp,
@@ -139,9 +139,9 @@ func (g *surjectionGen) Generate(ctx generator.GeneratorContext) generator.Probl
 		m := 2 + rand.Intn(6) // 2..7
 		total := pow(n, m) - ontoCount(m, n)
 		return generator.Problem{
-			Question: fmt.Sprintf("How many functions from a set with %d elements to a set with %d elements are not onto?", m, n),
+			Question: fmt.Sprintf("Quantas funções de um conjunto com %d elementos em um conjunto com %d elementos não são sobrejetoras?", m, n),
 			Answer:   fmt.Sprintf("%d", total),
-			Explanation: fmt.Sprintf("There are %d^%d = %d functions in all and %d of them are onto, so %d - %d = %d are not onto.",
+			Explanation: fmt.Sprintf("Há %d^%d = %d funções no total e %d delas são sobrejetoras, então %d - %d = %d não são sobrejetoras.",
 				n, m, pow(n, m), ontoCount(m, n), pow(n, m), ontoCount(m, n), total),
 			Facts:     map[string]string{"n": fmt.Sprintf("%d", n), "m": fmt.Sprintf("%d", m), "value": fmt.Sprintf("%d", total)},
 			KPOrdinal: kp,
@@ -157,9 +157,9 @@ func (g *stirlingSecondGen) Generate(ctx generator.GeneratorContext) generator.P
 	k := 2 + pick(2) // 2 or 3 blocks
 	n := k + 1 + pick(2+int(ctx.Difficulty*4))
 	return generator.Problem{
-		Question: fmt.Sprintf("In how many ways can a set of %d distinct items be split into exactly %d non-empty groups, where the groups themselves are not labelled?", n, k),
+		Question: fmt.Sprintf("De quantas maneiras um conjunto de %d itens distintos pode ser dividido em exatamente %d grupos não vazios, em que os próprios grupos não são rotulados?", n, k),
 		Answer:   fmt.Sprintf("%d", stirling2(n, k)),
-		Explanation: fmt.Sprintf("That count is the Stirling number of the second kind S(%d, %d) = %d. One way to see it: there are %d onto assignments to %d labelled groups, and dividing by the %d! ways to label the groups removes the labelling.",
+		Explanation: fmt.Sprintf("Essa contagem é o número de Stirling de segunda espécie S(%d, %d) = %d. Uma forma de ver: há %d atribuições sobrejetoras para %d grupos rotulados, e dividir pelas %d! maneiras de rotular os grupos remove a rotulação.",
 			n, k, stirling2(n, k), ontoCount(n, k), k, k),
 		Facts: map[string]string{"S": fmt.Sprintf("%d", stirling2(n, k))},
 	}
@@ -179,23 +179,23 @@ func (g *bellGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	switch rand.Intn(3) {
 	case 0:
 		return generator.Problem{
-			Question:    fmt.Sprintf("In how many ways can a set of %d distinct items be split into non-empty groups, where the number of groups is not fixed and the groups are not labelled?", n),
+			Question:    fmt.Sprintf("De quantas maneiras um conjunto de %d itens distintos pode ser dividido em grupos não vazios, em que o número de grupos não é fixo e os grupos não são rotulados?", n),
 			Answer:      strconv.Itoa(b),
-			Explanation: fmt.Sprintf("That is the Bell number B(%d) = %d: sum the Stirling numbers S(%d, k) over every k from 1 to %d, which counts the same partitions split by how many groups they have.", n, b, n, n),
+			Explanation: fmt.Sprintf("Esse é o número de Bell B(%d) = %d: some os números de Stirling S(%d, k) para todo k de 1 a %d, o que conta as mesmas partições separadas por quantos grupos elas têm.", n, b, n, n),
 			Facts:       map[string]string{"B": strconv.Itoa(b), "n": strconv.Itoa(n)},
 		}
 	case 1:
 		return generator.Problem{
-			Question:    fmt.Sprintf("What is the Bell number B(%d), the number of partitions of a set with %d elements?", n, n),
+			Question:    fmt.Sprintf("Qual é o número de Bell B(%d), o número de partições de um conjunto com %d elementos?", n, n),
 			Answer:      strconv.Itoa(b),
-			Explanation: fmt.Sprintf("B(%d) = %d. The recurrence B(n+1) = sum over k of C(n,k) B(k) adds the block containing the (n+1)-th element, so the count grows faster than any polynomial.", n, b),
+			Explanation: fmt.Sprintf("B(%d) = %d. A recorrência B(n+1) = soma sobre k de C(n,k) B(k) adiciona o bloco que contém o (n+1)-ésimo elemento, então a contagem cresce mais rápido que qualquer polinômio.", n, b),
 			Facts:       map[string]string{"B": strconv.Itoa(b), "n": strconv.Itoa(n)},
 		}
 	default:
 		return generator.Problem{
-			Question:    fmt.Sprintf("A poem has %d lines. How many rhyme schemes are possible, counting schemes that match in pattern as the same?", n),
+			Question:    fmt.Sprintf("Um poema tem %d versos. Quantos esquemas de rima são possíveis, contando esquemas que coincidem no padrão como iguais?", n),
 			Answer:      strconv.Itoa(b),
-			Explanation: fmt.Sprintf("Each rhyme scheme is a partition of the %d line positions into rhyme classes, so the count is B(%d) = %d.", n, n, b),
+			Explanation: fmt.Sprintf("Cada esquema de rima é uma partição das %d posições de versos em classes de rima, então a contagem é B(%d) = %d.", n, n, b),
 			Facts:       map[string]string{"B": strconv.Itoa(b), "n": strconv.Itoa(n)},
 		}
 	}
@@ -232,9 +232,9 @@ func (g *integerPartitionGen) Generate(ctx generator.GeneratorContext) generator
 		n := 1 + rand.Intn(30) // 1..30
 		value := partitionNumber(n)
 		return generator.Problem{
-			Question: fmt.Sprintf("How many ways can %d be written as a sum of positive integers, if two sums that differ only in the order of their terms are the same?", n),
+			Question: fmt.Sprintf("De quantas maneiras %d pode ser escrito como uma soma de inteiros positivos, se duas somas que diferem apenas na ordem dos termos são iguais?", n),
 			Answer:   fmt.Sprintf("%d", value),
-			Explanation: fmt.Sprintf("That is the partition number p(%d) = %d. Unlike compositions, order is ignored, so 1+2 and 2+1 are one partition, which is why no closed form exists and the value is computed by the partition recurrence.",
+			Explanation: fmt.Sprintf("Esse é o número de partições p(%d) = %d. Diferentemente das composições, a ordem é ignorada, então 1+2 e 2+1 são uma única partição, e por isso não existe forma fechada e o valor é calculado pela recorrência de partições.",
 				n, value),
 			Facts:     map[string]string{"n": fmt.Sprintf("%d", n), "p": fmt.Sprintf("%d", value), "value": fmt.Sprintf("%d", value)},
 			KPOrdinal: kp,
@@ -244,9 +244,9 @@ func (g *integerPartitionGen) Generate(ctx generator.GeneratorContext) generator
 		k := 1 + rand.Intn(min(n, 10))
 		value := partitionsIntoExactly(n, k)
 		return generator.Problem{
-			Question: fmt.Sprintf("In how many ways can %d be written as a sum of exactly %d positive integers, if two sums that differ only in the order of their terms are the same?", n, k),
+			Question: fmt.Sprintf("De quantas maneiras %d pode ser escrito como uma soma de exatamente %d inteiros positivos, se duas somas que diferem apenas na ordem dos termos são iguais?", n, k),
 			Answer:   fmt.Sprintf("%d", value),
-			Explanation: fmt.Sprintf("That is p(%d, %d), the number of partitions of %d into exactly %d parts, which equals the number of partitions of %d - %d = %d into at most %d parts. The recurrence counts it as %d.",
+			Explanation: fmt.Sprintf("Esse é p(%d, %d), o número de partições de %d em exatamente %d partes, que é igual ao número de partições de %d - %d = %d em no máximo %d partes. A recorrência o conta como %d.",
 				n, k, n, k, n, k, n-k, k, value),
 			Facts:     map[string]string{"n": fmt.Sprintf("%d", n), "k": fmt.Sprintf("%d", k), "p": fmt.Sprintf("%d", value), "value": fmt.Sprintf("%d", value)},
 			KPOrdinal: kp,
@@ -255,9 +255,9 @@ func (g *integerPartitionGen) Generate(ctx generator.GeneratorContext) generator
 		n := 1 + rand.Intn(30) // 1..30
 		value := distinctPartitionNumber(n)
 		return generator.Problem{
-			Question: fmt.Sprintf("How many partitions of %d use distinct parts, that is no part appears twice?", n),
+			Question: fmt.Sprintf("Quantas partições de %d usam partes distintas, ou seja, nenhuma parte aparece duas vezes?", n),
 			Answer:   fmt.Sprintf("%d", value),
-			Explanation: fmt.Sprintf("Counting each part at most once gives q(%d) = %d. Euler's theorem says this equals the number of partitions of %d into odd parts, which is why the two counts agree.",
+			Explanation: fmt.Sprintf("Contar cada parte no máximo uma vez dá q(%d) = %d. O teorema de Euler diz que isso é igual ao número de partições de %d em partes ímpares, e por isso as duas contagens coincidem.",
 				n, value, n),
 			Facts:     map[string]string{"n": fmt.Sprintf("%d", n), "p": fmt.Sprintf("%d", value), "value": fmt.Sprintf("%d", value)},
 			KPOrdinal: kp,
@@ -316,9 +316,9 @@ func (g *latticePathGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	m := 1 + pick(2+int(ctx.Difficulty*3))
 	n := 1 + pick(2+int(ctx.Difficulty*3))
 	return generator.Problem{
-		Question: fmt.Sprintf("How many shortest paths run from \\((0,0)\\) to \\((%d,%d)\\) if each step moves one unit right or one unit up?", m, n),
+		Question: fmt.Sprintf("Quantos caminhos mais curtos vão de \\((0,0)\\) até \\((%d,%d)\\) se cada passo move uma unidade para a direita ou uma unidade para cima?", m, n),
 		Answer:   fmt.Sprintf("%d", choose(m+n, m)),
-		Explanation: fmt.Sprintf("A shortest path is a word of %d right steps and %d up steps, so choosing which of the %d positions hold the right steps counts them: C(%d, %d) = %d.",
+		Explanation: fmt.Sprintf("Um caminho mais curto é uma palavra de %d passos para a direita e %d passos para cima, então escolher quais das %d posições contêm os passos para a direita os conta: C(%d, %d) = %d.",
 			m, n, m+n, m+n, m, choose(m+n, m)),
 		Facts: map[string]string{"paths": fmt.Sprintf("%d", choose(m+n, m))},
 	}
@@ -333,9 +333,9 @@ func (g *compositionGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	n := k + 1 + pick(3+int(ctx.Difficulty*4))
 	v := choose(n-1, k-1)
 	return generator.Problem{
-		Question: fmt.Sprintf("How many ways can %d be written as a sum of exactly %d positive integers, if the order of the terms matters?", n, k),
+		Question: fmt.Sprintf("De quantas maneiras %d pode ser escrito como uma soma de exatamente %d inteiros positivos, se a ordem dos termos importa?", n, k),
 		Answer:   fmt.Sprintf("%d", v),
-		Explanation: fmt.Sprintf("Lay %d ones in a row; choosing %d of the %d gaps between them as the places to cut gives C(%d, %d) = %d ordered sums.",
+		Explanation: fmt.Sprintf("Coloque %d uns em uma fileira; escolher %d dos %d espaços entre eles como os lugares para cortar dá C(%d, %d) = %d somas ordenadas.",
 			n, k-1, n-1, n-1, k-1, v),
 		Facts: map[string]string{"compositions": fmt.Sprintf("%d", v)},
 	}

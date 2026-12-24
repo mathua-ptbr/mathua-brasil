@@ -55,9 +55,9 @@ func (g *w10bTapeGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	w10bI(facts, "total", total)
 	switch o {
 	case 1:
-		return w10bP(o, fmt.Sprintf("A tape diagram has %d equal units, and each unit is %d. What is the total?", a+b+c, unit), strconv.Itoa(total), fmt.Sprintf("Multiply the number of units by the unit value: %d x %d = %d.", a+b+c, unit, total), facts)
+		return w10bP(o, fmt.Sprintf("Um diagrama de barras tem %d unidades iguais, e cada unidade é %d. Qual é o total?", a+b+c, unit), strconv.Itoa(total), fmt.Sprintf("Multiplique o número de unidades pelo valor da unidade: %d x %d = %d.", a+b+c, unit, total), facts)
 	case 2:
-		return w10bP(o, fmt.Sprintf("A tape diagram has %d equal units and a total of %d. What is the value of one unit?", a+b+c, total), strconv.Itoa(unit), fmt.Sprintf("Divide the total by the number of units: %d / %d = %d.", total, a+b+c, unit), facts)
+		return w10bP(o, fmt.Sprintf("Um diagrama de barras tem %d unidades iguais e um total de %d. Qual é o valor de uma unidade?", a+b+c, total), strconv.Itoa(unit), fmt.Sprintf("Divida o total pelo número de unidades: %d / %d = %d.", total, a+b+c, unit), facts)
 	default:
 		x := 1 + rand.Intn(6)
 		y := 1 + rand.Intn(6)
@@ -67,7 +67,7 @@ func (g *w10bTapeGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		w10bI(facts, "b", y)
 		w10bI(facts, "c", z)
 		w10bI(facts, "total", t)
-		return w10bP(o, fmt.Sprintf("Three tape sections contain %d, %d and an unknown number of equal units. Each unit is %d and the total is %d. How many units are in the unknown section?", x, y, unit, t), strconv.Itoa(z), fmt.Sprintf("The total is %d units. Subtract the known sections: %d - %d - %d = %d.", t/unit, t/unit, x, y, z), facts)
+		return w10bP(o, fmt.Sprintf("Três seções de barras contêm %d, %d e um número desconhecido de unidades iguais. Cada unidade é %d e o total é %d. Quantas unidades há na seção desconhecida?", x, y, unit, t), strconv.Itoa(z), fmt.Sprintf("O total é %d unidades. Subtraia as seções conhecidas: %d - %d - %d = %d.", t/unit, t/unit, x, y, z), facts)
 	}
 }
 
@@ -86,12 +86,12 @@ func (g *w10bConstantGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	w10bI(facts, "x2", x2)
 	switch o {
 	case 1:
-		return w10bP(o, fmt.Sprintf("A proportional table contains the pair (%d, %d). What is the constant of proportionality?", x, y), strconv.Itoa(k), fmt.Sprintf("Divide y by x: %d / %d = %d.", y, x, k), facts)
+		return w10bP(o, fmt.Sprintf("Uma tabela proporcional contém o par (%d, %d). Qual é a constante de proporcionalidade?", x, y), strconv.Itoa(k), fmt.Sprintf("Divida y por x: %d / %d = %d.", y, x, k), facts)
 	case 2:
-		return w10bP(o, fmt.Sprintf("A proportional relationship has constant %d. What is y when x = %d?", k, x2), strconv.Itoa(k*x2), fmt.Sprintf("Multiply the constant by x: %d x %d = %d.", k, x2, k*x2), facts)
+		return w10bP(o, fmt.Sprintf("Uma relação proporcional tem constante %d. Qual é y quando x = %d?", k, x2), strconv.Itoa(k*x2), fmt.Sprintf("Multiplique a constante por x: %d x %d = %d.", k, x2, k*x2), facts)
 	default:
 		target := k * x2
-		return w10bP(o, fmt.Sprintf("A proportional relationship has constant %d. For which x is y = %d?", k, target), strconv.Itoa(x2), fmt.Sprintf("Divide y by the constant: %d / %d = %d.", target, k, x2), facts)
+		return w10bP(o, fmt.Sprintf("Uma relação proporcional tem constante %d. Para qual x temos y = %d?", k, target), strconv.Itoa(x2), fmt.Sprintf("Divida y pela constante: %d / %d = %d.", target, k, x2), facts)
 	}
 }
 
@@ -112,11 +112,11 @@ func (g *w10bPercentPointsGen) Generate(ctx generator.GeneratorContext) generato
 	w10bI(facts, "c", points)
 	switch o {
 	case 1:
-		return w10bP(o, fmt.Sprintf("A rate changes from %d%% to %d%%. What is the change in percentage points?", old, newer), strconv.Itoa(points), fmt.Sprintf("Subtract the old rate from the new rate: %d - %d = %d percentage points.", newer, old, points), facts)
+		return w10bP(o, fmt.Sprintf("Uma taxa muda de %d%% para %d%%. Qual é a variação em pontos percentuais?", old, newer), strconv.Itoa(points), fmt.Sprintf("Subtraia a taxa antiga da nova taxa: %d - %d = %d pontos percentuais.", newer, old, points), facts)
 	case 2:
-		return w10bP(o, fmt.Sprintf("A rate changes from %d%% to %d%%. What is the percent change in the rate itself?", old, newer), strconv.Itoa(points*100/old), fmt.Sprintf("The change is %d percentage points. Divide by the old rate and multiply by 100: %d / %d x 100 = %d%%.", points, points, old, points*100/old), facts)
+		return w10bP(o, fmt.Sprintf("Uma taxa muda de %d%% para %d%%. Qual é a variação percentual da própria taxa?", old, newer), strconv.Itoa(points*100/old), fmt.Sprintf("A variação é %d pontos percentuais. Divida pela taxa antiga e multiplique por 100: %d / %d x 100 = %d%%.", points, points, old, points*100/old), facts)
 	default:
-		return w10bP(o, fmt.Sprintf("A rate rises by %d percentage points to %d%%. What was the old rate?", step, newer), strconv.Itoa(old), fmt.Sprintf("Subtract the point change from the new rate: %d - %d = %d%%.", newer, step, old), facts)
+		return w10bP(o, fmt.Sprintf("Uma taxa sobe %d pontos percentuais e chega a %d%%. Qual era a taxa antiga?", step, newer), strconv.Itoa(old), fmt.Sprintf("Subtraia a variação em pontos da nova taxa: %d - %d = %d%%.", newer, step, old), facts)
 	}
 }
 
@@ -137,14 +137,14 @@ func (g *w10bSuccessiveGen) Generate(ctx generator.GeneratorContext) generator.P
 	w10bI(facts, "after2", after2)
 	switch o {
 	case 1:
-		return w10bP(o, fmt.Sprintf("A price of %d is increased by %d%% and then by another %d%%. What is the final price?", base, p1, p2), strconv.Itoa(after2), fmt.Sprintf("After the first increase the price is %d. After the second increase it is %d.", after1, after2), facts)
+		return w10bP(o, fmt.Sprintf("Um preço de %d é aumentado em %d%% e depois em mais %d%%. Qual é o preço final?", base, p1, p2), strconv.Itoa(after2), fmt.Sprintf("Após o primeiro aumento o preço é %d. Após o segundo aumento é %d.", after1, after2), facts)
 	case 2:
 		down := after1 * (100 - p2) / 100
 		facts["after2"] = strconv.Itoa(down)
-		return w10bP(o, fmt.Sprintf("A price of %d is increased by %d%% and then decreased by %d%%. What is the final price?", base, p1, p2), strconv.Itoa(down), fmt.Sprintf("After the increase the price is %d. A %d%% decrease leaves %d.", after1, p2, down), facts)
+		return w10bP(o, fmt.Sprintf("Um preço de %d é aumentado em %d%% e depois reduzido em %d%%. Qual é o preço final?", base, p1, p2), strconv.Itoa(down), fmt.Sprintf("Após o aumento o preço é %d. Uma redução de %d%% deixa %d.", after1, p2, down), facts)
 	default:
 		net := ((100+p1)*(100+p2) - 10000) / 100
-		return w10bP(o, fmt.Sprintf("A quantity is increased by %d%% and then by %d%%. What is the net percent change?", p1, p2), strconv.Itoa(net), fmt.Sprintf("The combined multiplier is %d/100 x %d/100, so the net change is %d%%.", 100+p1, 100+p2, net), facts)
+		return w10bP(o, fmt.Sprintf("Uma quantidade é aumentada em %d%% e depois em %d%%. Qual é a variação percentual líquida?", p1, p2), strconv.Itoa(net), fmt.Sprintf("O multiplicador combinado é %d/100 x %d/100, então a variação líquida é %d%%.", 100+p1, 100+p2, net), facts)
 	}
 }
 
@@ -161,11 +161,11 @@ func (g *w10bReverseGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	w10bI(facts, "c", whole)
 	switch o {
 	case 1:
-		return w10bP(o, fmt.Sprintf("%d is %d%% of what number?", part, p), strconv.Itoa(whole), fmt.Sprintf("Divide the part by the rate: %d / 0.%02d = %d.", part, p, whole), facts)
+		return w10bP(o, fmt.Sprintf("%d é %d%% de qual número?", part, p), strconv.Itoa(whole), fmt.Sprintf("Divida a parte pela taxa: %d / 0.%02d = %d.", part, p, whole), facts)
 	case 2:
-		return w10bP(o, fmt.Sprintf("What is %d%% of %d?", p, whole), strconv.Itoa(part), fmt.Sprintf("Multiply the whole by the rate: %d x %d/100 = %d.", whole, p, part), facts)
+		return w10bP(o, fmt.Sprintf("Quanto é %d%% de %d?", p, whole), strconv.Itoa(part), fmt.Sprintf("Multiplique o todo pela taxa: %d x %d/100 = %d.", whole, p, part), facts)
 	default:
-		return w10bP(o, fmt.Sprintf("%d is what percent of %d?", part, whole), strconv.Itoa(p), fmt.Sprintf("Divide the part by the whole and multiply by 100: %d / %d x 100 = %d%%.", part, whole, p), facts)
+		return w10bP(o, fmt.Sprintf("%d é quantos por cento de %d?", part, whole), strconv.Itoa(p), fmt.Sprintf("Divida a parte pelo todo e multiplique por 100: %d / %d x 100 = %d%%.", part, whole, p), facts)
 	}
 }
 
@@ -186,11 +186,11 @@ func (g *w10bDivDecimalGen) Generate(ctx generator.GeneratorContext) generator.P
 	facts["dividend"] = w10bDec(dividend)
 	switch o {
 	case 1:
-		return w10bP(o, fmt.Sprintf("Compute %s ÷ %s.", w10bDec(dividend), w10bDec(divisor)), strconv.Itoa(q), fmt.Sprintf("Multiply both numbers by 10 to remove the decimal: %d ÷ %d = %d.", dividendTenths, tenths, q), facts)
+		return w10bP(o, fmt.Sprintf("Calcule %s ÷ %s.", w10bDec(dividend), w10bDec(divisor)), strconv.Itoa(q), fmt.Sprintf("Multiplique os dois números por 10 para remover a vírgula decimal: %d ÷ %d = %d.", dividendTenths, tenths, q), facts)
 	case 2:
-		return w10bP(o, fmt.Sprintf("Rewrite %s ÷ %s by multiplying both numbers by 10. What is the new dividend?", w10bDec(dividend), w10bDec(divisor)), strconv.Itoa(dividendTenths), fmt.Sprintf("Multiplying the dividend by 10 gives %d.", dividendTenths), facts)
+		return w10bP(o, fmt.Sprintf("Reescreva %s ÷ %s multiplicando os dois números por 10. Qual é o novo dividendo?", w10bDec(dividend), w10bDec(divisor)), strconv.Itoa(dividendTenths), fmt.Sprintf("Multiplicar o dividendo por 10 dá %d.", dividendTenths), facts)
 	default:
-		return w10bP(o, fmt.Sprintf("A quotient is %d and the divisor is %s. What is the dividend?", q, w10bDec(divisor)), w10bDec(dividend), fmt.Sprintf("Multiply the quotient by the divisor: %d x %s = %s.", q, w10bDec(divisor), w10bDec(dividend)), facts)
+		return w10bP(o, fmt.Sprintf("Um quociente é %d e o divisor é %s. Qual é o dividendo?", q, w10bDec(divisor)), w10bDec(dividend), fmt.Sprintf("Multiplique o quociente pelo divisor: %d x %s = %s.", q, w10bDec(divisor), w10bDec(dividend)), facts)
 	}
 }
 
@@ -211,17 +211,17 @@ func (g *w10bEstimateGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		est := ea + eb
 		facts["estimate"] = w10bDec(est)
 		facts["exact"] = w10bDec(a + b)
-		return w10bP(o, fmt.Sprintf("Estimate %s + %s by rounding each number to the nearest whole number.", w10bDec(a), w10bDec(b)), w10bDec(est), fmt.Sprintf("Rounding gives %s + %s = %s.", w10bDec(ea), w10bDec(eb), w10bDec(est)), facts)
+		return w10bP(o, fmt.Sprintf("Estime %s + %s arredondando cada número para o inteiro mais próximo.", w10bDec(a), w10bDec(b)), w10bDec(est), fmt.Sprintf("O arredondamento dá %s + %s = %s.", w10bDec(ea), w10bDec(eb), w10bDec(est)), facts)
 	case 2:
 		est := ea * eb
 		facts["estimate"] = w10bDec(est)
 		facts["exact"] = w10bDec(a * b)
-		return w10bP(o, fmt.Sprintf("Estimate %s x %s by rounding each number to the nearest whole number.", w10bDec(a), w10bDec(b)), w10bDec(est), fmt.Sprintf("Rounding gives %s x %s = %s.", w10bDec(ea), w10bDec(eb), w10bDec(est)), facts)
+		return w10bP(o, fmt.Sprintf("Estime %s x %s arredondando cada número para o inteiro mais próximo.", w10bDec(a), w10bDec(b)), w10bDec(est), fmt.Sprintf("O arredondamento dá %s x %s = %s.", w10bDec(ea), w10bDec(eb), w10bDec(est)), facts)
 	default:
 		exact := a + b
 		facts["estimate"] = w10bDec(ea + eb)
 		facts["exact"] = w10bDec(exact)
-		return w10bP(o, fmt.Sprintf("What is the exact value of %s + %s?", w10bDec(a), w10bDec(b)), w10bDec(exact), fmt.Sprintf("Add the decimals: %s + %s = %s.", w10bDec(a), w10bDec(b), w10bDec(exact)), facts)
+		return w10bP(o, fmt.Sprintf("Qual é o valor exato de %s + %s?", w10bDec(a), w10bDec(b)), w10bDec(exact), fmt.Sprintf("Some os decimais: %s + %s = %s.", w10bDec(a), w10bDec(b), w10bDec(exact)), facts)
 	}
 }
 
@@ -246,13 +246,13 @@ func (g *w10bExpandedGen) Generate(ctx generator.GeneratorContext) generator.Pro
 			val = float64(hundredths) / 100
 		}
 		facts["asked"] = asked
-		return w10bP(o, fmt.Sprintf("What is the place value of the digit in the %s place of %d.%02d?", asked, h*100+t*10+u, tenths*10+hundredths), w10bDec(val), fmt.Sprintf("The %s digit contributes %s to the number.", asked, w10bDec(val)), facts)
+		return w10bP(o, fmt.Sprintf("Qual é o valor posicional do algarismo na casa dos %s de %d.%02d?", asked, h*100+t*10+u, tenths*10+hundredths), w10bDec(val), fmt.Sprintf("O algarismo dos %s contribui com %s para o número.", asked, w10bDec(val)), facts)
 	case 2:
 		val := float64(h*10000+t*1000+u*100+tenths*10+hundredths) / 100
-		return w10bP(o, fmt.Sprintf("Write %d.%02d as the sum of its place values. What is the sum?", h*100+t*10+u, tenths*10+hundredths), w10bDec(val), fmt.Sprintf("The place values add to %s.", w10bDec(val)), facts)
+		return w10bP(o, fmt.Sprintf("Escreva %d.%02d como a soma de seus valores posicionais. Qual é a soma?", h*100+t*10+u, tenths*10+hundredths), w10bDec(val), fmt.Sprintf("Os valores posicionais somam %s.", w10bDec(val)), facts)
 	default:
 		missing := float64(hundredths) / 100
-		return w10bP(o, fmt.Sprintf("The number %d.%02d is built from place values. What value does the hundredths digit contribute?", h*100+t*10+u, tenths*10+hundredths), w10bDec(missing), fmt.Sprintf("The hundredths digit contributes %s.", w10bDec(missing)), facts)
+		return w10bP(o, fmt.Sprintf("O número %d.%02d é formado por valores posicionais. Qual valor o algarismo dos centésimos contribui?", h*100+t*10+u, tenths*10+hundredths), w10bDec(missing), fmt.Sprintf("O algarismo dos centésimos contribui com %s.", w10bDec(missing)), facts)
 	}
 }
 
@@ -272,11 +272,11 @@ func (g *w10bTwoVariablesGen) Generate(ctx generator.GeneratorContext) generator
 	w10bI(facts, "value", val)
 	switch o {
 	case 1:
-		return w10bP(o, fmt.Sprintf("Evaluate %dx + %dy when x = %d and y = %d.", a, b, x, y), strconv.Itoa(a*x+b*y), fmt.Sprintf("Substitute: %d(%d) + %d(%d) = %d.", a, x, b, y, a*x+b*y), facts)
+		return w10bP(o, fmt.Sprintf("Calcule o valor de %dx + %dy quando x = %d e y = %d.", a, b, x, y), strconv.Itoa(a*x+b*y), fmt.Sprintf("Substitua: %d(%d) + %d(%d) = %d.", a, x, b, y, a*x+b*y), facts)
 	case 2:
-		return w10bP(o, fmt.Sprintf("Evaluate %dx + %dy + %d when x = %d and y = %d.", a, b, c, x, y), strconv.Itoa(val), fmt.Sprintf("Substitute and add: %d + %d = %d.", a*x+b*y, c, val), facts)
+		return w10bP(o, fmt.Sprintf("Calcule o valor de %dx + %dy + %d quando x = %d e y = %d.", a, b, c, x, y), strconv.Itoa(val), fmt.Sprintf("Substitua e some: %d + %d = %d.", a*x+b*y, c, val), facts)
 	default:
-		return w10bP(o, fmt.Sprintf("For %dx + %dy + %d = %d and y = %d, what is x?", a, b, c, val, y), strconv.Itoa(x), fmt.Sprintf("Subtract the known terms: %d - %d - %d = %d. Divide by %d to get x = %d.", val, b*y, c, a*x, a, x), facts)
+		return w10bP(o, fmt.Sprintf("Para %dx + %dy + %d = %d e y = %d, qual é o valor de x?", a, b, c, val, y), strconv.Itoa(x), fmt.Sprintf("Subtraia os termos conhecidos: %d - %d - %d = %d. Divida por %d para obter x = %d.", val, b*y, c, a*x, a, x), facts)
 	}
 }
 
@@ -291,15 +291,15 @@ func (g *w10bCoefficientGen) Generate(ctx generator.GeneratorContext) generator.
 	w10bI(facts, "c", c)
 	switch o {
 	case 1:
-		return w10bP(o, fmt.Sprintf("Simplify the coefficient of x in %dx + %dx + %d. What is the coefficient?", a, b, c), strconv.Itoa(a+b), fmt.Sprintf("Add the like terms: %d + %d = %d, so the coefficient is %d.", a, b, a+b, a+b), facts)
+		return w10bP(o, fmt.Sprintf("Simplifique o coeficiente de x em %dx + %dx + %d. Qual é o coeficiente?", a, b, c), strconv.Itoa(a+b), fmt.Sprintf("Some os termos semelhantes: %d + %d = %d, então o coeficiente é %d.", a, b, a+b, a+b), facts)
 	case 2:
-		return w10bP(o, fmt.Sprintf("In the expression %dx + %dx + %d, what is the constant term?", a, b, c), strconv.Itoa(c), fmt.Sprintf("The constant term is the term without x: %d.", c), facts)
+		return w10bP(o, fmt.Sprintf("Na expressão %dx + %dx + %d, qual é o termo constante?", a, b, c), strconv.Itoa(c), fmt.Sprintf("O termo constante é o termo sem x: %d.", c), facts)
 	default:
 		terms := 2
 		if c == 0 {
 			terms = 1
 		}
-		return w10bP(o, fmt.Sprintf("After combining like terms, how many terms does %dx + %dx + %d have?", a, b, c), strconv.Itoa(terms), fmt.Sprintf("The x terms combine into one term and the constant is %d, giving %d term(s).", c, terms), facts)
+		return w10bP(o, fmt.Sprintf("Após reduzir os termos semelhantes, quantos termos tem %dx + %dx + %d?", a, b, c), strconv.Itoa(terms), fmt.Sprintf("Os termos com x se combinam em um único termo e a constante é %d, resultando em %d termo(s).", c, terms), facts)
 	}
 }
 
@@ -316,11 +316,11 @@ func (g *w10bDistributeSimplifyGen) Generate(ctx generator.GeneratorContext) gen
 	w10bI(facts, "x", x)
 	switch o {
 	case 1:
-		return w10bP(o, fmt.Sprintf("Distribute %d(x + %d) + %d. What is the coefficient of x?", a, b, c), strconv.Itoa(a), fmt.Sprintf("The x term is %dx, so the coefficient is %d.", a, a), facts)
+		return w10bP(o, fmt.Sprintf("Aplique a propriedade distributiva em %d(x + %d) + %d. Qual é o coeficiente de x?", a, b, c), strconv.Itoa(a), fmt.Sprintf("O termo com x é %dx, então o coeficiente é %d.", a, a), facts)
 	case 2:
-		return w10bP(o, fmt.Sprintf("Distribute %d(x + %d) + %d. What is the constant term?", a, b, c), strconv.Itoa(a*b+c), fmt.Sprintf("Multiply %d by %d and add %d: %d + %d = %d.", a, b, c, a*b, c, a*b+c), facts)
+		return w10bP(o, fmt.Sprintf("Aplique a propriedade distributiva em %d(x + %d) + %d. Qual é o termo constante?", a, b, c), strconv.Itoa(a*b+c), fmt.Sprintf("Multiplique %d por %d e some %d: %d + %d = %d.", a, b, c, a*b, c, a*b+c), facts)
 	default:
-		return w10bP(o, fmt.Sprintf("Evaluate %d(x + %d) + %d at x = %d.", a, b, c, x), strconv.Itoa(a*(x+b)+c), fmt.Sprintf("First x + %d = %d. Then %d x %d + %d = %d.", b, x+b, a, x+b, c, a*(x+b)+c), facts)
+		return w10bP(o, fmt.Sprintf("Calcule o valor de %d(x + %d) + %d em x = %d.", a, b, c, x), strconv.Itoa(a*(x+b)+c), fmt.Sprintf("Primeiro x + %d = %d. Depois %d x %d + %d = %d.", b, x+b, a, x+b, c, a*(x+b)+c), facts)
 	}
 }
 
@@ -344,11 +344,11 @@ func (g *w10bCheckGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	w10bI(facts, "lhs", lhs)
 	switch o {
 	case 1:
-		return w10bP(o, fmt.Sprintf("To check whether x = %d solves %dx + %d = %d, what is the value of the left side?", proposed, a, b, c), strconv.Itoa(lhs), fmt.Sprintf("Substitute x = %d: %d(%d) + %d = %d.", proposed, a, proposed, b, lhs), facts)
+		return w10bP(o, fmt.Sprintf("Para verificar se x = %d resolve %dx + %d = %d, qual é o valor do lado esquerdo?", proposed, a, b, c), strconv.Itoa(lhs), fmt.Sprintf("Substitua x = %d: %d(%d) + %d = %d.", proposed, a, proposed, b, lhs), facts)
 	case 2:
-		return w10bP(o, fmt.Sprintf("For %dx + %d = %d and a proposed solution x = %d, what is left side minus right side?", a, b, c, proposed), strconv.Itoa(lhs-c), fmt.Sprintf("The left side is %d and the right side is %d, so the difference is %d.", lhs, c, lhs-c), facts)
+		return w10bP(o, fmt.Sprintf("Para %dx + %d = %d e uma solução proposta x = %d, qual é o lado esquerdo menos o lado direito?", a, b, c, proposed), strconv.Itoa(lhs-c), fmt.Sprintf("O lado esquerdo é %d e o lado direito é %d, então a diferença é %d.", lhs, c, lhs-c), facts)
 	default:
-		return w10bP(o, fmt.Sprintf("Solve %dx + %d = %d for x.", a, b, c), strconv.Itoa(x), fmt.Sprintf("Subtract %d from both sides to get %d, then divide by %d to get %d.", b, a*x, a, x), facts)
+		return w10bP(o, fmt.Sprintf("Resolva %dx + %d = %d para x.", a, b, c), strconv.Itoa(x), fmt.Sprintf("Subtraia %d de ambos os lados para obter %d, depois divida por %d para obter %d.", b, a*x, a, x), facts)
 	}
 }
 
@@ -363,12 +363,12 @@ func (g *w10bTimeGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	w10bI(facts, "c", m)
 	switch o {
 	case 1:
-		return w10bP(o, fmt.Sprintf("How many minutes are in %d hours and %d minutes?", h, m), strconv.Itoa(60*h+m), fmt.Sprintf("Each hour has 60 minutes: 60 x %d + %d = %d.", h, m, 60*h+m), facts)
+		return w10bP(o, fmt.Sprintf("Quantos minutos há em %d horas e %d minutos?", h, m), strconv.Itoa(60*h+m), fmt.Sprintf("Cada hora tem 60 minutos: 60 x %d + %d = %d.", h, m, 60*h+m), facts)
 	case 2:
 		total := 60*h + m
-		return w10bP(o, fmt.Sprintf("How many seconds are in %d minutes?", total), strconv.Itoa(60*total), fmt.Sprintf("Multiply by 60: %d x 60 = %d.", total, 60*total), facts)
+		return w10bP(o, fmt.Sprintf("Quantos segundos há em %d minutos?", total), strconv.Itoa(60*total), fmt.Sprintf("Multiplique por 60: %d x 60 = %d.", total, 60*total), facts)
 	default:
-		return w10bP(o, fmt.Sprintf("An event starts at %d:%02d and lasts %d minutes. How many minutes after midnight does it end?", h, m, 45), strconv.Itoa(60*h+m+45), fmt.Sprintf("Convert the start to minutes, %d, and add 45 to get %d.", 60*h+m, 60*h+m+45), facts)
+		return w10bP(o, fmt.Sprintf("Um evento começa às %d:%02d e dura %d minutos. Quantos minutos após a meia-noite ele termina?", h, m, 45), strconv.Itoa(60*h+m+45), fmt.Sprintf("Converta o início para minutos, %d, e some 45 para obter %d.", 60*h+m, 60*h+m+45), facts)
 	}
 }
 
@@ -399,15 +399,15 @@ func (g *w10bPrecisionGen) Generate(ctx generator.GeneratorContext) generator.Pr
 			digits = 1
 		}
 		w10bI(facts, "digits", digits)
-		return w10bP(o, fmt.Sprintf("How many significant digits are in %s?", s), strconv.Itoa(digits), fmt.Sprintf("Count from the first nonzero digit through the final digit: %d significant digits.", digits), facts)
+		return w10bP(o, fmt.Sprintf("Quantos algarismos significativos há em %s?", s), strconv.Itoa(digits), fmt.Sprintf("Conte do primeiro algarismo diferente de zero até o último algarismo: %d algarismos significativos.", digits), facts)
 	case 2:
 		rounded := float64(int(a*10+0.5)) / 10
-		return w10bP(o, fmt.Sprintf("Round %s to the nearest tenth.", w10bDec(a)), w10bDec(rounded), fmt.Sprintf("The hundredths digit decides the rounding, giving %s.", w10bDec(rounded)), facts)
+		return w10bP(o, fmt.Sprintf("Arredonde %s para o décimo mais próximo.", w10bDec(a)), w10bDec(rounded), fmt.Sprintf("O algarismo dos centésimos decide o arredondamento, resultando em %s.", w10bDec(rounded)), facts)
 	default:
 		diff := a - b
 		if diff < 0 {
 			diff = -diff
 		}
-		return w10bP(o, fmt.Sprintf("What is the difference between the two measurements %s and %s?", w10bDec(a), w10bDec(b)), w10bDec(diff), fmt.Sprintf("Subtract the smaller measurement from the larger: %s.", w10bDec(diff)), facts)
+		return w10bP(o, fmt.Sprintf("Qual é a diferença entre as duas medidas %s e %s?", w10bDec(a), w10bDec(b)), w10bDec(diff), fmt.Sprintf("Subtraia a medida menor da maior: %s.", w10bDec(diff)), facts)
 	}
 }

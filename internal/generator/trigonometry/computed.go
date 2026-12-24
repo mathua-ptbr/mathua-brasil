@@ -88,15 +88,15 @@ func (g *coterminalGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	turns := 1 + rand.Intn(3+int(ctx.Difficulty*3))
 	base := 1 + rand.Intn(359)
 	angle := base + 360*turns
-	dir := "positive"
+	dir := "positivo"
 	if rand.Intn(2) == 0 {
 		angle = base - 360*turns
-		dir = "negative"
+		dir = "negativo"
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("Find the angle in \\([0^{\\circ}, 360^{\\circ})\\) that is coterminal with \\(%d^{\\circ}\\).", angle),
+		Question: fmt.Sprintf("Encontre o ângulo em \\([0^{\\circ}, 360^{\\circ})\\) que é côngruo a \\(%d^{\\circ}\\).", angle),
 		Answer:   strconv.Itoa(base),
-		Explanation: fmt.Sprintf("A %s angle of %d degrees and %d degrees differ by %d full turns, and coterminal angles differ by whole turns. Adding or subtracting \\(360^{\\circ}\\) repeatedly leaves %d\\(^{\\circ}\\) in the first turn, so that is the coterminal angle.",
+		Explanation: fmt.Sprintf("Um ângulo %s de %d graus e %d graus diferem por %d voltas completas, e arcos côngruos diferem por voltas inteiras. Somar ou subtrair \\(360^{\\circ}\\) repetidamente deixa %d\\(^{\\circ}\\) na primeira volta, então esse é o ângulo côngruo.",
 			dir, angle, base, turns, base),
 		Facts: map[string]string{
 			"value": strconv.Itoa(base),
@@ -116,9 +116,9 @@ func (g *quadrantGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	}
 	q := angle/90 + 1
 	return generator.Problem{
-		Question: fmt.Sprintf("In which quadrant does an angle of \\(%d^{\\circ}\\) terminate? Answer 1, 2, 3 or 4.", angle),
+		Question: fmt.Sprintf("Em qual quadrante termina um ângulo de \\(%d^{\\circ}\\)? Responda 1, 2, 3 ou 4.", angle),
 		Answer:   strconv.Itoa(q),
-		Explanation: fmt.Sprintf("The quadrant boundaries are the multiples of 90 degrees, and %d degrees lies between %d and %d, which is quadrant %d. The angle is measured counterclockwise from the positive x-axis, so the first quadrant spans 0 to 90 degrees and each next quadrant adds another 90.",
+		Explanation: fmt.Sprintf("Os limites dos quadrantes são os múltiplos de 90 graus, e %d graus está entre %d e %d, que é o quadrante %d. O ângulo é medido no sentido anti-horário a partir do eixo x positivo, então o primeiro quadrante vai de 0 a 90 graus e cada quadrante seguinte acrescenta mais 90.",
 			angle, (q-1)*90, q*90, q),
 		Facts: map[string]string{"value": strconv.Itoa(q), "angle": strconv.Itoa(angle)},
 	}
@@ -139,9 +139,9 @@ func (g *arcLengthGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	n := k * t
 	frac := piFrac(k, m)
 	return generator.Problem{
-		Question: fmt.Sprintf("A circle has radius %d. A central angle of \\(%s\\) subtends an arc. What is the arc length, written as a multiple of \\(\\pi\\)?", r, frac),
+		Question: fmt.Sprintf("Um círculo tem raio %d. Um ângulo central de \\(%s\\) subentende um arco. Qual é o comprimento do arco, escrito como múltiplo de \\(\\pi\\)?", r, frac),
 		Answer:   strconv.Itoa(n),
-		Explanation: fmt.Sprintf("Arc length is \\(s = r\\theta\\), and in radians that is the radius times the angle. Here \\(s = %d \\times %s = %d\\pi\\), so the arc length is \\(%d\\pi\\) and the multiplier is %d. Radians are the unit that makes this formula free of a conversion factor, which is why arc length is stated in radians and not degrees.",
+		Explanation: fmt.Sprintf("O comprimento do arco é \\(s = r\\theta\\), e em radianos isso é o raio vezes o ângulo. Aqui \\(s = %d \\times %s = %d\\pi\\), então o comprimento do arco é \\(%d\\pi\\) e o multiplicador é %d. O radiano é a unidade que faz essa fórmula não ter fator de conversão, por isso o comprimento de arco é dado em radianos e não em graus.",
 			r, frac, n, n, n),
 		Facts: map[string]string{"value": strconv.Itoa(n), "r": strconv.Itoa(r), "num": strconv.Itoa(k), "den": strconv.Itoa(m), "frac": frac},
 	}
@@ -162,9 +162,9 @@ func (g *sectorAreaGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	n := (m / 2) * t * t * k // A = (1/2) r^2 (k pi / m) = m t^2 k pi / 2
 	frac := piFrac(k, m)
 	return generator.Problem{
-		Question: fmt.Sprintf("A circle has radius %d. A sector has central angle \\(%s\\). What is the sector's area, written as a multiple of \\(\\pi\\)?", r, frac),
+		Question: fmt.Sprintf("Um círculo tem raio %d. Um setor tem ângulo central \\(%s\\). Qual é a área do setor, escrita como múltiplo de \\(\\pi\\)?", r, frac),
 		Answer:   strconv.Itoa(n),
-		Explanation: fmt.Sprintf("Sector area is half the radius squared times the angle in radians: \\(A = \\tfrac{1}{2} r^2 \\theta\\). Here \\(A = \\tfrac{1}{2}(%d)^2 \\cdot %s = %d\\pi\\), so the multiplier is %d. The factor of one half is the same one that makes a triangle half its bounding rectangle, and the whole circle is the special case where the angle is \\(2\\pi\\) and the area is \\(\\pi r^2\\).",
+		Explanation: fmt.Sprintf("A área do setor é metade do raio ao quadrado vezes o ângulo em radianos: \\(A = \\tfrac{1}{2} r^2 \\theta\\). Aqui \\(A = \\tfrac{1}{2}(%d)^2 \\cdot %s = %d\\pi\\), então o multiplicador é %d. O fator um meio é o mesmo que faz um triângulo ser metade do retângulo que o contém, e o círculo inteiro é o caso especial em que o ângulo é \\(2\\pi\\) e a área é \\(\\pi r^2\\).",
 			r, frac, n, n),
 		Facts: map[string]string{"value": strconv.Itoa(n), "r": strconv.Itoa(r), "num": strconv.Itoa(k), "den": strconv.Itoa(m), "frac": frac},
 	}
@@ -182,9 +182,9 @@ func (g *doubleAngleGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		den := tr.hyp * tr.hyp
 		d := gcd(num, den)
 		return generator.Problem{
-			Question: fmt.Sprintf("If \\(\\sin\\theta = %d/%d\\) and \\(\\theta\\) is acute, what is \\(\\sin(2\\theta)\\), as a fraction?", tr.opp, tr.hyp),
+			Question: fmt.Sprintf("Se \\(\\sin\\theta = %d/%d\\) e \\(\\theta\\) é agudo, qual é \\(\\sin(2\\theta)\\), como fração?", tr.opp, tr.hyp),
 			Answer:   fmt.Sprintf("%d/%d", num/d, den/d),
-			Explanation: fmt.Sprintf("The double-angle formula is \\(\\sin(2\\theta) = 2\\sin\\theta\\cos\\theta\\). The opposite side is %d and the hypotenuse is %d, so the adjacent side is %d and \\(\\cos\\theta = %d/%d\\). Then \\(\\sin(2\\theta) = 2 \\cdot %d/%d \\cdot %d/%d = %d/%d\\). Because \\(\\theta\\) is acute both ratios are positive, which fixes the sign of the product.",
+			Explanation: fmt.Sprintf("A fórmula do arco duplo é \\(\\sin(2\\theta) = 2\\sin\\theta\\cos\\theta\\). O cateto oposto é %d e a hipotenusa é %d, então o cateto adjacente é %d e \\(\\cos\\theta = %d/%d\\). Então \\(\\sin(2\\theta) = 2 \\cdot %d/%d \\cdot %d/%d = %d/%d\\). Como \\(\\theta\\) é agudo, ambas as razões são positivas, o que fixa o sinal do produto.",
 				tr.opp, tr.hyp, tr.adj, tr.adj, tr.hyp, tr.opp, tr.hyp, tr.adj, tr.hyp, num/d, den/d),
 			Facts: map[string]string{"num": strconv.Itoa(num / d), "den": strconv.Itoa(den / d), "sin_num": strconv.Itoa(tr.opp), "sin_den": strconv.Itoa(tr.hyp)},
 		}
@@ -200,9 +200,9 @@ func (g *doubleAngleGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	d := gcd(cn, den)
 	cn, den = cn/d, den/d
 	return generator.Problem{
-		Question: fmt.Sprintf("If \\(\\sin\\theta = %d/%d\\) and \\(\\theta\\) is acute, what is \\(\\cos(2\\theta)\\), as a fraction?", tr.opp, tr.hyp),
+		Question: fmt.Sprintf("Se \\(\\sin\\theta = %d/%d\\) e \\(\\theta\\) é agudo, qual é \\(\\cos(2\\theta)\\), como fração?", tr.opp, tr.hyp),
 		Answer:   fmt.Sprintf("%s%d/%d", sign, cn, den),
-		Explanation: fmt.Sprintf("The double-angle formula is \\(\\cos(2\\theta) = \\cos^2\\theta - \\sin^2\\theta\\). With opposite %d and hypotenuse %d the adjacent side is %d, so \\(\\cos\\theta = %d/%d\\). Then \\(\\cos(2\\theta) = %d/%d - %d/%d = %s%d/%d\\). The sign follows from the formula rather than from the acute angle: doubling can carry \\(2\\theta\\) past 90 degrees, where the cosine turns negative.",
+		Explanation: fmt.Sprintf("A fórmula do arco duplo é \\(\\cos(2\\theta) = \\cos^2\\theta - \\sin^2\\theta\\). Com oposto %d e hipotenusa %d, o cateto adjacente é %d, então \\(\\cos\\theta = %d/%d\\). Então \\(\\cos(2\\theta) = %d/%d - %d/%d = %s%d/%d\\). O sinal vem da fórmula e não do ângulo agudo: dobrar pode levar \\(2\\theta\\) além de 90 graus, onde o cosseno fica negativo.",
 			tr.opp, tr.hyp, tr.adj, tr.adj, tr.hyp, tr.adj*tr.adj, tr.hyp*tr.hyp, tr.opp*tr.opp, tr.hyp*tr.hyp, sign, cn, den),
 		Facts: map[string]string{"num": sign + strconv.Itoa(cn), "den": strconv.Itoa(den), "sin_num": strconv.Itoa(tr.opp), "sin_den": strconv.Itoa(tr.hyp)},
 	}
@@ -215,9 +215,9 @@ func (g *cofunctionGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	theta := 1 + rand.Intn(88) // 1..88 keeps the complement strictly inside (0, 90)
 	phi := 90 - theta
 	return generator.Problem{
-		Question: fmt.Sprintf("Given that \\(\\sin(%d^{\\circ}) = \\cos(\\varphi)\\) with \\(0^{\\circ} < \\varphi < 90^{\\circ}\\), what is \\(\\varphi\\)?", theta),
+		Question: fmt.Sprintf("Dado que \\(\\sin(%d^{\\circ}) = \\cos(\\varphi)\\) com \\(0^{\\circ} < \\varphi < 90^{\\circ}\\), qual é \\(\\varphi\\)?", theta),
 		Answer:   strconv.Itoa(phi),
-		Explanation: fmt.Sprintf("The cofunction identity says a trigonometric function of an angle equals the cofunction of its complement: \\(\\sin\\theta = \\cos(90^{\\circ} - \\theta)\\). Here \\(90 - %d = %d\\), so \\(\\varphi = %d^{\\circ}\\). That complement is why cosine is the co-sine of sine, and it is a statement about the two acute angles of a right triangle summing to 90 degrees.",
+		Explanation: fmt.Sprintf("A identidade de cofunções diz que uma função trigonométrica de um ângulo é igual à cofunção do seu complemento: \\(\\sin\\theta = \\cos(90^{\\circ} - \\theta)\\). Aqui \\(90 - %d = %d\\), então \\(\\varphi = %d^{\\circ}\\). Esse complemento é a razão de o cosseno ser o co-seno do seno, e é uma afirmação sobre os dois ângulos agudos de um triângulo retângulo somarem 90 graus.",
 			theta, phi, phi),
 		Facts: map[string]string{"value": strconv.Itoa(phi), "theta": strconv.Itoa(theta)},
 	}
@@ -279,9 +279,9 @@ func (g *heronAreaGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	}
 	semi := (a + b + c) / 2
 	return generator.Problem{
-		Question: fmt.Sprintf("A triangle has side lengths %d, %d and %d. What is its area?", a, b, c),
+		Question: fmt.Sprintf("Um triângulo tem lados de comprimentos %d, %d e %d. Qual é a sua área?", a, b, c),
 		Answer:   strconv.Itoa(area),
-		Explanation: fmt.Sprintf("Heron's formula is \\(A = \\sqrt{s(s-a)(s-b)(s-c)}\\) with \\(s\\) the semiperimeter. Here the semiperimeter is %d, so \\(A = \\sqrt{%d \\cdot %d \\cdot %d \\cdot %d} = %d\\). Three sides determine the triangle, so an area is recoverable from them even though no height was given; the law of cosines is what lets Heron's formula be derived from the sides.",
+		Explanation: fmt.Sprintf("A fórmula de Heron é \\(A = \\sqrt{s(s-a)(s-b)(s-c)}\\) com \\(s\\) o semiperímetro. Aqui o semiperímetro é %d, então \\(A = \\sqrt{%d \\cdot %d \\cdot %d \\cdot %d} = %d\\). Três lados determinam o triângulo, então a área pode ser obtida a partir deles mesmo sem altura dada; a lei dos cossenos é o que permite deduzir a fórmula de Heron a partir dos lados.",
 			semi, semi, semi-a, semi-b, semi-c, area),
 		Facts:     map[string]string{"value": strconv.Itoa(area), "a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c)},
 		KPOrdinal: o,
@@ -307,9 +307,9 @@ func (g *amplitudeGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		amp = -amp
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("What is the amplitude of \\(y = %s%d\\,%s(x)\\)?", sign, amp, fn),
+		Question: fmt.Sprintf("Qual é a amplitude de \\(y = %s%d\\,%s(x)\\)?", sign, amp, fn),
 		Answer:   strconv.Itoa(amp),
-		Explanation: fmt.Sprintf("The amplitude is the distance from the midline to a peak, which is the absolute value of the coefficient: \\(|%d| = %d\\). The sign is not part of the amplitude because a reflection over the axis changes where the wave starts, not how far it swings. The coefficient never changes the period either, which is set by the multiplier on \\(x\\) alone.",
+		Explanation: fmt.Sprintf("A amplitude é a distância da linha média até um pico, que é o valor absoluto do coeficiente: \\(|%d| = %d\\). O sinal não faz parte da amplitude porque uma reflexão em relação ao eixo muda onde a onda começa, não o quanto ela oscila. O coeficiente também nunca muda o período, que é definido apenas pelo multiplicador de \\(x\\).",
 			a, amp),
 		Facts: map[string]string{"value": strconv.Itoa(amp), "a": strconv.Itoa(a), "fn": fn, "fnmath": "\\" + fn},
 	}
@@ -350,14 +350,14 @@ func (g *sumDiffGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 		d := gcd(sum, rawDen)
 		num, den := sum/d, rawDen/d
 		ans := fmt.Sprintf("%d/%d", num, den)
-		q := fmt.Sprintf("If \\(\\sin\\alpha = %d/%d\\) and \\(\\cos\\beta = %d/%d\\), with both angles acute, what is \\(%s(%s)\\), as a fraction?", sinA, t1[2], cosB, t2[2], fn, expr)
+		q := fmt.Sprintf("Se \\(\\sin\\alpha = %d/%d\\) e \\(\\cos\\beta = %d/%d\\), com ambos os ângulos agudos, qual é \\(%s(%s)\\), como fração?", sinA, t1[2], cosB, t2[2], fn, expr)
 		if strings.Contains(q, ans) && attempt < generator.MaxDrawAttempts {
 			continue
 		}
 		return generator.Problem{
 			Question: q,
 			Answer:   ans,
-			Explanation: fmt.Sprintf("The formulas for a sum and a difference expand a combined angle into products of the individual ratios. The first triple gives \\(\\sin\\alpha = %d/%d\\) and \\(\\cos\\alpha = %d/%d\\); the second gives \\(\\cos\\beta = %d/%d\\) and \\(\\sin\\beta = %d/%d\\). Then \\(%s(%s) = %d/%d + %d/%d = %d/%d\\), which is \\(%d/%d\\) in lowest terms. Both angles being acute is what keeps every term positive and the signs untroubled.",
+			Explanation: fmt.Sprintf("As fórmulas de soma e diferença expandem um ângulo combinado em produtos das razões individuais. O primeiro trio dá \\(\\sin\\alpha = %d/%d\\) e \\(\\cos\\alpha = %d/%d\\); o segundo dá \\(\\cos\\beta = %d/%d\\) e \\(\\sin\\beta = %d/%d\\). Então \\(%s(%s) = %d/%d + %d/%d = %d/%d\\), que é \\(%d/%d\\) na forma irredutível. Ambos os ângulos serem agudos é o que mantém todos os termos positivos e os sinais sem problemas.",
 				sinA, t1[2], cosA, t1[2], cosB, t2[2], sinB, t2[2], fn, expr, term1, rawDen, term2, rawDen, sum, rawDen, num, den),
 			Facts: map[string]string{
 				"num": strconv.Itoa(num), "den": strconv.Itoa(den),
@@ -387,9 +387,9 @@ func (g *halfAngleGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		half = "\\cos(\\theta/2)"
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("If \\(\\cos\\theta = %d/%d\\) with \\(0^{\\circ} < \\theta < 90^{\\circ}\\), what is \\(%s\\), as a fraction?", cosNum, cosDen, half),
+		Question: fmt.Sprintf("Se \\(\\cos\\theta = %d/%d\\) com \\(0^{\\circ} < \\theta < 90^{\\circ}\\), qual é \\(%s\\), como fração?", cosNum, cosDen, half),
 		Answer:   fmt.Sprintf("%d/%d", num, q),
-		Explanation: fmt.Sprintf("The half-angle formulas give the sine of half an angle as the square root of \\((1-\\cos\\theta)/2\\) and the cosine as the square root of \\((1+\\cos\\theta)/2\\). Halving an angle between 0 and 90 degrees leaves the half between 0 and 45, still in the first quadrant, so the positive root is the one to take. Here \\((1 %s %d/%d)/2 = %d/%d\\), and the square root of that is \\(%d/%d\\). A proportion is a triangle, which is why the answer is a ratio the triple already contained.",
+		Explanation: fmt.Sprintf("As fórmulas do arco metade dão o seno da metade de um ângulo como a raiz quadrada de \\((1-\\cos\\theta)/2\\) e o cosseno como a raiz quadrada de \\((1+\\cos\\theta)/2\\). Dividir um ângulo entre 0 e 90 graus pela metade deixa a metade entre 0 e 45, ainda no primeiro quadrante, então a raiz positiva é a que deve ser tomada. Aqui \\((1 %s %d/%d)/2 = %d/%d\\), e a raiz quadrada disso é \\(%d/%d\\). Uma proporção é um triângulo, e é por isso que a resposta é uma razão que o trio já continha.",
 			op, cosNum, cosDen, radNum, cosDen, num, q),
 		Facts: map[string]string{
 			"num": strconv.Itoa(num), "den": strconv.Itoa(q),
@@ -472,9 +472,9 @@ func (g *quadraticEqGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	}
 	roots := []root{
 		{-1, 1, "270^{\\circ}", 1},
-		{-1, 2, "210^{\\circ} and 330^{\\circ}", 2},
-		{0, 1, "0^{\\circ} and 180^{\\circ}", 2},
-		{1, 2, "30^{\\circ} and 150^{\\circ}", 2},
+		{-1, 2, "210^{\\circ} e 330^{\\circ}", 2},
+		{0, 1, "0^{\\circ} e 180^{\\circ}", 2},
+		{1, 2, "30^{\\circ} e 150^{\\circ}", 2},
 		{1, 1, "90^{\\circ}", 1},
 	}
 	r1 := roots[rand.Intn(len(roots))]
@@ -496,9 +496,9 @@ func (g *quadraticEqGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		noun = "solution"
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("How many solutions does \\(%s = 0\\) have for \\(0^{\\circ} \\le x < 360^{\\circ}\\)?", eq),
+		Question: fmt.Sprintf("Quantas soluções tem \\(%s = 0\\) para \\(0^{\\circ} \\le x < 360^{\\circ}\\)?", eq),
 		Answer:   strconv.Itoa(count),
-		Explanation: fmt.Sprintf("A quadratic in a ratio factors like any other, so \\(%s = 0\\) is \\(%s = 0\\). That needs \\(\\sin x = %s\\) or \\(\\sin x = %s\\). In the first turn those are reached at %s, and at %s, which is %d %s in all. A root the sine reaches at a turning point gives one angle and every other root gives two, because a horizontal line below the peak crosses the wave twice.",
+		Explanation: fmt.Sprintf("Uma equação quadrática em uma razão fatora como qualquer outra, então \\(%s = 0\\) é \\(%s = 0\\). Isso exige \\(\\sin x = %s\\) ou \\(\\sin x = %s\\). Na primeira volta, esses valores são atingidos em %s, e em %s, o que dá %d %s no total. Uma raiz que o seno atinge em um ponto de retorno dá um ângulo e qualquer outra raiz dá dois, porque uma reta horizontal abaixo do pico cruza a onda duas vezes.",
 			eq, factored, trigSineRootString(r1.n, r1.d), trigSineRootString(r2.n, r2.d), r1.angle, r2.angle, count, noun),
 		Facts: map[string]string{
 			"value": strconv.Itoa(count), "noun": noun, "eq": eq, "factored": factored,
@@ -540,10 +540,10 @@ func (g *ambiguousCaseGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		count = 1
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("In a triangle \\(A = 30^{\\circ}\\), the side \\(a = %d\\) opposite \\(A\\) and the side \\(b = %d\\) opposite \\(B\\). How many triangles have these measurements? Answer 0, 1 or 2.", a, b),
+		Question: fmt.Sprintf("Em um triângulo \\(A = 30^{\\circ}\\), o lado \\(a = %d\\) oposto a \\(A\\) e o lado \\(b = %d\\) oposto a \\(B\\). Quantos triângulos têm essas medidas? Responda 0, 1 ou 2.", a, b),
 		Answer:   strconv.Itoa(count),
-		Explanation: fmt.Sprintf("The law of sines leaves a side-side-angle triple open because two different angles can share a sine. The pair \\(b = %d\\) and \\(A = 30^{\\circ}\\) fixes a height \\(h = b\\sin A = %d\\) above the far ray, and the side \\(a\\) meets that ray according to how it compares with \\(h\\) and with \\(b\\): below the height it never reaches, between them it meets twice, and at or above \\(b\\) it meets once. Here \\(a = %d\\), so there %s.",
-			b, h, a, map[int]string{0: "is no triangle", 1: "is exactly one triangle", 2: "are two triangles"}[count]),
+		Explanation: fmt.Sprintf("A lei dos senos deixa um triplo lado-lado-ângulo em aberto porque dois ângulos diferentes podem ter o mesmo seno. O par \\(b = %d\\) e \\(A = 30^{\\circ}\\) fixa uma altura \\(h = b\\sin A = %d\\) acima do raio distante, e o lado \\(a\\) encontra esse raio conforme sua comparação com \\(h\\) e com \\(b\\): abaixo da altura nunca encontra, entre eles encontra duas vezes, e em ou acima de \\(b\\) encontra uma vez. Aqui \\(a = %d\\), então %s.",
+			b, h, a, map[int]string{0: "não há triângulo", 1: "há exatamente um triângulo", 2: "há dois triângulos"}[count]),
 		Facts: map[string]string{
 			"value": strconv.Itoa(count), "a": strconv.Itoa(a), "b": strconv.Itoa(b),
 			"h": strconv.Itoa(h), "angle": "30",
@@ -571,9 +571,9 @@ func (g *areaSASGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 		sinVal = "1"
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("A triangle has two sides of length %d and %d with an included angle of \\(%d^{\\circ}\\). What is its area?", a, b, angle),
+		Question: fmt.Sprintf("Um triângulo tem dois lados de comprimentos %d e %d com um ângulo entre eles de \\(%d^{\\circ}\\). Qual é a sua área?", a, b, angle),
 		Answer:   strconv.Itoa(area),
-		Explanation: fmt.Sprintf("Two sides and the angle between them are enough for the area because that angle pins the height: \\(A = \\tfrac{1}{2}ab\\sin C\\). Here \\(A = \\tfrac{1}{2} \\cdot %d \\cdot %d \\cdot %s = %d\\). Both sides are used, and only one angle, which is why this formula does not care about the third side or the other two angles.",
+		Explanation: fmt.Sprintf("Dois lados e o ângulo entre eles são suficientes para a área porque esse ângulo fixa a altura: \\(A = \\tfrac{1}{2}ab\\sin C\\). Aqui \\(A = \\tfrac{1}{2} \\cdot %d \\cdot %d \\cdot %s = %d\\). Ambos os lados são usados, e apenas um ângulo, e é por isso que essa fórmula não depende do terceiro lado nem dos outros dois ângulos.",
 			a, b, sinVal, area),
 		Facts: map[string]string{
 			"value": strconv.Itoa(area), "a": strconv.Itoa(a), "b": strconv.Itoa(b),
@@ -598,9 +598,9 @@ func (g *vectorMagnitudeGen) Generate(ctx generator.GeneratorContext) generator.
 	}
 	mag := k * t[2]
 	return generator.Problem{
-		Question: fmt.Sprintf("What is the magnitude of the vector \\(\\langle %d, %d \\rangle\\)?", x, y),
+		Question: fmt.Sprintf("Qual é o módulo do vetor \\(\\langle %d, %d \\rangle\\)?", x, y),
 		Answer:   strconv.Itoa(mag),
-		Explanation: fmt.Sprintf("The magnitude of a vector is the length of the arrow from the origin to its tip, which is the hypotenuse of a right triangle on its components: \\(|\\langle x, y \\rangle| = \\sqrt{x^2 + y^2}\\). Here that is \\(\\sqrt{%d + %d} = \\sqrt{%d} = %d\\). Squaring first is what makes the components' signs irrelevant: a vector pointing into a different quadrant is the same distance from the origin.",
+		Explanation: fmt.Sprintf("O módulo de um vetor é o comprimento da seta da origem até sua ponta, que é a hipotenusa de um triângulo retângulo sobre suas componentes: \\(|\\langle x, y \\rangle| = \\sqrt{x^2 + y^2}\\). Aqui isso é \\(\\sqrt{%d + %d} = \\sqrt{%d} = %d\\). Elevar ao quadrado primeiro é o que torna os sinais das componentes irrelevantes: um vetor apontando para outro quadrante está à mesma distância da origem.",
 			x*x, y*y, x*x+y*y, mag),
 		Facts: map[string]string{
 			"value": strconv.Itoa(mag), "x": strconv.Itoa(x), "y": strconv.Itoa(y),
@@ -632,9 +632,9 @@ func (g *vectorDotGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	}
 	t1, t2 := a*c, b*d
 	return generator.Problem{
-		Question: fmt.Sprintf("What is the dot product \\(\\langle %d, %d \\rangle \\cdot \\langle %d, %d \\rangle\\)?", a, b, c, d),
+		Question: fmt.Sprintf("Qual é o produto escalar \\(\\langle %d, %d \\rangle \\cdot \\langle %d, %d \\rangle\\)?", a, b, c, d),
 		Answer:   strconv.Itoa(t1 + t2),
-		Explanation: fmt.Sprintf("The dot product multiplies matching components and adds the products: \\(\\langle a, b \\rangle \\cdot \\langle c, d \\rangle = ac + bd\\). Here \\((%d)(%d) + (%d)(%d) = %d + (%d) = %d\\). It is a single number rather than a vector, and its sign says whether the two point broadly the same way or broadly opposite ways.",
+		Explanation: fmt.Sprintf("O produto escalar multiplica as componentes correspondentes e soma os produtos: \\(\\langle a, b \\rangle \\cdot \\langle c, d \\rangle = ac + bd\\). Aqui \\((%d)(%d) + (%d)(%d) = %d + (%d) = %d\\). É um único número, e não um vetor, e seu sinal indica se os dois apontam amplamente no mesmo sentido ou em sentidos opostos.",
 			a, c, b, d, t1, t2, t1+t2),
 		Facts: map[string]string{
 			"value": strconv.Itoa(t1 + t2), "a": strconv.Itoa(a), "b": strconv.Itoa(b),
@@ -651,17 +651,17 @@ func (g *phaseShiftGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	b := 2 + rand.Intn(4+int(ctx.Difficulty*4))
 	shift := 5 * (1 + rand.Intn(11))
 	c := b * shift
-	cc, dir, signed := strconv.Itoa(c), "right", shift
+	cc, dir, signed := strconv.Itoa(c), "direita", shift
 	inner := fmt.Sprintf("%dx - %d^{\\circ}", b, c)
 	if rand.Intn(2) == 0 {
-		cc, dir, signed = "-"+strconv.Itoa(c), "left", -shift
+		cc, dir, signed = "-"+strconv.Itoa(c), "esquerda", -shift
 		inner = fmt.Sprintf("%dx + %d^{\\circ}", b, c)
 	}
 	a := 2 + rand.Intn(4)
 	return generator.Problem{
-		Question: fmt.Sprintf("What is the phase shift of \\(y = %d\\sin(%s)\\), in degrees? Give a shift to the right as positive and a shift to the left as negative.", a, inner),
+		Question: fmt.Sprintf("Qual é o deslocamento de fase de \\(y = %d\\sin(%s)\\), em graus? Dê um deslocamento para a direita como positivo e um deslocamento para a esquerda como negativo.", a, inner),
 		Answer:   strconv.Itoa(signed),
-		Explanation: fmt.Sprintf("The phase shift is the horizontal displacement of the wave, and it is where the argument of the sine reaches zero. Setting \\(%s = 0\\) leaves \\(%dx = %s^{\\circ}\\), so \\(x = %d^{\\circ}\\): the graph is %d degrees to the %s. Dividing the constant by the coefficient on \\(x\\) is what separates the shift from the period, which the coefficient alone sets.",
+		Explanation: fmt.Sprintf("O deslocamento de fase é o deslocamento horizontal da onda, e é onde o argumento do seno se anula. Igualando \\(%s = 0\\), obtemos \\(%dx = %s^{\\circ}\\), então \\(x = %d^{\\circ}\\): o gráfico está %d graus à %s. Dividir a constante pelo coeficiente de \\(x\\) é o que separa o deslocamento do período, que é determinado apenas pelo coeficiente.",
 			inner, b, cc, signed, shift, dir),
 		Facts: map[string]string{
 			"value": strconv.Itoa(signed), "a": strconv.Itoa(a), "b": strconv.Itoa(b),

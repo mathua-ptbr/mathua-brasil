@@ -283,42 +283,42 @@ func w2Recompute(t *testing.T, id string, ordinal int, facts map[string]string) 
 			pb := w2Rat{w2TestInt(t, facts, "p_b_num"), w2TestInt(t, facts, "p_b_den")}
 			pab := w2Rat{w2TestInt(t, facts, "p_ab_num"), w2TestInt(t, facts, "p_ab_den")}
 			if w2RatEq(pab, w2Rat{pa.num * pb.num, pa.den * pb.den}) {
-				return "Independent"
+				return "Independentes"
 			}
-			return "Not independent"
+			return "Não independentes"
 		case 2:
 			pa := w2Rat{w2TestInt(t, facts, "p_a_num"), w2TestInt(t, facts, "p_a_den")}
 			cond := w2Rat{w2TestInt(t, facts, "p_a_given_b_num"), w2TestInt(t, facts, "p_a_given_b_den")}
 			if w2RatEq(pa, cond) {
-				return "Independent"
+				return "Independentes"
 			}
-			return "Not independent"
+			return "Não independentes"
 		default:
 			pa := w2Rat{w2TestInt(t, facts, "p_a_num"), w2TestInt(t, facts, "p_a_den")}
 			pb := w2Rat{w2TestInt(t, facts, "p_b_num"), w2TestInt(t, facts, "p_b_den")}
 			union := w2Rat{w2TestInt(t, facts, "p_a_or_b_num"), w2TestInt(t, facts, "p_a_or_b_den")}
 			intersection := w2RatSub(w2RatAdd(pa, pb), union)
 			if w2RatEq(intersection, w2Rat{pa.num * pb.num, pa.den * pb.den}) {
-				return "Independent"
+				return "Independentes"
 			}
-			return "Not independent"
+			return "Não independentes"
 		}
 
 	case "stat.prob.mutually_exclusive":
 		switch ordinal {
 		case 1:
 			if w2TestInt(t, facts, "p_ab_num") == 0 {
-				return "Mutually exclusive"
+				return "Mutuamente exclusivos"
 			}
-			return "Not mutually exclusive"
+			return "Não mutuamente exclusivos"
 		case 2:
 			pa := w2Rat{w2TestInt(t, facts, "p_a_num"), w2TestInt(t, facts, "p_a_den")}
 			pb := w2Rat{w2TestInt(t, facts, "p_b_num"), w2TestInt(t, facts, "p_b_den")}
 			union := w2Rat{w2TestInt(t, facts, "p_a_or_b_num"), w2TestInt(t, facts, "p_a_or_b_den")}
 			if w2RatEq(union, w2RatAdd(pa, pb)) {
-				return "Mutually exclusive"
+				return "Mutuamente exclusivos"
 			}
-			return "Not mutually exclusive"
+			return "Não mutuamente exclusivos"
 		default:
 			pa := w2Rat{w2TestInt(t, facts, "p_a_num"), w2TestInt(t, facts, "p_a_den")}
 			pb := w2Rat{w2TestInt(t, facts, "p_b_num"), w2TestInt(t, facts, "p_b_den")}
@@ -326,7 +326,7 @@ func w2Recompute(t *testing.T, id string, ordinal int, facts map[string]string) 
 			if sum.num <= sum.den {
 				return "Possible"
 			}
-			return "Not possible"
+			return "Não é possível"
 		}
 
 	case "stat.dist.negative_binomial":
@@ -581,19 +581,19 @@ func TestWave2AnswersRecomputeFromFacts(t *testing.T) {
 func TestWave2ExplanationsStateTheMathematics(t *testing.T) {
 	reg := testStatRegistry(t)
 	cues := map[string]string{
-		"stat.data.weighted_mean":        "weighted mean",
-		"stat.adv.coefficient_variation": "coefficient of variation",
-		"stat.prob.independence":         "independent",
-		"stat.prob.mutually_exclusive":   "mutually exclusive",
-		"stat.dist.negative_binomial":    "negative binomial",
+		"stat.data.weighted_mean":        "média ponderada",
+		"stat.adv.coefficient_variation": "coeficiente de variação",
+		"stat.prob.independence":         "independente",
+		"stat.prob.mutually_exclusive":   "mutuamente exclusiv",
+		"stat.dist.negative_binomial":    "binomial negativa",
 		"stat.dist.multinomial":          "multinomial",
 		"stat.dist.lognormal":            "lognormal",
-		"stat.infer.ci_mean_t":           "standard error",
-		"stat.infer.ci_proportion":       "standard error",
-		"stat.infer.power":               "power",
-		"stat.infer.effect_size":         "cohen's d",
-		"stat.reg.multiple":              "multiple regression",
-		"stat.reg.prediction_interval":   "prediction interval",
+		"stat.infer.ci_mean_t":           "erro padrão",
+		"stat.infer.ci_proportion":       "erro padrão",
+		"stat.infer.power":               "poder",
+		"stat.infer.effect_size":         "d de cohen",
+		"stat.reg.multiple":              "regressão múltipla",
+		"stat.reg.prediction_interval":   "intervalo de previsão",
 		"stat.test.kruskal_wallis":       "kruskal-wallis",
 	}
 	for _, id := range wave2ConceptIDs {

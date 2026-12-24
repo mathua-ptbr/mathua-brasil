@@ -64,9 +64,9 @@ func (g *triangleInequalityGen) Generate(ctx generator.GeneratorContext) generat
 		// Largest whole third side
 		ans := bound - 1
 		return generator.Problem{
-			Question: fmt.Sprintf("Two sides of a triangle are %d and %d. What is the largest whole number the third side can be?", a, b),
+			Question: fmt.Sprintf("Dois lados de um triângulo medem %d e %d. Qual é o maior número inteiro que o terceiro lado pode ter?", a, b),
 			Answer:   fmt.Sprintf("%d", ans),
-			Explanation: fmt.Sprintf("Subgoal 1: State governing formula. By the triangle inequality, third side c must satisfy |a - b| < c < a + b. Subgoal 2: Substitute parameters. Substitute a = %d and b = %d: |%d - %d| = %d < c < %d + %d = %d. Subgoal 3: Evaluate and simplify. The third side must be strictly less than %d, so the largest whole number is %d - 1 = %d.",
+			Explanation: fmt.Sprintf("Meta 1: Enunciar a fórmula. Pela desigualdade triangular, o terceiro lado c deve satisfazer |a - b| < c < a + b. Meta 2: Substituir os parâmetros. Substitua a = %d e b = %d: |%d - %d| = %d < c < %d + %d = %d. Meta 3: Calcular e simplificar. O terceiro lado deve ser estritamente menor que %d, então o maior número inteiro é %d - 1 = %d.",
 				a, b, a, b, difference, a, b, bound, bound, bound, ans),
 			Facts: map[string]string{
 				"side":       fmt.Sprintf("%d", ans),
@@ -81,9 +81,9 @@ func (g *triangleInequalityGen) Generate(ctx generator.GeneratorContext) generat
 	// Smallest whole third side
 	ans := difference + 1
 	return generator.Problem{
-		Question: fmt.Sprintf("Two sides of a triangle are %d and %d. What is the smallest whole number the third side can be?", a, b),
+		Question: fmt.Sprintf("Dois lados de um triângulo medem %d e %d. Qual é o menor número inteiro que o terceiro lado pode ter?", a, b),
 		Answer:   fmt.Sprintf("%d", ans),
-		Explanation: fmt.Sprintf("Subgoal 1: State governing formula. By the triangle inequality, third side c must satisfy |a - b| < c < a + b. Subgoal 2: Substitute parameters. Substitute a = %d and b = %d: |%d - %d| = %d < c < %d + %d = %d. Subgoal 3: Evaluate and simplify. The third side must be strictly greater than %d, so the smallest whole number is %d + 1 = %d.",
+		Explanation: fmt.Sprintf("Meta 1: Enunciar a fórmula. Pela desigualdade triangular, o terceiro lado c deve satisfazer |a - b| < c < a + b. Meta 2: Substituir os parâmetros. Substitua a = %d e b = %d: |%d - %d| = %d < c < %d + %d = %d. Meta 3: Calcular e simplificar. O terceiro lado deve ser estritamente maior que %d, então o menor número inteiro é %d + 1 = %d.",
 			a, b, a, b, difference, a, b, bound, difference, difference, ans),
 		Facts: map[string]string{
 			"side":       fmt.Sprintf("%d", ans),
@@ -102,9 +102,9 @@ func (g *areaRatioGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	k := 2 + rand.Intn(6+int(ctx.Difficulty*16))
 	areaRatio := k * k
 	return generator.Problem{
-		Question: fmt.Sprintf("Two figures are similar with a side of the larger %d times the corresponding side of the smaller. How many times larger is the larger figure's area?", k),
+		Question: fmt.Sprintf("Duas figuras são semelhantes com um lado da maior sendo %d vezes o lado correspondente da menor. Quantas vezes maior é a área da figura maior?", k),
 		Answer:   fmt.Sprintf("%d", areaRatio),
-		Explanation: fmt.Sprintf("Subgoal 1: State governing formula. Areas of similar figures scale quadratically with linear factor k: A_ratio = k^2. Subgoal 2: Substitute parameters. Substitute linear scale factor k = %d: A_ratio = %d^2. Subgoal 3: Evaluate and simplify. Compute %d^2 = %d.",
+		Explanation: fmt.Sprintf("Meta 1: Enunciar a fórmula. As áreas de figuras semelhantes variam com o quadrado do fator linear k: A_razão = k^2. Meta 2: Substituir os parâmetros. Substitua o fator de escala linear k = %d: A_razão = %d^2. Meta 3: Calcular e simplificar. Calcule %d^2 = %d.",
 			k, k, k, areaRatio),
 		Facts: map[string]string{
 			"factor":     fmt.Sprintf("%d", k),
@@ -124,9 +124,9 @@ func (g *tangentLengthGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	}
 	distance := hyp
 	return generator.Problem{
-		Question: fmt.Sprintf("A point lies %d units from the centre of a circle of radius %d. A tangent is drawn from the point, touching the circle. How long is the tangent segment?", distance, radius),
+		Question: fmt.Sprintf("Um ponto está a %d unidades do centro de uma circunferência de raio %d. Traça-se uma reta tangente a partir do ponto, tocando a circunferência. Qual é o comprimento do segmento tangente?", distance, radius),
 		Answer:   fmt.Sprintf("%d", tangent),
-		Explanation: fmt.Sprintf("Subgoal 1: State governing formula. A tangent segment meets the radius at a right angle, forming a right triangle where center distance d is hypotenuse, radius r is one leg and tangent segment t is the other leg: r^2 + t^2 = d^2, so t = sqrt(d^2 - r^2). Subgoal 2: Substitute parameters. Substitute radius r = %d and distance d = %d: t = sqrt(%d^2 - %d^2) = sqrt(%d - %d). Subgoal 3: Evaluate and simplify. Subtract under radical: t = sqrt(%d) = %d.",
+		Explanation: fmt.Sprintf("Meta 1: Enunciar a fórmula. Um segmento tangente encontra o raio formando um ângulo reto, gerando um triângulo retângulo em que a distância ao centro d é a hipotenusa, o raio r é um cateto e o segmento tangente t é o outro cateto: r^2 + t^2 = d^2, logo t = sqrt(d^2 - r^2). Meta 2: Substituir os parâmetros. Substitua o raio r = %d e a distância d = %d: t = sqrt(%d^2 - %d^2) = sqrt(%d - %d). Meta 3: Calcular e simplificar. Subtraia dentro do radical: t = sqrt(%d) = %d.",
 			radius, distance, distance, radius, distance*distance, radius*radius, distance*distance-radius*radius, tangent),
 		Facts: map[string]string{
 			"tangent":  fmt.Sprintf("%d", tangent),
@@ -148,9 +148,9 @@ func (g *pyramidVolumeGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	base := 3 * baseFactor
 	vol := base * h / 3
 	return generator.Problem{
-		Question: fmt.Sprintf("A pyramid has a base of area %d square units and a height of %d units. What is its volume, in cubic units?", base, h),
+		Question: fmt.Sprintf("Uma pirâmide tem base de área %d unidades quadradas e altura de %d unidades. Qual é o seu volume, em unidades cúbicas?", base, h),
 		Answer:   fmt.Sprintf("%d", vol),
-		Explanation: fmt.Sprintf("Subgoal 1: State governing formula. The volume of a pyramid is one third the product of its base area and height: V = (1/3) * B * h. Subgoal 2: Substitute parameters. Substitute base area B = %d and height h = %d: V = (1/3) * %d * %d = (%d * %d) / 3. Subgoal 3: Evaluate and simplify. Multiply and divide by 3: %d / 3 = %d.",
+		Explanation: fmt.Sprintf("Meta 1: Enunciar a fórmula. O volume de uma pirâmide é um terço do produto da área da base pela altura: V = (1/3) * B * h. Meta 2: Substituir os parâmetros. Substitua a área da base B = %d e a altura h = %d: V = (1/3) * %d * %d = (%d * %d) / 3. Meta 3: Calcular e simplificar. Multiplique e divida por 3: %d / 3 = %d.",
 			base, h, base, h, base, h, base*h, vol),
 		Facts: map[string]string{
 			"volume": fmt.Sprintf("%d", vol),

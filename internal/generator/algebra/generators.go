@@ -181,7 +181,7 @@ func (g *slopeGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	frac := reduce(dy, dx)
 	num, den := frac.num, frac.den
 	return generator.Problem{
-		Question:    fmt.Sprintf("Find the slope between \\((%d,%d)\\) and \\((%d,%d)\\).", x1, y1, x2, y2),
+		Question:    fmt.Sprintf("Encontre o coeficiente angular entre \\((%d,%d)\\) e \\((%d,%d)\\).", x1, y1, x2, y2),
 		Answer:      fracOrInt(num, den),
 		Explanation: fmt.Sprintf("\\(m = \\frac{%d - %d}{%d - %d} = \\frac{%d}{%d} = %s\\).", y2, y1, x2, x1, dy, dx, fracOrInt(num, den)),
 		Facts:       map[string]string{"x1": strconv.Itoa(x1), "y1": strconv.Itoa(y1), "x2": strconv.Itoa(x2), "y2": strconv.Itoa(y2), "dy": strconv.Itoa(dy), "dx": strconv.Itoa(dx), "slope": fracOrInt(num, den)},
@@ -208,7 +208,7 @@ func (g *slopeInterceptGen) Generate(ctx generator.GeneratorContext) generator.P
 		}
 		b := rand.Intn(int(5+ctx.Difficulty*10)) - int(3+ctx.Difficulty*5)
 		return generator.Problem{
-			Question:    fmt.Sprintf("Write the equation of a line with slope \\(%d/%d\\) and \\(y\\)-intercept %d (\\(y = mx + b\\)).", m, n, b),
+			Question:    fmt.Sprintf("Escreva a equação de uma reta com coeficiente angular \\(%d/%d\\) e coeficiente linear %d (\\(y = mx + b\\)).", m, n, b),
 			Answer:      fmt.Sprintf("y = (%d/%d)x + %d", m, n, b),
 			Explanation: fmt.Sprintf("\\(y = \\frac{%d}{%d}x + %d\\)", m, n, b),
 			Facts:       map[string]string{"m_num": strconv.Itoa(m), "m_den": strconv.Itoa(n), "b": strconv.Itoa(b), "which": "fraction"},
@@ -220,7 +220,7 @@ func (g *slopeInterceptGen) Generate(ctx generator.GeneratorContext) generator.P
 	}
 	b := rand.Intn(int(5+ctx.Difficulty*8)) - int(3+ctx.Difficulty*4)
 	return generator.Problem{
-		Question:    fmt.Sprintf("Write the equation of a line with slope %d and \\(y\\)-intercept %d (\\(y = mx + b\\)).", m, b),
+		Question:    fmt.Sprintf("Escreva a equação de uma reta com coeficiente angular %d e coeficiente linear %d (\\(y = mx + b\\)).", m, b),
 		Answer:      formatLinear(m, b),
 		Explanation: fmt.Sprintf("\\(y = %dx + %d\\)", m, b),
 		Facts:       map[string]string{"m_num": strconv.Itoa(m), "m_den": "1", "b": strconv.Itoa(b), "which": "integer"},
@@ -238,7 +238,7 @@ func (g *linearGraphGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	x := rand.Intn(5) + 1
 	y := m*x + b
 	return generator.Problem{
-		Question:    fmt.Sprintf("Given \\(%s\\), find \\(y\\) when \\(x = %d\\).", formatLinear(m, b), x),
+		Question:    fmt.Sprintf("Dado \\(%s\\), encontre \\(y\\) quando \\(x = %d\\).", formatLinear(m, b), x),
 		Answer:      fmt.Sprintf("%d", y),
 		Explanation: fmt.Sprintf("\\(y = %d(%d) + %d = %d + %d = %d\\)", m, x, b, m*x, b, y),
 		Facts:       map[string]string{"m": strconv.Itoa(m), "b": strconv.Itoa(b), "x": strconv.Itoa(x), "mx": strconv.Itoa(m * x), "y": strconv.Itoa(y)},
@@ -254,9 +254,9 @@ func (g *stdFormGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 	y := rand.Intn(5) + 1
 	total := a*x + b*y
 	return generator.Problem{
-		Question:    fmt.Sprintf("If \\((%d,%d)\\) satisfies \\(%dx + %dy = c\\), what is \\(c\\)? (enter a number)", x, y, a, b),
+		Question:    fmt.Sprintf("Se \\((%d,%d)\\) satisfaz \\(%dx + %dy = c\\), quanto vale \\(c\\)? (digite um número)", x, y, a, b),
 		Answer:      strconv.Itoa(total),
-		Explanation: fmt.Sprintf("Substitute the point: \\(%d(%d) + %d(%d) = %d\\), so \\(c = %d\\).", a, x, b, y, total, total),
+		Explanation: fmt.Sprintf("Substitua o ponto: \\(%d(%d) + %d(%d) = %d\\), então \\(c = %d\\).", a, x, b, y, total, total),
 		Facts: map[string]string{
 			"x": strconv.Itoa(x), "y": strconv.Itoa(y), "a": strconv.Itoa(a), "b": strconv.Itoa(b),
 			"c": strconv.Itoa(total), "ax": strconv.Itoa(a * x), "by": strconv.Itoa(b * y), "total": strconv.Itoa(total),
@@ -274,17 +274,17 @@ func (g *parallelPerpGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	pick := rand.Intn(2)
 	if pick == 0 {
 		return generator.Problem{
-			Question:    fmt.Sprintf("A line parallel to \\(y = %dx + 3\\) has slope:", m),
+			Question:    fmt.Sprintf("Uma reta paralela a \\(y = %dx + 3\\) tem coeficiente angular:", m),
 			Answer:      fmt.Sprintf("%d", m),
-			Explanation: fmt.Sprintf("Parallel lines have equal slopes. Slope = %d.", m),
+			Explanation: fmt.Sprintf("Retas paralelas têm coeficientes angulares iguais. Coeficiente angular = %d.", m),
 			Facts:       map[string]string{"m": strconv.Itoa(m), "which": "parallel"},
 		}
 	}
 	perp := reduce(-1, m)
 	return generator.Problem{
-		Question:    fmt.Sprintf("A line perpendicular to \\(y = %dx + 3\\) has slope:", m),
+		Question:    fmt.Sprintf("Uma reta perpendicular a \\(y = %dx + 3\\) tem coeficiente angular:", m),
 		Answer:      fracOrInt(perp.num, perp.den),
-		Explanation: fmt.Sprintf("Perpendicular slopes are negative reciprocals: \\(-\\frac{1}{%d} = %s\\)", m, fracOrInt(perp.num, perp.den)),
+		Explanation: fmt.Sprintf("Coeficientes angulares perpendiculares são recíprocos negativos: \\(-\\frac{1}{%d} = %s\\)", m, fracOrInt(perp.num, perp.den)),
 		Facts:       map[string]string{"m": strconv.Itoa(m), "which": "perpendicular", "perp": fracOrInt(perp.num, perp.den)},
 	}
 }
@@ -305,9 +305,9 @@ func (g *multiStepEqGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		inner := x + b
 		c := a * inner
 		return generator.Problem{
-			Question:    fmt.Sprintf("Solve: \\(%d(x + %d) = %d\\)", a, b, c),
+			Question:    fmt.Sprintf("Resolva: \\(%d(x + %d) = %d\\)", a, b, c),
 			Answer:      fmt.Sprintf("%d", x),
-			Explanation: fmt.Sprintf("Given %d(x + %d) = %d. Step 1: divide both sides by %d: x + %d = %d. Step 2: subtract %d: x = %d. Answer: %d", a, b, c, a, b, inner, b, x, x),
+			Explanation: fmt.Sprintf("Dado %d(x + %d) = %d. Passo 1: divida ambos os lados por %d: x + %d = %d. Passo 2: subtraia %d: x = %d. Resposta: %d", a, b, c, a, b, inner, b, x, x),
 			Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "inner": strconv.Itoa(inner), "x": strconv.Itoa(x), "which": "distributed"},
 		}
 	}
@@ -322,9 +322,9 @@ func (g *multiStepEqGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	b := rand.Intn(scale*2) + 2
 	c := a*x + b
 	return generator.Problem{
-		Question:    fmt.Sprintf("Solve: \\(%dx + %d = %d\\)", a, b, c),
+		Question:    fmt.Sprintf("Resolva: \\(%dx + %d = %d\\)", a, b, c),
 		Answer:      fmt.Sprintf("%d", x),
-		Explanation: fmt.Sprintf("Given %dx + %d = %d. Step 1: subtract %d: %dx = %d. Step 2: divide by %d: x = %d. Answer: %d", a, b, c, b, a, c-b, a, x, x),
+		Explanation: fmt.Sprintf("Dado %dx + %d = %d. Passo 1: subtraia %d: %dx = %d. Passo 2: divida por %d: x = %d. Resposta: %d", a, b, c, b, a, c-b, a, x, x),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "ax": strconv.Itoa(c - b), "x": strconv.Itoa(x), "which": "axb"},
 	}
 }
@@ -355,7 +355,7 @@ func (g *varsBothSidesGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	b := rand.Intn(scale*2) + 1
 	d := (a-c)*x + b
 	return generator.Problem{
-		Question:    fmt.Sprintf("Solve: \\(%dx + %d = %dx + %d\\)", a, b, c, d),
+		Question:    fmt.Sprintf("Resolva: \\(%dx + %d = %dx + %d\\)", a, b, c, d),
 		Answer:      fmt.Sprintf("%d", x),
 		Explanation: fmt.Sprintf("\\(%dx + %d = %dx + %d\\) → \\(%dx = %d\\) → \\(x = %d\\)", a, b, c, d, a-c, d-b, x),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "d": strconv.Itoa(d), "diff": strconv.Itoa(a - c), "rhs": strconv.Itoa(d - b), "x": strconv.Itoa(x)},
@@ -389,14 +389,14 @@ func (g *varsBothSidesWordGen) Generate(ctx generator.GeneratorContext) generato
 	joinA := rand.Intn(25) + 8        // 8..32
 	joinB := joinA + (perA-perB)*uses // B is dearer to join, to compensate
 	pairs := []struct{ a, b, unit, plural, thing string }{
-		{"Gym A", "Gym B", "visit", "visits", "gym"},
-		{"Plan A", "Plan B", "month", "months", "phone plan"},
-		{"Studio A", "Studio B", "class", "classes", "studio"},
-		{"Club A", "Club B", "round", "rounds", "golf club"},
+		{"Academia A", "Academia B", "visit", "visits", "gym"},
+		{"Plano A", "Plano B", "month", "months", "plano de celular"},
+		{"Estúdio A", "Estúdio B", "class", "classes", "studio"},
+		{"Clube A", "Clube B", "round", "rounds", "clube de golfe"},
 	}
 	p := pairs[rand.Intn(len(pairs))]
 	return generator.Problem{
-		Question: fmt.Sprintf("%s charges $%d to join and $%d per %s. %s charges $%d to join and $%d per %s. After how many %s do the two %ss cost the same?",
+		Question: fmt.Sprintf("%s cobra $%d para entrar e $%d por %s. %s cobra $%d para entrar e $%d por %s. Depois de quantos %s os dois %ss custam o mesmo?",
 			p.a, joinA, perA, p.unit, p.b, joinB, perB, p.unit, p.plural, p.thing),
 		Answer: strconv.Itoa(uses),
 		Explanation: fmt.Sprintf("\\(%d + %dn = %d + %dn\\) → \\(%dn = %d\\) → \\(n = %d\\).",
@@ -440,16 +440,16 @@ func (g *ineqWordGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	room := budget - base // per*count + slack
 	stories := []struct{ service, unit string }{
 		{"taxi", "mile"},
-		{"delivery van", "kilometre"},
-		{"moving van", "mile"},
+		{"van de entrega", "kilometre"},
+		{"caminhão de mudança", "mile"},
 		{"caterer", "guest"},
 	}
 	s := stories[rand.Intn(len(stories))]
 	return generator.Problem{
-		Question: fmt.Sprintf("A %s charges $%d plus $%d per %s. You can spend at most $%d. What is the greatest whole number of %ss you can pay for?",
+		Question: fmt.Sprintf("Uma %s cobra $%d mais $%d por %s. Você pode gastar no máximo $%d. Qual é o maior número inteiro de %ss que você pode pagar?",
 			s.service, base, per, s.unit, budget, s.unit),
 		Answer: strconv.Itoa(count),
-		Explanation: fmt.Sprintf("\\(%d + %dm \\le %d\\) → \\(%dm \\le %d\\) → \\(m \\le %d\\), and %d %ss would cost %d, more than the budget allows, so \\(m = %d\\).",
+		Explanation: fmt.Sprintf("\\(%d + %dm \\le %d\\) → \\(%dm \\le %d\\) → \\(m \\le %d\\), e %d %ss custariam %d, mais do que o orçamento permite, então \\(m = %d\\).",
 			base, per, budget, per, room, room/per, count+1, s.unit, base+per*(count+1), count),
 		Facts: map[string]string{
 			"service": s.service, "unit": s.unit, "base": strconv.Itoa(base),
@@ -467,7 +467,7 @@ func (g *literalEqGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	a := rand.Intn(6) + 2
 	b := rand.Intn(5) + 1
 	return generator.Problem{
-		Question:    fmt.Sprintf("Solve for \\(y\\): \\(%dx + %dy = z\\)", a, b),
+		Question:    fmt.Sprintf("Resolva para \\(y\\): \\(%dx + %dy = z\\)", a, b),
 		Answer:      fmt.Sprintf("y = (z - %dx)/%d", a, b),
 		Explanation: fmt.Sprintf("\\(%dy = z - %dx\\) → \\(y = \\frac{z - %dx}{%d}\\)", b, a, a, b),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b)},
@@ -488,7 +488,7 @@ func (g *multiStepIneqGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	b := rand.Intn(10) + 1
 	c := a*x + b
 	return generator.Problem{
-		Question:    fmt.Sprintf("Solve \\(%dx + %d > %d\\). What is the boundary of the solution set, the number that \\(x\\) must exceed?", a, b, c),
+		Question:    fmt.Sprintf("Resolva \\(%dx + %d > %d\\). Qual é a fronteira do conjunto solução, o número que \\(x\\) deve exceder?", a, b, c),
 		Answer:      fmt.Sprintf("%d", x),
 		Explanation: fmt.Sprintf("\\(%dx + %d > %d\\) → \\(%dx > %d\\) → \\(x > %d\\)", a, b, c, a, a*x, x),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "rhs": strconv.Itoa(c - b), "x": strconv.Itoa(x)},
@@ -509,7 +509,7 @@ func (g *compoundIneqGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	a := b*(x-1) + c + 1
 	d := b*x + c + 1
 	return generator.Problem{
-		Question:    fmt.Sprintf("Solve: \\(%d < %dx + %d < %d\\)", a, b, c, d),
+		Question:    fmt.Sprintf("Resolva: \\(%d < %dx + %d < %d\\)", a, b, c, d),
 		Answer:      fmt.Sprintf("%d", x),
 		Explanation: fmt.Sprintf("\\(%d < %dx + %d < %d\\) → \\(%.1f < x < %.1f\\) → \\(x = %d\\)", a, b, c, d, float64(a-c)/float64(b), float64(d-c)/float64(b), x),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "d": strconv.Itoa(d), "lo": fmt.Sprintf("%.1f", float64(a-c)/float64(b)), "hi": fmt.Sprintf("%.1f", float64(d-c)/float64(b)), "x": strconv.Itoa(x)},
@@ -529,9 +529,9 @@ func (g *sysSubstitutionGen) Generate(ctx generator.GeneratorContext) generator.
 		// "Solve:" alone invited half an answer: a learner found x and wrote
 		// "x = 2", which a tuple graded wrong because it wanted the pair
 		// (report 147). The stem now says which form to use.
-		Question:    fmt.Sprintf("Solve the system \\(y = %d\\), \\(x + y = %d\\). Give both values as \\((x, y)\\).", y, x+y),
+		Question:    fmt.Sprintf("Resolva o sistema \\(y = %d\\), \\(x + y = %d\\). Dê ambos os valores como \\((x, y)\\).", y, x+y),
 		Answer:      fmt.Sprintf("(%d,%d)", x, y),
-		Explanation: fmt.Sprintf("Substitute \\(y=%d\\): \\(x + %d = %d\\) → \\(x = %d\\). Solution: \\((%d,%d)\\)", y, y, x+y, x, x, y),
+		Explanation: fmt.Sprintf("Substitua \\(y=%d\\): \\(x + %d = %d\\) → \\(x = %d\\). Solução: \\((%d,%d)\\)", y, y, x+y, x, x, y),
 		Facts:       map[string]string{"y": strconv.Itoa(y), "sum": strconv.Itoa(x + y), "x": strconv.Itoa(x)},
 	}
 }
@@ -553,9 +553,9 @@ func (g *sysEliminationGen) Generate(ctx generator.GeneratorContext) generator.P
 	eq1 := a*x + b*y
 	eq2 := c*x + b*y
 	return generator.Problem{
-		Question:    fmt.Sprintf("Solve the system \\(%dx + %dy = %d\\), \\(%dx + %dy = %d\\). Give both values as \\((x, y)\\).", a, b, eq1, c, b, eq2),
+		Question:    fmt.Sprintf("Resolva o sistema \\(%dx + %dy = %d\\), \\(%dx + %dy = %d\\). Dê ambos os valores como \\((x, y)\\).", a, b, eq1, c, b, eq2),
 		Answer:      fmt.Sprintf("(%d,%d)", x, y),
-		Explanation: fmt.Sprintf("Subtract: \\(%dx = %d\\) → \\(x = %d\\); \\(y = %d\\). Solution: \\((%d,%d)\\)", a-c, eq1-eq2, x, y, x, y),
+		Explanation: fmt.Sprintf("Subtraia: \\(%dx = %d\\) → \\(x = %d\\); \\(y = %d\\). Solução: \\((%d,%d)\\)", a-c, eq1-eq2, x, y, x, y),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "eq1": strconv.Itoa(eq1), "eq2": strconv.Itoa(eq2), "coef": strconv.Itoa(a - c), "rhs": strconv.Itoa(eq1 - eq2), "x": strconv.Itoa(x), "y": strconv.Itoa(y)},
 	}
 }
@@ -573,9 +573,9 @@ func (g *sysWordGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 	sum := big + small
 	diff := big - small
 	return generator.Problem{
-		Question:    fmt.Sprintf("Two numbers sum to %d and differ by %d. Find both numbers (smaller first).", sum, diff),
+		Question:    fmt.Sprintf("Dois números somam %d e diferem em %d. Encontre ambos os números (menor primeiro).", sum, diff),
 		Answer:      fmt.Sprintf("%d,%d", small, big),
-		Explanation: fmt.Sprintf("\\(x + y = %d\\), \\(x - y = %d\\). Add: \\(2x = %d\\) → \\(x = %d\\). \\(y = %d\\)", sum, diff, sum+diff, big, small),
+		Explanation: fmt.Sprintf("\\(x + y = %d\\), \\(x - y = %d\\). Some: \\(2x = %d\\) → \\(x = %d\\). \\(y = %d\\)", sum, diff, sum+diff, big, small),
 		Facts:       map[string]string{"sum": strconv.Itoa(sum), "diff": strconv.Itoa(diff), "two_x": strconv.Itoa(sum + diff), "big": strconv.Itoa(big), "small": strconv.Itoa(small)},
 	}
 }
@@ -593,9 +593,9 @@ func (g *polyConceptGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	coeff := rand.Intn(11) + 2
 	exp := rand.Intn(8) + 2
 	return generator.Problem{
-		Question:    fmt.Sprintf("What is the degree of \\(%dx^{%d} + 3x + 1\\)?", coeff, exp),
+		Question:    fmt.Sprintf("Qual é o grau de \\(%dx^{%d} + 3x + 1\\)?", coeff, exp),
 		Answer:      fmt.Sprintf("%d", exp),
-		Explanation: fmt.Sprintf("The highest exponent is %d, so the degree is %d.", exp, exp),
+		Explanation: fmt.Sprintf("O maior expoente é %d, então o grau é %d.", exp, exp),
 		Facts:       map[string]string{"coeff": strconv.Itoa(coeff), "exp": strconv.Itoa(exp)},
 	}
 }
@@ -607,7 +607,7 @@ func (g *polyAddSubGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	b := rand.Intn(5) + 2
 	c := rand.Intn(5) + 1
 	return generator.Problem{
-		Question:    fmt.Sprintf("Simplify: \\((%dx^{2} + %dx) + (%dx^{2} + %dx)\\)", a, c, b, c),
+		Question:    fmt.Sprintf("Simplifique: \\((%dx^{2} + %dx) + (%dx^{2} + %dx)\\)", a, c, b, c),
 		Answer:      fmt.Sprintf("%dx^2 + %dx", a+b, 2*c),
 		Explanation: fmt.Sprintf("\\(%dx^{2} + %dx^{2} = %dx^{2}\\); \\(%dx + %dx = %dx\\)", a, b, a+b, c, c, 2*c),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "a2": strconv.Itoa(a + b), "c1": strconv.Itoa(2 * c)},
@@ -621,7 +621,7 @@ func (g *polyMultMonoGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	b := rand.Intn(5) + 2
 	c := rand.Intn(5) + 1
 	return generator.Problem{
-		Question:    fmt.Sprintf("Simplify: \\(%dx(%dx + %d)\\)", a, b, c),
+		Question:    fmt.Sprintf("Simplifique: \\(%dx(%dx + %d)\\)", a, b, c),
 		Answer:      fmt.Sprintf("%dx^2 + %dx", a*b, a*c),
 		Explanation: fmt.Sprintf("\\(%dx(%dx) + %dx(%d) = %dx^{2} + %dx\\)", a, b, a, c, a*b, a*c),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "ab": strconv.Itoa(a * b), "ac": strconv.Itoa(a * c)},
@@ -636,7 +636,7 @@ func (g *polyFoilGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	c := rand.Intn(6) + 1
 	d := rand.Intn(6) + 1
 	return generator.Problem{
-		Question: fmt.Sprintf("Simplify: \\((%dx + %d)(%dx + %d)\\)", a, b, c, d),
+		Question: fmt.Sprintf("Simplifique: \\((%dx + %d)(%dx + %d)\\)", a, b, c, d),
 		Answer:   fmt.Sprintf("%dx^2 + %dx + %d", a*c, a*d+b*c, b*d),
 		Explanation: fmt.Sprintf("FOIL: \\(%dx^{2} + %dx + %dx + %d = %dx^{2} + %dx + %d\\)",
 			a*c, a*d, b*c, b*d, a*c, a*d+b*c, b*d),
@@ -650,7 +650,7 @@ func (g *polySpecialGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	a := rand.Intn(6) + 1
 	b := rand.Intn(5) + 1
 	return generator.Problem{
-		Question: fmt.Sprintf("Simplify: \\((%dx + %d)^{2}\\)", a, b),
+		Question: fmt.Sprintf("Simplifique: \\((%dx + %d)^{2}\\)", a, b),
 		Answer:   fmt.Sprintf("%dx^2 + %dx + %d", a*a, 2*a*b, b*b),
 		Explanation: fmt.Sprintf("\\((%dx)^{2} + 2(%dx)(%d) + %d^{2} = %dx^{2} + %dx + %d\\)",
 			a, a, b, b, a*a, 2*a*b, b*b),
@@ -669,9 +669,9 @@ func (g *factorGCFGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	a := f * (rand.Intn(5) + 2)
 	b := f * (rand.Intn(5) + 1)
 	return generator.Problem{
-		Question:    fmt.Sprintf("Factor: \\(%dx + %d\\)", a, b),
+		Question:    fmt.Sprintf("Fatore: \\(%dx + %d\\)", a, b),
 		Answer:      fmt.Sprintf("%d(%dx + %d)", f, a/f, b/f),
-		Explanation: fmt.Sprintf("GCF is %d: \\(%dx + %d = %d(%dx + %d)\\)", f, a, b, f, a/f, b/f),
+		Explanation: fmt.Sprintf("O MDC é %d: \\(%dx + %d = %d(%dx + %d)\\)", f, a, b, f, a/f, b/f),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "gcf": strconv.Itoa(f), "out_a": strconv.Itoa(a / f), "out_b": strconv.Itoa(b / f)},
 	}
 }
@@ -691,7 +691,7 @@ func (g *factorTrinomialGen) Grade(expected, userAnswer string) grader.Result {
 	return grader.Result{
 		Correct:  false,
 		Score:    0,
-		Feedback: "Multiply the two binomials to check that they give the original expression.",
+		Feedback: "Multiplique os dois binômios para verificar que eles dão a expressão original.",
 	}
 }
 
@@ -714,9 +714,9 @@ func (g *factorTrinomialGen) Generate(ctx generator.GeneratorContext) generator.
 	b := r1 + r2
 	c := r1 * r2
 	return generator.Problem{
-		Question:    fmt.Sprintf("Factor: \\(x^{2} + %dx + %d\\). Write the product of two binomials. (enter a product)", b, c),
+		Question:    fmt.Sprintf("Fatore: \\(x^{2} + %dx + %d\\). Escreva o produto de dois binômios. (insira um produto)", b, c),
 		Answer:      fmt.Sprintf("(x + %d)(x + %d)", r1, r2),
-		Explanation: fmt.Sprintf("Find two numbers that multiply to %d and add to %d: %d and %d.", c, b, r1, r2),
+		Explanation: fmt.Sprintf("Encontre dois números que multiplicados dão %d e somados dão %d: %d e %d.", c, b, r1, r2),
 		Facts:       map[string]string{"q": formatQuadratic(b, c), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "r1": strconv.Itoa(r1), "r2": strconv.Itoa(r2)},
 	}
 }
@@ -737,7 +737,7 @@ func (g *factorDiffSquaresGen) Generate(ctx generator.GeneratorContext) generato
 		a = rand.Intn(14) + 2 // 2..15
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("Factor: \\(x^{2} - %d\\)", a*a),
+		Question:    fmt.Sprintf("Fatore: \\(x^{2} - %d\\)", a*a),
 		Answer:      fmt.Sprintf("(x + %d)(x - %d)", a, a),
 		Explanation: fmt.Sprintf("\\(x^{2} - %d = (x + %d)(x - %d)\\)", a*a, a, a),
 		Facts:       map[string]string{"a2": strconv.Itoa(a * a), "a": strconv.Itoa(a)},
@@ -764,11 +764,11 @@ func (g *factorACMethodGen) Generate(ctx generator.GeneratorContext) generator.P
 	c := q * s
 	ac := a * c
 	return generator.Problem{
-		Question: fmt.Sprintf("Factor: \\(%dx^{2} + %dx + %d\\)", a, b, c),
+		Question: fmt.Sprintf("Fatore: \\(%dx^{2} + %dx + %d\\)", a, b, c),
 		Answer:   fmt.Sprintf("(%dx + %d)(x + %d)", a, q, s),
-		Explanation: fmt.Sprintf("Multiply the leading coefficient by the constant: \\(%d \\times %d = %d\\). "+
-			"The two numbers that multiply to %d and add to %d are %d and %d. "+
-			"Split the middle term and group: \\(%dx^{2} + %dx + %dx + %d = %dx(x + %d) + %d(x + %d) = (%dx + %d)(x + %d)\\).",
+		Explanation: fmt.Sprintf("Multiplique o coeficiente líder pela constante: \\(%d \\times %d = %d\\). "+
+			"Os dois números que multiplicados dão %d e somados dão %d são %d e %d. "+
+			"Separe o termo do meio e agrupe: \\(%dx^{2} + %dx + %dx + %d = %dx(x + %d) + %d(x + %d) = (%dx + %d)(x + %d)\\).",
 			a, c, ac, ac, b, a*s, q, a, a*s, q, c, a, s, q, s, a, q, s),
 		Facts: map[string]string{
 			"a":  strconv.Itoa(a),
@@ -798,13 +798,13 @@ func (g *quadSolveFactorGen) Generate(ctx generator.GeneratorContext) generator.
 	// "-1,-1" it asked the learner to repeat themselves, and "-1" was rejected
 	// for having the wrong number of parts (report 219).
 	answer := fmt.Sprintf("%d,%d", r1, r2)
-	explanation := fmt.Sprintf("Factors: \\((x %+d)(x %+d) = 0\\), so \\(x = %d\\) or \\(x = %d\\)", -r1, -r2, r1, r2)
+	explanation := fmt.Sprintf("Fatores: \\((x %+d)(x %+d) = 0\\), então \\(x = %d\\) ou \\(x = %d\\)", -r1, -r2, r1, r2)
 	if r1 == r2 {
 		answer = strconv.Itoa(r1)
-		explanation = fmt.Sprintf("Factors: \\((x %+d)^2 = 0\\), so \\(x = %d\\) is the only root", -r1, r1)
+		explanation = fmt.Sprintf("Fatores: \\((x %+d)^2 = 0\\), então \\(x = %d\\) é a única raiz", -r1, r1)
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("Solve: %s = 0", q),
+		Question:    fmt.Sprintf("Resolva: %s = 0", q),
 		Answer:      answer,
 		Explanation: explanation,
 		Facts:       map[string]string{"q": q, "r1": strconv.Itoa(r1), "r2": strconv.Itoa(r2)},
@@ -841,7 +841,7 @@ func (g *quadCompleteSquareGen) Generate(ctx generator.GeneratorContext) generat
 			r = rand.Intn(12) + 1 // 1..12
 			b = -2 * r
 		}
-		question = fmt.Sprintf("Complete the square: \\(x^{2} %+dx + \\_\\_\\) to make a perfect square.", b)
+		question = fmt.Sprintf("Complete o quadrado: \\(x^{2} %+dx + \\_\\_\\) para formar um trinômio quadrado perfeito.", b)
 		if question != g.lastQuestion {
 			break
 		}
@@ -874,15 +874,15 @@ func (g *quadFormulaGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	c := r1 * r2
 	q := formatQuadratic(b, c)
 	answer := fmt.Sprintf("%d,%d", r1, r2)
-	explanation := fmt.Sprintf("\\(x = \\frac{%d \\pm \\sqrt{%d - 4(%d)}}{2} = %d\\) or %d", b, b*b, c, r1, r2)
+	explanation := fmt.Sprintf("\\(x = \\frac{%d \\pm \\sqrt{%d - 4(%d)}}{2} = %d\\) ou %d", b, b*b, c, r1, r2)
 	if r1 == r2 {
 		// The discriminant is zero, so both roots are the same number and the
 		// answer is a single value rather than a list of two of it.
 		answer = strconv.Itoa(r1)
-		explanation = fmt.Sprintf("\\(x = \\frac{%d \\pm \\sqrt{0}}{2} = %d\\) twice: the root is repeated.", b, r1)
+		explanation = fmt.Sprintf("\\(x = \\frac{%d \\pm \\sqrt{0}}{2} = %d\\) duas vezes: a raiz é repetida.", b, r1)
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("Solve using quadratic formula: %s = 0", q),
+		Question:    fmt.Sprintf("Resolva usando a fórmula de Bhaskara: %s = 0", q),
 		Answer:      answer,
 		Explanation: explanation,
 		Facts:       map[string]string{"q": q, "b": strconv.Itoa(b), "c": strconv.Itoa(c), "b2": strconv.Itoa(b * b), "four_c": strconv.Itoa(4 * c), "disc": strconv.Itoa(b*b - 4*c), "r1": strconv.Itoa(r1), "r2": strconv.Itoa(r2)},
@@ -895,16 +895,16 @@ func (g *quadDiscriminantGen) Generate(ctx generator.GeneratorContext) generator
 	b := rand.Intn(10) - 5
 	c := rand.Intn(20) - 10
 	disc := b*b - 4*c
-	count := "two real"
+	count := "duas reais"
 	if disc == 0 {
-		count = "one real"
+		count = "uma real"
 	} else if disc < 0 {
-		count = "zero real"
+		count = "nenhuma real"
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("What is the discriminant of \\(x^{2} + %dx + %d = 0\\)? (enter a number)", b, c),
+		Question:    fmt.Sprintf("Qual é o discriminante de \\(x^{2} + %dx + %d = 0\\)? (digite um número)", b, c),
 		Answer:      strconv.Itoa(disc),
-		Explanation: fmt.Sprintf("The discriminant is \\(b^{2} - 4ac = %d^{2} - 4(%d) = %d\\), so the equation has %s solutions.", b, c, disc, count),
+		Explanation: fmt.Sprintf("O discriminante é \\(b^{2} - 4ac = %d^{2} - 4(%d) = %d\\), então a equação tem %s soluções.", b, c, disc, count),
 		Facts: map[string]string{
 			"b": strconv.Itoa(b), "c": strconv.Itoa(c), "b2": strconv.Itoa(b * b),
 			"four_c": strconv.Itoa(4 * c), "disc": strconv.Itoa(disc), "count": count,
@@ -923,7 +923,7 @@ func (g *funcConceptGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	b := rand.Intn(5) + 1
 	x := rand.Intn(5) + 1
 	return generator.Problem{
-		Question:    fmt.Sprintf("If \\(f(x) = %dx + %d\\), what is \\(f(%d)\\)?", a, b, x),
+		Question:    fmt.Sprintf("Se \\(f(x) = %dx + %d\\), qual é \\(f(%d)\\)?", a, b, x),
 		Answer:      fmt.Sprintf("%d", a*x+b),
 		Explanation: fmt.Sprintf("\\(f(%d) = %d(%d) + %d = %d\\)", x, a, x, b, a*x+b),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "x": strconv.Itoa(x), "ax": strconv.Itoa(a * x), "y": strconv.Itoa(a*x + b)},
@@ -938,7 +938,7 @@ func (g *funcNotationGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	b := rand.Intn(5) + 1
 	y := a*x + b
 	return generator.Problem{
-		Question:    fmt.Sprintf("\\(f(x) = %dx + %d\\). Find \\(x\\) when \\(f(x) = %d\\).", a, b, y),
+		Question:    fmt.Sprintf("\\(f(x) = %dx + %d\\). Encontre \\(x\\) quando \\(f(x) = %d\\).", a, b, y),
 		Answer:      fmt.Sprintf("%d", x),
 		Explanation: fmt.Sprintf("\\(%dx + %d = %d\\) → \\(%dx = %d\\) → \\(x = %d\\)", a, b, y, a, y-b, x),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "y": strconv.Itoa(y), "rhs": strconv.Itoa(y - b), "x": strconv.Itoa(x)},
@@ -953,7 +953,7 @@ func (g *funcEvaluateGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	b := rand.Intn(5) + 1
 	c := a*x + b
 	return generator.Problem{
-		Question:    fmt.Sprintf("\\(f(x) = %dx + %d\\). Find \\(f(%d)\\).", a, b, x),
+		Question:    fmt.Sprintf("\\(f(x) = %dx + %d\\). Encontre \\(f(%d)\\).", a, b, x),
 		Answer:      fmt.Sprintf("%d", c),
 		Explanation: fmt.Sprintf("\\(f(%d) = %d(%d) + %d = %d\\)", x, a, x, b, c),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "x": strconv.Itoa(x), "ax": strconv.Itoa(a * x), "c": strconv.Itoa(c)},
@@ -971,24 +971,24 @@ func (g *funcLinearGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	switch rand.Intn(3) {
 	case 0:
 		return generator.Problem{
-			Question:    fmt.Sprintf("What is the slope of \\(%s\\)? (enter a number)", formatLinear(m, b)),
+			Question:    fmt.Sprintf("Qual é o coeficiente angular de \\(%s\\)? (digite um número)", formatLinear(m, b)),
 			Answer:      strconv.Itoa(m),
-			Explanation: fmt.Sprintf("In \\(y = mx + b\\), the slope is %d.", m),
+			Explanation: fmt.Sprintf("Em \\(y = mx + b\\), o coeficiente angular é %d.", m),
 			Facts:       map[string]string{"m": strconv.Itoa(m), "b": strconv.Itoa(b), "is_slope": "yes"},
 		}
 	case 1:
 		return generator.Problem{
-			Question:    fmt.Sprintf("What is the y-intercept of \\(%s\\)? (enter a number)", formatLinear(m, b)),
+			Question:    fmt.Sprintf("Qual é a interseção com o eixo y de \\(%s\\)? (digite um número)", formatLinear(m, b)),
 			Answer:      strconv.Itoa(b),
-			Explanation: fmt.Sprintf("In \\(y = mx + b\\), the y-intercept is %d.", b),
+			Explanation: fmt.Sprintf("Em \\(y = mx + b\\), a interseção com o eixo y é %d.", b),
 			Facts:       map[string]string{"m": strconv.Itoa(m), "b": strconv.Itoa(b), "is_intercept": "yes"},
 		}
 	default:
 		k := rand.Intn(6) + 1
 		return generator.Problem{
-			Question:    fmt.Sprintf("If \\(f(x) = %s\\), what is \\(f(%d)\\)? (enter a number)", formatLinear(m, b), k),
+			Question:    fmt.Sprintf("Se \\(f(x) = %s\\), qual é \\(f(%d)\\)? (digite um número)", formatLinear(m, b), k),
 			Answer:      strconv.Itoa(m*k + b),
-			Explanation: fmt.Sprintf("Substitute \\(x = %d\\): \\(%d(%d) + (%d) = %d\\).", k, m, k, b, m*k+b),
+			Explanation: fmt.Sprintf("Substitua \\(x = %d\\): \\(%d(%d) + (%d) = %d\\).", k, m, k, b, m*k+b),
 			Facts:       map[string]string{"m": strconv.Itoa(m), "b": strconv.Itoa(b), "x": strconv.Itoa(k), "value": strconv.Itoa(m*k + b)},
 		}
 	}
@@ -1000,7 +1000,7 @@ func (g *funcQuadGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	a := rand.Intn(4) + 1
 	b := rand.Intn(5) + 1
 	return generator.Problem{
-		Question:    fmt.Sprintf("\\(f(x) = %dx^{2} + %d\\). Find \\(f(2)\\).", a, b),
+		Question:    fmt.Sprintf("\\(f(x) = %dx^{2} + %d\\). Encontre \\(f(2)\\).", a, b),
 		Answer:      fmt.Sprintf("%d", 4*a+b),
 		Explanation: fmt.Sprintf("\\(f(2) = %d(4) + %d = %d + %d = %d\\)", a, b, 4*a, b, 4*a+b),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "four_a": strconv.Itoa(4 * a), "y": strconv.Itoa(4*a + b)},
@@ -1017,7 +1017,7 @@ func (g *algExpConceptGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	a := rand.Intn(8) + 2
 	x := rand.Intn(6) + 1
 	return generator.Problem{
-		Question:    fmt.Sprintf("If \\(f(x) = %d^{x}\\), find \\(f(%d)\\).", a, x),
+		Question:    fmt.Sprintf("Se \\(f(x) = %d^{x}\\), encontre \\(f(%d)\\).", a, x),
 		Answer:      fmt.Sprintf("%d", mathutil.IntPow(a, x)),
 		Explanation: fmt.Sprintf("\\(%d^{%d} = %d\\)", a, x, mathutil.IntPow(a, x)),
 		Facts:       map[string]string{"base": strconv.Itoa(a), "x": strconv.Itoa(x), "val": strconv.Itoa(mathutil.IntPow(a, x))},
@@ -1030,7 +1030,7 @@ func (g *algExpEvaluateGen) Generate(ctx generator.GeneratorContext) generator.P
 	a := rand.Intn(8) + 3
 	x := rand.Intn(6) + 2
 	return generator.Problem{
-		Question:    fmt.Sprintf("Evaluate: \\(%d^{%d}\\)", a, x),
+		Question:    fmt.Sprintf("Calcule: \\(%d^{%d}\\)", a, x),
 		Answer:      fmt.Sprintf("%d", mathutil.IntPow(a, x)),
 		Explanation: fmt.Sprintf("\\(%d^{%d} = %d\\)", a, x, mathutil.IntPow(a, x)),
 		Facts:       map[string]string{"base": strconv.Itoa(a), "x": strconv.Itoa(x), "val": strconv.Itoa(mathutil.IntPow(a, x))},
@@ -1059,9 +1059,9 @@ func logDefinitionProblem() generator.Problem {
 	exp := rand.Intn(4) + 1
 	val := mathutil.IntPow(base, exp)
 	return generator.Problem{
-		Question:    fmt.Sprintf("If \\(%d^{%d} = %d\\), what is \\(\\log_{%d}(%d)\\)? (enter a number)", base, exp, val, base, val),
+		Question:    fmt.Sprintf("Se \\(%d^{%d} = %d\\), qual é \\(\\log_{%d}(%d)\\)? (digite um número)", base, exp, val, base, val),
 		Answer:      strconv.Itoa(exp),
-		Explanation: fmt.Sprintf("A logarithm answers the exponent: \\(%d^{%d} = %d\\), so \\(\\log_{%d}(%d) = %d\\).", base, exp, val, base, val, exp),
+		Explanation: fmt.Sprintf("Um logaritmo responde ao expoente: \\(%d^{%d} = %d\\), então \\(\\log_{%d}(%d) = %d\\).", base, exp, val, base, val, exp),
 		Facts:       map[string]string{"base": strconv.Itoa(base), "exp": strconv.Itoa(exp), "val": strconv.Itoa(val)},
 	}
 }
@@ -1071,16 +1071,16 @@ func logIdentityProblem() generator.Problem {
 	switch rand.Intn(3) {
 	case 0:
 		return generator.Problem{
-			Question:    fmt.Sprintf("What is \\(\\log_{%d}(1)\\)? (enter a number)", base),
+			Question:    fmt.Sprintf("Qual é \\(\\log_{%d}(1)\\)? (digite um número)", base),
 			Answer:      "0",
-			Explanation: fmt.Sprintf("\\(%d^{0} = 1\\), so the logarithm is 0.", base),
+			Explanation: fmt.Sprintf("\\(%d^{0} = 1\\), então o logaritmo é 0.", base),
 			Facts:       map[string]string{"base": strconv.Itoa(base), "value": "0"},
 		}
 	case 1:
 		return generator.Problem{
-			Question:    fmt.Sprintf("What is \\(\\log_{%d}(%d)\\)? (enter a number)", base, base),
+			Question:    fmt.Sprintf("Qual é \\(\\log_{%d}(%d)\\)? (digite um número)", base, base),
 			Answer:      "1",
-			Explanation: fmt.Sprintf("\\(%d^{1} = %d\\), so the logarithm is 1.", base, base),
+			Explanation: fmt.Sprintf("\\(%d^{1} = %d\\), então o logaritmo é 1.", base, base),
 			Facts:       map[string]string{"base": strconv.Itoa(base), "value": "1"},
 		}
 	default:
@@ -1089,9 +1089,9 @@ func logIdentityProblem() generator.Problem {
 			value = rand.Intn(8) + 2
 		}
 		return generator.Problem{
-			Question:    fmt.Sprintf("Simplify \\(%d^{\\log_{%d}(%d)}\\). (enter a number)", base, base, value),
+			Question:    fmt.Sprintf("Simplifique \\(%d^{\\log_{%d}(%d)}\\). (digite um número)", base, base, value),
 			Answer:      strconv.Itoa(value),
-			Explanation: fmt.Sprintf("The exponential and logarithm are inverses, so \\(%d^{\\log_{%d}(%d)} = %d\\).", base, base, value, value),
+			Explanation: fmt.Sprintf("A exponencial e o logaritmo são inversas, então \\(%d^{\\log_{%d}(%d)} = %d\\).", base, base, value, value),
 			Facts:       map[string]string{"base": strconv.Itoa(base), "value": strconv.Itoa(value)},
 		}
 	}
@@ -1102,9 +1102,9 @@ func logarithmicFunctionProblem() generator.Problem {
 	k := rand.Intn(4) + 1
 	x := mathutil.IntPow(base, k)
 	return generator.Problem{
-		Question:    fmt.Sprintf("Solve \\(\\log_{%d}(x) = %d\\) for \\(x\\). (enter a number)", base, k),
+		Question:    fmt.Sprintf("Resolva \\(\\log_{%d}(x) = %d\\) para \\(x\\). (digite um número)", base, k),
 		Answer:      strconv.Itoa(x),
-		Explanation: fmt.Sprintf("Rewrite the logarithm as an exponential: \\(x = %d^{%d} = %d\\).", base, k, x),
+		Explanation: fmt.Sprintf("Reescreva o logaritmo como uma exponencial: \\(x = %d^{%d} = %d\\).", base, k, x),
 		Facts:       map[string]string{"base": strconv.Itoa(base), "exponent": strconv.Itoa(k), "x": strconv.Itoa(x)},
 	}
 }
@@ -1116,9 +1116,9 @@ func (g *logEvaluateGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	exp := rand.Intn(6) + 1
 	val := mathutil.IntPow(base, exp)
 	return generator.Problem{
-		Question:    fmt.Sprintf("Evaluate: \\(\\log_{%d}(%d)\\)", base, val),
+		Question:    fmt.Sprintf("Calcule: \\(\\log_{%d}(%d)\\)", base, val),
 		Answer:      fmt.Sprintf("%d", exp),
-		Explanation: fmt.Sprintf("\\(%d^{%d} = %d\\), so \\(\\log_{%d}(%d) = %d\\)", base, exp, val, base, val, exp),
+		Explanation: fmt.Sprintf("\\(%d^{%d} = %d\\), então \\(\\log_{%d}(%d) = %d\\)", base, exp, val, base, val, exp),
 		Facts:       map[string]string{"base": strconv.Itoa(base), "exp": strconv.Itoa(exp), "val": strconv.Itoa(val)},
 	}
 }
@@ -1130,7 +1130,7 @@ func (g *logPropertiesGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	a := mathutil.IntPow(base, rand.Intn(3)+1)
 	b := mathutil.IntPow(base, rand.Intn(3)+2)
 	return generator.Problem{
-		Question:    fmt.Sprintf("Simplify: \\(\\log_{%d}(%d \\times %d)\\)", base, a, b),
+		Question:    fmt.Sprintf("Simplifique: \\(\\log_{%d}(%d \\times %d)\\)", base, a, b),
 		Answer:      fmt.Sprintf("log_%d(%d) + log_%d(%d)", base, a, base, b),
 		Explanation: fmt.Sprintf("log_b(xy) = log_b(x) + log_b(y)."),
 		Facts:       map[string]string{"base": strconv.Itoa(base), "a": strconv.Itoa(a), "b": strconv.Itoa(b)},
@@ -1149,7 +1149,7 @@ func (g *seqArithGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	n := rand.Intn(5) + 3
 	an := a1 + (n-1)*d
 	return generator.Problem{
-		Question:    fmt.Sprintf("Arithmetic sequence: \\(%d, %d, %d, \\ldots\\) Find term %d.", a1, a1+d, a1+2*d, n),
+		Question:    fmt.Sprintf("Progressão aritmética: \\(%d, %d, %d, \\ldots\\) Encontre o termo %d.", a1, a1+d, a1+2*d, n),
 		Answer:      fmt.Sprintf("%d", an),
 		Explanation: fmt.Sprintf("\\(a_{n} = a_{1} + (n-1)d = %d + (%d)(%d) = %d\\)", a1, n-1, d, an),
 		Facts:       map[string]string{"a1": strconv.Itoa(a1), "d": strconv.Itoa(d), "n": strconv.Itoa(n), "nm1": strconv.Itoa(n - 1), "an": strconv.Itoa(an)},
@@ -1166,7 +1166,7 @@ func (g *seqGeomGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 	n := rand.Intn(4) + 4
 	an := a1 * mathutil.IntPow(r, n-1)
 	return generator.Problem{
-		Question:    fmt.Sprintf("Geometric sequence: \\(%d, %d, %d, \\ldots\\) Find term %d.", a1, a1*r, a1*r*r, n),
+		Question:    fmt.Sprintf("Progressão geométrica: \\(%d, %d, %d, \\ldots\\) Encontre o termo %d.", a1, a1*r, a1*r*r, n),
 		Answer:      fmt.Sprintf("%d", an),
 		Explanation: fmt.Sprintf("\\(a_{n} = a_{1} \\times r^{n-1} = %d \\times %d^{%d} = %d\\)", a1, r, n-1, an),
 		Facts:       map[string]string{"a1": strconv.Itoa(a1), "r": strconv.Itoa(r), "n": strconv.Itoa(n), "nm1": strconv.Itoa(n - 1), "an": strconv.Itoa(an)},
@@ -1182,7 +1182,7 @@ func (g *seqSumArithGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	an := a1 + (n-1)*d
 	sum := n * (a1 + an) / 2
 	return generator.Problem{
-		Question:    fmt.Sprintf("Find sum of arithmetic series: \\(%d + %d + %d + \\cdots\\) (first %d terms).", a1, a1+d, a1+2*d, n),
+		Question:    fmt.Sprintf("Encontre a soma da série aritmética: \\(%d + %d + %d + \\cdots\\) (primeiros %d termos).", a1, a1+d, a1+2*d, n),
 		Answer:      fmt.Sprintf("%d", sum),
 		Explanation: fmt.Sprintf("\\(S_{n} = \\frac{n(a_{1}+a_{n})}{2} = \\frac{%d(%d+%d)}{2} = %d\\)", n, a1, an, sum),
 		Facts:       map[string]string{"n": strconv.Itoa(n), "a1": strconv.Itoa(a1), "an": strconv.Itoa(an), "ends": strconv.Itoa(a1 + an), "sum": strconv.Itoa(sum)},
@@ -1200,7 +1200,7 @@ func (g *seqSumGeoGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	rn := mathutil.IntPow(r, n)
 	sum := a1 * (1 - rn) / (1 - r)
 	return generator.Problem{
-		Question:    fmt.Sprintf("Find sum of geometric series: \\(%d + %d + %d + \\cdots\\) (first %d terms, \\(r=%d\\)).", a1, a1*r, a1*r*r, n, r),
+		Question:    fmt.Sprintf("Encontre a soma da série geométrica: \\(%d + %d + %d + \\cdots\\) (primeiros %d termos, \\(r=%d\\)).", a1, a1*r, a1*r*r, n, r),
 		Answer:      fmt.Sprintf("%d", sum),
 		Explanation: fmt.Sprintf("\\(S_{n} = \\frac{a_{1}(1-r^{n})}{1-r} = \\frac{%d(1-%d)}{1-%d} = %d\\)", a1, rn, r, sum),
 		Facts:       map[string]string{"a1": strconv.Itoa(a1), "r": strconv.Itoa(r), "n": strconv.Itoa(n), "rn": strconv.Itoa(rn), "sum": strconv.Itoa(sum)},
@@ -1297,9 +1297,9 @@ func (g *ineqTwoVarGen) Generate(ctx generator.GeneratorContext) generator.Probl
 		adjective = "smallest"
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("For \\(y %s %dx + %d\\) with \\(x = %d\\), what is the %s integer value of \\(y\\) that satisfies the inequality? (enter a number)", op, m, b, testX, adjective),
+		Question:    fmt.Sprintf("Para \\(y %s %dx + %d\\) com \\(x = %d\\), qual é o %s valor inteiro de \\(y\\) que satisfaz a inequação? (digite um número)", op, m, b, testX, adjective),
 		Answer:      strconv.Itoa(answer),
-		Explanation: fmt.Sprintf("At \\(x = %d\\) the boundary is \\(y = %d\\), so the %s integer satisfying \\(y %s %d\\) is %d.", testX, boundary, adjective, op, boundary, answer),
+		Explanation: fmt.Sprintf("Em \\(x = %d\\) a fronteira é \\(y = %d\\), então o %s inteiro que satisfaz \\(y %s %d\\) é %d.", testX, boundary, adjective, op, boundary, answer),
 		Facts:       map[string]string{"x": strconv.Itoa(testX), "m": strconv.Itoa(m), "b": strconv.Itoa(b), "op": op, "boundary": strconv.Itoa(boundary), "answer": strconv.Itoa(answer)},
 	}
 }
@@ -1312,9 +1312,9 @@ func (g *conicCircleGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	r := rand.Intn(4) + 2
 	r2 := r * r
 	return generator.Problem{
-		Question:    fmt.Sprintf("What is the radius of \\((x%+d)^{2} + (y%+d)^{2} = %d\\)?", -h, -k, r2),
+		Question:    fmt.Sprintf("Qual é o raio de \\((x%+d)^{2} + (y%+d)^{2} = %d\\)?", -h, -k, r2),
 		Answer:      fmt.Sprintf("%d", r),
-		Explanation: fmt.Sprintf("The radius is \\(\\sqrt{%d} = %d\\)", r2, r),
+		Explanation: fmt.Sprintf("O raio é \\(\\sqrt{%d} = %d\\)", r2, r),
 		Facts:       map[string]string{"r2": strconv.Itoa(r2), "r": strconv.Itoa(r)},
 	}
 }
@@ -1332,16 +1332,16 @@ func (g *conicEllipseGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	a2 := a * a
 	b2 := b * b
 	askMajor := rand.Intn(2) == 0
-	label := "semi-minor"
+	label := "semieixo menor"
 	val := b
 	if askMajor {
-		label = "semi-major"
+		label = "semieixo maior"
 		val = a
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("What is the %s axis length of \\(\\frac{(x%+d)^{2}}{%d} + \\frac{(y%+d)^{2}}{%d} = 1\\)?", label, -h, a2, -k, b2),
+		Question:    fmt.Sprintf("Qual é o comprimento do %s eixo de \\(\\frac{(x%+d)^{2}}{%d} + \\frac{(y%+d)^{2}}{%d} = 1\\)?", label, -h, a2, -k, b2),
 		Answer:      fmt.Sprintf("%d", val),
-		Explanation: fmt.Sprintf("The %s axis length is %d because \\(%s^{2} = %d\\)", label, val, label[:6], val*val),
+		Explanation: fmt.Sprintf("O comprimento do eixo %s é %d porque \\(%s^{2} = %d\\)", label, val, label[:6], val*val),
 		Facts:       map[string]string{"label": label, "val": strconv.Itoa(val), "val2": strconv.Itoa(val * val)},
 	}
 }
@@ -1359,16 +1359,16 @@ func (g *conicParabolaGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	}
 	if rand.Intn(2) == 0 {
 		return generator.Problem{
-			Question:    fmt.Sprintf("Parabola: \\((x%+d)^{2} = %d(y%+d)\\). Which direction does it open?", -h, 4*p, -k),
-			Answer:      map[bool]string{true: "up", false: "down"}[p > 0],
-			Explanation: fmt.Sprintf("If 4p > 0, opens up; if 4p < 0, opens down. Here 4p = %d.", 4*p),
+			Question:    fmt.Sprintf("Parábola: \\((x%+d)^{2} = %d(y%+d)\\). Para qual direção ela se abre?", -h, 4*p, -k),
+			Answer:      map[bool]string{true: "para cima", false: "para baixo"}[p > 0],
+			Explanation: fmt.Sprintf("Se 4p > 0, abre para cima; se 4p < 0, abre para baixo. Aqui 4p = %d.", 4*p),
 			Facts:       map[string]string{"p": strconv.Itoa(p), "four_p": strconv.Itoa(4 * p), "is_vertical_axis": "yes"},
 		}
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("Parabola: \\((y%+d)^{2} = %d(x%+d)\\). Which direction does it open?", -k, 4*p, -h),
-		Answer:      map[bool]string{true: "right", false: "left"}[p > 0],
-		Explanation: fmt.Sprintf("If 4p > 0, opens right; if 4p < 0, opens left. Here 4p = %d.", 4*p),
+		Question:    fmt.Sprintf("Parábola: \\((y%+d)^{2} = %d(x%+d)\\). Para qual direção ela se abre?", -k, 4*p, -h),
+		Answer:      map[bool]string{true: "para a direita", false: "para a esquerda"}[p > 0],
+		Explanation: fmt.Sprintf("Se 4p > 0, abre para a direita; se 4p < 0, abre para a esquerda. Aqui 4p = %d.", 4*p),
 		Facts:       map[string]string{"p": strconv.Itoa(p), "four_p": strconv.Itoa(4 * p), "is_horizontal_axis": "yes"},
 	}
 }
@@ -1382,16 +1382,16 @@ func (g *conicHyperbolaGen) Generate(ctx generator.GeneratorContext) generator.P
 	k := rand.Intn(3) - 1
 	if rand.Intn(2) == 0 {
 		return generator.Problem{
-			Question:    fmt.Sprintf("Hyperbola: \\(\\frac{(x%+d)^{2}}{%d} - \\frac{(y%+d)^{2}}{%d} = 1\\). Which axis is transverse?", -h, a*a, -k, b*b),
-			Answer:      "horizontal (x-axis)",
-			Explanation: fmt.Sprintf("x term positive → horizontal transverse axis."),
+			Question:    fmt.Sprintf("Hipérbole: \\(\\frac{(x%+d)^{2}}{%d} - \\frac{(y%+d)^{2}}{%d} = 1\\). Qual eixo é o transverso?", -h, a*a, -k, b*b),
+			Answer:      "horizontal (eixo x)",
+			Explanation: fmt.Sprintf("termo em x positivo → eixo transverso horizontal."),
 			Facts:       map[string]string{"is_horizontal": "yes"},
 		}
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("Hyperbola: \\(\\frac{(y%+d)^{2}}{%d} - \\frac{(x%+d)^{2}}{%d} = 1\\). Which axis is transverse?", -k, a*a, -h, b*b),
-		Answer:      "vertical (y-axis)",
-		Explanation: fmt.Sprintf("y term positive → vertical transverse axis."),
+		Question:    fmt.Sprintf("Hipérbole: \\(\\frac{(y%+d)^{2}}{%d} - \\frac{(x%+d)^{2}}{%d} = 1\\). Qual eixo é o transverso?", -k, a*a, -h, b*b),
+		Answer:      "vertical (eixo y)",
+		Explanation: fmt.Sprintf("termo em y positivo → eixo transverso vertical."),
 		Facts:       map[string]string{"is_vertical": "yes"},
 	}
 }
@@ -1414,7 +1414,7 @@ func absValueTerm(b int) string {
 }
 
 func (g *eqAbsValGen) AnswerFormat() generator.AnswerFormat {
-	return generator.AnswerFormat{Hint: "Both solutions separated by a comma, e.g. -3, 5", InputMode: "text"}
+	return generator.AnswerFormat{Hint: "Ambas as soluções separadas por vírgula, por exemplo -3, 5", InputMode: "text"}
 }
 
 func (g *eqAbsValGen) Generate(ctx generator.GeneratorContext) generator.Problem {
@@ -1422,9 +1422,9 @@ func (g *eqAbsValGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	b := rand.Intn(10) - 5
 	term := absValueTerm(b)
 	return generator.Problem{
-		Question:    fmt.Sprintf("Solve: \\(|%s| = %d\\)", term, a),
+		Question:    fmt.Sprintf("Resolva: \\(|%s| = %d\\)", term, a),
 		Answer:      fmt.Sprintf("%d,%d", a-b, -a-b),
-		Explanation: fmt.Sprintf("\\(%s = %d\\) or \\(%s = -%d\\) → \\(x = %d\\) or \\(x = %d\\)", term, a, term, a, a-b, -a-b),
+		Explanation: fmt.Sprintf("\\(%s = %d\\) ou \\(%s = -%d\\) → \\(x = %d\\) ou \\(x = %d\\)", term, a, term, a, a-b, -a-b),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "r1": strconv.Itoa(a - b), "r2": strconv.Itoa(-a - b)},
 	}
 }
@@ -1436,7 +1436,7 @@ func (g *eqBinomialGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	k := rand.Intn(4) + 2
 	rhs := mathutil.IntPow(k, r)
 	return generator.Problem{
-		Question:    fmt.Sprintf("Solve: \\(x^{%d} = %d\\)", r, rhs),
+		Question:    fmt.Sprintf("Resolva: \\(x^{%d} = %d\\)", r, rhs),
 		Answer:      fmt.Sprintf("%d", k),
 		Explanation: fmt.Sprintf("\\(x^{%d} = %d\\) → \\(x = %d^{\\frac{1}{%d}} = %d\\)", r, rhs, rhs, r, k),
 		Facts:       map[string]string{"r": strconv.Itoa(r), "rhs": strconv.Itoa(rhs), "k": strconv.Itoa(k)},
@@ -1451,7 +1451,7 @@ func (g *eqExpGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	p := rand.Intn(3) + 1
 	rhs := mathutil.IntPow(b, e+p)
 	return generator.Problem{
-		Question:    fmt.Sprintf("Solve: \\(%d^{x-%d} = %d\\)", b, p, rhs),
+		Question:    fmt.Sprintf("Resolva: \\(%d^{x-%d} = %d\\)", b, p, rhs),
 		Answer:      fmt.Sprintf("%d", e+p),
 		Explanation: fmt.Sprintf("\\(%d^{x-%d} = %d^{%d}\\) → \\(x-%d = %d\\) → \\(x = %d\\)", b, p, b, e+p, p, e, e+p),
 		Facts:       map[string]string{"base": strconv.Itoa(b), "p": strconv.Itoa(p), "rhs": strconv.Itoa(rhs), "e": strconv.Itoa(e), "x": strconv.Itoa(e + p)},
@@ -1467,10 +1467,10 @@ func (g *extraneousRootsGen) Generate(ctx generator.GeneratorContext) generator.
 		exp      string
 	}
 	entries := []entry{
-		{"Can squaring both sides of an equation introduce extraneous roots? (yes/no)", "yes", "Squaring is not reversible: if a=b then a²=b², but b²=a² does not imply a=b (e.g. a=2, b=-2). So squaring can introduce extraneous roots, always check candidates in the original equation."},
-		{"Solve \\(\\sqrt{x} = -2\\). How many solutions? (enter a number)", "0", "The principal square root is always \\(\\geq 0\\), so \\(\\sqrt{x} = -2\\) has no solution."},
-		{"The candidates when solving \\(\\sqrt{x+3} = x-3\\) are \\(x = 1\\) and \\(x = 6\\). Which one satisfies the original equation? (enter a number)", "6", "Check: \\(\\sqrt{1+3} = 2\\) but \\(1-3 = -2\\), so \\(x=1\\) is extraneous; \\(\\sqrt{6+3} = 3\\) and \\(6-3 = 3\\), so \\(x=6\\) works. Extraneous roots satisfy the squared equation but not the original."},
-		{"If you multiply both sides of an equation by \\((x - 2)\\), should you check whether \\(x = 2\\) is extraneous? (yes/no)", "yes", "If you multiply by something that equals 0 for some x, you may introduce extraneous solutions, always substitute candidates back into the original equation."},
+		{"Elevar ambos os lados de uma equação ao quadrado pode introduzir raízes estranhas? (sim/não)", "sim", "Elevar ao quadrado não é reversível: se a=b então a²=b², mas b²=a² não implica a=b (por exemplo, a=2, b=-2). Assim, elevar ao quadrado pode introduzir raízes estranhas; sempre verifique os candidatos na equação original."},
+		{"Resolva \\(\\sqrt{x} = -2\\). Quantas soluções? (digite um número)", "0", "A raiz quadrada principal é sempre \\(\\geq 0\\), então \\(\\sqrt{x} = -2\\) não tem solução."},
+		{"Os candidatos ao resolver \\(\\sqrt{x+3} = x-3\\) são \\(x = 1\\) e \\(x = 6\\). Qual deles satisfaz a equação original? (digite um número)", "6", "Verifique: \\(\\sqrt{1+3} = 2\\) mas \\(1-3 = -2\\), então \\(x=1\\) é estranha; \\(\\sqrt{6+3} = 3\\) e \\(6-3 = 3\\), então \\(x=6\\) funciona. Raízes estranhas satisfazem a equação elevada ao quadrado, mas não a original."},
+		{"Se você multiplicar ambos os lados de uma equação por \\((x - 2)\\), deve verificar se \\(x = 2\\) é estranha? (sim/não)", "sim", "Se você multiplicar por algo que é igual a 0 para algum x, pode introduzir soluções estranhas; sempre substitua os candidatos de volta na equação original."},
 	}
 	e := entries[rand.Intn(len(entries))]
 	return generator.Problem{
@@ -1496,9 +1496,9 @@ func (g *eqIrrationalGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	}
 	k := x * x
 	return generator.Problem{
-		Question:    fmt.Sprintf("Solve: \\(\\sqrt{x} = %d\\). (enter a number)", x),
+		Question:    fmt.Sprintf("Resolva: \\(\\sqrt{x} = %d\\). (digite um número)", x),
 		Answer:      fmt.Sprintf("%d", k),
-		Explanation: fmt.Sprintf("Square both sides: \\(x = %d^{2} = %d\\)", x, k),
+		Explanation: fmt.Sprintf("Eleve ambos os lados ao quadrado: \\(x = %d^{2} = %d\\)", x, k),
 		Facts:       map[string]string{"x": strconv.Itoa(x), "k": strconv.Itoa(k)},
 		KPOrdinal:   kp,
 	}
@@ -1523,7 +1523,7 @@ func (g *eqLogGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	}
 	v := mathutil.IntPow(b, e)
 	return generator.Problem{
-		Question:    fmt.Sprintf("Solve: \\(\\log_{%d}(x) = %d\\). (enter a number)", b, e),
+		Question:    fmt.Sprintf("Resolva: \\(\\log_{%d}(x) = %d\\). (digite um número)", b, e),
 		Answer:      fmt.Sprintf("%d", v),
 		Explanation: fmt.Sprintf("\\(\\log_{%d}(x) = %d\\) → \\(x = %d^{%d} = %d\\)", b, e, b, e, v),
 		Facts:       map[string]string{"base": strconv.Itoa(b), "e": strconv.Itoa(e), "v": strconv.Itoa(v)},
@@ -1541,9 +1541,9 @@ func (g *eqPolyGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	c := r1 * r2
 	q := formatQuadratic(b, c)
 	return generator.Problem{
-		Question:    fmt.Sprintf("Solve polynomial: %s = 0", q),
+		Question:    fmt.Sprintf("Resolva o polinômio: %s = 0", q),
 		Answer:      fmt.Sprintf("%d,%d", r1, r2),
-		Explanation: fmt.Sprintf("\\((x %+d)(x %+d) = 0\\) → \\(x = %d\\) or \\(x = %d\\)", -r1, -r2, r1, r2),
+		Explanation: fmt.Sprintf("\\((x %+d)(x %+d) = 0\\) → \\(x = %d\\) ou \\(x = %d\\)", -r1, -r2, r1, r2),
 		Facts:       map[string]string{"q": q, "r1": strconv.Itoa(r1), "r2": strconv.Itoa(r2)},
 	}
 }
@@ -1562,9 +1562,9 @@ func (g *eqRationalGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	}
 	rhs := a * x / b
 	return generator.Problem{
-		Question:    fmt.Sprintf("Solve: \\(%dx/%d = %d\\)", a, b, rhs),
+		Question:    fmt.Sprintf("Resolva: \\(%dx/%d = %d\\)", a, b, rhs),
 		Answer:      fmt.Sprintf("%d", x),
-		Explanation: fmt.Sprintf("Multiply both sides by %d: \\(%dx = %d\\) → \\(x = %d\\)", b, a, rhs*b, x),
+		Explanation: fmt.Sprintf("Multiplique ambos os lados por %d: \\(%dx = %d\\) → \\(x = %d\\)", b, a, rhs*b, x),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "rhs": strconv.Itoa(rhs), "ax": strconv.Itoa(rhs * b), "x": strconv.Itoa(x)},
 	}
 }
@@ -1573,7 +1573,7 @@ type eqTrinomialGen struct{}
 
 func (g *eqTrinomialGen) AnswerFormat() generator.AnswerFormat {
 	return generator.AnswerFormat{
-		Hint:      "The value of x, e.g. -6",
+		Hint:      "O valor de x, por exemplo -6",
 		InputMode: "numeric",
 	}
 }
@@ -1593,7 +1593,7 @@ func (g *eqTrinomialGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		r = rand.Intn(12) + 2 // 2..13
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("Solve for \\(x\\): \\(x^{2} + %dx + %d = 0\\). Enter the value of \\(x\\).", 2*r, r*r),
+		Question:    fmt.Sprintf("Resolva para \\(x\\): \\(x^{2} + %dx + %d = 0\\). Digite o valor de \\(x\\).", 2*r, r*r),
 		Answer:      fmt.Sprintf("%d", -r),
 		Explanation: fmt.Sprintf("\\((x + %d)^{2} = 0\\) → \\(x = %d\\)", r, -r),
 		Facts:       map[string]string{"r": strconv.Itoa(r), "coef": strconv.Itoa(2 * r), "const": strconv.Itoa(r * r), "x": strconv.Itoa(-r)},
@@ -1610,7 +1610,7 @@ func (g *funcAbsValGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	// the widening is the range of x rather than a second family of functions.
 	x := rand.Intn(81) - 40
 	return generator.Problem{
-		Question:    fmt.Sprintf("If \\(f(x) = |x|\\), what is \\(f(%d)\\)?", x),
+		Question:    fmt.Sprintf("Se \\(f(x) = |x|\\), qual é \\(f(%d)\\)?", x),
 		Answer:      fmt.Sprintf("%d", mathutil.Abs(x)),
 		Explanation: fmt.Sprintf("\\(|%d| = %d\\)", x, mathutil.Abs(x)),
 		Facts:       map[string]string{"x": strconv.Itoa(x), "abs": strconv.Itoa(mathutil.Abs(x))},
@@ -1624,7 +1624,7 @@ func (g *funcCompositeGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	a := rand.Intn(4) + 1
 	b := rand.Intn(4) + 1
 	return generator.Problem{
-		Question:    fmt.Sprintf("If \\(f(x) = %dx\\) and \\(g(x) = x + %d\\), what is \\(f(g(%d))\\)?", a, b, x),
+		Question:    fmt.Sprintf("Se \\(f(x) = %dx\\) e \\(g(x) = x + %d\\), qual é \\(f(g(%d))\\)?", a, b, x),
 		Answer:      fmt.Sprintf("%d", a*(x+b)),
 		Explanation: fmt.Sprintf("\\(g(%d) = %d+%d = %d\\). \\(f(g(%d)) = f(%d) = %d \\times %d = %d\\)", x, x, b, x+b, x, x+b, a, x+b, a*(x+b)),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "x": strconv.Itoa(x), "gx": strconv.Itoa(x + b), "y": strconv.Itoa(a * (x + b))},
@@ -1647,9 +1647,9 @@ func (g *funcDirichletGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		}
 		r := rats[rand.Intn(len(rats))]
 		return generator.Problem{
-			Question:    fmt.Sprintf("For the Dirichlet function D(x) (1 on rationals, 0 on irrationals), what is D(%s)? (enter a number)", r.val),
+			Question:    fmt.Sprintf("Para a função de Dirichlet D(x) (1 nos racionais, 0 nos irracionais), quanto é D(%s)? (digite um número)", r.val),
 			Answer:      "1",
-			Explanation: fmt.Sprintf("%s is a rational number, so by definition D(%s) = 1.", r.val, r.val),
+			Explanation: fmt.Sprintf("%s é um número racional, então por definição D(%s) = 1.", r.val, r.val),
 			Facts:       map[string]string{"input": r.val, "kind": "rational", "answer": "1"},
 		}
 	case 1:
@@ -1664,9 +1664,9 @@ func (g *funcDirichletGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		}
 		ir := irrats[rand.Intn(len(irrats))]
 		return generator.Problem{
-			Question:    fmt.Sprintf("For the Dirichlet function D(x) (1 on rationals, 0 on irrationals), what is D(%s)? (enter a number)", ir.val),
+			Question:    fmt.Sprintf("Para a função de Dirichlet D(x) (1 nos racionais, 0 nos irracionais), quanto é D(%s)? (digite um número)", ir.val),
 			Answer:      "0",
-			Explanation: fmt.Sprintf("%s is an irrational number, so by definition D(%s) = 0.", ir.val, ir.val),
+			Explanation: fmt.Sprintf("%s é um número irracional, então por definição D(%s) = 0.", ir.val, ir.val),
 			Facts:       map[string]string{"input": ir.val, "kind": "irrational", "answer": "0"},
 		}
 	case 2:
@@ -1679,9 +1679,9 @@ func (g *funcDirichletGen) Generate(ctx generator.GeneratorContext) generator.Pr
 			val := rats[rand.Intn(len(rats))]
 			ans := strconv.Itoa(a + b)
 			return generator.Problem{
-				Question:    fmt.Sprintf("Let D(x) be the Dirichlet function. What is %d D(%s) + %d? (enter a number)", a, val, b),
+				Question:    fmt.Sprintf("Seja D(x) a função de Dirichlet. Quanto é %d D(%s) + %d? (digite um número)", a, val, b),
 				Answer:      ans,
-				Explanation: fmt.Sprintf("Since %s is rational, D(%s) = 1. Thus %d(1) + %d = %s.", val, val, a, b, ans),
+				Explanation: fmt.Sprintf("Como %s é racional, D(%s) = 1. Assim, %d(1) + %d = %s.", val, val, a, b, ans),
 				Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "input": val, "answer": ans},
 			}
 		}
@@ -1689,9 +1689,9 @@ func (g *funcDirichletGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		val := irrats[rand.Intn(len(irrats))]
 		ans := strconv.Itoa(b)
 		return generator.Problem{
-			Question:    fmt.Sprintf("Let D(x) be the Dirichlet function. What is %d D(%s) + %d? (enter a number)", a, val, b),
+			Question:    fmt.Sprintf("Seja D(x) a função de Dirichlet. Quanto é %d D(%s) + %d? (digite um número)", a, val, b),
 			Answer:      ans,
-			Explanation: fmt.Sprintf("Since %s is irrational, D(%s) = 0. Thus %d(0) + %d = %s.", val, val, a, b, ans),
+			Explanation: fmt.Sprintf("Como %s é irracional, D(%s) = 0. Assim, %d(0) + %d = %s.", val, val, a, b, ans),
 			Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "input": val, "answer": ans},
 		}
 	default:
@@ -1702,14 +1702,14 @@ func (g *funcDirichletGen) Generate(ctx generator.GeneratorContext) generator.Pr
 			exp string
 		}
 		props := []propSpec{
-			{"Is the Dirichlet function continuous anywhere? (yes/no)", "no", "The Dirichlet function is discontinuous at every real point because both rationals and irrationals are dense."},
-			{"Is the Dirichlet function periodic? (yes/no)", "yes", "The Dirichlet function is periodic with every rational number as a period."},
-			{"Does the Dirichlet function have a fundamental (smallest positive) period? (yes/no)", "no", "There is no smallest positive rational number, so no fundamental period exists."},
-			{"Is the Dirichlet function Riemann integrable on [0, 1]? (yes/no)", "no", "Upper Darboux sums equal 1 and lower sums equal 0, so it is not Riemann integrable."},
-			{"Is the Dirichlet function Lebesgue integrable on [0, 1]? (yes/no)", "yes", "The rationals have Lebesgue measure 0, so the function equals 0 almost everywhere and is Lebesgue integrable."},
-			{"What is the Lebesgue integral of the Dirichlet function over [0, 1]? (enter a number)", "0", "Since rationals have measure 0, the Lebesgue integral over [0, 1] is exactly 0."},
-			{"Is the Dirichlet function an even function satisfying D(-x) = D(x)? (yes/no)", "yes", "-x is rational if and only if x is rational, so D(-x) = D(x)."},
-			{"Is the Dirichlet function bounded on the real line? (yes/no)", "yes", "The range of D(x) is {0, 1}, which is bounded."},
+			{"A função de Dirichlet é contínua em algum ponto? (sim/não)", "não", "A função de Dirichlet é descontínua em todo ponto real, pois tanto os racionais quanto os irracionais são densos."},
+			{"A função de Dirichlet é periódica? (sim/não)", "sim", "A função de Dirichlet é periódica, com todo número racional como período."},
+			{"A função de Dirichlet tem um período fundamental (o menor período positivo)? (sim/não)", "não", "Não existe o menor número racional positivo, então não existe período fundamental."},
+			{"A função de Dirichlet é integrável à Riemann em [0, 1]? (sim/não)", "não", "As somas superiores de Darboux são iguais a 1 e as inferiores a 0, então ela não é integrável à Riemann."},
+			{"A função de Dirichlet é integrável à Lebesgue em [0, 1]? (sim/não)", "sim", "Os racionais têm medida de Lebesgue 0, então a função é igual a 0 quase em toda parte e é integrável à Lebesgue."},
+			{"Qual é a integral de Lebesgue da função de Dirichlet em [0, 1]? (digite um número)", "0", "Como os racionais têm medida 0, a integral de Lebesgue em [0, 1] é exatamente 0."},
+			{"A função de Dirichlet é uma função par que satisfaz D(-x) = D(x)? (sim/não)", "sim", "-x é racional se e somente se x é racional, então D(-x) = D(x)."},
+			{"A função de Dirichlet é limitada na reta real? (sim/não)", "sim", "A imagem de D(x) é {0, 1}, que é limitada."},
 		}
 		p := props[rand.Intn(len(props))]
 		return generator.Problem{
@@ -1730,10 +1730,10 @@ func (g *funcDomainGen) Generate(ctx generator.GeneratorContext) generator.Probl
 		exp      string
 	}
 	entries := []entry{
-		{"What is excluded from the domain of \\(f(x) = 1/x\\)? (enter a number)", "0", "Division by zero is undefined, so \\(x\\) cannot be 0. The domain is all nonzero reals."},
-		{"What is the smallest integer in the domain of \\(f(x) = \\sqrt{x}\\)? (enter a number)", "0", "The square root of a negative number is not real, so the domain is \\(x \\geq 0\\); the smallest integer in it is 0."},
-		{"What is the smallest integer in the domain of \\(f(x) = \\ln(x)\\)? (enter a number)", "1", "The natural log of zero or negative numbers is undefined, so the domain is \\(x > 0\\); the smallest integer in it is 1."},
-		{"What is excluded from the domain of \\(f(x) = 1/(x-2)\\)? (enter a number)", "2", "The denominator is zero at \\(x = 2\\), so 2 is excluded from the domain."},
+		{"O que é excluído do domínio de \\(f(x) = 1/x\\)? (digite um número)", "0", "A divisão por zero é indefinida, então \\(x\\) não pode ser 0. O domínio é todos os reais não nulos."},
+		{"Qual é o menor inteiro no domínio de \\(f(x) = \\sqrt{x}\\)? (digite um número)", "0", "A raiz quadrada de um número negativo não é real, então o domínio é \\(x \\geq 0\\); o menor inteiro nele é 0."},
+		{"Qual é o menor inteiro no domínio de \\(f(x) = \\ln(x)\\)? (digite um número)", "1", "O logaritmo natural de zero ou de números negativos é indefinido, então o domínio é \\(x > 0\\); o menor inteiro nele é 1."},
+		{"O que é excluído do domínio de \\(f(x) = 1/(x-2)\\)? (digite um número)", "2", "O denominador é zero em \\(x = 2\\), então 2 é excluído do domínio."},
 	}
 	e := entries[rand.Intn(len(entries))]
 	return generator.Problem{
@@ -1753,7 +1753,7 @@ func (g *funcEvenOddGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		exp := 2 * n
 		entries = append(entries, entry{
 			expr:   fmt.Sprintf("x^{%d}", exp),
-			parity: "even",
+			parity: "par",
 			why:    fmt.Sprintf("\\((-x)^{%d} = x^{%d}\\)", exp, exp),
 		})
 	}
@@ -1762,7 +1762,7 @@ func (g *funcEvenOddGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			exp := 2 * n
 			entries = append(entries, entry{
 				expr:   fmt.Sprintf("%dx^{%d}", c, exp),
-				parity: "even",
+				parity: "par",
 				why:    fmt.Sprintf("\\(%d(-x)^{%d} = %dx^{%d}\\)", c, exp, c, exp),
 			})
 		}
@@ -1771,23 +1771,23 @@ func (g *funcEvenOddGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		exp := 2 * n
 		entries = append(entries, entry{
 			expr:   fmt.Sprintf("x^{%d} + %d", exp, n),
-			parity: "even",
+			parity: "par",
 			why:    fmt.Sprintf("\\((-x)^{%d} + %d = x^{%d} + %d\\)", exp, n, exp, n),
 		})
 	}
 	entries = append(entries,
-		entry{"|x|", "even", "\\(|-x| = |x|\\)"},
-		entry{"\\cos(x)", "even", "\\(\\cos(-x) = \\cos(x)\\)"},
-		entry{"x^{4} + x^{2}", "even", "both terms are even powers of \\(x\\)"},
-		entry{"x^{6} + x^{4}", "even", "both terms are even powers of \\(x\\)"},
-		entry{"|x| + 3", "even", "\\(|-x| + 3 = |x| + 3\\)"},
+		entry{"|x|", "par", "\\(|-x| = |x|\\)"},
+		entry{"\\cos(x)", "par", "\\(\\cos(-x) = \\cos(x)\\)"},
+		entry{"x^{4} + x^{2}", "par", "ambos os termos são potências pares de \\(x\\)"},
+		entry{"x^{6} + x^{4}", "par", "ambos os termos são potências pares de \\(x\\)"},
+		entry{"|x| + 3", "par", "\\(|-x| + 3 = |x| + 3\\)"},
 	)
 	// Odd families.
 	for n := 1; n <= 8; n++ {
 		exp := 2*n + 1
 		entries = append(entries, entry{
 			expr:   fmt.Sprintf("x^{%d}", exp),
-			parity: "odd",
+			parity: "ímpar",
 			why:    fmt.Sprintf("\\((-x)^{%d} = -x^{%d}\\)", exp, exp),
 		})
 	}
@@ -1796,35 +1796,35 @@ func (g *funcEvenOddGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			exp := 2*n + 1
 			entries = append(entries, entry{
 				expr:   fmt.Sprintf("%dx^{%d}", c, exp),
-				parity: "odd",
+				parity: "ímpar",
 				why:    fmt.Sprintf("\\(%d(-x)^{%d} = -%dx^{%d}\\)", c, exp, c, exp),
 			})
 		}
 	}
 	entries = append(entries,
-		entry{"\\sin(x)", "odd", "\\(\\sin(-x) = -\\sin(x)\\)"},
-		entry{"x^{3} + x", "odd", "both terms are odd powers of \\(x\\)"},
-		entry{"x^{5} + x^{3}", "odd", "both terms are odd powers of \\(x\\)"},
-		entry{"\\sin(x) + x^{3}", "odd", "a sum of odd functions is odd"},
+		entry{"\\sin(x)", "ímpar", "\\(\\sin(-x) = -\\sin(x)\\)"},
+		entry{"x^{3} + x", "ímpar", "ambos os termos são potências ímpares de \\(x\\)"},
+		entry{"x^{5} + x^{3}", "ímpar", "ambos os termos são potências ímpares de \\(x\\)"},
+		entry{"\\sin(x) + x^{3}", "ímpar", "a soma de funções ímpares é ímpar"},
 	)
 
 	// KP1 compares both symmetries, KP2 stays on even functions and KP3 stays
 	// on odd ones, so the ordinal changes the family under test.
 	var pool []entry
 	for _, e := range entries {
-		if kp == 2 && e.parity != "even" {
+		if kp == 2 && e.parity != "par" {
 			continue
 		}
-		if kp == 3 && e.parity != "odd" {
+		if kp == 3 && e.parity != "ímpar" {
 			continue
 		}
 		pool = append(pool, e)
 	}
 	e := pool[rand.Intn(len(pool))]
 	return generator.Problem{
-		Question:    fmt.Sprintf("Is \\(f(x) = %s\\) even or odd?", e.expr),
+		Question:    fmt.Sprintf("\\(f(x) = %s\\) é par ou ímpar?", e.expr),
 		Answer:      e.parity,
-		Explanation: fmt.Sprintf("For \\(f(x) = %s\\), %s. So the function is %s.", e.expr, e.why, e.parity),
+		Explanation: fmt.Sprintf("Para \\(f(x) = %s\\), %s. Logo, a função é %s.", e.expr, e.why, e.parity),
 		Facts:       map[string]string{"function": e.expr, "parity": e.parity, "answer": e.parity},
 		KPOrdinal:   kp,
 	}
@@ -1839,10 +1839,10 @@ func (g *graphAnalysisGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		exp      string
 	}
 	entries := []entry{
-		{"For \\(f(x) = 3x + 2\\), what is \\(f(0)\\)? (enter a number)", "2", "The y-intercept is f(0), the output when x = 0. Here \\(f(0) = 3(0)+2 = 2\\)."},
-		{"What is the x-intercept of \\(f(x) = 2x - 4\\)? (enter a number)", "2", "X-intercepts are the real roots/solutions of f(x) = 0: \\(2x-4 = 0\\) gives \\(x = 2\\)."},
-		{"If \\(f'(x) > 0\\) on an interval, is \\(f\\) increasing there? (yes/no)", "yes", "A positive derivative means the function is increasing on that interval."},
-		{"Does \\(f(x) = 1/(x-2)\\) have a vertical asymptote at \\(x = 2\\)? (yes/no)", "yes", "As \\(x \\to 2\\), \\(f(x) \\to \\pm\\infty\\): a vertical asymptote at x = a means the function approaches ±∞ at that x."},
+		{"Para \\(f(x) = 3x + 2\\), quanto é \\(f(0)\\)? (digite um número)", "2", "A interseção com o eixo y é f(0), o valor de saída quando x = 0. Aqui, \\(f(0) = 3(0)+2 = 2\\)."},
+		{"Qual é a interseção com o eixo x de \\(f(x) = 2x - 4\\)? (insira um número)", "2", "As interseções com o eixo x são as raízes/soluções reais de f(x) = 0: \\(2x-4 = 0\\) resulta em \\(x = 2\\)."},
+		{"Se \\(f'(x) > 0\\) em um intervalo, \\(f\\) é crescente nesse intervalo? (sim/não)", "sim", "Uma derivada positiva significa que a função é crescente nesse intervalo."},
+		{"\\(f(x) = 1/(x-2)\\) tem uma assíntota vertical em \\(x = 2\\)? (sim/não)", "sim", "Quando \\(x \\to 2\\), \\(f(x) \\to \\pm\\infty\\): uma assíntota vertical em x = a significa que a função tende a ±∞ nesse x."},
 	}
 	e := entries[rand.Intn(len(entries))]
 	return generator.Problem{
@@ -1856,7 +1856,7 @@ func (g *funcInverseGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	a := rand.Intn(5) + 2
 	b := rand.Intn(10) - 5
 	return generator.Problem{
-		Question:    fmt.Sprintf("If \\(f(x) = %dx + %d\\), what is \\(f^{-1}(x)\\)?", a, b),
+		Question:    fmt.Sprintf("Se \\(f(x) = %dx + %d\\), qual é \\(f^{-1}(x)\\)?", a, b),
 		Answer:      fmt.Sprintf("(x %+d)/%d", -b, a),
 		Explanation: fmt.Sprintf("\\(y = %dx + %d\\) → \\(x = \\frac{y %+d}{%d}\\) → \\(f^{-1}(x) = \\frac{x %+d}{%d}\\)", a, b, -b, a, -b, a),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "neg_b": strconv.Itoa(-b)},
@@ -1874,9 +1874,9 @@ func (g *monotonicityGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		a = -a
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("Is \\(f(x) = %dx\\) increasing or decreasing on \\(\\mathbb{R}\\)?", a),
+		Question:    fmt.Sprintf("\\(f(x) = %dx\\) é crescente ou decrescente em \\(\\mathbb{R}\\)?", a),
 		Answer:      map[bool]string{true: "increasing", false: "decreasing"}[a > 0],
-		Explanation: fmt.Sprintf("Slope = %d. %s slope means the function is %s.", a, map[bool]string{true: "Positive", false: "Negative"}[a > 0], map[bool]string{true: "increasing", false: "decreasing"}[a > 0]),
+		Explanation: fmt.Sprintf("Coeficiente angular = %d. Coeficiente angular %s significa que a função é %s.", a, map[bool]string{true: "Positivo", false: "Negativo"}[a > 0], map[bool]string{true: "increasing", false: "decreasing"}[a > 0]),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "dir": map[bool]string{true: "increasing", false: "decreasing"}[a > 0], "sign": map[bool]string{true: "positive", false: "negative"}[a > 0]},
 	}
 }
@@ -1889,9 +1889,9 @@ func (g *funcRationalGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	a := rand.Intn(9) + 1
 	b := rand.Intn(15) + 1
 	return generator.Problem{
-		Question:    fmt.Sprintf("What is the vertical asymptote of \\(f(x) = \\frac{%d}{x-%d}\\)?", a, b),
+		Question:    fmt.Sprintf("Qual é a assíntota vertical de \\(f(x) = \\frac{%d}{x-%d}\\)?", a, b),
 		Answer:      fmt.Sprintf("%d", b),
-		Explanation: fmt.Sprintf("The denominator is zero at x = %d, so there is a vertical asymptote at x = %d.", b, b),
+		Explanation: fmt.Sprintf("O denominador é zero em x = %d, então há uma assíntota vertical em x = %d.", b, b),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b)},
 	}
 }
@@ -1907,25 +1907,25 @@ func (g *funcSigmoidGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	switch rand.Intn(3) {
 	case 0:
 		return generator.Problem{
-			Question: fmt.Sprintf("Evaluate \\(\\sigma(x)\\) at \\(x = \\ln %d\\), where \\(\\sigma(x) = 1/(1+e^{-x})\\).", k),
+			Question: fmt.Sprintf("Calcule \\(\\sigma(x)\\) em \\(x = \\ln %d\\), onde \\(\\sigma(x) = 1/(1+e^{-x})\\).", k),
 			Answer:   fmt.Sprintf("%d/%d", k, k+1),
-			Explanation: fmt.Sprintf("\\(e^{-\\ln %d} = 1/%d\\), so \\(\\sigma(\\ln %d) = 1/(1+1/%d) = %d/%d\\).",
+			Explanation: fmt.Sprintf("\\(e^{-\\ln %d} = 1/%d\\), então \\(\\sigma(\\ln %d) = 1/(1+1/%d) = %d/%d\\).",
 				k, k, k, k, k, k+1),
 			Facts: map[string]string{"k": strconv.Itoa(k), "x": "ln " + strconv.Itoa(k)},
 		}
 	case 1:
 		return generator.Problem{
-			Question: fmt.Sprintf("Evaluate \\(\\sigma(x)\\) at \\(x = -\\ln %d\\), where \\(\\sigma(x) = 1/(1+e^{-x})\\).", k),
+			Question: fmt.Sprintf("Calcule \\(\\sigma(x)\\) em \\(x = -\\ln %d\\), onde \\(\\sigma(x) = 1/(1+e^{-x})\\).", k),
 			Answer:   fmt.Sprintf("1/%d", k+1),
-			Explanation: fmt.Sprintf("\\(e^{\\ln %d} = %d\\), so \\(\\sigma(-\\ln %d) = 1/(1+%d) = 1/%d\\).",
+			Explanation: fmt.Sprintf("\\(e^{\\ln %d} = %d\\), então \\(\\sigma(-\\ln %d) = 1/(1+%d) = 1/%d\\).",
 				k, k, k, k, k+1),
 			Facts: map[string]string{"k": strconv.Itoa(k), "x": "-ln " + strconv.Itoa(k)},
 		}
 	default:
 		return generator.Problem{
-			Question: fmt.Sprintf("What is the slope of \\(\\sigma(kx)\\) at \\(x = 0\\), where \\(\\sigma(u) = 1/(1+e^{-u})\\) and \\(k = %d\\)?", k),
+			Question: fmt.Sprintf("Qual é o coeficiente angular de \\(\\sigma(kx)\\) em \\(x = 0\\), onde \\(\\sigma(u) = 1/(1+e^{-u})\\) e \\(k = %d\\)?", k),
 			Answer:   fmt.Sprintf("%d/4", k),
-			Explanation: fmt.Sprintf("\\(\\sigma'(u) = \\sigma(u)(1-\\sigma(u))\\) and \\(\\sigma(0) = 1/2\\), so the chain rule gives \\(k \\cdot (1/2)(1/2) = %d/4\\).",
+			Explanation: fmt.Sprintf("\\(\\sigma'(u) = \\sigma(u)(1-\\sigma(u))\\) e \\(\\sigma(0) = 1/2\\), então a regra da cadeia dá \\(k \\cdot (1/2)(1/2) = %d/4\\).",
 				k),
 			Facts: map[string]string{"k": strconv.Itoa(k), "x": "0"},
 		}
@@ -1957,14 +1957,14 @@ func (g *funcSignGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	if rand.Intn(2) == 0 {
 		x = -x
 	}
-	ans := "positive"
+	ans := "positivo"
 	if x < 0 {
-		ans = "negative"
+		ans = "negativo"
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("What is the sign of \\(f(x) = x\\) at \\(x = %d\\)?", x),
+		Question:    fmt.Sprintf("Qual é o sinal de \\(f(x) = x\\) em \\(x = %d\\)?", x),
 		Answer:      ans,
-		Explanation: fmt.Sprintf("At x = %d, f(x) = %d, which is %s.", x, x, ans),
+		Explanation: fmt.Sprintf("Em x = %d, f(x) = %d, que é %s.", x, x, ans),
 		Facts:       map[string]string{"x": strconv.Itoa(x), "ans": ans},
 		KPOrdinal:   kp,
 	}
@@ -1979,23 +1979,23 @@ func (g *ineqAbsValGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	switch rand.Intn(3) {
 	case 0:
 		return generator.Problem{
-			Question:    fmt.Sprintf("What is the largest integer \\(x\\) with \\(|x| < %d\\)? (enter a number)", a),
+			Question:    fmt.Sprintf("Qual é o maior inteiro \\(x\\) com \\(|x| < %d\\)? (insira um número)", a),
 			Answer:      fmt.Sprintf("%d", a-1),
-			Explanation: fmt.Sprintf("\\(|x| < %d\\) means \\(-%d < x < %d\\), so the largest integer is %d", a, a, a, a-1),
+			Explanation: fmt.Sprintf("\\(|x| < %d\\) significa \\(-%d < x < %d\\), então o maior inteiro é %d", a, a, a, a-1),
 			Facts:       map[string]string{"a": strconv.Itoa(a), "x": strconv.Itoa(a - 1)},
 		}
 	case 1:
 		return generator.Problem{
-			Question:    fmt.Sprintf("What is the largest integer \\(x\\) with \\(|x| \\leq %d\\)? (enter a number)", a),
+			Question:    fmt.Sprintf("Qual é o maior inteiro \\(x\\) com \\(|x| \\leq %d\\)? (insira um número)", a),
 			Answer:      fmt.Sprintf("%d", a),
-			Explanation: fmt.Sprintf("\\(|x| \\leq %d\\) means \\(-%d \\leq x \\leq %d\\), and %d is included, so the largest integer is %d", a, a, a, a, a),
+			Explanation: fmt.Sprintf("\\(|x| \\leq %d\\) significa \\(-%d \\leq x \\leq %d\\), e %d está incluído, então o maior inteiro é %d", a, a, a, a, a),
 			Facts:       map[string]string{"a": strconv.Itoa(a), "x": strconv.Itoa(a)},
 		}
 	default:
 		return generator.Problem{
-			Question:    fmt.Sprintf("What is the smallest positive integer \\(x\\) with \\(|x| > %d\\)? (enter a number)", a),
+			Question:    fmt.Sprintf("Qual é o menor inteiro positivo \\(x\\) com \\(|x| > %d\\)? (insira um número)", a),
 			Answer:      fmt.Sprintf("%d", a+1),
-			Explanation: fmt.Sprintf("\\(|x| > %d\\) excludes every value from \\(-%d\\) to %d. Among positive integers the smallest above the gap is %d", a, a, a, a+1),
+			Explanation: fmt.Sprintf("\\(|x| > %d\\) exclui todos os valores de \\(-%d\\) a %d. Entre os inteiros positivos, o menor acima da lacuna é %d", a, a, a, a+1),
 			Facts:       map[string]string{"a": strconv.Itoa(a), "x": strconv.Itoa(a + 1)},
 		}
 	}
@@ -2032,9 +2032,9 @@ func (g *ineqIntervalGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		}
 	}
 	return generator.Problem{
-		Question: fmt.Sprintf("What is the %s integer in the interval \\(%s\\)? (enter a number)", extreme, notation),
+		Question: fmt.Sprintf("Qual é o inteiro %s no intervalo \\(%s\\)? (insira um número)", extreme, notation),
 		Answer:   strconv.Itoa(answer),
-		Explanation: fmt.Sprintf("The interval \\(%s\\) contains integers from %d to %d, so its %s integer is %d.", notation, func() int {
+		Explanation: fmt.Sprintf("O intervalo \\(%s\\) contém os inteiros de %d a %d, então seu inteiro %s é %d.", notation, func() int {
 			if leftClosed {
 				return a
 			}
@@ -2065,9 +2065,9 @@ func (g *ineqIrrationalGen) Generate(ctx generator.GeneratorContext) generator.P
 		x = rand.Intn(12) + 2 // 2..13
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("What is the smallest integer \\(x\\) with \\(\\sqrt{x} > %d\\)? (enter a number)", x),
+		Question:    fmt.Sprintf("Qual é o menor inteiro \\(x\\) com \\(\\sqrt{x} > %d\\)? (insira um número)", x),
 		Answer:      fmt.Sprintf("%d", x*x+1),
-		Explanation: fmt.Sprintf("\\(\\sqrt{x} > %d\\) → \\(x > %d^{2} = %d\\) (x ≥ 0 implied), so the smallest integer is %d", x, x, x*x, x*x+1),
+		Explanation: fmt.Sprintf("\\(\\sqrt{x} > %d\\) → \\(x > %d^{2} = %d\\) (x ≥ 0 implícito), então o menor inteiro é %d", x, x, x*x, x*x+1),
 		Facts:       map[string]string{"x": strconv.Itoa(x), "x2": strconv.Itoa(x * x), "ans": strconv.Itoa(x*x + 1)},
 		KPOrdinal:   kp,
 	}
@@ -2091,9 +2091,9 @@ func (g *ineqLogGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 	}
 	v := mathutil.IntPow(b, e)
 	return generator.Problem{
-		Question:    fmt.Sprintf("What is the smallest integer \\(x\\) with \\(\\log_{%d}(x) > %d\\)? (enter a number)", b, e),
+		Question:    fmt.Sprintf("Qual é o menor inteiro \\(x\\) com \\(\\log_{%d}(x) > %d\\)? (insira um número)", b, e),
 		Answer:      fmt.Sprintf("%d", v+1),
-		Explanation: fmt.Sprintf("\\(\\log_{%d}(x) > %d\\) → \\(x > %d^{%d} = %d\\) (base > 1 preserves inequality), so the smallest integer is %d", b, e, b, e, v, v+1),
+		Explanation: fmt.Sprintf("\\(\\log_{%d}(x) > %d\\) → \\(x > %d^{%d} = %d\\) (base > 1 preserva a desigualdade), então o menor inteiro é %d", b, e, b, e, v, v+1),
 		Facts:       map[string]string{"base": strconv.Itoa(b), "e": strconv.Itoa(e), "v": strconv.Itoa(v), "x": strconv.Itoa(v + 1)},
 		KPOrdinal:   kp,
 	}
@@ -2107,16 +2107,16 @@ func (g *ineqQuadraticGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	// excludes the root, an inclusive one includes it.
 	if rand.Intn(2) == 0 {
 		return generator.Problem{
-			Question:    fmt.Sprintf("What is the largest integer \\(x\\) with \\(x^{2} - %d < 0\\)? (enter a number)", r*r),
+			Question:    fmt.Sprintf("Qual é o maior inteiro \\(x\\) com \\(x^{2} - %d < 0\\)? (insira um número)", r*r),
 			Answer:      fmt.Sprintf("%d", r-1),
-			Explanation: fmt.Sprintf("\\(x^{2} - %d < 0\\) → \\((x-%d)(x+%d) < 0\\) → \\(-%d < x < %d\\), so the largest integer is %d", r*r, r, r, r, r, r-1),
+			Explanation: fmt.Sprintf("\\(x^{2} - %d < 0\\) → \\((x-%d)(x+%d) < 0\\) → \\(-%d < x < %d\\), então o maior inteiro é %d", r*r, r, r, r, r, r-1),
 			Facts:       map[string]string{"r2": strconv.Itoa(r * r), "r": strconv.Itoa(r), "x": strconv.Itoa(r - 1)},
 		}
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("What is the largest integer \\(x\\) with \\(x^{2} - %d \\leq 0\\)? (enter a number)", r*r),
+		Question:    fmt.Sprintf("Qual é o maior inteiro \\(x\\) com \\(x^{2} - %d \\leq 0\\)? (insira um número)", r*r),
 		Answer:      fmt.Sprintf("%d", r),
-		Explanation: fmt.Sprintf("\\(x^{2} \\leq %d\\) allows \\(x = %d\\) as well as every value between \\(-%d\\) and %d, so the largest integer is %d", r*r, r, r, r, r),
+		Explanation: fmt.Sprintf("\\(x^{2} \\leq %d\\) permite \\(x = %d\\) assim como todos os valores entre \\(-%d\\) e %d, então o maior inteiro é %d", r*r, r, r, r, r),
 		Facts:       map[string]string{"r2": strconv.Itoa(r * r), "r": strconv.Itoa(r), "x": strconv.Itoa(r)},
 	}
 }
@@ -2127,23 +2127,23 @@ func (g *ineqRationalGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	a := rand.Intn(18) + 2
 	if rand.Intn(2) == 0 {
 		return generator.Problem{
-			Question:    fmt.Sprintf("What is the smallest integer \\(x\\) with \\(\\frac{1}{x-%d} > 0\\)? (enter a number)", a),
+			Question:    fmt.Sprintf("Qual é o menor inteiro \\(x\\) com \\(\\frac{1}{x-%d} > 0\\)? (insira um número)", a),
 			Answer:      fmt.Sprintf("%d", a+1),
-			Explanation: fmt.Sprintf("The numerator 1 is always positive, so \\(\\frac{1}{x-%d} > 0\\) when \\(x-%d > 0\\) → \\(x > %d\\); the smallest integer is %d", a, a, a, a+1),
+			Explanation: fmt.Sprintf("O numerador 1 é sempre positivo, então \\(\\frac{1}{x-%d} > 0\\) quando \\(x-%d > 0\\) → \\(x > %d\\); o menor inteiro é %d", a, a, a, a+1),
 			Facts: map[string]string{
 				"a": strconv.Itoa(a), "ans": strconv.Itoa(a + 1),
-				"extreme": "smallest", "relation": ">",
+				"extreme": "menor", "relation": ">",
 				"positive_branch": "yes", "positive_answer": "yes",
 			},
 		}
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("What is the largest integer \\(x\\) with \\(\\frac{1}{x-%d} < 0\\)? (enter a number)", a),
+		Question:    fmt.Sprintf("Qual é o maior inteiro \\(x\\) com \\(\\frac{1}{x-%d} < 0\\)? (digite um número)", a),
 		Answer:      fmt.Sprintf("%d", a-1),
-		Explanation: fmt.Sprintf("A negative reciprocal needs a negative denominator, so \\(x-%d < 0\\) → \\(x < %d\\); the largest integer is %d", a, a, a-1),
+		Explanation: fmt.Sprintf("Um recíproco negativo precisa de um denominador negativo, então \\(x-%d < 0\\) → \\(x < %d\\); o maior inteiro é %d", a, a, a-1),
 		Facts: map[string]string{
 			"a": strconv.Itoa(a), "ans": strconv.Itoa(a - 1),
-			"extreme": "largest", "relation": "<",
+			"extreme": "maior", "relation": "<",
 			"negative_branch": "yes", "negative_answer": "yes",
 		},
 	}
@@ -2157,32 +2157,32 @@ func (g *signAnalysisGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	case 0:
 		// production: name the zeros (unique answers).
 		return generator.Problem{
-			Question:    fmt.Sprintf("What are the zeros of \\(f(x) = (x+%d)(x-%d)\\)? (enter like a,b with a<b)", r, r),
+			Question:    fmt.Sprintf("Quais são os zeros de \\(f(x) = (x+%d)(x-%d)\\)? (digite como a,b com a<b)", r, r),
 			Answer:      fmt.Sprintf("%d,%d", -r, r),
-			Explanation: fmt.Sprintf("\\(x+%d = 0\\) gives \\(x = %d\\); \\(x-%d = 0\\) gives \\(x = %d\\).", r, -r, r, r),
+			Explanation: fmt.Sprintf("\\(x+%d = 0\\) dá \\(x = %d\\); \\(x-%d = 0\\) dá \\(x = %d\\).", r, -r, r, r),
 			Facts:       map[string]string{"r": strconv.Itoa(r), "lo": strconv.Itoa(-r), "hi": strconv.Itoa(r), "is_zeros": "yes"},
 		}
 	case 1:
 		// production: sign between the roots (unique answer).
 		return generator.Problem{
-			Question:    fmt.Sprintf("Analyze the sign of \\(f(x) = (x+%d)(x-%d)\\) for \\(-%d < x < %d\\).", r, r, r, r),
+			Question:    fmt.Sprintf("Analise o sinal de \\(f(x) = (x+%d)(x-%d)\\) para \\(-%d < x < %d\\).", r, r, r, r),
 			Answer:      "negative",
-			Explanation: fmt.Sprintf("For \\(-%d < x < %d\\): \\((x+%d)\\) is positive but \\((x-%d)\\) is negative, product is negative.", r, r, r, r),
+			Explanation: fmt.Sprintf("Para \\(-%d < x < %d\\): \\((x+%d)\\) é positivo, mas \\((x-%d)\\) é negativo, o produto é negativo.", r, r, r, r),
 			Facts:       map[string]string{"r": strconv.Itoa(r), "is_between": "yes"},
 		}
 	default:
 		if rand.Intn(2) == 0 {
 			return generator.Problem{
-				Question:    fmt.Sprintf("Analyze the sign of \\(f(x) = (x+%d)(x-%d)\\) for \\(x < -%d\\).", r, r, r),
+				Question:    fmt.Sprintf("Analise o sinal de \\(f(x) = (x+%d)(x-%d)\\) para \\(x < -%d\\).", r, r, r),
 				Answer:      "positive",
-				Explanation: fmt.Sprintf("For \\(x < -%d\\): both \\((x+%d)\\) and \\((x-%d)\\) are negative, product is positive.", r, r, r),
+				Explanation: fmt.Sprintf("Para \\(x < -%d\\): tanto \\((x+%d)\\) quanto \\((x-%d)\\) são negativos, o produto é positivo.", r, r, r),
 				Facts:       map[string]string{"r": strconv.Itoa(r), "is_below": "yes"},
 			}
 		}
 		return generator.Problem{
-			Question:    fmt.Sprintf("Analyze the sign of \\(f(x) = (x+%d)(x-%d)\\) for \\(x > %d\\).", r, r, r),
+			Question:    fmt.Sprintf("Analise o sinal de \\(f(x) = (x+%d)(x-%d)\\) para \\(x > %d\\).", r, r, r),
 			Answer:      "positive",
-			Explanation: fmt.Sprintf("For \\(x > %d\\): both \\((x+%d)\\) and \\((x-%d)\\) are positive, product is positive.", r, r, r),
+			Explanation: fmt.Sprintf("Para \\(x > %d\\): tanto \\((x+%d)\\) quanto \\((x-%d)\\) são positivos, o produto é positivo.", r, r, r),
 			Facts:       map[string]string{"r": strconv.Itoa(r), "is_above": "yes"},
 		}
 	}
@@ -2196,11 +2196,11 @@ func (g *ineqSystemsGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	x := rand.Intn(4) + 1
 	y := a*x + b + rand.Intn(3)
 	satisfies := y > a*x+b
-	ans := map[bool]string{true: "yes", false: "no"}[satisfies]
+	ans := map[bool]string{true: "sim", false: "não"}[satisfies]
 	return generator.Problem{
-		Question:    fmt.Sprintf("Is \\((%d,%d)\\) a solution to \\(y > %dx + %d\\)?", x, y, a, b),
+		Question:    fmt.Sprintf("\\((%d,%d)\\) é solução de \\(y > %dx + %d\\)?", x, y, a, b),
 		Answer:      ans,
-		Explanation: fmt.Sprintf("At \\(x=%d\\): RHS = \\(%d(%d)+%d = %d\\). \\(y=%d %s %d\\), so %s.", x, a, x, b, a*x+b, y, map[bool]string{true: ">", false: "≤"}[satisfies], a*x+b, ans),
+		Explanation: fmt.Sprintf("Em \\(x=%d\\): lado direito = \\(%d(%d)+%d = %d\\). \\(y=%d %s %d\\), então %s.", x, a, x, b, a*x+b, y, map[bool]string{true: ">", false: "≤"}[satisfies], a*x+b, ans),
 		Facts:       map[string]string{"x": strconv.Itoa(x), "y": strconv.Itoa(y), "a": strconv.Itoa(a), "b": strconv.Itoa(b), "rhs": strconv.Itoa(a*x + b), "ans": ans},
 	}
 }
@@ -2214,9 +2214,9 @@ func (g *polyDivisionGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	a := rand.Intn(4) + 1
 	// (ax^2 + r*x) / x = ax + r
 	return generator.Problem{
-		Question:    fmt.Sprintf("Simplify: \\((%dx^{2} + %dx) / x\\)", a, r*a),
+		Question:    fmt.Sprintf("Simplifique: \\((%dx^{2} + %dx) / x\\)", a, r*a),
 		Answer:      fmt.Sprintf("%dx + %d", a, r*a),
-		Explanation: fmt.Sprintf("Divide each term: \\(%dx^{2}/x = %dx\\), \\(%dx/x = %d\\)", a, a, r*a, r*a),
+		Explanation: fmt.Sprintf("Divida cada termo: \\(%dx^{2}/x = %dx\\), \\(%dx/x = %d\\)", a, a, r*a, r*a),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "r": strconv.Itoa(r), "ra": strconv.Itoa(r * a)},
 	}
 }
@@ -2227,9 +2227,9 @@ func (g *polyMonomialGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	a := rand.Intn(5) + 1
 	n := rand.Intn(4) + 2
 	return generator.Problem{
-		Question:    fmt.Sprintf("What is the degree of \\(%dx^{%d}\\)?", a, n),
+		Question:    fmt.Sprintf("Qual é o grau de \\(%dx^{%d}\\)?", a, n),
 		Answer:      fmt.Sprintf("%d", n),
-		Explanation: fmt.Sprintf("The monomial \\(%dx^{%d}\\) has degree %d.", a, n, n),
+		Explanation: fmt.Sprintf("O monômio \\(%dx^{%d}\\) tem grau %d.", a, n, n),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "n": strconv.Itoa(n)},
 	}
 }
@@ -2246,15 +2246,15 @@ func (g *polyRootsGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	// coefficient was negative or zero, which is what report 224 quoted.
 	q := formatQuadratic(b, c)
 	answer := fmt.Sprintf("%d,%d", r1, r2)
-	explanation := fmt.Sprintf("\\((x %+d)(x %+d) = 0\\) \u2192 roots are %d and %d", -r1, -r2, r1, r2)
+	explanation := fmt.Sprintf("\\((x %+d)(x %+d) = 0\\) → as raízes são %d e %d", -r1, -r2, r1, r2)
 	if r1 == r2 {
 		// A double root is one root, not two: publishing "2,2" rejected the
 		// learner who wrote 2, the same defect the quadratic solver had.
 		answer = fmt.Sprintf("%d", r1)
-		explanation = fmt.Sprintf("\\((x %+d)^{2} = 0\\), so %d is a double root", -r1, r1)
+		explanation = fmt.Sprintf("\\((x %+d)^{2} = 0\\), então %d é uma raiz dupla", -r1, r1)
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("Find the roots of \\(%s = 0\\).", q),
+		Question:    fmt.Sprintf("Encontre as raízes de \\(%s = 0\\).", q),
 		Answer:      answer,
 		Explanation: explanation,
 		Facts:       map[string]string{"q": q, "b": strconv.Itoa(b), "c": strconv.Itoa(c), "r1": strconv.Itoa(r1), "r2": strconv.Itoa(r2)},
@@ -2269,9 +2269,9 @@ func (g *synthDivGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	b := rand.Intn(5) - 2
 	// (ax^2 + bx - ar) / (x - r) = ax + (ar + b)
 	return generator.Problem{
-		Question:    fmt.Sprintf("Use synthetic division to divide \\((%dx^{2} + %dx)\\) by \\((x - %d)\\). What is the quotient?", a, b, r),
+		Question:    fmt.Sprintf("Use o método de Briot-Ruffini para dividir \\((%dx^{2} + %dx)\\) por \\((x - %d)\\). Qual é o quociente?", a, b, r),
 		Answer:      fmt.Sprintf("%dx + %d", a, b+a*r),
-		Explanation: fmt.Sprintf("Synthetic division by %d gives coefficients %d and %d → \\(%dx + %d\\)", r, a, b+a*r, a, b+a*r),
+		Explanation: fmt.Sprintf("A divisão por %d pelo método de Briot-Ruffini dá coeficientes %d e %d → \\(%dx + %d\\)", r, a, b+a*r, a, b+a*r),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "r": strconv.Itoa(r), "out_a": strconv.Itoa(a), "out_b": strconv.Itoa(b + a*r)},
 	}
 }
@@ -2284,9 +2284,9 @@ func (g *vietaGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	b := -(r1 + r2)
 	c := r1 * r2
 	return generator.Problem{
-		Question:    fmt.Sprintf("For \\(x^{2} + %dx + %d = 0\\), what is the sum of the roots?", b, c),
+		Question:    fmt.Sprintf("Para \\(x^{2} + %dx + %d = 0\\), qual é a soma das raízes?", b, c),
 		Answer:      fmt.Sprintf("%d", r1+r2),
-		Explanation: fmt.Sprintf("By Vieta: sum of roots = %d. Roots are %d and %d, sum = %d", -b, r1, r2, r1+r2),
+		Explanation: fmt.Sprintf("Por Girard: soma das raízes = %d. As raízes são %d e %d, soma = %d", -b, r1, r2, r1+r2),
 		Facts:       map[string]string{"q": formatQuadratic(b, c), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "sum": strconv.Itoa(r1 + r2), "neg_b": strconv.Itoa(-b), "r1": strconv.Itoa(r1), "r2": strconv.Itoa(r2)},
 	}
 }
@@ -2307,23 +2307,23 @@ func (g *quadComplexGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		// production: discriminant value and complex-solution count (unique answers).
 		if rand.Intn(2) == 0 {
 			return generator.Problem{
-				Question:    fmt.Sprintf("What is the discriminant of \\(x^{2} + %dx + %d = 0\\)? (enter a number)", b, c),
+				Question:    fmt.Sprintf("Qual é o discriminante de \\(x^{2} + %dx + %d = 0\\)? (digite um número)", b, c),
 				Answer:      fmt.Sprintf("%d", disc),
-				Explanation: fmt.Sprintf("Discriminant = \\(%d^{2} - 4(%d) = %d - %d = %d < 0\\) → two complex (non-real) solutions.", b, c, b*b, 4*c, disc),
+				Explanation: fmt.Sprintf("Discriminante = \\(%d^{2} - 4(%d) = %d - %d = %d < 0\\) → duas soluções complexas (não reais).", b, c, b*b, 4*c, disc),
 				Facts:       map[string]string{"b": strconv.Itoa(b), "c": strconv.Itoa(c), "b2": strconv.Itoa(b * b), "four_c": strconv.Itoa(4 * c), "disc": strconv.Itoa(disc), "want_disc": "yes"},
 			}
 		}
 		return generator.Problem{
-			Question:    fmt.Sprintf("How many complex (non-real) solutions does \\(x^{2} + %dx + %d = 0\\) have? (enter a number)", b, c),
+			Question:    fmt.Sprintf("Quantas soluções complexas (não reais) tem \\(x^{2} + %dx + %d = 0\\)? (digite um número)", b, c),
 			Answer:      "2",
-			Explanation: fmt.Sprintf("Discriminant = \\(%d^{2} - 4(%d) = %d < 0\\), so both solutions are complex (non-real).", b, c, disc),
+			Explanation: fmt.Sprintf("Discriminante = \\(%d^{2} - 4(%d) = %d < 0\\), então ambas as soluções são complexas (não reais).", b, c, disc),
 			Facts:       map[string]string{"b": strconv.Itoa(b), "c": strconv.Itoa(c), "b2": strconv.Itoa(b * b), "four_c": strconv.Itoa(4 * c), "disc": strconv.Itoa(disc), "want_complex": "yes"},
 		}
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("How many real solutions does \\(x^{2} + %dx + %d = 0\\) have?", b, c),
+		Question:    fmt.Sprintf("Quantas soluções reais tem \\(x^{2} + %dx + %d = 0\\)?", b, c),
 		Answer:      "0",
-		Explanation: fmt.Sprintf("Discriminant = \\(%d^{2} - 4(%d) = %d - %d = %d < 0\\) → two complex (non-real) solutions.", b, c, b*b, 4*c, disc),
+		Explanation: fmt.Sprintf("Discriminante = \\(%d^{2} - 4(%d) = %d - %d = %d < 0\\) → duas soluções complexas (não reais).", b, c, b*b, 4*c, disc),
 		Facts:       map[string]string{"b": strconv.Itoa(b), "c": strconv.Itoa(c), "b2": strconv.Itoa(b * b), "four_c": strconv.Itoa(4 * c), "disc": strconv.Itoa(disc), "want_real": "yes"},
 	}
 }
@@ -2334,16 +2334,16 @@ func (g *quadIncompleteGen) Generate(ctx generator.GeneratorContext) generator.P
 	k := rand.Intn(18) + 2
 	if rand.Intn(2) == 0 {
 		return generator.Problem{
-			Question:    fmt.Sprintf("Solve: \\(x^{2} - %d = 0\\)", k*k),
+			Question:    fmt.Sprintf("Resolva: \\(x^{2} - %d = 0\\)", k*k),
 			Answer:      fmt.Sprintf("%d,%d", k, -k),
 			Explanation: fmt.Sprintf("\\(x^{2} = %d\\) → \\(x = \\pm \\sqrt{%d} = \\pm %d\\)", k*k, k*k, k),
 			Facts:       map[string]string{"k2": strconv.Itoa(k * k), "k": strconv.Itoa(k)},
 		}
 	}
 	return generator.Problem{
-		Question:    fmt.Sprintf("Solve: \\(x^{2} = %d\\)", k*k),
+		Question:    fmt.Sprintf("Resolva: \\(x^{2} = %d\\)", k*k),
 		Answer:      fmt.Sprintf("%d,%d", k, -k),
-		Explanation: fmt.Sprintf("Taking the square root of both sides gives \\(x = \\pm %d\\), and %d is a perfect square, so both roots are integers.", k, k*k),
+		Explanation: fmt.Sprintf("Extraindo a raiz quadrada de ambos os lados, obtemos \\(x = \\pm %d\\), e %d é um quadrado perfeito, então ambas as raízes são inteiras.", k, k*k),
 		Facts:       map[string]string{"k2": strconv.Itoa(k * k), "k": strconv.Itoa(k)},
 	}
 }
@@ -2367,23 +2367,23 @@ func (g *quadParametricGen) Generate(ctx generator.GeneratorContext) generator.P
 	switch rand.Intn(3) {
 	case 0:
 		return generator.Problem{
-			Question:    fmt.Sprintf("For what positive value of \\(k\\) does \\(x^{2} + kx + %d = 0\\) have exactly one solution?", p*p),
+			Question:    fmt.Sprintf("Para qual valor positivo de \\(k\\) a equação \\(x^{2} + kx + %d = 0\\) tem exatamente uma solução?", p*p),
 			Answer:      strconv.Itoa(k),
-			Explanation: fmt.Sprintf("Exactly one solution means the discriminant is zero: \\(k^{2} - 4(%d) = 0\\), so \\(k^{2} = %d\\) and the positive value is \\(k = %d\\).", p*p, k*k, k),
+			Explanation: fmt.Sprintf("Exatamente uma solução significa que o discriminante é zero: \\(k^{2} - 4(%d) = 0\\), então \\(k^{2} = %d\\) e o valor positivo é \\(k = %d\\).", p*p, k*k, k),
 			Facts:       map[string]string{"shape": "askK", "coef": strconv.Itoa(k), "const": strconv.Itoa(p * p), "k": strconv.Itoa(k), "answer": strconv.Itoa(k)},
 		}
 	case 1:
 		return generator.Problem{
-			Question:    fmt.Sprintf("For what positive value of \\(c\\) does \\(x^{2} + %dx + c = 0\\) have exactly one solution?", k),
+			Question:    fmt.Sprintf("Para qual valor positivo de \\(c\\) a equação \\(x^{2} + %dx + c = 0\\) tem exatamente uma solução?", k),
 			Answer:      strconv.Itoa(p * p),
-			Explanation: fmt.Sprintf("The discriminant is \\(%d^{2} - 4c\\), and it must be zero: \\(4c = %d\\), so \\(c = %d\\).", k, k*k, p*p),
+			Explanation: fmt.Sprintf("O discriminante é \\(%d^{2} - 4c\\), e ele deve ser zero: \\(4c = %d\\), então \\(c = %d\\).", k, k*k, p*p),
 			Facts:       map[string]string{"shape": "askC", "coef": strconv.Itoa(k), "const": strconv.Itoa(p * p), "k": strconv.Itoa(k), "answer": strconv.Itoa(p * p)},
 		}
 	default:
 		return generator.Problem{
-			Question:    fmt.Sprintf("For what positive value of \\(k\\) does \\(x^{2} - kx + %d = 0\\) have exactly one solution?", p*p),
+			Question:    fmt.Sprintf("Para qual valor positivo de \\(k\\) a equação \\(x^{2} - kx + %d = 0\\) tem exatamente uma solução?", p*p),
 			Answer:      strconv.Itoa(k),
-			Explanation: fmt.Sprintf("The discriminant is \\(k^{2} - 4(%d)\\), which is zero when \\(k = %d\\) for the positive choice.", p*p, k),
+			Explanation: fmt.Sprintf("O discriminante é \\(k^{2} - 4(%d)\\), que é zero quando \\(k = %d\\) para a escolha positiva.", p*p, k),
 			Facts:       map[string]string{"shape": "askKNeg", "coef": strconv.Itoa(-k), "const": strconv.Itoa(p * p), "k": strconv.Itoa(k), "answer": strconv.Itoa(k)},
 		}
 	}
@@ -2399,9 +2399,9 @@ func (g *quadQuadraticGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		b := rand.Intn(5) + 1
 		c := rand.Intn(5) + 1
 		return generator.Problem{
-			Question:    fmt.Sprintf("For \\(x^{2} + %dx + %d = 0\\) in standard form \\(ax^{2} + bx + c = 0\\), what is \\(b\\)? (enter a number)", b, c),
+			Question:    fmt.Sprintf("Para \\(x^{2} + %dx + %d = 0\\) na forma geral \\(ax^{2} + bx + c = 0\\), qual é \\(b\\)? (digite um número)", b, c),
 			Answer:      fmt.Sprintf("%d", b),
-			Explanation: fmt.Sprintf("Standard form is \\(ax^{2} + bx + c = 0\\) with \\(a \\neq 0\\); here \\(a=1\\), \\(b=%d\\), \\(c=%d\\)", b, c),
+			Explanation: fmt.Sprintf("A forma geral é \\(ax^{2} + bx + c = 0\\) com \\(a \\neq 0\\); aqui \\(a=1\\), \\(b=%d\\), \\(c=%d\\)", b, c),
 			Facts:       map[string]string{"b": strconv.Itoa(b), "c": strconv.Itoa(c), "is_standard": "yes"},
 		}
 	case 1:
@@ -2411,9 +2411,9 @@ func (g *quadQuadraticGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		c := r1 * r2
 		lo := min(r1, r2)
 		return generator.Problem{
-			Question:    fmt.Sprintf("Solve with the quadratic formula: %s = 0. What is the smaller root? (enter a number)", formatQuadratic(b, c)),
+			Question:    fmt.Sprintf("Resolva com a fórmula de Bhaskara: %s = 0. Qual é a menor raiz? (digite um número)", formatQuadratic(b, c)),
 			Answer:      fmt.Sprintf("%d", lo),
-			Explanation: fmt.Sprintf("\\(x = [-b \\pm \\sqrt{b^{2}-4ac}]/(2a)\\) gives \\(x = %d\\) or \\(x = %d\\); the smaller root is %d. The formula solves \\(ax^{2} + bx + c = 0\\).", r1, r2, lo),
+			Explanation: fmt.Sprintf("\\(x = [-b \\pm \\sqrt{b^{2}-4ac}]/(2a)\\) dá \\(x = %d\\) ou \\(x = %d\\); a menor raiz é %d. A fórmula resolve \\(ax^{2} + bx + c = 0\\).", r1, r2, lo),
 			Facts:       map[string]string{"q": formatQuadratic(b, c), "r1": strconv.Itoa(r1), "r2": strconv.Itoa(r2), "lo": strconv.Itoa(lo)},
 		}
 	case 2:
@@ -2421,16 +2421,16 @@ func (g *quadQuadraticGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		c := rand.Intn(5) + 1
 		disc := b*b - 4*c
 		return generator.Problem{
-			Question:    fmt.Sprintf("For \\(x^{2} + %dx + %d = 0\\), what is the discriminant \\(b^{2} - 4ac\\)? (enter a number)", b, c),
+			Question:    fmt.Sprintf("Para \\(x^{2} + %dx + %d = 0\\), qual é o discriminante \\(b^{2} - 4ac\\)? (digite um número)", b, c),
 			Answer:      fmt.Sprintf("%d", disc),
-			Explanation: fmt.Sprintf("The discriminant \\(b^{2}-4ac = %d\\) determines the number and type of solutions: \\(> 0\\): two real; \\(= 0\\): one real; \\(< 0\\): two complex.", disc),
+			Explanation: fmt.Sprintf("O discriminante \\(b^{2}-4ac = %d\\) determina o número e o tipo de soluções: \\(> 0\\): duas reais; \\(= 0\\): uma real; \\(< 0\\): duas complexas.", disc),
 			Facts:       map[string]string{"b": strconv.Itoa(b), "c": strconv.Itoa(c), "disc": strconv.Itoa(disc)},
 		}
 	default:
 		return generator.Problem{
-			Question:    "The graph of a quadratic function is a ____.",
+			Question:    "O gráfico de uma função quadrática é uma ____.",
 			Answer:      "parabola",
-			Explanation: "\\(f(x) = ax^{2} + bx + c\\) graphs as a parabola.",
+			Explanation: "\\(f(x) = ax^{2} + bx + c\\) tem como gráfico uma parábola.",
 			Facts:       map[string]string{"parabola": "yes"},
 		}
 	}
@@ -2447,10 +2447,10 @@ func (g *systemsConceptGen) Generate(ctx generator.GeneratorContext) generator.P
 		exp      string
 	}
 	entries := []entry{
-		{"Is \\((2,3)\\) a solution of the system \\(x + y = 5\\), \\(x - y = -1\\)? (yes/no)", "yes", "To solve a system is to find values satisfying all equations simultaneously: \\(2+3 = 5\\) and \\(2-3 = -1\\), so yes."},
-		{"Two distinct parallel lines intersect in how many points? (enter a number)", "0", "A system of two linear equations has 0 solutions (parallel distinct lines), 1 (intersecting lines), or infinitely many (the same line)."},
-		{"Is the system \\(x + y = 3\\), \\(x - y = 1\\) consistent? (yes/no)", "yes", "A consistent system has at least one solution: \\(x=2\\), \\(y=1\\) satisfies both equations, so yes."},
-		{"How many solutions does an inconsistent system have? (enter a number)", "0", "An inconsistent system has no solution (parallel lines that never intersect)."},
+		{"\\((2,3)\\) é solução do sistema \\(x + y = 5\\), \\(x - y = -1\\)? (sim/não)", "sim", "Resolver um sistema é encontrar valores que satisfazem todas as equações simultaneamente: \\(2+3 = 5\\) e \\(2-3 = -1\\), então sim."},
+		{"Duas retas paralelas distintas se intersectam em quantos pontos? (digite um número)", "0", "Um sistema de duas equações lineares tem 0 soluções (retas paralelas distintas), 1 (retas concorrentes) ou infinitas (a mesma reta)."},
+		{"O sistema \\(x + y = 3\\), \\(x - y = 1\\) é consistente? (sim/não)", "sim", "Um sistema consistente tem pelo menos uma solução: \\(x=2\\), \\(y=1\\) satisfaz ambas as equações, então sim."},
+		{"Quantas soluções tem um sistema inconsistente? (digite um número)", "0", "Um sistema inconsistente não tem solução (retas paralelas que nunca se intersectam)."},
 	}
 	e := entries[rand.Intn(len(entries))]
 	return generator.Problem{
@@ -2477,17 +2477,17 @@ func (g *gaussianElimGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	e2 := c*x + d*y
 	if rand.Intn(2) == 0 {
 		return generator.Problem{
-			Question:    fmt.Sprintf("Solve using elimination: \\(%dx + %dy = %d\\), \\(%dx + %dy = %d\\)", a, b, e1, c, d, e2),
+			Question:    fmt.Sprintf("Resolva por eliminação: \\(%dx + %dy = %d\\), \\(%dx + %dy = %d\\)", a, b, e1, c, d, e2),
 			Answer:      fmt.Sprintf("(%d,%d)", x, y),
-			Explanation: fmt.Sprintf("Solution: \\(x=%d\\), \\(y=%d\\)", x, y),
+			Explanation: fmt.Sprintf("Solução: \\(x=%d\\), \\(y=%d\\)", x, y),
 			Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "d": strconv.Itoa(d), "e1": strconv.Itoa(e1), "e2": strconv.Itoa(e2), "x": strconv.Itoa(x), "y": strconv.Itoa(y), "is_solve": "yes"},
 		}
 	}
 	// Row echelon form question
 	return generator.Problem{
-		Question:    fmt.Sprintf("Put the system \\(%dx + %dy = %d\\), \\(%dx + %dy = %d\\) into row echelon form. Enter the six entries of the augmented matrix row by row, separated by commas.", a, b, e1, c, d, e2),
+		Question:    fmt.Sprintf("Coloque o sistema \\(%dx + %dy = %d\\), \\(%dx + %dy = %d\\) na forma escalonada. Digite as seis entradas da matriz aumentada linha por linha, separadas por vírgulas.", a, b, e1, c, d, e2),
 		Answer:      fmt.Sprintf("%d,%d,%d,0,%d,%d", a, b, e1, d-c*b/a, e2-c*e1/a),
-		Explanation: fmt.Sprintf("The augmented matrix [[%d,%d,%d],[%d,%d,%d]] reduces to [[%d,%d,%d],[0,%d,%d]].", a, b, e1, c, d, e2, a, b, e1, d-c*b/a, e2-c*e1/a),
+		Explanation: fmt.Sprintf("A matriz aumentada [[%d,%d,%d],[%d,%d,%d]] se reduz a [[%d,%d,%d],[0,%d,%d]].", a, b, e1, c, d, e2, a, b, e1, d-c*b/a, e2-c*e1/a),
 		Facts:       map[string]string{"a": strconv.Itoa(a), "b": strconv.Itoa(b), "c": strconv.Itoa(c), "d": strconv.Itoa(d), "e1": strconv.Itoa(e1), "e2": strconv.Itoa(e2), "is_echelon": "yes"},
 	}
 }
@@ -2502,15 +2502,15 @@ func (g *injectivityGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		reason   string
 	}
 	tableEasy := []entry{
-		{"Is f(x) = 2x + 3 injective? (yes/no)", "yes", "Strictly monotonic: distinct inputs give distinct outputs."},
-		{"Is f(x) = x^2 injective on all of R? (yes/no)", "no", "f(-1) = f(1) = 1."},
-		{"Is f(x) = x^3 bijective from R to R? (yes/no)", "yes", "Strictly increasing and unbounded both ways."},
-		{"A function passes inputs through one-to-one mapping. At most how many preimages can one output have? (enter a number)", "1", "Injective means at most one."},
+		{"f(x) = 2x + 3 é injetora? (sim/não)", "sim", "Estritamente monótona: entradas distintas dão saídas distintas."},
+		{"f(x) = x^2 é injetora em todo o R? (sim/não)", "não", "f(-1) = f(1) = 1."},
+		{"f(x) = x^3 é bijetora de R em R? (sim/não)", "sim", "Estritamente crescente e ilimitada nos dois sentidos."},
+		{"Uma função passa entradas por um mapeamento um a um. No máximo quantas pré-imagens uma saída pode ter? (digite um número)", "1", "Injetora significa no máximo uma."},
 	}
 	tableHard := []entry{
-		{"Is f(x) = e^x surjective onto R? (yes/no)", "no", "Range is (0, inf): negatives never hit."},
-		{"If f is bijective, how many inverses does each output have? (enter a number)", "1", "Exactly one: bijective is one-to-one and onto."},
-		{"Is the composition of two injective functions injective? (yes/no)", "yes", "Distinct inputs stay distinct through both maps."},
+		{"f(x) = e^x é sobrejetora em R? (sim/não)", "não", "A imagem é (0, inf): os negativos nunca são atingidos."},
+		{"Se f é bijetora, quantas inversas cada saída tem? (digite um número)", "1", "Exatamente uma: bijetora é injetora e sobrejetora."},
+		{"A composição de duas funções injetoras é injetora? (sim/não)", "sim", "Entradas distintas permanecem distintas através dos dois mapeamentos."},
 	}
 	pool := tableEasy
 	if scale > 3 {
@@ -2530,15 +2530,15 @@ func (g *powerFuncGen) Generate(ctx generator.GeneratorContext) generator.Proble
 		reason   string
 	}
 	tableEasy := []entry{
-		{"What is 2^5? (enter a number)", "32", "2·2·2·2·2 = 32."},
-		{"For x^a with a > 0, is the function increasing for x > 0? (yes/no)", "yes", "Positive exponent: larger base gives larger value."},
-		{"What is 10^3? (enter a number)", "1000", "1 followed by 3 zeros."},
-		{"Is x^2 an even function? (yes/no)", "yes", "(-x)^2 = x^2."},
+		{"Quanto é 2^5? (digite um número)", "32", "2·2·2·2·2 = 32."},
+		{"Para x^a com a > 0, a função é crescente para x > 0? (sim/não)", "sim", "Expoente positivo: base maior dá valor maior."},
+		{"Quanto é 10^3? (digite um número)", "1000", "1 seguido de 3 zeros."},
+		{"x^2 é uma função par? (sim/não)", "sim", "(-x)^2 = x^2."},
 	}
 	tableHard := []entry{
-		{"What is 3^4? (enter a number)", "81", "3·3·3·3 = 81."},
-		{"For 0 < a < 1, is x^a increasing or decreasing for x > 0? (type increasing or decreasing)", "increasing", "Still increasing, just slower (concave)."},
-		{"What is (-2)^3? (enter a number)", "-8", "Odd power preserves the sign."},
+		{"Quanto é 3^4? (digite um número)", "81", "3·3·3·3 = 81."},
+		{"Para 0 < a < 1, x^a é crescente ou decrescente para x > 0? (digite crescente ou decrescente)", "increasing", "Ainda crescente, apenas mais lenta (côncava)."},
+		{"Quanto é (-2)^3? (digite um número)", "-8", "Potência ímpar preserva o sinal."},
 	}
 	pool := tableEasy
 	if scale > 3 {
@@ -2558,15 +2558,15 @@ func (g *irrationalFuncGen) Generate(ctx generator.GeneratorContext) generator.P
 		reason   string
 	}
 	tableEasy := []entry{
-		{"What is sqrt(49)? (enter a number)", "7", "7·7 = 49."},
-		{"What is cbrt(-8)? (enter a number)", "-2", "(-2)^3 = -8; odd roots take negatives."},
-		{"Is sqrt(x) defined at x = -1 over the reals? (yes/no)", "no", "No real square of a negative."},
-		{"Does sqrt(x^2) = |x| hold for all real x? (yes/no)", "yes", "Principal root is nonnegative by definition."},
+		{"Quanto é sqrt(49)? (digite um número)", "7", "7·7 = 49."},
+		{"Quanto é cbrt(-8)? (digite um número)", "-2", "(-2)^3 = -8; raízes ímpares aceitam negativos."},
+		{"sqrt(x) está definida em x = -1 nos reais? (sim/não)", "não", "Não existe raiz quadrada real de um número negativo."},
+		{"sqrt(x^2) = |x| vale para todo x real? (sim/não)", "sim", "A raiz principal é não negativa por definição."},
 	}
 	tableHard := []entry{
-		{"What is sqrt(144)? (enter a number)", "12", "12·12 = 144."},
-		{"What is cbrt(27)? (enter a number)", "3", "3·3·3 = 27."},
-		{"Is 4th-root(x) defined for negative x over the reals? (yes/no)", "no", "Even roots need nonnegative radicands."},
+		{"Quanto é sqrt(144)? (digite um número)", "12", "12·12 = 144."},
+		{"Quanto é cbrt(27)? (digite um número)", "3", "3·3·3 = 27."},
+		{"A raiz quarta de x está definida para x negativo nos reais? (sim/não)", "não", "Raízes de índice par exigem radicandos não negativos."},
 	}
 	pool := tableEasy
 	if scale > 3 {

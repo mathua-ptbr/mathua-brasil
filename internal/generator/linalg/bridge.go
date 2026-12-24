@@ -38,9 +38,9 @@ func (g *rowReductionGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		k := 2 + rand.Intn(3)
 		ans := c + k*a
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("The matrix [[%d, %d], [%d, %d]] is changed by replacing R2 with R2 + %d R1. What is the new entry in row 2, column 1? (enter a number)", a, b, c, d, k),
+			fmt.Sprintf("A matriz [[%d, %d], [%d, %d]] é alterada substituindo R2 por R2 + %d R1. Qual é a nova entrada na linha 2, coluna 1? (digite um número)", a, b, c, d, k),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The operation adds %d times the first-row entry %d to the old entry %d, giving %d + %d x %d = %d.", k, a, c, c, k, a, ans),
+			fmt.Sprintf("A operação soma %d vezes a entrada %d da primeira linha à entrada antiga %d, resultando em %d + %d x %d = %d.", k, a, c, c, k, a, ans),
 			map[string]string{"kind": "row_operation", "answer": strconv.Itoa(ans)},
 		)
 	case 2:
@@ -53,19 +53,19 @@ func (g *rowReductionGen) Generate(ctx generator.GeneratorContext) generator.Pro
 			}
 		}
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("How many pivots does the echelon matrix [[%d, %d, %d], [%d, %d, %d], [%d, %d, %d]] have? (enter a number)",
+			fmt.Sprintf("Quantos pivôs tem a matriz escalonada [[%d, %d, %d], [%d, %d, %d], [%d, %d, %d]]? (digite um número)",
 				m[0][0], m[0][1], m[0][2], m[1][0], m[1][1], m[1][2], m[2][0], m[2][1], m[2][2]),
 			strconv.Itoa(rank),
-			fmt.Sprintf("The matrix has %d nonzero leading entries, so it has %d pivots and rank %d.", rank, rank, rank),
+			fmt.Sprintf("A matriz tem %d entradas principais não nulas, então tem %d pivôs e posto %d.", rank, rank, rank),
 			map[string]string{"kind": "pivot_count", "answer": strconv.Itoa(rank)},
 		)
 	default:
 		x := 1 + rand.Intn(6)
 		y := 1 + rand.Intn(6)
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("A system has reduced row echelon form [[1, 0, %d], [0, 1, %d]]. What is x? (enter a number)", x, y),
+			fmt.Sprintf("Um sistema tem forma escalonada reduzida por linhas [[1, 0, %d], [0, 1, %d]]. Quanto é x? (digite um número)", x, y),
 			strconv.Itoa(x),
-			fmt.Sprintf("The first row reads x = %d and the second row reads y = %d.", x, y),
+			fmt.Sprintf("A primeira linha diz x = %d e a segunda linha diz y = %d.", x, y),
 			map[string]string{"kind": "read_solution", "answer": strconv.Itoa(x)},
 		)
 	}
@@ -85,25 +85,25 @@ func (g *fundamentalSubspacesGen) Generate(ctx generator.GeneratorContext) gener
 	switch o {
 	case 1:
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("A %d by %d matrix has rank %d. What is the dimension of its column space? (enter a number)", m, n, rank),
+			fmt.Sprintf("Uma matriz %d por %d tem posto %d. Qual é a dimensão do seu espaço coluna? (digite um número)", m, n, rank),
 			strconv.Itoa(rank),
-			fmt.Sprintf("The column space has dimension equal to the rank, which is %d.", rank),
+			fmt.Sprintf("O espaço coluna tem dimensão igual ao posto, que é %d.", rank),
 			map[string]string{"kind": "column_space", "answer": strconv.Itoa(rank)},
 		)
 	case 2:
 		ans := m - rank
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("A %d by %d matrix has rank %d. What is the dimension of its left null space? (enter a number)", m, n, rank),
+			fmt.Sprintf("Uma matriz %d por %d tem posto %d. Qual é a dimensão do seu espaço nulo à esquerda? (digite um número)", m, n, rank),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The left null space lives in R^%d and has dimension %d - %d = %d.", m, m, rank, ans),
+			fmt.Sprintf("O espaço nulo à esquerda está em R^%d e tem dimensão %d - %d = %d.", m, m, rank, ans),
 			map[string]string{"kind": "left_null_space", "answer": strconv.Itoa(ans)},
 		)
 	default:
 		ans := n - rank
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("A %d by %d matrix has rank %d. What is its nullity? (enter a number)", m, n, rank),
+			fmt.Sprintf("Uma matriz %d por %d tem posto %d. Qual é a sua nulidade? (digite um número)", m, n, rank),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Nullity is the number of columns minus the rank: %d - %d = %d.", n, rank, ans),
+			fmt.Sprintf("A nulidade é o número de colunas menos o posto: %d - %d = %d.", n, rank, ans),
 			map[string]string{"kind": "nullity", "answer": strconv.Itoa(ans)},
 		)
 	}
@@ -121,26 +121,26 @@ func (g *gramSchmidtGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	case 1:
 		ans := c*a + d*b
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("Let v1 = (%d, %d) and v2 = (%d, %d). What is v2 dot v1? (enter a number)", a, b, c, d),
+			fmt.Sprintf("Sejam v1 = (%d, %d) e v2 = (%d, %d). Quanto é v2 escalar v1? (digite um número)", a, b, c, d),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The dot product is %d x %d + %d x %d = %d, the numerator of the projection coefficient.", c, a, d, b, ans),
+			fmt.Sprintf("O produto escalar é %d x %d + %d x %d = %d, o numerador do coeficiente de projeção.", c, a, d, b, ans),
 			map[string]string{"kind": "dot_product", "answer": strconv.Itoa(ans)},
 		)
 	case 2:
 		ans := a*a + b*b
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("Let v1 = (%d, %d). What is v1 dot v1, the denominator of the projection coefficient? (enter a number)", a, b),
+			fmt.Sprintf("Seja v1 = (%d, %d). Quanto é v1 escalar v1, o denominador do coeficiente de projeção? (digite um número)", a, b),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The squared length is %d^2 + %d^2 = %d.", a, b, ans),
+			fmt.Sprintf("O comprimento ao quadrado é %d^2 + %d^2 = %d.", a, b, ans),
 			map[string]string{"kind": "squared_length", "answer": strconv.Itoa(ans)},
 		)
 	default:
 		k := 1 + rand.Intn(4)
 		ans := a*a + b*b
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("Let u = (%d, %d) and v = %d u + (%d, %d), where the added vector is perpendicular to u. What is the squared length of the component of v orthogonal to u? (enter a number)", a, b, k, -b, a),
+			fmt.Sprintf("Sejam u = (%d, %d) e v = %d u + (%d, %d), onde o vetor somado é perpendicular a u. Qual é o comprimento ao quadrado da componente de v ortogonal a u? (digite um número)", a, b, k, -b, a),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The perpendicular component is (%d, %d), whose squared length is %d^2 + %d^2 = %d.", -b, a, b, a, ans),
+			fmt.Sprintf("A componente perpendicular é (%d, %d), cujo comprimento ao quadrado é %d^2 + %d^2 = %d.", -b, a, b, a, ans),
 			map[string]string{"kind": "orthogonal_norm", "answer": strconv.Itoa(ans)},
 		)
 	}
@@ -158,16 +158,16 @@ func (g *transformMatrixGen) Generate(ctx generator.GeneratorContext) generator.
 	case 1:
 		if rand.Intn(2) == 0 {
 			return linalgBridgeProblem(o,
-				fmt.Sprintf("A linear map sends e1 to (%d, %d) and e2 to (%d, %d). What is the entry in row 1, column 1 of its standard matrix? (enter a number)", a, b, c, d),
+				fmt.Sprintf("Uma transformação linear leva e1 em (%d, %d) e e2 em (%d, %d). Qual é a entrada na linha 1, coluna 1 da sua matriz padrão? (digite um número)", a, b, c, d),
 				strconv.Itoa(a),
-				fmt.Sprintf("The first column is the image of e1, so the top entry is %d.", a),
+				fmt.Sprintf("A primeira coluna é a imagem de e1, então a entrada de cima é %d.", a),
 				map[string]string{"kind": "matrix_entry", "answer": strconv.Itoa(a)},
 			)
 		}
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("A linear map sends e1 to (%d, %d) and e2 to (%d, %d). What is the entry in row 2, column 1 of its standard matrix? (enter a number)", a, b, c, d),
+			fmt.Sprintf("Uma transformação linear envia e1 para (%d, %d) e e2 para (%d, %d). Qual é a entrada na linha 2, coluna 1 de sua matriz padrão? (digite um número)", a, b, c, d),
 			strconv.Itoa(b),
-			fmt.Sprintf("The first column is the image of e1, so its second entry is %d.", b),
+			fmt.Sprintf("A primeira coluna é a imagem de e1, então sua segunda entrada é %d.", b),
 			map[string]string{"kind": "matrix_entry", "answer": strconv.Itoa(b)},
 		)
 	case 2:
@@ -177,33 +177,33 @@ func (g *transformMatrixGen) Generate(ctx generator.GeneratorContext) generator.
 		second := c*x + d*y
 		if rand.Intn(2) == 0 {
 			return linalgBridgeProblem(o,
-				fmt.Sprintf("The matrix [[%d, %d], [%d, %d]] acts on (%d, %d). What is the first component of the image? (enter a number)", a, b, c, d, x, y),
+				fmt.Sprintf("A matriz [[%d, %d], [%d, %d]] age sobre (%d, %d). Qual é a primeira componente da imagem? (digite um número)", a, b, c, d, x, y),
 				strconv.Itoa(first),
-				fmt.Sprintf("The first component is %d x %d + %d x %d = %d.", a, x, b, y, first),
+				fmt.Sprintf("A primeira componente é %d x %d + %d x %d = %d.", a, x, b, y, first),
 				map[string]string{"kind": "image_component", "answer": strconv.Itoa(first)},
 			)
 		}
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("The matrix [[%d, %d], [%d, %d]] acts on (%d, %d). What is the second component of the image? (enter a number)", a, b, c, d, x, y),
+			fmt.Sprintf("A matriz [[%d, %d], [%d, %d]] age sobre (%d, %d). Qual é a segunda componente da imagem? (digite um número)", a, b, c, d, x, y),
 			strconv.Itoa(second),
-			fmt.Sprintf("The second component is %d x %d + %d x %d = %d.", c, x, d, y, second),
+			fmt.Sprintf("A segunda componente é %d x %d + %d x %d = %d.", c, x, d, y, second),
 			map[string]string{"kind": "image_component", "answer": strconv.Itoa(second)},
 		)
 	default:
 		if rand.Intn(2) == 0 {
 			ans := a*d - b*c
 			return linalgBridgeProblem(o,
-				fmt.Sprintf("A linear map has standard matrix [[%d, %d], [%d, %d]]. What is its determinant? (enter a number)", a, b, c, d),
+				fmt.Sprintf("Uma transformação linear tem matriz padrão [[%d, %d], [%d, %d]]. Qual é o seu determinante? (digite um número)", a, b, c, d),
 				strconv.Itoa(ans),
-				fmt.Sprintf("The determinant is %d x %d - %d x %d = %d.", a, d, b, c, ans),
+				fmt.Sprintf("O determinante é %d x %d - %d x %d = %d.", a, d, b, c, ans),
 				map[string]string{"kind": "determinant", "answer": strconv.Itoa(ans)},
 			)
 		}
 		ans := a + d
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("A linear map has standard matrix [[%d, %d], [%d, %d]]. What is its trace? (enter a number)", a, b, c, d),
+			fmt.Sprintf("Uma transformação linear tem matriz padrão [[%d, %d], [%d, %d]]. Qual é o seu traço? (digite um número)", a, b, c, d),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The trace is the sum of the diagonal entries: %d + %d = %d.", a, d, ans),
+			fmt.Sprintf("O traço é a soma das entradas da diagonal: %d + %d = %d.", a, d, ans),
 			map[string]string{"kind": "trace", "answer": strconv.Itoa(ans)},
 		)
 	}
@@ -229,9 +229,9 @@ func (g *eigenspaceGen) Generate(ctx generator.GeneratorContext) generator.Probl
 			count++
 		}
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("The diagonal matrix [[%d, 0], [0, %d]] has eigenvalue %d. What is the dimension of its eigenspace? (enter a number)", a, b, lambda),
+			fmt.Sprintf("A matriz diagonal [[%d, 0], [0, %d]] tem autovalor %d. Qual é a dimensão do seu autoespaço? (digite um número)", a, b, lambda),
 			strconv.Itoa(count),
-			fmt.Sprintf("The eigenvalue appears %d time%s on the diagonal, so the eigenspace has dimension %d.", count, plural(count), count),
+			fmt.Sprintf("O autovalor aparece %d vez%s na diagonal, então o autoespaço tem dimensão %d.", count, plural(count), count),
 			map[string]string{"kind": "eigenspace_dimension", "answer": strconv.Itoa(count)},
 		)
 	case 2:
@@ -239,9 +239,9 @@ func (g *eigenspaceGen) Generate(ctx generator.GeneratorContext) generator.Probl
 		rank := 1 + rand.Intn(n-1)
 		ans := n - rank
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("An %d by %d matrix has an eigenvalue lambda, and the matrix A - lambda I has rank %d. What is the geometric multiplicity of lambda? (enter a number)", n, n, rank),
+			fmt.Sprintf("Uma matriz %d por %d tem autovalor lambda, e a matriz A - lambda I tem posto %d. Qual é a multiplicidade geométrica de lambda? (digite um número)", n, n, rank),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The eigenspace has dimension %d - %d = %d.", n, rank, ans),
+			fmt.Sprintf("O autoespaço tem dimensão %d - %d = %d.", n, rank, ans),
 			map[string]string{"kind": "geometric_multiplicity", "answer": strconv.Itoa(ans)},
 		)
 	default:
@@ -253,9 +253,9 @@ func (g *eigenspaceGen) Generate(ctx generator.GeneratorContext) generator.Probl
 			b = a%3 + 1
 		}
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("A 3 by 3 matrix has characteristic polynomial (t - %d)^%d (t - %d)^%d. What is the algebraic multiplicity of eigenvalue %d? (enter a number)", a, p, b, q, a),
+			fmt.Sprintf("Uma matriz 3 por 3 tem polinômio característico (t - %d)^%d (t - %d)^%d. Qual é a multiplicidade algébrica do autovalor %d? (digite um número)", a, p, b, q, a),
 			strconv.Itoa(p),
-			fmt.Sprintf("The exponent on the factor (t - %d) is %d, so the algebraic multiplicity is %d.", a, p, p),
+			fmt.Sprintf("O expoente do fator (t - %d) é %d, então a multiplicidade algébrica é %d.", a, p, p),
 			map[string]string{"kind": "algebraic_multiplicity", "answer": strconv.Itoa(p)},
 		)
 	}
@@ -280,7 +280,7 @@ func (g *homogeneousSystemsGen) Generate(ctx generator.GeneratorContext) generat
 		d := 1 + rand.Intn(5)
 		det := a*d - b*c
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("For A = [[%d, %d], [%d, %d]], the system A x = 0 has a nontrivial solution exactly when det A = 0. What is det A? (enter a number)", a, b, c, d),
+			fmt.Sprintf("Para A = [[%d, %d], [%d, %d]], o sistema A x = 0 tem solução não trivial exatamente quando det A = 0. Qual é det A? (digite um número)", a, b, c, d),
 			strconv.Itoa(det),
 			fmt.Sprintf("det A = (%d)(%d) - (%d)(%d) = %d.", a, d, b, c, det),
 			map[string]string{"kind": "determinant", "answer": strconv.Itoa(det)},
@@ -290,9 +290,9 @@ func (g *homogeneousSystemsGen) Generate(ctx generator.GeneratorContext) generat
 		rank := 1 + rand.Intn(n)
 		nullity := n - rank
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("A homogeneous system has %d variables and coefficient matrix of rank %d. What is the dimension of its solution space? (enter a number)", n, rank),
+			fmt.Sprintf("Um sistema homogêneo tem %d variáveis e matriz de coeficientes de posto %d. Qual é a dimensão do seu espaço solução? (digite um número)", n, rank),
 			strconv.Itoa(nullity),
-			fmt.Sprintf("The nullity is n - rank = %d - %d = %d.", n, rank, nullity),
+			fmt.Sprintf("A nulidade é n - posto = %d - %d = %d.", n, rank, nullity),
 			map[string]string{"kind": "nullity", "answer": strconv.Itoa(nullity)},
 		)
 	default:
@@ -300,9 +300,9 @@ func (g *homogeneousSystemsGen) Generate(ctx generator.GeneratorContext) generat
 		t := 2 + rand.Intn(4)
 		ans := -k * t
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("The homogeneous system x + %d y = 0 has free variable y. If y = %d, what is x? (enter a number)", k, t),
+			fmt.Sprintf("O sistema homogêneo x + %d y = 0 tem variável livre y. Se y = %d, qual é x? (digite um número)", k, t),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Substitute y = %d: x + %d(%d) = 0, so x = %d.", t, k, t, ans),
+			fmt.Sprintf("Substitua y = %d: x + %d(%d) = 0, então x = %d.", t, k, t, ans),
 			map[string]string{"kind": "free_variable", "answer": strconv.Itoa(ans)},
 		)
 	}
@@ -329,9 +329,9 @@ func (g *leontiefGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		b := 10 + rand.Intn(31)
 		ans := a + b
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("A two-sector technology matrix has first row [%d%%, %d%%]. What percentage of sector 1 output is consumed internally per unit of total production? (enter a number)", a, b),
+			fmt.Sprintf("Uma matriz tecnológica de dois setores tem primeira linha [%d%%, %d%%]. Qual porcentagem da produção do setor 1 é consumida internamente por unidade de produção total? (digite um número)", a, b),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Add the first-row coefficients: %d + %d = %d percent.", a, b, ans),
+			fmt.Sprintf("Some os coeficientes da primeira linha: %d + %d = %d por cento.", a, b, ans),
 			map[string]string{"kind": "row_sum", "answer": strconv.Itoa(ans)},
 		)
 	case 2:
@@ -343,9 +343,9 @@ func (g *leontiefGen) Generate(ctx generator.GeneratorContext) generator.Problem
 			ans = ans[:len(ans)-3]
 		}
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("A one-sector economy consumes %d%% of its own output and must meet final demand %d. What total output is required? (enter a number)", a, d),
+			fmt.Sprintf("Uma economia de um setor consome %d%% de sua própria produção e deve atender à demanda final %d. Qual produção total é necessária? (digite um número)", a, d),
 			ans,
-			fmt.Sprintf("Output is d/(1-a) = %d/(1-%d/100) = %s.", d, a, ans),
+			fmt.Sprintf("A produção é d/(1-a) = %d/(1-%d/100) = %s.", d, a, ans),
 			map[string]string{"kind": "one_sector_output", "answer": ans},
 		)
 	default:
@@ -356,7 +356,7 @@ func (g *leontiefGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		numer := (100-a)*(100-d) - b*c
 		ans := linalgDecimal4(numer)
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("A two-sector technology matrix is A = [[%d%%, %d%%], [%d%%, %d%%]]. What is det(I - A)? (enter a decimal)", a, b, c, d),
+			fmt.Sprintf("Uma matriz tecnológica de dois setores é A = [[%d%%, %d%%], [%d%%, %d%%]]. Qual é det(I - A)? (digite um decimal)", a, b, c, d),
 			ans,
 			fmt.Sprintf("det(I - A) = (1 - %d/100)(1 - %d/100) - (%d/100)(%d/100) = %s.", a, d, b, c, ans),
 			map[string]string{"kind": "determinant_i_minus_a", "answer": ans},
@@ -376,32 +376,32 @@ func (g *transposeGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	case 1:
 		if rand.Intn(2) == 0 {
 			return linalgBridgeProblem(o,
-				fmt.Sprintf("For A = [[%d, %d], [%d, %d]], what is the entry in row 1, column 2 of A transpose? (enter a number)", a, b, c, d),
+				fmt.Sprintf("Para A = [[%d, %d], [%d, %d]], qual é a entrada na linha 1, coluna 2 de A transposta? (digite um número)", a, b, c, d),
 				strconv.Itoa(c),
-				fmt.Sprintf("Row 1, column 2 of the transpose is row 2, column 1 of A, which is %d.", c),
+				fmt.Sprintf("A linha 1, coluna 2 da transposta é a linha 2, coluna 1 de A, que é %d.", c),
 				map[string]string{"kind": "transpose_entry", "answer": strconv.Itoa(c)},
 			)
 		}
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("For A = [[%d, %d], [%d, %d]], what is the entry in row 2, column 1 of A transpose? (enter a number)", a, b, c, d),
+			fmt.Sprintf("Para A = [[%d, %d], [%d, %d]], qual é a entrada na linha 2, coluna 1 de A transposta? (digite um número)", a, b, c, d),
 			strconv.Itoa(b),
-			fmt.Sprintf("Row 2, column 1 of the transpose is row 1, column 2 of A, which is %d.", b),
+			fmt.Sprintf("A linha 2, coluna 1 da transposta é a linha 1, coluna 2 de A, que é %d.", b),
 			map[string]string{"kind": "transpose_entry", "answer": strconv.Itoa(b)},
 		)
 	case 2:
 		ans := a*a + b*b + c*c + d*d
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("For A = [[%d, %d], [%d, %d]], what is the trace of A transpose times A? (enter a number)", a, b, c, d),
+			fmt.Sprintf("Para A = [[%d, %d], [%d, %d]], qual é o traço de A transposta vezes A? (digite um número)", a, b, c, d),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The diagonal entries of A transpose A sum the squares of all entries: %d + %d + %d + %d = %d.", a*a, b*b, c*c, d*d, ans),
+			fmt.Sprintf("As entradas da diagonal de A transposta A somam os quadrados de todas as entradas: %d + %d + %d + %d = %d.", a*a, b*b, c*c, d*d, ans),
 			map[string]string{"kind": "gram_trace", "answer": strconv.Itoa(ans)},
 		)
 	default:
 		det := a*d - b*c
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("For A = [[%d, %d], [%d, %d]], what is det(A transpose)? (enter a number)", a, b, c, d),
+			fmt.Sprintf("Para A = [[%d, %d], [%d, %d]], qual é det(A transposta)? (digite um número)", a, b, c, d),
 			strconv.Itoa(det),
-			fmt.Sprintf("Transposing swaps the off-diagonal entries, so the determinant is unchanged: %d x %d - %d x %d = %d.", a, d, b, c, det),
+			fmt.Sprintf("A transposição troca as entradas fora da diagonal, então o determinante não muda: %d x %d - %d x %d = %d.", a, d, b, c, det),
 			map[string]string{"kind": "transpose_determinant", "answer": strconv.Itoa(det)},
 		)
 	}
@@ -422,9 +422,9 @@ func (g *determinantPropertiesGen) Generate(ctx generator.GeneratorContext) gene
 		}
 		ans *= base
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("A %d by %d matrix A has det A = %d. What is det(%dA)? (enter a number)", n, n, base, k),
+			fmt.Sprintf("Uma matriz A %d por %d tem det A = %d. Qual é det(%dA)? (digite um número)", n, n, base, k),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Scaling an %d by %d matrix multiplies the determinant by %d^%d = %d, so the answer is %d x %d = %d.", n, n, k, n, ans/base, base, ans/base, ans),
+			fmt.Sprintf("Multiplicar uma matriz %d por %d por um escalar multiplica o determinante por %d^%d = %d, então a resposta é %d x %d = %d.", n, n, k, n, ans/base, base, ans/base, ans),
 			map[string]string{"kind": "scaled_determinant", "answer": strconv.Itoa(ans)},
 		)
 	case 2:
@@ -436,9 +436,9 @@ func (g *determinantPropertiesGen) Generate(ctx generator.GeneratorContext) gene
 		q := e * f
 		ans := p * q
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("A and B are diagonal, with det A = %d x %d and det B = %d x %d. What is det(AB)? (enter a number)", a, d, e, f),
+			fmt.Sprintf("A e B são diagonais, com det A = %d x %d e det B = %d x %d. Qual é det(AB)? (digite um número)", a, d, e, f),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The product rule gives det(AB) = det A det B = %d x %d = %d.", p, q, ans),
+			fmt.Sprintf("A regra do produto dá det(AB) = det A det B = %d x %d = %d.", p, q, ans),
 			map[string]string{"kind": "product_determinant", "answer": strconv.Itoa(ans)},
 		)
 	default:
@@ -446,17 +446,17 @@ func (g *determinantPropertiesGen) Generate(ctx generator.GeneratorContext) gene
 		if rand.Intn(2) == 0 {
 			ans := strconv.FormatFloat(1/float64(base), 'f', 2, 64)
 			return linalgBridgeProblem(o,
-				fmt.Sprintf("A matrix A has det A = %d. What is det(A inverse)? (enter a decimal)", base),
+				fmt.Sprintf("Uma matriz A tem det A = %d. Qual é det(A inversa)? (digite um decimal)", base),
 				ans,
-				fmt.Sprintf("The determinant of an inverse is the reciprocal: 1/%d = %s.", base, ans),
+				fmt.Sprintf("O determinante da inversa é o recíproco: 1/%d = %s.", base, ans),
 				map[string]string{"kind": "inverse_determinant", "answer": ans},
 			)
 		}
 		ans := base * base
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("A matrix A has det A = %d. What is det(A squared)? (enter a number)", base),
+			fmt.Sprintf("Uma matriz A tem det A = %d. Qual é det(A ao quadrado)? (digite um número)", base),
 			strconv.Itoa(ans),
-			fmt.Sprintf("det(A squared) = (det A)^2 = %d^2 = %d.", base, ans),
+			fmt.Sprintf("det(A ao quadrado) = (det A)^2 = %d^2 = %d.", base, ans),
 			map[string]string{"kind": "squared_determinant", "answer": strconv.Itoa(ans)},
 		)
 	}
@@ -472,18 +472,18 @@ func (g *invertibleTheoremGen) Generate(ctx generator.GeneratorContext) generato
 		rank := 1 + rand.Intn(n)
 		ans := n - rank
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("An %d by %d matrix has rank %d. How many free variables does its homogeneous system have? (enter a number)", n, n, rank),
+			fmt.Sprintf("Uma matriz %d por %d tem posto %d. Quantas variáveis livres tem seu sistema homogêneo? (digite um número)", n, n, rank),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Nullity is n - rank = %d - %d = %d. A nonzero nullity means the matrix is not invertible.", n, rank, ans),
+			fmt.Sprintf("A nulidade é n - posto = %d - %d = %d. Uma nulidade não nula significa que a matriz não é invertível.", n, rank, ans),
 			map[string]string{"kind": "nullity", "answer": strconv.Itoa(ans)},
 		)
 	case 2:
 		n := 3 + rand.Intn(6)
 		pivots := n
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("How many pivots must an %d by %d matrix have to be invertible? (enter a number)", n, n),
+			fmt.Sprintf("Quantos pivôs uma matriz %d por %d deve ter para ser invertível? (digite um número)", n, n),
 			strconv.Itoa(pivots),
-			fmt.Sprintf("An invertible %d by %d matrix has a pivot in every row and column, so it needs %d pivots.", n, n, pivots),
+			fmt.Sprintf("Uma matriz invertível %d por %d tem um pivô em cada linha e coluna, então precisa de %d pivôs.", n, n, pivots),
 			map[string]string{"kind": "pivot_count", "answer": strconv.Itoa(pivots)},
 		)
 	default:
@@ -496,9 +496,9 @@ func (g *invertibleTheoremGen) Generate(ctx generator.GeneratorContext) generato
 			ans = 1
 		}
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("A square matrix has determinant %d. Is it invertible? (enter 1 for yes and 0 for no)", det),
+			fmt.Sprintf("Uma matriz quadrada tem determinante %d. Ela é invertível? (digite 1 para sim e 0 para não)", det),
 			strconv.Itoa(ans),
-			fmt.Sprintf("A square matrix is invertible exactly when its determinant is nonzero, so the answer is %d.", ans),
+			fmt.Sprintf("Uma matriz quadrada é invertível exatamente quando seu determinante é não nulo, então a resposta é %d.", ans),
 			map[string]string{"kind": "invertible_flag", "answer": strconv.Itoa(ans)},
 		)
 	}
@@ -514,17 +514,17 @@ func (g *similarMatricesGen) Generate(ctx generator.GeneratorContext) generator.
 	case 1:
 		ans := a + b
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("A matrix A is similar to B. A has trace %d and B has diagonal entries %d and %d. What is the trace of A? (enter a number)", ans, a, b),
+			fmt.Sprintf("Uma matriz A é semelhante a B. A tem traço %d e B tem entradas diagonais %d e %d. Qual é o traço de A? (digite um número)", ans, a, b),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Similar matrices have equal trace, so the trace is %d + %d = %d.", a, b, ans),
+			fmt.Sprintf("Matrizes semelhantes têm traço igual, então o traço é %d + %d = %d.", a, b, ans),
 			map[string]string{"kind": "trace", "answer": strconv.Itoa(ans)},
 		)
 	case 2:
 		det := a * b
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("A matrix A is similar to B, and B has eigenvalues %d and %d. What is det A? (enter a number)", a, b),
+			fmt.Sprintf("Uma matriz A é semelhante a B, e B tem autovalores %d e %d. Qual é det A? (digite um número)", a, b),
 			strconv.Itoa(det),
-			fmt.Sprintf("Similar matrices have equal determinants, and the determinant is the product of eigenvalues: %d x %d = %d.", a, b, det),
+			fmt.Sprintf("Matrizes semelhantes têm determinantes iguais, e o determinante é o produto dos autovalores: %d x %d = %d.", a, b, det),
 			map[string]string{"kind": "determinant", "answer": strconv.Itoa(det)},
 		)
 	default:
@@ -532,9 +532,9 @@ func (g *similarMatricesGen) Generate(ctx generator.GeneratorContext) generator.
 		q := 1 + rand.Intn(4)
 		ans := p + q
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("A matrix A is similar to a diagonal matrix with entries %d and %d. What is the sum of the eigenvalues of A? (enter a number)", p, q),
+			fmt.Sprintf("Uma matriz A é semelhante a uma matriz diagonal com entradas %d e %d. Qual é a soma dos autovalores de A? (digite um número)", p, q),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Similar matrices share eigenvalues, so the sum is %d + %d = %d.", p, q, ans),
+			fmt.Sprintf("Matrizes semelhantes compartilham autovalores, então a soma é %d + %d = %d.", p, q, ans),
 			map[string]string{"kind": "eigenvalue_sum", "answer": strconv.Itoa(ans)},
 		)
 	}
@@ -551,25 +551,25 @@ func (g *complexEigenGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	case 1:
 		ans := -4 * a * a
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("The rotation matrix [[0, -%d], [%d, 0]] has characteristic polynomial lambda^2 + %d. What is the discriminant of lambda^2 + %d? (enter a number)", a, a, a*a, a*a),
+			fmt.Sprintf("A matriz de rotação [[0, -%d], [%d, 0]] tem polinômio característico lambda^2 + %d. Qual é o discriminante de lambda^2 + %d? (digite um número)", a, a, a*a, a*a),
 			strconv.Itoa(ans),
-			fmt.Sprintf("For lambda^2 + %d, the discriminant is 0^2 - 4 x 1 x %d = %d, so the eigenvalues are not real.", a*a, a*a, ans),
+			fmt.Sprintf("Para lambda^2 + %d, o discriminante é 0^2 - 4 x 1 x %d = %d, então os autovalores não são reais.", a*a, a*a, ans),
 			map[string]string{"kind": "discriminant", "answer": strconv.Itoa(ans)},
 		)
 	case 2:
 		ans := 2 * p
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("A real 2 by 2 matrix has eigenvalues %d + %di and %d - %di. What is its trace? (enter a number)", p, q, p, q),
+			fmt.Sprintf("Uma matriz real 2 por 2 tem autovalores %d + %di e %d - %di. Qual é seu traço? (digite um número)", p, q, p, q),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The trace is the sum of the eigenvalues: (%d + %di) + (%d - %di) = %d.", p, q, p, q, ans),
+			fmt.Sprintf("O traço é a soma dos autovalores: (%d + %di) + (%d - %di) = %d.", p, q, p, q, ans),
 			map[string]string{"kind": "trace", "answer": strconv.Itoa(ans)},
 		)
 	default:
 		ans := p*p + q*q
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("A real 2 by 2 matrix has eigenvalues %d + %di and %d - %di. What is its determinant? (enter a number)", p, q, p, q),
+			fmt.Sprintf("Uma matriz real 2 por 2 tem autovalores %d + %di e %d - %di. Qual é seu determinante? (digite um número)", p, q, p, q),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The determinant is the product of the conjugate pair: (%d + %di)(%d - %di) = %d + %d = %d.", p, q, p, q, p*p, q*q, ans),
+			fmt.Sprintf("O determinante é o produto do par conjugado: (%d + %di)(%d - %di) = %d + %d = %d.", p, q, p, q, p*p, q*q, ans),
 			map[string]string{"kind": "determinant", "answer": strconv.Itoa(ans)},
 		)
 	}
@@ -589,26 +589,26 @@ func (g *planeEquationGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	case 1:
 		ans := a*x0 + b*y0 + c*z0
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("A plane has normal (%d, %d, %d) and passes through (%d, %d, %d). What is the constant d in %dx + %dy + %dz = d? (enter a number)", a, b, c, x0, y0, z0, a, b, c),
+			fmt.Sprintf("Um plano tem normal (%d, %d, %d) e passa por (%d, %d, %d). Qual é a constante d em %dx + %dy + %dz = d? (digite um número)", a, b, c, x0, y0, z0, a, b, c),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Substitute the point: %d(%d) + %d(%d) + %d(%d) = %d.", a, x0, b, y0, c, z0, ans),
+			fmt.Sprintf("Substitua o ponto: %d(%d) + %d(%d) + %d(%d) = %d.", a, x0, b, y0, c, z0, ans),
 			map[string]string{"kind": "plane_constant", "answer": strconv.Itoa(ans)},
 		)
 	case 2:
 		ans := a*x0 + b*y0 + c*z0
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("For the plane %dx + %dy + %dz = %d, what is the left-hand side evaluated at (%d, %d, %d)? (enter a number)", a, b, c, ans, x0, y0, z0),
+			fmt.Sprintf("Para o plano %dx + %dy + %dz = %d, qual é o lado esquerdo avaliado em (%d, %d, %d)? (digite um número)", a, b, c, ans, x0, y0, z0),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The point lies on the plane because %d(%d) + %d(%d) + %d(%d) = %d.", a, x0, b, y0, c, z0, ans),
+			fmt.Sprintf("O ponto pertence ao plano porque %d(%d) + %d(%d) + %d(%d) = %d.", a, x0, b, y0, c, z0, ans),
 			map[string]string{"kind": "plane_evaluation", "answer": strconv.Itoa(ans)},
 		)
 	default:
 		d := c * (1 + rand.Intn(5))
 		ans := d / c
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("The plane %dx + %dy + %dz = %d meets the z-axis at z = ? (enter a number)", a, b, c, d),
+			fmt.Sprintf("O plano %dx + %dy + %dz = %d intersecta o eixo z em z = ? (digite um número)", a, b, c, d),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Set x = 0 and y = 0: %dz = %d, so z = %d.", c, d, ans),
+			fmt.Sprintf("Faça x = 0 e y = 0: %dz = %d, então z = %d.", c, d, ans),
 			map[string]string{"kind": "z_intercept", "answer": strconv.Itoa(ans)},
 		)
 	}
@@ -625,18 +625,18 @@ func (g *leastSquaresGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		y3 := 1 + rand.Intn(6)
 		ans := y1 + 2*y2 + 3*y3
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("The points (1, %d), (2, %d) and (3, %d) are fitted by a line. For the normal equations, what is the sum of x times y? (enter a number)", y1, y2, y3),
+			fmt.Sprintf("Os pontos (1, %d), (2, %d) e (3, %d) são ajustados por uma reta. Para as equações normais, qual é a soma de x vezes y? (digite um número)", y1, y2, y3),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The sum is 1 x %d + 2 x %d + 3 x %d = %d.", y1, y2, y3, ans),
+			fmt.Sprintf("A soma é 1 x %d + 2 x %d + 3 x %d = %d.", y1, y2, y3, ans),
 			map[string]string{"kind": "sum_xy", "answer": strconv.Itoa(ans)},
 		)
 	case 2:
 		m := 1 + rand.Intn(8)
 		ans := m
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("A line through the origin is fitted to the points (1, %d) and (2, %d). What is its least-squares slope? (enter a number)", m, 2*m),
+			fmt.Sprintf("Uma reta pela origem é ajustada aos pontos (1, %d) e (2, %d). Qual é seu coeficiente angular por mínimos quadrados? (digite um número)", m, 2*m),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The normal equation gives slope (1 x %d + 2 x %d)/(1^2 + 2^2) = %d/5 = %d.", m, 2*m, 5*m, ans),
+			fmt.Sprintf("A equação normal dá coeficiente angular (1 x %d + 2 x %d)/(1^2 + 2^2) = %d/5 = %d.", m, 2*m, 5*m, ans),
 			map[string]string{"kind": "slope", "answer": strconv.Itoa(ans)},
 		)
 	default:
@@ -647,9 +647,9 @@ func (g *leastSquaresGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		pred := m*x + c
 		ans := obs - pred
 		return linalgBridgeProblem(o,
-			fmt.Sprintf("A fitted line gives y = %d at x = %d, but the observed y is %d. What is the residual? (enter a number)", pred, x, obs),
+			fmt.Sprintf("Uma reta ajustada dá y = %d em x = %d, mas o y observado é %d. Qual é o resíduo? (digite um número)", pred, x, obs),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The residual is observed minus predicted: %d - %d = %d.", obs, pred, ans),
+			fmt.Sprintf("O resíduo é o observado menos o previsto: %d - %d = %d.", obs, pred, ans),
 			map[string]string{"kind": "residual", "answer": strconv.Itoa(ans)},
 		)
 	}

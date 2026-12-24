@@ -337,7 +337,7 @@ func TestRaiseNumericRecompute(t *testing.T) {
 
 func TestVectorComponentsMagnitude(t *testing.T) {
 	gen := &trigBridgeGen{kind: "vector_components"}
-	pattern := regexp.MustCompile(`A vector has components (-?\d+) and (-?\d+)\. What is its magnitude`)
+	pattern := regexp.MustCompile(`Um vetor tem componentes (-?\d+) e (-?\d+)\. Qual é o seu módulo`)
 	for i := 0; i < 200; i++ {
 		p := gen.Generate(generator.GeneratorContext{KPOrdinal: 3})
 		m := pattern.FindStringSubmatch(p.Question)

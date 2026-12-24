@@ -43,13 +43,13 @@ func TestBatchDecompositionsCognitiveScaffolding(t *testing.T) {
 				if err != nil {
 					t.Fatalf("concept %s failed generating at difficulty %.2f: %v", id, diff, err)
 				}
-				if !strings.Contains(p.Explanation, "Subgoal 1:") {
+				if (!strings.Contains(p.Explanation, "Subobjetivo 1:") && !strings.Contains(p.Explanation, "Meta 1:")) {
 					t.Errorf("concept %s missing Subgoal 1 at diff %.2f: %s", id, diff, p.Explanation)
 				}
-				if !strings.Contains(p.Explanation, "Subgoal 2:") {
+				if (!strings.Contains(p.Explanation, "Subobjetivo 2:") && !strings.Contains(p.Explanation, "Meta 2:")) {
 					t.Errorf("concept %s missing Subgoal 2 at diff %.2f: %s", id, diff, p.Explanation)
 				}
-				if !strings.Contains(p.Explanation, "Subgoal 3:") {
+				if (!strings.Contains(p.Explanation, "Subobjetivo 3:") && !strings.Contains(p.Explanation, "Meta 3:")) {
 					t.Errorf("concept %s missing Subgoal 3 at diff %.2f: %s", id, diff, p.Explanation)
 				}
 			}

@@ -10,7 +10,7 @@ import (
 )
 
 func TestTurningPointsLeastDegreeMatchesAnswer(t *testing.T) {
-	pattern := regexp.MustCompile(`exactly ([0-9]+) turning points`)
+	pattern := regexp.MustCompile(`exatamente ([0-9]+) pontos de extremo`)
 	for i := 0; i < 300; i++ {
 		p := (&turningPointsGen{}).Generate(generator.GeneratorContext{KPOrdinal: 3})
 		m := pattern.FindStringSubmatch(p.Question)
@@ -25,7 +25,7 @@ func TestTurningPointsLeastDegreeMatchesAnswer(t *testing.T) {
 		if p.Answer != want {
 			t.Fatalf("%d turning points should need degree %s, got answer %s: %q", turns, want, p.Answer, p.Question)
 		}
-		if !strings.Contains(p.Explanation, "at least "+want) {
+		if !strings.Contains(p.Explanation, "no mínimo "+want) {
 			t.Fatalf("explanation does not state the least degree %s: %q", want, p.Explanation)
 		}
 	}

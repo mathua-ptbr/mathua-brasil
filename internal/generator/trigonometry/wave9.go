@@ -97,7 +97,7 @@ func (g *w9TrigGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	case "tangent_triple":
 		return w9TangentTriple(kp)
 	}
-	return generator.Problem{Question: "What is 2 + 2? (enter a number)", Answer: "4", Explanation: "2 + 2 = 4."}
+	return generator.Problem{Question: "Quanto é 2 + 2? (digite um número)", Answer: "4", Explanation: "2 + 2 = 4."}
 }
 
 func w9P(o int, q, a, ex string, f map[string]string) generator.Problem {
@@ -131,25 +131,25 @@ func w9Factoring(kp int) generator.Problem {
 		f := map[string]string{}
 		w9I(f, "N", n)
 		return w9P(kp,
-			fmt.Sprintf("The equation (sin x)(cos x) = 0 is solved on [0, %d degrees). How many solutions are there? (enter a number)", 360*n),
+			fmt.Sprintf("A equação (sen x)(cos x) = 0 é resolvida em [0, %d graus). Quantas soluções existem? (digite um número)", 360*n),
 			strconv.Itoa(4*n),
-			fmt.Sprintf("sin x = 0 gives %d solutions and cos x = 0 gives %d more, for %d in total.", 2*n, 2*n, 4*n), f)
+			fmt.Sprintf("sen x = 0 dá %d soluções e cos x = 0 dá mais %d, totalizando %d.", 2*n, 2*n, 4*n), f)
 	case 2:
 		n := w9R(5, 20)
 		f := map[string]string{}
 		w9I(f, "N", n)
 		return w9P(kp,
-			fmt.Sprintf("The equation (tan x)(sin x) = 0 is solved on [0, %d degrees). How many solutions are there? (enter a number)", 360*n),
+			fmt.Sprintf("A equação (tg x)(sen x) = 0 é resolvida em [0, %d graus). Quantas soluções existem? (digite um número)", 360*n),
 			strconv.Itoa(2*n),
-			fmt.Sprintf("Both factors vanish at the same points, 0 and 180 degrees in each turn, so there are %d solutions.", 2*n), f)
+			fmt.Sprintf("Ambos os fatores se anulam nos mesmos pontos, 0 e 180 graus em cada volta, então há %d soluções.", 2*n), f)
 	default:
 		n := w9R(5, 20)
 		f := map[string]string{}
 		w9I(f, "N", n)
 		return w9P(kp,
-			fmt.Sprintf("The equation (sin x - 1)(cos x - 1) = 0 is solved on [0, %d degrees). How many solutions are there? (enter a number)", 360*n),
+			fmt.Sprintf("A equação (sen x - 1)(cos x - 1) = 0 é resolvida em [0, %d graus). Quantas soluções existem? (digite um número)", 360*n),
 			strconv.Itoa(n),
-			fmt.Sprintf("sin x = 1 and cos x = 1 coincide at the start of each turn, so the %d turns give %d solutions.", n, n), f)
+			fmt.Sprintf("sen x = 1 e cos x = 1 coincidem no início de cada volta, então as %d voltas dão %d soluções.", n, n), f)
 	}
 }
 
@@ -167,19 +167,19 @@ func w9Reciprocal(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		return w9P(kp,
-			fmt.Sprintf("If sec(theta) = %d/%d, what is the numerator of cos(theta) in lowest terms? (enter a number)", h, a),
+			fmt.Sprintf("Se sec(theta) = %d/%d, qual é o numerador de cos(theta) na forma irredutível? (digite um número)", h, a),
 			strconv.Itoa(a),
-			fmt.Sprintf("cos(theta) = 1/sec(theta) = %d/%d, so the numerator is %d.", a, h, a), f)
+			fmt.Sprintf("cos(theta) = 1/sec(theta) = %d/%d, então o numerador é %d.", a, h, a), f)
 	case 2:
 		return w9P(kp,
-			fmt.Sprintf("If csc(theta) = %d/%d, what is the numerator of sin(theta) in lowest terms? (enter a number)", h, b),
+			fmt.Sprintf("Se cossec(theta) = %d/%d, qual é o numerador de sen(theta) na forma irredutível? (digite um número)", h, b),
 			strconv.Itoa(b),
-			fmt.Sprintf("sin(theta) = 1/csc(theta) = %d/%d, so the numerator is %d.", b, h, b), f)
+			fmt.Sprintf("sen(theta) = 1/cossec(theta) = %d/%d, então o numerador é %d.", b, h, b), f)
 	default:
 		return w9P(kp,
-			fmt.Sprintf("If cot(theta) = %d/%d, what is the numerator of tan(theta) in lowest terms? (enter a number)", a, b),
+			fmt.Sprintf("Se cotg(theta) = %d/%d, qual é o numerador de tg(theta) na forma irredutível? (digite um número)", a, b),
 			strconv.Itoa(b),
-			fmt.Sprintf("tan(theta) = 1/cot(theta) = %d/%d, so the numerator is %d.", b, a, b), f)
+			fmt.Sprintf("tg(theta) = 1/cotg(theta) = %d/%d, então o numerador é %d.", b, a, b), f)
 	}
 }
 
@@ -192,19 +192,19 @@ func w9MixedAngles(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		return w9P(kp,
-			fmt.Sprintf("How many solutions does sin(%dx) = 0 have on [0, %d degrees)? (enter a number)", m, 360*n),
+			fmt.Sprintf("Quantas soluções tem sen(%dx) = 0 em [0, %d graus)? (digite um número)", m, 360*n),
 			strconv.Itoa(2*m*n),
-			fmt.Sprintf("sin(%dx) = 0 when %dx = 180k, so x = 180k/%d. There are %d such points.", m, m, m, 2*m*n), f)
+			fmt.Sprintf("sen(%dx) = 0 quando %dx = 180k, então x = 180k/%d. Há %d desses pontos.", m, m, m, 2*m*n), f)
 	case 2:
 		return w9P(kp,
-			fmt.Sprintf("How many solutions does cos(%dx) = 0 have on [0, %d degrees)? (enter a number)", m, 360*n),
+			fmt.Sprintf("Quantas soluções tem cos(%dx) = 0 em [0, %d graus)? (digite um número)", m, 360*n),
 			strconv.Itoa(2*m*n),
-			fmt.Sprintf("cos(%dx) = 0 when %dx = 90 + 180k, which gives %d solutions in the interval.", m, m, 2*m*n), f)
+			fmt.Sprintf("cos(%dx) = 0 quando %dx = 90 + 180k, o que dá %d soluções no intervalo.", m, m, 2*m*n), f)
 	default:
 		return w9P(kp,
-			fmt.Sprintf("How many solutions does sin(%dx) = 1 have on [0, %d degrees)? (enter a number)", m, 360*n),
+			fmt.Sprintf("Quantas soluções tem sen(%dx) = 1 em [0, %d graus)? (digite um número)", m, 360*n),
 			strconv.Itoa(m*n),
-			fmt.Sprintf("sin(%dx) = 1 when %dx = 90 + 360k, which gives %d solutions.", m, m, m*n), f)
+			fmt.Sprintf("sen(%dx) = 1 quando %dx = 90 + 360k, o que dá %d soluções.", m, m, m*n), f)
 	}
 }
 
@@ -221,9 +221,9 @@ func w9Extraneous(kp int) generator.Problem {
 	}
 	f["fn"] = fn
 	return w9P(kp,
-		fmt.Sprintf("Squaring %s x = c, with 0 < c < 1, gives %s^2 x = c^2 on [0, %d degrees). The original equation has %d solutions. How many extraneous solutions does squaring add? (enter a number)", fn, fn, 360*n, 2*n),
+		fmt.Sprintf("Elevar ao quadrado %s x = c, com 0 < c < 1, dá %s^2 x = c^2 em [0, %d graus). A equação original tem %d soluções. Quantas soluções estranhas a elevação ao quadrado acrescenta? (digite um número)", fn, fn, 360*n, 2*n),
 		strconv.Itoa(2*n),
-		fmt.Sprintf("The squared equation also admits %s x = -c, which doubles the solutions to %d; %d of those are extraneous.", fn, 4*n, 2*n), f)
+		fmt.Sprintf("A equação elevada ao quadrado também admite %s x = -c, o que dobra as soluções para %d; %d delas são estranhas.", fn, 4*n, 2*n), f)
 }
 
 func w9Absolute(kp int) generator.Problem {
@@ -233,19 +233,19 @@ func w9Absolute(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		return w9P(kp,
-			fmt.Sprintf("How many solutions does |sin x| = 1/2 have on [0, %d degrees)? (enter a number)", 360*n),
+			fmt.Sprintf("Quantas soluções tem |sen x| = 1/2 em [0, %d graus)? (digite um número)", 360*n),
 			strconv.Itoa(4*n),
-			fmt.Sprintf("Each turn contributes four solutions, so %d turns give %d.", n, 4*n), f)
+			fmt.Sprintf("Cada volta contribui com quatro soluções, então %d voltas dão %d.", n, 4*n), f)
 	case 2:
 		return w9P(kp,
-			fmt.Sprintf("How many solutions does |sin x| = 1 have on [0, %d degrees)? (enter a number)", 360*n),
+			fmt.Sprintf("Quantas soluções tem |sen x| = 1 em [0, %d graus)? (digite um número)", 360*n),
 			strconv.Itoa(2*n),
-			fmt.Sprintf("|sin x| = 1 at the top and bottom of each turn, so %d turns give %d.", n, 2*n), f)
+			fmt.Sprintf("|sen x| = 1 no topo e na base de cada volta, então %d voltas dão %d.", n, 2*n), f)
 	default:
 		return w9P(kp,
-			fmt.Sprintf("How many solutions does |tan x| = 1 have on [0, %d degrees)? (enter a number)", 180*n),
+			fmt.Sprintf("Quantas soluções tem |tg x| = 1 em [0, %d graus)? (digite um número)", 180*n),
 			strconv.Itoa(2*n),
-			fmt.Sprintf("tan x = 1 and tan x = -1 each occur once per 180 degrees, so the interval holds %d.", 2*n), f)
+			fmt.Sprintf("tg x = 1 e tg x = -1 ocorrem cada uma uma vez a cada 180 graus, então o intervalo contém %d.", 2*n), f)
 	}
 }
 
@@ -257,25 +257,25 @@ func w9HigherDerivatives(kp int) generator.Problem {
 		w9I(f, "a", a)
 		ans := -a * a * a
 		return w9P(kp,
-			fmt.Sprintf("For f(x) = sin(%dx), the third derivative at x = 0 is -a^3 with a = %d. Give f'''(0). (enter a number)", a, a),
+			fmt.Sprintf("Para f(x) = sen(%dx), a terceira derivada em x = 0 é -a^3 com a = %d. Dê f'''(0). (digite um número)", a, a),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Differentiating three times gives -%d^3 = %d.", a, ans), f)
+			fmt.Sprintf("Derivar três vezes dá -%d^3 = %d.", a, ans), f)
 	case 2:
 		a := w9R(1, 6)
 		w9I(f, "a", a)
 		ans := a * a * a * a
 		return w9P(kp,
-			fmt.Sprintf("For f(x) = cos(%dx), the fourth derivative at x = 0 is a^4 with a = %d. Give f''''(0). (enter a number)", a, a),
+			fmt.Sprintf("Para f(x) = cos(%dx), a quarta derivada em x = 0 é a^4 com a = %d. Dê f''''(0). (digite um número)", a, a),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The fourth derivative of cos(ax) is a^4 cos(ax), which is %d at zero.", ans), f)
+			fmt.Sprintf("A quarta derivada de cos(ax) é a^4 cos(ax), que é %d em zero.", ans), f)
 	default:
 		a := w9R(2, 12)
 		w9I(f, "a", a)
 		ans := 2 * a
 		return w9P(kp,
-			fmt.Sprintf("For f(x) = x sin(%dx), the second derivative at x = 0 is 2a with a = %d. Give f''(0). (enter a number)", a, a),
+			fmt.Sprintf("Para f(x) = x sen(%dx), a segunda derivada em x = 0 é 2a com a = %d. Dê f''(0). (digite um número)", a, a),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The product rule and the chain rule leave 2a, which is %d.", ans), f)
+			fmt.Sprintf("A regra do produto e a regra da cadeia deixam 2a, que é %d.", ans), f)
 	}
 }
 
@@ -289,16 +289,16 @@ func w9Taylor(kp int) generator.Problem {
 			f["want"] = "denominator"
 			ans := w9Fact(2*n + 1)
 			return w9P(kp,
-				fmt.Sprintf("The Taylor series of sin x has term x^(2n+1)/(2n+1)!. Give the denominator for n = %d. (enter a number)", n),
+				fmt.Sprintf("A série de Taylor de sen x tem termo x^(2n+1)/(2n+1)!. Dê o denominador para n = %d. (digite um número)", n),
 				strconv.Itoa(ans),
 				fmt.Sprintf("(2n+1)! = %d! = %d.", 2*n+1, ans), f)
 		}
 		f["want"] = "exponent"
 		ans := 2*n + 1
 		return w9P(kp,
-			fmt.Sprintf("The Taylor series of sin x has term x^(2n+1)/(2n+1)!. Give the exponent of x for n = %d. (enter a number)", n),
+			fmt.Sprintf("A série de Taylor de sen x tem termo x^(2n+1)/(2n+1)!. Dê o expoente de x para n = %d. (digite um número)", n),
 			strconv.Itoa(ans),
-			fmt.Sprintf("2n+1 = 2(%d) + 1 = %d, so the powers of x are odd.", n, ans), f)
+			fmt.Sprintf("2n+1 = 2(%d) + 1 = %d, então as potências de x são ímpares.", n, ans), f)
 	case 2:
 		n := w9R(1, 9)
 		w9I(f, "n", n)
@@ -306,24 +306,24 @@ func w9Taylor(kp int) generator.Problem {
 			f["want"] = "denominator"
 			ans := w9Fact(2 * n)
 			return w9P(kp,
-				fmt.Sprintf("The Taylor series of cos x has term x^(2n)/(2n)!. Give the denominator for n = %d. (enter a number)", n),
+				fmt.Sprintf("A série de Taylor de cos x tem termo x^(2n)/(2n)!. Dê o denominador para n = %d. (digite um número)", n),
 				strconv.Itoa(ans),
 				fmt.Sprintf("(2n)! = %d! = %d.", 2*n, ans), f)
 		}
 		f["want"] = "exponent"
 		ans := 2 * n
 		return w9P(kp,
-			fmt.Sprintf("The Taylor series of cos x has term x^(2n)/(2n)!. Give the exponent of x for n = %d. (enter a number)", n),
+			fmt.Sprintf("A série de Taylor de cos x tem termo x^(2n)/(2n)!. Dê o expoente de x para n = %d. (digite um número)", n),
 			strconv.Itoa(ans),
-			fmt.Sprintf("2n = 2(%d) = %d, so the powers of x are even.", n, ans), f)
+			fmt.Sprintf("2n = 2(%d) = %d, então as potências de x são pares.", n, ans), f)
 	default:
 		a := w9R(2, 20)
 		w9I(f, "a", a)
 		ans := a * a * a
 		return w9P(kp,
-			fmt.Sprintf("The coefficient of x^3 in sin(%dx) is -a^3/6 with a = %d. Give the numerator of its magnitude. (enter a number)", a, a),
+			fmt.Sprintf("O coeficiente de x^3 em sen(%dx) é -a^3/6 com a = %d. Dê o numerador do seu módulo. (digite um número)", a, a),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The magnitude is %d^3/6, so the numerator is %d.", a, ans), f)
+			fmt.Sprintf("O módulo é %d^3/6, então o numerador é %d.", a, ans), f)
 	}
 }
 
@@ -345,15 +345,15 @@ func w9PowerIntegrals(kp int) generator.Problem {
 		// The odd case contributes no factor of pi/2, and the value is
 		// (n-1)!!/n!!: the double factorial of n-1 is the numerator.
 		return w9P(kp,
-			fmt.Sprintf("For odd n, the integral from 0 to pi/2 of sin^n x dx equals (n-1)!!/n!!. Give the numerator (n-1)!! for n = %d. (enter a number)", n),
+			fmt.Sprintf("Para n ímpar, a integral de 0 a pi/2 de sen^n x dx é igual a (n-1)!!/n!!. Dê o numerador (n-1)!! para n = %d. (digite um número)", n),
 			strconv.Itoa(ans),
-			fmt.Sprintf("(%d-1)!! = %d, and the denominator n!! is %d, so the integral is %d/%d.", n, ans, w9DoubleFact(n), ans, w9DoubleFact(n)), f)
+			fmt.Sprintf("(%d-1)!! = %d, e o denominador n!! é %d, então a integral é %d/%d.", n, ans, w9DoubleFact(n), ans, w9DoubleFact(n)), f)
 	case 2:
 		n := 2 + 2*rand.Intn(15)
 		w9I(f, "n", n)
 		ans := w9DoubleFact(n)
 		return w9P(kp,
-			fmt.Sprintf("For even n, the integral from 0 to pi/2 of sin^n x dx equals ((n-1)!!/n!!)(pi/2). Give the denominator n!! for n = %d. (enter a number)", n),
+			fmt.Sprintf("Para n par, a integral de 0 a pi/2 de sen^n x dx é igual a ((n-1)!!/n!!)(pi/2). Dê o denominador n!! para n = %d. (digite um número)", n),
 			strconv.Itoa(ans),
 			fmt.Sprintf("%d!! = %d.", n, ans), f)
 	default:
@@ -366,9 +366,9 @@ func w9PowerIntegrals(kp int) generator.Problem {
 		d := gcd(rawNum, rawDen)
 		ans := rawNum / d
 		return w9P(kp,
-			fmt.Sprintf("With I_n the integral from 0 to pi/2 of sin^n x dx, I_n = ((n-1)/n) I_(n-2). Give the numerator of the rational factor of I_%d after reducing the product of all factors. (enter a number)", n),
+			fmt.Sprintf("Sendo I_n a integral de 0 a pi/2 de sen^n x dx, I_n = ((n-1)/n) I_(n-2). Dê o numerador do fator racional de I_%d após reduzir o produto de todos os fatores. (digite um número)", n),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The rational factor of I_%d is %d/%d, which reduces to %d/%d, so the numerator is %d.", n, rawNum, rawDen, rawNum/d, rawDen/d, ans), f)
+			fmt.Sprintf("O fator racional de I_%d é %d/%d, que se reduz a %d/%d, então o numerador é %d.", n, rawNum, rawDen, rawNum/d, rawDen/d, ans), f)
 	}
 }
 
@@ -381,15 +381,15 @@ func w9Damping(kp int) generator.Problem {
 		w9I(f, "h", h)
 		w9I(f, "m", m)
 		return w9P(kp,
-			fmt.Sprintf("A damped wave loses half its amplitude every %d seconds. How many half-lives pass in %d seconds? (enter a number)", h, h*m),
+			fmt.Sprintf("Uma onda amortecida perde metade de sua amplitude a cada %d segundos. Quantas meias-vidas passam em %d segundos? (digite um número)", h, h*m),
 			strconv.Itoa(m),
-			fmt.Sprintf("%d seconds divided by the %d second half-life is %d.", h*m, h, m), f)
+			fmt.Sprintf("%d segundos divididos pela meia-vida de %d segundos é %d.", h*m, h, m), f)
 	case 2:
 		m := w9R(2, 8)
 		w9I(f, "m", m)
 		ans := 1 << m
 		return w9P(kp,
-			fmt.Sprintf("After m half-lives the amplitude is A/2^m. Give the denominator when m = %d. (enter a number)", m),
+			fmt.Sprintf("Após m meias-vidas a amplitude é A/2^m. Dê o denominador quando m = %d. (digite um número)", m),
 			strconv.Itoa(ans),
 			fmt.Sprintf("2^%d = %d.", m, ans), f)
 	default:
@@ -399,9 +399,9 @@ func w9Damping(kp int) generator.Problem {
 		w9I(f, "t", t)
 		ans := k * t
 		return w9P(kp,
-			fmt.Sprintf("A damped envelope is e^(-kt). Give the exponent at t = %d when k = %d. (enter a number)", t, k),
+			fmt.Sprintf("Uma envoltória amortecida é e^(-kt). Dê o expoente em t = %d quando k = %d. (digite um número)", t, k),
 			strconv.Itoa(ans),
-			fmt.Sprintf("kt = %d times %d = %d.", k, t, ans), f)
+			fmt.Sprintf("kt = %d vezes %d = %d.", k, t, ans), f)
 	}
 }
 
@@ -415,21 +415,21 @@ func w9Envelope(kp int) generator.Problem {
 	case 1:
 		ans := a + b
 		return w9P(kp,
-			fmt.Sprintf("A wave has envelope A(t) = %d + %d cos t. Give its maximum. (enter a number)", a, b),
+			fmt.Sprintf("Uma onda tem envoltória A(t) = %d + %d cos t. Dê seu máximo. (digite um número)", a, b),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The maximum of cos t is 1, so the maximum is %d + %d = %d.", a, b, ans), f)
+			fmt.Sprintf("O máximo de cos t é 1, então o máximo é %d + %d = %d.", a, b, ans), f)
 	case 2:
 		ans := a - b
 		return w9P(kp,
-			fmt.Sprintf("A wave has envelope A(t) = %d + %d cos t. Give its minimum. (enter a number)", a, b),
+			fmt.Sprintf("Uma onda tem envoltória A(t) = %d + %d cos t. Dê seu mínimo. (digite um número)", a, b),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The minimum of cos t is -1, so the minimum is %d - %d = %d.", a, b, ans), f)
+			fmt.Sprintf("O mínimo de cos t é -1, então o mínimo é %d - %d = %d.", a, b, ans), f)
 	default:
 		ans := 2 * b
 		return w9P(kp,
-			fmt.Sprintf("A wave has envelope A(t) = %d + %d cos t. Give the spread between its maximum and minimum. (enter a number)", a, b),
+			fmt.Sprintf("Uma onda tem envoltória A(t) = %d + %d cos t. Dê a diferença entre seu máximo e seu mínimo. (digite um número)", a, b),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The spread is (a+b) - (a-b) = 2b = %d.", ans), f)
+			fmt.Sprintf("A diferença é (a+b) - (a-b) = 2b = %d.", ans), f)
 	}
 }
 
@@ -442,9 +442,9 @@ func w9Beats(kp int) generator.Problem {
 		w9I(f, "f1", f1)
 		w9I(f, "f2", f1+d)
 		return w9P(kp,
-			fmt.Sprintf("Two tones of %d Hz and %d Hz sound together. Give the beat frequency in Hz. (enter a number)", f1, f1+d),
+			fmt.Sprintf("Dois tons de %d Hz e %d Hz soam juntos. Dê a frequência de batimento em Hz. (digite um número)", f1, f1+d),
 			strconv.Itoa(d),
-			fmt.Sprintf("The beat frequency is the difference, %d Hz.", d), f)
+			fmt.Sprintf("A frequência de batimento é a diferença, %d Hz.", d), f)
 	case 2:
 		rate := w9R(2, 12)
 		secs := w9R(2, 10)
@@ -452,9 +452,9 @@ func w9Beats(kp int) generator.Problem {
 		w9I(f, "m", secs)
 		ans := rate * secs
 		return w9P(kp,
-			fmt.Sprintf("A beat frequency of %d Hz lasts for %d seconds. How many beats occur? (enter a number)", rate, secs),
+			fmt.Sprintf("Uma frequência de batimento de %d Hz dura %d segundos. Quantos batimentos ocorrem? (digite um número)", rate, secs),
 			strconv.Itoa(ans),
-			fmt.Sprintf("%d beats per second times %d seconds is %d.", rate, secs, ans), f)
+			fmt.Sprintf("%d batimentos por segundo vezes %d segundos é %d.", rate, secs, ans), f)
 	default:
 		base := w9R(300, 500)
 		d := w9R(2, 9)
@@ -462,9 +462,9 @@ func w9Beats(kp int) generator.Problem {
 		w9I(f, "f2", base+d)
 		ans := 10 * d
 		return w9P(kp,
-			fmt.Sprintf("Two tones of %d Hz and %d Hz sound together for 10 seconds. How many beats occur? (enter a number)", base, base+d),
+			fmt.Sprintf("Dois tons de %d Hz e %d Hz soam juntos por 10 segundos. Quantos batimentos ocorrem? (digite um número)", base, base+d),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The beat frequency is %d Hz, so 10 seconds hold %d beats.", d, ans), f)
+			fmt.Sprintf("A frequência de batimento é %d Hz, então 10 segundos contêm %d batimentos.", d, ans), f)
 	}
 }
 
@@ -484,21 +484,21 @@ func w9Catenary(kp int) generator.Problem {
 	case 1:
 		ans := int(math.Round(float64(a) * math.Cosh(1)))
 		return w9P(kp,
-			fmt.Sprintf("A chain hangs as y = %d cosh(x/%d). Give its height at x = %d, rounded to the nearest unit. (enter a number)", a, a, a),
+			fmt.Sprintf("Uma corrente pende como y = %d cosh(x/%d). Dê sua altura em x = %d, arredondada para a unidade mais próxima. (digite um número)", a, a, a),
 			strconv.Itoa(ans),
-			fmt.Sprintf("y = %d cosh(1) = %.3f, which rounds to %d.", a, float64(a)*math.Cosh(1), ans), f)
+			fmt.Sprintf("y = %d cosh(1) = %.3f, que arredonda para %d.", a, float64(a)*math.Cosh(1), ans), f)
 	case 2:
 		ans := int(math.Round(float64(a) * math.Cosh(0.5)))
 		return w9P(kp,
-			fmt.Sprintf("A chain hangs as y = %d cosh(x/%d). Give its height at x = %d/2, rounded to the nearest unit. (enter a number)", a, a, a),
+			fmt.Sprintf("Uma corrente pende como y = %d cosh(x/%d). Dê sua altura em x = %d/2, arredondada para a unidade mais próxima. (digite um número)", a, a, a),
 			strconv.Itoa(ans),
-			fmt.Sprintf("y = %d cosh(0.5) = %.3f, which rounds to %d.", a, float64(a)*math.Cosh(0.5), ans), f)
+			fmt.Sprintf("y = %d cosh(0.5) = %.3f, que arredonda para %d.", a, float64(a)*math.Cosh(0.5), ans), f)
 	default:
 		ans := int(math.Round(2 * float64(a) * math.Sinh(1)))
 		return w9P(kp,
-			fmt.Sprintf("The arc length of y = %d cosh(x/%d) from x = -%d to x = %d is 2a sinh(1). Give the length rounded to the nearest unit. (enter a number)", a, a, a, a),
+			fmt.Sprintf("O comprimento de arco de y = %d cosh(x/%d) de x = -%d a x = %d é 2a senh(1). Dê o comprimento arredondado para a unidade mais próxima. (digite um número)", a, a, a, a),
 			strconv.Itoa(ans),
-			fmt.Sprintf("2 times %d times sinh(1) is %.3f, which rounds to %d.", a, 2*float64(a)*math.Sinh(1), ans), f)
+			fmt.Sprintf("2 vezes %d vezes senh(1) é %.3f, que arredonda para %d.", a, 2*float64(a)*math.Sinh(1), ans), f)
 	}
 }
 
@@ -510,23 +510,23 @@ func w9Gudermannian(kp int) generator.Problem {
 	case 1:
 		ans := int(math.Round(math.Sinh(float64(x))))
 		return w9P(kp,
-			fmt.Sprintf("The Gudermannian angle satisfies tan(gd x) = sinh x. Give sinh %d rounded to the nearest integer. (enter a number)", x),
+			fmt.Sprintf("O ângulo de Gudermann satisfaz tan(gd x) = senh x. Dê senh %d arredondado para o inteiro mais próximo. (digite um número)", x),
 			strconv.Itoa(ans),
-			fmt.Sprintf("sinh %d is about %.3f, which rounds to %d.", x, math.Sinh(float64(x)), ans), f)
+			fmt.Sprintf("senh %d é aproximadamente %.3f, que arredonda para %d.", x, math.Sinh(float64(x)), ans), f)
 	case 2:
 		gd := 2*math.Atan(math.Exp(float64(x))) - math.Pi/2
 		ans := w9Degrees(gd)
 		return w9P(kp,
-			fmt.Sprintf("Give the Gudermannian angle gd(%d) in degrees, rounded to the nearest degree. (enter a number)", x),
+			fmt.Sprintf("Dê o ângulo de Gudermann gd(%d) em graus, arredondado para o grau mais próximo. (digite um número)", x),
 			strconv.Itoa(ans),
-			fmt.Sprintf("gd(%d) is about %d degrees.", x, ans), f)
+			fmt.Sprintf("gd(%d) é aproximadamente %d graus.", x, ans), f)
 	default:
 		k := w9R(2, 12)
 		w9I(f, "x", k)
 		return w9P(kp,
-			fmt.Sprintf("If sinh x = %d, what is tan(gd x)? (enter a number)", k),
+			fmt.Sprintf("Se senh x = %d, qual é tan(gd x)? (digite um número)", k),
 			strconv.Itoa(k),
-			fmt.Sprintf("tan(gd x) equals sinh x, so the answer is %d.", k), f)
+			fmt.Sprintf("tan(gd x) é igual a senh x, então a resposta é %d.", k), f)
 	}
 }
 
@@ -542,9 +542,9 @@ func w9HyperbolicAddition(kp int) generator.Problem {
 		w9I(f, "c2", two[1])
 		ans := one[0]*two[1] + one[1]*two[0]
 		return w9P(kp,
-			fmt.Sprintf("If sinh x = %d, cosh x = %d, sinh y = %d and cosh y = %d, give sinh(x+y). (enter a number)", one[0], one[1], two[0], two[1]),
+			fmt.Sprintf("Se senh x = %d, cosh x = %d, senh y = %d e cosh y = %d, dê senh(x+y). (digite um número)", one[0], one[1], two[0], two[1]),
 			strconv.Itoa(ans),
-			fmt.Sprintf("sinh(x+y) = sinh x cosh y + cosh x sinh y = %d.", ans), f)
+			fmt.Sprintf("senh(x+y) = senh x cosh y + cosh x senh y = %d.", ans), f)
 	}
 	t := triples[rand.Intn(len(triples))]
 	f := map[string]string{}
@@ -553,15 +553,15 @@ func w9HyperbolicAddition(kp int) generator.Problem {
 	if kp == 1 {
 		ans := 2 * t[0] * t[1]
 		return w9P(kp,
-			fmt.Sprintf("If sinh x = %d and cosh x = %d, give sinh(2x). (enter a number)", t[0], t[1]),
+			fmt.Sprintf("Se senh x = %d e cosh x = %d, dê senh(2x). (digite um número)", t[0], t[1]),
 			strconv.Itoa(ans),
-			fmt.Sprintf("sinh(2x) = 2 sinh x cosh x = %d.", ans), f)
+			fmt.Sprintf("senh(2x) = 2 senh x cosh x = %d.", ans), f)
 	}
 	ans := t[0]*t[0] + t[1]*t[1]
 	return w9P(kp,
-		fmt.Sprintf("If sinh x = %d and cosh x = %d, give cosh(2x). (enter a number)", t[0], t[1]),
+		fmt.Sprintf("Se senh x = %d e cosh x = %d, dê cosh(2x). (digite um número)", t[0], t[1]),
 		strconv.Itoa(ans),
-		fmt.Sprintf("cosh(2x) = cosh^2 x + sinh^2 x = %d.", ans), f)
+		fmt.Sprintf("cosh(2x) = cosh^2 x + senh^2 x = %d.", ans), f)
 }
 
 func w9HyperbolicIntegral(kp int) generator.Problem {
@@ -572,22 +572,22 @@ func w9HyperbolicIntegral(kp int) generator.Problem {
 	case 1:
 		ans := int(math.Round(math.Sinh(float64(a))))
 		return w9P(kp,
-			fmt.Sprintf("The integral from 0 to %d of cosh x dx equals sinh %d. Give its value rounded to the nearest integer. (enter a number)", a, a),
+			fmt.Sprintf("A integral de 0 a %d de cosh x dx é igual a senh %d. Dê seu valor arredondado para o inteiro mais próximo. (digite um número)", a, a),
 			strconv.Itoa(ans),
-			fmt.Sprintf("sinh %d is about %.3f, which rounds to %d.", a, math.Sinh(float64(a)), ans), f)
+			fmt.Sprintf("senh %d é aproximadamente %.3f, que arredonda para %d.", a, math.Sinh(float64(a)), ans), f)
 	case 2:
 		ans := int(math.Round(math.Cosh(float64(a)) - 1))
 		return w9P(kp,
-			fmt.Sprintf("The integral from 0 to %d of sinh x dx equals cosh %d - 1. Give its value rounded to the nearest integer. (enter a number)", a, a),
+			fmt.Sprintf("A integral de 0 a %d de senh x dx é igual a cosh %d - 1. Dê seu valor arredondado para o inteiro mais próximo. (digite um número)", a, a),
 			strconv.Itoa(ans),
-			fmt.Sprintf("cosh %d - 1 is about %.3f, which rounds to %d.", a, math.Cosh(float64(a))-1, ans), f)
+			fmt.Sprintf("cosh %d - 1 é aproximadamente %.3f, que arredonda para %d.", a, math.Cosh(float64(a))-1, ans), f)
 	default:
 		k := w9R(2, 12)
 		w9I(f, "a", k)
 		return w9P(kp,
-			fmt.Sprintf("The integral of sinh(%dx) dx is cosh(%dx)/%d + C. Give the denominator. (enter a number)", k, k, k),
+			fmt.Sprintf("A integral de senh(%dx) dx é cosh(%dx)/%d + C. Dê o denominador. (digite um número)", k, k, k),
 			strconv.Itoa(k),
-			fmt.Sprintf("The chain rule divides by %d, so the denominator is %d.", k, k), f)
+			fmt.Sprintf("A regra da cadeia divide por %d, então o denominador é %d.", k, k), f)
 	}
 }
 
@@ -601,7 +601,7 @@ func w9SphericalRight(kp int) generator.Problem {
 		w9I(f, "B", b)
 		ans := a + b
 		return w9P(kp,
-			fmt.Sprintf("A right spherical triangle has angles A = %d degrees and B = %d degrees besides the right angle. Give A+B in degrees. (enter a number)", a, b),
+			fmt.Sprintf("Um triângulo esférico retângulo tem ângulos A = %d graus e B = %d graus além do ângulo reto. Dê A+B em graus. (digite um número)", a, b),
 			strconv.Itoa(ans),
 			fmt.Sprintf("%d + %d = %d.", a, b, ans), f)
 	case 2:
@@ -612,9 +612,9 @@ func w9SphericalRight(kp int) generator.Problem {
 		c := math.Acos(math.Cos(float64(a)*math.Pi/180) * math.Cos(float64(b)*math.Pi/180))
 		ans := w9Degrees(c)
 		return w9P(kp,
-			fmt.Sprintf("In a right spherical triangle, cos c = cos a cos b. Give the hypotenuse c in degrees for a = %d and b = %d, rounded to the nearest degree. (enter a number)", a, b),
+			fmt.Sprintf("Em um triângulo esférico retângulo, cos c = cos a cos b. Dê a hipotenusa c em graus para a = %d e b = %d, arredondada para o grau mais próximo. (digite um número)", a, b),
 			strconv.Itoa(ans),
-			fmt.Sprintf("cos c is about %.3f, so c is about %d degrees.", math.Cos(c), ans), f)
+			fmt.Sprintf("cos c é aproximadamente %.3f, então c é aproximadamente %d graus.", math.Cos(c), ans), f)
 	default:
 		a := w9R(30, 70)
 		b := w9R(30, 80)
@@ -623,9 +623,9 @@ func w9SphericalRight(kp int) generator.Problem {
 		val := math.Cos(float64(a)*math.Pi/180) * math.Sin(float64(b)*math.Pi/180)
 		ans := w9Degrees(math.Acos(val))
 		return w9P(kp,
-			fmt.Sprintf("In a right spherical triangle, cos A = cos a sin B. Give A in degrees for a = %d and B = %d, rounded to the nearest degree. (enter a number)", a, b),
+			fmt.Sprintf("Em um triângulo esférico retângulo, cos A = cos a sen B. Dê A em graus para a = %d e B = %d, arredondado para o grau mais próximo. (digite um número)", a, b),
 			strconv.Itoa(ans),
-			fmt.Sprintf("cos A is about %.3f, so A is about %d degrees.", val, ans), f)
+			fmt.Sprintf("cos A é aproximadamente %.3f, então A é aproximadamente %d graus.", val, ans), f)
 	}
 }
 
@@ -637,7 +637,7 @@ func w9SphericalPolar(kp int) generator.Problem {
 		w9I(f, "a", a)
 		ans := 180 - a
 		return w9P(kp,
-			fmt.Sprintf("The polar triangle of a spherical triangle has angle 180 - a opposite the side a. Give that angle for a = %d degrees. (enter a number)", a),
+			fmt.Sprintf("O triângulo polar de um triângulo esférico tem ângulo 180 - a oposto ao lado a. Dê esse ângulo para a = %d graus. (digite um número)", a),
 			strconv.Itoa(ans),
 			fmt.Sprintf("180 - %d = %d.", a, ans), f)
 	case 2:
@@ -645,7 +645,7 @@ func w9SphericalPolar(kp int) generator.Problem {
 		w9I(f, "A", a)
 		ans := 180 - a
 		return w9P(kp,
-			fmt.Sprintf("The polar triangle has side 180 - A opposite the angle A. Give that side for A = %d degrees. (enter a number)", a),
+			fmt.Sprintf("O triângulo polar tem lado 180 - A oposto ao ângulo A. Dê esse lado para A = %d graus. (digite um número)", a),
 			strconv.Itoa(ans),
 			fmt.Sprintf("180 - %d = %d.", a, ans), f)
 	default:
@@ -657,7 +657,7 @@ func w9SphericalPolar(kp int) generator.Problem {
 		w9I(f, "C", c)
 		ans := 540 - (a + b + c)
 		return w9P(kp,
-			fmt.Sprintf("A spherical triangle has angles %d, %d and %d degrees. Its polar triangle has sides 180-A, 180-B and 180-C. Give the sum of those three sides in degrees. (enter a number)", a, b, c),
+			fmt.Sprintf("Um triângulo esférico tem ângulos %d, %d e %d graus. Seu triângulo polar tem lados 180-A, 180-B e 180-C. Dê a soma desses três lados em graus. (digite um número)", a, b, c),
 			strconv.Itoa(ans),
 			fmt.Sprintf("540 - (%d + %d + %d) = %d.", a, b, c, ans), f)
 	}
@@ -673,9 +673,9 @@ func w9SphericalPolygon(kp int) generator.Problem {
 		w9I(f, "A", a)
 		ans := n*a - (n-2)*180
 		return w9P(kp,
-			fmt.Sprintf("A spherical quadrilateral has four equal angles of %d degrees. Its excess in degrees is nA - (n-2)180 with n = 4. Give the excess. (enter a number)", a),
+			fmt.Sprintf("Um quadrilátero esférico tem quatro ângulos iguais de %d graus. Seu excesso em graus é nA - (n-2)180 com n = 4. Dê o excesso. (digite um número)", a),
 			strconv.Itoa(ans),
-			fmt.Sprintf("4 times %d minus 360 is %d.", a, ans), f)
+			fmt.Sprintf("4 vezes %d menos 360 é %d.", a, ans), f)
 	case 2:
 		n := 5
 		a := w9R(115, 140)
@@ -683,9 +683,9 @@ func w9SphericalPolygon(kp int) generator.Problem {
 		w9I(f, "A", a)
 		ans := n*a - (n-2)*180
 		return w9P(kp,
-			fmt.Sprintf("A spherical pentagon has five equal angles of %d degrees. Its excess in degrees is nA - (n-2)180 with n = 5. Give the excess. (enter a number)", a),
+			fmt.Sprintf("Um pentágono esférico tem cinco ângulos iguais de %d graus. Seu excesso em graus é nA - (n-2)180 com n = 5. Dê o excesso. (digite um número)", a),
 			strconv.Itoa(ans),
-			fmt.Sprintf("5 times %d minus 540 is %d.", a, ans), f)
+			fmt.Sprintf("5 vezes %d menos 540 é %d.", a, ans), f)
 	default:
 		n := 6
 		a := w9R(125, 150)
@@ -693,9 +693,9 @@ func w9SphericalPolygon(kp int) generator.Problem {
 		w9I(f, "A", a)
 		ans := n*a - (n-2)*180
 		return w9P(kp,
-			fmt.Sprintf("A spherical hexagon has six equal angles of %d degrees. Its excess in degrees is nA - (n-2)180 with n = 6. Give the excess. (enter a number)", a),
+			fmt.Sprintf("Um hexágono esférico tem seis ângulos iguais de %d graus. Seu excesso em graus é nA - (n-2)180 com n = 6. Dê o excesso. (digite um número)", a),
 			strconv.Itoa(ans),
-			fmt.Sprintf("6 times %d minus 720 is %d.", a, ans), f)
+			fmt.Sprintf("6 vezes %d menos 720 é %d.", a, ans), f)
 	}
 }
 
@@ -707,26 +707,26 @@ func w9Gradian(kp int) generator.Problem {
 		w9I(f, "k", k)
 		ans := 9 * k
 		return w9P(kp,
-			fmt.Sprintf("Convert %d gradians to degrees, using 100 gradians = 90 degrees. (enter a number)", 10*k),
+			fmt.Sprintf("Converta %d grados para graus, usando 100 grados = 90 graus. (digite um número)", 10*k),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Each 10 gradians is 9 degrees, so %d gradians is %d degrees.", 10*k, ans), f)
+			fmt.Sprintf("Cada 10 grados é 9 graus, então %d grados é %d graus.", 10*k, ans), f)
 	case 2:
 		k := w9R(1, 15)
 		w9I(f, "k", k)
 		ans := 10 * k
 		return w9P(kp,
-			fmt.Sprintf("Convert %d degrees to gradians, using 90 degrees = 100 gradians. (enter a number)", 9*k),
+			fmt.Sprintf("Converta %d graus para grados, usando 90 graus = 100 grados. (digite um número)", 9*k),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Each 9 degrees is 10 gradians, so %d degrees is %d gradians.", 9*k, ans), f)
+			fmt.Sprintf("Cada 9 graus é 10 grados, então %d graus é %d grados.", 9*k, ans), f)
 	default:
 		k := w9R(1, 6)
 		w9I(f, "k", k)
 		deg := 45 * k
 		ans := 10 * deg / 9
 		return w9P(kp,
-			fmt.Sprintf("Convert %d degrees to gradians. (enter a number)", deg),
+			fmt.Sprintf("Converta %d graus para grados. (digite um número)", deg),
 			strconv.Itoa(ans),
-			fmt.Sprintf("%d times 10/9 is %d gradians.", deg, ans), f)
+			fmt.Sprintf("%d vezes 10/9 é %d grados.", deg, ans), f)
 	}
 }
 
@@ -738,24 +738,24 @@ func w9Signed(kp int) generator.Problem {
 		w9I(f, "k", k)
 		ans := 360 - k
 		return w9P(kp,
-			fmt.Sprintf("An angle measures -%d degrees. Give its positive coterminal angle in [0, 360). (enter a number)", k),
+			fmt.Sprintf("Um ângulo mede -%d graus. Dê seu ângulo côngruo positivo em [0, 360). (digite um número)", k),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Add one full turn: 360 - %d = %d.", k, ans), f)
+			fmt.Sprintf("Adicione uma volta completa: 360 - %d = %d.", k, ans), f)
 	case 2:
 		k := w9R(1, 35) * 10
 		w9I(f, "k", k)
 		return w9P(kp,
-			fmt.Sprintf("A clockwise rotation of %d degrees has signed measure -k. Give the magnitude k. (enter a number)", k),
+			fmt.Sprintf("Uma rotação no sentido horário de %d graus tem medida com sinal -k. Dê o módulo k. (digite um número)", k),
 			strconv.Itoa(k),
-			fmt.Sprintf("The magnitude is %d degrees.", k), f)
+			fmt.Sprintf("O módulo é %d graus.", k), f)
 	default:
 		k := w9R(37, 100) * 10
 		w9I(f, "k", k)
 		ans := (360 - k%360) % 360
 		return w9P(kp,
-			fmt.Sprintf("An angle measures -%d degrees. Give its smallest positive coterminal angle in [0, 360). (enter a number)", k),
+			fmt.Sprintf("Um ângulo mede -%d graus. Dê seu menor ângulo côngruo positivo em [0, 360). (digite um número)", k),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Subtract whole turns and add one if needed: the result is %d degrees.", ans), f)
+			fmt.Sprintf("Subtraia voltas completas e adicione uma se necessário: o resultado é %d graus.", ans), f)
 	}
 }
 
@@ -767,7 +767,7 @@ func w9Conditional(kp int) generator.Problem {
 		w9I(f, "A", a)
 		ans := 90 - a
 		return w9P(kp,
-			fmt.Sprintf("If A + B = 90 degrees and A = %d degrees, give B. (enter a number)", a),
+			fmt.Sprintf("Se A + B = 90 graus e A = %d graus, dê B. (digite um número)", a),
 			strconv.Itoa(ans),
 			fmt.Sprintf("B = 90 - %d = %d.", a, ans), f)
 	case 2:
@@ -777,7 +777,7 @@ func w9Conditional(kp int) generator.Problem {
 		w9I(f, "B", b)
 		ans := 180 - a - b
 		return w9P(kp,
-			fmt.Sprintf("In a triangle A + B + C = 180 degrees. If A = %d and B = %d, give C. (enter a number)", a, b),
+			fmt.Sprintf("Em um triângulo A + B + C = 180 graus. Se A = %d e B = %d, dê C. (digite um número)", a, b),
 			strconv.Itoa(ans),
 			fmt.Sprintf("C = 180 - %d - %d = %d.", a, b, ans), f)
 	default:
@@ -785,7 +785,7 @@ func w9Conditional(kp int) generator.Problem {
 		w9I(f, "B", b)
 		ans := 90 - b
 		return w9P(kp,
-			fmt.Sprintf("If A + B = 90 degrees and B + C = 90 degrees, then A = C. Give A when B = %d degrees. (enter a number)", b),
+			fmt.Sprintf("Se A + B = 90 graus e B + C = 90 graus, então A = C. Dê A quando B = %d graus. (digite um número)", b),
 			strconv.Itoa(ans),
 			fmt.Sprintf("A = 90 - %d = %d.", b, ans), f)
 	}
@@ -799,24 +799,24 @@ func w9TangentTriple(kp int) generator.Problem {
 		w9I(f, "n", n)
 		ans := 3*n*n - 1
 		return w9P(kp,
-			fmt.Sprintf("If tan(theta) = 1/n and tan(3theta) = (3n^2-1)/(n(n^2-3)), give the numerator for n = %d. (enter a number)", n),
+			fmt.Sprintf("Se tan(theta) = 1/n e tan(3theta) = (3n^2-1)/(n(n^2-3)), dê o numerador para n = %d. (digite um número)", n),
 			strconv.Itoa(ans),
-			fmt.Sprintf("3 times %d squared minus 1 is %d.", n, ans), f)
+			fmt.Sprintf("3 vezes %d ao quadrado menos 1 é %d.", n, ans), f)
 	case 2:
 		n := w9R(2, 20)
 		w9I(f, "n", n)
 		ans := n * (n*n - 3)
 		return w9P(kp,
-			fmt.Sprintf("If tan(theta) = 1/n and tan(3theta) = (3n^2-1)/(n(n^2-3)), give the denominator for n = %d. (enter a number)", n),
+			fmt.Sprintf("Se tan(theta) = 1/n e tan(3theta) = (3n^2-1)/(n(n^2-3)), dê o denominador para n = %d. (digite um número)", n),
 			strconv.Itoa(ans),
-			fmt.Sprintf("%d times (%d squared minus 3) is %d.", n, n, ans), f)
+			fmt.Sprintf("%d vezes (%d ao quadrado menos 3) é %d.", n, n, ans), f)
 	default:
 		n := w9R(2, 20)
 		w9I(f, "n", n)
 		ans := 3*n - n*n*n
 		return w9P(kp,
-			fmt.Sprintf("If tan(theta) = n, then tan(3theta) = (3n-n^3)/(1-3n^2). Give the numerator for n = %d. (enter a number)", n),
+			fmt.Sprintf("Se tan(theta) = n, então tan(3theta) = (3n-n^3)/(1-3n^2). Dê o numerador para n = %d. (digite um número)", n),
 			strconv.Itoa(ans),
-			fmt.Sprintf("3 times %d minus %d cubed is %d.", n, n, ans), f)
+			fmt.Sprintf("3 vezes %d menos %d ao cubo é %d.", n, n, ans), f)
 	}
 }

@@ -88,11 +88,11 @@ func (g *zTestGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		xbar = mu + zVal*float64(se)
 
 		answer = strconv.FormatFloat(zVal, 'f', -1, 64)
-		qType := "a number"
+		qType := "um número"
 		if strings.Contains(answer, ".") {
-			qType = "a decimal"
+			qType = "um decimal"
 		}
-		question = fmt.Sprintf("A sample mean is %s, the null mean is %s, the population standard deviation is %s and the sample size is %d. What is the z statistic (xbar - mu)/(sigma/sqrt(n))? (enter %s)",
+		question = fmt.Sprintf("A média amostral é %s, a média nula é %s, o desvio padrão populacional é %s e o tamanho da amostra é %d. Qual é a estatística z (xbar - mu)/(sigma/sqrt(n))? (digite %s)",
 			strconv.FormatFloat(xbar, 'f', -1, 64),
 			strconv.FormatFloat(mu, 'f', -1, 64),
 			strconv.FormatFloat(sigma, 'f', -1, 64),
@@ -105,7 +105,7 @@ func (g *zTestGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		sigmaStr := strconv.FormatFloat(sigma, 'f', -1, 64)
 		nStr := strconv.Itoa(n)
 
-		reason = fmt.Sprintf("The standard error is %s/sqrt(%d) = %d, so z = (%s - %s)/%d = %s.",
+		reason = fmt.Sprintf("O erro padrão é %s/sqrt(%d) = %d, então z = (%s - %s)/%d = %s.",
 			sigmaStr,
 			n,
 			se,
@@ -153,34 +153,34 @@ func (g *tTestGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	}
 	claims := []claim{
 		{
-			question: "A sample mean is 52, the null mean is 50, the sample standard deviation is 4 and the sample size is 4. What is the t statistic (xbar - mu)/(s/sqrt(n))? (enter a number)",
+			question: "A média amostral é 52, a média nula é 50, o desvio padrão amostral é 4 e o tamanho da amostra é 4. Qual é a estatística t (xbar - mu)/(s/sqrt(n))? (digite um número)",
 			answer:   "1", xbar: 52, mu: 50, s: 4, n: 4,
-			reason: "The standard error is 4/sqrt(4) = 2, so t = (52 - 50)/2 = 1.",
+			reason: "O erro padrão é 4/sqrt(4) = 2, então t = (52 - 50)/2 = 1.",
 		},
 		{
-			question: "A sample mean is 54, the null mean is 50, the sample standard deviation is 6 and the sample size is 9. What is the t statistic (xbar - mu)/(s/sqrt(n))? (enter a number)",
+			question: "A média amostral é 54, a média nula é 50, o desvio padrão amostral é 6 e o tamanho da amostra é 9. Qual é a estatística t (xbar - mu)/(s/sqrt(n))? (digite um número)",
 			answer:   "2", xbar: 54, mu: 50, s: 6, n: 9,
-			reason: "The standard error is 6/3 = 2, so t = 4/2 = 2.",
+			reason: "O erro padrão é 6/3 = 2, então t = 4/2 = 2.",
 		},
 		{
-			question: "A sample mean is 47, the null mean is 50, the sample standard deviation is 4 and the sample size is 16. What is the t statistic (xbar - mu)/(s/sqrt(n))? (enter a number)",
+			question: "A média amostral é 47, a média nula é 50, o desvio padrão amostral é 4 e o tamanho da amostra é 16. Qual é a estatística t (xbar - mu)/(s/sqrt(n))? (digite um número)",
 			answer:   "-3", xbar: 47, mu: 50, s: 4, n: 16,
-			reason: "The standard error is 4/4 = 1, so t = -3.",
+			reason: "O erro padrão é 4/4 = 1, então t = -3.",
 		},
 		{
-			question: "A sample mean is 12, the null mean is 10, the sample standard deviation is 5 and the sample size is 25. What is the t statistic (xbar - mu)/(s/sqrt(n))? (enter a number)",
+			question: "A média amostral é 12, a média nula é 10, o desvio padrão amostral é 5 e o tamanho da amostra é 25. Qual é a estatística t (xbar - mu)/(s/sqrt(n))? (digite um número)",
 			answer:   "2", xbar: 12, mu: 10, s: 5, n: 25,
-			reason: "The standard error is 5/5 = 1, so t = 2.",
+			reason: "O erro padrão é 5/5 = 1, então t = 2.",
 		},
 		{
-			question: "A sample mean is 8, the null mean is 10, the sample standard deviation is 6 and the sample size is 9. What is the t statistic (xbar - mu)/(s/sqrt(n))? (enter a number)",
+			question: "A média amostral é 8, a média nula é 10, o desvio padrão amostral é 6 e o tamanho da amostra é 9. Qual é a estatística t (xbar - mu)/(s/sqrt(n))? (digite um número)",
 			answer:   "-1", xbar: 8, mu: 10, s: 6, n: 9,
-			reason: "The standard error is 6/3 = 2, so t = -2/2 = -1.",
+			reason: "O erro padrão é 6/3 = 2, então t = -2/2 = -1.",
 		},
 		{
-			question: "A sample mean is 21, the null mean is 20, the sample standard deviation is 4 and the sample size is 16. What is the t statistic (xbar - mu)/(s/sqrt(n))? (enter a number)",
+			question: "A média amostral é 21, a média nula é 20, o desvio padrão amostral é 4 e o tamanho da amostra é 16. Qual é a estatística t (xbar - mu)/(s/sqrt(n))? (digite um número)",
 			answer:   "1", xbar: 21, mu: 20, s: 4, n: 16,
-			reason: "The standard error is 4/4 = 1, so t = 1.",
+			reason: "O erro padrão é 4/4 = 1, então t = 1.",
 		},
 	}
 	c := claims[rand.Intn(len(claims))]
@@ -233,34 +233,34 @@ func (g *proportionSEGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	}
 	claims := []claim{
 		{
-			question: "A poll of 100 respondents gives p-hat = 0.5. What is the standard error sqrt(p-hat(1 - p-hat)/n)? (enter a decimal)",
+			question: "Uma pesquisa com 100 respondentes dá p-hat = 0.5. Qual é o erro padrão sqrt(p-hat(1 - p-hat)/n)? (digite um decimal)",
 			answer:   "0.05", p: 0.5, n: 100,
-			reason: "0.5(0.5)/100 = 0.0025, whose square root is 0.05.",
+			reason: "0.5(0.5)/100 = 0.0025, cuja raiz quadrada é 0.05.",
 		},
 		{
-			question: "A poll of 400 respondents gives p-hat = 0.5. What is the standard error sqrt(p-hat(1 - p-hat)/n)? (enter a decimal)",
+			question: "Uma pesquisa com 400 respondentes dá p-hat = 0.5. Qual é o erro padrão sqrt(p-hat(1 - p-hat)/n)? (digite um decimal)",
 			answer:   "0.025", p: 0.5, n: 400,
-			reason: "0.25/400 = 0.000625, whose square root is 0.025.",
+			reason: "0.25/400 = 0.000625, cuja raiz quadrada é 0.025.",
 		},
 		{
-			question: "A poll of 100 respondents gives p-hat = 0.2. What is the standard error sqrt(p-hat(1 - p-hat)/n)? (enter a decimal)",
+			question: "Uma pesquisa com 100 respondentes dá p-hat = 0.2. Qual é o erro padrão sqrt(p-hat(1 - p-hat)/n)? (digite um decimal)",
 			answer:   "0.04", p: 0.2, n: 100,
-			reason: "0.2(0.8)/100 = 0.0016, whose square root is 0.04.",
+			reason: "0.2(0.8)/100 = 0.0016, cuja raiz quadrada é 0.04.",
 		},
 		{
-			question: "A poll of 100 respondents gives p-hat = 0.8. What is the standard error sqrt(p-hat(1 - p-hat)/n)? (enter a decimal)",
+			question: "Uma pesquisa com 100 respondentes dá p-hat = 0.8. Qual é o erro padrão sqrt(p-hat(1 - p-hat)/n)? (digite um decimal)",
 			answer:   "0.04", p: 0.8, n: 100,
-			reason: "0.8(0.2)/100 = 0.0016, whose square root is 0.04.",
+			reason: "0.8(0.2)/100 = 0.0016, cuja raiz quadrada é 0.04.",
 		},
 		{
-			question: "A poll of 25 respondents gives p-hat = 0.2. What is the standard error sqrt(p-hat(1 - p-hat)/n)? (enter a decimal)",
+			question: "Uma pesquisa com 25 respondentes dá p-hat = 0.2. Qual é o erro padrão sqrt(p-hat(1 - p-hat)/n)? (digite um decimal)",
 			answer:   "0.08", p: 0.2, n: 25,
-			reason: "0.2(0.8)/25 = 0.0064, whose square root is 0.08.",
+			reason: "0.2(0.8)/25 = 0.0064, cuja raiz quadrada é 0.08.",
 		},
 		{
-			question: "A poll of 64 respondents gives p-hat = 0.5. What is the standard error sqrt(p-hat(1 - p-hat)/n)? (enter a decimal)",
+			question: "Uma pesquisa com 64 respondentes dá p-hat = 0.5. Qual é o erro padrão sqrt(p-hat(1 - p-hat)/n)? (digite um decimal)",
 			answer:   "0.0625", p: 0.5, n: 64,
-			reason: "0.25/64 = 0.00390625, whose square root is 0.0625.",
+			reason: "0.25/64 = 0.00390625, cuja raiz quadrada é 0.0625.",
 		},
 	}
 	c := claims[rand.Intn(len(claims))]
@@ -293,34 +293,34 @@ func (g *anovaGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	}
 	claims := []claim{
 		{
-			question: "A one-way ANOVA compares the groups 1, 3 and 3, 5 and 5, 7. What is the F statistic? (enter a number)",
+			question: "Uma ANOVA de um fator compara os grupos 1, 3 e 3, 5 e 5, 7. Qual é a estatística F? (digite um número)",
 			answer:   "4", groups: [][]int{{1, 3}, {3, 5}, {5, 7}},
-			reason: "The group means are 2, 4 and 6 with grand mean 4; SSB = 16 on 2 degrees of freedom and SSW = 6 on 3, so F = (16/2)/(6/3) = 4.",
+			reason: "As médias dos grupos são 2, 4 e 6 com média geral 4; SSB = 16 com 2 graus de liberdade e SSW = 6 com 3, então F = (16/2)/(6/3) = 4.",
 		},
 		{
-			question: "A one-way ANOVA compares the groups 2, 4 and 6, 8. What is the F statistic? (enter a number)",
+			question: "Uma ANOVA de um fator compara os grupos 2, 4 e 6, 8. Qual é a estatística F? (digite um número)",
 			answer:   "8", groups: [][]int{{2, 4}, {6, 8}},
-			reason: "The group means are 3 and 7 with grand mean 5; SSB = 16 on 1 degree of freedom and SSW = 4 on 2, so F = 16/(4/2) = 8.",
+			reason: "As médias dos grupos são 3 e 7 com média geral 5; SSB = 16 com 1 grau de liberdade e SSW = 4 com 2, então F = 16/(4/2) = 8.",
 		},
 		{
-			question: "A one-way ANOVA compares the groups 1, 2, 3 and 2, 3, 4 and 3, 4, 5. What is the F statistic? (enter a number)",
+			question: "Uma ANOVA de um fator compara os grupos 1, 2, 3 e 2, 3, 4 e 3, 4, 5. Qual é a estatística F? (digite um número)",
 			answer:   "3", groups: [][]int{{1, 2, 3}, {2, 3, 4}, {3, 4, 5}},
-			reason: "The group means are 2, 3 and 4 with grand mean 3; SSB = 6 on 2 degrees of freedom and SSW = 6 on 6, so F = 3/1 = 3.",
+			reason: "As médias dos grupos são 2, 3 e 4 com média geral 3; SSB = 6 com 2 graus de liberdade e SSW = 6 com 6, então F = 3/1 = 3.",
 		},
 		{
-			question: "A one-way ANOVA compares the groups 1, 3 and 3, 5. What is the F statistic? (enter a number)",
+			question: "Uma ANOVA de um fator compara os grupos 1, 3 e 3, 5. Qual é a estatística F? (digite um número)",
 			answer:   "2", groups: [][]int{{1, 3}, {3, 5}},
-			reason: "The group means are 2 and 4 with grand mean 3; SSB = 4 on 1 degree of freedom and SSW = 4 on 2, so F = 4/2 = 2.",
+			reason: "As médias dos grupos são 2 e 4 com média geral 3; SSB = 4 com 1 grau de liberdade e SSW = 4 com 2, então F = 4/2 = 2.",
 		},
 		{
-			question: "A one-way ANOVA compares the groups 0, 2 and 2, 4 and 4, 6. What is the F statistic? (enter a number)",
+			question: "Uma ANOVA de um fator compara os grupos 0, 2 e 2, 4 e 4, 6. Qual é a estatística F? (digite um número)",
 			answer:   "4", groups: [][]int{{0, 2}, {2, 4}, {4, 6}},
-			reason: "The group means are 1, 3 and 5 with grand mean 3; SSB = 16 on 2 degrees of freedom and SSW = 6 on 3, so F = 8/2 = 4.",
+			reason: "As médias dos grupos são 1, 3 e 5 com média geral 3; SSB = 16 com 2 graus de liberdade e SSW = 6 com 3, então F = 8/2 = 4.",
 		},
 		{
-			question: "A one-way ANOVA compares the groups 1, 5 and 3, 7. What is the F statistic? (enter a decimal)",
+			question: "Uma ANOVA de um fator compara os grupos 1, 5 e 3, 7. Qual é a estatística F? (digite um decimal)",
 			answer:   "0.5", groups: [][]int{{1, 5}, {3, 7}},
-			reason: "The group means are 3 and 5 with grand mean 4; SSB = 4 on 1 degree of freedom and SSW = 16 on 2, so F = 4/8 = 0.5.",
+			reason: "As médias dos grupos são 3 e 5 com média geral 4; SSB = 4 com 1 grau de liberdade e SSW = 16 com 2, então F = 4/8 = 0.5.",
 		},
 	}
 	c := claims[rand.Intn(len(claims))]
@@ -332,7 +332,7 @@ func (g *anovaGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		}
 		parts[i] = strings.Join(cells, ",")
 	}
-	question := fmt.Sprintf("A one-way ANOVA compares the groups %s (each semicolon separates a group). What is the F statistic? (enter a number or decimal)", strings.Join(parts, "; "))
+	question := fmt.Sprintf("Uma ANOVA de um fator compara os grupos %s (cada ponto e vírgula separa um grupo). Qual é a estatística F? (insira um número ou decimal)", strings.Join(parts, "; "))
 	return generator.Problem{
 		Question:    question,
 		Answer:      c.answer,
@@ -358,32 +358,32 @@ func (g *r2Gen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	}
 	claims := []claim{
 		{
-			question: "A regression has total sum of squares 100 and residual sum of squares 25. What is R^2 = 1 - SSE/SST? (enter a decimal)",
+			question: "Uma regressão tem soma de quadrados total 100 e soma de quadrados residual 25. Qual é R^2 = 1 - SSE/SST? (insira um decimal)",
 			answer:   "0.75", sst: 100, sse: 25,
 			reason: "1 - 25/100 = 0.75.",
 		},
 		{
-			question: "A regression has total sum of squares 80 and residual sum of squares 8. What is R^2 = 1 - SSE/SST? (enter a decimal)",
+			question: "Uma regressão tem soma de quadrados total 80 e soma de quadrados residual 8. Qual é R^2 = 1 - SSE/SST? (insira um decimal)",
 			answer:   "0.9", sst: 80, sse: 8,
 			reason: "1 - 8/80 = 0.9.",
 		},
 		{
-			question: "A regression has total sum of squares 50 and residual sum of squares 10. What is R^2 = 1 - SSE/SST? (enter a decimal)",
+			question: "Uma regressão tem soma de quadrados total 50 e soma de quadrados residual 10. Qual é R^2 = 1 - SSE/SST? (insira um decimal)",
 			answer:   "0.8", sst: 50, sse: 10,
 			reason: "1 - 10/50 = 0.8.",
 		},
 		{
-			question: "A regression has total sum of squares 200 and residual sum of squares 50. What is R^2 = 1 - SSE/SST? (enter a decimal)",
+			question: "Uma regressão tem soma de quadrados total 200 e soma de quadrados residual 50. Qual é R^2 = 1 - SSE/SST? (insira um decimal)",
 			answer:   "0.75", sst: 200, sse: 50,
 			reason: "1 - 50/200 = 0.75.",
 		},
 		{
-			question: "A regression has total sum of squares 40 and residual sum of squares 4. What is R^2 = 1 - SSE/SST? (enter a decimal)",
+			question: "Uma regressão tem soma de quadrados total 40 e soma de quadrados residual 4. Qual é R^2 = 1 - SSE/SST? (insira um decimal)",
 			answer:   "0.9", sst: 40, sse: 4,
 			reason: "1 - 4/40 = 0.9.",
 		},
 		{
-			question: "A regression has total sum of squares 25 and residual sum of squares 16. What is R^2 = 1 - SSE/SST? (enter a decimal)",
+			question: "Uma regressão tem soma de quadrados total 25 e soma de quadrados residual 16. Qual é R^2 = 1 - SSE/SST? (insira um decimal)",
 			answer:   "0.36", sst: 25, sse: 16,
 			reason: "1 - 16/25 = 0.36.",
 		},
@@ -415,34 +415,34 @@ func (g *histogramGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	}
 	claims := []claim{
 		{
-			question: "A histogram of the values 5, 12, 14, 19, 22, 25 uses bins of width 10. How many values fall in the bin [10, 20)? (enter a number)",
+			question: "Um histograma dos valores 5, 12, 14, 19, 22, 25 usa classes de largura 10. Quantos valores caem na classe [10, 20)? (insira um número)",
 			answer:   "3", values: []int{5, 12, 14, 19, 22, 25}, low: 10, high: 20,
-			reason: "The values 12, 14 and 19 lie in [10, 20); 5 is below and 22, 25 are above.",
+			reason: "Os valores 12, 14 e 19 estão em [10, 20); 5 está abaixo e 22, 25 estão acima.",
 		},
 		{
-			question: "A histogram of the values 1, 3, 5, 7, 9 uses bins of width 4. How many values fall in the bin [4, 8)? (enter a number)",
+			question: "Um histograma dos valores 1, 3, 5, 7, 9 usa classes de largura 4. Quantos valores caem na classe [4, 8)? (insira um número)",
 			answer:   "2", values: []int{1, 3, 5, 7, 9}, low: 4, high: 8,
-			reason: "The values 5 and 7 lie in [4, 8); 1, 3 are below and 9 is above.",
+			reason: "Os valores 5 e 7 estão em [4, 8); 1, 3 estão abaixo e 9 está acima.",
 		},
 		{
-			question: "A histogram of the values 15, 16, 18, 21, 23, 25 uses bins of width 5. How many values fall in the bin [15, 20)? (enter a number)",
+			question: "Um histograma dos valores 15, 16, 18, 21, 23, 25 usa classes de largura 5. Quantos valores caem na classe [15, 20)? (insira um número)",
 			answer:   "3", values: []int{15, 16, 18, 21, 23, 25}, low: 15, high: 20,
-			reason: "The values 15, 16 and 18 lie in [15, 20); 21, 23 and 25 are above.",
+			reason: "Os valores 15, 16 e 18 estão em [15, 20); 21, 23 e 25 estão acima.",
 		},
 		{
-			question: "A histogram of the values 2, 4, 6, 8, 10, 12 uses bins of width 6. How many values fall in the bin [4, 10)? (enter a number)",
+			question: "Um histograma dos valores 2, 4, 6, 8, 10, 12 usa classes de largura 6. Quantos valores caem na classe [4, 10)? (insira um número)",
 			answer:   "3", values: []int{2, 4, 6, 8, 10, 12}, low: 4, high: 10,
-			reason: "The values 4, 6 and 8 lie in [4, 10); 10 is excluded by the half-open bin.",
+			reason: "Os valores 4, 6 e 8 estão em [4, 10); 10 é excluído pela classe semiaberta.",
 		},
 		{
-			question: "A histogram of the values 0, 5, 10, 15, 20, 25 uses bins of width 15. How many values fall in the bin [5, 20)? (enter a number)",
+			question: "Um histograma dos valores 0, 5, 10, 15, 20, 25 usa classes de largura 15. Quantos valores caem na classe [5, 20)? (insira um número)",
 			answer:   "3", values: []int{0, 5, 10, 15, 20, 25}, low: 5, high: 20,
-			reason: "The values 5, 10 and 15 lie in [5, 20); 0 is below and 20, 25 are outside.",
+			reason: "Os valores 5, 10 e 15 estão em [5, 20); 0 está abaixo e 20, 25 estão fora.",
 		},
 		{
-			question: "A histogram of the values 3, 8, 13, 18, 23, 28 uses bins of width 10. How many values fall in the bin [0, 10)? (enter a number)",
+			question: "Um histograma dos valores 3, 8, 13, 18, 23, 28 usa classes de largura 10. Quantos valores caem na classe [0, 10)? (insira um número)",
 			answer:   "2", values: []int{3, 8, 13, 18, 23, 28}, low: 0, high: 10,
-			reason: "The values 3 and 8 lie in [0, 10); the rest are 10 or above.",
+			reason: "Os valores 3 e 8 estão em [0, 10); os demais são 10 ou mais.",
 		},
 	}
 	c := claims[rand.Intn(len(claims))]

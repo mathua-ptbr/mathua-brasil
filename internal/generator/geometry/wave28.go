@@ -127,7 +127,7 @@ func (g *w28Gen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	case "group":
 		return w28Group(kp)
 	}
-	return w28P(kp, "What is 2 + 2? (enter a number)", "4", "2 + 2 = 4.", nil)
+	return w28P(kp, "Quanto é 2 + 2? (digite um número)", "4", "2 + 2 = 4.", nil)
 }
 
 func w28N(lo, hi int) int { return lo + rand.Intn(hi-lo+1) }
@@ -159,11 +159,11 @@ func w28Vector(o int) generator.Problem {
 	w28I(f, "sq", sq)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("A vector has components (%d,%d). What is its squared length?", a, b), strconv.Itoa(sq), "Square and add the components.", f)
+		return w28P(o, fmt.Sprintf("Um vetor tem componentes (%d,%d). Qual é o seu comprimento ao quadrado?", a, b), strconv.Itoa(sq), "Eleve ao quadrado e some as componentes.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("A displacement has components (%d,%d). What is its x component?", a, b), strconv.Itoa(a), "Read the first component.", f)
+		return w28P(o, fmt.Sprintf("Um deslocamento tem componentes (%d,%d). Qual é a sua componente x?", a, b), strconv.Itoa(a), "Leia a primeira componente.", f)
 	default:
-		return w28P(o, fmt.Sprintf("A displacement has components (%d,%d). What is its y component?", a, b), strconv.Itoa(b), "Read the second component.", f)
+		return w28P(o, fmt.Sprintf("Um deslocamento tem componentes (%d,%d). Qual é a sua componente y?", a, b), strconv.Itoa(b), "Leia a segunda componente.", f)
 	}
 }
 
@@ -177,11 +177,11 @@ func w28Dot(o int) generator.Problem {
 	w28I(f, "dot", dot)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("Two vectors are (%d,0) and (%d,0). What is their dot product?", a, b), strconv.Itoa(dot), "Multiply the matching components.", f)
+		return w28P(o, fmt.Sprintf("Dois vetores são (%d,0) e (%d,0). Qual é o produto escalar entre eles?", a, b), strconv.Itoa(dot), "Multiplique as componentes correspondentes.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("Two vectors are (%d,0) and (%d,0). What is the x component of the first?", a, b), strconv.Itoa(a), "Read the first component.", f)
+		return w28P(o, fmt.Sprintf("Dois vetores são (%d,0) e (%d,0). Qual é a componente x do primeiro?", a, b), strconv.Itoa(a), "Leia a primeira componente.", f)
 	default:
-		return w28P(o, fmt.Sprintf("Two vectors are (%d,0) and (%d,0). What is the x component of the second?", a, b), strconv.Itoa(b), "Read the second vector.", f)
+		return w28P(o, fmt.Sprintf("Dois vetores são (%d,0) e (%d,0). Qual é a componente x do segundo?", a, b), strconv.Itoa(b), "Leia o segundo vetor.", f)
 	}
 }
 
@@ -199,11 +199,11 @@ func w28Parametric(o int) generator.Problem {
 	w28I(f, "x", x)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("A line starts at x=%d with step %d and parameter t=%d. What is x?", x0, dx, t), strconv.Itoa(x), "Add the step multiplied by t.", f)
+		return w28P(o, fmt.Sprintf("Uma reta começa em x=%d com passo %d e parâmetro t=%d. Qual é x?", x0, dx, t), strconv.Itoa(x), "Some o passo multiplicado por t.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("A line starts at x=%d with step %d. What is the step?", x0, dx), strconv.Itoa(dx), "The step is the parameter coefficient.", f)
+		return w28P(o, fmt.Sprintf("Uma reta começa em x=%d com passo %d. Qual é o passo?", x0, dx), strconv.Itoa(dx), "O passo é o coeficiente do parâmetro.", f)
 	default:
-		return w28P(o, fmt.Sprintf("A parametric line uses t=%d with step %d. What is the parameter?", t, dx), strconv.Itoa(t), "The parameter is given.", f)
+		return w28P(o, fmt.Sprintf("Uma reta paramétrica usa t=%d com passo %d. Qual é o parâmetro?", t, dx), strconv.Itoa(t), "O parâmetro é dado.", f)
 	}
 }
 
@@ -219,11 +219,11 @@ func w28Normal(o int) generator.Problem {
 	w28I(f, "sq", sq)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("A line is %dx+%dy=%d. What is the squared length of its normal vector?", a, b, c), strconv.Itoa(sq), "Square and add the coefficients.", f)
+		return w28P(o, fmt.Sprintf("Uma reta é %dx+%dy=%d. Qual é o comprimento ao quadrado do seu vetor normal?", a, b, c), strconv.Itoa(sq), "Eleve ao quadrado e some os coeficientes.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("A line is %dx+%dy=%d. What is the x coefficient?", a, b, c), strconv.Itoa(a), "Read the coefficient of x.", f)
+		return w28P(o, fmt.Sprintf("Uma reta é %dx+%dy=%d. Qual é o coeficiente de x?", a, b, c), strconv.Itoa(a), "Leia o coeficiente de x.", f)
 	default:
-		return w28P(o, fmt.Sprintf("A line is %dx+%dy=%d. What is the constant on the right?", a, b, c), strconv.Itoa(c), "The constant is given.", f)
+		return w28P(o, fmt.Sprintf("Uma reta é %dx+%dy=%d. Qual é a constante do lado direito?", a, b, c), strconv.Itoa(c), "A constante é dada.", f)
 	}
 }
 
@@ -239,11 +239,11 @@ func w28EqCircle(o int) generator.Problem {
 	w28I(f, "r2", r2)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("A circle has centre (%d,%d) and radius %d. What is r squared?", h, k, r), strconv.Itoa(r2), "Square the radius.", f)
+		return w28P(o, fmt.Sprintf("Uma circunferência tem centro (%d,%d) e raio %d. Qual é r ao quadrado?", h, k, r), strconv.Itoa(r2), "Eleve o raio ao quadrado.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("A circle has centre (%d,%d) and radius %d. What is the radius?", h, k, r), strconv.Itoa(r), "The radius is given.", f)
+		return w28P(o, fmt.Sprintf("Uma circunferência tem centro (%d,%d) e raio %d. Qual é o raio?", h, k, r), strconv.Itoa(r), "O raio é dado.", f)
 	default:
-		return w28P(o, fmt.Sprintf("A circle has centre (%d,%d). What is the sum of the centre coordinates?", h, k), strconv.Itoa(h+k), "Add the coordinates.", f)
+		return w28P(o, fmt.Sprintf("Uma circunferência tem centro (%d,%d). Qual é a soma das coordenadas do centro?", h, k), strconv.Itoa(h+k), "Some as coordenadas.", f)
 	}
 }
 
@@ -257,11 +257,11 @@ func w28Conic(o int) generator.Problem {
 	w28I(f, "trace", trace)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("A conic has matrix entries a=%d and c=%d on its diagonal. What is the trace?", a, c), strconv.Itoa(trace), "The trace sums the diagonal.", f)
+		return w28P(o, fmt.Sprintf("Uma cônica tem entradas de matriz a=%d e c=%d na sua diagonal. Qual é o traço?", a, c), strconv.Itoa(trace), "O traço soma a diagonal.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("A rotated conic has diagonal entry a=%d. What is a?", a), strconv.Itoa(a), "Read the entry.", f)
+		return w28P(o, fmt.Sprintf("Uma cônica rotacionada tem entrada diagonal a=%d. Qual é a?", a), strconv.Itoa(a), "Leia a entrada.", f)
 	default:
-		return w28P(o, fmt.Sprintf("A rotated conic has diagonal entry c=%d. What is c?", c), strconv.Itoa(c), "Read the entry.", f)
+		return w28P(o, fmt.Sprintf("Uma cônica rotacionada tem entrada diagonal c=%d. Qual é c?", c), strconv.Itoa(c), "Leia a entrada.", f)
 	}
 }
 
@@ -273,11 +273,11 @@ func w28Polar(o int) generator.Problem {
 	w28I(f, "r", r)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("A polar curve has 2a=%d. What is a?", twoa), strconv.Itoa(r), "Halve 2a.", f)
+		return w28P(o, fmt.Sprintf("Uma curva polar tem 2a=%d. Qual é a?", twoa), strconv.Itoa(r), "Divida 2a pela metade.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("A polar curve has 2a=%d. What is 2a?", twoa), strconv.Itoa(twoa), "The value is given.", f)
+		return w28P(o, fmt.Sprintf("Uma curva polar tem 2a=%d. Qual é 2a?", twoa), strconv.Itoa(twoa), "O valor é dado.", f)
 	default:
-		return w28P(o, fmt.Sprintf("A polar curve has 2a=%d. What is the coefficient of a in 2a?", twoa), "2", "The coefficient is two.", f)
+		return w28P(o, fmt.Sprintf("Uma curva polar tem 2a=%d. Qual é o coeficiente de a em 2a?", twoa), "2", "O coeficiente é dois.", f)
 	}
 }
 
@@ -291,11 +291,11 @@ func w28Shoelace(o int) generator.Problem {
 	w28I(f, "twice", twice)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("A polygon has twice its area equal to %d by %d. What is twice the area?", a, b), strconv.Itoa(twice), "Multiply the two shoelace terms.", f)
+		return w28P(o, fmt.Sprintf("Um polígono tem o dobro da sua área igual a %d por %d. Qual é o dobro da área?", a, b), strconv.Itoa(twice), "Multiplique os dois termos do método do cadarço.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("A polygon has one shoelace term %d. What is it?", a), strconv.Itoa(a), "Read the term.", f)
+		return w28P(o, fmt.Sprintf("Um polígono tem um termo do cadarço %d. Qual é ele?", a), strconv.Itoa(a), "Leia o termo.", f)
 	default:
-		return w28P(o, fmt.Sprintf("A polygon has another shoelace term %d. What is it?", b), strconv.Itoa(b), "Read the term.", f)
+		return w28P(o, fmt.Sprintf("Um polígono tem outro termo de cadarço %d. Qual é?", b), strconv.Itoa(b), "Leia o termo.", f)
 	}
 }
 
@@ -307,11 +307,11 @@ func w28Intersect(o int) generator.Problem {
 	w28I(f, "slope", slope)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("Two lines have determinant %d. What is the determinant?", det), strconv.Itoa(det), "The determinant is given.", f)
+		return w28P(o, fmt.Sprintf("Duas retas têm determinante %d. Qual é o determinante?", det), strconv.Itoa(det), "O determinante é dado.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("A line has slope %d. What is the slope?", slope), strconv.Itoa(slope), "The slope is given.", f)
+		return w28P(o, fmt.Sprintf("Uma reta tem coeficiente angular %d. Qual é o coeficiente angular?", slope), strconv.Itoa(slope), "O coeficiente angular é dado.", f)
 	default:
-		return w28P(o, fmt.Sprintf("Two lines meet at one point. How many intersection points are there for slopes %d and %d?", slope, det), "1", "Non-parallel lines meet once.", f)
+		return w28P(o, fmt.Sprintf("Duas retas se encontram em um ponto. Quantos pontos de interseção existem para os coeficientes angulares %d e %d?", slope, det), "1", "Retas não paralelas se encontram uma vez.", f)
 	}
 }
 
@@ -327,11 +327,11 @@ func w28ThreeD(o int) generator.Problem {
 	w28I(f, "sq", sq)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("A displacement is (%d,%d,%d). What is its squared length?", dx, dy, dz), strconv.Itoa(sq), "Square and add the three components.", f)
+		return w28P(o, fmt.Sprintf("Um deslocamento é (%d,%d,%d). Qual é o seu comprimento ao quadrado?", dx, dy, dz), strconv.Itoa(sq), "Eleve ao quadrado e some as três componentes.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("A displacement is (%d,%d,%d). What is its x component?", dx, dy, dz), strconv.Itoa(dx), "Read the first component.", f)
+		return w28P(o, fmt.Sprintf("Um deslocamento é (%d,%d,%d). Qual é a sua componente x?", dx, dy, dz), strconv.Itoa(dx), "Leia a primeira componente.", f)
 	default:
-		return w28P(o, fmt.Sprintf("A displacement is (%d,%d,%d). What is its y component?", dx, dy, dz), strconv.Itoa(dy), "Read the second component.", f)
+		return w28P(o, fmt.Sprintf("Um deslocamento é (%d,%d,%d). Qual é a sua componente y?", dx, dy, dz), strconv.Itoa(dy), "Leia a segunda componente.", f)
 	}
 }
 
@@ -343,11 +343,11 @@ func w28Thales(o int) generator.Problem {
 	w28I(f, "r", r)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("A circle has diameter %d. What is its radius?", d), strconv.Itoa(r), "Halve the diameter.", f)
+		return w28P(o, fmt.Sprintf("Um círculo tem diâmetro %d. Qual é o seu raio?", d), strconv.Itoa(r), "Divida o diâmetro pela metade.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("A circle has diameter %d. What is the diameter?", d), strconv.Itoa(d), "The diameter is given.", f)
+		return w28P(o, fmt.Sprintf("Um círculo tem diâmetro %d. Qual é o diâmetro?", d), strconv.Itoa(d), "O diâmetro é dado.", f)
 	default:
-		return w28P(o, fmt.Sprintf("A circle has diameter %d. The radius is the diameter divided by what number?", d), "2", "A diameter is twice the radius.", f)
+		return w28P(o, fmt.Sprintf("Um círculo tem diâmetro %d. O raio é o diâmetro dividido por qual número?", d), "2", "Um diâmetro é o dobro do raio.", f)
 	}
 }
 
@@ -363,11 +363,11 @@ func w28ArcSector(o int) generator.Problem {
 	w28I(f, "sector", sector)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("A sector has angle %d radians and radius %d. What is its arc length?", theta, r), strconv.Itoa(arc), "Arc length is radius times angle in radians.", f)
+		return w28P(o, fmt.Sprintf("Um setor tem ângulo %d radianos e raio %d. Qual é o seu comprimento de arco?", theta, r), strconv.Itoa(arc), "O comprimento do arco é o raio vezes o ângulo em radianos.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("A sector has angle %d radians and radius %d. What is its area?", theta, r), strconv.Itoa(sector), "Sector area is half the radius squared times the angle.", f)
+		return w28P(o, fmt.Sprintf("Um setor tem ângulo %d radianos e raio %d. Qual é a sua área?", theta, r), strconv.Itoa(sector), "A área do setor é metade do raio ao quadrado vezes o ângulo.", f)
 	default:
-		return w28P(o, fmt.Sprintf("A sector has angle %d radians. What is the radius if the arc length is %d?", theta, arc), strconv.Itoa(r), "Divide the arc length by the angle.", f)
+		return w28P(o, fmt.Sprintf("Um setor tem ângulo %d radianos. Qual é o raio se o comprimento do arco é %d?", theta, arc), strconv.Itoa(r), "Divida o comprimento do arco pelo ângulo.", f)
 	}
 }
 
@@ -381,11 +381,11 @@ func w28Segment(o int) generator.Problem {
 	w28I(f, "sector", sector)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("A segment sits inside a sector of area %d. What is the sector area?", sector), strconv.Itoa(sector), "The sector area is given.", f)
+		return w28P(o, fmt.Sprintf("Um segmento está dentro de um setor de área %d. Qual é a área do setor?", sector), strconv.Itoa(sector), "A área do setor é dada.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("A segment sits inside a sector of radius %d. What is the radius?", r), strconv.Itoa(r), "The radius is given.", f)
+		return w28P(o, fmt.Sprintf("Um segmento está dentro de um setor de raio %d. Qual é o raio?", r), strconv.Itoa(r), "O raio é dado.", f)
 	default:
-		return w28P(o, fmt.Sprintf("A segment sits inside a sector of angle %d radians. What is the angle?", theta), strconv.Itoa(theta), "The angle is given.", f)
+		return w28P(o, fmt.Sprintf("Um segmento está dentro de um setor de ângulo %d radianos. Qual é o ângulo?", theta), strconv.Itoa(theta), "O ângulo é dado.", f)
 	}
 }
 
@@ -405,11 +405,11 @@ func w28Tangents(o int) generator.Problem {
 	w28I(f, "tangents", tangents)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("Two circles have radii %d and %d. What is the sum of the radii?", r1, r2), strconv.Itoa(sum), "Add the radii.", f)
+		return w28P(o, fmt.Sprintf("Dois círculos têm raios %d e %d. Qual é a soma dos raios?", r1, r2), strconv.Itoa(sum), "Some os raios.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("Two separated circles of radii %d and %d have how many common tangents?", r1, r2), strconv.Itoa(tangents), "Separated circles have four common tangents.", f)
+		return w28P(o, fmt.Sprintf("Dois círculos separados de raios %d e %d têm quantas tangentes comuns?", r1, r2), strconv.Itoa(tangents), "Círculos separados têm quatro tangentes comuns.", f)
 	default:
-		return w28P(o, fmt.Sprintf("Two circles have centre distance %d. What is the centre distance?", d), strconv.Itoa(d), "The distance is given.", f)
+		return w28P(o, fmt.Sprintf("Dois círculos têm distância entre centros %d. Qual é a distância entre centros?", d), strconv.Itoa(d), "A distância é dada.", f)
 	}
 }
 
@@ -425,11 +425,11 @@ func w28Orthogonal(o int) generator.Problem {
 	w28I(f, "sum", sum)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("Two circles of radii %d and %d are orthogonal. What is the squared centre distance?", r1, r2), strconv.Itoa(d2), "Orthogonality gives d squared equal to the sum of squared radii.", f)
+		return w28P(o, fmt.Sprintf("Dois círculos de raios %d e %d são ortogonais. Qual é a distância entre centros ao quadrado?", r1, r2), strconv.Itoa(d2), "A ortogonalidade dá d ao quadrado igual à soma dos raios ao quadrado.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("Two circles of radii %d and %d are orthogonal. What is the sum of the radii?", r1, r2), strconv.Itoa(sum), "Add the radii.", f)
+		return w28P(o, fmt.Sprintf("Dois círculos de raios %d e %d são ortogonais. Qual é a soma dos raios?", r1, r2), strconv.Itoa(sum), "Some os raios.", f)
 	default:
-		return w28P(o, fmt.Sprintf("A circle has radius %d. What is the radius?", r1), strconv.Itoa(r1), "The radius is given.", f)
+		return w28P(o, fmt.Sprintf("Um círculo tem raio %d. Qual é o raio?", r1), strconv.Itoa(r1), "O raio é dado.", f)
 	}
 }
 
@@ -446,11 +446,11 @@ func w28Inversion(o int) generator.Problem {
 	w28I(f, "image", image)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("Inversion in a circle of radius %d sends a point at distance %d to the reciprocal distance scaled by R squared. What is the image distance?", R, d), strconv.Itoa(image), "The image distance is R squared over d.", f)
+		return w28P(o, fmt.Sprintf("A inversão em um círculo de raio %d envia um ponto a distância %d para a distância recíproca multiplicada por R ao quadrado. Qual é a distância da imagem?", R, d), strconv.Itoa(image), "A distância da imagem é R ao quadrado sobre d.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("An inverted point has squared radius %d. What is that value?", r2), strconv.Itoa(r2), "The value is given.", f)
+		return w28P(o, fmt.Sprintf("Um ponto invertido tem raio ao quadrado %d. Qual é esse valor?", r2), strconv.Itoa(r2), "O valor é dado.", f)
 	default:
-		return w28P(o, fmt.Sprintf("An inversion circle has radius %d. What is the radius?", R), strconv.Itoa(R), "The radius is given.", f)
+		return w28P(o, fmt.Sprintf("Um círculo de inversão tem raio %d. Qual é o raio?", R), strconv.Itoa(R), "O raio é dado.", f)
 	}
 }
 
@@ -462,11 +462,11 @@ func w28NinePoint(o int) generator.Problem {
 	w28I(f, "r9", r9)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("A triangle has circumradius %d. What is the radius of its nine-point circle?", R), strconv.Itoa(r9), "The nine-point radius is half the circumradius.", f)
+		return w28P(o, fmt.Sprintf("Um triângulo tem circunraio %d. Qual é o raio do seu círculo de nove pontos?", R), strconv.Itoa(r9), "O raio do círculo de nove pontos é metade do circunraio.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("A triangle has circumradius %d. What is the circumradius?", R), strconv.Itoa(R), "The circumradius is given.", f)
+		return w28P(o, fmt.Sprintf("Um triângulo tem circunraio %d. Qual é o circunraio?", R), strconv.Itoa(R), "O circunraio é dado.", f)
 	default:
-		return w28P(o, fmt.Sprintf("A nine-point circle has radius %d. The circumradius is how many times that?", r9), "2", "The circumradius is twice the nine-point radius.", f)
+		return w28P(o, fmt.Sprintf("Um círculo de nove pontos tem raio %d. O circunraio é quantas vezes esse valor?", r9), "2", "O circunraio é o dobro do raio do círculo de nove pontos.", f)
 	}
 }
 
@@ -482,11 +482,11 @@ func w28EulerLine(o int) generator.Problem {
 	w28I(f, "ratio", ratio)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("On the Euler line the centroid divides the segment from orthocentre to circumcentre in the ratio %d to 1. What is that first number?", R), strconv.Itoa(ratio), "The centroid divides it two to one.", f)
+		return w28P(o, fmt.Sprintf("Na reta de Euler, o baricentro divide o segmento do ortocentro ao circuncentro na razão de %d para 1. Qual é esse primeiro número?", R), strconv.Itoa(ratio), "O baricentro o divide na razão de dois para um.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("An Euler line triangle has first segment length %d. What is that length?", a), strconv.Itoa(a), "The length is given.", f)
+		return w28P(o, fmt.Sprintf("Um triângulo da reta de Euler tem comprimento do primeiro segmento %d. Qual é esse comprimento?", a), strconv.Itoa(a), "O comprimento é dado.", f)
 	default:
-		return w28P(o, fmt.Sprintf("An Euler line triangle has second segment length %d. What is that length?", b), strconv.Itoa(b), "The length is given.", f)
+		return w28P(o, fmt.Sprintf("Um triângulo da reta de Euler tem comprimento do segundo segmento %d. Qual é esse comprimento?", b), strconv.Itoa(b), "O comprimento é dado.", f)
 	}
 }
 
@@ -500,11 +500,11 @@ func w28Tetra(o int) generator.Problem {
 	w28I(f, "edges", edges)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("A regular tetrahedron has edge %d. How many faces does it have?", a), strconv.Itoa(faces), "A tetrahedron has four faces.", f)
+		return w28P(o, fmt.Sprintf("Um tetraedro regular tem aresta %d. Quantas faces ele tem?", a), strconv.Itoa(faces), "Um tetraedro tem quatro faces.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("A regular tetrahedron has edge %d. What is the edge length?", a), strconv.Itoa(a), "The edge length is given.", f)
+		return w28P(o, fmt.Sprintf("Um tetraedro regular tem aresta %d. Qual é o comprimento da aresta?", a), strconv.Itoa(a), "O comprimento da aresta é dado.", f)
 	default:
-		return w28P(o, fmt.Sprintf("A regular tetrahedron has edge %d. How many edges does it have?", a), strconv.Itoa(edges), "A tetrahedron has six edges.", f)
+		return w28P(o, fmt.Sprintf("Um tetraedro regular tem aresta %d. Quantas arestas ele tem?", a), strconv.Itoa(edges), "Um tetraedro tem seis arestas.", f)
 	}
 }
 
@@ -520,11 +520,11 @@ func w28Octa(o int) generator.Problem {
 	w28I(f, "f", fc)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("A regular octahedron has edge %d. How many edges does it have?", a), strconv.Itoa(e), "An octahedron has twelve edges.", f)
+		return w28P(o, fmt.Sprintf("Um octaedro regular tem aresta %d. Quantas arestas ele tem?", a), strconv.Itoa(e), "Um octaedro tem doze arestas.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("A regular octahedron has edge %d. How many vertices does it have?", a), strconv.Itoa(v), "An octahedron has six vertices.", f)
+		return w28P(o, fmt.Sprintf("Um octaedro regular tem aresta %d. Quantos vértices ele tem?", a), strconv.Itoa(v), "Um octaedro tem seis vértices.", f)
 	default:
-		return w28P(o, fmt.Sprintf("A regular octahedron has edge %d. How many faces does it have?", a), strconv.Itoa(fc), "An octahedron has eight faces.", f)
+		return w28P(o, fmt.Sprintf("Um octaedro regular tem aresta %d. Quantas faces ele tem?", a), strconv.Itoa(fc), "Um octaedro tem oito faces.", f)
 	}
 }
 
@@ -536,11 +536,11 @@ func w28Platonic(o int) generator.Problem {
 	w28I(f, "a", a)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("One Platonic solid with edge %d has %d faces. How many faces does it have?", a, faces), strconv.Itoa(faces), "The face count is given.", f)
+		return w28P(o, fmt.Sprintf("Um sólido de Platão com aresta %d tem %d faces. Quantas faces ele tem?", a, faces), strconv.Itoa(faces), "O número de faces é dado.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("A Platonic solid with edge %d is one of how many Platonic solids?", a), "5", "There are five Platonic solids.", f)
+		return w28P(o, fmt.Sprintf("Um sólido de Platão com aresta %d é um de quantos sólidos de Platão?", a), "5", "Existem cinco sólidos de Platão.", f)
 	default:
-		return w28P(o, fmt.Sprintf("A Platonic solid with edge %d has how many face types?", a), "1", "Every face is the same regular polygon.", f)
+		return w28P(o, fmt.Sprintf("Um sólido de Platão com aresta %d tem quantos tipos de faces?", a), "1", "Todas as faces são o mesmo polígono regular.", f)
 	}
 }
 
@@ -554,11 +554,11 @@ func w28Oblique(o int) generator.Problem {
 	w28I(f, "volume", volume)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("An oblique prism has base area %d and height %d. What is its volume?", base, height), strconv.Itoa(volume), "Volume is base area times height.", f)
+		return w28P(o, fmt.Sprintf("Um prisma oblíquo tem área da base %d e altura %d. Qual é o seu volume?", base, height), strconv.Itoa(volume), "O volume é a área da base vezes a altura.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("An oblique prism has base area %d. What is the base area?", base), strconv.Itoa(base), "The base area is given.", f)
+		return w28P(o, fmt.Sprintf("Um prisma oblíquo tem área da base %d. Qual é a área da base?", base), strconv.Itoa(base), "A área da base é dada.", f)
 	default:
-		return w28P(o, fmt.Sprintf("An oblique prism has height %d. What is the height?", height), strconv.Itoa(height), "The height is given.", f)
+		return w28P(o, fmt.Sprintf("Um prisma oblíquo tem altura %d. Qual é a altura?", height), strconv.Itoa(height), "A altura é dada.", f)
 	}
 }
 
@@ -575,11 +575,11 @@ func w28Composite(o int) generator.Problem {
 	w28I(f, "n", 3)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("A composite solid is made of parts of volume %d, %d and %d. What is the total volume?", v1, v2, v3), strconv.Itoa(total), "Add the part volumes.", f)
+		return w28P(o, fmt.Sprintf("Um sólido composto é formado por partes de volume %d, %d e %d. Qual é o volume total?", v1, v2, v3), strconv.Itoa(total), "Some os volumes das partes.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("A composite solid has first part volume %d. What is it?", v1), strconv.Itoa(v1), "The volume is given.", f)
+		return w28P(o, fmt.Sprintf("Um sólido composto tem volume da primeira parte %d. Qual é ele?", v1), strconv.Itoa(v1), "O volume é dado.", f)
 	default:
-		return w28P(o, fmt.Sprintf("A composite solid of total volume %d has a first part of volume %d. What volume do the remaining parts contribute?", total, v1), strconv.Itoa(v2+v3), "Subtract the first part from the total.", f)
+		return w28P(o, fmt.Sprintf("Um sólido composto de volume total %d tem uma primeira parte de volume %d. Qual volume as partes restantes contribuem?", total, v1), strconv.Itoa(v2+v3), "Subtraia a primeira parte do total.", f)
 	}
 }
 
@@ -589,11 +589,11 @@ func w28Cavalieri(o int) generator.Problem {
 	w28I(f, "count", count)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("Cavalieri's principle compares %d parallel slices of equal area. How many slices are compared?", count), strconv.Itoa(count), "The slice count is given.", f)
+		return w28P(o, fmt.Sprintf("O princípio de Cavalieri compara %d fatias paralelas de áreas iguais. Quantas fatias são comparadas?", count), strconv.Itoa(count), "A contagem de fatias é dada.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("Two solids have equal cross-sectional areas at every one of %d heights. What is the difference in their volumes?", count), "0", "Cavalieri's principle gives equal volumes.", f)
+		return w28P(o, fmt.Sprintf("Dois sólidos têm áreas de seção transversal iguais em cada uma das %d alturas. Qual é a diferença entre seus volumes?", count), "0", "O princípio de Cavalieri fornece volumes iguais.", f)
 	default:
-		return w28P(o, fmt.Sprintf("A solid is cut into %d equal-area slices. How many volumes must agree for the principle to apply?", count), "1", "The volumes agree as one value.", f)
+		return w28P(o, fmt.Sprintf("Um sólido é cortado em %d fatias de áreas iguais. Quantos volumes devem coincidir para que o princípio se aplique?", count), "1", "Os volumes coincidem em um único valor.", f)
 	}
 }
 
@@ -610,11 +610,11 @@ func w28Rotation(o int) generator.Problem {
 	w28I(f, "volume", r2h)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("A cylinder of radius %d and height %d is written with volume proportional to r squared h. What is r squared h?", r, h), strconv.Itoa(r2h), "Square the radius and multiply by the height.", f)
+		return w28P(o, fmt.Sprintf("Um cilindro de raio %d e altura %d é escrito com volume proporcional a r ao quadrado h. Quanto é r ao quadrado h?", r, h), strconv.Itoa(r2h), "Eleve o raio ao quadrado e multiplique pela altura.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("A solid of revolution has radius %d. What is r squared?", r), strconv.Itoa(r2), "Square the radius.", f)
+		return w28P(o, fmt.Sprintf("Um sólido de revolução tem raio %d. Quanto é r ao quadrado?", r), strconv.Itoa(r2), "Eleve o raio ao quadrado.", f)
 	default:
-		return w28P(o, fmt.Sprintf("A solid of revolution has height %d. What is the height?", h), strconv.Itoa(h), "The height is given.", f)
+		return w28P(o, fmt.Sprintf("Um sólido de revolução tem altura %d. Qual é a altura?", h), strconv.Itoa(h), "A altura é dada.", f)
 	}
 }
 
@@ -632,11 +632,11 @@ func w28Truncated(o int) generator.Problem {
 	w28I(f, "volume", volume)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("A truncated cone has radii %d and %d. What is R squared plus R r plus r squared?", R, r), strconv.Itoa(factor), "Substitute into the three-term factor.", f)
+		return w28P(o, fmt.Sprintf("Um tronco de cone tem raios %d e %d. Quanto é R ao quadrado mais R r mais r ao quadrado?", R, r), strconv.Itoa(factor), "Substitua no fator de três termos.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("A truncated cone has height %d and factor %d. What is the product of height and factor?", h, factor), strconv.Itoa(volume), "Multiply the height by the factor.", f)
+		return w28P(o, fmt.Sprintf("Um tronco de cone tem altura %d e fator %d. Qual é o produto da altura pelo fator?", h, factor), strconv.Itoa(volume), "Multiplique a altura pelo fator.", f)
 	default:
-		return w28P(o, fmt.Sprintf("A truncated cone has height %d. What is the height?", h), strconv.Itoa(h), "The height is given.", f)
+		return w28P(o, fmt.Sprintf("Um tronco de cone tem altura %d. Qual é a altura?", h), strconv.Itoa(h), "A altura é dada.", f)
 	}
 }
 
@@ -652,11 +652,11 @@ func w28Apothem(o int) generator.Problem {
 	w28I(f, "area", area)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("A regular %d-gon has apothem %d. What is the apothem?", n, a), strconv.Itoa(a), "The apothem is given.", f)
+		return w28P(o, fmt.Sprintf("Um %d-gono regular tem apótema %d. Qual é o apótema?", n, a), strconv.Itoa(a), "O apótema é dado.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("A regular polygon has %d sides. How many sides does it have?", n), strconv.Itoa(n), "The side count is given.", f)
+		return w28P(o, fmt.Sprintf("Um polígono regular tem %d lados. Quantos lados ele tem?", n), strconv.Itoa(n), "A contagem de lados é dada.", f)
 	default:
-		return w28P(o, fmt.Sprintf("A regular %d-gon has side %d and apothem %d. What is its area?", n, s, a), strconv.Itoa(area), "Area is half the perimeter times the apothem.", f)
+		return w28P(o, fmt.Sprintf("Um %d-gono regular tem lado %d e apótema %d. Qual é a sua área?", n, s, a), strconv.Itoa(area), "A área é metade do perímetro vezes o apótema.", f)
 	}
 }
 
@@ -670,11 +670,11 @@ func w28Star(o int) generator.Problem {
 	w28I(f, "g", g)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("A star polygon {n/k} has n=%d and step k=%d. What is k?", n, k), strconv.Itoa(k), "The step is given.", f)
+		return w28P(o, fmt.Sprintf("Um polígono estrelado {n/k} tem n=%d e passo k=%d. Quanto é k?", n, k), strconv.Itoa(k), "O passo é dado.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("A star polygon {n/k} has n=%d vertices. How many vertices does it have?", n), strconv.Itoa(n), "The vertex count is given.", f)
+		return w28P(o, fmt.Sprintf("Um polígono estrelado {n/k} tem n=%d vértices. Quantos vértices ele tem?", n), strconv.Itoa(n), "A contagem de vértices é dada.", f)
 	default:
-		return w28P(o, fmt.Sprintf("A star polygon uses n=%d vertices and step k=%d. What is the greatest common divisor of n and k?", n, k), strconv.Itoa(g), "Take the greatest common divisor.", f)
+		return w28P(o, fmt.Sprintf("Um polígono estrelado usa n=%d vértices e passo k=%d. Qual é o máximo divisor comum de n e k?", n, k), strconv.Itoa(g), "Calcule o máximo divisor comum.", f)
 	}
 }
 
@@ -686,11 +686,11 @@ func w28Constructible(o int) generator.Problem {
 	w28I(f, "primes", primes)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("A regular %d-gon is constructible when its odd part is a product of distinct Fermat primes. How many Fermat primes does this statement use at most?", n), "5", "There are five known Fermat primes.", f)
+		return w28P(o, fmt.Sprintf("Um %d-gono regular é construtível quando sua parte ímpar é um produto de primos de Fermat distintos. Quantos primos de Fermat essa afirmação usa no máximo?", n), "5", "Existem cinco primos de Fermat conhecidos.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("A constructibility test examines a polygon with %d sides. How many sides does it examine?", n), strconv.Itoa(n), "The side count is given.", f)
+		return w28P(o, fmt.Sprintf("Um teste de construtibilidade examina um polígono com %d lados. Quantos lados ele examina?", n), strconv.Itoa(n), "A contagem de lados é dada.", f)
 	default:
-		return w28P(o, fmt.Sprintf("A constructibility test for a %d-gon records %d Fermat prime factors. How many factors does it record?", n, primes), strconv.Itoa(primes), "The count is given.", f)
+		return w28P(o, fmt.Sprintf("Um teste de construtibilidade para um %d-gono registra %d fatores primos de Fermat. Quantos fatores ele registra?", n, primes), strconv.Itoa(primes), "A contagem é dada.", f)
 	}
 }
 
@@ -704,11 +704,11 @@ func w28QuadArea(o int) generator.Problem {
 	w28I(f, "area", area)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("A rectangle has sides %d and %d. What is its area?", a, b), strconv.Itoa(area), "Multiply the sides.", f)
+		return w28P(o, fmt.Sprintf("Um retângulo tem lados %d e %d. Qual é a sua área?", a, b), strconv.Itoa(area), "Multiplique os lados.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("A quadrilateral has first side %d. What is it?", a), strconv.Itoa(a), "The side is given.", f)
+		return w28P(o, fmt.Sprintf("Um quadrilátero tem primeiro lado %d. Quanto é?", a), strconv.Itoa(a), "O lado é dado.", f)
 	default:
-		return w28P(o, fmt.Sprintf("A quadrilateral has second side %d. What is it?", b), strconv.Itoa(b), "The side is given.", f)
+		return w28P(o, fmt.Sprintf("Um quadrilátero tem segundo lado %d. Quanto é?", b), strconv.Itoa(b), "O lado é dado.", f)
 	}
 }
 
@@ -722,11 +722,11 @@ func w28Homothety(o int) generator.Problem {
 	w28I(f, "image", image)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("A homothety of factor %d sends a segment of length %d to what length?", k, d), strconv.Itoa(image), "Multiply the length by the factor.", f)
+		return w28P(o, fmt.Sprintf("Uma homotetia de fator %d envia um segmento de comprimento %d para qual comprimento?", k, d), strconv.Itoa(image), "Multiplique o comprimento pelo fator.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("A homothety has factor %d. What is the factor?", k), strconv.Itoa(k), "The factor is given.", f)
+		return w28P(o, fmt.Sprintf("Uma homotetia tem fator %d. Qual é o fator?", k), strconv.Itoa(k), "O fator é dado.", f)
 	default:
-		return w28P(o, fmt.Sprintf("A homothety moves a point a distance %d. What is the distance?", d), strconv.Itoa(d), "The distance is given.", f)
+		return w28P(o, fmt.Sprintf("Uma homotetia desloca um ponto uma distância %d. Qual é a distância?", d), strconv.Itoa(d), "A distância é dada.", f)
 	}
 }
 
@@ -738,11 +738,11 @@ func w28Glide(o int) generator.Problem {
 	w28I(f, "n", n)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("A glide reflection translates by %d before reflecting. What is the translation length?", d), strconv.Itoa(d), "The translation length is given.", f)
+		return w28P(o, fmt.Sprintf("Uma reflexão com deslizamento translada em %d antes de refletir. Qual é o comprimento da translação?", d), strconv.Itoa(d), "O comprimento da translação é dado.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("A glide reflection is applied %d times. How many applications are there?", n), strconv.Itoa(n), "The count is given.", f)
+		return w28P(o, fmt.Sprintf("Uma reflexão com deslizamento é aplicada %d vezes. Quantas aplicações há?", n), strconv.Itoa(n), "A contagem é dada.", f)
 	default:
-		return w28P(o, fmt.Sprintf("A glide reflection translates by %d before reflecting. How many transformations does it combine?", d), "2", "It combines a reflection and a translation.", f)
+		return w28P(o, fmt.Sprintf("Uma reflexão com deslizamento translada em %d antes de refletir. Quantas transformações ela combina?", d), "2", "Ela combina uma reflexão e uma translação.", f)
 	}
 }
 
@@ -752,10 +752,10 @@ func w28Group(o int) generator.Problem {
 	w28I(f, "n", n)
 	switch o {
 	case 1:
-		return w28P(o, fmt.Sprintf("The dihedral group of a regular %d-gon has how many rotations?", n), strconv.Itoa(n), "One rotation per vertex.", f)
+		return w28P(o, fmt.Sprintf("O grupo diedral de um %d-gono regular tem quantas rotações?", n), strconv.Itoa(n), "Uma rotação por vértice.", f)
 	case 2:
-		return w28P(o, fmt.Sprintf("The dihedral group of a regular %d-gon has how many elements?", n), strconv.Itoa(2*n), "There are n rotations and n reflections.", f)
+		return w28P(o, fmt.Sprintf("O grupo diedral de um %d-gono regular tem quantos elementos?", n), strconv.Itoa(2*n), "Há n rotações e n reflexões.", f)
 	default:
-		return w28P(o, fmt.Sprintf("A transformation group on a regular %d-gon has how many element types?", n), "2", "Rotations and reflections are the two types.", f)
+		return w28P(o, fmt.Sprintf("Um grupo de transformações em um %d-gono regular tem quantos tipos de elementos?", n), "2", "Rotações e reflexões são os dois tipos.", f)
 	}
 }

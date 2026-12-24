@@ -69,10 +69,10 @@ func (g *madGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			data = []int{mu - d1, mu - d2, mu + d2, mu + d1}
 		}
 		sumDev := 2 * (d1 + d2)
-		expSub2 = fmt.Sprintf("First find the mean: \\(\\mu = (%d + %d + %d + %d)/4 = %d/4 = %d\\). Next compute each observation's absolute distance from \\(\\mu\\): \\(|%d - %d| = %d\\), \\(|%d - %d| = %d\\), \\(|%d - %d| = %d\\) and \\(|%d - %d| = %d\\).",
+		expSub2 = fmt.Sprintf("Primeiro encontre a média: \\(\\mu = (%d + %d + %d + %d)/4 = %d/4 = %d\\). Em seguida, calcule a distância absoluta de cada observação em relação a \\(\\mu\\): \\(|%d - %d| = %d\\), \\(|%d - %d| = %d\\), \\(|%d - %d| = %d\\) e \\(|%d - %d| = %d\\).",
 			data[0], data[1], data[2], data[3], 4*mu, mu,
 			data[0], mu, d1, data[1], mu, d2, data[2], mu, d2, data[3], mu, d1)
-		expSub3 = fmt.Sprintf("Sum the absolute deviations and divide by n = 4: \\(\\text{MAD} = (%d + %d + %d + %d)/4 = %d/4 = %d\\).",
+		expSub3 = fmt.Sprintf("Some os desvios absolutos e divida por n = 4: \\(\\text{MAD} = (%d + %d + %d + %d)/4 = %d/4 = %d\\).",
 			d1, d2, d2, d1, sumDev, mad)
 	} else {
 		delta := rand.Intn(minInt(mad, 3))
@@ -94,16 +94,16 @@ func (g *madGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			data = []int{mu - d1, mu - d2, mu - d3, mu + d3, mu + d2, mu + d1}
 		}
 		sumDev := 2 * (d1 + d2 + d3)
-		expSub2 = fmt.Sprintf("First find the mean: \\(\\mu = (%d + %d + %d + %d + %d + %d)/6 = %d/6 = %d\\). Next compute each observation's absolute distance from \\(\\mu\\): \\(|%d - %d| = %d\\), \\(|%d - %d| = %d\\), \\(|%d - %d| = %d\\), \\(|%d - %d| = %d\\), \\(|%d - %d| = %d\\) and \\(|%d - %d| = %d\\).",
+		expSub2 = fmt.Sprintf("Primeiro encontre a média: \\(\\mu = (%d + %d + %d + %d + %d + %d)/6 = %d/6 = %d\\). Em seguida, calcule a distância absoluta de cada observação em relação a \\(\\mu\\): \\(|%d - %d| = %d\\), \\(|%d - %d| = %d\\), \\(|%d - %d| = %d\\), \\(|%d - %d| = %d\\), \\(|%d - %d| = %d\\) e \\(|%d - %d| = %d\\).",
 			data[0], data[1], data[2], data[3], data[4], data[5], 6*mu, mu,
 			data[0], mu, d1, data[1], mu, d2, data[2], mu, d3, data[3], mu, d3, data[4], mu, d2, data[5], mu, d1)
-		expSub3 = fmt.Sprintf("Sum the absolute deviations and divide by n = 6: \\(\\text{MAD} = (%d + %d + %d + %d + %d + %d)/6 = %d/6 = %d\\).",
+		expSub3 = fmt.Sprintf("Some os desvios absolutos e divida por n = 6: \\(\\text{MAD} = (%d + %d + %d + %d + %d + %d)/6 = %d/6 = %d\\).",
 			d1, d2, d3, d3, d2, d1, sumDev, mad)
 	}
 
 	ans := strconv.Itoa(mad)
-	q := fmt.Sprintf("Find the mean absolute deviation of the data set \\(\\{%s\\}\\).", joinInts(data))
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. The mean absolute deviation (MAD) measures the average distance of data values from their arithmetic mean: \\(\\text{MAD} = \\frac{1}{n} \\sum_{i=1}^n |x_i - \\mu|\\), where \\(\\mu = \\frac{1}{n} \\sum_{i=1}^n x_i\\).\n\nSubgoal 2: Substitute parameters. %s\n\nSubgoal 3: Evaluate and simplify. %s", expSub2, expSub3)
+	q := fmt.Sprintf("Encontre o desvio médio absoluto do conjunto de dados \\(\\{%s\\}\\).", joinInts(data))
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o problema. O desvio médio absoluto (DMA) mede a distância média dos valores de dados em relação à sua média aritmética: \\(\\text{DMA} = \\frac{1}{n} \\sum_{i=1}^n |x_i - \\mu|\\), em que \\(\\mu = \\frac{1}{n} \\sum_{i=1}^n x_i\\).\n\nSubobjetivo 2: Substituir os parâmetros. %s\n\nSubobjetivo 3: Calcular e simplificar. %s", expSub2, expSub3)
 
 	return generator.Problem{
 		Question:    q,
@@ -156,8 +156,8 @@ func (g *iqrGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	lower := vals[:m]
 	upper := vals[m:]
 	ans := strconv.Itoa(iqr)
-	q := fmt.Sprintf("Find the interquartile range of the sorted data set \\(\\{%s\\}\\).", joinInts(vals))
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. The interquartile range (IQR) measures the statistical dispersion of the middle half of an ordered data set: \\(\\text{IQR} = Q_3 - Q_1\\), where \\(Q_1\\) is the lower quartile and \\(Q_3\\) is the upper quartile.\n\nSubgoal 2: Substitute parameters. The ordered data set contains %d values. Divide the data into equal halves: the lower half is \\(\\{%s\\}\\) with median \\(Q_1 = (%d + %d)/2 = %d\\) and the upper half is \\(\\{%s\\}\\) with median \\(Q_3 = (%d + %d)/2 = %d\\).\n\nSubgoal 3: Evaluate and simplify. Subtract the lower quartile from the upper quartile: \\(\\text{IQR} = %d - %d = %d\\).",
+	q := fmt.Sprintf("Encontre o intervalo interquartil do conjunto de dados ordenado \\(\\{%s\\}\\).", joinInts(vals))
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o problema. O intervalo interquartil (IIQ) mede a dispersão estatística da metade central de um conjunto de dados ordenado: \\(\\text{IIQ} = Q_3 - Q_1\\), em que \\(Q_1\\) é o quartil inferior e \\(Q_3\\) é o quartil superior.\n\nSubobjetivo 2: Substituir os parâmetros. O conjunto de dados ordenado contém %d valores. Divida os dados em duas metades iguais: a metade inferior é \\(\\{%s\\}\\) com mediana \\(Q_1 = (%d + %d)/2 = %d\\) e a metade superior é \\(\\{%s\\}\\) com mediana \\(Q_3 = (%d + %d)/2 = %d\\).\n\nSubobjetivo 3: Calcular e simplificar. Subtraia o quartil inferior do quartil superior: \\(\\text{IIQ} = %d - %d = %d\\).",
 		n, joinInts(lower), vals[m/2-1], vals[m/2], q1,
 		joinInts(upper), vals[m+m/2-1], vals[m+m/2], q3,
 		q3, q1, iqr)
@@ -187,9 +187,9 @@ func (g *quartileGen) Generate(ctx generator.GeneratorContext) generator.Problem
 
 	var vals []int
 	var q1, q3, want int
-	which := "lower"
+	which := "inferior"
 	if rand.Intn(2) == 1 {
-		which = "upper"
+		which = "superior"
 	}
 
 	for {
@@ -205,7 +205,7 @@ func (g *quartileGen) Generate(ctx generator.GeneratorContext) generator.Problem
 
 		q1 = (vals[m/2-1] + vals[m/2]) / 2
 		q3 = (vals[m+m/2-1] + vals[m+m/2]) / 2
-		if which == "lower" {
+		if which == "inferior" {
 			want = q1
 		} else {
 			want = q3
@@ -221,14 +221,14 @@ func (g *quartileGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	upper := vals[m:]
 	half := lower
 	midA, midB := vals[m/2-1], vals[m/2]
-	if which == "upper" {
+	if which == "superior" {
 		half = upper
 		midA, midB = vals[m+m/2-1], vals[m+m/2]
 	}
 
 	ans := strconv.Itoa(want)
-	q := fmt.Sprintf("Find the %s quartile of the sorted data set \\(\\{%s\\}\\).", which, joinInts(vals))
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. Quartiles partition an ordered data set into four equal parts. The lower quartile \\(Q_1\\) is the median of the lower half of the data and the upper quartile \\(Q_3\\) is the median of the upper half.\n\nSubgoal 2: Substitute parameters. The ordered data set contains %d values. Divide the data into two equal halves. The %s half comprises the %d values \\(\\{%s\\}\\).\n\nSubgoal 3: Evaluate and simplify. Locate the middle pair of the %s half: %d and %d. Compute their median: \\(Q = (%d + %d)/2 = %d/2 = %d\\).",
+	q := fmt.Sprintf("Encontre o quartil %s do conjunto de dados ordenado \\(\\{%s\\}\\).", which, joinInts(vals))
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o problema. Os quartis dividem um conjunto de dados ordenado em quatro partes iguais. O quartil inferior \\(Q_1\\) é a mediana da metade inferior dos dados e o quartil superior \\(Q_3\\) é a mediana da metade superior.\n\nSubobjetivo 2: Substituir os parâmetros. O conjunto de dados ordenado contém %d valores. Divida os dados em duas metades iguais. A metade %s compreende os %d valores \\(\\{%s\\}\\).\n\nSubobjetivo 3: Calcular e simplificar. Localize o par central da metade %s: %d e %d. Calcule a mediana deles: \\(Q = (%d + %d)/2 = %d/2 = %d\\).",
 		n, which, m, joinInts(half),
 		which, midA, midB, midA, midB, midA+midB, want)
 
@@ -271,8 +271,8 @@ func (g *zscoreGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	}
 
 	ans := strconv.Itoa(k)
-	q := fmt.Sprintf("A distribution has mean %d and standard deviation %d. Find the z-score of the value %d.", mean, sd, x)
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. The standard score or z-score transforms an observed value \\(x\\) into standard deviation units relative to the distribution mean \\(\\mu\\): \\(z = \\frac{x - \\mu}{\\sigma}\\).\n\nSubgoal 2: Substitute parameters. Given mean \\(\\mu = %d\\), standard deviation \\(\\sigma = %d\\) and value \\(x = %d\\), substitute into the formula: \\(z = \\frac{%d - %d}{%d}\\).\n\nSubgoal 3: Evaluate and simplify. Compute the deviation in the numerator \\(%d - %d = %d\\) and divide by the standard deviation: \\(z = \\frac{%d}{%d} = %d\\). A value above the mean has a positive z-score and a value below the mean has a negative z-score.",
+	q := fmt.Sprintf("Uma distribuição tem média %d e desvio padrão %d. Encontre o escore z do valor %d.", mean, sd, x)
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o problema. O escore padrão ou escore z transforma um valor observado \\(x\\) em unidades de desvio padrão em relação à média da distribuição \\(\\mu\\): \\(z = \\frac{x - \\mu}{\\sigma}\\).\n\nSubobjetivo 2: Substituir os parâmetros. Dados a média \\(\\mu = %d\\), o desvio padrão \\(\\sigma = %d\\) e o valor \\(x = %d\\), substitua na fórmula: \\(z = \\frac{%d - %d}{%d}\\).\n\nSubobjetivo 3: Calcular e simplificar. Calcule o desvio no numerador \\(%d - %d = %d\\) e divida pelo desvio padrão: \\(z = \\frac{%d}{%d} = %d\\). Um valor acima da média tem escore z positivo e um valor abaixo da média tem escore z negativo.",
 		mean, sd, x, x, mean, sd,
 		x, mean, x-mean, x-mean, sd, k)
 
@@ -309,8 +309,8 @@ func (g *standardErrorGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	s := r * mult
 	ans := strconv.Itoa(mult)
 
-	q := fmt.Sprintf("A sample of size %d has a standard deviation of %d. Find the standard error of the mean.", n, s)
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. The standard error of the mean (SE) measures the dispersion of sample means across repeated samples of size n: \\(\\text{SE} = \\frac{\\sigma}{\\sqrt{n}}\\), where \\(\\sigma\\) is the standard deviation and \\(n\\) is the sample size.\n\nSubgoal 2: Substitute parameters. Substitute sample size \\(n = %d\\) and sample standard deviation \\(s = %d\\) into the formula: \\(\\text{SE} = \\frac{%d}{\\sqrt{%d}}\\).\n\nSubgoal 3: Evaluate and simplify. Evaluate the square root in the denominator \\(\\sqrt{%d} = %d\\) and divide: \\(\\text{SE} = \\frac{%d}{%d} = %d\\).",
+	q := fmt.Sprintf("Uma amostra de tamanho %d tem desvio padrão %d. Encontre o erro padrão da média.", n, s)
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o problema. O erro padrão da média (EP) mede a dispersão das médias amostrais em amostras repetidas de tamanho n: \\(\\text{EP} = \\frac{\\sigma}{\\sqrt{n}}\\), em que \\(\\sigma\\) é o desvio padrão e \\(n\\) é o tamanho da amostra.\n\nSubobjetivo 2: Substituir os parâmetros. Substitua o tamanho da amostra \\(n = %d\\) e o desvio padrão amostral \\(s = %d\\) na fórmula: \\(\\text{EP} = \\frac{%d}{\\sqrt{%d}}\\).\n\nSubobjetivo 3: Calcular e simplificar. Calcule a raiz quadrada no denominador \\(\\sqrt{%d} = %d\\) e divida: \\(\\text{EP} = \\frac{%d}{%d} = %d\\).",
 		n, s, s, n,
 		n, r, s, r, mult)
 
@@ -339,8 +339,8 @@ func (g *marginGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	margin := z * se
 	ans := strconv.Itoa(margin)
 
-	q := fmt.Sprintf("A confidence interval uses a critical value of %d and a standard error of %d. Find the margin of error.", z, se)
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. The margin of error (E) determines the half-width of a confidence interval around a point estimate: \\(E = z^* \\cdot \\text{SE}\\), where \\(z^*\\) is the critical value and \\(\\text{SE}\\) is the standard error.\n\nSubgoal 2: Substitute parameters. Substitute critical value \\(z^* = %d\\) and standard error \\(\\text{SE} = %d\\) into the product: \\(E = %d \\times %d\\).\n\nSubgoal 3: Evaluate and simplify. Multiply the factors to obtain \\(E = %d\\).",
+	q := fmt.Sprintf("Um intervalo de confiança usa um valor crítico de %d e um erro padrão de %d. Encontre a margem de erro.", z, se)
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o problema. A margem de erro (E) determina a semilargura de um intervalo de confiança em torno de uma estimativa pontual: \\(E = z^* \\cdot \\text{EP}\\), em que \\(z^*\\) é o valor crítico e \\(\\text{EP}\\) é o erro padrão.\n\nSubobjetivo 2: Substituir os parâmetros. Substitua o valor crítico \\(z^* = %d\\) e o erro padrão \\(\\text{EP} = %d\\) no produto: \\(E = %d \\times %d\\).\n\nSubobjetivo 3: Calcular e simplificar. Multiplique os fatores para obter \\(E = %d\\).",
 		z, se, z, se, margin)
 
 	return generator.Problem{
@@ -375,18 +375,18 @@ func (g *conditionalGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	}
 
 	ans := fmt.Sprintf("%d/%d", num, den)
-	q := fmt.Sprintf("For two events, \\(P(A \\text{ and } B) = \\frac{%d}{%d}\\) and \\(P(B) = \\frac{%d}{%d}\\). Find \\(P(A \\mid B)\\).", both, d, b, d)
+	q := fmt.Sprintf("Para dois eventos, \\(P(A \\text{ e } B) = \\frac{%d}{%d}\\) e \\(P(B) = \\frac{%d}{%d}\\). Encontre \\(P(A \\mid B)\\).", both, d, b, d)
 
 	var expSub3 string
 	if gcdVal > 1 {
-		expSub3 = fmt.Sprintf("Cancel the common denominator %d to obtain \\(\\frac{%d}{%d}\\) and simplify by dividing both numerator and denominator by their greatest common divisor %d: \\(P(A \\mid B) = \\frac{%d}{%d}\\).",
+		expSub3 = fmt.Sprintf("Cancele o denominador comum %d para obter \\(\\frac{%d}{%d}\\) e simplifique dividindo o numerador e o denominador pelo seu máximo divisor comum %d: \\(P(A \\mid B) = \\frac{%d}{%d}\\).",
 			d, both, b, gcdVal, num, den)
 	} else {
-		expSub3 = fmt.Sprintf("Cancel the common denominator %d to obtain the irreducible fraction \\(P(A \\mid B) = \\frac{%d}{%d}\\).",
+		expSub3 = fmt.Sprintf("Cancele o denominador comum %d para obter a fração irredutível \\(P(A \\mid B) = \\frac{%d}{%d}\\).",
 			d, num, den)
 	}
 
-	exp := fmt.Sprintf("Subgoal 1: State governing formula. The conditional probability of event A given event B is the ratio of their joint probability to the marginal probability of the conditioning event: \\(P(A \\mid B) = \\frac{P(A \\text{ and } B)}{P(B)}\\), where \\(P(B) > 0\\).\n\nSubgoal 2: Substitute parameters. Given joint probability \\(P(A \\text{ and } B) = \\frac{%d}{%d}\\) and condition probability \\(P(B) = \\frac{%d}{%d}\\), substitute them into the formula: \\(P(A \\mid B) = \\frac{%d/%d}{%d/%d}\\).\n\nSubgoal 3: Evaluate and simplify. %s",
+	exp := fmt.Sprintf("Subobjetivo 1: Enunciar a fórmula que rege o problema. A probabilidade condicional do evento A dado o evento B é a razão entre a probabilidade conjunta e a probabilidade marginal do evento condicionante: \\(P(A \\mid B) = \\frac{P(A \\text{ e } B)}{P(B)}\\), em que \\(P(B) > 0\\).\n\nSubobjetivo 2: Substituir os parâmetros. Dadas a probabilidade conjunta \\(P(A \\text{ e } B) = \\frac{%d}{%d}\\) e a probabilidade condicionante \\(P(B) = \\frac{%d}{%d}\\), substitua-as na fórmula: \\(P(A \\mid B) = \\frac{%d/%d}{%d/%d}\\).\n\nSubobjetivo 3: Calcular e simplificar. %s",
 		both, d, b, d, both, d, b, d, expSub3)
 
 	return generator.Problem{

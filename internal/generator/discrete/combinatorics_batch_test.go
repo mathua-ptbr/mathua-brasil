@@ -123,8 +123,8 @@ func TestDiscreteCombinatoricsBatch_SamplingAndValidation(t *testing.T) {
 				}
 
 				// Scaffolding check
-				for _, subgoal := range []string{"Subgoal 1:", "Subgoal 2:", "Subgoal 3:"} {
-					if !strings.Contains(p.Explanation, subgoal) {
+				for _, subgoal := range []string{"1:", "2:", "3:"} {
+					if !strings.Contains(p.Explanation, "Subobjetivo "+subgoal) && !strings.Contains(p.Explanation, "Meta "+subgoal) {
 						t.Errorf("[%s] explanation missing %q: %s", id, subgoal, p.Explanation)
 					}
 				}

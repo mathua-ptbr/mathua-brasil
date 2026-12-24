@@ -52,7 +52,7 @@ func (g *discBridgeGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	case "hamming":
 		return hammingProblem(o)
 	}
-	return discProblem(o, "What is 1 + 1? (enter a number)", "2", "One plus one is two.")
+	return discProblem(o, "Quanto é 1 + 1? (digite um número)", "2", "Um mais um é dois.")
 }
 
 func masterTheoremProblem(o int) generator.Problem {
@@ -77,9 +77,9 @@ func egfProblem(o int) generator.Problem {
 			ans *= k
 		}
 		return discProblem(o,
-			fmt.Sprintf("The exponential generating function is e^(%d x). What is the coefficient a_n for n = %d in sum a_n x^n/n!? (enter a number)", k, n),
+			fmt.Sprintf("A função geradora exponencial é e^(%d x). Qual é o coeficiente a_n para n = %d em soma a_n x^n/n!? (digite um número)", k, n),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Expanding e^(%d x) gives coefficient %d^%d = %d.", k, k, n, ans))
+			fmt.Sprintf("Expandindo e^(%d x), obtém-se o coeficiente %d^%d = %d.", k, k, n, ans))
 	case 2:
 		n := 1 + rand.Intn(5)
 		ans := 1
@@ -87,15 +87,15 @@ func egfProblem(o int) generator.Problem {
 			ans *= i
 		}
 		return discProblem(o,
-			fmt.Sprintf("The exponential generating function is 1/(1-x). What is the coefficient a_n for n = %d in sum a_n x^n/n!? (enter a number)", n),
+			fmt.Sprintf("A função geradora exponencial é 1/(1-x). Qual é o coeficiente a_n para n = %d em soma a_n x^n/n!? (digite um número)", n),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The ordinary coefficient is 1, so a_n = n! = %d.", ans))
+			fmt.Sprintf("O coeficiente ordinário é 1, então a_n = n! = %d.", ans))
 	default:
 		n := 1 + rand.Intn(6)
 		return discProblem(o,
-			fmt.Sprintf("The exponential generating function is x e^x. What is the coefficient a_n for n = %d in sum a_n x^n/n!? (enter a number)", n),
+			fmt.Sprintf("A função geradora exponencial é x e^x. Qual é o coeficiente a_n para n = %d em soma a_n x^n/n!? (digite um número)", n),
 			strconv.Itoa(n),
-			fmt.Sprintf("x e^x has coefficient a_n = n, so for n = %d the answer is %d.", n, n))
+			fmt.Sprintf("x e^x tem coeficiente a_n = n, então para n = %d a resposta é %d.", n, n))
 	}
 }
 
@@ -110,22 +110,22 @@ func relationClosureProblem(o int) generator.Problem {
 		have := rand.Intn(n + 1)
 		ans := n - have
 		return discProblem(o,
-			fmt.Sprintf("A relation on a set of %d elements already contains %d of the pairs (a, a). How many pairs must be added to form the reflexive closure? (enter a number)", n, have),
+			fmt.Sprintf("Uma relação sobre um conjunto de %d elementos já contém %d dos pares (a, a). Quantos pares devem ser adicionados para formar o fecho reflexivo? (digite um número)", n, have),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The reflexive closure needs all %d diagonal pairs, so it adds %d - %d = %d.", n, n, have, ans))
+			fmt.Sprintf("O fecho reflexivo precisa de todos os %d pares diagonais, então adiciona %d - %d = %d.", n, n, have, ans))
 	case 2:
 		m := 1 + rand.Intn(5)
 		return discProblem(o,
-			fmt.Sprintf("A relation consists of %d ordered pairs, and no pair has its reverse present. How many pairs must be added to form the symmetric closure? (enter a number)", m),
+			fmt.Sprintf("Uma relação consiste em %d pares ordenados, e nenhum par tem seu reverso presente. Quantos pares devem ser adicionados para formar o fecho simétrico? (digite um número)", m),
 			strconv.Itoa(m),
-			fmt.Sprintf("Each of the %d pairs contributes one missing reverse, so the symmetric closure adds %d pairs.", m, m))
+			fmt.Sprintf("Cada um dos %d pares contribui com um reverso ausente, então o fecho simétrico adiciona %d pares.", m, m))
 	default:
 		n := 2 + rand.Intn(5)
 		ans := n * (n - 1) / 2
 		return discProblem(o,
-			fmt.Sprintf("On vertices 1 to %d, the relation contains only the pairs (i, i+1) for i from 1 to %d. How many ordered pairs are in its transitive closure? (enter a number)", n, n-1),
+			fmt.Sprintf("Sobre os vértices 1 a %d, a relação contém apenas os pares (i, i+1) para i de 1 a %d. Quantos pares ordenados há em seu fecho transitivo? (digite um número)", n, n-1),
 			strconv.Itoa(ans),
-			fmt.Sprintf("The chain reaches every later vertex, so the closure has %d choose 2 = %d pairs.", n, ans))
+			fmt.Sprintf("A cadeia alcança todo vértice posterior, então o fecho tem %d escolha 2 = %d pares.", n, ans))
 	}
 }
 
@@ -137,16 +137,16 @@ func fsmProblem(o int) generator.Problem {
 		k := 1 + rand.Intn(12)
 		ans := (s + k) % m
 		return discProblem(o,
-			fmt.Sprintf("A machine has states 0 to %d and advances by one state modulo %d on every input. Starting in state %d, what state is reached after %d step(s)? (enter a number)", m-1, m, s, k),
+			fmt.Sprintf("Uma máquina tem estados de 0 a %d e avança um estado módulo %d a cada entrada. Começando no estado %d, qual estado é alcançado após %d passo(s)? (digite um número)", m-1, m, s, k),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Add %d to %d and reduce modulo %d: the result is %d.", k, s, m, ans))
+			fmt.Sprintf("Some %d a %d e reduza módulo %d: o resultado é %d.", k, s, m, ans))
 	case 2:
 		m := 2 + rand.Intn(5)
 		n := 2 + rand.Intn(5)
 		return discProblem(o,
-			fmt.Sprintf("One machine has %d states and another has %d states. How many states does their product machine have? (enter a number)", m, n),
+			fmt.Sprintf("Uma máquina tem %d estados e outra tem %d estados. Quantos estados tem a máquina produto delas? (digite um número)", m, n),
 			strconv.Itoa(m*n),
-			fmt.Sprintf("A product machine pairs every state of the first with every state of the second: %d x %d = %d.", m, n, m*n))
+			fmt.Sprintf("Uma máquina produto emparelha cada estado da primeira com cada estado da segunda: %d x %d = %d.", m, n, m*n))
 	default:
 		a := 2 + rand.Intn(2)
 		n := 2 + rand.Intn(4)
@@ -155,9 +155,9 @@ func fsmProblem(o int) generator.Problem {
 			ans *= a
 		}
 		return discProblem(o,
-			fmt.Sprintf("An alphabet has %d symbols. How many input strings of length %d are there? (enter a number)", a, n),
+			fmt.Sprintf("Um alfabeto tem %d símbolos. Quantas cadeias de entrada de comprimento %d existem? (digite um número)", a, n),
 			strconv.Itoa(ans),
-			fmt.Sprintf("Each of the %d positions has %d choices, so there are %d^%d = %d strings.", n, a, a, n, ans))
+			fmt.Sprintf("Cada uma das %d posições tem %d escolhas, então há %d^%d = %d cadeias.", n, a, a, n, ans))
 	}
 }
 
@@ -172,20 +172,20 @@ func hammingProblem(o int) generator.Problem {
 	switch o {
 	case 1:
 		return discProblem(o,
-			fmt.Sprintf("A Hamming code carries %d data bits. What is the smallest number of parity bits r with 2^r at least %d + r + 1? (enter a number)", p.m, p.m),
+			fmt.Sprintf("Um código de Hamming carrega %d bits de dados. Qual é o menor número de bits de paridade r com 2^r pelo menos %d + r + 1? (digite um número)", p.m, p.m),
 			strconv.Itoa(p.r),
-			fmt.Sprintf("Testing r from one upward, the first value with 2^r at least %d is %d.", p.m+p.r+1, p.r))
+			fmt.Sprintf("Testando r a partir de um, o primeiro valor com 2^r pelo menos %d é %d.", p.m+p.r+1, p.r))
 	case 2:
 		return discProblem(o,
-			fmt.Sprintf("A Hamming code has %d data bits and %d parity bits. What is the total codeword length? (enter a number)", p.m, p.r),
+			fmt.Sprintf("Um código de Hamming tem %d bits de dados e %d bits de paridade. Qual é o comprimento total da palavra-código? (digite um número)", p.m, p.r),
 			strconv.Itoa(p.m+p.r),
-			fmt.Sprintf("The code length is the data bits plus the parity bits: %d + %d = %d.", p.m, p.r, p.m+p.r))
+			fmt.Sprintf("O comprimento do código é a soma dos bits de dados com os bits de paridade: %d + %d = %d.", p.m, p.r, p.m+p.r))
 	default:
 		d := 3 + 2*rand.Intn(6)
 		ans := (d - 1) / 2
 		return discProblem(o,
-			fmt.Sprintf("A code has minimum Hamming distance %d. How many bit errors can it correct? (enter a number)", d),
+			fmt.Sprintf("Um código tem distância de Hamming mínima %d. Quantos erros de bit ele pode corrigir? (digite um número)", d),
 			strconv.Itoa(ans),
-			fmt.Sprintf("A code with distance %d corrects floor((%d - 1)/2) = %d errors.", d, d, ans))
+			fmt.Sprintf("Um código com distância %d corrige floor((%d - 1)/2) = %d erros.", d, d, ans))
 	}
 }

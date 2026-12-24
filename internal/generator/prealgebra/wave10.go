@@ -91,7 +91,7 @@ func w10NumericEqual(expected, answer string) bool {
 type w10ThreeTermRatioGen struct{}
 
 func (g *w10ThreeTermRatioGen) AnswerFormat() generator.AnswerFormat {
-	return generator.AnswerFormat{Hint: "Ratio as a:b:c, e.g. 2:3:4", InputMode: "text"}
+	return generator.AnswerFormat{Hint: "Razão como a:b:c, por exemplo 2:3:4", InputMode: "text"}
 }
 
 func (g *w10ThreeTermRatioGen) Grade(expected, userAnswer string) grader.Result {
@@ -99,12 +99,12 @@ func (g *w10ThreeTermRatioGen) Grade(expected, userAnswer string) grader.Result 
 		e1, e2, e3, eOK := w10NormaliseTriple(expected)
 		a1, a2, a3, aOK := w10NormaliseTriple(userAnswer)
 		if !eOK || !aOK {
-			return grader.Result{Correct: false, Score: 0, Feedback: "Enter the ratio as a:b:c"}
+			return grader.Result{Correct: false, Score: 0, Feedback: "Digite a razão como a:b:c"}
 		}
 		if e1 == a1 && e2 == a2 && e3 == a3 {
 			return grader.Result{Correct: true, Score: 1}
 		}
-		return grader.Result{Correct: false, Score: 0, Feedback: "Incorrect ratio"}
+		return grader.Result{Correct: false, Score: 0, Feedback: "Razão incorreta"}
 	}
 	if w10NumericEqual(expected, userAnswer) {
 		return grader.Result{Correct: true, Score: 1}
@@ -137,16 +137,16 @@ func (g *w10ThreeTermRatioGen) Generate(ctx generator.GeneratorContext) generato
 		case 1:
 			ans := fmt.Sprintf("%d:%d:%d", r1, r2, r3)
 			return w10P(o,
-				fmt.Sprintf("A bag has %d red, %d blue and %d green counters. Write the ratio red:blue:green in simplest form.", a, b, c),
+				fmt.Sprintf("Um saco tem %d fichas vermelhas, %d azuis e %d verdes. Escreva a razão vermelho:azul:verde na forma mais simples.", a, b, c),
 				ans,
-				fmt.Sprintf("The common factor is %d, so divide every count by %d: %d:%d:%d.", scale, scale, r1, r2, r3),
+				fmt.Sprintf("O fator comum é %d, então divida cada quantidade por %d: %d:%d:%d.", scale, scale, r1, r2, r3),
 				facts)
 		case 2:
 			ans := fmt.Sprintf("%d:%d:%d", r1, r2, r3)
 			return w10P(o,
-				fmt.Sprintf("Simplify the three-term ratio %d:%d:%d.", a, b, c),
+				fmt.Sprintf("Simplifique a razão de três termos %d:%d:%d.", a, b, c),
 				ans,
-				fmt.Sprintf("Divide all three terms by their common factor %d to get %d:%d:%d.", scale, r1, r2, r3),
+				fmt.Sprintf("Divida os três termos pelo fator comum %d para obter %d:%d:%d.", scale, r1, r2, r3),
 				facts)
 		default:
 			unit := 1 + rand.Intn(10)
@@ -162,9 +162,9 @@ func (g *w10ThreeTermRatioGen) Generate(ctx generator.GeneratorContext) generato
 			w10I(facts, "scale", unit)
 			w10I(facts, "total", total)
 			return w10P(o,
-				fmt.Sprintf("Three quantities are in the ratio %d:%d:%d and their total is %d. What is the largest quantity?", r1, r2, r3, total),
+				fmt.Sprintf("Três quantidades estão na razão %d:%d:%d e o total delas é %d. Qual é a maior quantidade?", r1, r2, r3, total),
 				strconv.Itoa(ans),
-				fmt.Sprintf("One part is %d / (%d+%d+%d) = %d. The largest share is %d parts, or %d.", total, r1, r2, r3, unit, largest, ans),
+				fmt.Sprintf("Uma parte é %d / (%d+%d+%d) = %d. A maior parte é %d partes, ou %d.", total, r1, r2, r3, unit, largest, ans),
 				facts)
 		}
 	}
@@ -177,7 +177,7 @@ func (g *w10ThreeTermRatioGen) Generate(ctx generator.GeneratorContext) generato
 type w10PartWholeGen struct{}
 
 func (g *w10PartWholeGen) AnswerFormat() generator.AnswerFormat {
-	return generator.AnswerFormat{Hint: "Ratio as a:b, or a number when asked", InputMode: "text"}
+	return generator.AnswerFormat{Hint: "Razão como a:b, ou um número quando solicitado", InputMode: "text"}
 }
 
 func (g *w10PartWholeGen) Grade(expected, userAnswer string) grader.Result {
@@ -185,12 +185,12 @@ func (g *w10PartWholeGen) Grade(expected, userAnswer string) grader.Result {
 		e1, e2, eOK := w10NormalisePair(expected)
 		a1, a2, aOK := w10NormalisePair(userAnswer)
 		if !eOK || !aOK {
-			return grader.Result{Correct: false, Score: 0, Feedback: "Enter the ratio as a:b"}
+			return grader.Result{Correct: false, Score: 0, Feedback: "Digite a razão como a:b"}
 		}
 		if e1 == a1 && e2 == a2 {
 			return grader.Result{Correct: true, Score: 1}
 		}
-		return grader.Result{Correct: false, Score: 0, Feedback: "Incorrect ratio"}
+		return grader.Result{Correct: false, Score: 0, Feedback: "Razão incorreta"}
 	}
 	if w10NumericEqual(expected, userAnswer) {
 		return grader.Result{Correct: true, Score: 1}
@@ -241,21 +241,21 @@ func (g *w10PartWholeGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		case 1:
 			ans := fmt.Sprintf("%d:%d", partRatio, wholeRatio)
 			return w10P(o,
-				fmt.Sprintf("A class has %d boys and %d girls. Write the ratio of boys to all students in simplest form.", part, other),
+				fmt.Sprintf("Uma turma tem %d meninos e %d meninas. Escreva a razão de meninos para o total de alunos na forma mais simples.", part, other),
 				ans,
-				fmt.Sprintf("There are %d + %d = %d students. The ratio %d:%d simplifies by %d to %d:%d.", part, other, whole, part, whole, scale, partRatio, wholeRatio),
+				fmt.Sprintf("Há %d + %d = %d alunos. A razão %d:%d simplifica por %d para %d:%d.", part, other, whole, part, whole, scale, partRatio, wholeRatio),
 				facts)
 		case 2:
 			return w10P(o,
-				fmt.Sprintf("The ratio of a part to the whole is %d:%d. The part is %d. What is the whole?", partRatio, wholeRatio, part),
+				fmt.Sprintf("A razão de uma parte para o todo é %d:%d. A parte é %d. Qual é o todo?", partRatio, wholeRatio, part),
 				strconv.Itoa(whole),
-				fmt.Sprintf("The scale factor is %d / %d = %d, so the whole is %d x %d = %d.", part, partRatio, scale, wholeRatio, scale, whole),
+				fmt.Sprintf("O fator de escala é %d / %d = %d, então o todo é %d x %d = %d.", part, partRatio, scale, wholeRatio, scale, whole),
 				facts)
 		default:
 			return w10P(o,
-				fmt.Sprintf("The ratio of red counters to all counters is %d:%d. There are %d blue counters and no other colours. How many red counters are there?", partRatio, wholeRatio, other),
+				fmt.Sprintf("A razão entre fichas vermelhas e todas as fichas é %d:%d. Há %d fichas azuis e nenhuma outra cor. Quantas fichas vermelhas há?", partRatio, wholeRatio, other),
 				strconv.Itoa(part),
-				fmt.Sprintf("Blue is %d - %d = %d %s, so one ratio part is %d / %d = %d counters. Red is %d %s, or %d.", wholeRatio, partRatio, q, w10PartWord(q), other, q, scale, partRatio, w10PartWord(partRatio), part),
+				fmt.Sprintf("Azul é %d - %d = %d %s, então uma parte da razão é %d / %d = %d fichas. Vermelho é %d %s, ou %d.", wholeRatio, partRatio, q, w10PartWord(q), other, q, scale, partRatio, w10PartWord(partRatio), part),
 				facts)
 		}
 	}
@@ -287,21 +287,21 @@ func (g *w10OriginalAmountGen) Generate(ctx generator.GeneratorContext) generato
 	switch o {
 	case 1:
 		return w10P(o,
-			fmt.Sprintf("After a %d%% increase, a price is %d. What was the original price?", percent, newValue),
+			fmt.Sprintf("Após um aumento de %d%%, um preço é %d. Qual era o preço original?", percent, newValue),
 			strconv.Itoa(original),
-			fmt.Sprintf("The new price is %d%% of the original, so the original is %d / 1.%02d = %d.", 100+percent, newValue, percent, original),
+			fmt.Sprintf("O novo preço é %d%% do original, então o original é %d / 1.%02d = %d.", 100+percent, newValue, percent, original),
 			facts)
 	case 2:
 		return w10P(o,
-			fmt.Sprintf("After a %d%% decrease, a price is %d. What was the original price?", percent, newValue),
+			fmt.Sprintf("Após uma redução de %d%%, um preço é %d. Qual era o preço original?", percent, newValue),
 			strconv.Itoa(original),
-			fmt.Sprintf("The new price is %d%% of the original, so the original is %d / 0.%02d = %d.", 100-percent, newValue, 100-percent, original),
+			fmt.Sprintf("O novo preço é %d%% do original, então o original é %d / 0.%02d = %d.", 100-percent, newValue, 100-percent, original),
 			facts)
 	default:
 		return w10P(o,
-			fmt.Sprintf("After a %d%% increase, a price is %d. How much was added to the original price?", percent, newValue),
+			fmt.Sprintf("Após um aumento de %d%%, um preço é %d. Quanto foi acrescentado ao preço original?", percent, newValue),
 			strconv.Itoa(change),
-			fmt.Sprintf("The original price is %d, and the new price is %d. The increase is %d - %d = %d.", original, newValue, newValue, original, change),
+			fmt.Sprintf("O preço original é %d, e o novo preço é %d. O aumento é %d - %d = %d.", original, newValue, newValue, original, change),
 			facts)
 	}
 }
@@ -326,9 +326,9 @@ func (g *w10LiteralEquationGen) Generate(ctx generator.GeneratorContext) generat
 		w10I(facts, "value2", l)
 		w10I(facts, "value3", 2)
 		return w10P(o,
-			fmt.Sprintf("The perimeter of a rectangle is P = 2l + 2w. If P = %d and l = %d, what is w?", perimeter, l),
+			fmt.Sprintf("O perímetro de um retângulo é P = 2l + 2w. Se P = %d e l = %d, qual é w?", perimeter, l),
 			strconv.Itoa(w),
-			fmt.Sprintf("Subtract 2l from P: %d - 2(%d) = %d. Divide by 2: %d / 2 = %d.", perimeter, l, 2*w, 2*w, w),
+			fmt.Sprintf("Subtraia 2l de P: %d - 2(%d) = %d. Divida por 2: %d / 2 = %d.", perimeter, l, 2*w, 2*w, w),
 			facts)
 	case 2:
 		l := 2 + rand.Intn(9)
@@ -341,9 +341,9 @@ func (g *w10LiteralEquationGen) Generate(ctx generator.GeneratorContext) generat
 		w10I(facts, "value2", l)
 		w10I(facts, "value3", w)
 		return w10P(o,
-			fmt.Sprintf("The volume of a rectangular prism is V = lwh. If V = %d, l = %d and w = %d, what is h?", volume, l, w),
+			fmt.Sprintf("O volume de um prisma retangular é V = lwh. Se V = %d, l = %d e w = %d, qual é h?", volume, l, w),
 			strconv.Itoa(h),
-			fmt.Sprintf("Divide the volume by the product of the other two dimensions: %d / (%d x %d) = %d.", volume, l, w, h),
+			fmt.Sprintf("Divida o volume pelo produto das outras duas dimensões: %d / (%d x %d) = %d.", volume, l, w, h),
 			facts)
 	default:
 		b1 := 2 + rand.Intn(9)
@@ -356,9 +356,9 @@ func (g *w10LiteralEquationGen) Generate(ctx generator.GeneratorContext) generat
 		w10I(facts, "value2", b1)
 		w10I(facts, "value3", b2)
 		return w10P(o,
-			fmt.Sprintf("The area of a trapezoid is A = (b1 + b2)h / 2. If A = %d, b1 = %d and b2 = %d, what is h?", area, b1, b2),
+			fmt.Sprintf("A área de um trapézio é A = (b1 + b2)h / 2. Se A = %d, b1 = %d e b2 = %d, qual é h?", area, b1, b2),
 			strconv.Itoa(h),
-			fmt.Sprintf("Multiply the area by 2 and divide by the sum of the bases: 2(%d) / (%d + %d) = %d.", area, b1, b2, h),
+			fmt.Sprintf("Multiplique a área por 2 e divida pela soma das bases: 2(%d) / (%d + %d) = %d.", area, b1, b2, h),
 			facts)
 	}
 }

@@ -28,23 +28,23 @@ func TestIneqRationalSolutionCoversBothBranches(t *testing.T) {
 			schema, ok := loader.Schema("alg.ineq.rational")
 			t.Fatalf("schema was not used for %s branch: %q (loaded=%v facts=%v missing=%v)", extreme, p.Question, ok, p.Facts, solutions.Missing(schema, p.Facts))
 		}
-		if !strings.Contains(got, "The numerator 1 is positive") {
+		if !strings.Contains(got, "O numerador 1 é positivo") {
 			t.Fatalf("%s branch lacks the numerator reasoning: %q", extreme, got)
 		}
 		switch extreme {
-		case "smallest":
-			if !strings.Contains(got, "smallest") || !strings.Contains(got, "x >") || strings.Contains(got, "largest") {
+		case "menor":
+			if !strings.Contains(got, "menor") || !strings.Contains(got, "x >") || strings.Contains(got, "maior") {
 				t.Fatalf("smallest branch got the wrong walkthrough: %q", got)
 			}
-		case "largest":
-			if !strings.Contains(got, "largest") || !strings.Contains(got, "x <") || strings.Contains(got, "smallest") {
+		case "maior":
+			if !strings.Contains(got, "maior") || !strings.Contains(got, "x <") || strings.Contains(got, "menor") {
 				t.Fatalf("largest branch got the wrong walkthrough: %q", got)
 			}
 		default:
 			t.Fatalf("unexpected extreme fact %q", extreme)
 		}
 	}
-	if !seen["smallest"] || !seen["largest"] {
+	if !seen["menor"] || !seen["maior"] {
 		t.Fatalf("both branches were not generated: %v", seen)
 	}
 }
@@ -197,7 +197,7 @@ func TestMultiStepInequalityHasAnExactBoundary(t *testing.T) {
 		}
 		// "Solve:" alone invited "x > 5", which the numeric grader cannot read
 		// (reports 228 and 226). The question has to name the number it wants.
-		if !strings.Contains(p.Question, "boundary of the solution set") {
+		if !strings.Contains(p.Question, "fronteira do conjunto solução") {
 			t.Fatalf("%q does not ask for the boundary", p.Question)
 		}
 	}
@@ -269,7 +269,7 @@ func TestSystemQuestionsAskForThePair(t *testing.T) {
 
 	for i := 0; i < 100; i++ {
 		p := (&sysSubstitutionGen{}).Generate(generator.GeneratorContext{})
-		if !strings.Contains(p.Question, "Give both values as") {
+		if !strings.Contains(p.Question, "Dê ambos os valores como") {
 			t.Fatalf("substitution stem does not ask for the pair: %q", p.Question)
 		}
 		m := pair.FindStringSubmatch(p.Answer)
@@ -286,7 +286,7 @@ func TestSystemQuestionsAskForThePair(t *testing.T) {
 
 	for i := 0; i < 100; i++ {
 		p := (&sysEliminationGen{}).Generate(generator.GeneratorContext{})
-		if !strings.Contains(p.Question, "Give both values as") {
+		if !strings.Contains(p.Question, "Dê ambos os valores como") {
 			t.Fatalf("elimination stem does not ask for the pair: %q", p.Question)
 		}
 		m := pair.FindStringSubmatch(p.Answer)
@@ -347,19 +347,19 @@ func TestPolyRootsPrintsReadableCoefficients(t *testing.T) {
 func TestEqTrinomialAsksForTheRoot(t *testing.T) {
 	g := &eqTrinomialGen{}
 	format := g.AnswerFormat()
-	if !strings.Contains(format.Hint, "value of x") {
+	if !strings.Contains(format.Hint, "valor de x") {
 		t.Fatalf("expected a root hint, got %q", format.Hint)
 	}
 	for i := 0; i < 100; i++ {
 		p := g.Generate(generator.GeneratorContext{Difficulty: rand.Float64()})
-		if !strings.Contains(p.Question, "Enter the value of") {
+		if !strings.Contains(p.Question, "Digite o valor de") {
 			t.Fatalf("expected an explicit root request, got %q", p.Question)
 		}
 	}
 }
 
 func TestACMethodTrinomialMultipliesOut(t *testing.T) {
-	q := regexp.MustCompile(`^Factor: \\\((\d+)x\^\{2\} \+ (\d+)x \+ (\d+)\\\)$`)
+	q := regexp.MustCompile(`^Fatore: \\\((\d+)x\^\{2\} \+ (\d+)x \+ (\d+)\\\)$`)
 	ans := regexp.MustCompile(`^\((\d+)x \+ (\d+)\)\(x \+ (\d+)\)$`)
 	g := &factorACMethodGen{}
 	wideLead := 0
@@ -437,7 +437,7 @@ func TestAbsoluteValueStemHasNoPlusMinus(t *testing.T) {
 			t.Fatalf("absolute-value problem writes a plus followed by a negative: q=%q e=%q", p.Question, p.Explanation)
 		}
 	}
-	if hint := g.AnswerFormat().Hint; !strings.Contains(hint, "comma") {
+	if hint := g.AnswerFormat().Hint; !strings.Contains(hint, "vírgula") {
 		t.Fatalf("absolute-value answer hint does not explain the comma-separated form: %q", hint)
 	}
 }

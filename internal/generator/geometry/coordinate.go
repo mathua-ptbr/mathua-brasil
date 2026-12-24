@@ -69,14 +69,14 @@ func (g *slopeGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	}
 
 	rise := y2 - y1
-	subgoal1 := "Subgoal 1: State governing formula. The slope m of a non-vertical line passing through points (x_1, y_1) and (x_2, y_2) is given by m = (y_2 - y_1) / (x_2 - x_1)."
-	subgoal2 := fmt.Sprintf("Subgoal 2: Substitute parameters. For coordinates (%d, %d) and (%d, %d), the rise is %d - (%d) = %d and run is %d - (%d) = %d.",
+	subgoal1 := "Subobjetivo 1: Enuncie a fórmula geral. A inclinação m de uma reta não vertical que passa pelos pontos (x_1, y_1) e (x_2, y_2) é dada por m = (y_2 - y_1) / (x_2 - x_1)."
+	subgoal2 := fmt.Sprintf("Subobjetivo 2: Substitua os parâmetros. Para as coordenadas (%d, %d) e (%d, %d), a variação vertical é %d - (%d) = %d e a variação horizontal é %d - (%d) = %d.",
 		x1, y1, x2, y2, y2, y1, rise, x2, x1, run)
-	subgoal3 := fmt.Sprintf("Subgoal 3: Evaluate and simplify. Dividing rise by run yields slope m = %d / %d = %s.",
+	subgoal3 := fmt.Sprintf("Subobjetivo 3: Calcule e simplifique. Dividindo a variação vertical pela horizontal, obtém-se a inclinação m = %d / %d = %s.",
 		rise, run, answer)
 
 	return generator.Problem{
-		Question:    fmt.Sprintf("Find the slope of the line through \\((%d,%d)\\) and \\((%d,%d)\\).", x1, y1, x2, y2),
+		Question:    fmt.Sprintf("Encontre a inclinação da reta que passa por \\((%d,%d)\\) e \\((%d,%d)\\).", x1, y1, x2, y2),
 		Answer:      answer,
 		Explanation: strings.Join([]string{subgoal1, subgoal2, subgoal3}, " "),
 		Facts: map[string]string{
@@ -119,14 +119,14 @@ func (g *distance3DGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	}
 
 	sumSq := a*a + b*b + c*c
-	subgoal1 := "Subgoal 1: State governing formula. The 3D Euclidean distance between the origin (0,0,0) and point (a, b, c) is given by d = \\sqrt{a^2 + b^2 + c^2}."
-	subgoal2 := fmt.Sprintf("Subgoal 2: Substitute parameters. For coordinates a = %d, b = %d and c = %d, the sum of squares is (%d)^2 + (%d)^2 + (%d)^2 = %d + %d + %d = %d.",
+	subgoal1 := "Subobjetivo 1: Enuncie a fórmula geral. A distância euclidiana 3D entre a origem (0,0,0) e o ponto (a, b, c) é dada por d = \\sqrt{a^2 + b^2 + c^2}."
+	subgoal2 := fmt.Sprintf("Subobjetivo 2: Substitua os parâmetros. Para as coordenadas a = %d, b = %d e c = %d, a soma dos quadrados é (%d)^2 + (%d)^2 + (%d)^2 = %d + %d + %d = %d.",
 		a, b, c, a, b, c, a*a, b*b, c*c, sumSq)
-	subgoal3 := fmt.Sprintf("Subgoal 3: Evaluate and simplify. Taking the square root yields distance d = \\sqrt{%d} = %s units.",
+	subgoal3 := fmt.Sprintf("Subobjetivo 3: Calcule e simplifique. Extraindo a raiz quadrada, obtém-se a distância d = \\sqrt{%d} = %s unidades.",
 		sumSq, answer)
 
 	return generator.Problem{
-		Question:    fmt.Sprintf("Find the distance between the points \\((0,0,0)\\) and \\((%d,%d,%d)\\).", a, b, c),
+		Question:    fmt.Sprintf("Encontre a distância entre os pontos \\((0,0,0)\\) e \\((%d,%d,%d)\\).", a, b, c),
 		Answer:      answer,
 		Explanation: strings.Join([]string{subgoal1, subgoal2, subgoal3}, " "),
 		Facts: map[string]string{
@@ -161,14 +161,14 @@ func (g *trapezoidAreaGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	}
 
 	avgBase := (b1 + b2) / 2
-	subgoal1 := "Subgoal 1: State governing formula. The area of a trapezoid with parallel bases b_1 and b_2 and height h is given by A = ((b_1 + b_2) / 2) \\cdot h."
-	subgoal2 := fmt.Sprintf("Subgoal 2: Substitute parameters. For parallel bases b_1 = %d and b_2 = %d and height h = %d, the average base is (%d + %d) / 2 = %d.",
+	subgoal1 := "Subobjetivo 1: Enuncie a fórmula geral. A área de um trapézio com bases paralelas b_1 e b_2 e altura h é dada por A = ((b_1 + b_2) / 2) \\cdot h."
+	subgoal2 := fmt.Sprintf("Subobjetivo 2: Substitua os parâmetros. Para as bases paralelas b_1 = %d e b_2 = %d e altura h = %d, a base média é (%d + %d) / 2 = %d.",
 		b1, b2, h, b1, b2, avgBase)
-	subgoal3 := fmt.Sprintf("Subgoal 3: Evaluate and simplify. Multiplying by height gives area A = (%d)(%d) = %s square units.",
+	subgoal3 := fmt.Sprintf("Subobjetivo 3: Calcule e simplifique. Multiplicando pela altura, obtém-se a área A = (%d)(%d) = %s unidades quadradas.",
 		avgBase, h, answer)
 
 	return generator.Problem{
-		Question:    fmt.Sprintf("A trapezoid has parallel sides of %d and %d and a height of %d. What is its area?", b1, b2, h),
+		Question:    fmt.Sprintf("Um trapézio tem lados paralelos de %d e %d e altura de %d. Qual é a sua área?", b1, b2, h),
 		Answer:      answer,
 		Explanation: strings.Join([]string{subgoal1, subgoal2, subgoal3}, " "),
 		Facts: map[string]string{
@@ -200,14 +200,14 @@ func (g *similarVolumeGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		}
 	}
 
-	subgoal1 := "Subgoal 1: State governing formula. When geometric solids are similar with linear scale factor k, their volumes scale by the cube of the linear factor: V_2 / V_1 = k^3."
-	subgoal2 := fmt.Sprintf("Subgoal 2: Substitute parameters. Given linear scale factor k = %d, the volume scaling ratio is (%d)^3.",
+	subgoal1 := "Subobjetivo 1: Enuncie a fórmula geral. Quando sólidos geométricos são semelhantes com fator de escala linear k, seus volumes variam com o cubo do fator linear: V_2 / V_1 = k^3."
+	subgoal2 := fmt.Sprintf("Subobjetivo 2: Substitua os parâmetros. Dado o fator de escala linear k = %d, a razão de escala dos volumes é (%d)^3.",
 		k, k)
-	subgoal3 := fmt.Sprintf("Subgoal 3: Evaluate and simplify. Evaluating the cube gives volume ratio (%d)^3 = %s.",
+	subgoal3 := fmt.Sprintf("Subobjetivo 3: Calcule e simplifique. Calculando o cubo, obtém-se a razão de volumes (%d)^3 = %s.",
 		k, answer)
 
 	return generator.Problem{
-		Question:    fmt.Sprintf("Two solids are similar and every length in the larger is %d times the corresponding length in the smaller. How many times larger is the larger solid's volume?", k),
+		Question:    fmt.Sprintf("Dois sólidos são semelhantes e cada comprimento no maior é %d vezes o comprimento correspondente no menor. Quantas vezes maior é o volume do sólido maior?", k),
 		Answer:      answer,
 		Explanation: strings.Join([]string{subgoal1, subgoal2, subgoal3}, " "),
 		Facts: map[string]string{
@@ -238,14 +238,14 @@ func (g *tangentChordGen) Generate(ctx generator.GeneratorContext) generator.Pro
 		}
 	}
 
-	subgoal1 := "Subgoal 1: State governing formula. The measure of an angle formed by a tangent and a chord at the point of contact equals half the measure of the intercepted arc: \\theta = (1/2) \\cdot \\text{arc}."
-	subgoal2 := fmt.Sprintf("Subgoal 2: Substitute parameters. For an intercepted arc measuring %d degrees, the angle is %d / 2.",
+	subgoal1 := "Subobjetivo 1: Enuncie a fórmula geral. A medida de um ângulo formado por uma reta tangente e uma corda no ponto de contato é igual à metade da medida do arco interceptado: \\theta = (1/2) \\cdot \\text{arco}."
+	subgoal2 := fmt.Sprintf("Subobjetivo 2: Substitua os parâmetros. Para um arco interceptado medindo %d graus, o ângulo é %d / 2.",
 		arc, arc)
-	subgoal3 := fmt.Sprintf("Subgoal 3: Evaluate and simplify. Dividing yields angle measure \\theta = %d / 2 = %s degrees.",
+	subgoal3 := fmt.Sprintf("Subobjetivo 3: Calcule e simplifique. Dividindo, obtém-se a medida do ângulo \\theta = %d / 2 = %s graus.",
 		arc, answer)
 
 	return generator.Problem{
-		Question:    fmt.Sprintf("A tangent touches a circle at a point and a chord is drawn from that point. The arc intercepted by the angle between the tangent and the chord has measure %d degrees. What is that angle, in degrees?", arc),
+		Question:    fmt.Sprintf("Uma reta tangente toca um círculo em um ponto e uma corda é traçada a partir desse ponto. O arco interceptado pelo ângulo entre a tangente e a corda mede %d graus. Qual é esse ângulo, em graus?", arc),
 		Answer:      answer,
 		Explanation: strings.Join([]string{subgoal1, subgoal2, subgoal3}, " "),
 		Facts: map[string]string{

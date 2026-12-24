@@ -317,7 +317,7 @@ func TestWave11AAnswers(t *testing.T) {
 				if p.KPOrdinal != kp {
 					t.Fatalf("%s kp%d: KPOrdinal = %d", tc.name, kp, p.KPOrdinal)
 				}
-				if !strings.HasSuffix(p.Question, "(enter a number)") {
+				if !strings.HasSuffix(p.Question, "(digite um número)") {
 					t.Fatalf("%s kp%d: question does not end with the numeric prompt: %q", tc.name, kp, p.Question)
 				}
 				if p.Facts["answer"] != p.Answer {

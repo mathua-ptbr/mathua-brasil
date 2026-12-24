@@ -156,7 +156,7 @@ func TestTwoStepInequalityNamesTheLargestInteger(t *testing.T) {
 		if !(float64(want) < bound && bound <= float64(want+1)) {
 			t.Fatalf("bound %.4f does not leave %d as the largest integer: %q", bound, want, p.Question)
 		}
-		if !strings.Contains(p.Question, "largest integer") {
+		if !strings.Contains(p.Question, "maior número inteiro") {
 			t.Fatalf("question does not ask for the largest integer: %q", p.Question)
 		}
 	}
@@ -195,7 +195,7 @@ func TestOneStepInequalityAsksForTheIntegerItGrades(t *testing.T) {
 	g := &ineqOneStepGen{}
 	for i := 0; i < 200; i++ {
 		p := g.Generate(generator.GeneratorContext{Difficulty: rand.Float64(), Seed: rand.Int63()})
-		if !strings.Contains(p.Question, "smallest integer") {
+		if !strings.Contains(p.Question, "menor número inteiro") {
 			t.Fatalf("question does not ask for an integer: %q", p.Question)
 		}
 		if strings.Contains(p.Question, "+ -") {
@@ -254,7 +254,7 @@ func TestPctFromDecAcceptsPercentSign(t *testing.T) {
 	if hint := g.AnswerFormat().Hint; !strings.Contains(hint, "%") {
 		t.Fatalf("percent answer hint does not mention the percent form: %q", hint)
 	}
-	if !strings.Contains(p.Question, "Enter the percentage value") {
+	if !strings.Contains(p.Question, "Digite o valor percentual") {
 		t.Fatalf("percent question does not say what to enter: %q", p.Question)
 	}
 	if !strings.Contains(p.Explanation, "%") {

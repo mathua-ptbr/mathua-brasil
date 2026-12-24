@@ -261,11 +261,22 @@ func booleanChoices(p Problem) Problem {
 		other = "false"
 	case "false":
 		other = "true"
+	case "sim":
+		other = "não"
+	case "não", "nao":
+		other = "sim"
+	case "verdadeiro":
+		other = "falso"
+	case "falso":
+		other = "verdadeiro"
 	default:
 		return p
 	}
 	stem := strings.TrimSpace(p.Question)
-	for _, hint := range []string{" (yes/no)", " (true/false)", " (enter yes or no)", " (enter true or false)"} {
+	for _, hint := range []string{
+		" (yes/no)", " (true/false)", " (enter yes or no)", " (enter true or false)",
+		" (sim/não)", " (sim/nao)", " (verdadeiro/falso)", " (digite sim ou não)", " (digite verdadeiro ou falso)",
+	} {
 		stem = strings.ReplaceAll(stem, hint, "")
 	}
 	if ChoiceOptions(p.Question) != nil {

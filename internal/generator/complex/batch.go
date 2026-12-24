@@ -107,7 +107,7 @@ func (g *partsGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		b = 5
 	}
 	left := fmt.Sprintf("x %s %di", map[bool]string{true: "+", false: "-"}[a >= 0], absInt(a))
-	q := fmt.Sprintf("The complex numbers \\(%s\\) and \\(%d + yi\\) are equal. What is \\(x + y\\)?", left, b)
+	q := fmt.Sprintf("Os números complexos \\(%s\\) e \\(%d + yi\\) são iguais. Quanto vale \\(x + y\\)?", left, b)
 	ans := strconv.Itoa(b + a)
 	p := generator.Problem{
 		Question: q,
@@ -122,7 +122,7 @@ func (g *partsGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			"answer":    ans,
 		},
 	}
-	p.Explanation = fmt.Sprintf("Subgoal 1: State governing formula. Two complex numbers are equal if and only if their real parts agree and their imaginary parts agree: Re(z₁) = Re(z₂) and Im(z₁) = Im(z₂).\n\nSubgoal 2: Substitute parameters. From the equality %s = %d + yi, equate the real components to obtain x = %d and the imaginary components to obtain y = %d.\n\nSubgoal 3: Evaluate and simplify. Compute the required sum: x + y = %d + (%d) = %d.",
+	p.Explanation = fmt.Sprintf("Meta 1: Enunciar a fórmula que rege o problema. Dois números complexos são iguais se, e somente se, suas partes reais coincidem e suas partes imaginárias coincidem: Re(z₁) = Re(z₂) e Im(z₁) = Im(z₂).\n\nMeta 2: Substituir os parâmetros. Da igualdade %s = %d + yi, iguale as componentes reais para obter x = %d e as componentes imaginárias para obter y = %d.\n\nMeta 3: Calcular e simplificar. Calcule a soma pedida: x + y = %d + (%d) = %d.",
 		left, b, b, a, b, a, b+a)
 	return p
 }
@@ -138,7 +138,7 @@ func (g *powersGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 		rem := k % 4
 		ans := answers[rem]
 		p := generator.Problem{
-			Question: fmt.Sprintf("What is \\(i^{%d}\\)?", k),
+			Question: fmt.Sprintf("Quanto vale \\(i^{%d}\\)?", k),
 			Answer:   ans,
 			Facts: map[string]string{
 				"base":     "i",
@@ -148,7 +148,7 @@ func (g *powersGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 				"method":   fmt.Sprintf("The powers of i repeat with period 4; %d leaves remainder %d on division by 4.", k, rem),
 			},
 		}
-		p.Explanation = fmt.Sprintf("Subgoal 1: State governing formula. The powers of the imaginary unit i repeat periodically with period 4: i⁰ = 1, i¹ = i, i² = -1 and i³ = -i, so iᵏ = i^(k mod 4).\n\nSubgoal 2: Substitute parameters. Divide the exponent %d by 4 to determine the remainder: %d = 4(%d) + %d, yielding remainder %d.\n\nSubgoal 3: Evaluate and simplify. Evaluate the periodic power: i^{%d} = i^{%d} = %s.",
+		p.Explanation = fmt.Sprintf("Meta 1: Enunciar a fórmula que rege o problema. As potências da unidade imaginária i se repetem periodicamente com período 4: i⁰ = 1, i¹ = i, i² = -1 e i³ = -i, logo iᵏ = i^(k mod 4).\n\nMeta 2: Substituir os parâmetros. Divida o expoente %d por 4 para determinar o resto: %d = 4(%d) + %d, obtendo resto %d.\n\nMeta 3: Calcular e simplificar. Calcule a potência periódica: i^{%d} = i^{%d} = %s.",
 			k, k, k/4, rem, rem, k, rem, ans)
 		return p
 	}
@@ -160,7 +160,7 @@ func (g *powersGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	ans := fmtComplex(re, im)
 	zStr := fmtComplex(a, b)
 	p := generator.Problem{
-		Question: fmt.Sprintf("What is \\((%s)^2\\)?", zStr),
+		Question: fmt.Sprintf("Quanto vale \\((%s)^2\\)?", zStr),
 		Answer:   ans,
 		Facts: map[string]string{
 			"base":     zStr,
@@ -170,7 +170,7 @@ func (g *powersGen) Generate(ctx generator.GeneratorContext) generator.Problem {
 			"method":   fmt.Sprintf("Expand the square: (a+bi)^2 = a^2 - b^2 + 2abi, so with a = %d and b = %d the real part is %d - %d and the imaginary part is %d.", a, b, a*a, b*b, im),
 		},
 	}
-	p.Explanation = fmt.Sprintf("Subgoal 1: State governing formula. Expand the square of a complex binomial using the identity (a + bi)² = a² - b² + 2abi, derived from i² = -1.\n\nSubgoal 2: Substitute parameters. Substitute a = %d and b = %d into the expansion: (%d)² - (%d)² + 2(%d)(%d)i.\n\nSubgoal 3: Evaluate and simplify. Compute the real part %d - %d = %d and imaginary part %d to obtain %s.",
+	p.Explanation = fmt.Sprintf("Meta 1: Enunciar a fórmula que rege o problema. Expanda o quadrado de um binômio complexo usando a identidade (a + bi)² = a² - b² + 2abi, obtida de i² = -1.\n\nMeta 2: Substituir os parâmetros. Substitua a = %d e b = %d na expansão: (%d)² - (%d)² + 2(%d)(%d)i.\n\nMeta 3: Calcular e simplificar. Calcule a parte real %d - %d = %d e a parte imaginária %d para obter %s.",
 		a, b, a, b, a, b, a*a, b*b, re, im, ans)
 	return p
 }
@@ -188,7 +188,7 @@ func (g *reciprocalGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	zStr := fmtComplex(a, b)
 	conjStr := fmtComplex(a, -b)
 	p := generator.Problem{
-		Question: fmt.Sprintf("Write \\(\\dfrac{1}{%s}\\) in the form \\(a + bi\\).", zStr),
+		Question: fmt.Sprintf("Escreva \\(\\dfrac{1}{%s}\\) na forma \\(a + bi\\).", zStr),
 		Answer:   ans,
 		Facts: map[string]string{
 			"a":         strconv.Itoa(a),
@@ -202,7 +202,7 @@ func (g *reciprocalGen) Generate(ctx generator.GeneratorContext) generator.Probl
 			"answer":    ans,
 		},
 	}
-	p.Explanation = fmt.Sprintf("Subgoal 1: State governing formula. To write 1/z in Cartesian form a + bi, multiply the numerator and denominator by the complex conjugate z̄ = a - bi: 1/z = z̄ / |z|² = (a - bi) / (a² + b²).\n\nSubgoal 2: Substitute parameters. For z = %s, conjugate is z̄ = %s and the squared modulus is |z|² = %d² + %d² = %d.\n\nSubgoal 3: Evaluate and simplify. Distribute the denominator and reduce real and imaginary fractions to lowest terms to obtain %s.",
+	p.Explanation = fmt.Sprintf("Meta 1: Enunciar a fórmula que rege o problema. Para escrever 1/z na forma cartesiana a + bi, multiplique o numerador e o denominador pelo conjugado z̄ = a - bi: 1/z = z̄ / |z|² = (a - bi) / (a² + b²).\n\nMeta 2: Substituir os parâmetros. Para z = %s, o conjugado é z̄ = %s e o módulo ao quadrado é |z|² = %d² + %d² = %d.\n\nMeta 3: Calcular e simplificar. Distribua o denominador e reduza as frações real e imaginária à forma irredutível para obter %s.",
 		zStr, conjStr, a, b, den, ans)
 	return p
 }
@@ -241,7 +241,7 @@ func (g *planeDistanceGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	r2, i2 := r1+da, i1+db
 	z1Str := fmtComplex(r1, i1)
 	z2Str := fmtComplex(r2, i2)
-	q := fmt.Sprintf("Find the distance in the complex plane between \\(%s\\) and \\(%s\\).",
+	q := fmt.Sprintf("Encontre a distância no plano complexo entre \\(%s\\) e \\(%s\\).",
 		z1Str, z2Str)
 	ans := strconv.Itoa(dc)
 	p := generator.Problem{
@@ -256,7 +256,7 @@ func (g *planeDistanceGen) Generate(ctx generator.GeneratorContext) generator.Pr
 			"answer": ans,
 		},
 	}
-	p.Explanation = fmt.Sprintf("Subgoal 1: State governing formula. The distance between two complex points z₁ = x₁ + y₁i and z₂ = x₂ + y₂i is the modulus of their difference: d = |z₂ - z₁| = √((x₂ - x₁)² + (y₂ - y₁)²).\n\nSubgoal 2: Substitute parameters. Substitute the coordinates to compute coordinate differences: Δx = %d - (%d) = %d and Δy = %d - (%d) = %d.\n\nSubgoal 3: Evaluate and simplify. Evaluate the Euclidean norm: √((%d)² + (%d)²) = √(%d) = %d.",
+	p.Explanation = fmt.Sprintf("Meta 1: Enunciar a fórmula que rege o problema. A distância entre dois pontos complexos z₁ = x₁ + y₁i e z₂ = x₂ + y₂i é o módulo da diferença: d = |z₂ - z₁| = √((x₂ - x₁)² + (y₂ - y₁)²).\n\nMeta 2: Substituir os parâmetros. Substitua as coordenadas para calcular as diferenças: Δx = %d - (%d) = %d e Δy = %d - (%d) = %d.\n\nMeta 3: Calcular e simplificar. Calcule a norma euclidiana: √((%d)² + (%d)²) = √(%d) = %d.",
 		r2, r1, da, i2, i1, db, da, db, da*da+db*db, dc)
 	return p
 }
@@ -284,7 +284,7 @@ func (g *argArithmeticGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	a1 := step * rand.Intn(numSteps)
 	a2 := step * rand.Intn(numSteps)
 	sum := (a1 + a2) % 360
-	q := fmt.Sprintf("The complex number z has argument %d\u00b0 and w has argument %d\u00b0. Give the argument of \\(zw\\) in degrees, in the interval \\([0, 360)\\).", a1, a2)
+	q := fmt.Sprintf("O número complexo z tem argumento %d° e w tem argumento %d°. Dê o argumento de \\(zw\\) em graus, no intervalo \\([0, 360)\\).", a1, a2)
 	ans := strconv.Itoa(sum)
 	p := generator.Problem{
 		Question: q,
@@ -297,7 +297,7 @@ func (g *argArithmeticGen) Generate(ctx generator.GeneratorContext) generator.Pr
 			"answer": ans,
 		},
 	}
-	p.Explanation = fmt.Sprintf("Subgoal 1: State governing formula. When multiplying two complex numbers z and w, their moduli multiply and their arguments add modulo 360°: arg(zw) ≡ arg(z) + arg(w) (mod 360°).\n\nSubgoal 2: Substitute parameters. Substitute the given arguments arg(z) = %d° and arg(w) = %d° to find their raw sum: %d° + %d° = %d°.\n\nSubgoal 3: Evaluate and simplify. Reduce modulo 360° into the standard interval [0, 360)°: %d mod 360 = %d.",
+	p.Explanation = fmt.Sprintf("Meta 1: Enunciar a fórmula que rege o problema. Ao multiplicar dois números complexos z e w, seus módulos se multiplicam e seus argumentos se somam módulo 360°: arg(zw) ≡ arg(z) + arg(w) (mod 360°).\n\nMeta 2: Substituir os parâmetros. Substitua os argumentos dados arg(z) = %d° e arg(w) = %d° para encontrar a soma bruta: %d° + %d° = %d°.\n\nMeta 3: Calcular e simplificar. Reduza módulo 360° para o intervalo padrão [0, 360)°: %d mod 360 = %d.",
 		a1, a2, a1, a2, a1+a2, a1+a2, sum)
 	return p
 }
@@ -330,7 +330,7 @@ func (g *complexEquationsGen) Generate(ctx generator.GeneratorContext) generator
 	rhsStr := fmtComplex(c, d)
 	conjStr := fmtComplex(a, -b)
 	den := a*a + b*b
-	q := fmt.Sprintf("Solve \\((%s)z = %s\\) for the complex number z.", lhsStr, rhsStr)
+	q := fmt.Sprintf("Resolva \\((%s)z = %s\\) para o número complexo z.", lhsStr, rhsStr)
 	p := generator.Problem{
 		Question: q,
 		Answer:   ans,
@@ -347,7 +347,7 @@ func (g *complexEquationsGen) Generate(ctx generator.GeneratorContext) generator
 			"answer": ans,
 		},
 	}
-	p.Explanation = fmt.Sprintf("Subgoal 1: State governing formula. To solve the linear complex equation (a + bi)z = c + di, divide both sides by (a + bi) by multiplying numerator and denominator by the complex conjugate (a - bi): z = (c + di)(a - bi) / (a² + b²).\n\nSubgoal 2: Substitute parameters. With a + bi = %s and c + di = %s, conjugate is %s and squared modulus is %d² + (%d)² = %d.\n\nSubgoal 3: Evaluate and simplify. Expand numerator (%s)(%s) = %d + (%d)i and divide by %d to obtain z = %s.",
+	p.Explanation = fmt.Sprintf("Meta 1: Enunciar a fórmula que rege o problema. Para resolver a equação linear complexa (a + bi)z = c + di, divida ambos os lados por (a + bi) multiplicando o numerador e o denominador pelo conjugado (a - bi): z = (c + di)(a - bi) / (a² + b²).\n\nMeta 2: Substituir os parâmetros. Com a + bi = %s e c + di = %s, o conjugado é %s e o módulo ao quadrado é %d² + (%d)² = %d.\n\nMeta 3: Calcular e simplificar. Expanda o numerador (%s)(%s) = %d + (%d)i e divida por %d para obter z = %s.",
 		lhsStr, rhsStr, conjStr, a, b, den, rhsStr, conjStr, den*pr, den*pi, den, ans)
 	return p
 }
@@ -379,7 +379,7 @@ func (g *complexSeriesGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	imN := k
 	ans := complexFrac(reN, den, imN, den)
 	r := fmt.Sprintf("i/%d", k)
-	q := fmt.Sprintf("The series \\(1 + r + r^2 + \\cdots\\) has ratio \\(r = %s\\). Find its sum as a complex number.", r)
+	q := fmt.Sprintf("A série \\(1 + r + r^2 + \\cdots\\) tem razão \\(r = %s\\). Encontre sua soma como um número complexo.", r)
 	p := generator.Problem{
 		Question: q,
 		Answer:   ans,
@@ -393,7 +393,7 @@ func (g *complexSeriesGen) Generate(ctx generator.GeneratorContext) generator.Pr
 			"answer":   ans,
 		},
 	}
-	p.Explanation = fmt.Sprintf("Subgoal 1: State governing formula. An infinite geometric series 1 + r + r² + ⋯ with complex common ratio |r| < 1 converges to S = 1 / (1 - r).\n\nSubgoal 2: Substitute parameters. For ratio r = %s, modulus is |r| = 1/%d < 1, so S = 1 / (1 - i/%d) = %d / (%d - i).\n\nSubgoal 3: Evaluate and simplify. Multiply numerator and denominator by conjugate (%d + i): S = %d(%d + i) / (%d² + 1²) = (%d + %di)/%d = %s.",
+	p.Explanation = fmt.Sprintf("Meta 1: Enunciar a fórmula que rege o problema. Uma série geométrica infinita 1 + r + r² + ⋯ com razão complexa |r| < 1 converge para S = 1 / (1 - r).\n\nMeta 2: Substituir os parâmetros. Para a razão r = %s, o módulo é |r| = 1/%d < 1, logo S = 1 / (1 - i/%d) = %d / (%d - i).\n\nMeta 3: Calcular e simplificar. Multiplique o numerador e o denominador pelo conjugado (%d + i): S = %d(%d + i) / (%d² + 1²) = (%d + %di)/%d = %s.",
 		r, k, k, k, k, k, k, k, k, reN, imN, den, ans)
 	return p
 }
@@ -422,7 +422,7 @@ func (g *mobiusFixedGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		lo, hi = hi, lo
 	}
 	ans := strconv.Itoa(hi)
-	question := fmt.Sprintf("The Moebius transformation is \\(f(z) = \\dfrac{%dz %s}{%dz %s}\\). Its fixed points solve \\(z = f(z)\\). Give the fixed point with the larger real part.",
+	question := fmt.Sprintf("A transformação de Moebius é \\(f(z) = \\dfrac{%dz %s}{%dz %s}\\). Seus pontos fixos resolvem \\(z = f(z)\\). Dê o ponto fixo com a maior parte real.",
 		a, signed(b), c, signed(d))
 	pb := generator.Problem{
 		Question: question,
@@ -439,7 +439,7 @@ func (g *mobiusFixedGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			"answer": ans,
 		},
 	}
-	pb.Explanation = fmt.Sprintf("Subgoal 1: State governing formula. A fixed point of the Möbius transformation f(z) = (az + b)/(cz + d) satisfies z = f(z), which cross-multiplies to cz² + (d - a)z - b = 0.\n\nSubgoal 2: Substitute parameters. Substitute coefficients a = %d, b = %d, c = %d and d = %d to form %dz² %sz %s = 0, whose roots are z₁ = %d and z₂ = %d.\n\nSubgoal 3: Evaluate and simplify. Compare the real roots: the larger fixed point is %d.",
+	pb.Explanation = fmt.Sprintf("Meta 1: Enunciar a fórmula que rege o problema. Um ponto fixo da transformação de Möbius f(z) = (az + b)/(cz + d) satisfaz z = f(z), o que, por multiplicação cruzada, leva a cz² + (d - a)z - b = 0.\n\nMeta 2: Substituir os parâmetros. Substitua os coeficientes a = %d, b = %d, c = %d e d = %d para formar %dz² %sz %s = 0, cujas raízes são z₁ = %d e z₂ = %d.\n\nMeta 3: Calcular e simplificar. Compare as raízes reais: o maior ponto fixo é %d.",
 		a, b, c, d, c, signed(d-a), signed(-b), lo, hi, hi)
 	return pb
 }
@@ -459,7 +459,7 @@ func (g *simpleResidueGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	re := a*p + u
 	im := a*q + v
 	ans := fmtComplex(re, im)
-	q2 := fmt.Sprintf("The function is \\(f(z) = \\dfrac{%dz %s}{z - (%s)}\\). Find the residue of f at \\(z = %s\\).",
+	q2 := fmt.Sprintf("A função é \\(f(z) = \\dfrac{%dz %s}{z - (%s)}\\). Encontre o resíduo de f em \\(z = %s\\).",
 		a, fmtSignedComplex(u, v), z0, z0)
 	pb := generator.Problem{
 		Question: q2,
@@ -475,7 +475,7 @@ func (g *simpleResidueGen) Generate(ctx generator.GeneratorContext) generator.Pr
 			"answer":   ans,
 		},
 	}
-	pb.Explanation = fmt.Sprintf("Subgoal 1: State governing formula. At a simple pole z₀, the residue of f(z) = g(z)/(z - z₀) is given by Res(f, z₀) = lim_{z → z₀} (z - z₀)f(z) = g(z₀).\n\nSubgoal 2: Substitute parameters. Here g(z) = %dz %s where the pole is located at z₀ = %s.\n\nSubgoal 3: Evaluate and simplify. Evaluate the numerator at z₀: %d(%s) %s = %s.",
+	pb.Explanation = fmt.Sprintf("Meta 1: Enunciar a fórmula que rege o problema. Em um polo simples z₀, o resíduo de f(z) = g(z)/(z - z₀) é dado por Res(f, z₀) = lim_{z → z₀} (z - z₀)f(z) = g(z₀).\n\nMeta 2: Substituir os parâmetros. Aqui g(z) = %dz %s, onde o polo está localizado em z₀ = %s.\n\nMeta 3: Calcular e simplificar. Calcule o numerador em z₀: %d(%s) %s = %s.",
 		a, fmtSignedComplex(u, v), z0, a, z0, fmtSignedComplex(u, v), ans)
 	return pb
 }
@@ -504,7 +504,7 @@ func (g *crossRatioGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	num := (z3 - z1) * (z4 - z2)
 	den := (z3 - z2) * (z4 - z1)
 	ans := fracStr(num, den)
-	q := fmt.Sprintf("For the real points \\(z_1 = %d\\), \\(z_2 = %d\\), \\(z_3 = %d\\) and \\(z_4 = %d\\), compute the cross-ratio \\(\\dfrac{(z_3 - z_1)(z_4 - z_2)}{(z_3 - z_2)(z_4 - z_1)}\\).",
+	q := fmt.Sprintf("Para os pontos reais \\(z_1 = %d\\), \\(z_2 = %d\\), \\(z_3 = %d\\) e \\(z_4 = %d\\), calcule a razão cruzada \\(\\dfrac{(z_3 - z_1)(z_4 - z_2)}{(z_3 - z_2)(z_4 - z_1)}\\).",
 		z1, z2, z3, z4)
 	p := generator.Problem{
 		Question: q,
@@ -520,7 +520,7 @@ func (g *crossRatioGen) Generate(ctx generator.GeneratorContext) generator.Probl
 			"answer":      ans,
 		},
 	}
-	p.Explanation = fmt.Sprintf("Subgoal 1: State governing formula. The cross-ratio (z₁, z₂; z₃, z₄) is defined as (z₃ - z₁)(z₄ - z₂) / ((z₃ - z₂)(z₄ - z₁)).\n\nSubgoal 2: Substitute parameters. Substitute the given points: numerator is (%d - %d)(%d - %d) = (%d)(%d) = %d while denominator is (%d - %d)(%d - %d) = (%d)(%d) = %d.\n\nSubgoal 3: Evaluate and simplify. Divide terms and reduce fraction to lowest terms: %d/%d = %s.",
+	p.Explanation = fmt.Sprintf("Meta 1: Enunciar a fórmula que rege o problema. A razão cruzada (z₁, z₂; z₃, z₄) é definida como (z₃ - z₁)(z₄ - z₂) / ((z₃ - z₂)(z₄ - z₁)).\n\nMeta 2: Substituir os parâmetros. Substitua os pontos dados: o numerador é (%d - %d)(%d - %d) = (%d)(%d) = %d, enquanto o denominador é (%d - %d)(%d - %d) = (%d)(%d) = %d.\n\nMeta 3: Calcular e simplificar. Divida os termos e reduza a fração à forma irredutível: %d/%d = %s.",
 		z3, z1, z4, z2, z3-z1, z4-z2, num, z3, z2, z4, z1, z3-z2, z4-z1, den, num, den, ans)
 	return p
 }

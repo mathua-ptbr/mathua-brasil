@@ -34,6 +34,9 @@ func (r *Router) Grade(gradingType GradingType, expected, answer string) Result 
 	// English word, and the registry now serves those answers as options
 	// (report 118: "Can't type yes or no").
 	if isBooleanWord(expected) {
+		if strings.ToLower(strings.TrimSpace(expected)) == "não" && strings.ToLower(strings.TrimSpace(answer)) == "nao" {
+			return Result{Correct: true, Score: 1}
+		}
 		return r.choice.grade(expected, answer)
 	}
 	switch gradingType {
@@ -85,7 +88,7 @@ func isEmptySetAnswer(s string) bool {
 // yes/no question can have.
 func isBooleanWord(s string) bool {
 	switch strings.ToLower(strings.TrimSpace(s)) {
-	case "yes", "no", "true", "false":
+	case "yes", "no", "true", "false", "sim", "não", "nao", "verdadeiro", "falso":
 		return true
 	}
 	return false

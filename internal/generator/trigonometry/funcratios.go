@@ -73,10 +73,10 @@ func (g *sineRatioGen) Generate(ctx generator.GeneratorContext) generator.Proble
 	}
 	ratio := fmt.Sprintf("%d/%d", opposite, hypotenuse)
 	return ratioProblem(
-		fmt.Sprintf("A right triangle has \\(\\sin\\theta = \\frac{%d}{%d}\\). If its hypotenuse is %d, what is the length of the side opposite \\(\\theta\\)?",
+		fmt.Sprintf("Um triângulo retângulo tem \\(\\sin\\theta = \\frac{%d}{%d}\\). Se sua hipotenusa é %d, qual é o comprimento do cateto oposto a \\(\\theta\\)?",
 			opposite, hypotenuse, given),
 		strconv.Itoa(answer),
-		fmt.Sprintf("The sine of an angle is defined as opposite leg over hypotenuse: \\(\\sin\\theta = \\frac{\\text{opposite}}{\\text{hypotenuse}}\\). Given \\(\\sin\\theta = \\frac{%d}{%d}\\) with hypotenuse %d, solve for the opposite side: \\(\\text{opposite} = \\frac{%d}{%d} \\times %d\\). Evaluating the expression yields %d.",
+		fmt.Sprintf("O seno de um ângulo é definido como cateto oposto sobre hipotenusa: \\(\\sin\\theta = \\frac{\\text{oposto}}{\\text{hipotenusa}}\\). Dado \\(\\sin\\theta = \\frac{%d}{%d}\\) com hipotenusa %d, resolva para o cateto oposto: \\(\\text{oposto} = \\frac{%d}{%d} \\times %d\\). Avaliando a expressão, obtém-se %d.",
 			opposite, hypotenuse, given, opposite, hypotenuse, given, answer),
 		map[string]string{
 			"ratio":  ratio,
@@ -101,10 +101,10 @@ func (g *cosineRatioGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	}
 	ratio := fmt.Sprintf("%d/%d", adjacent, hypotenuse)
 	return ratioProblem(
-		fmt.Sprintf("A right triangle has \\(\\cos\\theta = \\frac{%d}{%d}\\). If its hypotenuse is %d, what is the length of the side adjacent to \\(\\theta\\)?",
+		fmt.Sprintf("Um triângulo retângulo tem \\(\\cos\\theta = \\frac{%d}{%d}\\). Se sua hipotenusa é %d, qual é o comprimento do cateto adjacente a \\(\\theta\\)?",
 			adjacent, hypotenuse, given),
 		strconv.Itoa(answer),
-		fmt.Sprintf("The cosine of an angle is defined as adjacent leg over hypotenuse: \\(\\cos\\theta = \\frac{\\text{adjacent}}{\\text{hypotenuse}}\\). Given \\(\\cos\\theta = \\frac{%d}{%d}\\) with hypotenuse %d, solve for the adjacent side: \\(\\text{adjacent} = \\frac{%d}{%d} \\times %d\\). Evaluating the expression yields %d.",
+		fmt.Sprintf("O cosseno de um ângulo é definido como cateto adjacente sobre hipotenusa: \\(\\cos\\theta = \\frac{\\text{adjacente}}{\\text{hipotenusa}}\\). Dado \\(\\cos\\theta = \\frac{%d}{%d}\\) com hipotenusa %d, resolva para o cateto adjacente: \\(\\text{adjacente} = \\frac{%d}{%d} \\times %d\\). Avaliando a expressão, obtém-se %d.",
 			adjacent, hypotenuse, given, adjacent, hypotenuse, given, answer),
 		map[string]string{
 			"ratio":  ratio,
@@ -129,10 +129,10 @@ func (g *tangentRatioGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	}
 	ratio := fmt.Sprintf("%d/%d", opposite, adjacent)
 	return ratioProblem(
-		fmt.Sprintf("In a right triangle, an acute angle \\(\\theta\\) has \\(\\tan(\\theta) = \\frac{%d}{%d}\\). If the leg adjacent to \\(\\theta\\) is %d units long, what is the length of the leg opposite \\(\\theta\\)?",
+		fmt.Sprintf("Em um triângulo retângulo, um ângulo agudo \\(\\theta\\) tem \\(\\tan(\\theta) = \\frac{%d}{%d}\\). Se o cateto adjacente a \\(\\theta\\) mede %d unidades, qual é o comprimento do cateto oposto a \\(\\theta\\)?",
 			opposite, adjacent, given),
 		strconv.Itoa(answer),
-		fmt.Sprintf("The tangent of an angle is defined as opposite leg over adjacent leg: \\(\\tan\\theta = \\frac{\\text{opposite}}{\\text{adjacent}}\\). Given \\(\\tan\\theta = \\frac{%d}{%d}\\) with adjacent leg %d, solve for the opposite side: \\(\\text{opposite} = \\frac{%d}{%d} \\times %d\\). Evaluating the expression yields %d.",
+		fmt.Sprintf("A tangente de um ângulo é definida como cateto oposto sobre cateto adjacente: \\(\\tan\\theta = \\frac{\\text{oposto}}{\\text{adjacente}}\\). Dado \\(\\tan\\theta = \\frac{%d}{%d}\\) com cateto adjacente %d, resolva para o cateto oposto: \\(\\text{oposto} = \\frac{%d}{%d} \\times %d\\). Avaliando a expressão, obtém-se %d.",
 			opposite, adjacent, given, opposite, adjacent, given, answer),
 		map[string]string{
 			"ratio":  ratio,
@@ -157,10 +157,10 @@ func (g *secantRatioGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	}
 	ratio := fmt.Sprintf("%d/%d", hypotenuse, adjacent)
 	return ratioProblem(
-		fmt.Sprintf("A right triangle has \\(\\sec\\theta = \\frac{%d}{%d}\\). If the side adjacent to \\(\\theta\\) is %d, what is the hypotenuse?",
+		fmt.Sprintf("Um triângulo retângulo tem \\(\\sec\\theta = \\frac{%d}{%d}\\). Se o cateto adjacente a \\(\\theta\\) mede %d, qual é a hipotenusa?",
 			hypotenuse, adjacent, given),
 		strconv.Itoa(answer),
-		fmt.Sprintf("The secant of an angle is the reciprocal of cosine, defined as hypotenuse over adjacent leg: \\(\\sec\\theta = \\frac{\\text{hypotenuse}}{\\text{adjacent}}\\). Given \\(\\sec\\theta = \\frac{%d}{%d}\\) with adjacent leg %d, solve for the hypotenuse: \\(\\text{hypotenuse} = \\frac{%d}{%d} \\times %d\\). Evaluating the expression yields %d.",
+		fmt.Sprintf("A secante de um ângulo é a recíproca do cosseno, definida como hipotenusa sobre cateto adjacente: \\(\\sec\\theta = \\frac{\\text{hipotenusa}}{\\text{adjacente}}\\). Dado \\(\\sec\\theta = \\frac{%d}{%d}\\) com cateto adjacente %d, resolva para a hipotenusa: \\(\\text{hipotenusa} = \\frac{%d}{%d} \\times %d\\). Calculando a expressão, obtém-se %d.",
 			hypotenuse, adjacent, given, hypotenuse, adjacent, given, answer),
 		map[string]string{
 			"ratio":  ratio,
@@ -185,10 +185,10 @@ func (g *cosecantRatioGen) Generate(ctx generator.GeneratorContext) generator.Pr
 	}
 	ratio := fmt.Sprintf("%d/%d", hypotenuse, opposite)
 	return ratioProblem(
-		fmt.Sprintf("A right triangle has \\(\\csc\\theta = \\frac{%d}{%d}\\). If the side opposite \\(\\theta\\) is %d, what is the hypotenuse?",
+		fmt.Sprintf("Um triângulo retângulo tem \\(\\csc\\theta = \\frac{%d}{%d}\\). Se o cateto oposto a \\(\\theta\\) mede %d, qual é a hipotenusa?",
 			hypotenuse, opposite, given),
 		strconv.Itoa(answer),
-		fmt.Sprintf("The cosecant of an angle is the reciprocal of sine, defined as hypotenuse over opposite leg: \\(\\csc\\theta = \\frac{\\text{hypotenuse}}{\\text{opposite}}\\). Given \\(\\csc\\theta = \\frac{%d}{%d}\\) with opposite leg %d, solve for the hypotenuse: \\(\\text{hypotenuse} = \\frac{%d}{%d} \\times %d\\). Evaluating the expression yields %d.",
+		fmt.Sprintf("A cossecante de um ângulo é a recíproca do seno, definida como hipotenusa sobre cateto oposto: \\(\\csc\\theta = \\frac{\\text{hipotenusa}}{\\text{oposto}}\\). Dado \\(\\csc\\theta = \\frac{%d}{%d}\\) com cateto oposto %d, resolva para a hipotenusa: \\(\\text{hipotenusa} = \\frac{%d}{%d} \\times %d\\). Calculando a expressão, obtém-se %d.",
 			hypotenuse, opposite, given, hypotenuse, opposite, given, answer),
 		map[string]string{
 			"ratio":  ratio,
@@ -213,10 +213,10 @@ func (g *cotangentRatioGen) Generate(ctx generator.GeneratorContext) generator.P
 	}
 	ratio := fmt.Sprintf("%d/%d", adjacent, opposite)
 	return ratioProblem(
-		fmt.Sprintf("A right triangle has \\(\\cot\\theta = \\frac{%d}{%d}\\). If the side opposite \\(\\theta\\) is %d, what is the length of the adjacent side?",
+		fmt.Sprintf("Um triângulo retângulo tem \\(\\cot\\theta = \\frac{%d}{%d}\\). Se o cateto oposto a \\(\\theta\\) mede %d, qual é o comprimento do cateto adjacente?",
 			adjacent, opposite, given),
 		strconv.Itoa(answer),
-		fmt.Sprintf("The cotangent of an angle is the reciprocal of tangent, defined as adjacent leg over opposite leg: \\(\\cot\\theta = \\frac{\\text{adjacent}}{\\text{opposite}}\\). Given \\(\\cot\\theta = \\frac{%d}{%d}\\) with opposite leg %d, solve for the adjacent leg: \\(\\text{adjacent} = \\frac{%d}{%d} \\times %d\\). Evaluating the expression yields %d.",
+		fmt.Sprintf("A cotangente de um ângulo é a recíproca da tangente, definida como cateto adjacente sobre cateto oposto: \\(\\cot\\theta = \\frac{\\text{adjacente}}{\\text{oposto}}\\). Dado \\(\\cot\\theta = \\frac{%d}{%d}\\) com cateto oposto %d, resolva para o cateto adjacente: \\(\\text{adjacente} = \\frac{%d}{%d} \\times %d\\). Calculando a expressão, obtém-se %d.",
 			adjacent, opposite, given, adjacent, opposite, given, answer),
 		map[string]string{
 			"ratio":  ratio,

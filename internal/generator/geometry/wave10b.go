@@ -58,11 +58,11 @@ func (g *w10gOrthocenterGen) Generate(ctx generator.GeneratorContext) generator.
 		w10gI(facts, "hy", hy)
 		switch o {
 		case 1:
-			return w10gP(o, fmt.Sprintf("A triangle has vertices A(0, 0), B(%d, 0) and C(%d, %d). What is the x-coordinate of its orthocenter?", b, cx, cy), strconv.Itoa(cx), fmt.Sprintf("The altitude from C is vertical, so the orthocenter has x = %d.", cx), facts)
+			return w10gP(o, fmt.Sprintf("Um triângulo tem vértices A(0, 0), B(%d, 0) e C(%d, %d). Qual é a coordenada x do seu ortocentro?", b, cx, cy), strconv.Itoa(cx), fmt.Sprintf("A altura a partir de C é vertical, então o ortocentro tem x = %d.", cx), facts)
 		case 2:
-			return w10gP(o, fmt.Sprintf("A triangle has vertices A(0, 0), B(%d, 0) and C(%d, %d). What is the y-coordinate of its orthocenter?", b, cx, cy), strconv.Itoa(hy), fmt.Sprintf("The altitude from A meets x = %d at y = %d.", cx, hy), facts)
+			return w10gP(o, fmt.Sprintf("Um triângulo tem vértices A(0, 0), B(%d, 0) e C(%d, %d). Qual é a coordenada y do seu ortocentro?", b, cx, cy), strconv.Itoa(hy), fmt.Sprintf("A altura a partir de A encontra x = %d em y = %d.", cx, hy), facts)
 		default:
-			return w10gP(o, fmt.Sprintf("A triangle has vertices A(0, 0), B(%d, 0) and C(%d, %d). What is the sum of the coordinates of its orthocenter?", b, cx, cy), strconv.Itoa(cx+hy), fmt.Sprintf("The orthocenter is (%d, %d), so the sum is %d.", cx, hy, cx+hy), facts)
+			return w10gP(o, fmt.Sprintf("Um triângulo tem vértices A(0, 0), B(%d, 0) e C(%d, %d). Qual é a soma das coordenadas do seu ortocentro?", b, cx, cy), strconv.Itoa(cx+hy), fmt.Sprintf("O ortocentro é (%d, %d), então a soma é %d.", cx, hy, cx+hy), facts)
 		}
 	}
 }
@@ -86,11 +86,11 @@ func (g *w10gCircumcenterGen) Generate(ctx generator.GeneratorContext) generator
 	w10gI(facts, "y", y)
 	switch o {
 	case 1:
-		return w10gP(o, fmt.Sprintf("A right triangle has vertices (0, 0), (%d, 0) and (0, %d). What is the x-coordinate of its circumcenter?", b, c), strconv.Itoa(x), fmt.Sprintf("The circumcenter is the midpoint of the hypotenuse, so its x-coordinate is %d/2 = %d.", b, x), facts)
+		return w10gP(o, fmt.Sprintf("Um triângulo retângulo tem vértices (0, 0), (%d, 0) e (0, %d). Qual é a coordenada x do seu circuncentro?", b, c), strconv.Itoa(x), fmt.Sprintf("O circuncentro é o ponto médio da hipotenusa, então sua coordenada x é %d/2 = %d.", b, x), facts)
 	case 2:
-		return w10gP(o, fmt.Sprintf("A right triangle has legs %d and %d. What is its circumradius?", b, c), strconv.Itoa(r), fmt.Sprintf("The hypotenuse is %d and the circumradius is half of it: %d.", hyp, r), facts)
+		return w10gP(o, fmt.Sprintf("Um triângulo retângulo tem catetos %d e %d. Qual é o seu raio da circunferência circunscrita?", b, c), strconv.Itoa(r), fmt.Sprintf("A hipotenusa é %d e o circunraio é metade dela: %d.", hyp, r), facts)
 	default:
-		return w10gP(o, fmt.Sprintf("A right triangle has vertices (0, 0), (%d, 0) and (0, %d). What is the sum of the coordinates of its circumcenter?", b, c), strconv.Itoa(x+y), fmt.Sprintf("The circumcenter is (%d, %d), so the sum is %d.", x, y, x+y), facts)
+		return w10gP(o, fmt.Sprintf("Um triângulo retângulo tem vértices (0, 0), (%d, 0) e (0, %d). Qual é a soma das coordenadas do seu circuncentro?", b, c), strconv.Itoa(x+y), fmt.Sprintf("O circuncentro é (%d, %d), então a soma é %d.", x, y, x+y), facts)
 	}
 }
 
@@ -110,11 +110,11 @@ func (g *w10gIncenterGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	w10gI(facts, "r", r)
 	switch o {
 	case 1:
-		return w10gP(o, fmt.Sprintf("A right triangle has legs %d and %d and hypotenuse %d. What is its inradius?", b, c, hyp), strconv.Itoa(r), fmt.Sprintf("For a right triangle r = (a + b - c)/2 = (%d + %d - %d)/2 = %d.", b, c, hyp, r), facts)
+		return w10gP(o, fmt.Sprintf("Um triângulo retângulo tem catetos %d e %d e hipotenusa %d. Qual é o seu raio da circunferência inscrita?", b, c, hyp), strconv.Itoa(r), fmt.Sprintf("Para um triângulo retângulo r = (a + b - c)/2 = (%d + %d - %d)/2 = %d.", b, c, hyp, r), facts)
 	case 2:
-		return w10gP(o, fmt.Sprintf("A right triangle with legs %d and %d has incenter at (%d, %d). What is the sum of the incenter coordinates?", b, c, r, r), strconv.Itoa(2*r), fmt.Sprintf("The incenter lies r from each leg, so its coordinates sum to %d + %d = %d.", r, r, 2*r), facts)
+		return w10gP(o, fmt.Sprintf("Um triângulo retângulo com catetos %d e %d tem incentro em (%d, %d). Qual é a soma das coordenadas do incentro?", b, c, r, r), strconv.Itoa(2*r), fmt.Sprintf("O incentro está a r de cada cateto, então a soma de suas coordenadas é %d + %d = %d.", r, r, 2*r), facts)
 	default:
-		return w10gP(o, fmt.Sprintf("A right triangle has area %d and semiperimeter %d. What is its inradius?", b*c/2, (b+c+hyp)/2), strconv.Itoa(r), fmt.Sprintf("Use A = rs, so r = A/s = %d/%d = %d.", b*c/2, (b+c+hyp)/2, r), facts)
+		return w10gP(o, fmt.Sprintf("Um triângulo retângulo tem área %d e semiperímetro %d. Qual é o seu raio da circunferência inscrita?", b*c/2, (b+c+hyp)/2), strconv.Itoa(r), fmt.Sprintf("Use A = rs, então r = A/s = %d/%d = %d.", b*c/2, (b+c+hyp)/2, r), facts)
 	}
 }
 
@@ -131,12 +131,12 @@ func (g *w10gCevaGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	w10gI(facts, "product", product)
 	switch o {
 	case 1:
-		return w10gP(o, fmt.Sprintf("Three cevians have ratios %d, %d and %d. What is their Ceva product?", x, y, z), strconv.Itoa(product), fmt.Sprintf("Multiply the three ratios: %d x %d x %d = %d.", x, y, z, product), facts)
+		return w10gP(o, fmt.Sprintf("Três cevianas têm razões %d, %d e %d. Qual é o produto de Ceva delas?", x, y, z), strconv.Itoa(product), fmt.Sprintf("Multiplique as três razões: %d x %d x %d = %d.", x, y, z, product), facts)
 	case 2:
-		return w10gP(o, fmt.Sprintf("Three cevians have product %d. Two ratios are %d and %d. What is the third ratio?", product, x, y), strconv.Itoa(z), fmt.Sprintf("Divide the product by the two known ratios: %d / (%d x %d) = %d.", product, x, y, z), facts)
+		return w10gP(o, fmt.Sprintf("Três cevianas têm produto %d. Duas razões são %d e %d. Qual é a terceira razão?", product, x, y), strconv.Itoa(z), fmt.Sprintf("Divida o produto pelas duas razões conhecidas: %d / (%d x %d) = %d.", product, x, y, z), facts)
 	default:
 		need := 1.0 / float64(x*y)
-		return w10gP(o, fmt.Sprintf("Two cevian ratios are %d and %d. What third ratio makes the Ceva product equal 1?", x, y), strconv.FormatFloat(need, 'f', -1, 64), fmt.Sprintf("The product is %d x %d x r = 1, so r = 1/%d = %s.", x, y, x*y, strconv.FormatFloat(need, 'f', -1, 64)), facts)
+		return w10gP(o, fmt.Sprintf("Duas razões de cevianas são %d e %d. Qual terceira razão faz o produto de Ceva ser igual a 1?", x, y), strconv.FormatFloat(need, 'f', -1, 64), fmt.Sprintf("O produto é %d x %d x r = 1, então r = 1/%d = %s.", x, y, x*y, strconv.FormatFloat(need, 'f', -1, 64)), facts)
 	}
 }
 
@@ -153,11 +153,11 @@ func (g *w10gApolloniusGen) Generate(ctx generator.GeneratorContext) generator.P
 	w10gI(facts, "c", s)
 	switch o {
 	case 1:
-		return w10gP(o, fmt.Sprintf("An isosceles triangle has base %d and equal sides %d. What is the length of the median to the base?", 2*d, s), strconv.Itoa(h), fmt.Sprintf("The median splits the base into %d. By the Pythagorean theorem its length is %d.", d, h), facts)
+		return w10gP(o, fmt.Sprintf("Um triângulo isósceles tem base %d e lados iguais %d. Qual é o comprimento da mediana relativa à base?", 2*d, s), strconv.Itoa(h), fmt.Sprintf("A mediana divide a base em %d. Pelo teorema de Pitágoras, seu comprimento é %d.", d, h), facts)
 	case 2:
-		return w10gP(o, fmt.Sprintf("An isosceles triangle has half-base %d and median %d. What is each equal side?", d, h), strconv.Itoa(s), fmt.Sprintf("The side is the hypotenuse of a right triangle with legs %d and %d: %d.", d, h, s), facts)
+		return w10gP(o, fmt.Sprintf("Um triângulo isósceles tem metade da base %d e mediana %d. Qual é cada lado igual?", d, h), strconv.Itoa(s), fmt.Sprintf("O lado é a hipotenusa de um triângulo retângulo com catetos %d e %d: %d.", d, h, s), facts)
 	default:
-		return w10gP(o, fmt.Sprintf("For an isosceles triangle with half-base %d and equal side %d, what is the square of the median?", d, s), strconv.Itoa(s*s-d*d), fmt.Sprintf("Apollonius gives m^2 = s^2 - d^2 = %d - %d = %d.", s*s, d*d, s*s-d*d), facts)
+		return w10gP(o, fmt.Sprintf("Para um triângulo isósceles com metade da base %d e lado igual %d, qual é o quadrado da mediana?", d, s), strconv.Itoa(s*s-d*d), fmt.Sprintf("Apollonius dá m^2 = s^2 - d^2 = %d - %d = %d.", s*s, d*d, s*s-d*d), facts)
 	}
 }
 
@@ -174,11 +174,11 @@ func (g *w10gSagittaGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	w10gI(facts, "c", r)
 	switch o {
 	case 1:
-		return w10gP(o, fmt.Sprintf("A circle has a chord of length %d and a sagitta of %d. What is its radius?", 2*a, s), strconv.Itoa(r), fmt.Sprintf("Use R = (a^2 + s^2)/(2s) with half-chord %d: (%d + %d)/(%d) = %d.", a, a*a, s*s, 2*s, r), facts)
+		return w10gP(o, fmt.Sprintf("Uma circunferência tem uma corda de comprimento %d e uma flecha de %d. Qual é o seu raio?", 2*a, s), strconv.Itoa(r), fmt.Sprintf("Use R = (a^2 + s^2)/(2s) com metade da corda %d: (%d + %d)/(%d) = %d.", a, a*a, s*s, 2*s, r), facts)
 	case 2:
-		return w10gP(o, fmt.Sprintf("A circle has radius %d and a chord of length %d. What is the sagitta?", r, 2*a), strconv.Itoa(s), fmt.Sprintf("The distance from the center to the chord is %d. The sagitta is %d - %d = %d.", r-s, r, r-s, s), facts)
+		return w10gP(o, fmt.Sprintf("Uma circunferência tem raio %d e uma corda de comprimento %d. Qual é a flecha?", r, 2*a), strconv.Itoa(s), fmt.Sprintf("A distância do centro à corda é %d. A flecha é %d - %d = %d.", r-s, r, r-s, s), facts)
 	default:
-		return w10gP(o, fmt.Sprintf("A circle has radius %d and sagitta %d. What is the chord length?", r, s), strconv.Itoa(2*a), fmt.Sprintf("Half the chord is sqrt(R^2 - (R-s)^2) = %d, so the chord is %d.", a, 2*a), facts)
+		return w10gP(o, fmt.Sprintf("Uma circunferência tem raio %d e flecha %d. Qual é o comprimento da corda?", r, s), strconv.Itoa(2*a), fmt.Sprintf("Metade da corda é sqrt(R^2 - (R-s)^2) = %d, então a corda é %d.", a, 2*a), facts)
 	}
 }
 
@@ -202,11 +202,11 @@ func (g *w10gRadicalAxisGen) Generate(ctx generator.GeneratorContext) generator.
 	w10gI(facts, "x", x)
 	switch o {
 	case 1:
-		return w10gP(o, fmt.Sprintf("Two circles have equal radii %d and centers (%d, 0) apart. What is the x-coordinate of their radical axis?", r, d), strconv.Itoa(x), fmt.Sprintf("Equal radii put the radical axis halfway between the centers: %d/2 = %d.", d, x), facts)
+		return w10gP(o, fmt.Sprintf("Duas circunferências têm raios iguais %d e centros distantes (%d, 0). Qual é a coordenada x do seu eixo radical?", r, d), strconv.Itoa(x), fmt.Sprintf("Raios iguais colocam o eixo radical no ponto médio entre os centros: %d/2 = %d.", d, x), facts)
 	case 2:
-		return w10gP(o, fmt.Sprintf("Two equal circles have radius %d and centers %d apart. At the left center, what is the difference of the two powers?", r, d), strconv.Itoa(d*d), fmt.Sprintf("The power difference is 2dx - d^2 at x = 0, which is %d.", d*d), facts)
+		return w10gP(o, fmt.Sprintf("Duas circunferências iguais têm raio %d e centros distantes %d. No centro esquerdo, qual é a diferença das duas potências?", r, d), strconv.Itoa(d*d), fmt.Sprintf("A diferença de potências é 2dx - d^2 em x = 0, que é %d.", d*d), facts)
 	default:
-		return w10gP(o, fmt.Sprintf("Two circles have radius %d and centers %d apart. How many intersection points do they have?", r, d), strconv.Itoa(intersections), fmt.Sprintf("Compare the center distance %d with twice the radius %d: the circles meet in %d point(s).", d, 2*r, intersections), facts)
+		return w10gP(o, fmt.Sprintf("Duas circunferências têm raio %d e centros distantes %d. Quantos pontos de interseção elas têm?", r, d), strconv.Itoa(intersections), fmt.Sprintf("Compare a distância entre centros %d com o dobro do raio %d: as circunferências se encontram em %d ponto(s).", d, 2*r, intersections), facts)
 	}
 }
 
@@ -223,11 +223,11 @@ func (g *w10gDiagonalGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	w10gI(facts, "c", segments)
 	switch o {
 	case 1:
-		return w10gP(o, fmt.Sprintf("How many diagonals does a convex %d-gon have?", n), strconv.Itoa(diag), fmt.Sprintf("Use n(n-3)/2 = %d x %d / 2 = %d.", n, n-3, diag), facts)
+		return w10gP(o, fmt.Sprintf("Quantas diagonais tem um %d-gono convexo?", n), strconv.Itoa(diag), fmt.Sprintf("Use n(n-3)/2 = %d x %d / 2 = %d.", n, n-3, diag), facts)
 	case 2:
-		return w10gP(o, fmt.Sprintf("A convex polygon has %d diagonals. How many sides does it have?", diag), strconv.Itoa(n), fmt.Sprintf("Solve n(n-3)/2 = %d; the positive solution is n = %d.", diag, n), facts)
+		return w10gP(o, fmt.Sprintf("Um polígono convexo tem %d diagonais. Quantos lados ele tem?", diag), strconv.Itoa(n), fmt.Sprintf("Resolva n(n-3)/2 = %d; a solução positiva é n = %d.", diag, n), facts)
 	default:
-		return w10gP(o, fmt.Sprintf("How many segments join pairs of vertices in a convex %d-gon?", n), strconv.Itoa(segments), fmt.Sprintf("Use n(n-1)/2 = %d x %d / 2 = %d.", n, n-1, segments), facts)
+		return w10gP(o, fmt.Sprintf("Quantos segmentos unem pares de vértices em um %d-gono convexo?", n), strconv.Itoa(segments), fmt.Sprintf("Use n(n-1)/2 = %d x %d / 2 = %d.", n, n-1, segments), facts)
 	}
 }
 
@@ -250,11 +250,11 @@ func (g *w10gTessellationGen) Generate(ctx generator.GeneratorContext) generator
 	w10gI(facts, "used", used)
 	switch o {
 	case 1:
-		return w10gP(o, fmt.Sprintf("What is the sum of the interior angles of a %d-gon?", n), strconv.Itoa(sum), fmt.Sprintf("Use (n-2)180 = (%d - 2)180 = %d.", n, sum), facts)
+		return w10gP(o, fmt.Sprintf("Qual é a soma dos ângulos internos de um %d-gono?", n), strconv.Itoa(sum), fmt.Sprintf("Use (n-2)180 = (%d - 2)180 = %d.", n, sum), facts)
 	case 2:
-		return w10gP(o, fmt.Sprintf("What is each interior angle of a regular %d-gon?", n), strconv.Itoa(angle), fmt.Sprintf("Divide the angle sum by n: %d/%d = %d.", sum, n, angle), facts)
+		return w10gP(o, fmt.Sprintf("Qual é cada ângulo interno de um polígono regular de %d lados?", n), strconv.Itoa(angle), fmt.Sprintf("Divida a soma dos ângulos por n: %d/%d = %d.", sum, n, angle), facts)
 	default:
-		return w10gP(o, fmt.Sprintf("A vertex already has %d regular %d-gons meeting there. How many degrees remain before the angles fill 360?", used, n), strconv.Itoa(remain), fmt.Sprintf("Each interior angle is %d degrees. After %d copies, the remaining angle is 360 - %d x %d = %d.", angle, used, used, angle, remain), facts)
+		return w10gP(o, fmt.Sprintf("Um vértice já tem %d polígonos regulares de %d lados se encontrando nele. Quantos graus restam antes que os ângulos completem 360?", used, n), strconv.Itoa(remain), fmt.Sprintf("Cada ângulo interno é %d graus. Após %d cópias, o ângulo restante é 360 - %d x %d = %d.", angle, used, used, angle, remain), facts)
 	}
 }
 
@@ -287,11 +287,11 @@ func (g *w10gSphereGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	w10gI(facts, "pz", pz)
 	switch o {
 	case 1:
-		return w10gP(o, fmt.Sprintf("A sphere has equation %s + %s + %s = %d. What is its radius?", w10gSquareTerm("x", h), w10gSquareTerm("y", k), w10gSquareTerm("z", l), r*r), strconv.Itoa(r), fmt.Sprintf("The right side is r^2 = %d, so r = %d.", r*r, r), facts)
+		return w10gP(o, fmt.Sprintf("Uma esfera tem equação %s + %s + %s = %d. Qual é o seu raio?", w10gSquareTerm("x", h), w10gSquareTerm("y", k), w10gSquareTerm("z", l), r*r), strconv.Itoa(r), fmt.Sprintf("O lado direito é r^2 = %d, então r = %d.", r*r, r), facts)
 	case 2:
-		return w10gP(o, fmt.Sprintf("A sphere has equation %s + %s + %s = %d. What is the x-coordinate of its center?", w10gSquareTerm("x", h), w10gSquareTerm("y", k), w10gSquareTerm("z", l), r*r), strconv.Itoa(h), fmt.Sprintf("The center is (%d, %d, %d), so its x-coordinate is %d.", h, k, l, h), facts)
+		return w10gP(o, fmt.Sprintf("Uma esfera tem equação %s + %s + %s = %d. Qual é a coordenada x do seu centro?", w10gSquareTerm("x", h), w10gSquareTerm("y", k), w10gSquareTerm("z", l), r*r), strconv.Itoa(h), fmt.Sprintf("O centro é (%d, %d, %d), então sua coordenada x é %d.", h, k, l, h), facts)
 	default:
-		return w10gP(o, fmt.Sprintf("A sphere has center (%d, %d, %d) and radius %d. What is the squared distance from the center to (%d, %d, %d)?", h, k, l, r, px, py, pz), strconv.Itoa(dist2), fmt.Sprintf("Add the squared coordinate differences: %d.", dist2), facts)
+		return w10gP(o, fmt.Sprintf("Uma esfera tem centro (%d, %d, %d) e raio %d. Qual é a distância ao quadrado do centro até (%d, %d, %d)?", h, k, l, r, px, py, pz), strconv.Itoa(dist2), fmt.Sprintf("Some as diferenças ao quadrado das coordenadas: %d.", dist2), facts)
 	}
 }
 
@@ -309,11 +309,11 @@ func (g *w10gCompositionGen) Generate(ctx generator.GeneratorContext) generator.
 	w10gI(facts, "ty", ty)
 	switch o {
 	case 1:
-		return w10gP(o, fmt.Sprintf("Translate (%d, %d) by (%d, %d) and then by (%d, %d). What is the sum of the final coordinates?", x, y, tx, ty, -tx, -ty), strconv.Itoa(x+y), fmt.Sprintf("The translations cancel, leaving (%d, %d), whose coordinates sum to %d.", x, y, x+y), facts)
+		return w10gP(o, fmt.Sprintf("Transle (%d, %d) por (%d, %d) e depois por (%d, %d). Qual é a soma das coordenadas finais?", x, y, tx, ty, -tx, -ty), strconv.Itoa(x+y), fmt.Sprintf("As translações se cancelam, restando (%d, %d), cujas coordenadas somam %d.", x, y, x+y), facts)
 	case 2:
-		return w10gP(o, fmt.Sprintf("Rotate (%d, %d) by 90 degrees counterclockwise and then translate by (%d, %d). What is the final x-coordinate?", x, y, tx, ty), strconv.Itoa(-y+tx), fmt.Sprintf("Rotation gives (%d, %d); adding the translation gives x = %d.", -y, x, -y+tx), facts)
+		return w10gP(o, fmt.Sprintf("Rotacione (%d, %d) em 90 graus no sentido anti-horário e depois transle por (%d, %d). Qual é a coordenada x final?", x, y, tx, ty), strconv.Itoa(-y+tx), fmt.Sprintf("A rotação resulta em (%d, %d); somando a translação, obtém-se x = %d.", -y, x, -y+tx), facts)
 	default:
-		return w10gP(o, fmt.Sprintf("After translating by (%d, %d) a point has y-coordinate %d. What was its original y-coordinate?", tx, ty, y+ty), strconv.Itoa(y), fmt.Sprintf("Subtract the translation: %d - (%d) = %d.", y+ty, ty, y), facts)
+		return w10gP(o, fmt.Sprintf("Após transladar por (%d, %d), um ponto tem coordenada y %d. Qual era sua coordenada y original?", tx, ty, y+ty), strconv.Itoa(y), fmt.Sprintf("Subtraia a translação: %d - (%d) = %d.", y+ty, ty, y), facts)
 	}
 }
 
@@ -333,13 +333,13 @@ func (g *w10gIsometryGen) Generate(ctx generator.GeneratorContext) generator.Pro
 	w10gI(facts, "y2", y2)
 	switch o {
 	case 1:
-		return w10gP(o, fmt.Sprintf("A translation moves (%d, %d) to (%d, %d). What is the squared distance between the points?", x1, y1, x2, y2), strconv.Itoa(dist2), fmt.Sprintf("Add the squared differences: (%d)^2 + (%d)^2 = %d.", dx, dy, dist2), facts)
+		return w10gP(o, fmt.Sprintf("Uma translação move (%d, %d) para (%d, %d). Qual é a distância ao quadrado entre os pontos?", x1, y1, x2, y2), strconv.Itoa(dist2), fmt.Sprintf("Some as diferenças ao quadrado: (%d)^2 + (%d)^2 = %d.", dx, dy, dist2), facts)
 	case 2:
 		area := 3 + rand.Intn(20)
 		w10gI(facts, "area", area)
-		return w10gP(o, fmt.Sprintf("A rotation by 180 degrees is applied to a figure of area %d. What is the area of the image?", area), strconv.Itoa(area), "A rotation is an isometry, so area is unchanged.", facts)
+		return w10gP(o, fmt.Sprintf("Uma rotação de 180 graus é aplicada a uma figura de área %d. Qual é a área da imagem?", area), strconv.Itoa(area), "Uma rotação é uma isometria, então a área não muda.", facts)
 	default:
-		return w10gP(o, fmt.Sprintf("Reflect the point (%d, %d) across the x-axis. What is the y-coordinate of its image?", x1, y1), strconv.Itoa(-y1), fmt.Sprintf("Reflection across the x-axis changes y to -y, so the image has y = %d.", -y1), facts)
+		return w10gP(o, fmt.Sprintf("Reflita o ponto (%d, %d) em relação ao eixo x. Qual é a coordenada y de sua imagem?", x1, y1), strconv.Itoa(-y1), fmt.Sprintf("A reflexão em relação ao eixo x transforma y em -y, então a imagem tem y = %d.", -y1), facts)
 	}
 }
 
@@ -355,13 +355,13 @@ func (g *w10gHemisphereGen) Generate(ctx generator.GeneratorContext) generator.P
 	switch o {
 	case 1:
 		v := 2 * r * r * r
-		return w10gP(o, fmt.Sprintf("Use pi = 3. What is the volume of a hemisphere of radius %d?", r), strconv.Itoa(v), fmt.Sprintf("The volume is (2/3) x 3 x %d^3 = %d.", r, v), facts)
+		return w10gP(o, fmt.Sprintf("Use pi = 3. Qual é o volume de um hemisfério de raio %d?", r), strconv.Itoa(v), fmt.Sprintf("O volume é (2/3) x 3 x %d^3 = %d.", r, v), facts)
 	case 2:
 		v := 6 * r * r
-		return w10gP(o, fmt.Sprintf("Use pi = 3. What is the curved surface area of a hemisphere of radius %d?", r), strconv.Itoa(v), fmt.Sprintf("The curved area is 2 x 3 x %d^2 = %d.", r, v), facts)
+		return w10gP(o, fmt.Sprintf("Use pi = 3. Qual é a área da superfície curva de um hemisfério de raio %d?", r), strconv.Itoa(v), fmt.Sprintf("A área curva é 2 x 3 x %d^2 = %d.", r, v), facts)
 	default:
 		v := 9 * r * r
-		return w10gP(o, fmt.Sprintf("Use pi = 3. What is the total surface area of a hemisphere of radius %d?", r), strconv.Itoa(v), fmt.Sprintf("The total area is 3 x 3 x %d^2 = %d.", r, v), facts)
+		return w10gP(o, fmt.Sprintf("Use pi = 3. Qual é a área total da superfície de um hemisfério de raio %d?", r), strconv.Itoa(v), fmt.Sprintf("A área total é 3 x 3 x %d^2 = %d.", r, v), facts)
 	}
 }
 
@@ -378,10 +378,10 @@ func (g *w10gDensityGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	w10gI(facts, "c", density)
 	switch o {
 	case 1:
-		return w10gP(o, fmt.Sprintf("A solid has mass %d grams and volume %d cubic centimetres. What is its density in grams per cubic centimetre?", mass, volume), strconv.Itoa(density), fmt.Sprintf("Divide mass by volume: %d/%d = %d.", mass, volume, density), facts)
+		return w10gP(o, fmt.Sprintf("Um sólido tem massa %d gramas e volume %d centímetros cúbicos. Qual é a sua densidade em gramas por centímetro cúbico?", mass, volume), strconv.Itoa(density), fmt.Sprintf("Divida a massa pelo volume: %d/%d = %d.", mass, volume, density), facts)
 	case 2:
-		return w10gP(o, fmt.Sprintf("A material has density %d grams per cubic centimetre and volume %d cubic centimetres. What is its mass?", density, volume), strconv.Itoa(mass), fmt.Sprintf("Multiply density by volume: %d x %d = %d.", density, volume, mass), facts)
+		return w10gP(o, fmt.Sprintf("Um material tem densidade %d gramas por centímetro cúbico e volume %d centímetros cúbicos. Qual é a sua massa?", density, volume), strconv.Itoa(mass), fmt.Sprintf("Multiplique a densidade pelo volume: %d x %d = %d.", density, volume, mass), facts)
 	default:
-		return w10gP(o, fmt.Sprintf("A solid has mass %d grams and density %d grams per cubic centimetre. What is its volume?", mass, density), strconv.Itoa(volume), fmt.Sprintf("Divide mass by density: %d/%d = %d.", mass, density, volume), facts)
+		return w10gP(o, fmt.Sprintf("Um sólido tem massa %d gramas e densidade %d gramas por centímetro cúbico. Qual é o seu volume?", mass, density), strconv.Itoa(volume), fmt.Sprintf("Divida a massa pela densidade: %d/%d = %d.", mass, density, volume), facts)
 	}
 }

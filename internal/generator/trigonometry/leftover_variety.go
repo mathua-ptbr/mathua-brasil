@@ -33,9 +33,9 @@ func (g *linearEqGen) Generate(ctx generator.GeneratorContext) generator.Problem
 	// The equation is (k*den) sin x = k*num, so dividing both sides leaves the
 	// exact sine value the answer was built from.
 	return generator.Problem{
-		Question: fmt.Sprintf("Solve \\(%d\\sin x = %d\\) for the smallest nonnegative solution in degrees.", k*r.den, k*r.num),
+		Question: fmt.Sprintf("Resolva \\(%d\\sin x = %d\\) para a menor solução não negativa em graus.", k*r.den, k*r.num),
 		Answer:   strconv.Itoa(r.answer),
-		Explanation: fmt.Sprintf("Dividing both sides by %d leaves \\(\\sin x = %s\\). The smallest nonnegative angle with that sine is \\(%d^{\\circ}\\), read from the unit circle.",
+		Explanation: fmt.Sprintf("Dividir ambos os lados por %d deixa \\(\\sin x = %s\\). O menor ângulo não negativo com esse seno é \\(%d^{\\circ}\\), lido no círculo trigonométrico.",
 			k*r.den, r.ratio, r.answer),
 		Facts: map[string]string{
 			"a":      strconv.Itoa(k * r.den),
@@ -64,9 +64,9 @@ func (g *tripleAngleGen) Generate(ctx generator.GeneratorContext) generator.Prob
 	den := hyp * hyp * hyp
 	answer := trigFrac(num, den)
 	return generator.Problem{
-		Question: fmt.Sprintf("If \\(\\sin\\theta = %d/%d\\) and \\(\\theta\\) is acute, what is \\(\\sin(3\\theta)\\)? Give an exact fraction.", opp, hyp),
+		Question: fmt.Sprintf("Se \\(\\sin\\theta = %d/%d\\) e \\(\\theta\\) é agudo, qual é \\(\\sin(3\\theta)\\)? Dê uma fração exata.", opp, hyp),
 		Answer:   answer,
-		Explanation: fmt.Sprintf("The triple-angle identity is \\(\\sin(3\\theta) = 3\\sin\\theta - 4\\sin^{3}\\theta\\). With \\(\\sin\\theta = %d/%d\\) each term shares the denominator %d, so the result is \\(%s\\).",
+		Explanation: fmt.Sprintf("A identidade do arco triplo é \\(\\sin(3\\theta) = 3\\sin\\theta - 4\\sin^{3}\\theta\\). Com \\(\\sin\\theta = %d/%d\\), cada termo tem o mesmo denominador %d, então o resultado é \\(%s\\).",
 			opp, hyp, den, answer),
 		Facts: map[string]string{
 			"opp":    strconv.Itoa(opp),

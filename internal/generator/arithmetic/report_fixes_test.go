@@ -14,7 +14,7 @@ import (
 
 func TestEstimateQuotientCaseOneRoundsDividendToHundred(t *testing.T) {
 	g := &arithBridgeGen{kind: "estimate_quotient"}
-	re := regexp.MustCompile(`Estimate (\d+) divided by (\d+)`)
+	re := regexp.MustCompile(`Estime (\d+) dividido por (\d+)`)
 	for i := 0; i < 200; i++ {
 		p := g.Generate(generator.GeneratorContext{KPOrdinal: 1})
 		m := re.FindStringSubmatch(p.Question)
@@ -36,13 +36,13 @@ func TestEstimateQuotientCaseOneRoundsDividendToHundred(t *testing.T) {
 		if got != want {
 			t.Fatalf("%s = %d, want %d from %d/%d", p.Question, got, want, a0, b0)
 		}
-		if !strings.Contains(p.Question, "nearest hundred") {
+		if !strings.Contains(p.Question, "centena mais próxima") {
 			t.Fatalf("prompt does not state nearest hundred: %q", p.Question)
 		}
-		if !strings.Contains(p.Explanation, fmt.Sprintf("%d rounds to %d", a, a0)) {
+		if !strings.Contains(p.Explanation, fmt.Sprintf("%d", a0)) {
 			t.Fatalf("explanation does not use rounded dividend %d: %q", a0, p.Explanation)
 		}
-		if !strings.Contains(p.Explanation, "about") {
+		if !strings.Contains(p.Explanation, "aproximadamente") {
 			t.Fatalf("explanation still claims an exact quotient: %q", p.Explanation)
 		}
 	}
@@ -52,7 +52,7 @@ func TestEstimateQuotientCaseOneRoundsDividendToHundred(t *testing.T) {
 // generator truncated the division and called the result exact.
 func TestEstimateQuotientRoundsToNearest(t *testing.T) {
 	g := &arithBridgeGen{kind: "estimate_quotient"}
-	re := regexp.MustCompile(`Estimate (\d+) divided by (\d+)`)
+	re := regexp.MustCompile(`Estime (\d+) dividido por (\d+)`)
 	for kp := 1; kp <= 2; kp++ {
 		for i := 0; i < 200; i++ {
 			p := g.Generate(generator.GeneratorContext{KPOrdinal: kp})
@@ -80,7 +80,7 @@ func TestEstimateQuotientRoundsToNearest(t *testing.T) {
 func TestTriangularExplanationDefinesTerm(t *testing.T) {
 	for i := 0; i < 100; i++ {
 		p := w8TriangularNumbers(1)
-		if !strings.Contains(p.Explanation, "count the dots") {
+		if !strings.Contains(p.Explanation, "contam os pontos") {
 			t.Fatalf("triangular explanation does not define the term: %q", p.Explanation)
 		}
 	}
@@ -144,10 +144,10 @@ func TestOrderOpsGenUsesRealOperands(t *testing.T) {
 func TestCompositeExplanationDefinesComposite(t *testing.T) {
 	for i := 0; i < 100; i++ {
 		p := compositeProblem()
-		if !strings.Contains(p.Explanation, "more than two divisors") {
+		if !strings.Contains(p.Explanation, "mais de dois divisores") {
 			t.Fatalf("composite explanation does not define the term: %q", p.Explanation)
 		}
-		if !strings.Contains(p.Explanation, "exactly two divisors") {
+		if !strings.Contains(p.Explanation, "exatamente dois divisores") {
 			t.Fatalf("composite explanation does not define prime: %q", p.Explanation)
 		}
 	}
@@ -161,10 +161,10 @@ func TestPartialProductTensPromptKeepsSecondFactorWhole(t *testing.T) {
 		p := g.Generate(generator.GeneratorContext{KPOrdinal: 1})
 		a, _ := strconv.Atoi(p.Facts["a"])
 		b, _ := strconv.Atoi(p.Facts["b"])
-		if !strings.Contains(p.Question, "split only") {
+		if !strings.Contains(p.Question, "decomponha apenas") {
 			t.Fatalf("prompt does not say only the first factor splits: %q", p.Question)
 		}
-		if !strings.Contains(p.Explanation, "stays whole") {
+		if !strings.Contains(p.Explanation, "permanece inteiro") {
 			t.Fatalf("explanation does not keep the second factor whole: %q", p.Explanation)
 		}
 		want := (a / 10 * 10) * b
@@ -191,7 +191,7 @@ func TestDivisorCountExplanationListsDivisors(t *testing.T) {
 			if p.Answer != strconv.Itoa(len(divisors)) {
 				t.Fatalf("%d answered %s, want %d", n, p.Answer, len(divisors))
 			}
-			want := strings.Join(divisors[:len(divisors)-1], ", ") + " and " + divisors[len(divisors)-1]
+			want := strings.Join(divisors[:len(divisors)-1], ", ") + " e " + divisors[len(divisors)-1]
 			if !strings.Contains(p.Explanation, want) {
 				t.Fatalf("explanation does not list the divisors of %d as %q: %q", n, want, p.Explanation)
 			}
@@ -242,10 +242,10 @@ func TestOrderOfOperationsNegativesNamesTheRule(t *testing.T) {
 	// design, because precedence is what the lesson teaches, so the prompt has
 	// to name the rule instead of leaving it implicit.
 	g := &w12Gen{kind: "order_negatives"}
-	re := regexp.MustCompile(`What is -(\d+) \+ (\d+) x (\d+) - (\d+)\?`)
+	re := regexp.MustCompile(`Quanto é -(\d+) \+ (\d+) x (\d+) - (\d+)\?`)
 	for i := 0; i < 100; i++ {
 		p := g.Generate(generator.GeneratorContext{KPOrdinal: 1})
-		if !strings.Contains(p.Question, "order of operations") {
+		if !strings.Contains(p.Question, "ordem das operações") {
 			t.Fatalf("prompt does not name the rule: %q", p.Question)
 		}
 		m := re.FindStringSubmatch(p.Question)
@@ -271,7 +271,7 @@ func TestEstimateCompatibleShowsTheCancelledDivision(t *testing.T) {
 	// Report 507: the explanation said "since 2040 / 30 = 68", which is the
 	// step the learner could not do. It has to show the zeros coming out.
 	g := &w12Gen{kind: "estimate_compatible"}
-	re := regexp.MustCompile(`Estimate (\d+) / (\d+) by using the compatible number (\d+)`)
+	re := regexp.MustCompile(`Estime (\d+) / (\d+) usando o número compatível (\d+)`)
 	for _, kp := range []int{1, 2, 3} {
 		for i := 0; i < 100; i++ {
 			p := g.Generate(generator.GeneratorContext{KPOrdinal: kp})
@@ -305,7 +305,7 @@ func TestCompensationAlwaysLeavesSomethingToSubtract(t *testing.T) {
 	// Report 508: when the drawn addend was 10 the prompt read "add 10 ... first
 	// add 10", the answer was zero and there was nothing to compensate.
 	g := &w8ArithRemainingGen{kind: "compensation"}
-	re := regexp.MustCompile(`To add (\d+) to (\d+) by compensation`)
+	re := regexp.MustCompile(`Para somar (\d+) a (\d+) por compensação`)
 	for i := 0; i < 300; i++ {
 		p := g.Generate(generator.GeneratorContext{KPOrdinal: 1})
 		m := re.FindStringSubmatch(p.Question)

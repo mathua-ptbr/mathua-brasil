@@ -49,203 +49,203 @@ func countComplexVerdicts(lead string, pool []complexVerdict) generator.Problem 
 		notes := make([]string, len(chosen))
 		for i, v := range chosen {
 			parts[i] = fmt.Sprintf("(%c) %s", 'a'+i, v.label)
-			verdict := "false"
+			verdict := "falso"
 			if v.yes {
-				verdict = "true"
+				verdict = "verdadeiro"
 			}
 			notes[i] = fmt.Sprintf("%s: %s, %s", v.label, verdict, v.note)
 		}
-		q := fmt.Sprintf("%s %s (enter a number)", lead, strings.Join(parts, "\n"))
+		q := fmt.Sprintf("%s %s (digite um número)", lead, strings.Join(parts, "\n"))
 		if strings.Contains(q, strconv.Itoa(count)) {
 			continue
 		}
 		return generator.Problem{
 			Question:    q,
 			Answer:      strconv.Itoa(count),
-			Explanation: fmt.Sprintf("Exactly %d of the 8 statements are true. %s", count, strings.Join(notes, "; ")),
+			Explanation: fmt.Sprintf("Exatamente %d das 8 afirmações são verdadeiras. %s", count, strings.Join(notes, "; ")),
 			Facts:       map[string]string{"count": strconv.Itoa(count)},
 		}
 	}
 	return generator.Problem{
-		Question:    lead + " (enter a number)",
+		Question:    lead + " (digite um número)",
 		Answer:      "0",
-		Explanation: "No statement in this draw is true.",
+		Explanation: "Nenhuma afirmação deste sorteio é verdadeira.",
 		Facts:       map[string]string{"count": "0"},
 	}
 }
 
 func eulerIdentityProblem() generator.Problem {
 	pool := []complexVerdict{
-		{"e^(i pi) = -1", true, "Euler's identity at theta = pi"},
-		{"e^(i pi/2) = i", true, "a quarter turn"},
-		{"e^(i pi/3) = 1/2 + (sqrt 3/2) i", true, "cos and sin of pi/3"},
-		{"e^(i pi/4) = (sqrt 2/2) + (sqrt 2/2) i", true, "cos and sin of pi/4"},
-		{"e^(i pi/6) = (sqrt 3/2) + (1/2) i", true, "cos and sin of pi/6"},
-		{"e^(i 3pi/2) = -i", true, "three quarter turns"},
-		{"e^(i 2pi) = 1", true, "a full turn"},
-		{"|e^(i theta)| = 1 for every real theta", true, "points on the unit circle"},
-		{"e^(i pi) = 1", false, "it is -1"},
-		{"e^(i pi/2) = -1", false, "it is i"},
-		{"e^(i pi/4) = 1 + i", false, "the modulus would be sqrt 2"},
-		{"e^(i pi/3) = 1/2 + (1/2) i", false, "the sine is sqrt 3/2"},
-		{"e^(i pi/6) = (sqrt 3/2) + (sqrt 3/2) i", false, "the cosine and sine are different"},
-		{"e^(i 3pi/2) = i", false, "it is -i"},
-		{"e^(i 2pi) = -1", false, "a full turn returns 1"},
-		{"e^(i theta) is real for every real theta", false, "only at multiples of pi"},
+		{"e^(i pi) = -1", true, "Identidade de Euler em theta = pi"},
+		{"e^(i pi/2) = i", true, "um quarto de volta"},
+		{"e^(i pi/3) = 1/2 + (sqrt 3/2) i", true, "cosseno e seno de pi/3"},
+		{"e^(i pi/4) = (sqrt 2/2) + (sqrt 2/2) i", true, "cosseno e seno de pi/4"},
+		{"e^(i pi/6) = (sqrt 3/2) + (1/2) i", true, "cosseno e seno de pi/6"},
+		{"e^(i 3pi/2) = -i", true, "três quartos de volta"},
+		{"e^(i 2pi) = 1", true, "uma volta completa"},
+		{"|e^(i theta)| = 1 para todo theta real", true, "pontos na circunferência unitária"},
+		{"e^(i pi) = 1", false, "é -1"},
+		{"e^(i pi/2) = -1", false, "é i"},
+		{"e^(i pi/4) = 1 + i", false, "o módulo seria sqrt 2"},
+		{"e^(i pi/3) = 1/2 + (1/2) i", false, "o seno é sqrt 3/2"},
+		{"e^(i pi/6) = (sqrt 3/2) + (sqrt 3/2) i", false, "o cosseno e o seno são diferentes"},
+		{"e^(i 3pi/2) = i", false, "é -i"},
+		{"e^(i 2pi) = -1", false, "uma volta completa retorna 1"},
+		{"e^(i theta) é real para todo theta real", false, "apenas em múltiplos de pi"},
 	}
-	return countComplexVerdicts("How many of these statements about Euler's formula are true?", pool)
+	return countComplexVerdicts("Quantas dessas afirmações sobre a fórmula de Euler são verdadeiras?", pool)
 }
 
 func cauchyRiemannProblem() generator.Problem {
 	pool := []complexVerdict{
-		{"u_x = v_y", true, "first Cauchy-Riemann equation"},
-		{"u_y = -v_x", true, "second Cauchy-Riemann equation"},
-		{"the equations are necessary for differentiability", true, "the derivative would not exist otherwise"},
-		{"the equations plus continuous partials are sufficient", true, "the standard sufficient condition"},
-		{"an analytic function satisfies the equations", true, "analytic means complex differentiable"},
-		{"f(z) = z^2 satisfies the equations", true, "u = x^2 - y^2 and v = 2xy"},
-		{"f(z) = e^z satisfies the equations", true, "u = e^x cos y and v = e^x sin y"},
-		{"real and imaginary parts of an analytic function are harmonic", true, "a consequence of the equations"},
-		{"u_x = -v_y", false, "the sign is wrong"},
-		{"u_y = v_x", false, "the second equation has a minus"},
-		{"the equations alone are sufficient", false, "the partials must also be continuous"},
-		{"f(z) = z bar satisfies the equations", false, "its v has the opposite sign"},
-		{"f(z) = |z|^2 satisfies the equations everywhere", false, "only at the origin"},
-		{"every continuous function satisfies the equations", false, "continuity is far too weak"},
-		{"the equations imply the function is a polynomial", false, "e^z is not a polynomial"},
-		{"the equations are needed only at the origin", false, "they hold on the domain of differentiability"},
+		{"u_x = v_y", true, "primeira equação de Cauchy-Riemann"},
+		{"u_y = -v_x", true, "segunda equação de Cauchy-Riemann"},
+		{"as equações são necessárias para a diferenciabilidade", true, "a derivada não existiria caso contrário"},
+		{"as equações mais as derivadas parciais contínuas são suficientes", true, "a condição suficiente padrão"},
+		{"uma função analítica satisfaz as equações", true, "analítica significa diferenciável no sentido complexo"},
+		{"f(z) = z^2 satisfaz as equações", true, "u = x^2 - y^2 e v = 2xy"},
+		{"f(z) = e^z satisfaz as equações", true, "u = e^x cos y e v = e^x sin y"},
+		{"as partes real e imaginária de uma função analítica são harmônicas", true, "uma consequência das equações"},
+		{"u_x = -v_y", false, "o sinal está errado"},
+		{"u_y = v_x", false, "a segunda equação tem um menos"},
+		{"as equações sozinhas são suficientes", false, "as derivadas parciais também devem ser contínuas"},
+		{"f(z) = z barra satisfaz as equações", false, "seu v tem o sinal oposto"},
+		{"f(z) = |z|^2 satisfaz as equações em todos os pontos", false, "apenas na origem"},
+		{"toda função contínua satisfaz as equações", false, "a continuidade é fraca demais"},
+		{"as equações implicam que a função é um polinômio", false, "e^z não é um polinômio"},
+		{"as equações são necessárias apenas na origem", false, "elas valem no domínio de diferenciabilidade"},
 	}
-	return countComplexVerdicts("How many of these statements about the Cauchy-Riemann equations are true?", pool)
+	return countComplexVerdicts("Quantas dessas afirmações sobre as equações de Cauchy-Riemann são verdadeiras?", pool)
 }
 
 func residueProblem() generator.Problem {
 	pool := []complexVerdict{
-		{"Res(1/(z-a), a) = 1", true, "a simple pole with unit numerator"},
-		{"Res(1/(z-a)^2, a) = 0", true, "no 1/(z-a) term"},
-		{"Res(e^z, 0) = 1", true, "the constant term"},
-		{"Res(sin z / z, 0) = 1", true, "the removable value"},
-		{"the sum of all residues on the Riemann sphere is 0", true, "the residue at infinity balances them"},
-		{"Res(1/(z^2+1), i) = 1/(2i)", true, "a simple pole at i"},
-		{"a simple pole has residue lim (z-a) f(z)", true, "the standard formula"},
-		{"the residue theorem multiplies the sum by 2 pi i", true, "for a positively oriented contour"},
-		{"Res(1/(z-a), a) = 0", false, "the coefficient of 1/(z-a) is 1"},
-		{"Res(1/(z-a)^2, a) = 1", false, "the coefficient is 0"},
-		{"Res(e^z, 0) = 0", false, "e^z has constant term 1"},
-		{"the residue theorem omits the factor 2 pi i", false, "the factor is essential"},
-		{"residues depend on the chosen contour", false, "the residue is a local quantity"},
-		{"Res(1/z, 0) = 0", false, "it is 1"},
-		{"the residue is the coefficient a_1", false, "it is a_{-1}"},
-		{"a removable singularity has residue 1", false, "it has residue 0"},
+		{"Res(1/(z-a), a) = 1", true, "um polo simples com numerador unitário"},
+		{"Res(1/(z-a)^2, a) = 0", true, "não há termo 1/(z-a)"},
+		{"Res(e^z, 0) = 1", true, "o termo constante"},
+		{"Res(sen z / z, 0) = 1", true, "o valor removível"},
+		{"a soma de todos os resíduos na esfera de Riemann é 0", true, "o resíduo no infinito os equilibra"},
+		{"Res(1/(z^2+1), i) = 1/(2i)", true, "um polo simples em i"},
+		{"um polo simples tem resíduo lim (z-a) f(z)", true, "a fórmula padrão"},
+		{"o teorema dos resíduos multiplica a soma por 2 pi i", true, "para um contorno orientado positivamente"},
+		{"Res(1/(z-a), a) = 0", false, "o coeficiente de 1/(z-a) é 1"},
+		{"Res(1/(z-a)^2, a) = 1", false, "o coeficiente é 0"},
+		{"Res(e^z, 0) = 0", false, "e^z tem termo constante 1"},
+		{"o teorema dos resíduos omite o fator 2 pi i", false, "o fator é essencial"},
+		{"os resíduos dependem do contorno escolhido", false, "o resíduo é uma grandeza local"},
+		{"Res(1/z, 0) = 0", false, "é 1"},
+		{"o resíduo é o coeficiente a_1", false, "é a_{-1}"},
+		{"uma singularidade removível tem resíduo 1", false, "tem resíduo 0"},
 	}
-	return countComplexVerdicts("How many of these statements about residues are true?", pool)
+	return countComplexVerdicts("Quantas dessas afirmações sobre resíduos são verdadeiras?", pool)
 }
 
 func analyticProblem() generator.Problem {
 	pool := []complexVerdict{
-		{"every polynomial is entire", true, "polynomials are differentiable everywhere"},
-		{"e^z is entire", true, "the exponential series converges everywhere"},
-		{"sin z is entire", true, "its power series has infinite radius"},
-		{"cos z is entire", true, "its power series has infinite radius"},
-		{"1/z is analytic on C minus {0}", true, "the quotient rule applies away from 0"},
-		{"a rational function is analytic where its denominator is nonzero", true, "quotients of analytic functions"},
-		{"z^3 + 2z is entire", true, "a polynomial"},
-		{"a composition of analytic functions is analytic", true, "the chain rule"},
-		{"z bar is analytic", false, "it reverses orientation"},
-		{"|z|^2 is analytic", false, "it satisfies Cauchy-Riemann only at 0"},
-		{"Re z is analytic", false, "its imaginary part is 0 and Cauchy-Riemann fails"},
-		{"1/z is analytic at 0", false, "it has a pole there"},
-		{"sqrt z is analytic on the whole plane", false, "it needs a branch cut"},
-		{"arg z is analytic on C minus {0}", false, "it is not even continuous around the origin"},
-		{"the conjugate function is entire", false, "it is not complex differentiable"},
-		{"every continuous function is analytic", false, "analyticity is much stronger"},
+		{"todo polinômio é inteiro", true, "polinômios são diferenciáveis em toda parte"},
+		{"e^z é inteira", true, "a série exponencial converge em toda parte"},
+		{"sen z é inteira", true, "sua série de potências tem raio infinito"},
+		{"cos z é inteira", true, "sua série de potências tem raio infinito"},
+		{"1/z é analítica em C menos {0}", true, "a regra do quociente se aplica fora de 0"},
+		{"uma função racional é analítica onde seu denominador é não nulo", true, "quocientes de funções analíticas"},
+		{"z^3 + 2z é inteira", true, "um polinômio"},
+		{"uma composição de funções analíticas é analítica", true, "a regra da cadeia"},
+		{"z barra é analítica", false, "ela inverte a orientação"},
+		{"|z|^2 é analítica", false, "ela satisfaz Cauchy-Riemann apenas em 0"},
+		{"Re z é analítica", false, "sua parte imaginária é 0 e Cauchy-Riemann falha"},
+		{"1/z é analítica em 0", false, "ela tem um polo ali"},
+		{"sqrt z é analítica em todo o plano", false, "ela precisa de um corte de ramificação"},
+		{"arg z é analítica em C menos {0}", false, "ela nem sequer é contínua em torno da origem"},
+		{"a função conjugada é inteira", false, "ela não é diferenciável no sentido complexo"},
+		{"toda função contínua é analítica", false, "a analiticidade é muito mais forte"},
 	}
-	return countComplexVerdicts("How many of these functions are analytic on the stated domain?", pool)
+	return countComplexVerdicts("Quantas dessas funções são analíticas no domínio indicado?", pool)
 }
 
 func laurentProblem() generator.Problem {
 	pool := []complexVerdict{
-		{"a Laurent series converges on an annulus", true, "the natural domain of a Laurent expansion"},
-		{"the principal part determines the type of singularity", true, "negative powers carry the information"},
-		{"a removable singularity has no negative powers", true, "the series is a Taylor series"},
-		{"a pole has a finite principal part", true, "the negative powers stop"},
-		{"an essential singularity has infinitely many negative powers", true, "the principal part never stops"},
-		{"the residue is the coefficient a_{-1}", true, "the definition"},
-		{"a Laurent expansion is unique on its annulus", true, "coefficients are determined"},
-		{"an annulus gives an annular region of convergence", true, "the series converges there"},
-		{"a Taylor series covers every singularity", false, "it fails outside the largest disc"},
-		{"positive powers form the principal part", false, "negative powers do"},
-		{"a removable singularity has a pole", false, "these are different types"},
-		{"an essential singularity has a finite principal part", false, "it has infinitely many terms"},
-		{"the residue is the coefficient a_0", false, "it is a_{-1}"},
-		{"a Laurent series is unique only on a disc", false, "uniqueness holds on the annulus"},
-		{"the pole order is read from a_0", false, "it is read from the first nonzero negative power"},
-		{"every Laurent series defines an entire function", false, "negative powers diverge at the centre"},
+		{"uma série de Laurent converge em uma coroa circular", true, "o domínio natural de uma expansão de Laurent"},
+		{"a parte principal determina o tipo de singularidade", true, "as potências negativas carregam a informação"},
+		{"uma singularidade removível não tem potências negativas", true, "a série é uma série de Taylor"},
+		{"um polo tem parte principal finita", true, "as potências negativas terminam"},
+		{"uma singularidade essencial tem infinitas potências negativas", true, "a parte principal nunca termina"},
+		{"o resíduo é o coeficiente a_{-1}", true, "a definição"},
+		{"uma expansão de Laurent é única em sua coroa circular", true, "os coeficientes ficam determinados"},
+		{"uma coroa circular dá uma região de convergência anular", true, "a série converge ali"},
+		{"uma série de Taylor cobre toda singularidade", false, "ela falha fora do maior disco"},
+		{"as potências positivas formam a parte principal", false, "as potências negativas também"},
+		{"uma singularidade removível tem um polo", false, "esses são tipos diferentes"},
+		{"uma singularidade essencial tem parte principal finita", false, "ela tem infinitos termos"},
+		{"o resíduo é o coeficiente a_0", false, "é a_{-1}"},
+		{"uma série de Laurent é única apenas em um disco", false, "a unicidade vale na coroa circular"},
+		{"a ordem do polo é lida a partir de a_0", false, "ela é lida a partir da primeira potência negativa não nula"},
+		{"toda série de Laurent define uma função inteira", false, "potências negativas divergem no centro"},
 	}
-	return countComplexVerdicts("How many of these statements about Laurent series are true?", pool)
+	return countComplexVerdicts("Quantas dessas afirmações sobre séries de Laurent são verdadeiras?", pool)
 }
 
 func contourProblem() generator.Problem {
 	pool := []complexVerdict{
-		{"the integral of dz/z around |z|=1 is 2 pi i", true, "winding number one"},
-		{"the integral of z^n around a closed contour is 0 for n not equal to -1", true, "an antiderivative exists"},
-		{"the integral of dz/z^2 around |z|=1 is 0", true, "the exponent is not -1"},
-		{"contour integrals are additive over adjacent arcs", true, "split the path"},
-		{"reversing orientation changes the sign", true, "the integral is oriented"},
-		{"Cauchy's theorem gives 0 for a function analytic inside the contour", true, "no singularities inside"},
-		{"an integral is unchanged by deformation avoiding singularities", true, "Cauchy's deformation theorem"},
-		{"the ML estimate bounds an integral by length times maximum modulus", true, "the standard estimate"},
-		{"the integral of dz/z around |z|=1 is 0", false, "it is 2 pi i"},
-		{"the integral of dz/z is independent of orientation", false, "orientation changes the sign"},
-		{"the integral of z^2 around |z|=1 is 2 pi i", false, "it is 0"},
-		{"a contour integral is always real", false, "it is generally complex"},
-		{"Cauchy's theorem applies through a singularity", false, "the singularity must be outside"},
-		{"every closed contour has integral 0", false, "only when the integrand is analytic inside"},
-		{"the integral of 1/z around a circle of radius 2 is 0", false, "the winding number is still one"},
-		{"deforming a contour across a pole preserves the integral", false, "the residue changes the value"},
+		{"a integral de dz/z em torno de |z|=1 é 2 pi i", true, "número de enrolamento um"},
+		{"a integral de z^n em torno de um contorno fechado é 0 para n diferente de -1", true, "existe uma primitiva"},
+		{"a integral de dz/z^2 em torno de |z|=1 é 0", true, "o expoente não é -1"},
+		{"integrais de contorno são aditivas sobre arcos adjacentes", true, "divida o caminho"},
+		{"inverter a orientação muda o sinal", true, "a integral é orientada"},
+		{"o teorema de Cauchy dá 0 para uma função analítica no interior do contorno", true, "nenhuma singularidade no interior"},
+		{"uma integral não se altera por deformação que evita singularidades", true, "teorema da deformação de Cauchy"},
+		{"a estimativa ML limita uma integral pelo comprimento vezes o módulo máximo", true, "a estimativa padrão"},
+		{"a integral de dz/z em torno de |z|=1 é 0", false, "ela é 2 pi i"},
+		{"a integral de dz/z é independente da orientação", false, "a orientação muda o sinal"},
+		{"a integral de z^2 em torno de |z|=1 é 2 pi i", false, "ela é 0"},
+		{"uma integral de contorno é sempre real", false, "ela é geralmente complexa"},
+		{"o teorema de Cauchy se aplica através de uma singularidade", false, "a singularidade deve estar fora"},
+		{"todo contorno fechado tem integral 0", false, "somente quando o integrando é analítico no interior"},
+		{"a integral de 1/z em torno de um círculo de raio 2 é 0", false, "o número de enrolamento ainda é um"},
+		{"deformar um contorno através de um polo preserva a integral", false, "o resíduo altera o valor"},
 	}
-	return countComplexVerdicts("How many of these statements about contour integrals are true?", pool)
+	return countComplexVerdicts("Quantas dessas afirmações sobre integrais de contorno são verdadeiras?", pool)
 }
 
 func harmonicProblem() generator.Problem {
 	pool := []complexVerdict{
-		{"u = x^2 - y^2 is harmonic", true, "the real part of z^2"},
-		{"u = x^3 - 3xy^2 is harmonic", true, "the real part of z^3"},
-		{"u = e^x cos y is harmonic", true, "the real part of e^z"},
-		{"u = ln|z| is harmonic away from 0", true, "the real part of log z"},
-		{"the real part of an analytic function is harmonic", true, "Cauchy-Riemann gives Laplace's equation"},
-		{"a harmonic function satisfies u_xx + u_yy = 0", true, "the definition"},
-		{"a harmonic function has a local harmonic conjugate", true, "on a simply connected domain"},
-		{"u = 2xy is harmonic", true, "the imaginary part of z^2"},
-		{"u = x^2 + y^2 is harmonic", false, "its Laplacian is 4"},
-		{"u = |z|^2 is harmonic", false, "the same failure in another form"},
-		{"u = x^2 y is harmonic", false, "u_xx + u_yy = 2y"},
-		{"u = x^3 + y^3 is harmonic", false, "the Laplacian is 6x + 6y"},
-		{"u = x y^2 is harmonic", false, "the Laplacian is 2x"},
-		{"u = x^4 + y^4 is harmonic", false, "the Laplacian is 12x^2 + 12y^2"},
-		{"every harmonic function is the real part of a polynomial", false, "ln|z| is not a polynomial"},
-		{"a harmonic function must be bounded", false, "u = x is harmonic and unbounded"},
+		{"u = x^2 - y^2 é harmônica", true, "a parte real de z^2"},
+		{"u = x^3 - 3xy^2 é harmônica", true, "a parte real de z^3"},
+		{"u = e^x cos y é harmônica", true, "a parte real de e^z"},
+		{"u = ln|z| é harmônica fora de 0", true, "a parte real de log z"},
+		{"a parte real de uma função analítica é harmônica", true, "Cauchy-Riemann fornece a equação de Laplace"},
+		{"uma função harmônica satisfaz u_xx + u_yy = 0", true, "a definição"},
+		{"uma função harmônica tem um conjugado harmônico local", true, "em um domínio simplesmente conexo"},
+		{"u = 2xy é harmônica", true, "a parte imaginária de z^2"},
+		{"u = x^2 + y^2 é harmônica", false, "seu laplaciano é 4"},
+		{"u = |z|^2 é harmônica", false, "a mesma falha em outra forma"},
+		{"u = x^2 y é harmônica", false, "u_xx + u_yy = 2y"},
+		{"u = x^3 + y^3 é harmônica", false, "o laplaciano é 6x + 6y"},
+		{"u = x y^2 é harmônica", false, "o laplaciano é 2x"},
+		{"u = x^4 + y^4 é harmônica", false, "o laplaciano é 12x^2 + 12y^2"},
+		{"toda função harmônica é a parte real de um polinômio", false, "ln|z| não é um polinômio"},
+		{"uma função harmônica deve ser limitada", false, "u = x é harmônica e ilimitada"},
 	}
-	return countComplexVerdicts("How many of these statements about harmonic functions are true?", pool)
+	return countComplexVerdicts("Quantas dessas afirmações sobre funções harmônicas são verdadeiras?", pool)
 }
 
 func riemannSphereProblem() generator.Problem {
 	pool := []complexVerdict{
-		{"the Riemann sphere is C together with one point at infinity", true, "the one-point compactification"},
-		{"the Riemann sphere is compact", true, "it is a closed bounded surface"},
-		{"the Riemann sphere is homeomorphic to S^2", true, "stereographic projection"},
-		{"exactly one point is added to C", true, "the point at infinity"},
-		{"the map 1/z sends 0 to infinity", true, "the reciprocal swaps the two points"},
-		{"neighbourhoods of infinity are complements of compact sets", true, "the one-point topology"},
-		{"every Mobius map extends to the sphere", true, "Mobius maps act on the extended plane"},
-		{"the Riemann sphere is connected", true, "it is a sphere"},
-		{"two points are added to C", false, "only one"},
-		{"the Riemann sphere is not compact", false, "compactness is the point of the construction"},
-		{"the Riemann sphere is homeomorphic to a torus", false, "the torus has a hole"},
-		{"the map 1/z sends 0 to 0", false, "it sends 0 to infinity"},
-		{"infinity is an isolated point of C", false, "infinity is not in C"},
-		{"the Riemann sphere is disconnected", false, "it is a connected surface"},
-		{"C itself is compact", false, "C is not compact"},
-		{"a circle is added at infinity", false, "a single point is added"},
+		{"a esfera de Riemann é C junto com um ponto no infinito", true, "a compactificação de um ponto"},
+		{"a esfera de Riemann é compacta", true, "é uma superfície fechada e limitada"},
+		{"a esfera de Riemann é homeomorfa a S^2", true, "projeção estereográfica"},
+		{"exatamente um ponto é adicionado a C", true, "o ponto no infinito"},
+		{"a aplicação 1/z envia 0 ao infinito", true, "o recíproco troca os dois pontos"},
+		{"vizinhanças do infinito são complementos de conjuntos compactos", true, "a topologia de um ponto"},
+		{"toda aplicação de Möbius se estende à esfera", true, "aplicações de Möbius agem no plano estendido"},
+		{"a esfera de Riemann é conexa", true, "é uma esfera"},
+		{"dois pontos são adicionados a C", false, "apenas um"},
+		{"a esfera de Riemann não é compacta", false, "a compacidade é o objetivo da construção"},
+		{"a esfera de Riemann é homeomorfa a um toro", false, "o toro tem um furo"},
+		{"a aplicação 1/z envia 0 a 0", false, "ela envia 0 ao infinito"},
+		{"o infinito é um ponto isolado de C", false, "o infinito não está em C"},
+		{"a esfera de Riemann é desconexa", false, "é uma superfície conexa"},
+		{"C em si é compacto", false, "C não é compacto"},
+		{"um círculo é adicionado no infinito", false, "um único ponto é adicionado"},
 	}
-	return countComplexVerdicts("How many of these statements about the Riemann sphere are true?", pool)
+	return countComplexVerdicts("Quantas dessas afirmações sobre a esfera de Riemann são verdadeiras?", pool)
 }

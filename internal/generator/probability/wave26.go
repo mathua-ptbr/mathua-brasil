@@ -133,7 +133,7 @@ func (g *w26Gen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	case "parallel":
 		return w26Parallel(kp)
 	}
-	return w26P(kp, "What is 2 + 2? (enter a number)", "4", "2 + 2 = 4.", nil)
+	return w26P(kp, "Quanto é 2 + 2? (digite um número)", "4", "2 + 2 = 4.", nil)
 }
 
 func w26N(lo, hi int) int { return lo + rand.Intn(hi-lo+1) }
@@ -186,11 +186,11 @@ func w26QV(o int) generator.Problem {
 	w26I(f, "n", n)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("Brownian motion is observed up to time %d. What is its quadratic variation on that interval?", t), strconv.Itoa(t), "Quadratic variation equals the elapsed time.", f)
+		return w26P(o, fmt.Sprintf("O movimento browniano é observado até o tempo %d. Qual é a sua variação quadrática nesse intervalo?", t), strconv.Itoa(t), "A variação quadrática é igual ao tempo decorrido.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("A partition of an interval uses %d subintervals. How many squared increments enter the quadratic variation?", n), strconv.Itoa(n), "One squared increment per subinterval.", f)
+		return w26P(o, fmt.Sprintf("Uma partição de um intervalo usa %d subintervalos. Quantos incrementos ao quadrado entram na variação quadrática?", n), strconv.Itoa(n), "Um incremento ao quadrado por subintervalo.", f)
 	default:
-		return w26P(o, fmt.Sprintf("A Brownian path is split into %d equal steps. How many increments are summed?", n), strconv.Itoa(n), "One increment per step.", f)
+		return w26P(o, fmt.Sprintf("Uma trajetória browniana é dividida em %d passos iguais. Quantos incrementos são somados?", n), strconv.Itoa(n), "Um incremento por passo.", f)
 	}
 }
 
@@ -200,11 +200,11 @@ func w26Ito(o int) generator.Problem {
 	w26I(f, "n", n)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("The Ito formula for a smooth function of Brownian motion at step %d has a correction term with what coefficient in front of the second derivative?", n), "1", "The correction carries a factor one half, written here with coefficient one over two.", f)
+		return w26P(o, fmt.Sprintf("A fórmula de Itô para uma função suave do movimento browniano no passo %d tem um termo de correção com qual coeficiente na frente da segunda derivada?", n), "1", "A correção carrega um fator um meio, escrito aqui com coeficiente um sobre dois.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("The Ito expansion of f at step %d keeps how many differential terms in the second-order truncation?", n), "2", "There is a drift term and a diffusion term.", f)
+		return w26P(o, fmt.Sprintf("A expansão de Itô de f no passo %d mantém quantos termos diferenciais no truncamento de segunda ordem?", n), "2", "Há um termo de deriva e um termo de difusão.", f)
 	default:
-		return w26P(o, fmt.Sprintf("The Ito correction uses the derivative of order how many for an expansion truncated at %d terms?", n), "2", "The extra term is second order.", f)
+		return w26P(o, fmt.Sprintf("A correção de Itô usa a derivada de que ordem para uma expansão truncada em %d termos?", n), "2", "O termo extra é de segunda ordem.", f)
 	}
 }
 
@@ -216,11 +216,11 @@ func w26Isometry(o int) generator.Problem {
 	w26I(f, "t", t)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("An integrand has constant value %d. What is the square of its Ito isometry norm?", c), strconv.Itoa(c*c), "The norm squares the constant.", f)
+		return w26P(o, fmt.Sprintf("Um integrando tem valor constante %d. Qual é o quadrado da sua norma de isometria de Itô?", c), strconv.Itoa(c*c), "A norma eleva a constante ao quadrado.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("An Ito integral runs over an interval of length %d. What is its variance when the integrand is one?", t), strconv.Itoa(t), "The variance is the interval length.", f)
+		return w26P(o, fmt.Sprintf("Uma integral de Itô percorre um intervalo de comprimento %d. Qual é a sua variância quando o integrando é um?", t), strconv.Itoa(t), "A variância é o comprimento do intervalo.", f)
 	default:
-		return w26P(o, fmt.Sprintf("An Ito integral with constant integrand %d over an interval of length %d has what variance?", c, t), strconv.Itoa(c*c*t), "The variance is the square times the length.", f)
+		return w26P(o, fmt.Sprintf("Uma integral de Itô com integrando constante %d em um intervalo de comprimento %d tem qual variância?", c, t), strconv.Itoa(c*c*t), "A variância é o quadrado vezes o comprimento.", f)
 	}
 }
 
@@ -230,11 +230,11 @@ func w26Girsanov(o int) generator.Problem {
 	w26I(f, "theta", theta)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("The Girsanov density for a drift shift of %d carries the square of the shift in a term with what numerator coefficient?", theta), "1", "The exponent is minus one half times the square.", f)
+		return w26P(o, fmt.Sprintf("A densidade de Girsanov para um deslocamento de deriva de %d carrega o quadrado do deslocamento em um termo com qual coeficiente no numerador?", theta), "1", "O expoente é menos um meio vezes o quadrado.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("The Girsanov exponent for a shift of %d divides the squared shift by what number?", theta), "2", "The exponent halves the square.", f)
+		return w26P(o, fmt.Sprintf("O expoente de Girsanov para um deslocamento de %d divide o deslocamento ao quadrado por qual número?", theta), "2", "O expoente divide o quadrado por dois.", f)
 	default:
-		return w26P(o, fmt.Sprintf("A change of measure shifts Brownian motion by drift %d. What drift does the new process have?", theta), strconv.Itoa(theta), "The shift is added to the drift.", f)
+		return w26P(o, fmt.Sprintf("Uma mudança de medida desloca o movimento browniano por uma deriva %d. Qual deriva o novo processo tem?", theta), strconv.Itoa(theta), "O deslocamento é adicionado à deriva.", f)
 	}
 }
 
@@ -244,11 +244,11 @@ func w26Fokker(o int) generator.Problem {
 	w26I(f, "d", d)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("The Fokker-Planck equation in %d spatial dimensions has how many drift components?", d), strconv.Itoa(d), "One drift component per dimension.", f)
+		return w26P(o, fmt.Sprintf("A equação de Fokker-Planck em %d dimensões espaciais tem quantas componentes de deriva?", d), strconv.Itoa(d), "Uma componente de deriva por dimensão.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("The diffusion term of the Fokker-Planck equation in %d dimensions is a derivative of what order?", d), "2", "Diffusion is a second-order operator.", f)
+		return w26P(o, fmt.Sprintf("O termo de difusão da equação de Fokker-Planck em %d dimensões é uma derivada de que ordem?", d), "2", "A difusão é um operador de segunda ordem.", f)
 	default:
-		return w26P(o, fmt.Sprintf("A diffusion in %d dimensions has how many diffusion coefficients before symmetry is used?", d), strconv.Itoa(d*d), "Each pair of coordinates contributes a coefficient.", f)
+		return w26P(o, fmt.Sprintf("Uma difusão em %d dimensões tem quantos coeficientes de difusão antes de usar a simetria?", d), strconv.Itoa(d*d), "Cada par de coordenadas contribui com um coeficiente.", f)
 	}
 }
 
@@ -260,11 +260,11 @@ func w26MartRep(o int) generator.Problem {
 	w26I(f, "t", t)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("A martingale is represented with %d independent integrands. How many integrands does the representation use?", n), strconv.Itoa(n), "One per source of randomness.", f)
+		return w26P(o, fmt.Sprintf("Um martingal é representado com %d integrandos independentes. Quantos integrandos a representação usa?", n), strconv.Itoa(n), "Um por fonte de aleatoriedade.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("A martingale representation on a space with %d Brownian drivers uses how many stochastic integrals?", n), strconv.Itoa(n), "One integral per driver.", f)
+		return w26P(o, fmt.Sprintf("Uma representação de martingal em um espaço com %d geradores brownianos usa quantas integrais estocásticas?", n), strconv.Itoa(n), "Uma integral por gerador.", f)
 	default:
-		return w26P(o, fmt.Sprintf("A martingale has quadratic variation %d at the final time. What is its variance?", t), strconv.Itoa(t), "The variance is the terminal quadratic variation.", f)
+		return w26P(o, fmt.Sprintf("Um martingal tem variação quadrática %d no tempo final. Qual é a sua variância?", t), strconv.Itoa(t), "A variância é a variação quadrática terminal.", f)
 	}
 }
 
@@ -276,11 +276,11 @@ func w26Levy(o int) generator.Problem {
 	w26I(f, "n", n)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("Levy's characterisation tests a continuous local martingale up to time %d. What quadratic variation identifies Brownian motion?", t), strconv.Itoa(t), "The quadratic variation equals elapsed time.", f)
+		return w26P(o, fmt.Sprintf("A caracterização de Lévy testa um martingal local contínuo até o tempo %d. Qual variação quadrática identifica o movimento browniano?", t), strconv.Itoa(t), "A variação quadrática é igual ao tempo decorrido.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("Levy's characterisation on %d subintervals requires the quadratic variation to grow with what slope?", n), "1", "The slope is one.", f)
+		return w26P(o, fmt.Sprintf("A caracterização de Lévy em %d subintervalos exige que a variação quadrática cresça com qual inclinação?", n), "1", "A inclinação é um.", f)
 	default:
-		return w26P(o, fmt.Sprintf("A continuous local martingale with %d unit jumps is tested. How many jumps may it have to qualify as Brownian motion?", n), "0", "Brownian motion is continuous.", f)
+		return w26P(o, fmt.Sprintf("Um martingal local contínuo com %d saltos unitários é testado. Quantos saltos ele pode ter para se qualificar como movimento browniano?", n), "0", "O movimento browniano é contínuo.", f)
 	}
 }
 
@@ -290,11 +290,11 @@ func w26Estimator(o int) generator.Problem {
 	w26I(f, "n", n)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("An estimator averages %d observations. How many observations enter the average?", n), strconv.Itoa(n), "One per observation.", f)
+		return w26P(o, fmt.Sprintf("Um estimador calcula a média de %d observações. Quantas observações entram na média?", n), strconv.Itoa(n), "Uma por observação.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("A sample mean of %d observations divides the sum by what number?", n), strconv.Itoa(n), "The mean divides by the sample size.", f)
+		return w26P(o, fmt.Sprintf("A média amostral de %d observações divide a soma por qual número?", n), strconv.Itoa(n), "A média divide pelo tamanho da amostra.", f)
 	default:
-		return w26P(o, fmt.Sprintf("The unbiased sample variance of %d observations divides by what number?", n), strconv.Itoa(n-1), "Unbiasedness uses n-1.", f)
+		return w26P(o, fmt.Sprintf("A variância amostral não viesada de %d observações divide por qual número?", n), strconv.Itoa(n-1), "A não tendenciosidade usa n-1.", f)
 	}
 }
 
@@ -306,11 +306,11 @@ func w26Bias(o int) generator.Problem {
 	w26I(f, "c", c)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("An estimator has bias %d over a sample of %d. What is the numerator of its bias?", c, n), strconv.Itoa(c), "The bias is c over n.", f)
+		return w26P(o, fmt.Sprintf("Um estimador tem viés %d em uma amostra de %d. Qual é o numerador do seu viés?", c, n), strconv.Itoa(c), "O viés é c sobre n.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("An estimator has bias %d over a sample of %d. What is the denominator of its bias?", c, n), strconv.Itoa(n), "The sample size is the denominator.", f)
+		return w26P(o, fmt.Sprintf("Um estimador tem viés %d em uma amostra de %d. Qual é o denominador do seu viés?", c, n), strconv.Itoa(n), "O tamanho da amostra é o denominador.", f)
 	default:
-		return w26P(o, fmt.Sprintf("An estimator with bias %d over a sample of %d is unbiased when the numerator is what value?", c, n), "0", "Zero bias means unbiased.", f)
+		return w26P(o, fmt.Sprintf("Um estimador com viés %d em uma amostra de %d é não viesado quando o numerador é qual valor?", c, n), "0", "Viés zero significa não viesado.", f)
 	}
 }
 
@@ -322,11 +322,11 @@ func w26Consistency(o int) generator.Problem {
 	w26I(f, "e", e)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("A consistent estimator is based on %d observations. What probability does it converge to the truth with?", n), "1", "Consistency means convergence in probability to the parameter.", f)
+		return w26P(o, fmt.Sprintf("Um estimador consistente é baseado em %d observações. Com qual probabilidade ele converge para a verdade?", n), "1", "Consistência significa convergência em probabilidade para o parâmetro.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("A consistent estimator with %d observations has error tolerance 1/%d. What error does it converge to?", n, e), "0", "The error vanishes in the limit.", f)
+		return w26P(o, fmt.Sprintf("Um estimador consistente com %d observações tem tolerância de erro 1/%d. Para qual erro ele converge?", n, e), "0", "O erro desaparece no limite.", f)
 	default:
-		return w26P(o, fmt.Sprintf("A consistent estimator uses %d observations to reach tolerance 1/%d. How many observations does consistency require in the limit?", n, e), strconv.Itoa(n), "The sample size grows without bound.", f)
+		return w26P(o, fmt.Sprintf("Um estimador consistente usa %d observações para atingir a tolerância 1/%d. Quantas observações a consistência exige no limite?", n, e), strconv.Itoa(n), "O tamanho da amostra cresce sem limite.", f)
 	}
 }
 
@@ -338,11 +338,11 @@ func w26Sufficiency(o int) generator.Problem {
 	w26I(f, "k", k)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("A sufficient statistic has %d components. How many components does it keep?", k), strconv.Itoa(k), "One per component.", f)
+		return w26P(o, fmt.Sprintf("Uma estatística suficiente tem %d componentes. Quantas componentes ela mantém?", k), strconv.Itoa(k), "Uma por componente.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("A sample of %d observations is compressed to a statistic with %d components. How many components are discarded?", n, k), strconv.Itoa(n-k), "The rest are discarded.", f)
+		return w26P(o, fmt.Sprintf("Uma amostra de %d observações é comprimida em uma estatística com %d componentes. Quantas componentes são descartadas?", n, k), strconv.Itoa(n-k), "O restante é descartado.", f)
 	default:
-		return w26P(o, fmt.Sprintf("A minimal sufficient statistic for a one-parameter family with %d observations has how many components?", k), "1", "One parameter needs one component.", f)
+		return w26P(o, fmt.Sprintf("Uma estatística suficiente minimal para uma família de um parâmetro com %d observações tem quantas componentes?", k), "1", "Um parâmetro precisa de uma componente.", f)
 	}
 }
 
@@ -354,11 +354,11 @@ func w26Cramer(o int) generator.Problem {
 	w26I(f, "info", info)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("The Cramer-Rao bound for %d observations divides by the sample size. What is that denominator factor?", n), strconv.Itoa(n), "The bound is inverse in the sample size.", f)
+		return w26P(o, fmt.Sprintf("O limite de Cramér-Rao para %d observações divide pelo tamanho da amostra. Qual é esse fator denominador?", n), strconv.Itoa(n), "O limite é inverso no tamanho da amostra.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("The Fisher information per observation is %d and there are %d observations. What is the total information?", info, n), strconv.Itoa(info*n), "Information adds across independent observations.", f)
+		return w26P(o, fmt.Sprintf("A informação de Fisher por observação é %d e há %d observações. Qual é a informação total?", info, n), strconv.Itoa(info*n), "A informação se soma entre observações independentes.", f)
 	default:
-		return w26P(o, fmt.Sprintf("The Cramer-Rao variance bound for %d observations has what numerator over the total information?", info), "1", "The bound is one over the information.", f)
+		return w26P(o, fmt.Sprintf("O limite de variância de Cramér-Rao para %d observações tem qual numerador sobre a informação total?", info), "1", "O limite é um sobre a informação.", f)
 	}
 }
 
@@ -370,11 +370,11 @@ func w26MLE(o int) generator.Problem {
 	w26I(f, "k", k)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("A likelihood with %d parameters gives how many score equations?", k), strconv.Itoa(k), "One equation per parameter.", f)
+		return w26P(o, fmt.Sprintf("Uma verossimilhança com %d parâmetros fornece quantas equações de escore?", k), strconv.Itoa(k), "Uma equação por parâmetro.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("A maximum likelihood fit uses %d independent observations. How many observations enter the likelihood?", n), strconv.Itoa(n), "One factor per observation.", f)
+		return w26P(o, fmt.Sprintf("Um ajuste de máxima verossimilhança usa %d observações independentes. Quantas observações entram na verossimilhança?", n), strconv.Itoa(n), "Um fator por observação.", f)
 	default:
-		return w26P(o, fmt.Sprintf("A one-parameter likelihood is maximised over %d observations. How many maximisers does a strictly concave log-likelihood have?", n), "1", "Strict concavity gives a unique maximiser.", f)
+		return w26P(o, fmt.Sprintf("Uma verossimilhança de um parâmetro é maximizada sobre %d observações. Quantos maximizadores tem um log-verossimilhança estritamente côncava?", n), "1", "Concavidade estrita fornece um maximizador único.", f)
 	}
 }
 
@@ -386,11 +386,11 @@ func w26Confidence(o int) generator.Problem {
 	w26I(f, "n", n)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("A confidence procedure has coverage %d percent. What percentage of intervals cover the parameter in repeated sampling?", level), strconv.Itoa(level), "Coverage is the nominal level.", f)
+		return w26P(o, fmt.Sprintf("Um procedimento de confiança tem cobertura de %d por cento. Qual porcentagem dos intervalos cobre o parâmetro em amostragens repetidas?", level), strconv.Itoa(level), "A cobertura é o nível nominal.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("A confidence level of %d percent leaves how many tails to split?", level), "2", "A two-sided interval has two tails.", f)
+		return w26P(o, fmt.Sprintf("Um nível de confiança de %d por cento deixa quantas caudas para dividir?", level), "2", "Um intervalo bilateral tem duas caudas.", f)
 	default:
-		return w26P(o, fmt.Sprintf("A study computes %d confidence intervals. How many intervals are computed?", n), strconv.Itoa(n), "One interval per sample.", f)
+		return w26P(o, fmt.Sprintf("Um estudo calcula %d intervalos de confiança. Quantos intervalos são calculados?", n), strconv.Itoa(n), "Um intervalo por amostra.", f)
 	}
 }
 
@@ -400,11 +400,11 @@ func w26MVNormal(o int) generator.Problem {
 	w26I(f, "d", d)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("A multivariate normal has dimension %d. How many mean coordinates does it have?", d), strconv.Itoa(d), "One mean per dimension.", f)
+		return w26P(o, fmt.Sprintf("Uma normal multivariada tem dimensão %d. Quantas coordenadas da média ela tem?", d), strconv.Itoa(d), "Uma média por dimensão.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("A covariance matrix in %d dimensions has how many independent entries?", d), strconv.Itoa(d*(d+1)/2), "Symmetry halves the count.", f)
+		return w26P(o, fmt.Sprintf("Uma matriz de covariância em %d dimensões tem quantas entradas independentes?", d), strconv.Itoa(d*(d+1)/2), "A simetria reduz a contagem pela metade.", f)
 	default:
-		return w26P(o, fmt.Sprintf("A multivariate normal in %d dimensions has how many entries in its mean vector?", d), strconv.Itoa(d), "One per dimension.", f)
+		return w26P(o, fmt.Sprintf("Uma normal multivariada em %d dimensões tem quantas entradas em seu vetor de médias?", d), strconv.Itoa(d), "Uma por dimensão.", f)
 	}
 }
 
@@ -419,11 +419,11 @@ func w26Conditioning(o int) generator.Problem {
 	w26I(f, "k", k)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("A Gaussian vector of dimension %d is conditioned on %d coordinates. What is the dimension of the Schur complement?", d, k), strconv.Itoa(d-k), "Conditioning removes the fixed coordinates.", f)
+		return w26P(o, fmt.Sprintf("Um vetor gaussiano de dimensão %d é condicionado a %d coordenadas. Qual é a dimensão do complemento de Schur?", d, k), strconv.Itoa(d-k), "O condicionamento remove as coordenadas fixadas.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("A Gaussian vector of dimension %d fixes %d coordinates. How many coordinates are fixed?", d, k), strconv.Itoa(k), "One per conditioned coordinate.", f)
+		return w26P(o, fmt.Sprintf("Um vetor gaussiano de dimensão %d fixa %d coordenadas. Quantas coordenadas são fixadas?", d, k), strconv.Itoa(k), "Uma por coordenada condicionada.", f)
 	default:
-		return w26P(o, fmt.Sprintf("A Gaussian vector of dimension %d is conditioned on %d coordinates. How many covariance blocks appear in the partition?", d, k), "2", "The partition has a fixed block and a free block.", f)
+		return w26P(o, fmt.Sprintf("Um vetor gaussiano de dimensão %d é condicionado a %d coordenadas. Quantos blocos de covariância aparecem na partição?", d, k), "2", "A partição tem um bloco fixo e um bloco livre.", f)
 	}
 }
 
@@ -433,11 +433,11 @@ func w26Covariance(o int) generator.Problem {
 	w26I(f, "d", d)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("A covariance matrix in %d dimensions has how many entries in total?", d), strconv.Itoa(d*d), "The matrix is d by d.", f)
+		return w26P(o, fmt.Sprintf("Uma matriz de covariância em %d dimensões tem quantas entradas no total?", d), strconv.Itoa(d*d), "A matriz é d por d.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("A covariance matrix in %d dimensions has how many diagonal entries?", d), strconv.Itoa(d), "One variance per dimension.", f)
+		return w26P(o, fmt.Sprintf("Uma matriz de covariância em %d dimensões tem quantas entradas na diagonal?", d), strconv.Itoa(d), "Uma variância por dimensão.", f)
 	default:
-		return w26P(o, fmt.Sprintf("A covariance matrix in %d dimensions has how many independent off-diagonal entries?", d), strconv.Itoa(d*(d-1)/2), "One covariance per pair.", f)
+		return w26P(o, fmt.Sprintf("Uma matriz de covariância em %d dimensões tem quantas entradas fora da diagonal independentes?", d), strconv.Itoa(d*(d-1)/2), "Uma covariância por par.", f)
 	}
 }
 
@@ -449,11 +449,11 @@ func w26Dirichlet(o int) generator.Problem {
 	w26I(f, "a", a)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("A Dirichlet distribution has %d categories. How many concentration parameters does it have?", k), strconv.Itoa(k), "One per category.", f)
+		return w26P(o, fmt.Sprintf("Uma distribuição de Dirichlet tem %d categorias. Quantos parâmetros de concentração ela tem?", k), strconv.Itoa(k), "Um por categoria.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("Each of %d Dirichlet parameters equals %d. What is the total concentration?", k, a), strconv.Itoa(k*a), "Concentration is the sum.", f)
+		return w26P(o, fmt.Sprintf("Cada um dos %d parâmetros de Dirichlet é igual a %d. Qual é a concentração total?", k, a), strconv.Itoa(k*a), "A concentração é a soma.", f)
 	default:
-		return w26P(o, fmt.Sprintf("A Dirichlet component has parameter %d and total concentration %d. What is the numerator of its mean?", a, k*a), strconv.Itoa(a), "The mean is alpha over the total.", f)
+		return w26P(o, fmt.Sprintf("Um componente de Dirichlet tem parâmetro %d e concentração total %d. Qual é o numerador de sua média?", a, k*a), strconv.Itoa(a), "A média é alfa sobre o total.", f)
 	}
 }
 
@@ -463,11 +463,11 @@ func w26Copula(o int) generator.Problem {
 	w26I(f, "d", d)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("A copula in dimension %d has how many marginal distributions?", d), strconv.Itoa(d), "One per coordinate.", f)
+		return w26P(o, fmt.Sprintf("Uma cópula em dimensão %d tem quantas distribuições marginais?", d), strconv.Itoa(d), "Uma por coordenada.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("A copula in dimension %d is defined on the unit cube of what dimension?", d), strconv.Itoa(d), "The cube has one axis per coordinate.", f)
+		return w26P(o, fmt.Sprintf("Uma cópula em dimensão %d é definida no cubo unitário de qual dimensão?", d), strconv.Itoa(d), "O cubo tem um eixo por coordenada.", f)
 	default:
-		return w26P(o, fmt.Sprintf("A copula in dimension %d has how many uniform margins?", d), strconv.Itoa(d), "Every margin is uniform.", f)
+		return w26P(o, fmt.Sprintf("Uma cópula em dimensão %d tem quantas marginais uniformes?", d), strconv.Itoa(d), "Toda marginal é uniforme.", f)
 	}
 }
 
@@ -479,11 +479,11 @@ func w26Wishart(o int) generator.Problem {
 	w26I(f, "nu", nu)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("A Wishart matrix has %d degrees of freedom. How many degrees of freedom does it have?", nu), strconv.Itoa(nu), "The parameter counts degrees of freedom.", f)
+		return w26P(o, fmt.Sprintf("Uma matriz de Wishart tem %d graus de liberdade. Quantos graus de liberdade ela tem?", nu), strconv.Itoa(nu), "O parâmetro conta os graus de liberdade.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("A Wishart matrix in %d dimensions summarises how many variables?", d), strconv.Itoa(d), "One per dimension.", f)
+		return w26P(o, fmt.Sprintf("Uma matriz de Wishart em %d dimensões resume quantas variáveis?", d), strconv.Itoa(d), "Uma por dimensão.", f)
 	default:
-		return w26P(o, fmt.Sprintf("A Wishart matrix in %d dimensions has how many independent entries?", d), strconv.Itoa(d*(d+1)/2), "The matrix is symmetric.", f)
+		return w26P(o, fmt.Sprintf("Uma matriz de Wishart em %d dimensões tem quantas entradas independentes?", d), strconv.Itoa(d*(d+1)/2), "A matriz é simétrica.", f)
 	}
 }
 
@@ -493,11 +493,11 @@ func w26Elliptical(o int) generator.Problem {
 	w26I(f, "d", d)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("An elliptical distribution has dimension %d. How many coordinates does it have?", d), strconv.Itoa(d), "One per dimension.", f)
+		return w26P(o, fmt.Sprintf("Uma distribuição elíptica tem dimensão %d. Quantas coordenadas ela tem?", d), strconv.Itoa(d), "Uma por dimensão.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("An elliptical distribution in %d dimensions has a scatter matrix with how many independent entries?", d), strconv.Itoa(d*(d+1)/2), "The scatter matrix is symmetric.", f)
+		return w26P(o, fmt.Sprintf("Uma distribuição elíptica em %d dimensões tem uma matriz de dispersão com quantas entradas independentes?", d), strconv.Itoa(d*(d+1)/2), "A matriz de dispersão é simétrica.", f)
 	default:
-		return w26P(o, fmt.Sprintf("An elliptical distribution in %d dimensions has contours at how many levels in its density?", d), "1", "A radial generator gives one contour level.", f)
+		return w26P(o, fmt.Sprintf("Uma distribuição elíptica em %d dimensões tem contornos em quantos níveis em sua densidade?", d), "1", "Um gerador radial fornece um nível de contorno.", f)
 	}
 }
 
@@ -507,11 +507,11 @@ func w26Coupon(o int) generator.Problem {
 	w26I(f, "n", n)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("A coupon collector seeks %d distinct coupons. How many distinct coupons must be collected?", n), strconv.Itoa(n), "All of them.", f)
+		return w26P(o, fmt.Sprintf("Um colecionador de cupons busca %d cupons distintos. Quantos cupons distintos devem ser coletados?", n), strconv.Itoa(n), "Todos eles.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("The expected coupon collector time for %d coupons is n times the harmonic number H_n. What is the factor n?", n), strconv.Itoa(n), "The factor is the number of coupons.", f)
+		return w26P(o, fmt.Sprintf("O tempo esperado do colecionador de cupons para %d cupons é n vezes o número harmônico H_n. Qual é o fator n?", n), strconv.Itoa(n), "O fator é o número de cupons.", f)
 	default:
-		return w26P(o, fmt.Sprintf("The harmonic number H_n for %d coupons has how many terms?", n), strconv.Itoa(n), "One term per coupon.", f)
+		return w26P(o, fmt.Sprintf("O número harmônico H_n para %d cupons tem quantos termos?", n), strconv.Itoa(n), "Um termo por cupom.", f)
 	}
 }
 
@@ -521,11 +521,11 @@ func w26Birthday(o int) generator.Problem {
 	w26I(f, "n", n)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("A birthday problem has %d possible dates. How many pairs of people are compared to find a shared date?", n), strconv.Itoa(n*(n-1)/2), "Every pair is a possible match.", f)
+		return w26P(o, fmt.Sprintf("Um problema do aniversário tem %d datas possíveis. Quantos pares de pessoas são comparados para encontrar uma data compartilhada?", n), strconv.Itoa(n*(n-1)/2), "Cada par é uma correspondência possível.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("The birthday threshold grows like the square root of %d. What is the exponent denominator?", n), "2", "A square root is a one-half power.", f)
+		return w26P(o, fmt.Sprintf("O limiar do aniversário cresce como a raiz quadrada de %d. Qual é o denominador do expoente?", n), "2", "Uma raiz quadrada é uma potência de um meio.", f)
 	default:
-		return w26P(o, fmt.Sprintf("A birthday problem with %d possible dates compares people in pairs. How many dates are possible?", n), strconv.Itoa(n), "One date per day.", f)
+		return w26P(o, fmt.Sprintf("Um problema do aniversário com %d datas possíveis compara pessoas em pares. Quantas datas são possíveis?", n), strconv.Itoa(n), "Uma data por dia.", f)
 	}
 }
 
@@ -537,11 +537,11 @@ func w26Occupancy(o int) generator.Problem {
 	w26I(f, "n", n)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("%d balls are placed into %d boxes. What is the number of boxes in the expected empty count?", m, n), strconv.Itoa(n), "The expectation counts over boxes.", f)
+		return w26P(o, fmt.Sprintf("%d bolas são colocadas em %d caixas. Qual é o número de caixas na contagem esperada de vazias?", m, n), strconv.Itoa(n), "A esperança conta sobre as caixas.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("%d balls are placed into %d boxes. How many balls are placed?", m, n), strconv.Itoa(m), "One per ball.", f)
+		return w26P(o, fmt.Sprintf("%d bolas são colocadas em %d caixas. Quantas bolas são colocadas?", m, n), strconv.Itoa(m), "Uma por bola.", f)
 	default:
-		return w26P(o, fmt.Sprintf("%d balls are placed into %d boxes. How many boxes are available?", m, n), strconv.Itoa(n), "One per box.", f)
+		return w26P(o, fmt.Sprintf("%d bolas são colocadas em %d caixas. Quantas caixas estão disponíveis?", m, n), strconv.Itoa(n), "Uma por caixa.", f)
 	}
 }
 
@@ -551,11 +551,11 @@ func w26Records(o int) generator.Problem {
 	w26I(f, "n", n)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("A sequence has %d observations. Expected records equal the harmonic number H_n. How many observations are there?", n), strconv.Itoa(n), "One observation per position.", f)
+		return w26P(o, fmt.Sprintf("Uma sequência tem %d observações. Os recordes esperados são iguais ao número harmônico H_n. Quantas observações existem?", n), strconv.Itoa(n), "Uma observação por posição.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("A sequence has %d positions. How many record indicators are defined?", n), strconv.Itoa(n), "One indicator per position.", f)
+		return w26P(o, fmt.Sprintf("Uma sequência tem %d posições. Quantos indicadores de recorde são definidos?", n), strconv.Itoa(n), "Um indicador por posição.", f)
 	default:
-		return w26P(o, fmt.Sprintf("In a sequence of %d observations, the expected number of records is H_n. What is the coefficient of the harmonic number?", n), "1", "The coefficient is one.", f)
+		return w26P(o, fmt.Sprintf("Em uma sequência de %d observações, o número esperado de recordes é H_n. Qual é o coeficiente do número harmônico?", n), "1", "O coeficiente é um.", f)
 	}
 }
 
@@ -565,11 +565,11 @@ func w26Permutation(o int) generator.Problem {
 	w26I(f, "n", n)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("How many permutations does a set of %d elements have?", n), strconv.Itoa(w26Fact(n)), "Every ordering counts.", f)
+		return w26P(o, fmt.Sprintf("Quantas permutações tem um conjunto de %d elementos?", n), strconv.Itoa(w26Fact(n)), "Toda ordenação conta.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("A random permutation of %d elements has an expected number of cycles equal to H_n. How many elements are permuted?", n), strconv.Itoa(n), "One element per position.", f)
+		return w26P(o, fmt.Sprintf("Uma permutação aleatória de %d elementos tem um número esperado de ciclos igual a H_n. Quantos elementos são permutados?", n), strconv.Itoa(n), "Um elemento por posição.", f)
 	default:
-		return w26P(o, fmt.Sprintf("A random permutation of %d elements has what expected number of fixed points?", n), "1", "The expected fixed point count is one.", f)
+		return w26P(o, fmt.Sprintf("Uma permutação aleatória de %d elementos tem qual número esperado de pontos fixos?", n), "1", "O número esperado de pontos fixos é um.", f)
 	}
 }
 
@@ -581,11 +581,11 @@ func w26Hashing(o int) generator.Problem {
 	w26I(f, "n", n)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("%d keys are hashed into %d slots. How many key pairs can collide?", m, n), strconv.Itoa(m*(m-1)/2), "Every pair of keys is a candidate.", f)
+		return w26P(o, fmt.Sprintf("%d chaves são mapeadas em %d posições por hashing. Quantos pares de chaves podem colidir?", m, n), strconv.Itoa(m*(m-1)/2), "Cada par de chaves é um candidato.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("%d keys are hashed into %d slots. How many slots are available?", m, n), strconv.Itoa(n), "One per slot.", f)
+		return w26P(o, fmt.Sprintf("%d chaves são mapeadas em %d posições por hashing. Quantas posições estão disponíveis?", m, n), strconv.Itoa(n), "Uma por posição.", f)
 	default:
-		return w26P(o, fmt.Sprintf("%d keys are hashed into %d slots. What is the numerator of the expected collision count before dividing by the slot count?", m, n), strconv.Itoa(m*(m-1)/2), "Each pair collides with probability one over n.", f)
+		return w26P(o, fmt.Sprintf("%d chaves são mapeadas em %d posições. Qual é o numerador da contagem esperada de colisões antes de dividir pelo número de posições?", m, n), strconv.Itoa(m*(m-1)/2), "Cada par colide com probabilidade um sobre n.", f)
 	}
 }
 
@@ -597,11 +597,11 @@ func w26Bins(o int) generator.Problem {
 	w26I(f, "n", n)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("%d balls are thrown into %d bins. What is the smallest possible maximum load?", m, n), strconv.Itoa((m+n-1)/n), "The load is at least the average, rounded up.", f)
+		return w26P(o, fmt.Sprintf("%d bolas são lançadas em %d caixas. Qual é a menor carga máxima possível?", m, n), strconv.Itoa((m+n-1)/n), "A carga é pelo menos a média, arredondada para cima.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("%d balls are thrown into %d bins. How many balls are thrown?", m, n), strconv.Itoa(m), "One per ball.", f)
+		return w26P(o, fmt.Sprintf("%d bolas são lançadas em %d caixas. Quantas bolas são lançadas?", m, n), strconv.Itoa(m), "Uma por bola.", f)
 	default:
-		return w26P(o, fmt.Sprintf("%d balls are thrown into %d bins. How many bins receive balls?", m, n), strconv.Itoa(n), "There are n bins in total.", f)
+		return w26P(o, fmt.Sprintf("%d bolas são lançadas em %d caixas. Quantas caixas recebem bolas?", m, n), strconv.Itoa(n), "Há n caixas no total.", f)
 	}
 }
 
@@ -611,11 +611,11 @@ func w26Hazard(o int) generator.Problem {
 	w26I(f, "n", n)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("A constant hazard model has mean lifetime %d. What is the mean lifetime?", n), strconv.Itoa(n), "The mean is the reciprocal of the rate.", f)
+		return w26P(o, fmt.Sprintf("Um modelo de taxa de falha constante tem tempo de vida médio %d. Qual é o tempo de vida médio?", n), strconv.Itoa(n), "A média é o recíproco da taxa.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("A constant hazard model has mean lifetime %d. What is the numerator of the hazard rate?", n), "1", "The rate is one over the mean.", f)
+		return w26P(o, fmt.Sprintf("Um modelo de taxa de falha constante tem tempo de vida médio %d. Qual é o numerador da taxa de falha?", n), "1", "A taxa é um sobre a média.", f)
 	default:
-		return w26P(o, fmt.Sprintf("A constant hazard model has mean lifetime %d. What is the denominator of the hazard rate?", n), strconv.Itoa(n), "The rate is one over the mean.", f)
+		return w26P(o, fmt.Sprintf("Um modelo de taxa de falha constante tem tempo de vida médio %d. Qual é o denominador da taxa de falha?", n), strconv.Itoa(n), "A taxa é um sobre a média.", f)
 	}
 }
 
@@ -627,11 +627,11 @@ func w26Survival(o int) generator.Problem {
 	w26I(f, "t", t)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("A survival function has hazard 1/%d. What is the denominator of the rate?", n), strconv.Itoa(n), "The rate is one over the mean.", f)
+		return w26P(o, fmt.Sprintf("Uma função de sobrevivência tem taxa de falha 1/%d. Qual é o denominador da taxa?", n), strconv.Itoa(n), "A taxa é um sobre a média.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("A survival function equals one at time zero for %d subjects. What is its value at time zero?", n), "1", "Every subject starts alive.", f)
+		return w26P(o, fmt.Sprintf("Uma função de sobrevivência é igual a um no tempo zero para %d indivíduos. Qual é o seu valor no tempo zero?", n), "1", "Todo indivíduo começa vivo.", f)
 	default:
-		return w26P(o, fmt.Sprintf("A survival function with hazard 1/%d is evaluated at time %d. How many time units have elapsed?", n, t), strconv.Itoa(t), "Time is measured from zero.", f)
+		return w26P(o, fmt.Sprintf("Uma função de sobrevivência com taxa de falha 1/%d é avaliada no tempo %d. Quantas unidades de tempo se passaram?", n, t), strconv.Itoa(t), "O tempo é medido a partir de zero.", f)
 	}
 }
 
@@ -641,11 +641,11 @@ func w26Weibull(o int) generator.Problem {
 	w26I(f, "k", k)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("A Weibull distribution has shape %d. What is its shape parameter?", k), strconv.Itoa(k), "The shape is the exponent.", f)
+		return w26P(o, fmt.Sprintf("Uma distribuição de Weibull tem forma %d. Qual é o seu parâmetro de forma?", k), strconv.Itoa(k), "A forma é o expoente.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("A Weibull distribution with shape %d reduces to the exponential distribution at what shape value?", k), "1", "Shape one gives a constant hazard.", f)
+		return w26P(o, fmt.Sprintf("Uma distribuição de Weibull com forma %d se reduz à distribuição exponencial em qual valor de forma?", k), "1", "Forma um dá uma taxa de falha constante.", f)
 	default:
-		return w26P(o, fmt.Sprintf("A Weibull hazard with shape %d has a power of t with what exponent?", k), strconv.Itoa(k-1), "The hazard grows like t to the k-1.", f)
+		return w26P(o, fmt.Sprintf("Uma taxa de falha de Weibull com forma %d tem uma potência de t com qual expoente?", k), strconv.Itoa(k-1), "A taxa de falha cresce como t elevado a k-1.", f)
 	}
 }
 
@@ -657,11 +657,11 @@ func w26Reliability(o int) generator.Problem {
 	w26I(f, "t", t)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("A reliability function is evaluated at time zero with %d components. What is its value?", n), "1", "Nothing has failed at time zero.", f)
+		return w26P(o, fmt.Sprintf("Uma função de confiabilidade é avaliada no tempo zero com %d componentes. Qual é o seu valor?", n), "1", "Nada falhou no tempo zero.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("A reliability function tends to what value as time tends to infinity with %d components?", n), "0", "Every component eventually fails.", f)
+		return w26P(o, fmt.Sprintf("Uma função de confiabilidade tende a qual valor quando o tempo tende ao infinito com %d componentes?", n), "0", "Todo componente eventualmente falha.", f)
 	default:
-		return w26P(o, fmt.Sprintf("A reliability function is evaluated at time %d with %d components. How many time units have elapsed?", t, n), strconv.Itoa(t), "Time is measured from zero.", f)
+		return w26P(o, fmt.Sprintf("Uma função de confiabilidade é avaliada no tempo %d com %d componentes. Quantas unidades de tempo se passaram?", t, n), strconv.Itoa(t), "O tempo é medido a partir de zero.", f)
 	}
 }
 
@@ -673,11 +673,11 @@ func w26MTBF(o int) generator.Problem {
 	w26I(f, "k", k)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("A system has failure rate 1/%d. What is its mean time between failures?", n), strconv.Itoa(n), "The mean is the reciprocal of the rate.", f)
+		return w26P(o, fmt.Sprintf("Um sistema tem taxa de falha 1/%d. Qual é o seu tempo médio entre falhas?", n), strconv.Itoa(n), "A média é o recíproco da taxa.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("A system observes %d failures over a long run. How many failures are counted?", k), strconv.Itoa(k), "One per failure.", f)
+		return w26P(o, fmt.Sprintf("Um sistema observa %d falhas ao longo de um longo período. Quantas falhas são contadas?", k), strconv.Itoa(k), "Uma por falha.", f)
 	default:
-		return w26P(o, fmt.Sprintf("A system with %d failures has mean time between failures equal to total time over what number?", k), strconv.Itoa(k), "Divide by the failure count.", f)
+		return w26P(o, fmt.Sprintf("Um sistema com %d falhas tem tempo médio entre falhas igual ao tempo total sobre qual número?", k), strconv.Itoa(k), "Divida pela contagem de falhas.", f)
 	}
 }
 
@@ -687,11 +687,11 @@ func w26Series(o int) generator.Problem {
 	w26I(f, "n", n)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("A series system has %d components. How many components must work for the system to work?", n), strconv.Itoa(n), "Every component must work.", f)
+		return w26P(o, fmt.Sprintf("Um sistema em série tem %d componentes. Quantos componentes devem funcionar para o sistema funcionar?", n), strconv.Itoa(n), "Todo componente deve funcionar.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("A series system with %d components fails when how many components fail?", n), "1", "One failure breaks the chain.", f)
+		return w26P(o, fmt.Sprintf("Um sistema em série com %d componentes falha quando quantos componentes falham?", n), "1", "Uma falha quebra a corrente.", f)
 	default:
-		return w26P(o, fmt.Sprintf("A series system has %d components, each with reliability r. The system reliability is r to what power?", n), strconv.Itoa(n), "Reliabilities multiply.", f)
+		return w26P(o, fmt.Sprintf("Um sistema em série tem %d componentes, cada um com confiabilidade r. A confiabilidade do sistema é r elevado a qual potência?", n), strconv.Itoa(n), "As confiabilidades se multiplicam.", f)
 	}
 }
 
@@ -701,10 +701,10 @@ func w26Parallel(o int) generator.Problem {
 	w26I(f, "n", n)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("A parallel system has %d components. How many components must fail for the system to fail?", n), strconv.Itoa(n), "Every component must fail.", f)
+		return w26P(o, fmt.Sprintf("Um sistema em paralelo tem %d componentes. Quantos componentes devem falhar para o sistema falhar?", n), strconv.Itoa(n), "Todo componente deve falhar.", f)
 	case 2:
-		return w26P(o, fmt.Sprintf("A parallel system with %d components survives as long as how many components work at least?", n), "1", "One working component is enough.", f)
+		return w26P(o, fmt.Sprintf("Um sistema em paralelo com %d componentes sobrevive desde que quantos componentes funcionem pelo menos?", n), "1", "Um componente funcionando é suficiente.", f)
 	default:
-		return w26P(o, fmt.Sprintf("A parallel system has %d components, each with failure probability q. The failure probability is q to what power?", n), strconv.Itoa(n), "Failures multiply.", f)
+		return w26P(o, fmt.Sprintf("Um sistema em paralelo tem %d componentes, cada um com probabilidade de falha q. A probabilidade de falha é q elevado a qual potência?", n), strconv.Itoa(n), "As falhas se multiplicam.", f)
 	}
 }

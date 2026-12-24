@@ -4,11 +4,11 @@
   "steps": [
     {
       "fact": "unit_1",
-      "say": "O pacote 1 custa [[price_1]] dólares por [[size_1]] onças, então seu preço unitário é [[unit_1]] dólares por onça."
+      "say": "O pacote 1 custa [[price_1]] reais por [[size_1]] gramas, então seu preço unitário é [[unit_1]] reais por grama."
     },
     {
       "fact": "unit_2",
-      "say": "O pacote 2 custa [[price_2]] dólares por [[size_2]] onças, então seu preço unitário é [[unit_2]] dólares por onça."
+      "say": "O pacote 2 custa [[price_2]] reais por [[size_2]] gramas, então seu preço unitário é [[unit_2]] reais por grama."
     }
   ],
   "answer": "O menor preço unitário é a melhor compra. [[answer]]"

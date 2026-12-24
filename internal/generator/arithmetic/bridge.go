@@ -38,31 +38,31 @@ func (g *arithBridgeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		case 1:
 			a := 12 + rand.Intn(87)
 			b := 12 + rand.Intn(87)
-			return arithProb(o, fmt.Sprintf("What is %d times %d? (enter a number)", a, b), strconv.Itoa(a*b), fmt.Sprintf("Split both factors: %d x %d = %d.", a, b, a*b))
+			return arithProb(o, fmt.Sprintf("Quanto é %d vezes %d? (digite um número)", a, b), strconv.Itoa(a*b), fmt.Sprintf("Divida ambos os fatores: %d x %d = %d.", a, b, a*b))
 		case 2:
 			a := 12 + rand.Intn(40)
 			b := 12 + rand.Intn(40)
-			return arithProb(o, fmt.Sprintf("A number times %d equals %d. What is the number? (enter a number)", a, a*b), strconv.Itoa(b), fmt.Sprintf("Divide the product by the known factor: %d / %d = %d.", a*b, a, b))
+			return arithProb(o, fmt.Sprintf("Um número vezes %d é igual a %d. Qual é o número? (digite um número)", a, a*b), strconv.Itoa(b), fmt.Sprintf("Divida o produto pelo fator conhecido: %d / %d = %d.", a*b, a, b))
 		default:
 			a := 12 + rand.Intn(30)
 			b := 12 + rand.Intn(30)
-			return arithProb(o, fmt.Sprintf("A warehouse has %d crates with %d items in each crate. How many items are there in total? (enter a number)", a, b), strconv.Itoa(a*b), fmt.Sprintf("Multiply crates by items per crate: %d x %d = %d.", a, b, a*b))
+			return arithProb(o, fmt.Sprintf("Um armazém tem %d caixas com %d itens em cada caixa. Quantos itens há no total? (digite um número)", a, b), strconv.Itoa(a*b), fmt.Sprintf("Multiplique as caixas pelos itens por caixa: %d x %d = %d.", a, b, a*b))
 		}
 	case "div_two_digit":
 		switch o {
 		case 1:
 			b := 12 + rand.Intn(29)
 			q := 3 + rand.Intn(10)
-			return arithProb(o, fmt.Sprintf("What is %d divided by %d? (enter a number)", b*q, b), strconv.Itoa(q), fmt.Sprintf("The divisor times the quotient gives the dividend: %d x %d = %d.", b, q, b*q))
+			return arithProb(o, fmt.Sprintf("Quanto é %d dividido por %d? (digite um número)", b*q, b), strconv.Itoa(q), fmt.Sprintf("O divisor vezes o quociente dá o dividendo: %d x %d = %d.", b, q, b*q))
 		case 2:
 			b := 12 + rand.Intn(29)
 			q := 4 + rand.Intn(10)
-			return arithProb(o, fmt.Sprintf("A number divided by %d equals %d. What is the number? (enter a number)", b, q), strconv.Itoa(b*q), fmt.Sprintf("Multiply the divisor by the quotient: %d x %d = %d.", b, q, b*q))
+			return arithProb(o, fmt.Sprintf("Um número dividido por %d é igual a %d. Qual é o número? (digite um número)", b, q), strconv.Itoa(b*q), fmt.Sprintf("Multiplique o divisor pelo quociente: %d x %d = %d.", b, q, b*q))
 		default:
 			b := 12 + rand.Intn(29)
 			q := 3 + rand.Intn(8)
 			r := 1 + rand.Intn(b-1)
-			return arithProb(o, fmt.Sprintf("What is the remainder when %d is divided by %d? (enter a number)", b*q+r, b), strconv.Itoa(r), fmt.Sprintf("%d = %d x %d + %d, so the remainder is %d.", b*q+r, b, q, r, r))
+			return arithProb(o, fmt.Sprintf("Qual é o resto quando %d é dividido por %d? (digite um número)", b*q+r, b), strconv.Itoa(r), fmt.Sprintf("%d = %d x %d + %d, então o resto é %d.", b*q+r, b, q, r, r))
 		}
 	case "divisibility":
 		switch o {
@@ -76,12 +76,12 @@ func (g *arithBridgeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 					count++
 				}
 			}
-			return arithProb(o, fmt.Sprintf("How many of these numbers are divisible by %d: %d, %d, %d and %d? (enter a number)", m, nums[0], nums[1], nums[2], nums[3]), strconv.Itoa(count), fmt.Sprintf("Check each number against the divisibility rule for %d. Exactly %d of the four are divisible.", m, count))
+			return arithProb(o, fmt.Sprintf("Quantos desses números são divisíveis por %d: %d, %d, %d e %d? (digite um número)", m, nums[0], nums[1], nums[2], nums[3]), strconv.Itoa(count), fmt.Sprintf("Verifique cada número pela regra de divisibilidade por %d. Exatamente %d dos quatro são divisíveis.", m, count))
 		case 2:
 			a := 1 + rand.Intn(8)
 			c := rand.Intn(10)
 			d := (9 - (100*a+c)%9) % 9
-			return arithProb(o, fmt.Sprintf("The three-digit number %d_%d is divisible by 9. What is the missing digit? (enter a number)", a, c), strconv.Itoa(d), fmt.Sprintf("The digit sum must be a multiple of 9. With digit %d the sum is %d.", d, a+d+c))
+			return arithProb(o, fmt.Sprintf("O número de três dígitos %d_%d é divisível por 9. Qual é o dígito que falta? (digite um número)", a, c), strconv.Itoa(d), fmt.Sprintf("A soma dos dígitos deve ser um múltiplo de 9. Com o dígito %d a soma é %d.", d, a+d+c))
 		default:
 			nums := make([]int, 4)
 			count := 0
@@ -91,69 +91,69 @@ func (g *arithBridgeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 					count++
 				}
 			}
-			return arithProb(o, fmt.Sprintf("How many of these numbers are divisible by 6: %d, %d, %d and %d? (enter a number)", nums[0], nums[1], nums[2], nums[3]), strconv.Itoa(count), fmt.Sprintf("A number is divisible by 6 when it is divisible by both 2 and 3. Exactly %d of the four qualify.", count))
+			return arithProb(o, fmt.Sprintf("Quantos desses números são divisíveis por 6: %d, %d, %d e %d? (digite um número)", nums[0], nums[1], nums[2], nums[3]), strconv.Itoa(count), fmt.Sprintf("Um número é divisível por 6 quando é divisível por 2 e por 3 ao mesmo tempo. Exatamente %d dos quatro se qualificam.", count))
 		}
 	case "sub_zeros":
 		switch o {
 		case 1:
 			a := 100 * (2 + rand.Intn(8))
 			b := 11 + rand.Intn(a-20)
-			return arithProb(o, fmt.Sprintf("What is %d minus %d? (enter a number)", a, b), strconv.Itoa(a-b), fmt.Sprintf("Borrow through the zeros, then subtract: %d - %d = %d.", a, b, a-b))
+			return arithProb(o, fmt.Sprintf("Quanto é %d menos %d? (digite um número)", a, b), strconv.Itoa(a-b), fmt.Sprintf("Faça o empréstimo pelos zeros e depois subtraia: %d - %d = %d.", a, b, a-b))
 		case 2:
 			a := 100 * (2 + rand.Intn(8))
 			c := 11 + rand.Intn(a-20)
-			return arithProb(o, fmt.Sprintf("%d minus a number equals %d. What is the number? (enter a number)", a, c), strconv.Itoa(a-c), fmt.Sprintf("The missing subtrahend is %d - %d = %d.", a, c, a-c))
+			return arithProb(o, fmt.Sprintf("%d menos um número é igual a %d. Qual é o número? (digite um número)", a, c), strconv.Itoa(a-c), fmt.Sprintf("O subtraendo que falta é %d - %d = %d.", a, c, a-c))
 		default:
 			a := 100 * (3 + rand.Intn(7))
 			b := 100 + rand.Intn(700)
-			return arithProb(o, fmt.Sprintf("A fundraiser has a goal of %d dollars and has raised %d dollars. How many dollars are still needed? (enter a number)", a, b), strconv.Itoa(a-b), fmt.Sprintf("Subtract the amount raised from the goal: %d - %d = %d.", a, b, a-b))
+			return arithProb(o, fmt.Sprintf("Uma arrecadação tem a meta de %d reais e já arrecadou %d reais. Quantos reais ainda são necessários? (digite um número)", a, b), strconv.Itoa(a-b), fmt.Sprintf("Subtraia o valor arrecadado da meta: %d - %d = %d.", a, b, a-b))
 		}
 	case "fact_families":
 		switch o {
 		case 1:
 			a := 2 + rand.Intn(11)
 			b := 2 + rand.Intn(11)
-			return arithProb(o, fmt.Sprintf("What is %d times %d? (enter a number)", a, b), strconv.Itoa(a*b), fmt.Sprintf("The fact family for %d and %d has product %d.", a, b, a*b))
+			return arithProb(o, fmt.Sprintf("Quanto é %d vezes %d? (digite um número)", a, b), strconv.Itoa(a*b), fmt.Sprintf("A família de fatos de %d e %d tem produto %d.", a, b, a*b))
 		case 2:
 			a := 2 + rand.Intn(11)
 			b := 2 + rand.Intn(11)
-			return arithProb(o, fmt.Sprintf("In the fact family with product %d and one factor %d, what is the other factor? (enter a number)", a*b, a), strconv.Itoa(b), fmt.Sprintf("Divide the product by the known factor: %d / %d = %d.", a*b, a, b))
+			return arithProb(o, fmt.Sprintf("Na família de fatos com produto %d e um fator %d, qual é o outro fator? (digite um número)", a*b, a), strconv.Itoa(b), fmt.Sprintf("Divida o produto pelo fator conhecido: %d / %d = %d.", a*b, a, b))
 		default:
 			a := 2 + rand.Intn(11)
 			b := 2 + rand.Intn(11)
-			return arithProb(o, fmt.Sprintf("Using the fact family of %d and %d, what is %d divided by %d? (enter a number)", a, b, a*b, b), strconv.Itoa(a), fmt.Sprintf("The related division is %d / %d = %d.", a*b, b, a))
+			return arithProb(o, fmt.Sprintf("Usando a família de fatos de %d e %d, quanto é %d dividido por %d? (digite um número)", a, b, a*b, b), strconv.Itoa(a), fmt.Sprintf("A divisão relacionada é %d / %d = %d.", a*b, b, a))
 		}
 	case "place_millions":
 		switch o {
 		case 1:
 			n := 1000000 + rand.Intn(8999999)
 			places := []int{1000000, 100000, 10000, 1000, 100, 10, 1}
-			names := []string{"millions", "hundred-thousands", "ten-thousands", "thousands", "hundreds", "tens", "ones"}
+			names := []string{"milhões", "centenas de milhar", "dezenas de milhar", "milhares", "centenas", "dezenas", "unidades"}
 			i := rand.Intn(7)
 			d := (n / places[i]) % 10
-			return arithProb(o, fmt.Sprintf("In the number %d, what is the value of the digit in the %s place? (enter a number)", n, names[i]), strconv.Itoa(d*places[i]), fmt.Sprintf("The digit is %d and its place is worth %d, so its value is %d.", d, places[i], d*places[i]))
+			return arithProb(o, fmt.Sprintf("No número %d, qual é o valor do dígito na casa das %s? (digite um número)", n, names[i]), strconv.Itoa(d*places[i]), fmt.Sprintf("O dígito é %d e sua casa vale %d, então seu valor é %d.", d, places[i], d*places[i]))
 		case 2:
 			n := 1000000 + rand.Intn(8999999)
-			return arithProb(o, fmt.Sprintf("How many whole millions are in %d? (enter a number)", n), strconv.Itoa(n/1000000), fmt.Sprintf("The millions period is the leading digit, which is %d.", n/1000000))
+			return arithProb(o, fmt.Sprintf("Quantos milhões inteiros há em %d? (digite um número)", n), strconv.Itoa(n/1000000), fmt.Sprintf("O período dos milhões é o dígito inicial, que é %d.", n/1000000))
 		default:
 			n := 1000000 + rand.Intn(8999999)
 			th := (n / 1000) % 1000
-			return arithProb(o, fmt.Sprintf("In the number %d, what is the three-digit number formed by the thousands period? (enter a number)", n), strconv.Itoa(th), fmt.Sprintf("Group the digits in threes from the right; the thousands period is %03d.", th))
+			return arithProb(o, fmt.Sprintf("No número %d, qual é o número de três dígitos formado pelo período dos milhares? (digite um número)", n), strconv.Itoa(th), fmt.Sprintf("Agrupe os dígitos de três em três a partir da direita; o período dos milhares é %03d.", th))
 		}
 	case "missing_addend":
 		switch o {
 		case 1:
 			a := 2 + rand.Intn(48)
 			b := 2 + rand.Intn(48)
-			return arithProb(o, fmt.Sprintf("%d plus what number equals %d? (enter a number)", a, a+b), strconv.Itoa(b), fmt.Sprintf("Subtract the known addend from the total: %d - %d = %d.", a+b, a, b))
+			return arithProb(o, fmt.Sprintf("%d mais qual número é igual a %d? (digite um número)", a, a+b), strconv.Itoa(b), fmt.Sprintf("Subtraia a parcela conhecida do total: %d - %d = %d.", a+b, a, b))
 		case 2:
 			a := 100 + rand.Intn(800)
 			b := 20 + rand.Intn(80)
-			return arithProb(o, fmt.Sprintf("%d plus what number equals %d? (enter a number)", a, a+b), strconv.Itoa(b), fmt.Sprintf("Use the inverse operation: %d - %d = %d.", a+b, a, b))
+			return arithProb(o, fmt.Sprintf("%d mais qual número é igual a %d? (digite um número)", a, a+b), strconv.Itoa(b), fmt.Sprintf("Use a operação inversa: %d - %d = %d.", a+b, a, b))
 		default:
 			need := 20 + rand.Intn(70)
 			have := 3 + rand.Intn(need-3)
-			return arithProb(o, fmt.Sprintf("A team needs %d points and has scored %d. How many more points does it need? (enter a number)", need, have), strconv.Itoa(need-have), fmt.Sprintf("The missing addend is %d - %d = %d.", need, have, need-have))
+			return arithProb(o, fmt.Sprintf("Uma equipe precisa de %d pontos e já marcou %d. Quantos pontos a mais ela precisa? (digite um número)", need, have), strconv.Itoa(need-have), fmt.Sprintf("A parcela que falta é %d - %d = %d.", need, have, need-have))
 		}
 	case "estimate_quotient":
 		switch o {
@@ -172,7 +172,7 @@ func (g *arithBridgeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			// division made the stated estimate disagree with its own
 			// explanation, which is what report 458 caught.
 			est := (a0 + b0/2) / b0
-			return arithProb(o, fmt.Sprintf("Estimate %d divided by %d by rounding the dividend to the nearest hundred and the divisor to the nearest ten. What quotient do you get? (enter a number)", a, b), strconv.Itoa(est), fmt.Sprintf("%d rounds to %d and %d rounds to %d, so the estimate is %d divided by %d, which is about %d.", a, a0, b, b0, a0, b0, est))
+			return arithProb(o, fmt.Sprintf("Estime %d dividido por %d arredondando o dividendo para a centena mais próxima e o divisor para a dezena mais próxima. Qual quociente você obtém? (digite um número)", a, b), strconv.Itoa(est), fmt.Sprintf("%d arredonda para %d e %d arredonda para %d, então a estimativa é %d dividido por %d, que é aproximadamente %d.", a, a0, b, b0, a0, b0, est))
 		case 2:
 			b := 11 + rand.Intn(20)
 			q := 3 + rand.Intn(15)
@@ -183,11 +183,11 @@ func (g *arithBridgeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			}
 			a0 := 10 * ((a + 5) / 10)
 			est := (a0 + b0/2) / b0
-			return arithProb(o, fmt.Sprintf("Estimate %d divided by %d by rounding both numbers to the nearest ten. What is the estimated quotient? (enter a number)", a, b), strconv.Itoa(est), fmt.Sprintf("Rounding gives %d and %d. Their quotient is about %d.", a0, b0, est))
+			return arithProb(o, fmt.Sprintf("Estime %d dividido por %d arredondando ambos os números para a dezena mais próxima. Qual é o quociente estimado? (digite um número)", a, b), strconv.Itoa(est), fmt.Sprintf("O arredondamento resulta em %d e %d. O quociente deles é aproximadamente %d.", a0, b0, est))
 		default:
 			b := 12 + rand.Intn(20)
 			q := 5 + rand.Intn(20)
-			return arithProb(o, fmt.Sprintf("What is the exact quotient when %d is divided by %d? (enter a number)", b*q, b), strconv.Itoa(q), fmt.Sprintf("The product %d x %d is %d, so the quotient is %d.", b, q, b*q, q))
+			return arithProb(o, fmt.Sprintf("Qual é o quociente exato quando %d é dividido por %d? (digite um número)", b*q, b), strconv.Itoa(q), fmt.Sprintf("O produto %d x %d é %d, então o quociente é %d.", b, q, b*q, q))
 		}
 	case "factor_multiple":
 		switch o {
@@ -195,13 +195,13 @@ func (g *arithBridgeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			m := 3 + rand.Intn(9)
 			n := 10 + rand.Intn(80)
 			next := m * ((n + m - 1) / m)
-			return arithProb(o, fmt.Sprintf("What is the smallest multiple of %d that is greater than or equal to %d? (enter a number)", m, n), strconv.Itoa(next), fmt.Sprintf("Divide %d by %d and round up, then multiply back: the next multiple is %d.", n, m, next))
+			return arithProb(o, fmt.Sprintf("Qual é o menor múltiplo de %d que é maior ou igual a %d? (digite um número)", m, n), strconv.Itoa(next), fmt.Sprintf("Divida %d por %d e arredonde para cima, depois multiplique de volta: o próximo múltiplo é %d.", n, m, next))
 		case 2:
 			m := 3 + rand.Intn(8)
 			lo := 10 + rand.Intn(40)
 			hi := lo + 20 + rand.Intn(60)
 			count := hi/m - (lo-1)/m
-			return arithProb(o, fmt.Sprintf("How many multiples of %d lie between %d and %d inclusive? (enter a number)", m, lo, hi), strconv.Itoa(count), fmt.Sprintf("The count is floor(%d/%d) minus floor(%d/%d), which is %d.", hi, m, lo-1, m, count))
+			return arithProb(o, fmt.Sprintf("Quantos múltiplos de %d existem entre %d e %d, inclusive? (digite um número)", m, lo, hi), strconv.Itoa(count), fmt.Sprintf("A contagem é floor(%d/%d) menos floor(%d/%d), que é %d.", hi, m, lo-1, m, count))
 		default:
 			a := 2 + rand.Intn(8)
 			b := 3 + rand.Intn(9)
@@ -212,7 +212,7 @@ func (g *arithBridgeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 					break
 				}
 			}
-			return arithProb(o, fmt.Sprintf("What is the least common multiple of %d and %d? (enter a number)", a, b), strconv.Itoa(lcm), fmt.Sprintf("The smallest positive common multiple of %d and %d is %d.", a, b, lcm))
+			return arithProb(o, fmt.Sprintf("Qual é o mínimo múltiplo comum de %d e %d? (digite um número)", a, b), strconv.Itoa(lcm), fmt.Sprintf("O menor múltiplo comum positivo de %d e %d é %d.", a, b, lcm))
 		}
 	case "neg_compare":
 		switch o {
@@ -226,7 +226,7 @@ func (g *arithBridgeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			if b > a {
 				larger = b
 			}
-			return arithProb(o, fmt.Sprintf("Which is larger, %d or %d? (enter the larger number)", a, b), strconv.Itoa(larger), fmt.Sprintf("On the number line %d lies to the right of %d, so %d is larger.", larger, a+b-larger, larger))
+			return arithProb(o, fmt.Sprintf("Qual é maior, %d ou %d? (digite o número maior)", a, b), strconv.Itoa(larger), fmt.Sprintf("Na reta numérica, %d está à direita de %d, então %d é maior.", larger, a+b-larger, larger))
 		case 2:
 			k := -(1 + rand.Intn(20))
 			nums := make([]int, 4)
@@ -237,10 +237,10 @@ func (g *arithBridgeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 					count++
 				}
 			}
-			return arithProb(o, fmt.Sprintf("How many of these numbers are less than %d: %d, %d, %d and %d? (enter a number)", k, nums[0], nums[1], nums[2], nums[3]), strconv.Itoa(count), fmt.Sprintf("A number is less than %d when it lies further left. Exactly %d of the four qualify.", k, count))
+			return arithProb(o, fmt.Sprintf("Quantos destes números são menores que %d: %d, %d, %d e %d? (digite um número)", k, nums[0], nums[1], nums[2], nums[3]), strconv.Itoa(count), fmt.Sprintf("Um número é menor que %d quando está mais à esquerda. Exatamente %d dos quatro se qualificam.", k, count))
 		default:
 			a := -(1 + rand.Intn(20))
-			return arithProb(o, fmt.Sprintf("What is the largest integer that is less than %d? (enter a number)", a), strconv.Itoa(a-1), fmt.Sprintf("The integers decrease to the left, so the largest integer below %d is %d.", a, a-1))
+			return arithProb(o, fmt.Sprintf("Qual é o maior número inteiro que é menor que %d? (digite um número)", a), strconv.Itoa(a-1), fmt.Sprintf("Os inteiros diminuem para a esquerda, então o maior inteiro abaixo de %d é %d.", a, a-1))
 		}
 	case "even_odd":
 		switch o {
@@ -253,17 +253,17 @@ func (g *arithBridgeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 					count++
 				}
 			}
-			return arithProb(o, fmt.Sprintf("How many of these numbers are even: %d, %d, %d and %d? (enter a number)", nums[0], nums[1], nums[2], nums[3]), strconv.Itoa(count), fmt.Sprintf("A number is even when its last digit is 0, 2, 4, 6 or 8. Exactly %d of the four are even.", count))
+			return arithProb(o, fmt.Sprintf("Quantos destes números são pares: %d, %d, %d e %d? (digite um número)", nums[0], nums[1], nums[2], nums[3]), strconv.Itoa(count), fmt.Sprintf("Um número é par quando seu último algarismo é 0, 2, 4, 6 ou 8. Exatamente %d dos quatro são pares.", count))
 		case 2:
 			a := 10 + rand.Intn(90)
 			b := 10 + rand.Intn(90)
 			parity := (a + b) % 2
-			return arithProb(o, fmt.Sprintf("Is the sum %d + %d even or odd? Enter 0 for even and 1 for odd. (enter a number)", a, b), strconv.Itoa(parity), fmt.Sprintf("The parities are %d and %d, so the sum has parity %d.", a%2, b%2, parity))
+			return arithProb(o, fmt.Sprintf("A soma %d + %d é par ou ímpar? Digite 0 para par e 1 para ímpar. (digite um número)", a, b), strconv.Itoa(parity), fmt.Sprintf("As paridades são %d e %d, então a soma tem paridade %d.", a%2, b%2, parity))
 		default:
 			a := 10 + rand.Intn(90)
 			b := 10 + rand.Intn(90)
 			parity := (a * b) % 2
-			return arithProb(o, fmt.Sprintf("Is the product %d times %d even or odd? Enter 0 for even and 1 for odd. (enter a number)", a, b), strconv.Itoa(parity), fmt.Sprintf("A product is odd only when both factors are odd, so the parity is %d.", parity))
+			return arithProb(o, fmt.Sprintf("O produto %d vezes %d é par ou ímpar? Digite 0 para par e 1 para ímpar. (digite um número)", a, b), strconv.Itoa(parity), fmt.Sprintf("Um produto é ímpar apenas quando ambos os fatores são ímpares, então a paridade é %d.", parity))
 		}
 	case "standard_form":
 		switch o {
@@ -272,16 +272,16 @@ func (g *arithBridgeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 			b := 1 + rand.Intn(9)
 			n := 3 + rand.Intn(5)
 			val := (a*10 + b) * intPow10(n-1)
-			return arithProb(o, fmt.Sprintf("What is %d.%d times 10 to the power %d in ordinary form? (enter a number)", a, b, n), strconv.Itoa(val), fmt.Sprintf("Move the decimal point %d places right: %d.%d becomes %d.", n, a, b, val))
+			return arithProb(o, fmt.Sprintf("Quanto é %d.%d vezes 10 elevado a %d na forma comum? (digite um número)", a, b, n), strconv.Itoa(val), fmt.Sprintf("Mova a vírgula %d casas para a direita: %d.%d se torna %d.", n, a, b, val))
 		case 2:
 			a := 2 + rand.Intn(8)
 			b := 1 + rand.Intn(9)
 			n := 3 + rand.Intn(5)
 			val := (a*10 + b) * intPow10(n-1)
-			return arithProb(o, fmt.Sprintf("What power of ten belongs in the standard form of %d? Write the number as %d.%d times ten to that power. (enter a number)", val, a, b), strconv.Itoa(n), fmt.Sprintf("The decimal point moves %d places left, so the exponent is %d.", n, n))
+			return arithProb(o, fmt.Sprintf("Qual potência de dez pertence à forma padrão de %d? Escreva o número como %d.%d vezes dez elevado a essa potência. (digite um número)", val, a, b), strconv.Itoa(n), fmt.Sprintf("A vírgula se move %d casas para a esquerda, então o expoente é %d.", n, n))
 		default:
 			n := 2 + rand.Intn(6)
-			return arithProb(o, fmt.Sprintf("Write 0.%0*d as a power of ten. What is the exponent? (enter a number)", n, 1), strconv.Itoa(-n), fmt.Sprintf("The decimal point moves %d places right, so the exponent is minus %d.", n, n))
+			return arithProb(o, fmt.Sprintf("Escreva 0.%0*d como uma potência de dez. Qual é o expoente? (digite um número)", n, 1), strconv.Itoa(-n), fmt.Sprintf("A vírgula se move %d casas para a direita, então o expoente é menos %d.", n, n))
 		}
 	}
 	return generator.Problem{}

@@ -17,7 +17,7 @@ func TestVarianceAnswerIsExact(t *testing.T) {
 	g := &varianceGen{}
 	for i := 0; i < 200; i++ {
 		p := g.Generate(generator.GeneratorContext{Difficulty: rand.Float64(), Seed: rand.Int63()})
-		rawParts := strings.SplitN(p.Question, "of: ", 2)
+		rawParts := strings.SplitN(p.Question, "de: ", 2)
 		if len(rawParts) != 2 {
 			t.Fatalf("question has no value list: %q", p.Question)
 		}

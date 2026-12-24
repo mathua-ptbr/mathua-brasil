@@ -22,8 +22,8 @@ func distinctIdentDistractors(correct string, candidates ...string) []string {
 		"0",
 		"1",
 		"-1",
-		"undefined",
-		"no real solution",
+		"indefinido",
+		"sem solução real",
 	}
 	for _, fb := range fallbacks {
 		if len(out) == 3 {

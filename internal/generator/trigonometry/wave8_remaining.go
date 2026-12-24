@@ -75,7 +75,7 @@ func (g *w8TrigRemainingGen) Generate(ctx generator.GeneratorContext) generator.
 	case "phasor":
 		return w8Phasor(kp)
 	}
-	return generator.Problem{Question: "What is 2 + 2? (enter a number)", Answer: "4", Explanation: "2 + 2 = 4."}
+	return generator.Problem{Question: "Quanto é 2 + 2? (digite um número)", Answer: "4", Explanation: "2 + 2 = 4."}
 }
 
 func w8RTrig(o int, q, a, ex string, f map[string]string) generator.Problem {
@@ -109,18 +109,18 @@ func w8LawTangents(kp int) generator.Problem {
 	w8RI(f, "c", c)
 	switch kp {
 	case 1:
-		return w8RTrig(kp, fmt.Sprintf("For a right triangle with opposite sides %d and %d, the law of tangents gives \\(\\tan((A-B)/2)=(a-b)/(a+b)\\). What is the numerator \\(a-b\\)? (enter a number)", a, b), strconv.Itoa(a-b),
+		return w8RTrig(kp, fmt.Sprintf("Para um triângulo retângulo com catetos opostos %d e %d, a lei das tangentes dá \\(\\tan((A-B)/2)=(a-b)/(a+b)\\). Qual é o numerador \\(a-b\\)? (digite um número)", a, b), strconv.Itoa(a-b),
 			fmt.Sprintf("\\(a-b=%d-%d=%d\\).", a, b, a-b), f)
 	case 2:
-		return w8RTrig(kp, fmt.Sprintf("For the same triangle with opposite sides %d and %d, what is the denominator \\(a+b\\)? (enter a number)", a, b), strconv.Itoa(a+b),
+		return w8RTrig(kp, fmt.Sprintf("Para o mesmo triângulo com catetos opostos %d e %d, qual é o denominador \\(a+b\\)? (digite um número)", a, b), strconv.Itoa(a+b),
 			fmt.Sprintf("\\(a+b=%d+%d=%d\\).", a, b, a+b), f)
 	default:
 		code := 2
 		if a > b {
 			code = 1
 		}
-		return w8RTrig(kp, fmt.Sprintf("For the two sides %d and %d, which is opposite the larger angle? Enter 1 for the first and 2 for the second.", a, b), strconv.Itoa(code),
-			fmt.Sprintf("The larger side is opposite the larger angle. The answer is %d.", code), f)
+		return w8RTrig(kp, fmt.Sprintf("Para os dois lados %d e %d, qual é oposto ao maior ângulo? Digite 1 para o primeiro e 2 para o segundo.", a, b), strconv.Itoa(code),
+			fmt.Sprintf("O maior lado é oposto ao maior ângulo. A resposta é %d.", code), f)
 	}
 }
 
@@ -132,13 +132,13 @@ func w8Mollweide(kp int) generator.Problem {
 	w8RI(f, "c", c)
 	switch kp {
 	case 1:
-		return w8RTrig(kp, fmt.Sprintf("For a right triangle with legs %d and %d and hypotenuse %d, Mollweide's formula gives \\((a+b)/c\\). What is the numerator \\(a+b\\)? (enter a number)", a, b, c), strconv.Itoa(a+b),
+		return w8RTrig(kp, fmt.Sprintf("Para um triângulo retângulo com catetos %d e %d e hipotenusa %d, a fórmula de Mollweide dá \\((a+b)/c\\). Qual é o numerador \\(a+b\\)? (digite um número)", a, b, c), strconv.Itoa(a+b),
 			fmt.Sprintf("\\(a+b=%d+%d=%d\\).", a, b, a+b), f)
 	case 2:
-		return w8RTrig(kp, fmt.Sprintf("For the triangle with legs %d and %d and hypotenuse %d, what is the denominator \\(c\\) in \\((a+b)/c\\)? (enter a number)", a, b, c), strconv.Itoa(c),
-			fmt.Sprintf("The hypotenuse is %d.", c), f)
+		return w8RTrig(kp, fmt.Sprintf("Para o triângulo com catetos %d e %d e hipotenusa %d, qual é o denominador \\(c\\) em \\((a+b)/c\\)? (digite um número)", a, b, c), strconv.Itoa(c),
+			fmt.Sprintf("A hipotenusa é %d.", c), f)
 	default:
-		return w8RTrig(kp, fmt.Sprintf("For the triangle with sides %d, %d and %d, what is \\(a-b\\)? (enter a number)", a, b, c), strconv.Itoa(a-b),
+		return w8RTrig(kp, fmt.Sprintf("Para o triângulo com lados %d, %d e %d, qual é \\(a-b\\)? (digite um número)", a, b, c), strconv.Itoa(a-b),
 			fmt.Sprintf("\\(a-b=%d-%d=%d\\).", a, b, a-b), f)
 	}
 }
@@ -155,13 +155,13 @@ func w8HalfSide(kp int) generator.Problem {
 	w8RI(f, "r", r)
 	switch kp {
 	case 1:
-		return w8RTrig(kp, fmt.Sprintf("For a triangle with sides %d, %d and %d, what is the semiperimeter \\(s\\)? (enter a number)", a, b, c), strconv.Itoa(s),
+		return w8RTrig(kp, fmt.Sprintf("Para um triângulo com lados %d, %d e %d, qual é o semiperímetro \\(s\\)? (digite um número)", a, b, c), strconv.Itoa(s),
 			fmt.Sprintf("\\(s=(%d+%d+%d)/2=%d\\).", a, b, c, s), f)
 	case 2:
-		return w8RTrig(kp, fmt.Sprintf("For the triangle with sides %d, %d and %d, what is \\(s-a\\)? (enter a number)", a, b, c), strconv.Itoa(s-a),
+		return w8RTrig(kp, fmt.Sprintf("Para o triângulo com lados %d, %d e %d, qual é \\(s-a\\)? (digite um número)", a, b, c), strconv.Itoa(s-a),
 			fmt.Sprintf("\\(s-a=%d-%d=%d\\).", s, a, s-a), f)
 	default:
-		return w8RTrig(kp, fmt.Sprintf("For the right triangle with legs %d and %d and hypotenuse %d, what is the inradius \\(r=(a+b-c)/2\\)? (enter a number)", a, b, c), strconv.Itoa(r),
+		return w8RTrig(kp, fmt.Sprintf("Para o triângulo retângulo com catetos %d e %d e hipotenusa %d, qual é o raio da circunferência inscrita \\(r=(a+b-c)/2\\)? (digite um número)", a, b, c), strconv.Itoa(r),
 			fmt.Sprintf("\\(r=(%d+%d-%d)/2=%d\\).", a, b, c, r), f)
 	}
 }
@@ -174,13 +174,13 @@ func w8Napier(kp int) generator.Problem {
 	w8RI(f, "c", c)
 	switch kp {
 	case 1:
-		return w8RTrig(kp, fmt.Sprintf("Napier's analogy for a right triangle gives \\(\\tan((A-B)/2)=(a-b)/(a+b)\\). For sides %d and %d, what is the numerator \\(a-b\\)? (enter a number)", a, b), strconv.Itoa(a-b),
+		return w8RTrig(kp, fmt.Sprintf("A analogia de Napier para um triângulo retângulo dá \\(\\tan((A-B)/2)=(a-b)/(a+b)\\). Para os lados %d e %d, qual é o numerador \\(a-b\\)? (digite um número)", a, b), strconv.Itoa(a-b),
 			fmt.Sprintf("\\(a-b=%d-%d=%d\\).", a, b, a-b), f)
 	case 2:
-		return w8RTrig(kp, fmt.Sprintf("For the triangle with sides %d and %d, what is the denominator \\(a+b\\)? (enter a number)", a, b), strconv.Itoa(a+b),
+		return w8RTrig(kp, fmt.Sprintf("Para o triângulo com lados %d e %d, qual é o denominador \\(a+b\\)? (digite um número)", a, b), strconv.Itoa(a+b),
 			fmt.Sprintf("\\(a+b=%d+%d=%d\\).", a, b, a+b), f)
 	default:
-		return w8RTrig(kp, fmt.Sprintf("For sides %d, %d and %d, what is \\(a+b+c\\)? (enter a number)", a, b, c), strconv.Itoa(a+b+c),
+		return w8RTrig(kp, fmt.Sprintf("Para os lados %d, %d e %d, qual é \\(a+b+c\\)? (digite um número)", a, b, c), strconv.Itoa(a+b+c),
 			fmt.Sprintf("\\(%d+%d+%d=%d\\).", a, b, c, a+b+c), f)
 	}
 }
@@ -211,17 +211,17 @@ func w8SphericalSines(kp int) generator.Problem {
 	w8RI(f, "sin_B_den", c.BD)
 	w8RI(f, "result_num", c.rN)
 	w8RI(f, "result_den", c.rD)
-	q := fmt.Sprintf("In a spherical triangle, \\(\\sin A=%d/%d\\), \\(\\sin a=%d/%d\\) and \\(\\sin B=%d/%d\\). The spherical sine rule gives \\(\\sin b=\\sin B\\sin a/\\sin A\\).", c.AN, c.AD, c.aN, c.aD, c.BN, c.BD)
+	q := fmt.Sprintf("Em um triângulo esférico, \\(\\sin A=%d/%d\\), \\(\\sin a=%d/%d\\) e \\(\\sin B=%d/%d\\). A lei dos senos esférica dá \\(\\sin b=\\sin B\\sin a/\\sin A\\).", c.AN, c.AD, c.aN, c.aD, c.BN, c.BD)
 	switch kp {
 	case 1:
-		return w8RTrig(kp, q+" What is the numerator of \\(\\sin b\\) in lowest terms? (enter a number)", strconv.Itoa(c.rN),
-			fmt.Sprintf("The reduced value is \\(%d/%d\\).", c.rN, c.rD), f)
+		return w8RTrig(kp, q+" Qual é o numerador de \\(\\sin b\\) na forma irredutível? (digite um número)", strconv.Itoa(c.rN),
+			fmt.Sprintf("O valor reduzido é \\(%d/%d\\).", c.rN, c.rD), f)
 	case 2:
-		return w8RTrig(kp, q+" What is the denominator of \\(\\sin b\\) in lowest terms? (enter a number)", strconv.Itoa(c.rD),
-			fmt.Sprintf("The reduced value is \\(%d/%d\\).", c.rN, c.rD), f)
+		return w8RTrig(kp, q+" Qual é o denominador de \\(\\sin b\\) na forma irredutível? (digite um número)", strconv.Itoa(c.rD),
+			fmt.Sprintf("O valor reduzido é \\(%d/%d\\).", c.rN, c.rD), f)
 	default:
-		return w8RTrig(kp, q+" What is the reduced numerator of \\(\\sin b\\)? (enter a number)", strconv.Itoa(c.rN),
-			fmt.Sprintf("The reduced numerator is %d.", c.rN), f)
+		return w8RTrig(kp, q+" Qual é o numerador reduzido de \\(\\sin b\\)? (digite um número)", strconv.Itoa(c.rN),
+			fmt.Sprintf("O numerador reduzido é %d.", c.rN), f)
 	}
 }
 
@@ -258,21 +258,21 @@ func w8SphericalCosines(kp int) generator.Problem {
 	w8RI(f, "cos_C_den", c.cCD)
 	w8RI(f, "cos_c_num", c.rcN)
 	w8RI(f, "cos_c_den", c.rcD)
-	q := fmt.Sprintf("In a spherical triangle, cos a=%d/%d, sin a=%d/%d, cos b=%d/%d, sin b=%d/%d and cos C=%d/%d.", c.caN, c.caD, c.saN, c.saD, c.cbN, c.cbD, c.sbN, c.sbD, c.cCN, c.cCD)
+	q := fmt.Sprintf("Em um triângulo esférico, cos a=%d/%d, sin a=%d/%d, cos b=%d/%d, sin b=%d/%d e cos C=%d/%d.", c.caN, c.caD, c.saN, c.saD, c.cbN, c.cbD, c.sbN, c.sbD, c.cCN, c.cCD)
 	switch kp {
 	case 1:
-		return w8RTrig(kp, q+" The spherical cosine rule gives cos c. What is the numerator of cos c in lowest terms? (enter a number)", strconv.Itoa(c.rcN),
-			fmt.Sprintf("The spherical cosine rule gives cos c = %d/%d.", c.rcN, c.rcD), f)
+		return w8RTrig(kp, q+" A lei dos cossenos esférica dá cos c. Qual é o numerador de cos c na forma irredutível? (digite um número)", strconv.Itoa(c.rcN),
+			fmt.Sprintf("A lei dos cossenos esférica dá cos c = %d/%d.", c.rcN, c.rcD), f)
 	case 2:
-		return w8RTrig(kp, q+" What is the denominator of cos c in lowest terms? (enter a number)", strconv.Itoa(c.rcD),
-			fmt.Sprintf("The reduced value is %d/%d.", c.rcN, c.rcD), f)
+		return w8RTrig(kp, q+" Qual é o denominador de cos c na forma irredutível? (digite um número)", strconv.Itoa(c.rcD),
+			fmt.Sprintf("O valor reduzido é \\(%d/%d\\).", c.rcN, c.rcD), f)
 	default:
 		code := 0
 		if c.rcN < 0 {
 			code = 1
 		}
-		return w8RTrig(kp, q+" Is cos c negative? Enter 1 for yes and 0 for no.", strconv.Itoa(code),
-			fmt.Sprintf("The reduced numerator is %d, so the answer is %d.", c.rcN, code), f)
+		return w8RTrig(kp, q+" cos c é negativo? Digite 1 para sim e 0 para não.", strconv.Itoa(code),
+			fmt.Sprintf("O numerador reduzido é %d, então a resposta é %d.", c.rcN, code), f)
 	}
 }
 
@@ -294,13 +294,13 @@ func w8SphericalExcess(kp int) generator.Problem {
 	w8RI(f, "excess", E)
 	switch kp {
 	case 1:
-		return w8RTrig(kp, fmt.Sprintf("A spherical triangle has angles %d, %d and %d degrees. What is its spherical excess in degrees? (enter a number)", A, B, C), strconv.Itoa(E),
+		return w8RTrig(kp, fmt.Sprintf("Um triângulo esférico tem ângulos %d, %d e %d graus. Qual é o seu excesso esférico em graus? (digite um número)", A, B, C), strconv.Itoa(E),
 			fmt.Sprintf("\\(E=A+B+C-180=%d\\).", E), f)
 	case 2:
-		return w8RTrig(kp, fmt.Sprintf("For the spherical triangle with angles %d, %d and %d, what is \\(A+B+C\\)? (enter a number)", A, B, C), strconv.Itoa(sum),
+		return w8RTrig(kp, fmt.Sprintf("Para o triângulo esférico com ângulos %d, %d e %d, quanto é \\(A+B+C\\)? (digite um número)", A, B, C), strconv.Itoa(sum),
 			fmt.Sprintf("\\(%d+%d+%d=%d\\).", A, B, C, sum), f)
 	default:
-		return w8RTrig(kp, fmt.Sprintf("For the same triangle with excess %d degrees and \\(A+B=%d\\), what is \\(C\\)? (enter a number)", E, A+B), strconv.Itoa(C),
+		return w8RTrig(kp, fmt.Sprintf("Para o mesmo triângulo com excesso %d graus e \\(A+B=%d\\), quanto é \\(C\\)? (digite um número)", E, A+B), strconv.Itoa(C),
 			fmt.Sprintf("\\(C=180+E-(A+B)=180+%d-%d=%d\\).", E, A+B, C), f)
 	}
 }
@@ -317,18 +317,18 @@ func w8Haversine(kp int) generator.Problem {
 	w8RI(f, "scale", m)
 	switch kp {
 	case 1:
-		return w8RTrig(kp, fmt.Sprintf("What is \\(%d\\times4\\operatorname{hav}(%d^\\circ)\\)? (enter a number)", m, theta), strconv.Itoa(m*fourHav[i]),
-			fmt.Sprintf("Four times the haversine is %d, so %d times it is %d.", fourHav[i], m, m*fourHav[i]), f)
+		return w8RTrig(kp, fmt.Sprintf("Quanto é \\(%d\\times4\\operatorname{hav}(%d^\\circ)\\)? (digite um número)", m, theta), strconv.Itoa(m*fourHav[i]),
+			fmt.Sprintf("Quatro vezes o haversine é %d, então %d vezes ele é %d.", fourHav[i], m, m*fourHav[i]), f)
 	case 2:
-		return w8RTrig(kp, fmt.Sprintf("For the same angle \\(%d^\\circ\\), what is \\(%d\\times8\\operatorname{hav}(%d^\\circ)\\)? (enter a number)", theta, m, theta), strconv.Itoa(m*2*fourHav[i]),
-			fmt.Sprintf("Eight times the haversine is %d, so %d times it is %d.", 2*fourHav[i], m, m*2*fourHav[i]), f)
+		return w8RTrig(kp, fmt.Sprintf("Para o mesmo ângulo \\(%d^\\circ\\), quanto é \\(%d\\times8\\operatorname{hav}(%d^\\circ)\\)? (digite um número)", theta, m, theta), strconv.Itoa(m*2*fourHav[i]),
+			fmt.Sprintf("Oito vezes o haversine é %d, então %d vezes ele é %d.", 2*fourHav[i], m, m*2*fourHav[i]), f)
 	default:
 		code := 0
 		if fourHav[i] >= 2 {
 			code = 1
 		}
-		return w8RTrig(kp, fmt.Sprintf("For \\(%d^\\circ\\), is \\(\\operatorname{hav}(%d^\\circ)\\ge 1/2\\)? Enter 1 for yes and 0 for no.", theta, theta), strconv.Itoa(code),
-			fmt.Sprintf("Four times the haversine is %d, so the answer is %d.", fourHav[i], code), f)
+		return w8RTrig(kp, fmt.Sprintf("Para \\(%d^\\circ\\), \\(\\operatorname{hav}(%d^\\circ)\\ge 1/2\\)? Digite 1 para sim e 0 para não.", theta, theta), strconv.Itoa(code),
+			fmt.Sprintf("Quatro vezes o haversine é %d, então a resposta é %d.", fourHav[i], code), f)
 	}
 }
 
@@ -340,13 +340,13 @@ func w8Exsecant(kp int) generator.Problem {
 	w8RI(f, "c", c)
 	switch kp {
 	case 1:
-		return w8RTrig(kp, fmt.Sprintf("For a right triangle with adjacent side %d and hypotenuse %d, what is the exsecant numerator \\(c-a\\)? (enter a number)", a, c), strconv.Itoa(c-a),
-			fmt.Sprintf("\\(\\operatorname{exsec}\\theta=\\sec\\theta-1=(c-a)/a=%d/%d\\), so the numerator is %d.", c-a, a, c-a), f)
+		return w8RTrig(kp, fmt.Sprintf("Para um triângulo retângulo com cateto adjacente %d e hipotenusa %d, qual é o numerador da exsecante \\(c-a\\)? (digite um número)", a, c), strconv.Itoa(c-a),
+			fmt.Sprintf("\\(\\operatorname{exsec}\\theta=\\sec\\theta-1=(c-a)/a=%d/%d\\), então o numerador é %d.", c-a, a, c-a), f)
 	case 2:
-		return w8RTrig(kp, fmt.Sprintf("For the triangle with adjacent side %d and hypotenuse %d, what is the exsecant denominator \\(a\\)? (enter a number)", a, c), strconv.Itoa(a),
-			fmt.Sprintf("The denominator is the adjacent side %d.", a), f)
+		return w8RTrig(kp, fmt.Sprintf("Para o triângulo com cateto adjacente %d e hipotenusa %d, qual é o denominador da exsecante \\(a\\)? (digite um número)", a, c), strconv.Itoa(a),
+			fmt.Sprintf("O denominador é o cateto adjacente %d.", a), f)
 	default:
-		return w8RTrig(kp, fmt.Sprintf("For the triangle with adjacent side %d and hypotenuse %d, what is \\(a\\) times the exsecant? (enter a number)", a, c), strconv.Itoa(c-a),
+		return w8RTrig(kp, fmt.Sprintf("Para o triângulo com cateto adjacente %d e hipotenusa %d, quanto é \\(a\\) vezes a exsecante? (digite um número)", a, c), strconv.Itoa(c-a),
 			fmt.Sprintf("\\(a(\\sec\\theta-1)=c-a=%d\\).", c-a), f)
 	}
 }
@@ -359,18 +359,18 @@ func w8Gudermannian(kp int) generator.Problem {
 	w8RI(f, "den", 2*k)
 	switch kp {
 	case 1:
-		return w8RTrig(kp, fmt.Sprintf("For \\(x=\\ln %d\\), what is the numerator of \\(\\tan(\\operatorname{gd} x)\\) in lowest terms? (enter a number)", k), strconv.Itoa(k*k-1),
-			fmt.Sprintf("\\(\\tan(\\operatorname{gd} x)=\\sinh x=(%d-1/%d)/2=(%d)/%d\\), so the numerator is %d.", k, k, k*k-1, 2*k, k*k-1), f)
+		return w8RTrig(kp, fmt.Sprintf("Para \\(x=\\ln %d\\), qual é o numerador de \\(\\tan(\\operatorname{gd} x)\\) na forma irredutível? (digite um número)", k), strconv.Itoa(k*k-1),
+			fmt.Sprintf("\\(\\tan(\\operatorname{gd} x)=\\sinh x=(%d-1/%d)/2=(%d)/%d\\), então o numerador é %d.", k, k, k*k-1, 2*k, k*k-1), f)
 	case 2:
-		return w8RTrig(kp, fmt.Sprintf("For the same \\(x=\\ln %d\\), what is the denominator of \\(\\tan(\\operatorname{gd} x)\\)? (enter a number)", k), strconv.Itoa(2*k),
-			fmt.Sprintf("The denominator is \\(2k=2\\times%d=%d\\).", k, 2*k), f)
+		return w8RTrig(kp, fmt.Sprintf("Para o mesmo \\(x=\\ln %d\\), qual é o denominador de \\(\\tan(\\operatorname{gd} x)\\)? (digite um número)", k), strconv.Itoa(2*k),
+			fmt.Sprintf("O denominador é \\(2k=2\\times%d=%d\\).", k, 2*k), f)
 	default:
 		code := 0
 		if k*k-1 > 2*k {
 			code = 1
 		}
-		return w8RTrig(kp, fmt.Sprintf("For \\(x=\\ln %d\\), is \\(\\tan(\\operatorname{gd} x)>1\\)? Enter 1 for yes and 0 for no.", k), strconv.Itoa(code),
-			fmt.Sprintf("Compare numerator %d with denominator %d. The answer is %d.", k*k-1, 2*k, code), f)
+		return w8RTrig(kp, fmt.Sprintf("Para \\(x=\\ln %d\\), \\(\\tan(\\operatorname{gd} x)>1\\)? Digite 1 para sim e 0 para não.", k), strconv.Itoa(code),
+			fmt.Sprintf("Compare o numerador %d com o denominador %d. A resposta é %d.", k*k-1, 2*k, code), f)
 	}
 }
 
@@ -381,13 +381,13 @@ func w8Weierstrass(kp int) generator.Problem {
 	w8RI(f, "den", 1+t*t)
 	switch kp {
 	case 1:
-		return w8RTrig(kp, fmt.Sprintf("With \\(t=\\tan(x/2)=%d\\), the Weierstrass substitution gives \\(\\sin x=2t/(1+t^2)\\). What is the numerator \\(2t\\)? (enter a number)", t), strconv.Itoa(2*t),
+		return w8RTrig(kp, fmt.Sprintf("Com \\(t=\\tan(x/2)=%d\\), a substituição de Weierstrass dá \\(\\sin x=2t/(1+t^2)\\). Qual é o numerador \\(2t\\)? (digite um número)", t), strconv.Itoa(2*t),
 			fmt.Sprintf("\\(2t=2\\times%d=%d\\).", t, 2*t), f)
 	case 2:
-		return w8RTrig(kp, fmt.Sprintf("For the same \\(t=%d\\), what is the numerator \\(1-t^2\\) of \\(\\cos x\\)? (enter a number)", t), strconv.Itoa(1-t*t),
+		return w8RTrig(kp, fmt.Sprintf("Para o mesmo \\(t=%d\\), qual é o numerador \\(1-t^2\\) de \\(\\cos x\\)? (digite um número)", t), strconv.Itoa(1-t*t),
 			fmt.Sprintf("\\(1-t^2=1-%d^2=%d\\).", t, 1-t*t), f)
 	default:
-		return w8RTrig(kp, fmt.Sprintf("For the same \\(t=%d\\), what is the common denominator \\(1+t^2\\)? (enter a number)", t), strconv.Itoa(1+t*t),
+		return w8RTrig(kp, fmt.Sprintf("Para o mesmo \\(t=%d\\), qual é o denominador comum \\(1+t^2\\)? (digite um número)", t), strconv.Itoa(1+t*t),
 			fmt.Sprintf("\\(1+t^2=1+%d^2=%d\\).", t, 1+t*t), f)
 	}
 }
@@ -413,18 +413,18 @@ func w8ChebyshevSecond(kp int) generator.Problem {
 	}
 	switch kp {
 	case 1:
-		return w8RTrig(kp, fmt.Sprintf("For \\(U_n(x)\\) defined by \\(U_0=1\\), \\(U_1=2x\\) and \\(U_{n+1}=2xU_n-U_{n-1}\\), what is \\(U_{%d}(%d)\\)? (enter a number)", n, x), strconv.Itoa(u(n, x)),
-			fmt.Sprintf("Apply the recurrence to reach \\(U_{%d}(%d)=%d\\).", n, x, u(n, x)), f)
+		return w8RTrig(kp, fmt.Sprintf("Para \\(U_n(x)\\) definido por \\(U_0=1\\), \\(U_1=2x\\) e \\(U_{n+1}=2xU_n-U_{n-1}\\), quanto é \\(U_{%d}(%d)\\)? (digite um número)", n, x), strconv.Itoa(u(n, x)),
+			fmt.Sprintf("Aplique a recorrência até chegar a \\(U_{%d}(%d)=%d\\).", n, x, u(n, x)), f)
 	case 2:
-		return w8RTrig(kp, fmt.Sprintf("What is the leading coefficient of \\(U_{%d}(x)\\)? (enter a number)", n), strconv.Itoa(1<<n),
-			fmt.Sprintf("The leading term of \\(U_n\\) is \\(2^n x^n\\), so the coefficient is \\(2^{%d}=%d\\).", n, 1<<n), f)
+		return w8RTrig(kp, fmt.Sprintf("Qual é o coeficiente líder de \\(U_{%d}(x)\\)? (digite um número)", n), strconv.Itoa(1<<n),
+			fmt.Sprintf("O termo líder de \\(U_n\\) é \\(2^n x^n\\), então o coeficiente é \\(2^{%d}=%d\\).", n, 1<<n), f)
 	default:
 		ans := n + 1
 		if n%2 == 1 {
 			ans = -(n + 1)
 		}
-		return w8RTrig(kp, fmt.Sprintf("What is \\(U_{%d}(-1)\\)? (enter a number)", n), strconv.Itoa(ans),
-			fmt.Sprintf("\\(U_n(-1)=(-1)^n(n+1)\\). With \\(n=%d\\) the value is %d.", n, ans), f)
+		return w8RTrig(kp, fmt.Sprintf("Quanto é \\(U_{%d}(-1)\\)? (digite um número)", n), strconv.Itoa(ans),
+			fmt.Sprintf("\\(U_n(-1)=(-1)^n(n+1)\\). Com \\(n=%d\\) o valor é %d.", n, ans), f)
 	}
 }
 
@@ -436,13 +436,13 @@ func w8Ptolemy(kp int) generator.Problem {
 	w8RI(f, "b", b)
 	switch kp {
 	case 1:
-		return w8RTrig(kp, fmt.Sprintf("A rectangle has sides %d and %d. Ptolemy's theorem says the product of its diagonals is \\(a^2+b^2\\). What is that product? (enter a number)", a, b), strconv.Itoa(a*a+b*b),
+		return w8RTrig(kp, fmt.Sprintf("Um retângulo tem lados %d e %d. O teorema de Ptolomeu diz que o produto de suas diagonais é \\(a^2+b^2\\). Quanto é esse produto? (digite um número)", a, b), strconv.Itoa(a*a+b*b),
 			fmt.Sprintf("\\(%d^2+%d^2=%d+%d=%d\\).", a, b, a*a, b*b, a*a+b*b), f)
 	case 2:
-		return w8RTrig(kp, fmt.Sprintf("For the rectangle with sides %d and %d, what is \\(ab\\)? (enter a number)", a, b), strconv.Itoa(a*b),
+		return w8RTrig(kp, fmt.Sprintf("Para o retângulo com lados %d e %d, quanto é \\(ab\\)? (digite um número)", a, b), strconv.Itoa(a*b),
 			fmt.Sprintf("\\(%d\\times%d=%d\\).", a, b, a*b), f)
 	default:
-		return w8RTrig(kp, fmt.Sprintf("For the rectangle with sides %d and %d, what is \\((a^2+b^2)-ab\\)? (enter a number)", a, b), strconv.Itoa(a*a+b*b-a*b),
+		return w8RTrig(kp, fmt.Sprintf("Para o retângulo com lados %d e %d, quanto é \\((a^2+b^2)-ab\\)? (digite um número)", a, b), strconv.Itoa(a*a+b*b-a*b),
 			fmt.Sprintf("\\(%d-%d=%d\\).", a*a+b*b, a*b, a*a+b*b-a*b), f)
 	}
 }
@@ -455,13 +455,13 @@ func w8Brahmagupta(kp int) generator.Problem {
 	w8RI(f, "b", b)
 	switch kp {
 	case 1:
-		return w8RTrig(kp, fmt.Sprintf("A cyclic quadrilateral has sides %d, %d, %d and %d. Brahmagupta's formula gives its area. What is the area? (enter a number)", a, b, a, b), strconv.Itoa(a*b),
-			fmt.Sprintf("The semiperimeter is %d. The area is \\(\\sqrt{%d\\cdot%d\\cdot%d\\cdot%d}=%d\\).", a+b, b, a, a, b, a*b), f)
+		return w8RTrig(kp, fmt.Sprintf("Um quadrilátero cíclico tem lados %d, %d, %d e %d. A fórmula de Brahmagupta dá sua área. Qual é a área? (digite um número)", a, b, a, b), strconv.Itoa(a*b),
+			fmt.Sprintf("O semiperímetro é %d. A área é \\(\\sqrt{%d\\cdot%d\\cdot%d\\cdot%d}=%d\\).", a+b, b, a, a, b, a*b), f)
 	case 2:
-		return w8RTrig(kp, fmt.Sprintf("For the cyclic quadrilateral with sides %d, %d, %d and %d, what is the semiperimeter? (enter a number)", a, b, a, b), strconv.Itoa(a+b),
+		return w8RTrig(kp, fmt.Sprintf("Para o quadrilátero cíclico com lados %d, %d, %d e %d, qual é o semiperímetro? (digite um número)", a, b, a, b), strconv.Itoa(a+b),
 			fmt.Sprintf("\\(s=(%d+%d+%d+%d)/2=%d\\).", a, b, a, b, a+b), f)
 	default:
-		return w8RTrig(kp, fmt.Sprintf("For the cyclic quadrilateral with sides %d, %d, %d and %d, what is \\(s-a\\)? (enter a number)", a, b, a, b), strconv.Itoa(b),
+		return w8RTrig(kp, fmt.Sprintf("Para o quadrilátero cíclico com lados %d, %d, %d e %d, quanto é \\(s-a\\)? (digite um número)", a, b, a, b), strconv.Itoa(b),
 			fmt.Sprintf("\\(s-a=(%d)-%d=%d\\).", a+b, a, b), f)
 	}
 }
@@ -486,13 +486,13 @@ func w8Machin(kp int) generator.Problem {
 	w8RI(f, "scale", m)
 	switch kp {
 	case 1:
-		return w8RTrig(kp, fmt.Sprintf("In the Machin-type formula \\(\\pi/4=%d\\arctan(1/%d)%s\\arctan(1/%d)\\), what is %d times the coefficient \\(k\\)? (enter a number)", k, a, op, b, m), strconv.Itoa(m*k),
-			fmt.Sprintf("The coefficient of \\(\\arctan(1/%d)\\) is %d.", a, k), f)
+		return w8RTrig(kp, fmt.Sprintf("Na fórmula do tipo Machin \\(\\pi/4=%d\\arctan(1/%d)%s\\arctan(1/%d)\\), quanto é %d vezes o coeficiente \\(k\\)? (digite um número)", k, a, op, b, m), strconv.Itoa(m*k),
+			fmt.Sprintf("O coeficiente de \\(\\arctan(1/%d)\\) é %d.", a, k), f)
 	case 2:
-		return w8RTrig(kp, fmt.Sprintf("For \\(\\pi/4=%d\\arctan(1/%d)%s\\arctan(1/%d)\\), what is %d times a+b? (enter a number)", k, a, op, b, m), strconv.Itoa(m*(a+b)),
+		return w8RTrig(kp, fmt.Sprintf("Para \\(\\pi/4=%d\\arctan(1/%d)%s\\arctan(1/%d)\\), quanto é %d vezes a+b? (digite um número)", k, a, op, b, m), strconv.Itoa(m*(a+b)),
 			fmt.Sprintf("\\(a+b=%d+%d=%d\\).", a, b, a+b), f)
 	default:
-		return w8RTrig(kp, fmt.Sprintf("For the formula \\(\\pi/4=%d\\arctan(1/%d)%s\\arctan(1/%d)\\), what is %d times k*a? (enter a number)", k, a, op, b, m), strconv.Itoa(m*k*a),
+		return w8RTrig(kp, fmt.Sprintf("Para a fórmula \\(\\pi/4=%d\\arctan(1/%d)%s\\arctan(1/%d)\\), quanto é %d vezes k*a? (digite um número)", k, a, op, b, m), strconv.Itoa(m*k*a),
 			fmt.Sprintf("\\(k\\times a=%d\\times%d=%d\\).", k, a, k*a), f)
 	}
 }
@@ -505,13 +505,13 @@ func w8Phasor(kp int) generator.Problem {
 	w8RI(f, "r", r)
 	switch kp {
 	case 1:
-		return w8RTrig(kp, fmt.Sprintf("A phasor is \\(%d+%di\\). What is its magnitude? (enter a number)", a, b), strconv.Itoa(r),
+		return w8RTrig(kp, fmt.Sprintf("Um fasor é \\(%d+%di\\). Qual é o seu módulo? (digite um número)", a, b), strconv.Itoa(r),
 			fmt.Sprintf("\\(\\sqrt{%d^2+%d^2}=\\sqrt{%d}=%d\\).", a, b, a*a+b*b, r), f)
 	case 2:
-		return w8RTrig(kp, fmt.Sprintf("For the phasor \\(%d+%di\\), what is its real part? (enter a number)", a, b), strconv.Itoa(a),
-			fmt.Sprintf("The real part is %d.", a), f)
+		return w8RTrig(kp, fmt.Sprintf("Para o fasor \\(%d+%di\\), qual é a sua parte real? (digite um número)", a, b), strconv.Itoa(a),
+			fmt.Sprintf("A parte real é %d.", a), f)
 	default:
-		return w8RTrig(kp, fmt.Sprintf("For the phasor \\(%d+%di\\), what is its imaginary part? (enter a number)", a, b), strconv.Itoa(b),
-			fmt.Sprintf("The imaginary part is %d.", b), f)
+		return w8RTrig(kp, fmt.Sprintf("Para o fasor \\(%d+%di\\), qual é a sua parte imaginária? (digite um número)", a, b), strconv.Itoa(b),
+			fmt.Sprintf("A parte imaginária é %d.", b), f)
 	}
 }

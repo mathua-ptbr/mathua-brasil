@@ -34,10 +34,10 @@ func TestPascalRowsStateTheIndexingConvention(t *testing.T) {
 	g := &pascalGen{}
 	for i := 0; i < 40; i++ {
 		p := g.Generate(generator.GeneratorContext{Difficulty: rand.Float64()})
-		if !strings.Contains(p.Question, "top 1 as row 0") {
+		if !strings.Contains(p.Question, "1 do topo como linha 0") {
 			t.Fatalf("question does not state the row convention: %q", p.Question)
 		}
-		if !strings.Contains(p.Explanation, "top 1 as row 0") {
+		if !strings.Contains(p.Explanation, "1 do topo como linha 0") {
 			t.Fatalf("explanation does not state the row convention: %q", p.Explanation)
 		}
 	}

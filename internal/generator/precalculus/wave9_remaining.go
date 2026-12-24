@@ -109,7 +109,7 @@ func (g *w9rPreGen) Generate(ctx generator.GeneratorContext) (prob generator.Pro
 	case "multinomial":
 		return w9rMultinomial(kp)
 	}
-	return generator.Problem{Question: "What is 2 + 2? (enter a number)", Answer: "4", Explanation: "2 + 2 = 4."}
+	return generator.Problem{Question: "Quanto é 2 + 2? (digite um número)", Answer: "4", Explanation: "2 + 2 = 4."}
 }
 
 func w9rP(o int, q, a, ex string, facts map[string]string) generator.Problem {
@@ -166,19 +166,19 @@ func w9rInverseComposition(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		ans := m*(n*x+c) + b
-		return w9rP(kp, fmt.Sprintf("For \\(f(x)=%dx+%d\\) and \\(g(x)=%dx+%d\\), what is \\(f(g(%d))\\)? (enter a number)", m, b, n, c, x), strconv.Itoa(ans),
-			fmt.Sprintf("\\(g(%d)=%d\\), so \\(f(g(%d))=%d\\).", x, n*x+c, x, ans), f)
+		return w9rP(kp, fmt.Sprintf("Para \\(f(x)=%dx+%d\\) e \\(g(x)=%dx+%d\\), quanto é \\(f(g(%d))\\)? (digite um número)", m, b, n, c, x), strconv.Itoa(ans),
+			fmt.Sprintf("\\(g(%d)=%d\\), então \\(f(g(%d))=%d\\).", x, n*x+c, x, ans), f)
 	case 2:
 		ans := n*(m*x+b) + c
-		return w9rP(kp, fmt.Sprintf("For \\(f(x)=%dx+%d\\) and \\(g(x)=%dx+%d\\), what is \\(g(f(%d))\\)? (enter a number)", m, b, n, c, x), strconv.Itoa(ans),
-			fmt.Sprintf("\\(f(%d)=%d\\), so \\(g(f(%d))=%d\\).", x, m*x+b, x, ans), f)
+		return w9rP(kp, fmt.Sprintf("Para \\(f(x)=%dx+%d\\) e \\(g(x)=%dx+%d\\), quanto é \\(g(f(%d))\\)? (digite um número)", m, b, n, c, x), strconv.Itoa(ans),
+			fmt.Sprintf("\\(f(%d)=%d\\), então \\(g(f(%d))=%d\\).", x, m*x+b, x, ans), f)
 	default:
 		ok := 0
 		if m*n == 1 && m*c+b == 0 {
 			ok = 1
 		}
-		return w9rP(kp, fmt.Sprintf("Are \\(f(x)=%dx+%d\\) and \\(g(x)=%dx+%d\\) inverse functions? Enter 1 for yes and 0 for no.", m, b, n, c), strconv.Itoa(ok),
-			fmt.Sprintf("They are inverses exactly when \\(mn=1\\) and \\(mc+b=0\\). Here \\(mn=%d\\) and \\(mc+b=%d\\), so the answer is %d.", m*n, m*c+b, ok), f)
+		return w9rP(kp, fmt.Sprintf("As funções \\(f(x)=%dx+%d\\) e \\(g(x)=%dx+%d\\) são inversas? Digite 1 para sim e 0 para não.", m, b, n, c), strconv.Itoa(ok),
+			fmt.Sprintf("Elas são inversas exatamente quando \\(mn=1\\) e \\(mc+b=0\\). Aqui \\(mn=%d\\) e \\(mc+b=%d\\), então a resposta é %d.", m*n, m*c+b, ok), f)
 	}
 }
 
@@ -200,11 +200,11 @@ func w9rPiecewiseOperations(kp int) generator.Problem {
 	}
 	switch kp {
 	case 1:
-		return w9rP(kp, fmt.Sprintf("For the piecewise functions \\(f\\) and \\(g\\) defined by \\(f(x)=%dx+%d\\) for \\(x<0\\), \\(f(x)=%dx+%d\\) for \\(x\\ge0\\), \\(g(x)=%dx+%d\\) for \\(x<1\\) and \\(g(x)=%dx+%d\\) for \\(x\\ge1\\), what is \\(f(%d)+g(%d)\\)? (enter a number)", a, b, c, d, e, f2, g, h, x, x), strconv.Itoa(fv+gv),
-			fmt.Sprintf("At \\(x=%d\\), \\(f(x)=%d\\) and \\(g(x)=%d\\). Their sum is %d.", x, fv, gv, fv+gv), f)
+		return w9rP(kp, fmt.Sprintf("Para as funções definidas por partes \\(f\\) e \\(g\\) dadas por \\(f(x)=%dx+%d\\) para \\(x<0\\), \\(f(x)=%dx+%d\\) para \\(x\\ge0\\), \\(g(x)=%dx+%d\\) para \\(x<1\\) e \\(g(x)=%dx+%d\\) para \\(x\\ge1\\), quanto é \\(f(%d)+g(%d)\\)? (digite um número)", a, b, c, d, e, f2, g, h, x, x), strconv.Itoa(fv+gv),
+			fmt.Sprintf("Em \\(x=%d\\), \\(f(x)=%d\\) e \\(g(x)=%d\\). A soma deles é %d.", x, fv, gv, fv+gv), f)
 	case 2:
-		return w9rP(kp, fmt.Sprintf("For the same piecewise functions, what is \\(f(%d)g(%d)\\)? (enter a number)", x, x), strconv.Itoa(fv*gv),
-			fmt.Sprintf("At \\(x=%d\\), \\(f(x)=%d\\) and \\(g(x)=%d\\). Their product is %d.", x, fv, gv, fv*gv), f)
+		return w9rP(kp, fmt.Sprintf("Para as mesmas funções definidas por partes, quanto é \\(f(%d)g(%d)\\)? (digite um número)", x, x), strconv.Itoa(fv*gv),
+			fmt.Sprintf("Em \\(x=%d\\), \\(f(x)=%d\\) e \\(g(x)=%d\\). O produto deles é %d.", x, fv, gv, fv*gv), f)
 	default:
 		code := 3
 		if x < 0 {
@@ -212,8 +212,8 @@ func w9rPiecewiseOperations(kp int) generator.Problem {
 		} else if x < 1 {
 			code = 2
 		}
-		return w9rP(kp, fmt.Sprintf("For the same piecewise functions, which branch pair applies at \\(x=%d\\)? Enter 1 for \\(x<0\\), 2 for \\(0\\le x<1\\) and 3 for \\(x\\ge1\\).", x), strconv.Itoa(code),
-			fmt.Sprintf("The value \\(x=%d\\) lies in branch %d.", x, code), f)
+		return w9rP(kp, fmt.Sprintf("Para as mesmas funções definidas por partes, qual par de ramos se aplica em \\(x=%d\\)? Digite 1 para \\(x<0\\), 2 para \\(0\\le x<1\\) e 3 para \\(x\\ge1\\).", x), strconv.Itoa(code),
+			fmt.Sprintf("O valor \\(x=%d\\) está no ramo %d.", x, code), f)
 	}
 }
 
@@ -231,14 +231,14 @@ func w9rAreaPolygon(kp int) generator.Problem {
 	w9rPI(f, "h", h)
 	switch kp {
 	case 1:
-		return w9rP(kp, fmt.Sprintf("A triangle has vertices \\((0,0)\\), \\((%d,0)\\) and \\((0,%d)\\). What is its area? (enter a number)", a, b), strconv.Itoa(a*b/2),
-			fmt.Sprintf("The legs have lengths %d and %d, so the area is \\(%d\\cdot%d/2=%d\\).", a, b, a, b, a*b/2), f)
+		return w9rP(kp, fmt.Sprintf("Um triângulo tem vértices \\((0,0)\\), \\((%d,0)\\) e \\((0,%d)\\). Qual é sua área? (digite um número)", a, b), strconv.Itoa(a*b/2),
+			fmt.Sprintf("Os catetos têm comprimentos %d e %d, então a área é \\(%d\\cdot%d/2=%d\\).", a, b, a, b, a*b/2), f)
 	case 2:
-		return w9rP(kp, fmt.Sprintf("A rectangle has vertices \\((0,0)\\), \\((%d,0)\\), \\((%d,%d)\\) and \\((0,%d)\\). What is its area? (enter a number)", w, w, h, h), strconv.Itoa(w*h),
-			fmt.Sprintf("The rectangle has width %d and height %d, so its area is %d.", w, h, w*h), f)
+		return w9rP(kp, fmt.Sprintf("Um retângulo tem vértices \\((0,0)\\), \\((%d,0)\\), \\((%d,%d)\\) e \\((0,%d)\\). Qual é sua área? (digite um número)", w, w, h, h), strconv.Itoa(w*h),
+			fmt.Sprintf("O retângulo tem largura %d e altura %d, então sua área é %d.", w, h, w*h), f)
 	default:
-		return w9rP(kp, fmt.Sprintf("For the triangle with vertices \\((0,0)\\), \\((%d,0)\\) and \\((0,%d)\\), what is twice its area (the shoelace determinant)? (enter a number)", a, b), strconv.Itoa(a*b),
-			fmt.Sprintf("Twice the area is the absolute shoelace determinant \\(%d\\cdot%d=%d\\).", a, b, a*b), f)
+		return w9rP(kp, fmt.Sprintf("Para o triângulo com vértices \\((0,0)\\), \\((%d,0)\\) e \\((0,%d)\\), quanto é o dobro de sua área (o determinante do método do cadarço)? (digite um número)", a, b), strconv.Itoa(a*b),
+			fmt.Sprintf("O dobro da área é o valor absoluto do determinante do cadarço \\(%d\\cdot%d=%d\\).", a, b, a*b), f)
 	}
 }
 
@@ -258,18 +258,18 @@ func w9rSignChart(kp int) generator.Problem {
 	w9rPI(f, "x", x)
 	switch kp {
 	case 1:
-		return w9rP(kp, fmt.Sprintf("For \\(r(x)=(x-%d)/(x-%d)\\), what is the numerator at \\(x=%d\\)? (enter a number)", a, b, x), strconv.Itoa(x-a),
-			fmt.Sprintf("The numerator is \\(x-%d=%d\\).", a, x-a), f)
+		return w9rP(kp, fmt.Sprintf("Para \\(r(x)=(x-%d)/(x-%d)\\), quanto é o numerador em \\(x=%d\\)? (digite um número)", a, b, x), strconv.Itoa(x-a),
+			fmt.Sprintf("O numerador é \\(x-%d=%d\\).", a, x-a), f)
 	case 2:
-		return w9rP(kp, fmt.Sprintf("For \\(r(x)=(x-%d)/(x-%d)\\), what is the denominator at \\(x=%d\\)? (enter a number)", a, b, x), strconv.Itoa(x-b),
-			fmt.Sprintf("The denominator is \\(x-%d=%d\\), which is nonzero at the chosen test point.", b, x-b), f)
+		return w9rP(kp, fmt.Sprintf("Para \\(r(x)=(x-%d)/(x-%d)\\), quanto é o denominador em \\(x=%d\\)? (digite um número)", a, b, x), strconv.Itoa(x-b),
+			fmt.Sprintf("O denominador é \\(x-%d=%d\\), que é diferente de zero no ponto de teste escolhido.", b, x-b), f)
 	default:
 		sign := 1
 		if (x-a)*(x-b) < 0 {
 			sign = -1
 		}
-		return w9rP(kp, fmt.Sprintf("For \\(r(x)=(x-%d)/(x-%d)\\), what is the sign of \\(r(%d)\\)? Enter 1 for positive and -1 for negative.", a, b, x), strconv.Itoa(sign),
-			fmt.Sprintf("The numerator is %d and the denominator is %d, so the sign is %d.", x-a, x-b, sign), f)
+		return w9rP(kp, fmt.Sprintf("Para \\(r(x)=(x-%d)/(x-%d)\\), qual é o sinal de \\(r(%d)\\)? Digite 1 para positivo e -1 para negativo.", a, b, x), strconv.Itoa(sign),
+			fmt.Sprintf("O numerador é %d e o denominador é %d, então o sinal é %d.", x-a, x-b, sign), f)
 	}
 }
 
@@ -289,15 +289,15 @@ func w9rAsymptoteIntersection(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		off := -k / a
-		return w9rP(kp, fmt.Sprintf("For \\(f(x)=%dx+%d+%d/(x-%d)\\), what is the vertical offset of \\(f(0)\\) from the oblique asymptote \\(y=%dx+%d\\)? (enter a number)", m, c, k, a, m, c), strconv.Itoa(off),
-			fmt.Sprintf("The offset is \\(f(0)-c=%d/(0-%d)=%d\\).", k, a, off), f)
+		return w9rP(kp, fmt.Sprintf("Para \\(f(x)=%dx+%d+%d/(x-%d)\\), qual é o deslocamento vertical de \\(f(0)\\) em relação à assíntota oblíqua \\(y=%dx+%d\\)? (digite um número)", m, c, k, a, m, c), strconv.Itoa(off),
+			fmt.Sprintf("O deslocamento é \\(f(0)-c=%d/(0-%d)=%d\\).", k, a, off), f)
 	case 2:
-		return w9rP(kp, fmt.Sprintf("How many finite points satisfy \\(f(x)=%dx+%d\\) for \\(f(x)=%dx+%d+%d/(x-%d)\\)? (enter a number)", m, c, m, c, k, a), "0",
-			"The equation reduces to the nonzero constant numerator over \\(x-a\\), so there is no finite solution.", f)
+		return w9rP(kp, fmt.Sprintf("Quantos pontos finitos satisfazem \\(f(x)=%dx+%d\\) para \\(f(x)=%dx+%d+%d/(x-%d)\\)? (digite um número)", m, c, m, c, k, a), "0",
+			"A equação se reduz ao numerador constante não nulo sobre \\(x-a\\), então não há solução finita.", f)
 	default:
 		off := k / (x0 - a)
-		return w9rP(kp, fmt.Sprintf("For \\(f(x)=%dx+%d+%d/(x-%d)\\), how far above the asymptote is \\(f(%d)\\)? (enter a number)", m, c, k, a, x0), strconv.Itoa(off),
-			fmt.Sprintf("The offset is \\(%d/(%d-%d)=%d\\).", k, x0, a, off), f)
+		return w9rP(kp, fmt.Sprintf("Para \\(f(x)=%dx+%d+%d/(x-%d)\\), quão acima da assíntota está \\(f(%d)\\)? (insira um número)", m, c, k, a, x0), strconv.Itoa(off),
+			fmt.Sprintf("O deslocamento é \\(%d/(%d-%d)=%d\\).", k, x0, a, off), f)
 	}
 }
 
@@ -314,14 +314,14 @@ func w9rDoubling(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		ans := A * (1 << k)
-		return w9rP(kp, fmt.Sprintf("A quantity starts at %d and doubles every %d years. What is its value after %d years? (enter a number)", A, T, k*T), strconv.Itoa(ans),
-			fmt.Sprintf("%d years is %d doubling periods, so the value is \\(%d\\cdot2^{%d}=%d\\).", k*T, k, A, k, ans), f)
+		return w9rP(kp, fmt.Sprintf("Uma quantidade começa em %d e dobra a cada %d anos. Qual é o seu valor após %d anos? (insira um número)", A, T, k*T), strconv.Itoa(ans),
+			fmt.Sprintf("%d anos são %d períodos de duplicação, então o valor é \\(%d\\cdot2^{%d}=%d\\).", k*T, k, A, k, ans), f)
 	case 2:
-		return w9rP(kp, fmt.Sprintf("A quantity starts at %d and doubles every %d years. How many years pass during %d doublings? (enter a number)", A, T, k), strconv.Itoa(k*T),
-			fmt.Sprintf("%d doublings take \\(%d\\cdot%d=%d\\) years.", k, k, T, k*T), f)
+		return w9rP(kp, fmt.Sprintf("Uma quantidade começa em %d e dobra a cada %d anos. Quantos anos se passam durante %d duplicações? (insira um número)", A, T, k), strconv.Itoa(k*T),
+			fmt.Sprintf("%d duplicações levam \\(%d\\cdot%d=%d\\) anos.", k, k, T, k*T), f)
 	default:
-		return w9rP(kp, fmt.Sprintf("A quantity starts at %d and doubles every %d years. How many doublings are needed to reach %d times its starting value? (enter a number)", A, T, 1<<m), strconv.Itoa(m),
-			fmt.Sprintf("The factor is \\(2^{%d}\\), so %d doublings are needed.", m, m), f)
+		return w9rP(kp, fmt.Sprintf("Uma quantidade começa em %d e dobra a cada %d anos. Quantas duplicações são necessárias para atingir %d vezes o seu valor inicial? (insira um número)", A, T, 1<<m), strconv.Itoa(m),
+			fmt.Sprintf("O fator é \\(2^{%d}\\), então são necessárias %d duplicações.", m, m), f)
 	}
 }
 
@@ -332,14 +332,14 @@ func w9rLogisticInverse(kp int) generator.Problem {
 	p := 1 << z
 	switch kp {
 	case 1:
-		return w9rP(kp, fmt.Sprintf("For the logistic probability \\(p=2^{%d}/(2^{%d}+1)\\), what is the logit \\(\\ln(p/(1-p))\\) divided by \\(\\ln 2\\)? (enter a number)", z, z), strconv.Itoa(z),
-			fmt.Sprintf("The odds are \\(2^{%d}\\), so the base-2 logit is %d.", z, z), f)
+		return w9rP(kp, fmt.Sprintf("Para a probabilidade logística \\(p=2^{%d}/(2^{%d}+1)\\), qual é o logit \\(\\ln(p/(1-p))\\) dividido por \\(\\ln 2\\)? (insira um número)", z, z), strconv.Itoa(z),
+			fmt.Sprintf("As chances são \\(2^{%d}\\), então o logit na base 2 é %d.", z, z), f)
 	case 2:
-		return w9rP(kp, fmt.Sprintf("The base-2 logit is %d. If the logistic probability has the form \\(2^{z}/(2^{z}+1)\\), what is its numerator? (enter a number)", z), strconv.Itoa(p),
-			fmt.Sprintf("The numerator is \\(2^{%d}=%d\\).", z, p), f)
+		return w9rP(kp, fmt.Sprintf("O logit na base 2 é %d. Se a probabilidade logística tem a forma \\(2^{z}/(2^{z}+1)\\), qual é o seu numerador? (insira um número)", z), strconv.Itoa(p),
+			fmt.Sprintf("O numerador é \\(2^{%d}=%d\\).", z, p), f)
 	default:
-		return w9rP(kp, fmt.Sprintf("The base-2 logit is %d. If the logistic probability has the form \\(2^{z}/(2^{z}+1)\\), what is its denominator? (enter a number)", z), strconv.Itoa(p+1),
-			fmt.Sprintf("The denominator is \\(2^{%d}+1=%d\\).", z, p+1), f)
+		return w9rP(kp, fmt.Sprintf("O logit na base 2 é %d. Se a probabilidade logística tem a forma \\(2^{z}/(2^{z}+1)\\), qual é o seu denominador? (insira um número)", z), strconv.Itoa(p+1),
+			fmt.Sprintf("O denominador é \\(2^{%d}+1=%d\\).", z, p+1), f)
 	}
 }
 
@@ -357,16 +357,16 @@ func w9rSummationProperties(kp int) generator.Problem {
 	switch kp {
 	case 1:
 		ans := a*sumK + b*n
-		return w9rP(kp, fmt.Sprintf("What is \\(\\sum_{k=1}^{%d}(%d k%+d)\\)? (enter a number)", n, a, b), strconv.Itoa(ans),
-			fmt.Sprintf("The sum is \\(%d\\cdot\\frac{%d\\cdot%d}{2}+%d\\cdot%d=%d\\).", a, n, n+1, b, n, ans), f)
+		return w9rP(kp, fmt.Sprintf("Quanto é \\(\\sum_{k=1}^{%d}(%d k%+d)\\)? (insira um número)", n, a, b), strconv.Itoa(ans),
+			fmt.Sprintf("A soma é \\(%d\\cdot\\frac{%d\\cdot%d}{2}+%d\\cdot%d=%d\\).", a, n, n+1, b, n, ans), f)
 	case 2:
 		ans := c * a * sumK
-		return w9rP(kp, fmt.Sprintf("What is \\(\\sum_{k=1}^{%d}%d\\cdot(%d k)\\)? (enter a number)", n, c, a), strconv.Itoa(ans),
-			fmt.Sprintf("A constant multiple factors out: \\(%d\\cdot%d\\cdot\\frac{%d\\cdot%d}{2}=%d\\).", c, a, n, n+1, ans), f)
+		return w9rP(kp, fmt.Sprintf("Quanto é \\(\\sum_{k=1}^{%d}%d\\cdot(%d k)\\)? (insira um número)", n, c, a), strconv.Itoa(ans),
+			fmt.Sprintf("Um fator constante pode ser colocado em evidência: \\(%d\\cdot%d\\cdot\\frac{%d\\cdot%d}{2}=%d\\).", c, a, n, n+1, ans), f)
 	default:
 		ans := (a+c)*sumK + (b+d)*n
-		return w9rP(kp, fmt.Sprintf("What is \\(\\sum_{k=1}^{%d}(%d k%+d+%d k%+d)\\)? (enter a number)", n, a, b, c, d), strconv.Itoa(ans),
-			fmt.Sprintf("Combine like terms: \\((%d+%d)\\frac{%d\\cdot%d}{2}+(%d+%d)%d=%d\\).", a, c, n, n+1, b, d, n, ans), f)
+		return w9rP(kp, fmt.Sprintf("Quanto é \\(\\sum_{k=1}^{%d}(%d k%+d+%d k%+d)\\)? (insira um número)", n, a, b, c, d), strconv.Itoa(ans),
+			fmt.Sprintf("Combine os termos semelhantes: \\((%d+%d)\\frac{%d\\cdot%d}{2}+(%d+%d)%d=%d\\).", a, c, n, n+1, b, d, n, ans), f)
 	}
 }
 
@@ -377,15 +377,15 @@ func w9rPowerSums(kp int) generator.Problem {
 	w9rPI(f, "n", n)
 	switch kp {
 	case 1:
-		return w9rP(kp, fmt.Sprintf("What is \\(\\sum_{k=1}^{%d} k\\)? (enter a number)", n), strconv.Itoa(s1),
-			fmt.Sprintf("The sum is \\(%d\\cdot%d/2=%d\\).", n, n+1, s1), f)
+		return w9rP(kp, fmt.Sprintf("Quanto é \\(\\sum_{k=1}^{%d} k\\)? (insira um número)", n), strconv.Itoa(s1),
+			fmt.Sprintf("A soma é \\(%d\\cdot%d/2=%d\\).", n, n+1, s1), f)
 	case 2:
 		ans := n * (n + 1) * (2*n + 1) / 6
-		return w9rP(kp, fmt.Sprintf("What is \\(\\sum_{k=1}^{%d} k^2\\)? (enter a number)", n), strconv.Itoa(ans),
-			fmt.Sprintf("Use \\(n(n+1)(2n+1)/6\\): the value is %d.", ans), f)
+		return w9rP(kp, fmt.Sprintf("Quanto é \\(\\sum_{k=1}^{%d} k^2\\)? (insira um número)", n), strconv.Itoa(ans),
+			fmt.Sprintf("Use \\(n(n+1)(2n+1)/6\\): o valor é %d.", ans), f)
 	default:
-		return w9rP(kp, fmt.Sprintf("What is \\(\\sum_{k=1}^{%d} k^3\\)? (enter a number)", n), strconv.Itoa(s1*s1),
-			fmt.Sprintf("The sum of cubes is the square of the sum: \\(%d^2=%d\\).", s1, s1*s1), f)
+		return w9rP(kp, fmt.Sprintf("Quanto é \\(\\sum_{k=1}^{%d} k^3\\)? (insira um número)", n), strconv.Itoa(s1*s1),
+			fmt.Sprintf("A soma dos cubos é o quadrado da soma: \\(%d^2=%d\\).", s1, s1*s1), f)
 	}
 }
 
@@ -400,14 +400,14 @@ func w9rConicParametric(kp int) generator.Problem {
 	}
 	switch kp {
 	case 1:
-		return w9rP(kp, fmt.Sprintf("For \\(x=%d+%d\\cos t\\) and \\(y=%d+%d\\sin t\\), what is \\(x\\) at \\(t=0\\)? (enter a number)", h, a, k, b), strconv.Itoa(h+a),
-			fmt.Sprintf("\\(\\cos 0=1\\), so \\(x=%d+%d=%d\\).", h, a, h+a), f)
+		return w9rP(kp, fmt.Sprintf("Para \\(x=%d+%d\\cos t\\) e \\(y=%d+%d\\sin t\\), quanto é \\(x\\) em \\(t=0\\)? (insira um número)", h, a, k, b), strconv.Itoa(h+a),
+			fmt.Sprintf("\\(\\cos 0=1\\), então \\(x=%d+%d=%d\\).", h, a, h+a), f)
 	case 2:
-		return w9rP(kp, fmt.Sprintf("For \\(x=%d+%d\\cos t\\) and \\(y=%d+%d\\sin t\\), what is \\(y\\) at \\(t=\\pi/2\\)? (enter a number)", h, a, k, b), strconv.Itoa(k+b),
-			fmt.Sprintf("\\(\\sin(\\pi/2)=1\\), so \\(y=%d+%d=%d\\).", k, b, k+b), f)
+		return w9rP(kp, fmt.Sprintf("Para \\(x=%d+%d\\cos t\\) e \\(y=%d+%d\\sin t\\), quanto é \\(y\\) em \\(t=\\pi/2\\)? (insira um número)", h, a, k, b), strconv.Itoa(k+b),
+			fmt.Sprintf("\\(\\sin(\\pi/2)=1\\), então \\(y=%d+%d=%d\\).", k, b, k+b), f)
 	default:
-		return w9rP(kp, fmt.Sprintf("For \\(x=%d+%d\\cos t\\) and \\(y=%d+%d\\sin t\\), what is \\(x\\) at \\(t=\\pi\\)? (enter a number)", h, a, k, b), strconv.Itoa(h-a),
-			fmt.Sprintf("\\(\\cos\\pi=-1\\), so \\(x=%d-%d=%d\\).", h, a, h-a), f)
+		return w9rP(kp, fmt.Sprintf("Para \\(x=%d+%d\\cos t\\) e \\(y=%d+%d\\sin t\\), quanto é \\(x\\) em \\(t=\\pi\\)? (insira um número)", h, a, k, b), strconv.Itoa(h-a),
+			fmt.Sprintf("\\(\\cos\\pi=-1\\), então \\(x=%d-%d=%d\\).", h, a, h-a), f)
 	}
 }
 
@@ -430,14 +430,14 @@ func w9rConicPolar(kp int) generator.Problem {
 		} else if en < ed {
 			code = 3
 		}
-		return w9rP(kp, fmt.Sprintf("A conic has polar equation \\(r=%d/(%d+%d\\cos\\theta)\\). Is it a parabola, hyperbola or ellipse? Enter 1 for parabola, 2 for hyperbola and 3 for ellipse.", en*d, ed, en), strconv.Itoa(code),
-			fmt.Sprintf("The eccentricity is \\(e=%d/%d=%d.%d\\), so the conic is %s.", en, ed, en/ed, (en%ed)*10/ed, map[int]string{1: "a parabola", 2: "a hyperbola", 3: "an ellipse"}[code]), f)
+		return w9rP(kp, fmt.Sprintf("Uma cônica tem equação polar \\(r=%d/(%d+%d\\cos\\theta)\\). É uma parábola, hipérbole ou elipse? Insira 1 para parábola, 2 para hipérbole e 3 para elipse.", en*d, ed, en), strconv.Itoa(code),
+			fmt.Sprintf("A excentricidade é \\(e=%d/%d=%d.%d\\), então a cônica é %s.", en, ed, en/ed, (en%ed)*10/ed, map[int]string{1: "uma parábola", 2: "uma hipérbole", 3: "uma elipse"}[code]), f)
 	case 2:
-		return w9rP(kp, fmt.Sprintf("For the polar equation \\(r=%d/(%d+%d\\cos\\theta)\\), what is the value of the denominator at \\(\\theta=0\\)? (enter a number)", en*d, ed, en), strconv.Itoa(ed+en),
-			fmt.Sprintf("At \\(\\theta=0\\), \\(\\cos\\theta=1\\), so the denominator is \\(%d+%d=%d\\).", ed, en, ed+en), f)
+		return w9rP(kp, fmt.Sprintf("Para a equação polar \\(r=%d/(%d+%d\\cos\\theta)\\), qual é o valor do denominador em \\(\\theta=0\\)? (insira um número)", en*d, ed, en), strconv.Itoa(ed+en),
+			fmt.Sprintf("Em \\(\\theta=0\\), \\(\\cos\\theta=1\\), então o denominador é \\(%d+%d=%d\\).", ed, en, ed+en), f)
 	default:
-		return w9rP(kp, fmt.Sprintf("A conic has polar equation \\(r=%d/(%d+%d\\cos\\theta)\\). What is the directrix distance \\(d\\)? (enter a number)", en*d, ed, en), strconv.Itoa(d),
-			fmt.Sprintf("The constant numerator is \\(ed=%d\\cdot%d=%d\\), so \\(d=%d\\).", en, d, en*d, d), f)
+		return w9rP(kp, fmt.Sprintf("Uma cônica tem equação polar \\(r=%d/(%d+%d\\cos\\theta)\\). Qual é a distância \\(d\\) à diretriz? (insira um número)", en*d, ed, en), strconv.Itoa(d),
+			fmt.Sprintf("O numerador constante é \\(ed=%d\\cdot%d=%d\\), então \\(d=%d\\).", en, d, en*d, d), f)
 	}
 }
 
@@ -459,22 +459,22 @@ func w9rPolarSymmetry(kp int) generator.Problem {
 		if typ == 2 {
 			sym = 0
 		}
-		return w9rP(kp, fmt.Sprintf("For the polar curve \\(%s\\), is the curve symmetric about the x-axis? Enter 1 for yes and 0 for no.", eq), strconv.Itoa(sym),
-			fmt.Sprintf("The symmetry test gives code %d for this curve.", sym), f)
+		return w9rP(kp, fmt.Sprintf("Para a curva polar \\(%s\\), a curva é simétrica em relação ao eixo x? Insira 1 para sim e 0 para não.", eq), strconv.Itoa(sym),
+			fmt.Sprintf("O teste de simetria fornece o código %d para esta curva.", sym), f)
 	case 2:
 		test := 1
 		if typ == 2 {
 			test = 0
 		}
-		return w9rP(kp, fmt.Sprintf("For the polar curve \\(%s\\), does replacing \\(\\theta\\) by \\(-\\theta\\) leave the equation unchanged? Enter 1 for yes and 0 for no.", eq), strconv.Itoa(test),
-			fmt.Sprintf("The substitution gives code %d for this curve.", test), f)
+		return w9rP(kp, fmt.Sprintf("Para a curva polar \\(%s\\), substituir \\(\\theta\\) por \\(-\\theta\\) deixa a equação inalterada? Insira 1 para sim e 0 para não.", eq), strconv.Itoa(test),
+			fmt.Sprintf("A substituição fornece o código %d para esta curva.", test), f)
 	default:
 		count := 1
 		if typ == 1 || typ == 3 {
 			count = 2
 		}
-		return w9rP(kp, fmt.Sprintf("For the polar curve \\(%s\\), how many coordinate-axis symmetries does it have? (enter a number)", eq), strconv.Itoa(count),
-			fmt.Sprintf("The coordinate-axis symmetry count is %d.", count), f)
+		return w9rP(kp, fmt.Sprintf("Para a curva polar \\(%s\\), quantas simetrias em relação aos eixos coordenados ela possui? (insira um número)", eq), strconv.Itoa(count),
+			fmt.Sprintf("A contagem de simetrias em relação aos eixos coordenados é %d.", count), f)
 	}
 }
 
@@ -484,14 +484,14 @@ func w9rPolarIntersection(kp int) generator.Problem {
 	w9rPI(f, "a", a)
 	switch kp {
 	case 1:
-		return w9rP(kp, fmt.Sprintf("How many intersection points do \\(r=%d\\) and \\(r=2\\cdot%d\\cos\\theta\\) have? (enter a number)", a, a), "2",
-			"\\(\\cos\\theta=1/2\\) gives two angles, so there are two intersection points.", f)
+		return w9rP(kp, fmt.Sprintf("Quantos pontos de interseção têm \\(r=%d\\) e \\(r=2\\cdot%d\\cos\\theta\\)? (insira um número)", a, a), "2",
+			"\\(\\cos\\theta=1/2\\) fornece dois ângulos, então há dois pontos de interseção.", f)
 	case 2:
-		return w9rP(kp, fmt.Sprintf("For \\(r=%d\\) and \\(r=2\\cdot%d\\cos\\theta\\), what is the intersection angle in degrees between 0 and 90? (enter a number)", a, a), "60",
-			"\\(\\cos\\theta=1/2\\) gives \\(\\theta=60^\\circ\\) in the first quadrant.", f)
+		return w9rP(kp, fmt.Sprintf("Para \\(r=%d\\) e \\(r=2\\cdot%d\\cos\\theta\\), qual é o ângulo de interseção em graus entre 0 e 90? (insira um número)", a, a), "60",
+			"\\(\\cos\\theta=1/2\\) fornece \\(\\theta=60^\\circ\\) no primeiro quadrante.", f)
 	default:
-		return w9rP(kp, fmt.Sprintf("For \\(r=%d\\) and \\(r=2\\cdot%d\\cos\\theta\\), what is the common radius at the first-quadrant intersection? (enter a number)", a, a), strconv.Itoa(a),
-			fmt.Sprintf("The circle \\(r=%d\\) fixes the common radius at %d.", a, a), f)
+		return w9rP(kp, fmt.Sprintf("Para \\(r=%d\\) e \\(r=2\\cdot%d\\cos\\theta\\), qual é o raio comum na interseção do primeiro quadrante? (insira um número)", a, a), strconv.Itoa(a),
+			fmt.Sprintf("O círculo \\(r=%d\\) fixa o raio comum em %d.", a, a), f)
 	}
 }
 
@@ -501,14 +501,14 @@ func w9rCycloid(kp int) generator.Problem {
 	w9rPI(f, "a", a)
 	switch kp {
 	case 1:
-		return w9rP(kp, fmt.Sprintf("A cycloid has \\(x=%d(t-\\sin t)\\), \\(y=%d(1-\\cos t)\\). What is its maximum height? (enter a number)", a, a), strconv.Itoa(2*a),
-			fmt.Sprintf("The maximum of \\(1-\\cos t\\) is 2, so the height is \\(2\\cdot%d=%d\\).", a, 2*a), f)
+		return w9rP(kp, fmt.Sprintf("Uma cicloide tem \\(x=%d(t-\\sin t)\\), \\(y=%d(1-\\cos t)\\). Qual é a sua altura máxima? (insira um número)", a, a), strconv.Itoa(2*a),
+			fmt.Sprintf("O máximo de \\(1-\\cos t\\) é 2, então a altura é \\(2\\cdot%d=%d\\).", a, 2*a), f)
 	case 2:
-		return w9rP(kp, fmt.Sprintf("For the cycloid \\(x=%d(t-\\sin t)\\), \\(y=%d(1-\\cos t)\\), what is \\(y\\) at \\(t=\\pi\\)? (enter a number)", a, a), strconv.Itoa(2*a),
-			fmt.Sprintf("\\(\\cos\\pi=-1\\), so \\(y=%d(1-(-1))=%d\\).", a, 2*a), f)
+		return w9rP(kp, fmt.Sprintf("Para a cicloide \\(x=%d(t-\\sin t)\\), \\(y=%d(1-\\cos t)\\), qual é \\(y\\) em \\(t=\\pi\\)? (insira um número)", a, a), strconv.Itoa(2*a),
+			fmt.Sprintf("\\(\\cos\\pi=-1\\), então \\(y=%d(1-(-1))=%d\\).", a, 2*a), f)
 	default:
-		return w9rP(kp, fmt.Sprintf("For the cycloid \\(x=%d(t-\\sin t)\\), \\(y=%d(1-\\cos t)\\), the period is how many multiples of \\(\\pi %d\\)? (enter a number)", a, a, a), "2",
-			"The period is \\(2\\pi a\\), so the multiplier is 2.", f)
+		return w9rP(kp, fmt.Sprintf("Para a cicloide \\(x=%d(t-\\sin t)\\), \\(y=%d(1-\\cos t)\\), o período é quantos múltiplos de \\(\\pi %d\\)? (insira um número)", a, a, a), "2",
+			"O período é \\(2\\pi a\\), então o multiplicador é 2.", f)
 	}
 }
 
@@ -526,14 +526,14 @@ func w9rVectorWork(kp int) generator.Problem {
 	}
 	switch kp {
 	case 1:
-		return w9rP(kp, fmt.Sprintf("A constant force \\(F=(%d,%d)\\) acts through displacement \\(d=(%d,%d)\\). What is the work? (enter a number)", p, q, a, b), strconv.Itoa(work),
-			fmt.Sprintf("Work is the dot product \\(%d\\cdot%d+%d\\cdot%d=%d\\).", p, a, q, b, work), f)
+		return w9rP(kp, fmt.Sprintf("Uma força constante \\(F=(%d,%d)\\) atua ao longo do deslocamento \\(d=(%d,%d)\\). Qual é o trabalho? (insira um número)", p, q, a, b), strconv.Itoa(work),
+			fmt.Sprintf("O trabalho é o produto escalar \\(%d\\cdot%d+%d\\cdot%d=%d\\).", p, a, q, b, work), f)
 	case 2:
-		return w9rP(kp, fmt.Sprintf("For \\(F=(%d,%d)\\) and \\(d=(%d,%d)\\), what is the scalar projection of \\(F\\) on \\(d\\)? (enter a number)", p, q, a, b), strconv.Itoa(work/5),
-			fmt.Sprintf("The dot product is %d and \\(\\|d\\|=5\\), so the projection is \\(%d/5=%d\\).", work, work, work/5), f)
+		return w9rP(kp, fmt.Sprintf("Para \\(F=(%d,%d)\\) e \\(d=(%d,%d)\\), qual é a projeção escalar de \\(F\\) sobre \\(d\\)? (insira um número)", p, q, a, b), strconv.Itoa(work/5),
+			fmt.Sprintf("O produto escalar é %d e \\(\\|d\\|=5\\), então a projeção é \\(%d/5=%d\\).", work, work, work/5), f)
 	default:
-		return w9rP(kp, fmt.Sprintf("For \\(F=(%d,%d)\\) and \\(d=(%d,%d)\\), what is the work if the displacement is doubled? (enter a number)", p, q, a, b), strconv.Itoa(2*work),
-			fmt.Sprintf("Doubling displacement doubles the dot product: \\(2(%d)=%d\\).", work, 2*work), f)
+		return w9rP(kp, fmt.Sprintf("Para \\(F=(%d,%d)\\) e \\(d=(%d,%d)\\), qual é o trabalho se o deslocamento for dobrado? (insira um número)", p, q, a, b), strconv.Itoa(2*work),
+			fmt.Sprintf("Dobrar o deslocamento dobra o produto escalar: \\(2(%d)=%d\\).", work, 2*work), f)
 	}
 }
 
@@ -548,14 +548,14 @@ func w9rDirectionCosines(kp int) generator.Problem {
 	}
 	switch kp {
 	case 1:
-		return w9rP(kp, fmt.Sprintf("For the vector with components \\((%d,%d,%d)\\) and magnitude %d, what is the numerator of \\(\\cos\\beta\\) when written over %d? (enter a number)", a, b, c, r, r), strconv.Itoa(b),
-			fmt.Sprintf("The second direction cosine is \\(%d/%d\\), so its numerator is %d.", b, r, b), f)
+		return w9rP(kp, fmt.Sprintf("Para o vetor com componentes \\((%d,%d,%d)\\) e módulo %d, qual é o numerador de \\(\\cos\\beta\\) quando escrito sobre %d? (insira um número)", a, b, c, r, r), strconv.Itoa(b),
+			fmt.Sprintf("O segundo cosseno diretor é \\(%d/%d\\), então seu numerador é %d.", b, r, b), f)
 	case 2:
-		return w9rP(kp, fmt.Sprintf("For the vector direction with components \\((%d,%d,%d)\\), what is the sum of the squares of the direction cosines times %d squared? (enter a number)", a, b, c, r), strconv.Itoa(r*r),
-			fmt.Sprintf("The squares sum to 1, so multiplied by \\(r^2=%d\\) the result is %d.", r*r, r*r), f)
+		return w9rP(kp, fmt.Sprintf("Para a direção do vetor com componentes \\((%d,%d,%d)\\), qual é a soma dos quadrados dos cossenos diretores multiplicada por %d ao quadrado? (insira um número)", a, b, c, r), strconv.Itoa(r*r),
+			fmt.Sprintf("Os quadrados somam 1, então multiplicados por \\(r^2=%d\\) o resultado é %d.", r*r, r*r), f)
 	default:
-		return w9rP(kp, fmt.Sprintf("A vector has magnitude %d and first direction cosine \\(%d/%d\\). What is its first component? (enter a number)", r, a, r), strconv.Itoa(a),
-			fmt.Sprintf("The first component is \\(%d\\cdot(%d/%d)=%d\\).", r, a, r, a), f)
+		return w9rP(kp, fmt.Sprintf("Um vetor tem módulo %d e primeiro cosseno diretor \\(%d/%d\\). Qual é a sua primeira componente? (insira um número)", r, a, r), strconv.Itoa(a),
+			fmt.Sprintf("A primeira componente é \\(%d\\cdot(%d/%d)=%d\\).", r, a, r, a), f)
 	}
 }
 
@@ -573,18 +573,18 @@ func w9rNonlinearInequality(kp int) generator.Problem {
 		if dist <= r*r {
 			inside = 1
 		}
-		return w9rP(kp, fmt.Sprintf("Does the point \\((%d,%d)\\) satisfy \\(x^2+y^2\\le %d^2\\)? Enter 1 for yes and 0 for no.", px, py, r), strconv.Itoa(inside),
-			fmt.Sprintf("The squared distance is \\(%d\\), compared with \\(r^2=%d\\). The answer is %d.", dist, r*r, inside), f)
+		return w9rP(kp, fmt.Sprintf("O ponto \\((%d,%d)\\) satisfaz \\(x^2+y^2\\le %d^2\\)? Insira 1 para sim e 0 para não.", px, py, r), strconv.Itoa(inside),
+			fmt.Sprintf("A distância ao quadrado é \\(%d\\), comparada com \\(r^2=%d\\). A resposta é %d.", dist, r*r, inside), f)
 	case 2:
 		strict := 0
 		if dist < r*r {
 			strict = 1
 		}
-		return w9rP(kp, fmt.Sprintf("Does the point \\((%d,%d)\\) satisfy the strict inequality \\(x^2+y^2< %d^2\\)? Enter 1 for yes and 0 for no.", px, py, r), strconv.Itoa(strict),
-			fmt.Sprintf("The squared distance is %d, compared with %d; the strict inequality holds? %d.", dist, r*r, strict), f)
+		return w9rP(kp, fmt.Sprintf("O ponto \\((%d,%d)\\) satisfaz a inequação estrita \\(x^2+y^2< %d^2\\)? Insira 1 para sim e 0 para não.", px, py, r), strconv.Itoa(strict),
+			fmt.Sprintf("A distância ao quadrado é %d, comparada com %d; a inequação estrita é válida? %d.", dist, r*r, strict), f)
 	default:
-		return w9rP(kp, fmt.Sprintf("What is the squared distance from \\((%d,%d)\\) to the origin? (enter a number)", px, py), strconv.Itoa(dist),
-			fmt.Sprintf("The squared distance is \\((%d)^2+(%d)^2=%d\\).", px, py, dist), f)
+		return w9rP(kp, fmt.Sprintf("Qual é a distância ao quadrado de \\((%d,%d)\\) até a origem? (insira um número)", px, py), strconv.Itoa(dist),
+			fmt.Sprintf("A distância ao quadrado é \\((%d)^2+(%d)^2=%d\\).", px, py, dist), f)
 	}
 }
 
@@ -606,15 +606,15 @@ func w9rPartialRepeated(kp int) generator.Problem {
 	w9rPI(f, "n0", n0)
 	switch kp {
 	case 1:
-		return w9rP(kp, fmt.Sprintf("The decomposition \\((%d x+%d)/(x-%d)^2=%d/(x-%d)+C/(x-%d)^2\\) has what value of \\(C\\)? (enter a number)", A, n0, a, A, a, a), strconv.Itoa(B),
-			fmt.Sprintf("The numerator is \\(%d(x-%d)+C\\). Matching the constant gives \\(%d=%d(-%d)+C\\), so \\(C=%d\\).", A, a, n0, A, a, B), f)
+		return w9rP(kp, fmt.Sprintf("A decomposição \\((%d x+%d)/(x-%d)^2=%d/(x-%d)+C/(x-%d)^2\\) tem qual valor de \\(C\\)? (insira um número)", A, n0, a, A, a, a), strconv.Itoa(B),
+			fmt.Sprintf("O numerador é \\(%d(x-%d)+C\\). Igualando a constante, obtém-se \\(%d=%d(-%d)+C\\), então \\(C=%d\\).", A, a, n0, A, a, B), f)
 	case 2:
-		return w9rP(kp, fmt.Sprintf("The decomposition \\((A x+%d)/(x-%d)^2=A/(x-%d)+%d/(x-%d)^2\\) has what value of \\(A\\)? (enter a number)", n0, a, a, B, a), strconv.Itoa(A),
-			fmt.Sprintf("Matching the constant gives \\(%d=A(-%d)+%d\\), so \\(A=%d\\).", n0, a, B, A), f)
+		return w9rP(kp, fmt.Sprintf("A decomposição \\((A x+%d)/(x-%d)^2=A/(x-%d)+%d/(x-%d)^2\\) tem qual valor de \\(A\\)? (digite um número)", n0, a, a, B, a), strconv.Itoa(A),
+			fmt.Sprintf("Igualando a constante, obtemos \\(%d=A(-%d)+%d\\), então \\(A=%d\\).", n0, a, B, A), f)
 	default:
 		val := A + n0
-		return w9rP(kp, fmt.Sprintf("For the numerator \\(A x+%d\\) in the decomposition with \\(A=%d\\), what is its value at \\(x=1\\)? (enter a number)", n0, A), strconv.Itoa(val),
-			fmt.Sprintf("At \\(x=1\\) the numerator is \\(%d+%d=%d\\).", A, n0, val), f)
+		return w9rP(kp, fmt.Sprintf("Para o numerador \\(A x+%d\\) na decomposição com \\(A=%d\\), qual é o seu valor em \\(x=1\\)? (digite um número)", n0, A), strconv.Itoa(val),
+			fmt.Sprintf("Em \\(x=1\\), o numerador é \\(%d+%d=%d\\).", A, n0, val), f)
 	}
 }
 
@@ -629,14 +629,14 @@ func w9rPartialQuadratic(kp int) generator.Problem {
 	}
 	switch kp {
 	case 1:
-		return w9rP(kp, fmt.Sprintf("For the numerator \\(%d x+%d\\) over the irreducible quadratic \\(x^2+%d x+%d\\), what is the numerator value at \\(x=1\\)? (enter a number)", n1, n0, p, q), strconv.Itoa(n1+n0),
-			fmt.Sprintf("At \\(x=1\\) the numerator is \\(%d+%d=%d\\).", n1, n0, n1+n0), f)
+		return w9rP(kp, fmt.Sprintf("Para o numerador \\(%d x+%d\\) sobre o quadrático irredutível \\(x^2+%d x+%d\\), qual é o valor do numerador em \\(x=1\\)? (digite um número)", n1, n0, p, q), strconv.Itoa(n1+n0),
+			fmt.Sprintf("Em \\(x=1\\), o numerador é \\(%d+%d=%d\\).", n1, n0, n1+n0), f)
 	case 2:
-		return w9rP(kp, fmt.Sprintf("For the numerator \\(%d x+%d\\) over \\(x^2+%d x+%d\\), what is the numerator value at \\(x=0\\)? (enter a number)", n1, n0, p, q), strconv.Itoa(n0),
-			fmt.Sprintf("At \\(x=0\\) the numerator is %d.", n0), f)
+		return w9rP(kp, fmt.Sprintf("Para o numerador \\(%d x+%d\\) sobre \\(x^2+%d x+%d\\), qual é o valor do numerador em \\(x=0\\)? (digite um número)", n1, n0, p, q), strconv.Itoa(n0),
+			fmt.Sprintf("Em \\(x=0\\), o numerador é %d.", n0), f)
 	default:
-		return w9rP(kp, fmt.Sprintf("For the irreducible quadratic \\(x^2+%d x+%d\\), what is its discriminant? (enter a number)", p, q), strconv.Itoa(p*p-4*q),
-			fmt.Sprintf("The discriminant is \\(%d^2-4\\cdot%d=%d\\).", p, q, p*p-4*q), f)
+		return w9rP(kp, fmt.Sprintf("Para o quadrático irredutível \\(x^2+%d x+%d\\), qual é o seu discriminante? (digite um número)", p, q), strconv.Itoa(p*p-4*q),
+			fmt.Sprintf("O discriminante é \\(%d^2-4\\cdot%d=%d\\).", p, q, p*p-4*q), f)
 	}
 }
 
@@ -666,14 +666,14 @@ func w9rMultinomial(kp int) generator.Problem {
 	}
 	switch kp {
 	case 1:
-		return w9rP(kp, fmt.Sprintf("What is the coefficient of \\(x^{%d}y^{%d}z^{%d}\\) in \\((x+y+z)^{%d}\\)? (enter a number)", a, b, c, n), strconv.Itoa(coef),
-			fmt.Sprintf("The coefficient is \\(%d!/(%d!%d!%d!)=%d\\).", n, a, b, c, coef), f)
+		return w9rP(kp, fmt.Sprintf("Qual é o coeficiente de \\(x^{%d}y^{%d}z^{%d}\\) em \\((x+y+z)^{%d}\\)? (digite um número)", a, b, c, n), strconv.Itoa(coef),
+			fmt.Sprintf("O coeficiente é \\(%d!/(%d!%d!%d!)=%d\\).", n, a, b, c, coef), f)
 	case 2:
-		return w9rP(kp, fmt.Sprintf("How many terms does the expansion of \\((x+y+z)^{%d}\\) have? (enter a number)", n), strconv.Itoa(w9rChoose(n+2, 2)),
-			fmt.Sprintf("The number of monomials of degree %d in three variables is \\(\\binom{%d}{2}=%d\\).", n, n+2, w9rChoose(n+2, 2)), f)
+		return w9rP(kp, fmt.Sprintf("Quantos termos tem a expansão de \\((x+y+z)^{%d}\\)? (digite um número)", n), strconv.Itoa(w9rChoose(n+2, 2)),
+			fmt.Sprintf("O número de monômios de grau %d em três variáveis é \\(\\binom{%d}{2}=%d\\).", n, n+2, w9rChoose(n+2, 2)), f)
 	default:
-		return w9rP(kp, fmt.Sprintf("What is \\((1+1+1)^{%d}\\)? (enter a number)", n), strconv.Itoa(w9rPow3(n)),
-			fmt.Sprintf("The sum of all coefficients is \\(3^{%d}=%d\\).", n, w9rPow3(n)), f)
+		return w9rP(kp, fmt.Sprintf("Quanto é \\((1+1+1)^{%d}\\)? (digite um número)", n), strconv.Itoa(w9rPow3(n)),
+			fmt.Sprintf("A soma de todos os coeficientes é \\(3^{%d}=%d\\).", n, w9rPow3(n)), f)
 	}
 }
 

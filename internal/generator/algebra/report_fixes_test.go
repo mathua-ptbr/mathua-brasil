@@ -12,9 +12,9 @@ import (
 
 func TestOrdinalSuffixes(t *testing.T) {
 	cases := map[int]string{
-		1: "1st", 2: "2nd", 3: "3rd", 4: "4th", 5: "5th",
-		11: "11th", 12: "12th", 13: "13th",
-		21: "21st", 22: "22nd", 23: "23rd",
+		1: "1º", 2: "2º", 3: "3º", 4: "4º", 5: "5º",
+		11: "11º", 12: "12º", 13: "13º",
+		21: "21º", 22: "22º", 23: "23º",
 	}
 	for n, want := range cases {
 		if got := ordinal(n); got != want {
@@ -27,7 +27,7 @@ func TestOrdinalSuffixes(t *testing.T) {
 // so the answer was already on screen. Ask for a term the learner must compute.
 func TestSeqGeomAsksBeyondPrintedTerms(t *testing.T) {
 	g := &seqGeomGen{}
-	re := regexp.MustCompile(`Find term (\d+)`)
+	re := regexp.MustCompile(`Encontre o termo (\d+)`)
 	for i := 0; i < 300; i++ {
 		p := g.Generate(generator.GeneratorContext{})
 		m := re.FindStringSubmatch(p.Question)
@@ -54,7 +54,7 @@ func TestSeqGeomAsksBeyondPrintedTerms(t *testing.T) {
 // was negative and the tank never filled. The learner's -2/15 was right.
 func TestRationalWordDrainIsSlowerThanFill(t *testing.T) {
 	g := &algBridgeGen{kind: "rational_word"}
-	re := regexp.MustCompile(`fills a tank in (\d+) hours and a drain empties it in (\d+) hours`)
+	re := regexp.MustCompile(`enche um tanque em (\d+) horas e um ralo o esvazia em (\d+) horas`)
 	for i := 0; i < 500; i++ {
 		p := g.Generate(generator.GeneratorContext{KPOrdinal: 3})
 		m := re.FindStringSubmatch(p.Question)
@@ -81,7 +81,7 @@ func TestRationalWordDrainIsSlowerThanFill(t *testing.T) {
 // the one the learner could see.
 func TestEqRationalPrintedEquationMatchesAnswer(t *testing.T) {
 	g := &eqRationalGen{}
-	re := regexp.MustCompile(`^Solve: \\\((\d+)x/(\d+) = (\d+)\\\)$`)
+	re := regexp.MustCompile(`^Resolva: \\\((\d+)x/(\d+) = (\d+)\\\)$`)
 	for i := 0; i < 500; i++ {
 		p := g.Generate(generator.GeneratorContext{})
 		m := re.FindStringSubmatch(p.Question)
@@ -111,7 +111,7 @@ func TestFactorTrinomialGradeIgnoresSeparatorsAndOrder(t *testing.T) {
 	g := &factorTrinomialGen{}
 	for i := 0; i < 40; i++ {
 		p := g.Generate(generator.GeneratorContext{})
-		if !strings.Contains(p.Question, "product of two binomials") {
+		if !strings.Contains(p.Question, "produto de dois binômios") {
 			t.Fatalf("question does not name the expected form: %q", p.Question)
 		}
 		compact := strings.ReplaceAll(p.Answer, " ", "")

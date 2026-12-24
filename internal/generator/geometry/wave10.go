@@ -59,15 +59,15 @@ func (g *w10AltitudeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		w10GI(facts, "offset", 0)
 		w10GI(facts, "distance", base)
 		return w10GP(o,
-			fmt.Sprintf("A triangle has area %d and base %d. What is its altitude to that base?", area, base),
+			fmt.Sprintf("Um triângulo tem área %d e base %d. Qual é a sua altura em relação a essa base?", area, base),
 			strconv.Itoa(height),
-			fmt.Sprintf("Use A = bh/2. Then h = 2A/b = 2(%d)/%d = %d.", area, base, height),
+			fmt.Sprintf("Use A = bh/2. Então h = 2A/b = 2(%d)/%d = %d.", area, base, height),
 			facts)
 	case 2:
 		w10GI(facts, "offset", 0)
 		w10GI(facts, "distance", base)
 		return w10GP(o,
-			fmt.Sprintf("A triangle has base %d and altitude %d. What is its area?", base, height),
+			fmt.Sprintf("Um triângulo tem base %d e altura %d. Qual é a sua área?", base, height),
 			strconv.Itoa(area),
 			fmt.Sprintf("A = bh/2 = (%d)(%d)/2 = %d.", base, height, area),
 			facts)
@@ -77,9 +77,9 @@ func (g *w10AltitudeGen) Generate(ctx generator.GeneratorContext) generator.Prob
 		w10GI(facts, "offset", offset)
 		w10GI(facts, "distance", distance)
 		return w10GP(o,
-			fmt.Sprintf("An altitude to the line containing a triangle's base is drawn from an obtuse vertex. The base is %d and the foot lies %d units beyond the nearer endpoint. What is the distance from the foot to the farther endpoint?", base, offset),
+			fmt.Sprintf("Uma altura em relação à reta que contém a base de um triângulo é traçada a partir de um vértice obtuso. A base mede %d e o pé da altura está %d unidades além da extremidade mais próxima. Qual é a distância do pé da altura à extremidade mais distante?", base, offset),
 			strconv.Itoa(distance),
-			fmt.Sprintf("The foot lies outside the base, so the distance is the base plus the overhang: %d + %d = %d.", base, offset, distance),
+			fmt.Sprintf("O pé da altura está fora da base, então a distância é a base mais o prolongamento: %d + %d = %d.", base, offset, distance),
 			facts)
 	}
 }
@@ -118,9 +118,9 @@ func (g *w10PowerPointGen) Generate(ctx generator.GeneratorContext) generator.Pr
 			w10GI(facts, "d", d)
 			facts["kind"] = "chord"
 			return w10GP(o,
-				fmt.Sprintf("Two chords intersect inside a circle. One chord is split into segments %d and %d. The other is split into segments %d and x. What is x?", a, b, c),
+				fmt.Sprintf("Duas cordas se intersectam dentro de uma circunferência. Uma corda é dividida em segmentos %d e %d. A outra é dividida em segmentos %d e x. Qual é o valor de x?", a, b, c),
 				strconv.Itoa(d),
-				fmt.Sprintf("Intersecting chords give %d x %d = %d x x, so x = %d/%d = %d.", a, b, c, product, c, d),
+				fmt.Sprintf("Cordas que se intersectam dão %d x %d = %d x x, então x = %d/%d = %d.", a, b, c, product, c, d),
 				facts)
 		}
 	case 2:
@@ -136,9 +136,9 @@ func (g *w10PowerPointGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		w10GI(facts, "tangent", tangent)
 		facts["kind"] = "tangent"
 		return w10GP(o,
-			fmt.Sprintf("A tangent and a secant are drawn from the same external point. The secant has external part %d and total length %d. What is the tangent length?", e, total),
+			fmt.Sprintf("Uma reta tangente e uma secante são traçadas a partir do mesmo ponto externo. A secante tem parte externa %d e comprimento total %d. Qual é o comprimento da tangente?", e, total),
 			strconv.Itoa(tangent),
-			fmt.Sprintf("The tangent length t satisfies t^2 = %d x %d = %d, so t = %d.", e, total, product, tangent),
+			fmt.Sprintf("O comprimento da tangente t satisfaz t^2 = %d x %d = %d, então t = %d.", e, total, product, tangent),
 			facts)
 	default:
 		for tries := 0; tries < 100; tries++ {
@@ -161,9 +161,9 @@ func (g *w10PowerPointGen) Generate(ctx generator.GeneratorContext) generator.Pr
 			w10GI(facts, "e2", e2)
 			w10GI(facts, "internal2", internal2)
 			return w10GP(o,
-				fmt.Sprintf("Two secants are drawn from the same external point. The first has external part %d and total length %d. The second has external part %d and total length %d. What is the internal part of the second secant?", e1, total1, e2, total2),
+				fmt.Sprintf("Duas secantes são traçadas a partir do mesmo ponto externo. A primeira tem parte externa %d e comprimento total %d. A segunda tem parte externa %d e comprimento total %d. Qual é a parte interna da segunda secante?", e1, total1, e2, total2),
 				strconv.Itoa(internal2),
-				fmt.Sprintf("Equal powers give %d x %d = %d x %d = %d. The second secant's internal part is %d - %d = %d.", e1, total1, e2, total2, product, total2, e2, internal2),
+				fmt.Sprintf("Potências iguais dão %d x %d = %d x %d = %d. A parte interna da segunda secante é %d - %d = %d.", e1, total1, e2, total2, product, total2, e2, internal2),
 				facts)
 		}
 		// Fixed fallback with different internal lengths.
@@ -177,9 +177,9 @@ func (g *w10PowerPointGen) Generate(ctx generator.GeneratorContext) generator.Pr
 		w10GI(facts, "e2", e2)
 		w10GI(facts, "internal2", internal2)
 		return w10GP(o,
-			fmt.Sprintf("Two secants are drawn from the same external point. The first has external part %d and total length %d. The second has external part %d and total length %d. What is the internal part of the second secant?", e1, total1, e2, total2),
+			fmt.Sprintf("Duas secantes são traçadas a partir do mesmo ponto externo. A primeira tem parte externa %d e comprimento total %d. A segunda tem parte externa %d e comprimento total %d. Qual é a parte interna da segunda secante?", e1, total1, e2, total2),
 			strconv.Itoa(internal2),
-			fmt.Sprintf("Equal powers give %d x %d = %d x %d = %d. The second secant's internal part is %d - %d = %d.", e1, total1, e2, total2, product, total2, e2, internal2),
+			fmt.Sprintf("Potências iguais dão %d x %d = %d x %d = %d. A parte interna da segunda secante é %d - %d = %d.", e1, total1, e2, total2, product, total2, e2, internal2),
 			facts)
 	}
 }
@@ -238,22 +238,22 @@ func (g *w10SectionGen) Generate(ctx generator.GeneratorContext) generator.Probl
 	switch o {
 	case 1:
 		return w10GP(o,
-			fmt.Sprintf("Point P divides segment AB in the ratio %d:%d, with A = %s and B = %s. What are the coordinates of P?", m, n, w10GSectionPair(ax, ay), w10GSectionPair(bx, by)),
+			fmt.Sprintf("O ponto P divide o segmento AB na razão %d:%d, com A = %s e B = %s. Quais são as coordenadas de P?", m, n, w10GSectionPair(ax, ay), w10GSectionPair(bx, by)),
 			answerPoint,
-			fmt.Sprintf("The section formula gives P = ((n x1 + m x2)/(m+n), (n y1 + m y2)/(m+n)) = %s.", answerPoint),
+			fmt.Sprintf("A fórmula da secção dá P = ((n x1 + m x2)/(m+n), (n y1 + m y2)/(m+n)) = %s.", answerPoint),
 			facts)
 	case 2:
 		return w10GP(o,
-			fmt.Sprintf("Find the midpoint of the segment joining %s and %s.", w10GSectionPair(ax, ay), w10GSectionPair(bx, by)),
+			fmt.Sprintf("Encontre o ponto médio do segmento que une %s e %s.", w10GSectionPair(ax, ay), w10GSectionPair(bx, by)),
 			answerPoint,
-			fmt.Sprintf("The midpoint is ((%d+%d)/2, (%d+%d)/2) = %s.", ax, bx, ay, by, answerPoint),
+			fmt.Sprintf("O ponto médio é ((%d+%d)/2, (%d+%d)/2) = %s.", ax, bx, ay, by, answerPoint),
 			facts)
 	default:
 		answerPoint = w10GSectionPair(bx, by)
 		return w10GP(o,
-			fmt.Sprintf("Point P = %s divides segment AB in the ratio %d:%d from A to B. If A = %s, what are the coordinates of B?", w10GSectionPair(px, py), m, n, w10GSectionPair(ax, ay)),
+			fmt.Sprintf("O ponto P = %s divide o segmento AB na razão %d:%d de A para B. Se A = %s, quais são as coordenadas de B?", w10GSectionPair(px, py), m, n, w10GSectionPair(ax, ay)),
 			answerPoint,
-			fmt.Sprintf("From the section formula, P - A = %d %s of the vector AB. One part is (%d, %d), so B = P + %d %s = %s.", m, w10GSectionPartWord(m), dx, dy, n, w10GSectionPartWord(n), answerPoint),
+			fmt.Sprintf("Da fórmula da secção, P - A = %d %s do vetor AB. Uma parte é (%d, %d), então B = P + %d %s = %s.", m, w10GSectionPartWord(m), dx, dy, n, w10GSectionPartWord(n), answerPoint),
 			facts)
 	}
 }

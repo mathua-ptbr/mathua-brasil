@@ -90,7 +90,7 @@ func (g *w19Gen) Generate(ctx generator.GeneratorContext) generator.Problem {
 	case "geom_lattice":
 		return w19GeomLattice(o)
 	}
-	return generator.Problem{Question: "What is 2 + 2? (enter a number)", Answer: "4", Explanation: "2 + 2 = 4."}
+	return generator.Problem{Question: "Quanto é 2 + 2? (digite um número)", Answer: "4", Explanation: "2 + 2 = 4."}
 }
 
 func w19N(lo, hi int) int {
@@ -187,7 +187,7 @@ func w19GaussNorm(o int) generator.Problem {
 		a, b := w19N(1, 15), w19N(1, 15)
 		w19I(f, "a", a)
 		w19I(f, "b", b)
-		return w19P(o, fmt.Sprintf("For z = %d+%di, what is N(z)? (enter an integer)", a, b),
+		return w19P(o, fmt.Sprintf("Para z = %d+%di, qual é N(z)? (digite um inteiro)", a, b),
 			strconv.Itoa(a*a+b*b), fmt.Sprintf("N(z)=a^2+b^2=%d^2+%d^2=%d.", a, b, a*a+b*b), f)
 	case 2:
 		a, b, c, d := w19N(1, 9), w19N(1, 9), w19N(1, 9), w19N(1, 9)
@@ -196,14 +196,14 @@ func w19GaussNorm(o int) generator.Problem {
 		w19I(f, "c", c)
 		w19I(f, "d", d)
 		ans := (a*a + b*b) * (c*c + d*d)
-		return w19P(o, fmt.Sprintf("What is N((%d+%di)(%d+%di))? (enter an integer)", a, b, c, d),
-			strconv.Itoa(ans), "The norm is multiplicative, so multiply the two norms.", f)
+		return w19P(o, fmt.Sprintf("Qual é N((%d+%di)(%d+%di))? (digite um inteiro)", a, b, c, d),
+			strconv.Itoa(ans), "A norma é multiplicativa, então multiplique as duas normas.", f)
 	default:
 		a, b := w19N(1, 12), w19N(1, 12)
 		w19I(f, "a", a)
 		w19I(f, "b", b)
-		return w19P(o, fmt.Sprintf("What is N(z)+N(conj z) for z = %d+%di? (enter an integer)", a, b),
-			strconv.Itoa(2*(a*a+b*b)), "Conjugation preserves the norm, so the sum is twice the norm.", f)
+		return w19P(o, fmt.Sprintf("Qual é N(z)+N(conj z) para z = %d+%di? (digite um inteiro)", a, b),
+			strconv.Itoa(2*(a*a+b*b)), "A conjugação preserva a norma, então a soma é o dobro da norma.", f)
 	}
 }
 
@@ -218,14 +218,14 @@ func w19GaussUnits(o int) generator.Problem {
 	im := [4]int{b, a, -b, -a}
 	switch o {
 	case 1:
-		return w19P(o, fmt.Sprintf("For z = %d+%di, what is the real part of i^%d z? (enter an integer)", a, b, k),
-			strconv.Itoa(re[k]), "Multiplication by i is a quarter turn, so apply it k times.", f)
+		return w19P(o, fmt.Sprintf("Para z = %d+%di, qual é a parte real de i^%d z? (digite um inteiro)", a, b, k),
+			strconv.Itoa(re[k]), "A multiplicação por i é um quarto de volta, então aplique-a k vezes.", f)
 	case 2:
-		return w19P(o, fmt.Sprintf("For z = %d+%di, what is the imaginary part of i^%d z? (enter an integer)", a, b, k),
-			strconv.Itoa(im[k]), "Track the coordinates through k quarter turns.", f)
+		return w19P(o, fmt.Sprintf("Para z = %d+%di, qual é a parte imaginária de i^%d z? (digite um inteiro)", a, b, k),
+			strconv.Itoa(im[k]), "Acompanhe as coordenadas ao longo de k quartos de volta.", f)
 	default:
-		return w19P(o, fmt.Sprintf("What is the norm of i^%d(%d+%di)? (enter an integer)", k, a, b),
-			strconv.Itoa(a*a+b*b), "A unit has norm one, so multiplication by it preserves the norm.", f)
+		return w19P(o, fmt.Sprintf("Qual é a norma de i^%d(%d+%di)? (digite um inteiro)", k, a, b),
+			strconv.Itoa(a*a+b*b), "Uma unidade tem norma um, então a multiplicação por ela preserva a norma.", f)
 	}
 }
 
@@ -238,8 +238,8 @@ func w19GaussDivision(o int) generator.Problem {
 		w19I(f, "n", n)
 		w19I(f, "a", a)
 		q := int(math.Round(float64(a) / float64(n)))
-		return w19P(o, fmt.Sprintf("Round %d/%d to the nearest integer. (enter an integer)", a, n),
-			strconv.Itoa(q), "Gaussian division rounds both coordinates to the nearest integer.", f)
+		return w19P(o, fmt.Sprintf("Arredonde %d/%d para o inteiro mais próximo. (digite um número inteiro)", a, n),
+			strconv.Itoa(q), "A divisão gaussiana arredonda ambas as coordenadas para o inteiro mais próximo.", f)
 	case 2:
 		n := w19N(2, 9)
 		a, b := w19N(-20, 20), w19N(-20, 20)
@@ -248,13 +248,13 @@ func w19GaussDivision(o int) generator.Problem {
 		w19I(f, "b", b)
 		q := int(math.Round(float64(a) / float64(n)))
 		rem := (a-q*n)*(a-q*n) + b*b
-		return w19P(o, fmt.Sprintf("After rounding the quotient of %d+%di by %d, what is N(remainder)? (enter an integer)", a, b, n),
-			strconv.Itoa(rem), "The remainder is z minus the rounded quotient times the divisor.", f)
+		return w19P(o, fmt.Sprintf("Após arredondar o quociente de %d+%di por %d, qual é N(resto)? (digite um número inteiro)", a, b, n),
+			strconv.Itoa(rem), "O resto é z menos o quociente arredondado vezes o divisor.", f)
 	default:
 		n := w19N(2, 40)
 		w19I(f, "n", n)
-		return w19P(o, fmt.Sprintf("For a divisor of norm %d, what is the largest integer bound on N(remainder)? (enter an integer)", n),
-			strconv.Itoa(n/2), "The Gaussian remainder satisfies N(r) <= N(w)/2.", f)
+		return w19P(o, fmt.Sprintf("Para um divisor de norma %d, qual é a maior cota inteira para N(resto)? (digite um número inteiro)", n),
+			strconv.Itoa(n/2), "O resto gaussiano satisfaz N(r) <= N(w)/2.", f)
 	}
 }
 
@@ -265,13 +265,13 @@ func w19GaussGCD(o int) generator.Problem {
 		a, b := w19N(1, 12), w19N(1, 12)
 		w19I(f, "a", a)
 		w19I(f, "b", b)
-		return w19P(o, fmt.Sprintf("What is the norm of gcd(%d+%di, i(%d+%di))? (enter an integer)", a, b, a, b),
-			strconv.Itoa(a*a+b*b), "z and iz are associates, so the gcd is z up to a unit.", f)
+		return w19P(o, fmt.Sprintf("Qual é a norma de mdc(%d+%di, i(%d+%di))? (digite um número inteiro)", a, b, a, b),
+			strconv.Itoa(a*a+b*b), "z e iz são associados, então o mdc é z a menos de uma unidade.", f)
 	case 2:
 		p := w19Prime(3, 3, 199, false)
 		w19I(f, "p", p)
-		return w19P(o, fmt.Sprintf("What is the norm of gcd(%d, %d(1+i))? (enter an integer)", p, p),
-			strconv.Itoa(p*p), "A prime 3 mod 4 is a Gaussian prime, so it is the gcd.", f)
+		return w19P(o, fmt.Sprintf("Qual é a norma de mdc(%d, %d(1+i))? (digite um número inteiro)", p, p),
+			strconv.Itoa(p*p), "Um primo 3 mod 4 é um primo gaussiano, então ele é o mdc.", f)
 	default:
 		a, b := w19N(1, 12), w19N(1, 12)
 		for w19GCD(a, b) != 1 {
@@ -279,8 +279,8 @@ func w19GaussGCD(o int) generator.Problem {
 		}
 		w19I(f, "a", a)
 		w19I(f, "b", b)
-		return w19P(o, fmt.Sprintf("What is the norm of gcd(%d+%di, %d-%di)? (enter an integer)", a, b, a, b),
-			"1", "Coprime coordinates make the two conjugates coprime, so the gcd is a unit of norm one.", f)
+		return w19P(o, fmt.Sprintf("Qual é a norma de mdc(%d+%di, %d-%di)? (digite um número inteiro)", a, b, a, b),
+			"1", "Coordenadas coprimas tornam os dois conjugados coprimos, então o mdc é uma unidade de norma um.", f)
 	}
 }
 
@@ -306,8 +306,8 @@ func w19GaussPrimes(o int) generator.Problem {
 				count++
 			}
 		}
-		return w19P(o, fmt.Sprintf("How many primes congruent to 3 mod 4 are at most %d? (enter an integer)", n),
-			strconv.Itoa(count), "Count the primes p <= n with p = 3 mod 4.", f)
+		return w19P(o, fmt.Sprintf("Quantos primos congruentes a 3 mod 4 são no máximo %d? (digite um número inteiro)", n),
+			strconv.Itoa(count), "Conte os primos p <= n com p = 3 mod 4.", f)
 	case 2:
 		p := w19Prime(0, 5, 200, false)
 		w19I(f, "p", p)
@@ -315,13 +315,13 @@ func w19GaussPrimes(o int) generator.Problem {
 		if p%4 == 1 {
 			split = 1
 		}
-		return w19P(o, fmt.Sprintf("Does the prime %d split in the Gaussian integers? (enter 1 for yes, 0 for no)", p),
-			strconv.Itoa(split), "A prime splits exactly when it is 1 mod 4.", f)
+		return w19P(o, fmt.Sprintf("O primo %d se decompõe nos inteiros gaussianos? (digite 1 para sim, 0 para não)", p),
+			strconv.Itoa(split), "Um primo se decompõe exatamente quando é 1 mod 4.", f)
 	default:
 		p := w19Prime(1, 5, 200, false)
 		w19I(f, "p", p)
-		return w19P(o, fmt.Sprintf("Each Gaussian prime over %d has what norm? (enter an integer)", p),
-			strconv.Itoa(p), "The two conjugate factors of a split prime both have norm p.", f)
+		return w19P(o, fmt.Sprintf("Cada primo gaussiano sobre %d tem qual norma? (digite um número inteiro)", p),
+			strconv.Itoa(p), "Os dois fatores conjugados de um primo que se decompõe têm ambos norma p.", f)
 	}
 }
 
@@ -332,18 +332,18 @@ func w19GaussTwoSquares(o int) generator.Problem {
 		n := w19N(1, 200)
 		w19I(f, "n", n)
 		one, three := w19DivisorCounts(n)
-		return w19P(o, fmt.Sprintf("What is r2(%d), the number of signed ordered representations as a sum of two squares? (enter an integer)", n),
-			strconv.Itoa(4*(one-three)), "r2(n) is four times the excess of divisors 1 mod 4 over divisors 3 mod 4.", f)
+		return w19P(o, fmt.Sprintf("Qual é r2(%d), o número de representações ordenadas com sinal como soma de dois quadrados? (digite um número inteiro)", n),
+			strconv.Itoa(4*(one-three)), "r2(n) é quatro vezes o excesso dos divisores 1 mod 4 sobre os divisores 3 mod 4.", f)
 	case 2:
 		n := w19N(1, 200)
 		w19I(f, "n", n)
-		return w19P(o, fmt.Sprintf("What is the smallest number of squares needed to write %d? (enter an integer)", n),
-			strconv.Itoa(w19MinSquares(n)), "Check one, two and three squares, then use Lagrange's four-square theorem.", f)
+		return w19P(o, fmt.Sprintf("Qual é o menor número de quadrados necessário para escrever %d? (digite um número inteiro)", n),
+			strconv.Itoa(w19MinSquares(n)), "Verifique um, dois e três quadrados, depois use o teorema dos quatro quadrados de Lagrange.", f)
 	default:
 		p := w19Prime(1, 5, 150, false)
 		w19I(f, "p", p)
-		return w19P(o, fmt.Sprintf("How many signed ordered representations of %d as a sum of two squares are there? (enter an integer)", p),
-			"8", "A split prime has one unordered positive representation, giving eight signed ordered ones.", f)
+		return w19P(o, fmt.Sprintf("Quantas representações ordenadas com sinal de %d como soma de dois quadrados existem? (digite um número inteiro)", p),
+			"8", "Um primo que se decompõe tem uma representação positiva não ordenada, dando oito ordenadas com sinal.", f)
 	}
 }
 
@@ -354,14 +354,14 @@ func w19GaussAssociates(o int) generator.Problem {
 	w19I(f, "b", b)
 	switch o {
 	case 1:
-		return w19P(o, fmt.Sprintf("How many associates does %d+%di have? (enter an integer)", a, b),
-			"4", "The four units give four associates.", f)
+		return w19P(o, fmt.Sprintf("Quantos associados %d+%di tem? (digite um número inteiro)", a, b),
+			"4", "As quatro unidades dão quatro associados.", f)
 	case 2:
-		return w19P(o, fmt.Sprintf("What is the norm of every associate of %d+%di? (enter an integer)", a, b),
-			strconv.Itoa(a*a+b*b), "Units have norm one, so associates share the norm.", f)
+		return w19P(o, fmt.Sprintf("Qual é a norma de cada associado de %d+%di? (digite um número inteiro)", a, b),
+			strconv.Itoa(a*a+b*b), "As unidades têm norma um, então os associados compartilham a norma.", f)
 	default:
-		return w19P(o, fmt.Sprintf("What is the real part of (1+i)(%d+%di)? (enter an integer)", a, b),
-			strconv.Itoa(a-b), "Multiply out and collect the real part.", f)
+		return w19P(o, fmt.Sprintf("Qual é a parte real de (1+i)(%d+%di)? (digite um número inteiro)", a, b),
+			strconv.Itoa(a-b), "Multiplique e colete a parte real.", f)
 	}
 }
 
@@ -372,23 +372,23 @@ func w19GaussPythagorean(o int) generator.Problem {
 	w19I(f, "b", b)
 	switch o {
 	case 1:
-		return w19P(o, fmt.Sprintf("The square of %d+%di gives a Pythagorean triple. What is its hypotenuse? (enter an integer)", a, b),
-			strconv.Itoa(a*a+b*b), "The hypotenuse is N(a+bi).", f)
+		return w19P(o, fmt.Sprintf("O quadrado de %d+%di dá um terno pitagórico. Qual é a sua hipotenusa? (digite um número inteiro)", a, b),
+			strconv.Itoa(a*a+b*b), "A hipotenusa é N(a+bi).", f)
 	case 2:
 		leg := a*a - b*b
 		if leg < 0 {
 			leg = -leg
 		}
-		return w19P(o, fmt.Sprintf("The square of %d+%di gives a Pythagorean triple. What is the absolute difference of the legs? (enter an integer)", a, b),
-			strconv.Itoa(leg), "One leg is |a^2-b^2| and the other is 2ab.", f)
+		return w19P(o, fmt.Sprintf("O quadrado de %d+%di dá um terno pitagórico. Qual é a diferença absoluta dos catetos? (digite um número inteiro)", a, b),
+			strconv.Itoa(leg), "Um cateto é |a^2-b^2| e o outro é 2ab.", f)
 	default:
 		leg := a*a - b*b
 		if leg < 0 {
 			leg = -leg
 		}
 		perim := a*a + b*b + leg + 2*a*b
-		return w19P(o, fmt.Sprintf("What is the perimeter of the triple from squaring %d+%di? (enter an integer)", a, b),
-			strconv.Itoa(perim), "Add the two legs and the hypotenuse.", f)
+		return w19P(o, fmt.Sprintf("Qual é o perímetro do terno obtido ao elevar %d+%di ao quadrado? (digite um número inteiro)", a, b),
+			strconv.Itoa(perim), "Some os dois catetos e a hipotenusa.", f)
 	}
 }
 
@@ -398,19 +398,19 @@ func w19GaussTheta(o int) generator.Problem {
 	case 1:
 		k := w19N(1, 40)
 		w19I(f, "k", k)
-		return w19P(o, fmt.Sprintf("How many terms of the theta series have |n| <= %d? (enter an integer)", k),
-			strconv.Itoa(2*k+1), "The indices run from -k to k inclusive.", f)
+		return w19P(o, fmt.Sprintf("Quantos termos da série teta têm |n| <= %d? (digite um número inteiro)", k),
+			strconv.Itoa(2*k+1), "Os índices vão de -k a k, inclusive.", f)
 	case 2:
 		n := w19N(1, 15)
 		w19I(f, "n", n)
-		return w19P(o, fmt.Sprintf("Which exponent of q does the term q^(n^2) carry when n = %d? (enter an integer)", n),
-			strconv.Itoa(n*n), "The theta series sums q^{n^2}.", f)
+		return w19P(o, fmt.Sprintf("Qual expoente de q o termo q^(n^2) carrega quando n = %d? (digite um número inteiro)", n),
+			strconv.Itoa(n*n), "A série teta soma q^{n^2}.", f)
 	default:
 		n := w19N(1, 200)
 		w19I(f, "n", n)
 		one, three := w19DivisorCounts(n)
-		return w19P(o, fmt.Sprintf("What is the coefficient of q^%d in the square-lattice theta series? (enter an integer)", n),
-			strconv.Itoa(4*(one-three)), "The coefficient is r2(n), computed from divisors modulo four.", f)
+		return w19P(o, fmt.Sprintf("Qual é o coeficiente de q^%d na série teta da rede quadrada? (digite um número inteiro)", n),
+			strconv.Itoa(4*(one-three)), "O coeficiente é r2(n), calculado a partir dos divisores módulo quatro.", f)
 	}
 }
 
@@ -425,16 +425,16 @@ func w19GaussEisenstein(o int) generator.Problem {
 	switch o {
 	case 1:
 		n := a*a - a*b + b*b
-		return w19P(o, fmt.Sprintf("What is the norm of %d+%dω in the Eisenstein integers? (enter an integer)", a, b),
-			strconv.Itoa(n), "The norm is a^2-ab+b^2.", f)
+		return w19P(o, fmt.Sprintf("Qual é a norma de %d+%dω nos inteiros de Eisenstein? (digite um número inteiro)", a, b),
+			strconv.Itoa(n), "A norma é a^2-ab+b^2.", f)
 	case 2:
-		return w19P(o, fmt.Sprintf("How many units does the Eisenstein ring have? (enter an integer) [a=%d, b=%d]", a, b),
-			"6", "The six units are the sixth roots of unity.", f)
+		return w19P(o, fmt.Sprintf("Quantas unidades tem o anel de Eisenstein? (digite um número inteiro) [a=%d, b=%d]", a, b),
+			"6", "As seis unidades são as raízes sextas da unidade.", f)
 	default:
 		aa := w19N(1, 15)
 		w19I(f, "aa", aa)
-		return w19P(o, fmt.Sprintf("What is the norm of %d+%dω? (enter an integer)", aa, aa),
-			strconv.Itoa(aa*aa), "Substitute a=b in a^2-ab+b^2.", f)
+		return w19P(o, fmt.Sprintf("Qual é a norma de %d+%dω? (digite um número inteiro)", aa, aa),
+			strconv.Itoa(aa*aa), "Substitua a=b em a^2-ab+b^2.", f)
 	}
 }
 
@@ -449,14 +449,14 @@ func w19GeomRotation(o int) generator.Problem {
 	im := [5]int{b, a, -b, -a, b}
 	switch o {
 	case 1:
-		return w19P(o, fmt.Sprintf("What is the real part of i^%d(%d+%di)? (enter an integer)", k, a, b),
-			strconv.Itoa(re[k]), "Each factor of i is a quarter turn.", f)
+		return w19P(o, fmt.Sprintf("Qual é a parte real de i^%d(%d+%di)? (digite um número inteiro)", k, a, b),
+			strconv.Itoa(re[k]), "Cada fator de i é um quarto de volta.", f)
 	case 2:
-		return w19P(o, fmt.Sprintf("What is the imaginary part of i^%d(%d+%di)? (enter an integer)", k, a, b),
-			strconv.Itoa(im[k]), "Track the coordinates through k quarter turns.", f)
+		return w19P(o, fmt.Sprintf("Qual é a parte imaginária de i^%d(%d+%di)? (digite um número inteiro)", k, a, b),
+			strconv.Itoa(im[k]), "Acompanhe as coordenadas ao longo de k quartos de volta.", f)
 	default:
-		return w19P(o, fmt.Sprintf("After %d quarter turns, what is the real part of the image of %d+%di? (enter an integer)", k, a, b),
-			strconv.Itoa(re[k]), "Four turns restore the point, so reduce k modulo four.", f)
+		return w19P(o, fmt.Sprintf("Após %d quartos de volta, qual é a parte real da imagem de %d+%di? (digite um número inteiro)", k, a, b),
+			strconv.Itoa(re[k]), "Quatro voltas restauram o ponto, então reduza k módulo quatro.", f)
 	}
 }
 
@@ -477,15 +477,15 @@ func w19GeomArea(o int) generator.Problem {
 		if det < 0 {
 			det = -det
 		}
-		return w19P(o, fmt.Sprintf("What is twice the area of the triangle with vertices (%d,%d), (%d,%d), (%d,%d)? (enter an integer)", a, b, c, d, e, g),
-			strconv.Itoa(det), "Twice the area is the absolute determinant of the two edge vectors.", f)
+		return w19P(o, fmt.Sprintf("Qual é o dobro da área do triângulo com vértices (%d,%d), (%d,%d), (%d,%d)? (digite um número inteiro)", a, b, c, d, e, g),
+			strconv.Itoa(det), "O dobro da área é o determinante em valor absoluto dos dois vetores das arestas.", f)
 	case 2:
 		p := 2 * w19N(1, 8)
 		q := w19N(1, 10)
 		w19I(f, "p", p)
 		w19I(f, "q", q)
-		return w19P(o, fmt.Sprintf("A right triangle has legs %d and %d. What is its area? (enter an integer)", p, q),
-			strconv.Itoa(p*q/2), "The area is half the product of the legs.", f)
+		return w19P(o, fmt.Sprintf("Um triângulo retângulo tem catetos %d e %d. Qual é a sua área? (digite um número inteiro)", p, q),
+			strconv.Itoa(p*q/2), "A área é metade do produto dos catetos.", f)
 	default:
 		a, b := w19N(-5, 5), w19N(-5, 5)
 		c, d := w19N(-5, 5), w19N(-5, 5)
@@ -496,8 +496,8 @@ func w19GeomArea(o int) generator.Problem {
 		w19I(f, "d", d)
 		w19I(f, "e", e)
 		w19I(f, "f", g)
-		return w19P(o, fmt.Sprintf("What is twice the area of the triangle with vertices (%d,%d), (%d,%d), (%d,%d)? (enter an integer)", a, b, c, d, e, g),
-			"0", "The third point lies on the line through the first two, so the points are collinear.", f)
+		return w19P(o, fmt.Sprintf("Qual é o dobro da área do triângulo com vértices (%d,%d), (%d,%d), (%d,%d)? (digite um número inteiro)", a, b, c, d, e, g),
+			"0", "O terceiro ponto está sobre a reta que passa pelos dois primeiros, então os pontos são colineares.", f)
 	}
 }
 
@@ -511,8 +511,8 @@ func w19GeomCircle(o int) generator.Problem {
 		w19I(f, "b", b)
 		w19I(f, "c", c)
 		w19I(f, "d", d)
-		return w19P(o, fmt.Sprintf("What is the squared radius of the circle centred at (%d,%d) through (%d,%d)? (enter an integer)", a, b, c, d),
-			strconv.Itoa((c-a)*(c-a)+(d-b)*(d-b)), "The squared radius is the squared distance to the centre.", f)
+		return w19P(o, fmt.Sprintf("Qual é o raio ao quadrado da circunferência de centro em (%d,%d) que passa por (%d,%d)? (digite um número inteiro)", a, b, c, d),
+			strconv.Itoa((c-a)*(c-a)+(d-b)*(d-b)), "O raio ao quadrado é a distância ao quadrado até o centro.", f)
 	case 2:
 		p, q := w19N(-8, 8), w19N(-8, 8)
 		r, s := w19N(-8, 8), w19N(-8, 8)
@@ -520,8 +520,8 @@ func w19GeomCircle(o int) generator.Problem {
 		w19I(f, "q", q)
 		w19I(f, "r", r)
 		w19I(f, "s", s)
-		return w19P(o, fmt.Sprintf("A diameter has endpoints (%d,%d) and (%d,%d). What is twice the real coordinate of the centre? (enter an integer)", p, q, r, s),
-			strconv.Itoa(p+r), "The centre is the midpoint, so its real coordinate is (p+r)/2.", f)
+		return w19P(o, fmt.Sprintf("Um diâmetro tem extremidades (%d,%d) e (%d,%d). Qual é o dobro da coordenada real do centro? (digite um número inteiro)", p, q, r, s),
+			strconv.Itoa(p+r), "O centro é o ponto médio, então sua coordenada real é (p+r)/2.", f)
 	default:
 		a, b := w19N(-8, 8), w19N(-8, 8)
 		c, d := w19N(-8, 8), w19N(-8, 8)
@@ -529,8 +529,8 @@ func w19GeomCircle(o int) generator.Problem {
 		w19I(f, "b", b)
 		w19I(f, "c", c)
 		w19I(f, "d", d)
-		return w19P(o, fmt.Sprintf("What is |z-c|^2 for z = (%d,%d) and c = (%d,%d)? (enter an integer)", c, d, a, b),
-			strconv.Itoa((c-a)*(c-a)+(d-b)*(d-b)), "Square the coordinate differences and add.", f)
+		return w19P(o, fmt.Sprintf("Qual é |z-c|^2 para z = (%d,%d) e c = (%d,%d)? (digite um número inteiro)", c, d, a, b),
+			strconv.Itoa((c-a)*(c-a)+(d-b)*(d-b)), "Eleve ao quadrado as diferenças das coordenadas e some.", f)
 	}
 }
 
@@ -541,14 +541,14 @@ func w19GeomReflection(o int) generator.Problem {
 	w19I(f, "b", b)
 	switch o {
 	case 1:
-		return w19P(o, fmt.Sprintf("What is the imaginary part of the reflection of %d+%di in the real axis? (enter an integer)", a, b),
-			strconv.Itoa(-b), "Reflection in the real axis conjugates the point.", f)
+		return w19P(o, fmt.Sprintf("Qual é a parte imaginária da reflexão de %d+%di em relação ao eixo real? (digite um número inteiro)", a, b),
+			strconv.Itoa(-b), "A reflexão em relação ao eixo real conjuga o ponto.", f)
 	case 2:
-		return w19P(o, fmt.Sprintf("What is the real part of the reflection of %d+%di in the imaginary axis? (enter an integer)", a, b),
-			strconv.Itoa(-a), "Reflection in the imaginary axis sends z to -conj(z).", f)
+		return w19P(o, fmt.Sprintf("Qual é a parte real da reflexão de %d+%di em relação ao eixo imaginário? (digite um número inteiro)", a, b),
+			strconv.Itoa(-a), "A reflexão em relação ao eixo imaginário leva z a -conj(z).", f)
 	default:
-		return w19P(o, fmt.Sprintf("What is the real part of the reflection of %d+%di in the line y=x? (enter an integer)", a, b),
-			strconv.Itoa(b), "Reflection in y=x swaps the coordinates.", f)
+		return w19P(o, fmt.Sprintf("Qual é a parte real da reflexão de %d+%di em relação à reta y=x? (digite um número inteiro)", a, b),
+			strconv.Itoa(b), "A reflexão em y=x troca as coordenadas.", f)
 	}
 }
 
@@ -561,19 +561,19 @@ func w19GeomSpiral(o int) generator.Problem {
 		w19I(f, "p", p)
 		w19I(f, "q", q)
 		w19I(f, "k", k)
-		return w19P(o, fmt.Sprintf("The segment from 0 to %d+%di is multiplied by %di. What is the scale factor? (enter an integer)", p, q, k),
-			strconv.Itoa(k), "Multiplication by ki scales by |k|.", f)
+		return w19P(o, fmt.Sprintf("O segmento de 0 a %d+%di é multiplicado por %di. Qual é o fator de escala? (digite um número inteiro)", p, q, k),
+			strconv.Itoa(k), "A multiplicação por ki escala por |k|.", f)
 	case 2:
 		k := w19N(1, 15)
 		w19I(f, "k", k)
-		return w19P(o, fmt.Sprintf("Multiplication by %di turns the plane by how many degrees? (enter an integer)", k),
-			strconv.Itoa(90*k), "Each factor of i is a quarter turn, so k factors give 90k degrees.", f)
+		return w19P(o, fmt.Sprintf("A multiplicação por %di gira o plano em quantos graus? (digite um número inteiro)", k),
+			strconv.Itoa(90*k), "Cada fator de i é um quarto de volta, então k fatores dão 90k graus.", f)
 	default:
 		k1, k2 := w19N(1, 4), w19N(1, 4)
 		w19I(f, "k1", k1)
 		w19I(f, "k2", k2)
-		return w19P(o, fmt.Sprintf("A spiral of scale %d is followed by one of scale %d. What is the scale of the composition? (enter an integer)", k1, k2),
-			strconv.Itoa(k1*k2), "Composing similarities multiplies their scale factors.", f)
+		return w19P(o, fmt.Sprintf("Uma espiral de escala %d é seguida por uma de escala %d. Qual é a escala da composição? (digite um número inteiro)", k1, k2),
+			strconv.Itoa(k1*k2), "Compor semelhanças multiplica seus fatores de escala.", f)
 	}
 }
 
@@ -584,14 +584,14 @@ func w19GeomPtolemy(o int) generator.Problem {
 	w19I(f, "q", q)
 	switch o {
 	case 1:
-		return w19P(o, fmt.Sprintf("A rectangle has sides %d and %d. What is the product of its diagonals? (enter an integer)", p, q),
-			strconv.Itoa(p*p+q*q), "Each diagonal has squared length p^2+q^2, so the product is that value.", f)
+		return w19P(o, fmt.Sprintf("Um retângulo tem lados %d e %d. Qual é o produto de suas diagonais? (digite um número inteiro)", p, q),
+			strconv.Itoa(p*p+q*q), "Cada diagonal tem comprimento ao quadrado p^2+q^2, então o produto é esse valor.", f)
 	case 2:
-		return w19P(o, fmt.Sprintf("A rectangle has sides %d and %d. What is AB*CD + BC*DA in Ptolemy's inequality? (enter an integer)", p, q),
-			strconv.Itoa(2*p*q), "The two adjacent products are each pq.", f)
+		return w19P(o, fmt.Sprintf("Um retângulo tem lados %d e %d. Qual é AB*CD + BC*DA na desigualdade de Ptolomeu? (digite um número inteiro)", p, q),
+			strconv.Itoa(2*p*q), "Os dois produtos adjacentes são ambos pq.", f)
 	default:
-		return w19P(o, fmt.Sprintf("For the same rectangle with sides %d and %d, what is the difference between the two sides of Ptolemy's relation? (enter an integer)", p, q),
-			strconv.Itoa((p-q)*(p-q)), "The equality gap is the squared difference of the sides.", f)
+		return w19P(o, fmt.Sprintf("Para o mesmo retângulo de lados %d e %d, qual é a diferença entre os dois lados da relação de Ptolomeu? (insira um número inteiro)", p, q),
+			strconv.Itoa((p-q)*(p-q)), "A diferença de igualdade é a diferença dos quadrados dos lados.", f)
 	}
 }
 
@@ -602,8 +602,8 @@ func w19GeomTriangle(o int) generator.Problem {
 		a, b := w19N(1, 20), w19N(1, 20)
 		w19I(f, "a", a)
 		w19I(f, "b", b)
-		return w19P(o, fmt.Sprintf("For z = %d and w = %di, what is |z|+|w|? (enter an integer)", a, b),
-			strconv.Itoa(a+b), "The moduli are the two positive coordinates.", f)
+		return w19P(o, fmt.Sprintf("Para z = %d e w = %di, qual é |z|+|w|? (insira um número inteiro)", a, b),
+			strconv.Itoa(a+b), "Os módulos são as duas coordenadas positivas.", f)
 	case 2:
 		a, b := w19N(1, 10), w19N(1, 10)
 		c, d := w19N(1, 10), w19N(1, 10)
@@ -611,14 +611,14 @@ func w19GeomTriangle(o int) generator.Problem {
 		w19I(f, "b", b)
 		w19I(f, "c", c)
 		w19I(f, "d", d)
-		return w19P(o, fmt.Sprintf("For z = %d+%di and w = %d+%di, what is |z+w|^2? (enter an integer)", a, b, c, d),
-			strconv.Itoa((a+c)*(a+c)+(b+d)*(b+d)), "Add the coordinates, then square and add.", f)
+		return w19P(o, fmt.Sprintf("Para z = %d+%di e w = %d+%di, qual é |z+w|^2? (insira um número inteiro)", a, b, c, d),
+			strconv.Itoa((a+c)*(a+c)+(b+d)*(b+d)), "Some as coordenadas, depois eleve ao quadrado e some.", f)
 	default:
 		a, b := w19N(1, 12), w19N(1, 12)
 		w19I(f, "a", a)
 		w19I(f, "b", b)
-		return w19P(o, fmt.Sprintf("For z = %d+%di, what is |z|^2? (enter an integer)", a, b),
-			strconv.Itoa(a*a+b*b), "The squared modulus is the sum of the squared parts.", f)
+		return w19P(o, fmt.Sprintf("Para z = %d+%di, qual é |z|^2? (insira um número inteiro)", a, b),
+			strconv.Itoa(a*a+b*b), "O módulo ao quadrado é a soma dos quadrados das partes.", f)
 	}
 }
 
@@ -634,14 +634,14 @@ func w19GeomCentroid(o int) generator.Problem {
 	w19I(f, "f", g)
 	switch o {
 	case 1:
-		return w19P(o, fmt.Sprintf("What is three times the real coordinate of the centroid of (%d,%d), (%d,%d), (%d,%d)? (enter an integer)", a, b, c, d, e, g),
-			strconv.Itoa(a+c+e), "The centroid averages the coordinates, so three times it is their sum.", f)
+		return w19P(o, fmt.Sprintf("Qual é o triplo da coordenada real do baricentro de (%d,%d), (%d,%d), (%d,%d)? (insira um número inteiro)", a, b, c, d, e, g),
+			strconv.Itoa(a+c+e), "O baricentro faz a média das coordenadas, então o triplo dele é a soma delas.", f)
 	case 2:
-		return w19P(o, fmt.Sprintf("What is three times the imaginary coordinate of the centroid of (%d,%d), (%d,%d), (%d,%d)? (enter an integer)", a, b, c, d, e, g),
-			strconv.Itoa(b+d+g), "Average the imaginary coordinates and multiply by three.", f)
+		return w19P(o, fmt.Sprintf("Qual é o triplo da coordenada imaginária do baricentro de (%d,%d), (%d,%d), (%d,%d)? (insira um número inteiro)", a, b, c, d, e, g),
+			strconv.Itoa(b+d+g), "Faça a média das coordenadas imaginárias e multiplique por três.", f)
 	default:
-		return w19P(o, fmt.Sprintf("What is the sum of the real coordinates of the vertices (%d,%d), (%d,%d), (%d,%d)? (enter an integer)", a, b, c, d, e, g),
-			strconv.Itoa(a+c+e), "Sum the real parts before dividing.", f)
+		return w19P(o, fmt.Sprintf("Qual é a soma das coordenadas reais dos vértices (%d,%d), (%d,%d), (%d,%d)? (insira um número inteiro)", a, b, c, d, e, g),
+			strconv.Itoa(a+c+e), "Some as partes reais antes de dividir.", f)
 	}
 }
 
@@ -655,8 +655,8 @@ func w19GeomPerpendicular(o int) generator.Problem {
 		w19I(f, "b", b)
 		w19I(f, "c", c)
 		w19I(f, "d", d)
-		return w19P(o, fmt.Sprintf("What is the dot product of (%d,%d) and (%d,%d)? (enter an integer)", a, b, c, d),
-			strconv.Itoa(a*c+b*d), "The dot product is ac+bd.", f)
+		return w19P(o, fmt.Sprintf("Qual é o produto escalar de (%d,%d) e (%d,%d)? (insira um número inteiro)", a, b, c, d),
+			strconv.Itoa(a*c+b*d), "O produto escalar é ac+bd.", f)
 	case 2:
 		a, b := w19N(1, 10), w19N(1, 10)
 		c, d := w19N(1, 10), w19N(1, 10)
@@ -664,14 +664,14 @@ func w19GeomPerpendicular(o int) generator.Problem {
 		w19I(f, "b", b)
 		w19I(f, "c", c)
 		w19I(f, "d", d)
-		return w19P(o, fmt.Sprintf("What is the determinant of (%d,%d) and (%d,%d)? (enter an integer)", a, b, c, d),
-			strconv.Itoa(a*d-b*c), "The determinant is ad-bc.", f)
+		return w19P(o, fmt.Sprintf("Qual é o determinante de (%d,%d) e (%d,%d)? (insira um número inteiro)", a, b, c, d),
+			strconv.Itoa(a*d-b*c), "O determinante é ad-bc.", f)
 	default:
 		p, q := w19N(1, 12), w19N(1, 12)
 		w19I(f, "p", p)
 		w19I(f, "q", q)
-		return w19P(o, fmt.Sprintf("How many right angles does a %d by %d rectangle have? (enter an integer)", p, q),
-			"4", "Every rectangle has four right angles.", f)
+		return w19P(o, fmt.Sprintf("Quantos ângulos retos tem um retângulo de %d por %d? (insira um número inteiro)", p, q),
+			"4", "Todo retângulo tem quatro ângulos retos.", f)
 	}
 }
 
@@ -681,8 +681,8 @@ func w19GeomLattice(o int) generator.Problem {
 	case 1:
 		n := w19N(1, 30)
 		w19I(f, "n", n)
-		return w19P(o, fmt.Sprintf("How many lattice points lie in the closed square [0,%d] x [0,%d]? (enter an integer)", n, n),
-			strconv.Itoa((n+1)*(n+1)), "Each axis has n+1 integer coordinates.", f)
+		return w19P(o, fmt.Sprintf("Quantos pontos da rede pertencem ao quadrado fechado [0,%d] x [0,%d]? (insira um número inteiro)", n, n),
+			strconv.Itoa((n+1)*(n+1)), "Cada eixo tem n+1 coordenadas inteiras.", f)
 	case 2:
 		a, b := w19N(0, 12), w19N(0, 12)
 		c, d := w19N(0, 12), w19N(0, 12)
@@ -690,13 +690,13 @@ func w19GeomLattice(o int) generator.Problem {
 		w19I(f, "b", b)
 		w19I(f, "c", c)
 		w19I(f, "d", d)
-		return w19P(o, fmt.Sprintf("What is the squared distance between (%d,%d) and (%d,%d)? (enter an integer)", a, b, c, d),
-			strconv.Itoa((c-a)*(c-a)+(d-b)*(d-b)), "The squared distance is the norm of the difference.", f)
+		return w19P(o, fmt.Sprintf("Qual é a distância ao quadrado entre (%d,%d) e (%d,%d)? (insira um número inteiro)", a, b, c, d),
+			strconv.Itoa((c-a)*(c-a)+(d-b)*(d-b)), "A distância ao quadrado é a norma da diferença.", f)
 	default:
 		w, h := w19N(1, 15), w19N(1, 15)
 		w19I(f, "w", w)
 		w19I(f, "h", h)
-		return w19P(o, fmt.Sprintf("What is the area of the lattice rectangle [0,%d] x [0,%d]? (enter an integer)", w, h),
-			strconv.Itoa(w*h), "A lattice rectangle has integer area w*h.", f)
+		return w19P(o, fmt.Sprintf("Qual é a área do retângulo da rede [0,%d] x [0,%d]? (insira um número inteiro)", w, h),
+			strconv.Itoa(w*h), "Um retângulo da rede tem área inteira w*h.", f)
 	}
 }

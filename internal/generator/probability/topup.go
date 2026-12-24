@@ -19,27 +19,27 @@ func (g *geometricDistributionGen) Generate(ctx generator.GeneratorContext) gene
 		k := 1 + rand.Intn(5)
 		ans := math.Pow(1-p, float64(k-1)) * p
 		return generator.Problem{
-			Question:    fmt.Sprintf("A geometric random variable has success probability %s. What is P(X = %d)? (enter a decimal)", probDecimal4(p), k),
+			Question:    fmt.Sprintf("Uma variável aleatória geométrica tem probabilidade de sucesso %s. Qual é P(X = %d)? (insira um decimal)", probDecimal4(p), k),
 			Answer:      probDecimal4(ans),
-			Explanation: fmt.Sprintf("The first %d trials fail and the next succeeds: (%s)^%d times %s equals %s.", k-1, probDecimal4(1-p), k-1, probDecimal4(p), probDecimal4(ans)),
+			Explanation: fmt.Sprintf("Os primeiros %d ensaios falham e o seguinte tem sucesso: (%s)^%d vezes %s é igual a %s.", k-1, probDecimal4(1-p), k-1, probDecimal4(p), probDecimal4(ans)),
 			KPOrdinal:   o,
 			Facts:       map[string]string{"answer": probDecimal4(ans)},
 		}
 	case 2:
 		ans := 1 / p
 		return generator.Problem{
-			Question:    fmt.Sprintf("A geometric random variable has success probability %s. What is its mean? (enter a decimal)", probDecimal4(p)),
+			Question:    fmt.Sprintf("Uma variável aleatória geométrica tem probabilidade de sucesso %s. Qual é a sua média? (insira um decimal)", probDecimal4(p)),
 			Answer:      probDecimal4(ans),
-			Explanation: fmt.Sprintf("The mean of a geometric count is 1/p, so 1 divided by %s equals %s.", probDecimal4(p), probDecimal4(ans)),
+			Explanation: fmt.Sprintf("A média de uma contagem geométrica é 1/p, então 1 dividido por %s é igual a %s.", probDecimal4(p), probDecimal4(ans)),
 			KPOrdinal:   o,
 			Facts:       map[string]string{"answer": probDecimal4(ans)},
 		}
 	default:
 		ans := (1 - p) / (p * p)
 		return generator.Problem{
-			Question:    fmt.Sprintf("A geometric random variable has success probability %s. What is its variance? (enter a decimal)", probDecimal4(p)),
+			Question:    fmt.Sprintf("Uma variável aleatória geométrica tem probabilidade de sucesso %s. Qual é a sua variância? (insira um decimal)", probDecimal4(p)),
 			Answer:      probDecimal4(ans),
-			Explanation: fmt.Sprintf("The variance is (1-p)/p^2: %s divided by %s squared equals %s.", probDecimal4(1-p), probDecimal4(p), probDecimal4(ans)),
+			Explanation: fmt.Sprintf("A variância é (1-p)/p^2: %s dividido por %s ao quadrado é igual a %s.", probDecimal4(1-p), probDecimal4(p), probDecimal4(ans)),
 			KPOrdinal:   o,
 			Facts:       map[string]string{"answer": probDecimal4(ans)},
 		}
