@@ -27,9 +27,9 @@
             <circle stroke="#333333" fill="#333333" cx="67" cy="91.5" r="2"></circle>
             <circle stroke="#333333" fill="#333333" cx="236" cy="93.5" r="2"></circle>
             <text font-size="11" font-weight="normal" line-spacing="13" fill="#636363">
-                <tspan x="170.5" y="182">sin x &gt; k holds wherever the </tspan>
-                <tspan x="170.5" y="195">unit circle arc lies above the </tspan>
-                <tspan x="170.5" y="208">horizontal line y = k</tspan>
+                <tspan x="170.5" y="182">sen x &gt; k vale onde o arco do círculo unitário</tspan>
+                <tspan x="170.5" y="195">está acima da reta horizontal</tspan>
+                <tspan x="170.5" y="208">y = k</tspan>
             </text>
         </g>
     </g>

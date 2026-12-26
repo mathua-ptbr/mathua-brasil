@@ -165,7 +165,7 @@ describe('TimedQuizHost', () => {
   it('does not offer a start button when the gate is not due', async () => {
     vi.mocked(getTimedQuiz).mockResolvedValue({ ...summary, eligible_xp: 20, due: false })
     render(<TimedQuizHost />)
-    await screen.findByText(/Earn 130 more eligible XP/)
+    await screen.findByText(/Ganhe mais 130 XP elegível/)
     expect(screen.queryByRole('button', { name: 'Iniciar quiz cronometrado' })).toBeNull()
   })
 })

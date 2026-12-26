@@ -5,10 +5,10 @@
             <path d="M146.5,2.98013557 L146.935788,3.75486938 L151.435788,11.7548694 L151.680918,12.1906571 L150.809343,12.6809184 L150.564212,12.2451306 L147,5.908 L147,229 L146,229 L146,5.908 L142.435788,12.2451306 L142.190657,12.6809184 L141.319082,12.1906571 L141.564212,11.7548694 L146.064212,3.75486938 L146.5,2.98013557 Z" fill="#BEB8B7" fill-rule="nonzero"></path>
             <path d="M294.809343,188.319082 L295.245131,188.564212 L303.245131,193.064212 L304.019864,193.5 L303.245131,193.935788 L295.245131,198.435788 L294.809343,198.680918 L294.319082,197.809343 L294.754869,197.564212 L301.091,194 L-0.5,194 L-0.5,193 L301.091,193 L294.754869,189.435788 L294.319082,189.190657 L294.809343,188.319082 Z" fill="#BEB8B7" fill-rule="nonzero"></path>
             <text font-size="11" font-weight="normal" line-spacing="13" fill="#636060">
-                <tspan x="163" y="234">The graph of a function and its </tspan>
-                <tspan x="163" y="247">inverse are symmetric with </tspan>
-                <tspan x="163" y="260">respect to the bisector of the </tspan>
-                <tspan x="163" y="273">first and third quadrants</tspan>
+                <tspan x="163" y="234">O gráfico de uma função e sua</tspan>
+                <tspan x="163" y="247">inversa são simétricos em</tspan>
+                <tspan x="163" y="260">relação à bissetriz do primeiro</tspan>
+                <tspan x="163" y="273">e do terceiro quadrantes</tspan>
             </text>
             <line x1="211.5" y1="155.5" x2="211.5" y2="215.5" stroke="#BEB8B7" stroke-linecap="round"></line>
             <path d="M78,52 C99.9600199,146 122.76002,193 146.4,193 C170.03998,193 194.23998,146 219,52" stroke="#BEB8B7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4"></path>

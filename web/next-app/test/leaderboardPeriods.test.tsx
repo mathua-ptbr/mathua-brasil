@@ -104,21 +104,21 @@ describe('leaderboard periods', () => {
     )
     render(<LeaderboardPage />)
     await waitFor(() => expect(getLeaderboard).toHaveBeenCalledWith('monthly', 1, 25, '2026-10-01'))
-    expect(await screen.findByText('October 2026')).toBeInTheDocument()
-    expect(screen.getAllByText('Final').length).toBeGreaterThan(0)
+    expect(await screen.findByText('outubro de 2026')).toBeInTheDocument()
+    expect(screen.getAllByText('Encerrado').length).toBeGreaterThan(0)
   })
 
   it('hides Month until a past month has data', async () => {
     getLeaderboard.mockResolvedValue(board({ earliest_anchor: currentWeek().start }))
     render(<LeaderboardPage />)
     await screen.findByRole('table')
-    expect(screen.queryByRole('tab', { name: 'Month' })).toBeNull()
+    expect(screen.queryByRole('tab', { name: 'Mês' })).toBeNull()
   })
 
   it('offers Month once an earlier month exists', async () => {
     render(<LeaderboardPage />)
     await screen.findByRole('table')
-    expect(screen.getByRole('tab', { name: 'Month' })).toBeInTheDocument()
+    expect(screen.getByRole('tab', { name: 'Mês' })).toBeInTheDocument()
   })
 
   it('snaps a picked day to that week Monday', async () => {
@@ -129,7 +129,7 @@ describe('leaderboard periods', () => {
     render(<LeaderboardPage />)
     await screen.findByRole('table')
 
-    fireEvent.click(screen.getByRole('button', { name: 'Choose a week' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Escolher uma semana' }))
     const grid = await screen.findByRole('grid')
     const dayButton = within(grid)
       .getAllByRole('button')
@@ -143,10 +143,10 @@ describe('leaderboard periods', () => {
   it('shows a closed league week from the snapshot and its outcome', async () => {
     render(<LeaderboardPage />)
     await screen.findByRole('table')
-    fireEvent.mouseDown(screen.getByRole('tab', { name: 'My league' }))
+    fireEvent.mouseDown(screen.getByRole('tab', { name: 'Minha liga' }))
 
-    expect(await screen.findByText('silver league 2')).toBeInTheDocument()
-    expect(screen.getByText('Promoted to silver')).toBeInTheDocument()
-    expect(screen.getByText(/This week is closed/)).toBeInTheDocument()
+    expect(await screen.findByText('Liga Prata 2')).toBeInTheDocument()
+    expect(screen.getByText('Promovido para Prata')).toBeInTheDocument()
+    expect(screen.getByText(/Esta semana foi encerrada/)).toBeInTheDocument()
   })
 })

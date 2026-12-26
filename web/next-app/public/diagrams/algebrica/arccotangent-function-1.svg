@@ -43,15 +43,15 @@
                 <tspan x="38" y="256">-π</tspan>
             </text>
             <text fill="#312F2F" fill-rule="nonzero" font-size="11" font-weight="normal">
-                <tspan x="222" y="230">arccot(x)</tspan>
+                <tspan x="222" y="230">arccotg(x)</tspan>
             </text>
             <text fill="#BEB8B7" fill-rule="nonzero" font-size="11" font-weight="normal">
-                <tspan x="167" y="105">cot(x)</tspan>
+                <tspan x="167" y="105">cotg(x)</tspan>
             </text>
             <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
-                <tspan x="40.5" y="10">Only the branch between 0 and π, where the </tspan>
-                <tspan x="40.5" y="23">cotangent decreases, is invertible. Reflecting it in </tspan>
-                <tspan x="40.5" y="36">the line y = x gives the graph of the arccotangent.</tspan>
+                <tspan x="40.5" y="10">Apenas o ramo entre 0 e π, onde a cotangente decresce, é invertível.</tspan>
+                <tspan x="40.5" y="23">Refletindo-o na reta y = x obtém-se o gráfico</tspan>
+                <tspan x="40.5" y="36">da arccotangente.</tspan>
             </text>
             <line x1="117.5" y1="50.5" x2="117.5" y2="120.5" stroke="#BEB8B7" stroke-linecap="square"></line>
         </g>

@@ -40,9 +40,9 @@
                 <tspan x="231" y="207">y=f(x)</tspan>
             </text>
             <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
-                <tspan x="113" y="10">The curve is concave downward between </tspan>
-                <tspan x="113" y="23">the inflection points b-c and b+c, concave </tspan>
-                <tspan x="113" y="36">upward outside them.</tspan>
+                <tspan x="113" y="10">A curva é côncava para baixo entre os</tspan>
+                <tspan x="113" y="23">pontos de inflexão b-c e b+c, e</tspan>
+                <tspan x="113" y="36">côncava para cima fora deles.</tspan>
             </text>
             <line x1="158" y1="49.5" x2="158" y2="90.5" stroke="#BEB8B7" stroke-linecap="square"></line>
             <path d="M36.382134,48.6769926 L36.4357878,48.7548694 L40.9357878,56.7548694 C41.0711697,56.9955483 40.9858096,57.3004059 40.7451306,57.4357878 C40.5311938,57.5561272 40.2665479,57.5020533 40.1152959,57.3195146 L40.0642122,57.2451306 L36.499,50.906 L36.5,259.5 C36.5,259.776142 36.2761424,260 36,260 C35.7545401,260 35.5503916,259.823125 35.5080557,259.589876 L35.5,259.5 L35.499,50.91 L31.9357878,57.2451306 C31.8154483,57.4590675 31.5612021,57.5502832 31.3371522,57.4728292 L31.2548694,57.4357878 C31.0409325,57.3154483 30.9497168,57.0612021 31.0271708,56.8371522 L31.0642122,56.7548694 L35.5642122,48.7548694 C35.7394349,48.4433624 36.1651608,48.4174034 36.382134,48.6769926 Z" fill="#BEB8B7" fill-rule="nonzero"></path>

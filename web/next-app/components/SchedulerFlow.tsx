@@ -4,13 +4,13 @@ import FlowDiagram, { type FlowNodeDef, type FlowEdgeDef } from './FlowDiagram'
 
 export default function SchedulerFlow() {
   const nodes: FlowNodeDef[] = [
-    { id: 'submit', label: 'Question\nsubmitted' },
-    { id: 'score', label: 'Compute priority\nfor each concept' },
-    { id: 'enforce', label: 'Enforce\nhard rules', variant: 'decision' },
-    { id: 'r1', label: 'Prerequisites\nmust be MASTERED' },
-    { id: 'r2', label: 'No same concept\ntwice in a row' },
-    { id: 'r3', label: '70% practice\n30% review' },
-    { id: 'select', label: 'Select highest\npriority concept', variant: 'terminal' },
+    { id: 'submit', label: 'Questão\nenviada' },
+    { id: 'score', label: 'Calcular prioridade\nde cada conceito' },
+    { id: 'enforce', label: 'Aplicar\nregras rígidas', variant: 'decision' },
+    { id: 'r1', label: 'Pré-requisitos\nDOMINADOS' },
+    { id: 'r2', label: 'Nunca repetir o\nmesmo conceito' },
+    { id: 'r3', label: '70% prática\n30% revisão' },
+    { id: 'select', label: 'Selecionar conceito\nde maior prioridade', variant: 'terminal' },
   ]
 
   const edges: FlowEdgeDef[] = [

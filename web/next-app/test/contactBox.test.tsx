@@ -15,16 +15,16 @@ describe('the contact box', () => {
 
   it('explains why a short message is not sent', async () => {
     render(<ContactBox />)
-    const send = screen.getByRole('button', { name: 'Send message' })
+    const send = screen.getByRole('button', { name: 'Enviar mensagem' })
     expect(send).toBeEnabled()
 
-    fireEvent.change(screen.getByLabelText('Your message'), { target: { value: 'hi' } })
+    fireEvent.change(screen.getByLabelText('Sua mensagem'), { target: { value: 'hi' } })
     fireEvent.click(send)
 
-    expect(await screen.findByRole('alert')).toHaveTextContent('Add at least 10 characters')
+    expect(await screen.findByRole('alert')).toHaveTextContent('Escreva pelo menos 10 caracteres')
     expect(api.submitReport).not.toHaveBeenCalled()
 
-    fireEvent.change(screen.getByLabelText('Your message'), {
+    fireEvent.change(screen.getByLabelText('Sua mensagem'), {
       target: { value: 'I cannot sign in and the reset link does nothing.' },
     })
     expect(send).toBeEnabled()
@@ -34,12 +34,12 @@ describe('the contact box', () => {
     vi.mocked(api.submitReport).mockResolvedValue({ id: 7, status: 'open' })
     render(<ContactBox />)
 
-    fireEvent.change(screen.getByLabelText('Your message'), {
+    fireEvent.change(screen.getByLabelText('Sua mensagem'), {
       target: { value: 'I cannot sign in and the reset link does nothing.' },
     })
-    fireEvent.click(screen.getByRole('button', { name: 'Send message' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Enviar mensagem' }))
 
-    await waitFor(() => expect(screen.getByRole('status')).toHaveTextContent('Message received'))
+    await waitFor(() => expect(screen.getByRole('status')).toHaveTextContent('Mensagem recebida'))
     expect(api.submitReport).toHaveBeenCalledWith(
       expect.objectContaining({
         kind: 'message',
@@ -54,13 +54,13 @@ describe('the contact box', () => {
     render(<ContactBox />)
 
     const shot = new File([new Uint8Array([0x89, 0x50, 0x4e, 0x47])], 'broken-layout.png', { type: 'image/png' })
-    fireEvent.change(screen.getByLabelText('Screenshot (optional)'), { target: { files: [shot] } })
-    fireEvent.change(screen.getByLabelText('Your message'), {
+    fireEvent.change(screen.getByLabelText('Captura de tela (opcional)'), { target: { files: [shot] } })
+    fireEvent.change(screen.getByLabelText('Sua mensagem'), {
       target: { value: 'The layout breaks when I open the quiz on a phone.' },
     })
-    fireEvent.click(screen.getByRole('button', { name: 'Send message' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Enviar mensagem' }))
 
-    await waitFor(() => expect(screen.getByRole('status')).toHaveTextContent('Message received'))
+    await waitFor(() => expect(screen.getByRole('status')).toHaveTextContent('Mensagem recebida'))
     expect(api.submitReport).toHaveBeenCalledWith(
       expect.objectContaining({
         kind: 'message',
@@ -74,11 +74,11 @@ describe('the contact box', () => {
     vi.mocked(api.submitReport).mockRejectedValue(new Error('Report submit failed: 429'))
     render(<ContactBox />)
 
-    fireEvent.change(screen.getByLabelText('Your message'), {
+    fireEvent.change(screen.getByLabelText('Sua mensagem'), {
       target: { value: 'I cannot sign in and the reset link does nothing.' },
     })
-    fireEvent.click(screen.getByRole('button', { name: 'Send message' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Enviar mensagem' }))
 
-    await waitFor(() => expect(screen.getByRole('alert')).toHaveTextContent('Too many messages'))
+    await waitFor(() => expect(screen.getByRole('alert')).toHaveTextContent('Muitas mensagens'))
   })
 })

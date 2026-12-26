@@ -21,9 +21,9 @@
                 <tspan x="297" y="232.5">x</tspan>
             </text>
             <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
-                <tspan x="38" y="259">An even exponent gives a graph </tspan>
-                <tspan x="38" y="272">symmetric about the y-axis, with </tspan>
-                <tspan x="38" y="285">minimum at the origin.</tspan>
+                <tspan x="38" y="259">Um expoente par gera um gráfico simétrico</tspan>
+                <tspan x="38" y="272">em relação ao eixo y, com mínimo</tspan>
+                <tspan x="38" y="285">na origem.</tspan>
             </text>
             <path d="M150.5,2.98013557 L150.935788,3.75486938 L155.435788,11.7548694 L155.680918,12.1906571 L154.809343,12.6809184 L154.564212,12.2451306 L151,5.908 L151,229 L150,229 L150,5.908 L146.435788,12.2451306 L146.190657,12.6809184 L145.319082,12.1906571 L145.564212,11.7548694 L150.064212,3.75486938 L150.5,2.98013557 Z" fill="#BEB8B7" fill-rule="nonzero"></path>
             <path d="M294.809343,207.319082 L295.245131,207.564212 L303.245131,212.064212 L304.019864,212.5 L303.245131,212.935788 L295.245131,217.435788 L294.809343,217.680918 L294.319082,216.809343 L294.754869,216.564212 L301.091,213 L-0.5,213 L-0.5,212 L301.091,212 L294.754869,208.435788 L294.319082,208.190657 L294.809343,207.319082 Z" fill="#BEB8B7" fill-rule="nonzero"></path>

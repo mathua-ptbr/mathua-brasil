@@ -17,7 +17,6 @@ import {
   LogOut,
   Mail,
   Network,
-  Pencil,
   Play,
   Settings,
   SunMoon,
@@ -83,7 +82,6 @@ const NAV_ITEMS: SidebarNavItem[] = [
     { label: 'Documentação', href: '/docs', icon: FileText },
     { label: 'Glossário', href: '/glossary', icon: BookOpen },
     { label: 'Contribuir', href: '/docs/contributing', icon: Handshake },
-    { label: 'Nota do criador', href: '/note', icon: Pencil },
     { label: 'Como funciona', href: '/how-it-works', icon: House },
   ]
 
@@ -301,13 +299,6 @@ export function AppSidebar({
                               <Link href="/contact">
                                 <span>Página de contato</span>
                               </Link>
-                            </SidebarMenuSubButton>
-                          </SidebarMenuSubItem>
-                          <SidebarMenuSubItem>
-                            <SidebarMenuSubButton asChild>
-                              <a href="https://discord.gg/qXPeQ2jys" target="_blank" rel="noreferrer">
-                                <span>Servidor no Discord</span>
-                              </a>
                             </SidebarMenuSubButton>
                           </SidebarMenuSubItem>
                         </SidebarMenuSub>

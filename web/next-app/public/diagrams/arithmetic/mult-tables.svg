@@ -1,5 +1,5 @@
 <svg width="360" height="300" viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg">
-  <text x="30" y="24" font-size="14" fill="#BABABA">times tables 1 to 12: row × column</text>
+  <text x="30" y="24" font-size="14" fill="#BABABA">tabuada de 1 a 12: linha × coluna</text>
   <g font-size="11" fill="#BABABA" text-anchor="middle" font-family="monospace">
     <text x="30" y="55">×</text><text x="55" y="55">1</text><text x="80" y="55">2</text><text x="105" y="55">3</text><text x="130" y="55">4</text><text x="155" y="55">5</text><text x="180" y="55">6</text><text x="205" y="55">7</text><text x="230" y="55">8</text><text x="255" y="55">9</text><text x="280" y="55">10</text><text x="305" y="55">11</text><text x="330" y="55">12</text>
     <text x="30" y="74">1</text><text x="55" y="74">1</text><text x="80" y="74">2</text><text x="105" y="74">3</text><text x="130" y="74">4</text><text x="155" y="74">5</text><text x="180" y="74">6</text><text x="205" y="74">7</text><text x="230" y="74">8</text><text x="255" y="74">9</text><text x="280" y="74">10</text><text x="305" y="74">11</text><text x="330" y="74">12</text>

@@ -56,5 +56,5 @@
 <line x1="250" y1="250" x2="388.5640646055101" y2="330.00000000000006" stroke="#BABABA" stroke-width="0.5" stroke-linecap="round"/>
 <circle cx="388.5640646055101" cy="330.00000000000006" r="3" fill="#333333"/>
 <text x="417.6166234887678" y="337.0000000000001" font-size="10" font-family="serif" fill="#636363" text-anchor="middle">11π/6</text>
-<text x="250" y="60" font-size="14" font-family="serif" fill="#333333" text-anchor="middle">Unit Circle with Notable Angles</text>
+<text x="250" y="60" font-size="14" font-family="serif" fill="#333333" text-anchor="middle">Círculo Trigonométrico com Ângulos Notáveis</text>
 </svg>

@@ -48,19 +48,19 @@ describe('the learn entry point', () => {
     fetchShelf.mockRejectedValue(new Error('offline'))
     render(<LearnPage />)
 
-    expect(await screen.findByText('Could not load what to study next.')).toBeInTheDocument()
-    expect(screen.queryByText(/All learned/i)).toBeNull()
-    expect(screen.queryByText('Loading…')).toBeNull()
-    expect(screen.getByRole('link', { name: 'Browse domains' })).toHaveAttribute('href', '/domains')
+    expect(await screen.findByText('Não foi possível carregar o que estudar em seguida.')).toBeInTheDocument()
+    expect(screen.queryByText(/Tudo aprendido/i)).toBeNull()
+    expect(screen.queryByText('Carregando…')).toBeNull()
+    expect(screen.getByRole('link', { name: 'Explorar domínios' })).toHaveAttribute('href', '/domains')
   })
 
   it('retries the same request and shows the queue when it answers', async () => {
     fetchShelf.mockRejectedValueOnce(new Error('offline')).mockResolvedValue(shelf)
     render(<LearnPage />)
 
-    fireEvent.click(await screen.findByRole('button', { name: 'Try again' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Tentar novamente' }))
     await waitFor(() => expect(fetchShelf).toHaveBeenCalledTimes(2))
     expect(await screen.findByText('Beta')).toBeInTheDocument()
-    expect(screen.queryByText('Could not load what to study next.')).toBeNull()
+    expect(screen.queryByText('Não foi possível carregar o que estudar em seguida.')).toBeNull()
   })
 })

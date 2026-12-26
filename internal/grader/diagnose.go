@@ -47,15 +47,15 @@ func diagnoseNumeric(expected, answer string) string {
 	}
 	switch {
 	case e == -a:
-		return fmt.Sprintf("You have the right number with the sign flipped, the answer is %s.", strings.TrimSpace(answer))
+		return fmt.Sprintf("Você acertou o valor, mas com o sinal invertido; você respondeu %s.", strings.TrimSpace(answer))
 	case math.Abs(e-a) == 1:
-		return "You are exactly one away, so a count or a boundary is off by one."
+		return "Você errou por exatamente uma unidade; verifique a contagem ou os limites."
 	}
 	// Fewer decimal places than the expected value usually means the answer was
 	// rounded rather than found.
 	if eIsFloat && aIsFloat {
 		if decimalsOf(strings.TrimSpace(answer)) < decimalsOf(strings.TrimSpace(expected)) {
-			return fmt.Sprintf("That is the answer rounded to fewer decimal places than it needs, %s keeps them.", strings.TrimSpace(expected))
+			return fmt.Sprintf("Essa resposta está arredondada com menos casas decimais do que o necessário; %s mantém a precisão.", strings.TrimSpace(expected))
 		}
 	}
 	return ""
@@ -68,7 +68,7 @@ func diagnoseComparison(expected, answer string) string {
 	a := strings.TrimSpace(answer)
 	flipped := map[string]string{">": "<", "<": ">", "=": "="}
 	if want, ok := flipped[e]; ok && a == want {
-		return fmt.Sprintf("The comparison goes the other way round, it should be %s, not %s.", e, a)
+		return fmt.Sprintf("A comparação está no sentido contrário: deveria ser %s, e não %s.", e, a)
 	}
 	return ""
 }
@@ -92,12 +92,12 @@ func diagnoseSequence(expected, answer string) string {
 		return ""
 	}
 	if isPermutation(e, a) {
-		return "You have the correct values, but they must be entered in the requested order."
+		return "Os valores estão corretos, mas precisam ser inseridos na ordem solicitada."
 	}
 	if len(wrong) != 1 {
 		return ""
 	}
-	return fmt.Sprintf("Only the %s value is wrong; the rest match.", ordinal(wrong[0]+1))
+	return fmt.Sprintf("Apenas o %s valor está errado; os demais conferem.", ordinal(wrong[0]+1))
 }
 
 func isPermutation(e, a []string) bool {
@@ -131,21 +131,7 @@ func splitValues(s string) []string {
 }
 
 func ordinal(n int) string {
-	switch {
-	case n%100 >= 11 && n%100 <= 13:
-		return fmt.Sprintf("%dth", n)
-	default:
-		switch n % 10 {
-		case 1:
-			return fmt.Sprintf("%dst", n)
-		case 2:
-			return fmt.Sprintf("%dnd", n)
-		case 3:
-			return fmt.Sprintf("%drd", n)
-		default:
-			return fmt.Sprintf("%dth", n)
-		}
-	}
+	return fmt.Sprintf("%dº", n)
 }
 
 func decimalsOf(s string) int {

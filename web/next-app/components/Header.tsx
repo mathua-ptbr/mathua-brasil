@@ -245,19 +245,7 @@ export default function Header({ links }: HeaderProps) {
                   </Link>
                 </span>
               ))}
-              {links ? (
-                <span className="flex items-center gap-2">
-                  <span className="font-mono text-xs text-mathua-blue select-none">|</span>
-                  <a
-                    href="https://discord.gg/qXPeQ2jys"
-                    target="_blank"
-                    rel="noreferrer"
-                    className="link-underline font-mono text-xs text-mathua-muted hover:text-mathua-blue whitespace-nowrap transition-colors"
-                  >
-                    Discord
-                  </a>
-                </span>
-              ) : (
+              {links ? null : (
                 <div className="relative flex items-center gap-2" ref={moreMenuRef}>
                   <span className="font-mono text-xs text-mathua-blue select-none">|</span>
                   <button
@@ -296,16 +284,6 @@ export default function Header({ links }: HeaderProps) {
                           </Link>
                         )
                       })}
-                      <a
-                        href="https://discord.gg/qXPeQ2jys"
-                        role="menuitem"
-                        target="_blank"
-                        rel="noreferrer"
-                        onClick={() => setMoreOpen(false)}
-                        className="flex items-center min-h-[40px] px-4 font-mono text-xs whitespace-nowrap text-mathua-muted transition-colors hover:bg-mathua-surface-elevated hover:text-mathua-blue"
-                      >
-                        Discord
-                      </a>
                     </div>
                   )}
                 </div>
@@ -316,11 +294,11 @@ export default function Header({ links }: HeaderProps) {
           <div className="flex items-center gap-2 sm:gap-3 shrink-0">
             <span className="hidden h-11 items-center gap-2 sm:flex">
               <a
-                href="https://github.com/chuma-beep/mathua"
+                href="https://github.com/mathua-ptbr/mathua"
                 target="_blank"
                 rel="noreferrer"
-                aria-label="Favoritar o Mathua no GitHub"
-                title={stars !== null ? `${stars.toLocaleString()} GitHub stars` : 'Favoritar o Mathua no GitHub'}
+                aria-label="Favoritar o Mathua Brasil no GitHub"
+                title={stars !== null ? `${stars.toLocaleString()} GitHub stars` : 'Favoritar o Mathua Brasil no GitHub'}
                 onMouseEnter={() => animateGithub(githubRef)}
                 onMouseLeave={() => githubRef.current?.stopAnimation()}
                 className="group flex h-11 items-center gap-1.5 font-mono text-xs leading-none whitespace-nowrap text-mathua-muted transition-colors hover:text-mathua-blue"
@@ -420,21 +398,11 @@ export default function Header({ links }: HeaderProps) {
                         )
                       })}
                       <a
-                        href="https://discord.gg/qXPeQ2jys"
+                        href="https://github.com/mathua-ptbr/mathua"
                         role="menuitem"
                         target="_blank"
                         rel="noreferrer"
-                        onClick={() => setNavOpen(false)}
-                        className="flex items-center min-h-[44px] px-4 font-mono text-xs whitespace-nowrap text-mathua-muted hover:text-mathua-blue hover:bg-mathua-surface-elevated transition-colors"
-                      >
-                        Discord
-                      </a>
-                      <a
-                        href="https://github.com/chuma-beep/mathua"
-                        role="menuitem"
-                        target="_blank"
-                        rel="noreferrer"
-                        aria-label="Favoritar o Mathua no GitHub"
+                        aria-label="Favoritar o Mathua Brasil no GitHub"
                         onClick={() => setNavOpen(false)}
                         onMouseEnter={() => animateGithub(githubMenuRef)}
                         onMouseLeave={() => githubMenuRef.current?.stopAnimation()}

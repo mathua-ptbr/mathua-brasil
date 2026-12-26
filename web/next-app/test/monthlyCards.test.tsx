@@ -11,8 +11,8 @@ function entry(year: number, month: number, day: number, questions = 5) {
 }
 
 const MONTHS = [
-  'January', 'February', 'March', 'April', 'May', 'June',
-  'July', 'August', 'September', 'October', 'November', 'December',
+  'Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho',
+  'Julho', 'Agosto', 'Setembro', 'Outubro', 'Novembro', 'Dezembro',
 ]
 
 describe('MonthlyCards strip', () => {
@@ -70,7 +70,7 @@ describe('MonthlyCards strip', () => {
     )
     expect(cells.length).toBeGreaterThan(0)
     for (const c of cells) expect(c.textContent).toBe('')
-    expect(container.textContent).toMatch(/5 questions/)
+    expect(container.textContent).toMatch(/5 questões/)
   })
 
   it('sizes month cards and cells to the wide spec', () => {
@@ -92,8 +92,8 @@ describe('MonthlyCards strip', () => {
         ]}
       />
     )
-    const prev = screen.getByRole('button', { name: 'Previous month' })
-    const next = screen.getByRole('button', { name: 'Next month' })
+    const prev = screen.getByRole('button', { name: 'Mês anterior' })
+    const next = screen.getByRole('button', { name: 'Próximo mês' })
     // Newest selected by default; next clamped.
     expect(next).toBeDisabled()
     expect(prev).not.toBeDisabled()
@@ -107,14 +107,14 @@ describe('MonthlyCards strip', () => {
   it('clamps the pager at the oldest month', () => {
     const now = new Date()
     render(<MonthlyCards data={[entry(now.getFullYear(), now.getMonth(), 5)]} />)
-    expect(screen.getByRole('button', { name: 'Previous month' })).toBeDisabled()
-    expect(screen.getByRole('button', { name: 'Next month' })).toBeDisabled()
+    expect(screen.getByRole('button', { name: 'Mês anterior' })).toBeDisabled()
+    expect(screen.getByRole('button', { name: 'Próximo mês' })).toBeDisabled()
   })
 
-  it('trims day headers to Mo/We/Fr', () => {
+  it('trims day headers to Seg/Qua/Sex', () => {
     const { container } = render(<MonthlyCards data={[]} />)
     const text = container.textContent ?? ''
-    for (const dh of ['Mo', 'We', 'Fr']) expect(text).toContain(dh)
-    for (const dh of ['Su', 'Tu', 'Th', 'Sa']) expect(text).not.toContain(dh)
+    for (const dh of ['Seg', 'Qua', 'Sex']) expect(text).toContain(dh)
+    for (const dh of ['Dom', 'Ter', 'Qui', 'Sáb']) expect(text).not.toContain(dh)
   })
 })

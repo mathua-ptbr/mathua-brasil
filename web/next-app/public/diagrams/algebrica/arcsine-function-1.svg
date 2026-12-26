@@ -33,16 +33,16 @@
             <path d="M51.0349048,267.999695 C82.0349048,266.999695 95.0349048,221.999695 124.234905,221.999695 C153.434905,221.999695 169.034905,267.999695 193.434905,267.999695" stroke="#312f2f" stroke-width="2" stroke-linecap="round" transform="translate(122.234905, 244.999695) rotate(-91.000000) translate(-122.234905, -244.999695) "></path>
             <path d="M83.7605164,160.616053 C103.309504,159.98544 115.700393,141.857254 129.509759,128.550648 M144.505188,117.489197 C148.356367,115.681911 152.466588,114.616053 156.960516,114.616053" stroke="#312f2f" stroke-width="2" stroke-linecap="round" transform="translate(120.360516, 137.616053) rotate(-91.000000) translate(-120.360516, -137.616053) "></path>
             <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
-                <tspan x="57" y="10">Only the branch between -π/2 and π/2, where </tspan>
-                <tspan x="57" y="23">the sine increases, is invertible. Reflecting it in </tspan>
-                <tspan x="57" y="36">the line y = x gives the graph of the arcsine.</tspan>
+                <tspan x="57" y="10">Apenas o ramo entre -π/2 e π/2, onde o seno cresce, é invertível.</tspan>
+                <tspan x="57" y="23">Refletindo-o na reta y = x,</tspan>
+                <tspan x="57" y="36">obtém-se o gráfico do arco seno.</tspan>
             </text>
             <line x1="96.5" y1="48.5" x2="96.5" y2="84.5" stroke="#BEB8B7" stroke-linecap="square"></line>
             <text fill="#312f2f" fill-rule="nonzero" font-size="11" font-weight="normal">
-                <tspan x="95" y="125">arcsin(x)</tspan>
+                <tspan x="95" y="125">arcsen(x)</tspan>
             </text>
             <text fill="#BEB8B7" fill-rule="nonzero" font-size="11" font-weight="normal">
-                <tspan x="306" y="187">sin(x)</tspan>
+                <tspan x="306" y="187">sen(x)</tspan>
             </text>
             <line x1="85.5" y1="210.5" x2="85.5" y2="203.5" stroke="#BEB8B7" stroke-linecap="square"></line>
             <line x1="157.5" y1="208.5" x2="157.5" y2="201.5" stroke="#BEB8B7" stroke-linecap="square"></line>

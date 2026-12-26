@@ -25,6 +25,5 @@ export const INDEXABLE_ROUTES = [
   '/docs/system-design',
   '/licenses',
   '/privacy',
-  '/note',
   '/login',
 ] as const

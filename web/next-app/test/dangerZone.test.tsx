@@ -103,39 +103,39 @@ describe('attemptsToCSV', () => {
 describe('DeleteAccount', () => {
   it('keeps delete disabled until the exact phrase is typed', () => {
     render(<DeleteAccount />)
-    const button = screen.getByRole('button', { name: /Delete my account/ })
+    const button = screen.getByRole('button', { name: /Excluir minha conta/ })
     expect(button).toBeDisabled()
-    fireEvent.change(screen.getByLabelText(/Type.*to confirm/i), { target: { value: 'delete' } })
+    fireEvent.change(screen.getByLabelText(/Digite.*para confirmar/i), { target: { value: 'delete' } })
     expect(button).toBeDisabled()
-    fireEvent.change(screen.getByLabelText(/Type.*to confirm/i), { target: { value: 'delete my account' } })
+    fireEvent.change(screen.getByLabelText(/Digite.*para confirmar/i), { target: { value: 'delete my account' } })
     expect(button).not.toBeDisabled()
   })
 
   it('requires the current password only for password accounts', async () => {
     vi.mocked(getMe).mockResolvedValue({ student_id: 's1', name: 'A', has_password: true })
     render(<DeleteAccount />)
-    expect(await screen.findByLabelText('Current password, to confirm deletion')).toBeTruthy()
-    fireEvent.change(screen.getByLabelText(/Type.*to confirm/i), { target: { value: 'delete my account' } })
+    expect(await screen.findByLabelText('Senha atual, para confirmar a exclusão')).toBeTruthy()
+    fireEvent.change(screen.getByLabelText(/Digite.*para confirmar/i), { target: { value: 'delete my account' } })
     // Phrase alone is not enough while the password is empty.
-    expect(screen.getByRole('button', { name: /^Delete my account$/ })).toBeDisabled()
-    fireEvent.change(screen.getByLabelText('Current password, to confirm deletion'), { target: { value: 'secret' } })
-    expect(screen.getByRole('button', { name: /^Delete my account$/ })).not.toBeDisabled()
+    expect(screen.getByRole('button', { name: /^Excluir minha conta$/ })).toBeDisabled()
+    fireEvent.change(screen.getByLabelText('Senha atual, para confirmar a exclusão'), { target: { value: 'secret' } })
+    expect(screen.getByRole('button', { name: /^Excluir minha conta$/ })).not.toBeDisabled()
   })
 
   it('omits the password field for OAuth-only rows', async () => {
     render(<DeleteAccount />)
-    await screen.findByText(/Delete account/)
-    expect(screen.queryByLabelText('Current password, to confirm deletion')).toBeNull()
+    await screen.findByText(/Excluir conta/)
+    expect(screen.queryByLabelText('Senha atual, para confirmar a exclusão')).toBeNull()
   })
 
   it('deletes, signs out fully, and lands on /', async () => {
     vi.mocked(getMe).mockResolvedValue({ student_id: 's1', name: 'A', has_password: true })
     render(<DeleteAccount />)
-    await screen.findByLabelText('Current password, to confirm deletion')
-    fireEvent.change(screen.getByLabelText(/Type.*to confirm/i), { target: { value: 'delete my account' } })
-    fireEvent.change(screen.getByLabelText('Current password, to confirm deletion'), { target: { value: 'secret' } })
-    fireEvent.click(screen.getByRole('button', { name: /^Delete my account$/ }))
-    await screen.findByText('Deleting…')
+    await screen.findByLabelText('Senha atual, para confirmar a exclusão')
+    fireEvent.change(screen.getByLabelText(/Digite.*para confirmar/i), { target: { value: 'delete my account' } })
+    fireEvent.change(screen.getByLabelText('Senha atual, para confirmar a exclusão'), { target: { value: 'secret' } })
+    fireEvent.click(screen.getByRole('button', { name: /^Excluir minha conta$/ }))
+    await screen.findByText('Excluindo…')
     expect(vi.mocked(deleteAccount)).toHaveBeenCalledWith({ phrase: 'delete my account', password: 'secret' })
     expect(vi.mocked(signOut)).toHaveBeenCalled()
     expect(vi.mocked(clearGuest)).toHaveBeenCalled()
@@ -145,14 +145,14 @@ describe('DeleteAccount', () => {
   it('surfaces server errors without navigating', async () => {
     vi.mocked(deleteAccount).mockRejectedValue(new Error('current password is incorrect'))
     render(<DeleteAccount />)
-    fireEvent.change(screen.getByLabelText(/Type.*to confirm/i), { target: { value: 'delete my account' } })
-    fireEvent.click(screen.getByRole('button', { name: /^Delete my account$/ }))
+    fireEvent.change(screen.getByLabelText(/Digite.*para confirmar/i), { target: { value: 'delete my account' } })
+    fireEvent.click(screen.getByRole('button', { name: /^Excluir minha conta$/ }))
     expect(await screen.findByText('current password is incorrect')).toBeTruthy()
     expect(pushMock).not.toHaveBeenCalled()
   })
 
   it('states total scope: nothing is kept', () => {
     render(<DeleteAccount />)
-    expect(screen.getByText(/Nothing, deletion is total/i)).toBeTruthy()
+    expect(screen.getByText(/Nada, a exclusão é total/i)).toBeTruthy()
   })
 })

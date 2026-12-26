@@ -12,7 +12,6 @@ export default function LicensesLayout({ children }: { children: React.ReactNode
         { label: 'Docs', href: '/docs' },
         { label: 'Architecture', href: '/docs/architecture' },
         { label: 'Contributing', href: '/docs/contributing' },
-        { label: 'Note', href: '/note' },
       ]} />
       <main>{children}</main>
       <Footer />

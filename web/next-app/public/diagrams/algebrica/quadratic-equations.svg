@@ -28,15 +28,15 @@
             <circle fill="#333333" cx="144.5" cy="112.5" r="2.5"></circle>
             <ellipse fill="#333333" cx="144.495446" cy="150.5" rx="2.49544627" ry="2.5"></ellipse>
             <text font-size="11" font-weight="normal" line-spacing="13" fill="#636363">
-                <tspan x="176.601695" y="22">Axis of the </tspan>
-                <tspan x="176.601695" y="35">parabola</tspan>
+                <tspan x="176.601695" y="22">Eixo da</tspan>
+                <tspan x="176.601695" y="35">parábola</tspan>
             </text>
             <line x1="170.5" y1="17.5" x2="154.5" y2="17.5" stroke="#BABABA" stroke-linecap="round"></line>
             <text font-size="11" font-weight="normal" line-spacing="13" fill="#333333">
                 <tspan x="293" y="180">d</tspan>
             </text>
             <text font-size="11" font-weight="normal" line-spacing="13" fill="#636363">
-                <tspan x="230" y="138">Directrix</tspan>
+                <tspan x="230" y="138">Diretriz</tspan>
             </text>
             <line x1="243.5" y1="145.5" x2="243.5" y2="180.5" stroke="#BABABA" stroke-linecap="round"></line>
         </g>

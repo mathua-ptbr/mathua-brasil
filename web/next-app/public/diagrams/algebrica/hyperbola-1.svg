@@ -4,9 +4,9 @@
         <g>
             <line x1="42.5" y1="50.5" x2="42.5" y2="98.5" stroke="#BABABA" stroke-linecap="round"></line>
             <text font-size="11" font-weight="normal" line-spacing="13" fill="#636363">
-                <tspan x="0" y="11">A plane intersects both nappes of a </tspan>
-                <tspan x="0" y="24">right circular double cone, producing </tspan>
-                <tspan x="0" y="37">a hyperbola. </tspan>
+                <tspan x="0" y="11">Um plano intersecta as duas folhas de um cone</tspan>
+                <tspan x="0" y="24">circular reto duplo,</tspan>
+                <tspan x="0" y="37">produzindo uma hipérbole.</tspan>
             </text>
             <ellipse stroke="#BABABA" cx="70.5" cy="123" rx="68" ry="16.5"></ellipse>
             <path d="M2.5,247 C2.5,256.388841 33.1684946,264 71,264 C108.831505,264 139.5,256.388841 139.5,247" stroke="#BABABA"></path>

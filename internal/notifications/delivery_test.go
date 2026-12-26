@@ -79,7 +79,7 @@ func TestDeliverySendsReviewReminder(t *testing.T) {
 		t.Fatalf("message = %+v", msg)
 	}
 	for _, want := range []string{
-		"Hello Ada Example,",
+		"Olá, Ada Example,",
 		"You have 3 due reviews.",
 		"https://mathua.test/review",
 		"https://mathua.test/settings#notifications",
@@ -239,7 +239,7 @@ func TestDeliverySendsOneDigestForABatch(t *testing.T) {
 	if len(sender.messages) != 1 {
 		t.Fatalf("messages = %d, want one digest", len(sender.messages))
 	}
-	if !strings.Contains(sender.messages[0].Text, "You have 2 notifications waiting.") {
+	if !strings.Contains(sender.messages[0].Text, "Você tem 2 notificações pendentes.") {
 		t.Fatalf("digest did not list both items:\n%s", sender.messages[0].Text)
 	}
 	if result.Sent != 2 {

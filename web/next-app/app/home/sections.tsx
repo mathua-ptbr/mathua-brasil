@@ -413,7 +413,7 @@ export function OpenSourceSection() {
         </p>
         <div className="flex flex-col items-start gap-3 sm:flex-row sm:items-center">
           <a
-            href="https://github.com/chuma-beep/mathua"
+            href="https://github.com/mathua-ptbr/mathua"
             target="_blank"
             rel="noreferrer"
             className="inline-flex min-h-[44px] items-center border border-mathua-border px-5 text-sm text-mathua-primary transition-colors hover:border-mathua-blue hover:text-mathua-blue"

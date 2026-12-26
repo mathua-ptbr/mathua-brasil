@@ -16,5 +16,5 @@
 <text x="297.9902653561155" y="84.75377796334308" font-size="15" font-family="serif" fill="#333333">P</text>
 <text x="240" y="172.01866670643065" font-size="13" font-family="serif" fill="#636363">θ</text>
 <text x="390" y="192" font-size="13" font-family="serif" fill="#e74c3c" text-anchor="end">cos(θ)</text>
-<text x="210" y="20" font-size="13" font-family="serif" fill="#2980b9">sin(θ)</text>
+<text x="210" y="20" font-size="13" font-family="serif" fill="#2980b9">sen(θ)</text>
 </svg>

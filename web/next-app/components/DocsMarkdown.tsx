@@ -30,7 +30,7 @@ const DOC_ROUTES: Record<string, string> = {
   'CONTRIBUTING.md': '/docs/contributing',
   'THIRD_PARTY_NOTICES.md': '/licenses',
 }
-const REPO_BLOB = 'https://github.com/chuma-beep/mathua/blob/main/'
+const REPO_BLOB = 'https://github.com/mathua-ptbr/mathua/blob/main/'
 
 // "diagrams/system-design-sm2-mastery-dark.svg" -> "system-design-sm2-mastery"
 function diagramName(src: string): string | null {

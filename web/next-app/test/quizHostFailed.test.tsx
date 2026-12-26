@@ -38,12 +38,12 @@ describe('QuizHost failure state', () => {
     vi.mocked(startQuizSession).mockRejectedValue(new Error('network down'))
     render(<QuizHost />)
 
-    fireEvent.click(screen.getByRole('button', { name: /start quiz/i }))
+    fireEvent.click(screen.getByRole('button', { name: /iniciar quiz/i }))
 
     const alert = await screen.findByRole('alert')
-    expect(alert.textContent).toMatch(/quiz could not start/i)
-    expect(alert.textContent).toMatch(/request failed/i)
-    expect(screen.queryByText(/no questions available/i)).toBeNull()
+    expect(alert.textContent).toMatch(/não foi possível iniciar o quiz/i)
+    expect(alert.textContent).toMatch(/requisição falhou/i)
+    expect(screen.queryByText(/nenhuma questão disponível/i)).toBeNull()
   })
 
   it('says the mastery check is not due instead of blaming the request', async () => {
@@ -52,13 +52,13 @@ describe('QuizHost failure state', () => {
     )
     render(<QuizHost />)
 
-    fireEvent.click(screen.getByRole('button', { name: /start quiz/i }))
+    fireEvent.click(screen.getByRole('button', { name: /iniciar quiz/i }))
 
     const alert = await screen.findByRole('alert')
-    expect(alert.textContent).toMatch(/not due yet/i)
-    expect(alert.textContent).not.toMatch(/request failed/i)
+    expect(alert.textContent).toMatch(/ainda não está disponível/i)
+    expect(alert.textContent).not.toMatch(/requisição falhou/i)
     expect(screen.getByText(/verificação de domínio ainda não disponível/i)).toBeTruthy()
-    expect(screen.queryByText(/no questions available/i)).toBeNull()
+    expect(screen.queryByText(/nenhuma questão disponível/i)).toBeNull()
   })
 
   it('explains that no concepts are ready instead of blaming the request', async () => {
@@ -70,19 +70,19 @@ describe('QuizHost failure state', () => {
     )
     render(<QuizHost />)
 
-    fireEvent.click(screen.getByRole('button', { name: /start quiz/i }))
+    fireEvent.click(screen.getByRole('button', { name: /iniciar quiz/i }))
 
     const alert = await screen.findByRole('alert')
-    expect(alert.textContent).toMatch(/no concepts ready yet/i)
-    expect(alert.textContent).not.toMatch(/request failed/i)
+    expect(alert.textContent).toMatch(/ainda não tem conceitos prontos/i)
+    expect(alert.textContent).not.toMatch(/requisição falhou/i)
     expect(screen.getByText(/nenhuma verificação de domínio pronta ainda/i)).toBeTruthy()
-    expect(screen.queryByText(/no questions available/i)).toBeNull()
+    expect(screen.queryByText(/nenhuma questão disponível/i)).toBeNull()
   })
 
   it('offers a retry that can succeed', async () => {
     vi.mocked(startQuizSession).mockRejectedValueOnce(new Error('network down'))
     render(<QuizHost />)
-    fireEvent.click(screen.getByRole('button', { name: /start quiz/i }))
+    fireEvent.click(screen.getByRole('button', { name: /iniciar quiz/i }))
     await screen.findByRole('alert')
 
     vi.mocked(startQuizSession).mockResolvedValueOnce({
@@ -98,6 +98,6 @@ describe('QuizHost failure state', () => {
     } as Awaited<ReturnType<typeof startQuizSession>>)
 
     fireEvent.click(screen.getByRole('button', { name: /tentar novamente/i }))
-    expect(await screen.findByText(/quiz question 1 of 5/i)).toBeTruthy()
+    expect(await screen.findByText(/questão 1 de 5 do quiz/i)).toBeTruthy()
   })
 })

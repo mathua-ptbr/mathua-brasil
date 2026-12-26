@@ -21,25 +21,25 @@ describe('the report sheet', () => {
 
   it('stays open when its parent re-renders', async () => {
     const { rerender } = render(<ReportButton kind="question" conceptId="a" question="q1" />)
-    fireEvent.click(screen.getByRole('button', { name: /report a problem/i }))
+    fireEvent.click(screen.getByRole('button', { name: /reportar um problema/i }))
 
-    const dialog = screen.getByRole('dialog', { name: /report a problem/i })
+    const dialog = screen.getByRole('dialog', { name: /reportar um problema/i })
     expect(dialog).toBeInTheDocument()
 
     rerender(<ReportButton kind="question" conceptId="a" question="q2" />)
 
-    expect(screen.getByRole('dialog', { name: /report a problem/i })).toBeInTheDocument()
+    expect(screen.getByRole('dialog', { name: /reportar um problema/i })).toBeInTheDocument()
   })
 
   it('keeps the typed detail and sends it', async () => {
     render(<ReportButton kind="question" conceptId="a" question="q1" />)
-    fireEvent.click(screen.getByRole('button', { name: /report a problem/i }))
+    fireEvent.click(screen.getByRole('button', { name: /reportar um problema/i }))
 
     const box = screen.getByRole('textbox')
     fireEvent.change(box, { target: { value: 'the equation lost its exponent' } })
     expect(box).toHaveValue('the equation lost its exponent')
 
-    fireEvent.click(screen.getByRole('button', { name: /send report/i }))
+    fireEvent.click(screen.getByRole('button', { name: /enviar relato/i }))
 
     await waitFor(() => expect(submitReport).toHaveBeenCalledTimes(1))
     expect(vi.mocked(submitReport).mock.calls[0][0]).toMatchObject({
@@ -51,28 +51,28 @@ describe('the report sheet', () => {
 
   it('resets the confirmation when the question changes', async () => {
     const { rerender } = render(<ReportButton kind="question" conceptId="a" question="q1" />)
-    fireEvent.click(screen.getByRole('button', { name: /report a problem/i }))
-    fireEvent.click(screen.getByRole('button', { name: /send report/i }))
+    fireEvent.click(screen.getByRole('button', { name: /reportar um problema/i }))
+    fireEvent.click(screen.getByRole('button', { name: /enviar relato/i }))
 
-    await waitFor(() => expect(screen.getByText(/thanks, reported/i)).toBeInTheDocument())
+    await waitFor(() => expect(screen.getByText(/obrigado, relatado/i)).toBeInTheDocument())
 
     rerender(<ReportButton kind="question" conceptId="a" question="q2" />)
     rerender(<ReportButton kind="question" conceptId="a" question="q2" />)
-    expect(screen.queryByText(/thanks, reported/i)).not.toBeInTheDocument()
-    expect(screen.getByRole('button', { name: /report a problem/i })).toBeInTheDocument()
+    expect(screen.queryByText(/obrigado, relatado/i)).not.toBeInTheDocument()
+    expect(screen.getByRole('button', { name: /reportar um problema/i })).toBeInTheDocument()
   })
 
   it('reverts confirmation message after timeout', async () => {
     vi.useFakeTimers({ shouldAdvanceTime: true })
     try {
       render(<ReportButton kind="question" conceptId="a" question="q1" />)
-      fireEvent.click(screen.getByRole('button', { name: /report a problem/i }))
-      fireEvent.click(screen.getByRole('button', { name: /send report/i }))
+      fireEvent.click(screen.getByRole('button', { name: /reportar um problema/i }))
+      fireEvent.click(screen.getByRole('button', { name: /enviar relato/i }))
 
-      await waitFor(() => expect(screen.getByText(/thanks, reported/i)).toBeInTheDocument())
+      await waitFor(() => expect(screen.getByText(/obrigado, relatado/i)).toBeInTheDocument())
 
       await act(async () => { await vi.advanceTimersByTimeAsync(4100) })
-      expect(screen.getByRole('button', { name: /report a problem/i })).toBeInTheDocument()
+      expect(screen.getByRole('button', { name: /reportar um problema/i })).toBeInTheDocument()
     } finally {
       vi.useRealTimers()
     }
@@ -80,13 +80,13 @@ describe('the report sheet', () => {
 
   it('dismisses confirmation message on click', async () => {
     render(<ReportButton kind="question" conceptId="a" question="q1" />)
-    fireEvent.click(screen.getByRole('button', { name: /report a problem/i }))
-    fireEvent.click(screen.getByRole('button', { name: /send report/i }))
+    fireEvent.click(screen.getByRole('button', { name: /reportar um problema/i }))
+    fireEvent.click(screen.getByRole('button', { name: /enviar relato/i }))
 
-    await waitFor(() => expect(screen.getByRole('button', { name: /thanks, reported/i })).toBeInTheDocument())
-    fireEvent.click(screen.getByRole('button', { name: /thanks, reported/i }))
+    await waitFor(() => expect(screen.getByRole('button', { name: /obrigado, relatado/i })).toBeInTheDocument())
+    fireEvent.click(screen.getByRole('button', { name: /obrigado, relatado/i }))
 
-    expect(screen.queryByText(/thanks, reported/i)).not.toBeInTheDocument()
-    expect(screen.getByRole('button', { name: /report a problem/i })).toBeInTheDocument()
+    expect(screen.queryByText(/obrigado, relatado/i)).not.toBeInTheDocument()
+    expect(screen.getByRole('button', { name: /reportar um problema/i })).toBeInTheDocument()
   })
 })

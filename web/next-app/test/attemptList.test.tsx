@@ -53,20 +53,20 @@ describe('AttemptList', () => {
   it('renders verdicts, corrections, and concept links', () => {
     render(<AttemptList attempts={rows} />)
     expect(screen.getAllByText('2 + 2 = ?').length).toBe(2)
-    expect(screen.getByText(/You: 5/)).toBeInTheDocument()
-    expect(screen.getByText(/Correct: 4/)).toBeInTheDocument()
+    expect(screen.getByText(/Você: 5/)).toBeInTheDocument()
+    expect(screen.getByText(/Correto: 4/)).toBeInTheDocument()
     expect(screen.getAllByText('Single-digit addition →').length).toBeGreaterThan(0)
     expect(screen.getByText('2 + 2 = 4')).toBeInTheDocument()
   })
 
   it('marks legacy rows without question text', () => {
     render(<AttemptList attempts={[{ ...rows[0], question: '' }]} />)
-    expect(screen.getByText(/question unavailable/i)).toBeInTheDocument()
+    expect(screen.getByText(/questão indisponível/i)).toBeInTheDocument()
   })
 
   it('explains the empty state', () => {
     render(<AttemptList attempts={[]} />)
-    expect(screen.getByText(/no answered questions yet/i)).toBeInTheDocument()
+    expect(screen.getByText(/nenhuma questão respondida ainda/i)).toBeInTheDocument()
   })
 })
 
@@ -75,12 +75,12 @@ describe('HistoryPage', () => {
     const { getAttempts } = await import('../lib/api')
     vi.mocked(getAttempts).mockResolvedValue({ attempts: rows, total: 2 })
     render(<HistoryPage />)
-    await screen.findByText('Showing 2 of 2')
+    await screen.findByText('Mostrando 2 de 2')
     expect(vi.mocked(getAttempts)).toHaveBeenCalledWith(
       expect.objectContaining({ incorrect_only: true }),
     )
-    fireEvent.click(screen.getByRole('button', { name: 'All' }))
-    await screen.findByText('Showing 2 of 2')
+    fireEvent.click(screen.getByRole('button', { name: 'Todas' }))
+    await screen.findByText('Mostrando 2 de 2')
     expect(vi.mocked(getAttempts)).toHaveBeenLastCalledWith(
       expect.not.objectContaining({ incorrect_only: true }),
     )
@@ -90,9 +90,9 @@ describe('HistoryPage', () => {
     const { getAttempts } = await import('../lib/api')
     vi.mocked(getAttempts).mockResolvedValue({ attempts: [rows[1]], total: 1 })
     render(<HistoryPage />)
-    await screen.findByText('Showing 1 of 1')
-    fireEvent.click(screen.getByRole('button', { name: 'quiz' }))
-    await screen.findByText('Showing 1 of 1')
+    await screen.findByText('Mostrando 1 de 1')
+    fireEvent.click(screen.getByRole('button', { name: /^quiz$/i }))
+    await screen.findByText('Mostrando 1 de 1')
     expect(vi.mocked(getAttempts)).toHaveBeenLastCalledWith(
       expect.objectContaining({ source: 'quiz' }),
     )

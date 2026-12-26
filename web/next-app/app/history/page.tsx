@@ -13,6 +13,14 @@ const PAGE_SIZE = 50
 
 const SOURCES = ['all', 'diagnostic', 'quiz', 'practice', 'review'] as const
 
+const SOURCE_LABELS: Record<(typeof SOURCES)[number], string> = {
+  all: 'Todos',
+  diagnostic: 'Diagnóstico',
+  quiz: 'Quiz',
+  practice: 'Prática',
+  review: 'Revisão',
+}
+
 export default function HistoryPage() {
   const [incorrectOnly, setIncorrectOnly] = useState(true)
   const [source, setSource] = useState<(typeof SOURCES)[number]>('all')
@@ -36,7 +44,7 @@ export default function HistoryPage() {
       setTotal(res.total)
       setAttempts(prev => (append ? [...prev, ...res.attempts] : res.attempts))
     } catch {
-      setError('Couldn\u2019t load your history. Sign in to see answers tied to your account.')
+      setError('Não foi possível carregar seu histórico. Entre para ver as respostas vinculadas à sua conta.')
     } finally {
       setLoading(false)
       setLoadingMore(false)
@@ -53,12 +61,12 @@ export default function HistoryPage() {
         <section className="pt-8 min-w-0 overflow-hidden">
           <span className="flex mb-4">
             <Link href="/profile" className="text-mathua-secondary text-sm hover:text-mathua-primary">
-              ← Back
+              ← Voltar
             </Link>
           </span>
-          <SectionHeader label="History" title="Every question you've answered" />
+          <SectionHeader label="Histórico" title="Todas as questões que você respondeu" />
           <p className="text-mathua-secondary text-sm text-center max-w-[600px] mx-auto mt-2 mb-6 px-2">
-            Every question you have answered, with your answer next to the correct one and the worked solution. Filter to the ones you missed to see what is worth revisiting.
+            Cada questão que você respondeu, com sua resposta ao lado da correta e a resolução comentada. Filtre pelas que você errou para ver o que vale revisar.
           </p>
 
           <div className="max-w-2xl mx-auto min-w-0">
@@ -76,13 +84,13 @@ export default function HistoryPage() {
                         : 'border-mathua-border text-mathua-muted hover:text-mathua-primary'
                     }`}
                   >
-                    {m === 'incorrect' ? 'Missed' : 'All'}
+                    {m === 'incorrect' ? 'Erradas' : 'Todas'}
                   </button>
                 )
               })}
             </div>
             <div className="flex gap-2 flex-wrap mb-6 items-center">
-              <span className="font-mono text-[10px] text-mathua-muted uppercase tracking-wider">Source:</span>
+              <span className="font-mono text-[10px] text-mathua-muted uppercase tracking-wider">Origem:</span>
               {SOURCES.map(s => (
                 <button
                   key={s}
@@ -94,26 +102,26 @@ export default function HistoryPage() {
                       : 'border-mathua-border text-mathua-muted hover:text-mathua-primary'
                   }`}
                 >
-                  {s}
+                  {SOURCE_LABELS[s]}
                 </button>
               ))}
             </div>
 
             {loading ? (
               <div className="text-center py-8">
-                <Loading label="LOADING HISTORY" />
+                <Loading label="CARREGANDO HISTÓRICO" />
               </div>
             ) : error ? (
               <div className="text-center py-8">
                 <p className="text-mathua-muted text-sm">{error}</p>
                 <Link href="/login" className="text-mathua-blue text-sm hover:underline mt-4 inline-block">
-                  Sign in →
+                  Entrar →
                 </Link>
               </div>
             ) : (
               <>
                 <p className="font-mono text-[11px] text-mathua-muted mb-3">
-                  Showing {attempts.length} of {total}
+                  Mostrando {attempts.length} de {total}
                 </p>
                 <AttemptList attempts={attempts} />
                 {attempts.length < total && (
@@ -124,7 +132,7 @@ export default function HistoryPage() {
                       disabled={loadingMore}
                       className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint px-6 h-11 font-mono text-xs disabled:opacity-50"
                     >
-                      {loadingMore ? 'Loading…' : 'Load more'}
+                      {loadingMore ? 'Carregando…' : 'Carregar mais'}
                     </button>
                   </div>
                 )}

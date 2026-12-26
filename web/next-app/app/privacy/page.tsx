@@ -5,9 +5,9 @@ import Footer from '../../components/Footer'
 import BottomTabs from '../../components/BottomTabs'
 
 export const metadata: Metadata = {
-  title: 'Privacy notice, Mathua',
+  title: 'Aviso de privacidade — Mathua Brasil',
   description:
-    'What the assistant sends to an AI provider, what Mathua keeps and what it never sends.',
+    'O que o assistente envia para um provedor de IA, o que o Mathua Brasil guarda e o que nunca é enviado.',
 }
 
 const monoFont = "var(--font-jetbrains-mono), 'JetBrains Mono', monospace"
@@ -32,23 +32,16 @@ const h2Style: React.CSSProperties = {
   paddingBottom: '0.5rem',
 }
 
-// The notice the assistant dock links to before a visitor's first message.
-//
-// Every claim here is one the code can be held to: the prompt carries the message and the
-// last turns only (internal/ai/redact.go), the handlers write no message to storage
-// (internal/server/ai.go logs failures, not text), the quota row holds a counter and a
-// date, and both providers are declared zero-retention in the registry. When one of those
-// changes, this page changes with it or it becomes the lie that a notice must never be.
 export default function PrivacyPage() {
   return (
     <>
       <Header />
       <div className="max-w-[680px] mx-auto px-4 sm:px-6 py-12 sm:py-20 pb-[calc(80px+env(safe-area-inset-bottom))] lg:pb-20 overflow-x-hidden min-w-0">
         <Link href="/" style={{ fontFamily: monoFont, fontSize: '13px', color: 'var(--text-muted)' }}>
-          ← Back
+          ← Voltar
         </Link>
         <div style={{ fontFamily: monoFont, fontSize: '12px', color: 'var(--text-muted)', marginTop: '1.5rem', marginBottom: '0.5rem' }}>
-          WHAT LEAVES MATHUA
+          O QUE SAI DO SERVIDOR
         </div>
         <h1
           style={{
@@ -59,86 +52,86 @@ export default function PrivacyPage() {
             marginBottom: '2rem',
           }}
         >
-          Privacy notice
+          Aviso de privacidade
         </h1>
 
         <p style={textStyle}>
-          One feature sends what you type to another company: the assistant. This page says
-          what it sends, who receives it and what Mathua keeps. Everything else in Mathua runs
-          on Mathua&rsquo;s own server.
+          Um único recurso envia o que você digita para outra empresa, quando ativado pelo
+          administrador da instância: o assistente. Esta página explica o que é enviado, quem
+          recebe e o que o Mathua Brasil mantém armazenado. Todo o restante roda no próprio
+          servidor da instância.
         </p>
 
-        <h2 style={h2Style}>The assistant</h2>
+        <h2 style={h2Style}>O assistente</h2>
         <p style={textStyle}>
-          Your message is sent with up to eight earlier turns of the same conversation, so that
-          a follow-up question can be answered. Nothing else is sent: not your name, not your
-          email address, not your student id, not your answers, not your progress and not the
-          expected answer to an exercise.
+          Quando o assistente está ativado, sua mensagem é enviada com até oito turnos anteriores
+          da mesma conversa, para que perguntas de acompanhamento possam ser respondidas. Nada
+          além disso é enviado: nem seu nome, nem seu e-mail, nem seu identificador de estudante,
+          nem suas respostas, nem seu progresso e nem a resposta esperada de um exercício.
         </p>
 
-        <h2 style={h2Style}>Who receives it</h2>
+        <h2 style={h2Style}>Quem recebe</h2>
         <p style={textStyle}>
-          Two providers answer, in this order: Groq, and Cloudflare Workers AI if Groq cannot
-          answer. Both are configured for zero retention, which means they process the request
-          and do not store it.
+          Na configuração padrão de produção, dois provedores respondem nesta ordem: Groq e,
+          caso o Groq não consiga responder, Cloudflare Workers AI. Ambos são exigidos em modo
+          de retenção zero, ou seja, processam a requisição sem armazená-la.
         </p>
 
-        <h2 style={h2Style}>What Mathua keeps</h2>
+        <h2 style={h2Style}>O que o Mathua Brasil guarda</h2>
         <p style={textStyle}>
-          The assistant&rsquo;s messages are not written to Mathua&rsquo;s database. The server
-          keeps a daily count of requests &mdash; tied to your account when you are signed in,
-          and to your IP address when you are not &mdash; so that the daily limit can be
-          enforced. That counter holds a number and a date, not your text. If a request fails,
-          the server logs the failure so it can be fixed; the log records the error, not your
-          message.
+          As mensagens enviadas ao assistente não são gravadas no banco de dados. O servidor
+          mantém apenas uma contagem diária de requisições — vinculada à sua conta quando você
+          está conectado e ao seu endereço IP quando não está — para aplicar o limite diário.
+          Esse contador guarda apenas um número e uma data, não o texto. Se uma requisição
+          falhar, o servidor registra o erro para correção, sem registrar sua mensagem.
         </p>
 
-        <h2 style={h2Style}>Accounts</h2>
+        <h2 style={h2Style}>Contas</h2>
         <p style={textStyle}>
-          If you register, Mathua stores the email address you signed up with and the practice
-          history tied to your account. The display name is whatever you type, and you can
-          leave it blank. Passwords are stored as bcrypt hashes, never as text.
+          Se você criar uma conta, o servidor armazena o e-mail usado no cadastro e o histórico
+          de prática vinculado à conta. O nome de exibição é livre e pode ficar em branco. As
+          senhas são armazenadas como hashes bcrypt, nunca em texto puro.
         </p>
 
-        <h2 style={h2Style} id="account-deletion">Deleting your account</h2>
+        <h2 style={h2Style} id="account-deletion">Exclusão da conta</h2>
         <p style={textStyle}>
-          Settings has a Delete account control. It asks you to type
-          &ldquo;delete my account&rdquo; and, for a password account, the current
-          password. It then removes the account and everything owned by it:
-          progress, attempts, sessions, quiz history, connected sign-ins,
-          settings, plans and avatars. Nothing is kept. Guest progress lives in
-          the browser and goes when you clear site data.
+          Em Configurações há a opção de excluir a conta. Ela pede que você digite
+          &ldquo;delete my account&rdquo; e, para contas com senha, a senha atual. Em seguida,
+          remove a conta e tudo o que pertence a ela: progresso, tentativas, sessões, histórico
+          de quizzes, acessos vinculados, configurações, planos e avatares. Nada é mantido. O
+          progresso como visitante fica apenas no navegador e é apagado ao limpar os dados do
+          site.
         </p>
         <p style={textStyle}>
-          If you cannot sign in, open an issue in the repository and name the
-          account to remove. That reaches the same queue as a report.
-        </p>
-
-        <h2 style={h2Style}>The contact box</h2>
-        <p style={textStyle}>
-          The box on the contact page writes your message into the same table as a report
-          about a question. The text you write is stored, and so is your account id if you
-          are signed in, or the guest id your browser already carries if you are not. It is
-          read in the moderation queue and kept so that the conversation about a fix has a
-          record. Do not put a password in it, and do not put anyone else&rsquo;s details in it.
+          Se não conseguir entrar na conta, use o campo de mensagem na página de Contato para
+          solicitar a remoção.
         </p>
 
-        <h2 style={h2Style}>Age</h2>
+        <h2 style={h2Style}>Caixa de contato</h2>
         <p style={textStyle}>
-          The assistant is for people aged 13 or older. If you are younger than that, do not
-          use it. The rest of Mathua works without it.
+          O formulário da página de Contato grava sua mensagem na mesma tabela dos relatos de
+          questões. O texto escrito é armazenado junto com o identificador da sua conta (se
+          estiver conectado) ou o identificador de visitante do navegador. A mensagem é lida na
+          fila de moderação e mantida como registro do que foi corrigido. Não coloque senhas nem
+          dados pessoais de terceiros nesse campo.
         </p>
 
-        <h2 style={h2Style}>Changes and questions</h2>
+        <h2 style={h2Style}>Idade</h2>
         <p style={textStyle}>
-          If what the assistant sends changes, the notice in the panel asks you again rather
-          than assuming your earlier answer still applies. Questions about this notice can go
-          to the repository&rsquo;s issue tracker:{' '}
+          O assistente é destinado a pessoas com 13 anos ou mais. Se você for mais jovem, não o
+          utilize. Todo o restante do Mathua Brasil funciona normalmente sem ele.
+        </p>
+
+        <h2 style={h2Style}>Alterações e dúvidas</h2>
+        <p style={textStyle}>
+          Se o conjunto de dados enviado pelo assistente mudar, o aviso no painel pedirá sua
+          confirmação novamente em vez de presumir que o aceite anterior continua válido. Dúvidas
+          sobre este aviso podem ser enviadas no rastreador de issues do fork:{' '}
           <a
-            href="https://github.com/chuma-beep/mathua/issues"
+            href="https://github.com/mathua-ptbr/mathua/issues"
             style={{ color: 'var(--text-primary)', textDecoration: 'underline' }}
           >
-            github.com/chuma-beep/mathua
+            github.com/mathua-ptbr/mathua
           </a>
           .
         </p>

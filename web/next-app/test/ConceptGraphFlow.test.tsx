@@ -50,12 +50,12 @@ const concepts = [
 describe('ConceptGraphFlow', () => {
   it('renders without crashing and shows the search box', () => {
     render(<ConceptGraphFlow concepts={concepts} />)
-    expect(screen.getByPlaceholderText('Search concepts…')).toBeInTheDocument()
+    expect(screen.getByPlaceholderText('Buscar conceitos…')).toBeInTheDocument()
   })
 
   it('renders the empty state when there are no concepts', () => {
     render(<ConceptGraphFlow concepts={[]} />)
-    expect(screen.getByText('No concepts to display')).toBeInTheDocument()
+    expect(screen.getByText('Nenhum conceito para exibir')).toBeInTheDocument()
   })
 
   it('draws no bordered box rounded, because the house style is square', () => {
@@ -94,7 +94,7 @@ describe('ConceptGraphFlow', () => {
   it('search finds a concept and selecting it calls onSelectionChange', async () => {
     const onSelectionChange = vi.fn()
     render(<ConceptGraphFlow concepts={concepts} onSelectionChange={onSelectionChange} />)
-    const input = screen.getByPlaceholderText('Search concepts…')
+    const input = screen.getByPlaceholderText('Buscar conceitos…')
     fireEvent.change(input, { target: { value: 'multipl' } })
     const hits = await screen.findAllByText('Multiplication')
     fireEvent.click(hits[0])
@@ -109,9 +109,9 @@ describe('ConceptGraphFlow', () => {
     // getByRole would compute an empty accessible name here: jsdom gives the
     // React Flow node wrapper no dimensions, so RF hides it with display:none.
     // Match the aria-label directly instead.
-    const node = container.querySelector('.concept-node[aria-label*="40% toward mastery"]')
+    const node = container.querySelector('.concept-node[aria-label*="40% para o domínio"]')
     expect(node).not.toBeNull()
-    expect(node!.querySelector('.node-progress-tip')!.textContent).toBe('40% toward mastery')
+    expect(node!.querySelector('.node-progress-tip')!.textContent).toBe('40% para o domínio')
   })
 
   it('shows a not-started tooltip on nodes without progress', () => {
@@ -120,7 +120,7 @@ describe('ConceptGraphFlow', () => {
     )
     const node = container.querySelector('.concept-node[aria-label*="Addition"]')
     expect(node).not.toBeNull()
-    expect(node!.querySelector('.node-progress-tip')!.textContent).toBe('Not started')
+    expect(node!.querySelector('.node-progress-tip')!.textContent).toBe('Não iniciado')
   })
 
   it('gives a decaying concept the same full bar as a mastered one, and says why', () => {
@@ -153,13 +153,13 @@ describe('ConceptGraphFlow', () => {
     // Same words about attainment, different words about what is outstanding.
     const tipOf = (c: HTMLElement) =>
       c.querySelector('.concept-node[aria-label*="Addition"] .node-progress-tip')!.textContent
-    expect(tipOf(freshC)).toBe('100% toward mastery')
-    expect(tipOf(staleC)).toBe('Due for review')
+    expect(tipOf(freshC)).toBe('100% para o domínio')
+    expect(tipOf(staleC)).toBe('Revisão pendente')
 
     // And the accessible label distinguishes them, so the state is not colour-only for
     // anyone who cannot see the hue.
     expect(staleC.querySelector('.concept-node[aria-label*="Addition"]')!.getAttribute('aria-label'))
-      .toContain('Due for review')
+      .toContain('Revisão pendente')
   })
 
   it('derives locked statuses that flow into node colors', () => {
@@ -172,8 +172,8 @@ describe('ConceptGraphFlow', () => {
   it('opens the list view and selects a concept via its buttons', () => {
     const onSelectionChange = vi.fn()
     render(<ConceptGraphFlow concepts={concepts} onSelectionChange={onSelectionChange} />)
-    fireEvent.click(screen.getByRole('button', { name: 'Open concept list' }))
-    const dialog = screen.getByRole('dialog', { name: 'Concept list' })
+    fireEvent.click(screen.getByRole('button', { name: 'Abrir lista de conceitos' }))
+    const dialog = screen.getByRole('dialog', { name: 'Lista de conceitos' })
     expect(dialog).toBeInTheDocument()
     fireEvent.click(within(dialog).getByRole('button', { name: /Addition/ }))
     expect(onSelectionChange).toHaveBeenCalledWith('add')
@@ -182,13 +182,13 @@ describe('ConceptGraphFlow', () => {
 
   it('filters the list view and reports no matches for junk queries', () => {
     render(<ConceptGraphFlow concepts={concepts} />)
-    fireEvent.click(screen.getByRole('button', { name: 'Open concept list' }))
-    const dialog = screen.getByRole('dialog', { name: 'Concept list' })
-    fireEvent.change(within(dialog).getByLabelText('Filter concepts'), {
+    fireEvent.click(screen.getByRole('button', { name: 'Abrir lista de conceitos' }))
+    const dialog = screen.getByRole('dialog', { name: 'Lista de conceitos' })
+    fireEvent.change(within(dialog).getByLabelText('Filtrar conceitos'), {
       target: { value: 'zzzz' },
     })
-    expect(within(dialog).getByText('No matching concepts')).toBeInTheDocument()
-    fireEvent.keyDown(within(dialog).getByLabelText('Filter concepts'), {
+    expect(within(dialog).getByText('Nenhum conceito encontrado')).toBeInTheDocument()
+    fireEvent.keyDown(within(dialog).getByLabelText('Filtrar conceitos'), {
       key: 'Escape',
     })
     expect(screen.queryByRole('dialog')).not.toBeInTheDocument()
@@ -278,7 +278,7 @@ describe('ConceptGraphFlow keyboard controls', () => {
 
   it('ignores shortcuts while typing in the search input', () => {
     renderEngaged()
-    fireEvent.keyDown(screen.getByPlaceholderText('Search concepts…'), { key: '+' })
+    fireEvent.keyDown(screen.getByPlaceholderText('Buscar conceitos…'), { key: '+' })
     expect(reactFlowMocks.zoomIn).not.toHaveBeenCalled()
   })
 
@@ -298,8 +298,8 @@ describe('ConceptGraphFlow keyboard controls', () => {
   it('Escape closes the list view before clearing the selection', () => {
     const onSelectionChange = vi.fn()
     renderEngaged({ selectedId: 'mul', onSelectionChange })
-    fireEvent.click(screen.getByRole('button', { name: 'Open concept list' }))
-    expect(screen.getByRole('dialog', { name: 'Concept list' })).toBeInTheDocument()
+    fireEvent.click(screen.getByRole('button', { name: 'Abrir lista de conceitos' }))
+    expect(screen.getByRole('dialog', { name: 'Lista de conceitos' })).toBeInTheDocument()
     // isolate from React Flow's mount-time empty-selection callback
     onSelectionChange.mockClear()
     fireEvent.keyDown(window, { key: 'Escape' })
@@ -341,15 +341,15 @@ describe('ConceptGraphFlow goal and focus', () => {
 
   it('keeps every concept in the concept list when Goal path trims the graph', () => {
     render(<ConceptGraphFlow concepts={many} goalId="b2" trimToGoal />)
-    fireEvent.click(screen.getByRole('button', { name: 'Open concept list' }))
-    const dialog = screen.getByRole('dialog', { name: 'Concept list' })
+    fireEvent.click(screen.getByRole('button', { name: 'Abrir lista de conceitos' }))
+    const dialog = screen.getByRole('dialog', { name: 'Lista de conceitos' })
     expect(within(dialog).getByText('Alpha Two')).toBeInTheDocument()
     expect(within(dialog).getByText('Gamma One')).toBeInTheDocument()
   })
 
   it('searches every concept when Goal path trims the graph', async () => {
     render(<ConceptGraphFlow concepts={many} goalId="b2" trimToGoal />)
-    fireEvent.change(screen.getByPlaceholderText('Search concepts…'), {
+    fireEvent.change(screen.getByPlaceholderText('Buscar conceitos…'), {
       target: { value: 'Gamma' },
     })
     expect(await screen.findByText('Gamma One')).toBeInTheDocument()
@@ -357,8 +357,8 @@ describe('ConceptGraphFlow goal and focus', () => {
 
   it('marks the goal node', () => {
     render(<ConceptGraphFlow concepts={many} goalId="b2" />)
-    expect(screen.getByLabelText(/Beta Two, domB domain.*your goal/)).toBeInTheDocument()
-    expect(screen.getAllByText('Goal').length).toBeGreaterThan(0)
+    expect(screen.getByLabelText(/Beta Two, domínio domB.*sua meta/)).toBeInTheDocument()
+    expect(screen.getAllByText('Meta').length).toBeGreaterThan(0)
   })
 
   it('offers set, clear and focus actions in the detail panel', () => {
@@ -377,9 +377,9 @@ describe('ConceptGraphFlow goal and focus', () => {
       />
     )
 
-    fireEvent.click(screen.getByRole('button', { name: 'Set as goal' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Definir como meta' }))
     expect(onSetGoal).toHaveBeenCalledWith('b1')
-    fireEvent.click(screen.getByRole('button', { name: 'Focus on this concept' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Focar neste conceito' }))
     expect(onFocus).toHaveBeenCalledWith('b1')
 
     rerender(
@@ -394,9 +394,9 @@ describe('ConceptGraphFlow goal and focus', () => {
         onClearFocus={onClearFocus}
       />
     )
-    fireEvent.click(screen.getByRole('button', { name: 'Goal set · Clear goal' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Meta definida · Limpar meta' }))
     expect(onClearGoal).toHaveBeenCalled()
-    fireEvent.click(screen.getByRole('button', { name: 'Exit focus' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Sair do foco' }))
     expect(onClearFocus).toHaveBeenCalled()
   })
 })

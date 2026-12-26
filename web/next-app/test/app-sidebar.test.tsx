@@ -116,14 +116,14 @@ describe('AppSidebar', () => {
     expect(screen.getByText('Documentação')).toBeInTheDocument()    
   })
 
-  it('renders Resources links with Docs, Glossary, Contribute, and Creator note links', () => {
+  it('renders Resources links with Docs, Glossary, and Contribute links', () => {
     renderSidebar()
     fireEvent.click(screen.getByRole('button', { name: 'Recursos' }))
-    for (const label of ['Documentação', 'Glossário', 'Contribuir', 'Nota do criador']) {    
+    for (const label of ['Documentação', 'Glossário', 'Contribuir']) {    
       expect(screen.getByText(label)).toBeInTheDocument()
     }
     const sidebar = screen.getByTestId('profile-sidebar')
-    for (const href of ['/docs', '/glossary', '/docs/contributing', '/note']) {
+    for (const href of ['/docs', '/glossary', '/docs/contributing']) {
       const link = sidebar.querySelector(`a[href="${href}"]`)!
       expect(link).not.toBeNull()
       expectFixedBox(link)
@@ -193,7 +193,7 @@ describe('AppSidebar', () => {
     const sidebar = screen.getByTestId('profile-sidebar')
     // Every text label next to an icon carries the collapse-hide class;
     // tooltips (not visible text) carry the label when collapsed.
-    const labels = ['Mathua', 'Aprender', 'Grafo', 'Domínios', 'Ranking', 'Histórico', 'Notificações', 'Configurações', 'Recursos', 'Documentação', 'Contribuir', 'Nota do criador', 'Sair']    
+    const labels = ['Mathua', 'Aprender', 'Grafo', 'Domínios', 'Ranking', 'Histórico', 'Notificações', 'Configurações', 'Recursos', 'Documentação', 'Contribuir', 'Sair']    
     for (const label of labels) {
       const el = screen.getByText(label, { exact: true })
       expect(sidebar.contains(el)).toBe(true)

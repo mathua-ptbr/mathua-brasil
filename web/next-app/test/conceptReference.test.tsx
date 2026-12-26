@@ -62,7 +62,7 @@ async function openFirstMenu() {
   // Wait for the full list: findAllByRole resolves on the first match, which can hand back a
   // node replaced by a later block's render.
   await screen.findByText(/KP two/)
-  const menus = await screen.findAllByRole('button', { name: /Report options/ })
+  const menus = await screen.findAllByRole('button', { name: /Opções de relato/ })
   fireEvent.click(menus[0])
 }
 
@@ -71,8 +71,8 @@ describe('reference blocks', () => {
     render(<ConceptReference conceptId="c1" />)
     await screen.findByText(/KP two/)
 
-    expect(screen.queryByText('Report a problem')).toBeNull()
-    const menus = await screen.findAllByRole('button', { name: /Report options/ })
+    expect(screen.queryByText('Reportar um problema')).toBeNull()
+    const menus = await screen.findAllByRole('button', { name: /Opções de relato/ })
     expect(menus).toHaveLength(2)
 
     // The concept's own diagram rides one block, not all of them: the same figure three times
@@ -83,8 +83,8 @@ describe('reference blocks', () => {
   it('sends concept, kind and block id, so a report can be located', async () => {
     render(<ConceptReference conceptId="c1" />)
     await openFirstMenu()
-    fireEvent.click(screen.getByText('Report a problem'))
-    fireEvent.click(screen.getByText('Send report'))
+    fireEvent.click(screen.getByText('Reportar um problema'))
+    fireEvent.click(screen.getByText('Enviar relato'))
     await waitFor(() => expect(submitReportMock).toHaveBeenCalledTimes(1))
     const payload = (submitReportMock.mock.calls[0] as unknown[])[0] as {
       concept_id?: string
@@ -100,7 +100,7 @@ describe('reference blocks', () => {
     render(<ConceptReference conceptId="c1" />)
     await screen.findByText(/KP one/)
     expect(screen.queryByAltText(/Diagrama resolvido/)).toBeNull()
-    expect(await screen.findAllByRole('button', { name: /Report options/ })).toHaveLength(2)
+    expect(await screen.findAllByRole('button', { name: /Opções de relato/ })).toHaveLength(2)
   })
 
   it('collapses a body that repeats under a different label, keeping both names', async () => {

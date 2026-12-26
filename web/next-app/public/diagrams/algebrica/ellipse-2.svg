@@ -27,9 +27,9 @@
                 <tspan x="204.5" y="202">F₂</tspan>
             </text>
             <text font-size="11" font-weight="normal" line-spacing="13" fill="#636363">
-                <tspan x="99" y="11">The sum of the distances from point P </tspan>
-                <tspan x="99" y="24">to the foci F₁ and F₂ remains constant </tspan>
-                <tspan x="99" y="37">as P moves along the ellipse.</tspan>
+                <tspan x="99" y="11">A soma das distâncias do ponto P aos focos F₁ e F₂</tspan>
+                <tspan x="99" y="24">permanece constante enquanto P se move</tspan>
+                <tspan x="99" y="37">ao longo da elipse.</tspan>
             </text>
         </g>
     </g>

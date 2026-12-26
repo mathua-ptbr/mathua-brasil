@@ -4546,7 +4546,7 @@ func (s *Server) handleQuizAnswer(w http.ResponseWriter, r *http.Request) {
 		gr = grader.Result{Correct: false}
 		feedback = explanation
 		if feedback == "" {
-			feedback = "Not quite."
+			feedback = "Ainda não."
 		}
 	}
 	// Record via quiz engine (advance index)

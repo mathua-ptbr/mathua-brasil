@@ -51,7 +51,7 @@ export function WeekPicker({
   return (
     <Popover open={open} onOpenChange={setOpen}>
       <PopoverTrigger asChild>
-        <Button variant="outline" className={triggerClass} aria-label="Choose a week">
+        <Button variant="outline" className={triggerClass} aria-label="Escolher uma semana">
           {weekLabel(value)}
           <ChevronDown size={14} aria-hidden="true" />
         </Button>
@@ -70,7 +70,7 @@ export function WeekPicker({
           className="rounded-none"
         />
         <p className="border-t border-mathua-border px-3 py-2 font-mono text-[10px] text-mathua-muted">
-          Any day opens that Monday to Sunday week, UTC.
+          Qualquer dia abre a respectiva semana de segunda a domingo, UTC.
         </p>
       </PopoverContent>
     </Popover>
@@ -111,14 +111,14 @@ export function MonthPicker({
   return (
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
-        <Button variant="outline" className={triggerClass} aria-label="Choose a month">
+        <Button variant="outline" className={triggerClass} aria-label="Escolher um mês">
           {monthLabel(value)}
           <ChevronDown size={14} aria-hidden="true" />
         </Button>
       </DropdownMenuTrigger>
       <DropdownMenuContent align="center" className="max-h-[320px] w-48 overflow-y-auto rounded-none border-mathua-border">
         <DropdownMenuLabel className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">
-          Month
+          Mês
         </DropdownMenuLabel>
         <DropdownMenuSeparator className="bg-mathua-border" />
         <DropdownMenuRadioGroup value={value} onValueChange={onChange}>
@@ -170,7 +170,7 @@ export function PeriodArrows({
         size="icon"
         onClick={onPrev}
         disabled={prevDisabled}
-        aria-label={`Previous ${label}`}
+        aria-label={label === 'semana' ? 'Semana anterior' : label === 'mês' ? 'Mês anterior' : `Anterior (${label})`}
         className="h-9 w-9 rounded-none border-mathua-border bg-mathua-surface text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue"
       >
         <ChevronLeft size={15} aria-hidden="true" />
@@ -181,7 +181,7 @@ export function PeriodArrows({
         size="icon"
         onClick={onNext}
         disabled={nextDisabled}
-        aria-label={`Next ${label}`}
+        aria-label={label === 'semana' ? 'Próxima semana' : label === 'mês' ? 'Próximo mês' : `Próximo (${label})`}
         className="h-9 w-9 rounded-none border-mathua-border bg-mathua-surface text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue"
       >
         <ChevronRight size={15} aria-hidden="true" />

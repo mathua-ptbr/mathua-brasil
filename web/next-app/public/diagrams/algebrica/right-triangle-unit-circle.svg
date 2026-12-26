@@ -19,6 +19,6 @@
 <text x="228" y="32" font-size="14" font-family="serif" fill="#636363">y</text>
 <text x="289.4364033216744" y="176.98176727367155" font-size="14" font-family="serif" fill="#333333">1</text>
 <text x="281.4364033216744" y="238" font-size="13" font-family="serif" fill="#2980b9" text-anchor="middle">cos(θ)</text>
-<text x="352.8728066433488" y="176.98176727367155" font-size="13" font-family="serif" fill="#e74c3c">sin(θ)</text>
-<text x="220" y="50" font-size="13" font-family="serif" fill="#333333" text-anchor="middle">Right triangle inscribed in unit circle</text>
+<text x="352.8728066433488" y="176.98176727367155" font-size="13" font-family="serif" fill="#e74c3c">sen(θ)</text>
+<text x="220" y="50" font-size="13" font-family="serif" fill="#333333" text-anchor="middle">Triângulo retângulo inscrito no círculo trigonométrico</text>
 </svg>

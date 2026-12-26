@@ -146,16 +146,16 @@ export default function QuizHost() {
       setPhase('quiz')
     } catch (e) {
       if (isQuizNotDue(e)) {
-        toast.error('Mastery check not due yet.')
+        toast.error('Verificação de domínio ainda não disponível.')
         setStartBlocked(true)
-        setStartError('The mastery check is not due yet. Keep learning and this page will offer it when enough XP is earned.')
+        setStartError('A verificação de domínio ainda não está disponível. Continue estudando e esta página a oferecerá quando você acumular XP suficiente.')
       } else if (isNoQuizCandidates(e)) {
-        toast.error('No mastery check is ready yet.')
+        toast.error('Nenhuma verificação de domínio pronta ainda.')
         setStartNoCandidates(true)
-        setStartError('The mastery check has no concepts ready yet. Keep learning and try again when more topics are ready to assess.')
+        setStartError('A verificação de domínio ainda não tem conceitos prontos. Continue estudando e tente novamente quando mais tópicos estiverem prontos para avaliação.')
       } else {
-        toast.error('Quiz failed to start, try again.')
-        setStartError('The quiz could not start. That is a request problem, not a missing topic. Nothing is wrong with the topics, the request failed.')
+        toast.error('Não foi possível iniciar o quiz. Tente novamente.')
+        setStartError('Não foi possível iniciar o quiz. Isso é um problema na requisição, não falta de tópicos. Não há nada errado com os tópicos; a requisição falhou.')
       }
       setPhase('failed')
     } finally {
@@ -184,7 +184,7 @@ export default function QuizHost() {
       const data = await submitQuizAnswer(quizSessionId.current, quizConceptId.current, answer, elapsed, dontKnow)
       const correct = data.correct || false
       // An admitted unknown is not a wrong answer, so it does not get the wrong answer's words.
-      const feedback = dontKnow ? '' : data.feedback || (correct ? 'Correct!' : 'Not quite.')
+      const feedback = dontKnow ? '' : data.feedback || (correct ? 'Correto!' : 'Ainda não.')
       setQuizAccuracy(prev => ({ correct: prev.correct + (correct ? 1 : 0), total: prev.total + 1 }))
       setQuizAnswerXP(prev => prev + (data.xp ?? 0))
       setQuizAdjustment(prev => prev + (data.xp_adjustment ?? 0))
@@ -217,7 +217,7 @@ export default function QuizHost() {
       }
       setLoading(false)
     } catch (e) {
-      setSubmitError(toSubmitError(e, 'Failed to submit quiz answer.'))
+      setSubmitError(toSubmitError(e, 'Não foi possível enviar a resposta do quiz.'))
       setLoading(false)
     }
   }
@@ -260,7 +260,7 @@ export default function QuizHost() {
         data,
       )
     } catch (e) {
-      setSubmitError(toSubmitError(e, 'Failed to skip quiz question.'))
+      setSubmitError(toSubmitError(e, 'Não foi possível pular a questão do quiz.'))
     } finally {
       setLoading(false)
     }
@@ -303,7 +303,7 @@ export default function QuizHost() {
               disabled={loading}
               className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-12 px-8 font-medium text-sm disabled:opacity-50"
             >
-              Start quiz →
+              Iniciar quiz →
             </button>
           </div>
         </div>
@@ -314,7 +314,7 @@ export default function QuizHost() {
   if (phase === 'loading') {
     return (
       <div className="py-20 text-center">
-        <Loading label="LOADING QUIZ" />
+        <Loading label="CARREGANDO QUIZ" />
       </div>
     )
   }
@@ -324,7 +324,7 @@ export default function QuizHost() {
       <div className="max-w-2xl mx-auto text-center">
         <SectionHeader label="Quiz" title={startBlocked ? 'Verificação de domínio ainda não disponível' : startNoCandidates ? 'Nenhuma verificação de domínio pronta ainda' : 'Não foi possível iniciar o quiz'} />
         <p role="alert" className="font-mono text-sm text-mathua-secondary mt-4">
-          {startError || 'The quiz could not start.'}
+          {startError || 'Não foi possível iniciar o quiz.'}
         </p>
         <div className="mt-6 flex gap-3 justify-center">
           <button type="button" onClick={() => { void startQuiz() }} className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-12 px-8 text-sm">Tentar novamente →</button>
@@ -340,7 +340,7 @@ export default function QuizHost() {
         {quizAccuracy.total === 0 && skipCount === 0 ? (
           <>
             <SectionHeader label="Quiz" title="Nenhuma questão disponível" />
-            <p className="font-mono text-sm text-mathua-secondary mt-4">There are no quiz questions available right now, try again later.</p>
+            <p className="font-mono text-sm text-mathua-secondary mt-4">Não há questões de quiz disponíveis no momento. Tente novamente mais tarde.</p>
             <div className="mt-6 flex gap-3 justify-center">
               <button type="button" onClick={startQuiz} className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-12 px-8 text-sm">Tentar novamente →</button>
               <Link href="/profile" className="border border-mathua-border text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue rounded-none h-12 px-8 text-sm inline-flex items-center">Voltar para o perfil →</Link>
@@ -397,10 +397,10 @@ export default function QuizHost() {
 
   return (
     <>
-      <SectionHeader label={`Quiz question ${quizCount}${quizQuestionsTotal > 0 ? ` of ${quizQuestionsTotal}` : ''}`} title={quizConceptName} />
+      <SectionHeader label={`Questão ${quizCount}${quizQuestionsTotal > 0 ? ` de ${quizQuestionsTotal}` : ''} do quiz`} title={quizConceptName} />
       <div className="max-w-2xl mx-auto min-w-0 overflow-hidden px-2 sm:px-0">
         <div className="mb-4 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-mono text-mathua-muted justify-center">
-          <span className={quizAccuracy.correct / Math.max(quizAccuracy.total, 1) >= 0.7 ? 'text-mathua-green' : ''}>{quizAccuracy.correct}/{quizAccuracy.total} correct</span>
+          <span className={quizAccuracy.correct / Math.max(quizAccuracy.total, 1) >= 0.7 ? 'text-mathua-green' : ''}>{quizAccuracy.correct}/{quizAccuracy.total} corretas</span>
           {quizLastResult && ((quizLastResult.xp ?? 0) + (quizLastResult.xpAdjustment ?? 0)) !== 0 ? (
             <span className={((quizLastResult.xp ?? 0) + (quizLastResult.xpAdjustment ?? 0)) > 0 ? 'text-yellow-400' : 'text-mathua-red'}>
               {((quizLastResult.xp ?? 0) + (quizLastResult.xpAdjustment ?? 0)) > 0 ? '+' : ''}
@@ -428,7 +428,7 @@ export default function QuizHost() {
                   disabled={loading}
                   status={quizLastResult ? (quizLastResult.correct ? 'correct' : 'incorrect') : 'default'}
                   inputMode={answerFormat.inputMode}
-              placeholder="Your answer..."
+              placeholder="Sua resposta..."
                   className="sm:flex-1"
                   focusRef={quizInputRef}
                 />
@@ -505,12 +505,12 @@ export default function QuizHost() {
               onClick={goNextQuiz}
               className="clear-of-tabs border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-12 px-8 font-medium text-sm shrink-0"
             >
-              Next →
+              Próxima →
             </button>
           </div>
         ) : quizLastResult && finished ? (
           <div className="mb-6 text-center text-mathua-muted text-xs font-mono">
-            Wrapping up…
+            Concluindo…
           </div>
         ) : null}
       </div>

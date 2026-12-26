@@ -99,7 +99,7 @@ export default function SubmitErrorBlock({
       </div>
       {!sessionGone && skipsExhausted && (
         <p className="mt-2 font-mono text-[10px] text-mathua-muted">
-          No skips left, restart for a fresh run.
+          Sem pulos restantes; reinicie para uma nova tentativa.
         </p>
       )}
     </div>

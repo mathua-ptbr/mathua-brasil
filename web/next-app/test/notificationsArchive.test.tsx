@@ -52,7 +52,7 @@ describe('the notification history page', () => {
 
     expect(await screen.findByText('You have 3 concepts due for review')).toBeTruthy()
     expect(screen.getByText('A short session keeps them fresh.')).toBeTruthy()
-    expect(screen.getByText('Review')).toBeTruthy()
+    expect(screen.getByText('Revisão')).toBeTruthy()
     expect(listNotifications).toHaveBeenCalledWith(
       expect.objectContaining({ limit: 20, kind: '', unreadOnly: false }),
     )
@@ -62,7 +62,7 @@ describe('the notification history page', () => {
     render(<NotificationsArchivePage />)
     await screen.findByText('You have 3 concepts due for review')
 
-    fireEvent.click(screen.getByRole('button', { name: 'Milestones' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Marcos' }))
 
     await waitFor(() =>
       expect(listNotifications).toHaveBeenLastCalledWith(
@@ -75,7 +75,7 @@ describe('the notification history page', () => {
     render(<NotificationsArchivePage />)
     await screen.findByText('You have 3 concepts due for review')
 
-    fireEvent.click(screen.getByRole('button', { name: /Unread/ }))
+    fireEvent.click(screen.getByRole('button', { name: /Não lidas/ }))
     await waitFor(() =>
       expect(listNotifications).toHaveBeenLastCalledWith(
         expect.objectContaining({ unreadOnly: true }),
@@ -92,9 +92,9 @@ describe('the notification history page', () => {
     render(<NotificationsArchivePage />)
     await screen.findByText('You have 3 concepts due for review')
 
-    fireEvent.click(screen.getByRole('button', { name: 'Mark all read' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Marcar todas como lidas' }))
 
     await waitFor(() => expect(markAllNotificationsRead).toHaveBeenCalled())
-    expect(screen.queryByLabelText('Unread notification')).toBeNull()
+    expect(screen.queryByLabelText('Notificação não lida')).toBeNull()
   })
 })

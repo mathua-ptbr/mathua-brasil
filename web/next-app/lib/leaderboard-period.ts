@@ -53,26 +53,26 @@ export function shiftMonthKey(key: string, delta: number): string {
 
 export function weekLabel(key: string): string {
   const value = parsePeriodKey(key)
-  if (!value) return 'This week'
-  return `Week of ${value.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' })}`
+  if (!value) return 'Esta semana'
+  return `Semana de ${value.toLocaleDateString('pt-BR', { day: 'numeric', month: 'short', timeZone: 'UTC' })}`
 }
 
 export function monthLabel(key: string): string {
   const value = parsePeriodKey(key)
-  if (!value) return 'This month'
-  return value.toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' })
+  if (!value) return 'Este mês'
+  return value.toLocaleDateString('pt-BR', { month: 'long', year: 'numeric', timeZone: 'UTC' })
 }
 
 export function periodLabel(view: LeaderboardView, start?: string): string {
-  if (view === 'all_time') return 'All time'
-  if (!start) return view === 'monthly' ? 'This month' : 'This week'
+  if (view === 'all_time') return 'Geral'
+  if (!start) return view === 'monthly' ? 'Este mês' : 'Esta semana'
   return view === 'monthly' ? monthLabel(start) : weekLabel(start)
 }
 
 export function scoreLabel(view: LeaderboardView, final = false): string {
-  if (view === 'all_time') return 'Lifetime'
-  if (view === 'monthly') return final ? 'That month' : 'This month'
-  return final ? 'That week' : 'This week'
+  if (view === 'all_time') return 'Total'
+  if (view === 'monthly') return final ? 'Naquele mês' : 'Neste mês'
+  return final ? 'Naquela semana' : 'Nesta semana'
 }
 
 // monthsAvailable hides the Month tab until at least one past month exists.

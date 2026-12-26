@@ -13,5 +13,5 @@
 <text x="235.0" y="109.0" font-size="13" font-family="serif" fill="#e74c3c" text-anchor="middle">a</text>
 <text x="115.0" y="180.0" font-size="13" font-family="serif" fill="#2980b9" text-anchor="middle">b</text>
 <text x="245.0" y="240.0" font-size="13" font-family="serif" fill="#27ae60" text-anchor="middle">c</text>
-<text x="200" y="345" font-size="13" font-family="serif" fill="#333333" text-anchor="middle">a/sin(A) = b/sin(B) = c/sin(C) = 2R</text>
+<text x="200" y="345" font-size="13" font-family="serif" fill="#333333" text-anchor="middle">a/sen(A) = b/sen(B) = c/sen(C) = 2R</text>
 </svg>

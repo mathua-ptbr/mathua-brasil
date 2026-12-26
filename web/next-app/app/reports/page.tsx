@@ -6,6 +6,7 @@ import AppShell from '@/components/app-shell'
 import Footer from '@/components/Footer'
 import SectionHeader from '@/components/SectionHeader'
 import { getLearnerReport, getLearnerReportHistory } from '@/lib/api'
+import { DOMAIN_ORDER, SHOW_UNIVERSITY, domainLabel } from '@/lib/graphDomains'
 import type {
   LearnerAssessment,
   LearnerDomainSummary,
@@ -14,53 +15,55 @@ import type {
   LearnerReport,
 } from '@/lib/api'
 
+const VISIBLE_DOMAINS = new Set<string>(DOMAIN_ORDER)
+
 const PERIODS = [
-  { days: 7, label: 'Last 7 days' },
-  { days: 30, label: 'Last 30 days' },
-  { days: 90, label: 'Last 90 days' },
-  { days: 0, label: 'All history' },
+  { days: 7, label: 'Últimos 7 dias' },
+  { days: 30, label: 'Últimos 30 dias' },
+  { days: 90, label: 'Últimos 90 dias' },
+  { days: 0, label: 'Todo o histórico' },
 ]
 
 const TABS = [
-  { id: 'overview', label: 'Overview' },
-  { id: 'mastery', label: 'Mastery' },
-  { id: 'assessments', label: 'Assessments' },
-  { id: 'history', label: 'Learning history' },
+  { id: 'overview', label: 'Visão geral' },
+  { id: 'mastery', label: 'Domínio' },
+  { id: 'assessments', label: 'Avaliações' },
+  { id: 'history', label: 'Histórico de estudo' },
 ] as const
 
 type TabID = (typeof TABS)[number]['id']
 
 function fmtDate(value?: string): string {
-  if (!value) return 'Not recorded'
+  if (!value) return 'Não registrado'
   const d = new Date(value)
-  if (Number.isNaN(d.getTime())) return 'Not recorded'
-  return d.toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' })
+  if (Number.isNaN(d.getTime())) return 'Não registrado'
+  return d.toLocaleDateString('pt-BR', { year: 'numeric', month: 'short', day: 'numeric' })
 }
 
 function fmtDateTime(value?: string): string {
-  if (!value) return 'Not recorded'
+  if (!value) return 'Não registrado'
   const d = new Date(value)
-  if (Number.isNaN(d.getTime())) return 'Not recorded'
-  return d.toLocaleString(undefined, { year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' })
+  if (Number.isNaN(d.getTime())) return 'Não registrado'
+  return d.toLocaleString('pt-BR', { year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' })
 }
 
 function stateLabel(row: LearnerMasteryRow): string {
-  if (row.decaying) return 'Due for review'
+  if (row.decaying) return 'Revisão pendente'
   switch (row.state) {
     case 'mastered':
-      return 'Mastered'
+      return 'Dominado'
     case 'due_for_review':
-      return 'Due for review'
+      return 'Revisão pendente'
     case 'in_progress':
-      return 'In progress'
+      return 'Em andamento'
     case 'unlocked':
-      return 'Accessible'
+      return 'Acessível'
     case 'upcoming':
-      return 'Not yet accessible'
+      return 'Ainda não acessível'
     case 'locked':
-      return 'Locked'
+      return 'Bloqueado'
     default:
-      return row.state || 'Unknown'
+      return row.state || 'Desconhecido'
   }
 }
 
@@ -108,9 +111,9 @@ export default function ReportsPage() {
       setHistory(data.history ?? [])
       setHistoryTotal(data.history_total)
       setVisibleMastery(100)
-      if (!nextDomain) setDomainOptions(data.domains ?? [])
+      if (!nextDomain) setDomainOptions((data.domains ?? []).filter((d) => SHOW_UNIVERSITY || VISIBLE_DOMAINS.has(d.id)))
     } catch (err) {
-      setError(err instanceof Error ? err.message : 'The report could not be loaded.')
+      setError(err instanceof Error ? err.message : 'Não foi possível carregar o relatório.')
     } finally {
       setLoading(false)
     }
@@ -131,7 +134,7 @@ export default function ReportsPage() {
       })
       setHistoryTotal(page.total)
     } catch {
-      setError('More history could not be loaded.')
+      setError('Não foi possível carregar mais histórico.')
     } finally {
       setHistoryLoading(false)
     }
@@ -139,7 +142,27 @@ export default function ReportsPage() {
 
   const activity = useMemo(() => (report?.activity ?? []).slice(-90), [report])
   const maxQuestions = useMemo(() => activity.reduce((max, day) => Math.max(max, day.questions), 1), [activity])
-  const mastery = report?.mastery ?? []
+  const visibleDomains = useMemo(
+    () => (report?.domains ?? []).filter((d) => SHOW_UNIVERSITY || VISIBLE_DOMAINS.has(d.id)),
+    [report],
+  )
+  const mastery = useMemo(
+    () => (report?.mastery ?? []).filter((r) => SHOW_UNIVERSITY || VISIBLE_DOMAINS.has(r.domain)),
+    [report],
+  )
+  const periodLabel = PERIODS.find((p) => p.days === days)?.label ?? report?.period.label ?? ''
+  const overviewTotals = useMemo(() => {
+    if (!report) return null
+    if (!SHOW_UNIVERSITY && !domain && visibleDomains.length > 0) {
+      const total = visibleDomains.reduce((s, d) => s + d.conceptCount, 0)
+      const mastered = visibleDomains.reduce((s, d) => s + d.masteredCount, 0)
+      const in_progress = visibleDomains.reduce((s, d) => s + d.inProgressCount, 0)
+      const unlocked = visibleDomains.reduce((s, d) => s + d.unlockedCount, 0)
+      const locked = Math.max(0, total - mastered - in_progress - unlocked)
+      return { total, mastered, in_progress, unlocked, locked }
+    }
+    return report.overview
+  }, [domain, report, visibleDomains])
   const assessments = report?.assessments ?? []
 
   return (
@@ -149,10 +172,10 @@ export default function ReportsPage() {
           <section className="pt-8 min-w-0 overflow-hidden">
             <div className="flex flex-wrap items-start justify-between gap-4 report-no-print">
               <div className="min-w-0">
-                <h1 className="text-2xl font-semibold">Reports</h1>
+                <h1 className="text-2xl font-semibold">Relatórios</h1>
                 <p className="text-sm text-mathua-secondary mt-1 max-w-2xl">
-                  A record of what you have learned, the evidence behind it and what you have attempted. It is built
-                  from stored progress, answers and completions, not from estimates.
+                  Um registro do que você aprendeu, das evidências por trás disso e do que você tentou. Ele é construído
+                  a partir do progresso, das respostas e das conclusões registradas, não de estimativas.
                 </p>
               </div>
               <button
@@ -161,17 +184,17 @@ export default function ReportsPage() {
                 disabled={!report || loading}
                 className="h-9 px-4 font-mono text-[11px] uppercase tracking-wider border border-[var(--border)] rounded-none hover:bg-[var(--surface)] disabled:opacity-50"
               >
-                Print report
+                Imprimir relatório
               </button>
             </div>
 
             {report && (
               <p className="text-xs text-mathua-muted mt-3">
-                {report.learner.name || 'Learner'} · generated {fmtDateTime(report.generated_at)} · {report.period.label}
+                {report.learner.name || 'Estudante'} · gerado em {fmtDateTime(report.generated_at)} · {periodLabel}
               </p>
             )}
 
-            <div className="flex flex-wrap gap-2 mt-5 report-no-print" role="group" aria-label="Reporting period">
+            <div className="flex flex-wrap gap-2 mt-5 report-no-print" role="group" aria-label="Período do relatório">
               {PERIODS.map((p) => (
                 <button
                   key={p.days}
@@ -188,7 +211,7 @@ export default function ReportsPage() {
                 </button>
               ))}
               <label className="sr-only" htmlFor="report-domain">
-                Domain
+                Domínio
               </label>
               <select
                 id="report-domain"
@@ -196,10 +219,10 @@ export default function ReportsPage() {
                 onChange={(event) => setDomain(event.target.value)}
                 className="h-8 px-2 border border-[var(--border)] rounded-none bg-[var(--bg)] font-mono text-[11px] uppercase tracking-wider"
               >
-                <option value="">All domains</option>
+                <option value="">Todos os domínios</option>
                 {domainOptions.map((d) => (
                   <option key={d.id} value={d.id}>
-                    {d.id}
+                    {domainLabel(d.id)}
                   </option>
                 ))}
               </select>
@@ -213,13 +236,13 @@ export default function ReportsPage() {
                   onClick={() => void load(days, domain)}
                   className="mt-2 text-sm underline underline-offset-4"
                 >
-                  Try again
+                  Tentar novamente
                 </button>
               </div>
             )}
 
             {loading && !report && (
-              <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4" aria-busy="true" aria-label="Loading report">
+              <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4" aria-busy="true" aria-label="Carregando relatório">
                 {[0, 1, 2, 3].map((i) => (
                   <div key={i} className="h-28 rounded-none border border-[var(--border)] bg-[var(--surface)] animate-pulse" />
                 ))}
@@ -228,7 +251,7 @@ export default function ReportsPage() {
 
             {report && (
               <>
-                <div className="flex flex-wrap gap-2 mt-6 report-no-print" role="tablist" aria-label="Report sections">
+                <div className="flex flex-wrap gap-2 mt-6 report-no-print" role="tablist" aria-label="Seções do relatório">
                   {TABS.map((t) => (
                     <button
                       key={t.id}
@@ -256,73 +279,73 @@ export default function ReportsPage() {
                   data-report-panel
                   className={`pt-6 ${tab === 'overview' ? '' : 'hidden'}`}
                 >
-                  <SectionHeader title="Overview" />
+                  <SectionHeader title="Visão geral" />
                   <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
                     <Metric
-                      label="Mastered"
-                      value={String(report.overview.mastered)}
-                      note={`of ${report.overview.total} concepts in view (${report.overview.total ? Math.round((report.overview.mastered / report.overview.total) * 100) : 0}%). Mastered only, not viewed or unlocked.`}
+                      label="Dominados"
+                      value={(overviewTotals?.mastered ?? 0).toLocaleString('pt-BR')}
+                      note={`de ${(overviewTotals?.total ?? 0).toLocaleString('pt-BR')} conceitos em exibição (${overviewTotals?.total ? Math.round((overviewTotals.mastered / overviewTotals.total) * 100) : 0}%). Apenas dominados, não visualizados ou desbloqueados.`}
                     />
                     <Metric
-                      label="In progress"
-                      value={String(report.overview.in_progress)}
-                      note="Concepts started with evidence below the mastery threshold."
+                      label="Em andamento"
+                      value={(overviewTotals?.in_progress ?? 0).toLocaleString('pt-BR')}
+                      note="Conceitos iniciados com evidências abaixo do limiar de domínio."
                     />
                     <Metric
-                      label="Accessible"
-                      value={String(report.overview.unlocked)}
-                      note="Unlocked by prerequisites and not yet mastered or in progress."
+                      label="Acessíveis"
+                      value={(overviewTotals?.unlocked ?? 0).toLocaleString('pt-BR')}
+                      note="Desbloqueados pelos pré-requisitos e ainda não dominados ou em andamento."
                     />
                     <Metric
-                      label="Locked"
-                      value={String(report.overview.locked)}
-                      note="Prerequisites are not yet met. Locked is reachability, not a judgement of ability."
+                      label="Bloqueados"
+                      value={(overviewTotals?.locked ?? 0).toLocaleString('pt-BR')}
+                      note="Os pré-requisitos ainda não foram cumpridos. Bloqueio indica alcançabilidade, não julgamento de capacidade."
                     />
                     <Metric
-                      label="XP lifetime"
-                      value={String(report.overview.xp_lifetime)}
-                      note="The lifetime ledger total. It does not change with the period filter."
+                      label="XP total"
+                      value={report.overview.xp_lifetime.toLocaleString('pt-BR')}
+                      note="O total acumulado no registro. Não muda com o filtro de período."
                     />
                     <Metric
-                      label="XP this period"
-                      value={String(report.overview.xp_period)}
-                      note={`Ledger entries from ${report.period.label.toLowerCase()}.`}
+                      label="XP no período"
+                      value={report.overview.xp_period.toLocaleString('pt-BR')}
+                      note={`Registros de ${periodLabel.toLowerCase()}.`}
                     />
                     <Metric
-                      label="Active days"
-                      value={String(report.overview.activity_days)}
-                      note="Days with at least one recorded answer in the period. Missing days are not counted as zero activity."
+                      label="Dias ativos"
+                      value={report.overview.activity_days.toLocaleString('pt-BR')}
+                      note="Dias com pelo menos uma resposta registrada no período. Dias sem registro não são contados como atividade zero."
                     />
                     <Metric
-                      label="Answers"
-                      value={`${report.overview.correct}/${report.overview.questions}`}
-                      note="Correct answers out of recorded answers in the period, across all activity."
+                      label="Respostas"
+                      value={`${report.overview.correct.toLocaleString('pt-BR')}/${report.overview.questions.toLocaleString('pt-BR')}`}
+                      note="Respostas corretas sobre o total de respostas registradas no período, em todas as atividades."
                     />
                   </div>
 
-                  <h3 className="font-mono text-[11px] uppercase tracking-wider text-mathua-muted mt-8 mb-2">Progress by domain</h3>
-                  {(report.domains ?? []).length === 0 ? (
-                    <p className="text-sm text-mathua-secondary">No domains are available for this filter.</p>
+                  <h3 className="font-mono text-[11px] uppercase tracking-wider text-mathua-muted mt-8 mb-2">Progresso por domínio</h3>
+                  {visibleDomains.length === 0 ? (
+                    <p className="text-sm text-mathua-secondary">Nenhum domínio disponível para este filtro.</p>
                   ) : (
                     <div className="overflow-x-auto border border-[var(--border)] rounded-none">
                       <table className="w-full text-sm">
                         <thead>
                           <tr className="text-left font-mono text-[10px] uppercase tracking-wider text-mathua-muted border-b border-[var(--border)]">
-                            <th className="px-3 py-2">Domain</th>
-                            <th className="px-3 py-2 text-right">Mastered</th>
-                            <th className="px-3 py-2 text-right">In progress</th>
-                            <th className="px-3 py-2 text-right">Accessible</th>
-                            <th className="px-3 py-2 text-right">Concepts</th>
+                            <th className="px-3 py-2">Domínio</th>
+                            <th className="px-3 py-2 text-right">Dominados</th>
+                            <th className="px-3 py-2 text-right">Em andamento</th>
+                            <th className="px-3 py-2 text-right">Acessíveis</th>
+                            <th className="px-3 py-2 text-right">Conceitos</th>
                           </tr>
                         </thead>
                         <tbody>
-                          {(report.domains ?? []).map((d) => (
+                          {visibleDomains.map((d) => (
                             <tr key={d.id} className="border-b border-[var(--border)] last:border-0">
-                              <td className="px-3 py-2">{d.id}</td>
-                              <td className="px-3 py-2 text-right tabular-nums">{d.masteredCount}</td>
-                              <td className="px-3 py-2 text-right tabular-nums">{d.inProgressCount}</td>
-                              <td className="px-3 py-2 text-right tabular-nums">{d.unlockedCount}</td>
-                              <td className="px-3 py-2 text-right tabular-nums">{d.conceptCount}</td>
+                              <td className="px-3 py-2">{domainLabel(d.id)}</td>
+                              <td className="px-3 py-2 text-right tabular-nums">{d.masteredCount.toLocaleString('pt-BR')}</td>
+                              <td className="px-3 py-2 text-right tabular-nums">{d.inProgressCount.toLocaleString('pt-BR')}</td>
+                              <td className="px-3 py-2 text-right tabular-nums">{d.unlockedCount.toLocaleString('pt-BR')}</td>
+                              <td className="px-3 py-2 text-right tabular-nums">{d.conceptCount.toLocaleString('pt-BR')}</td>
                             </tr>
                           ))}
                         </tbody>
@@ -330,17 +353,17 @@ export default function ReportsPage() {
                     </div>
                   )}
 
-                  <h3 className="font-mono text-[11px] uppercase tracking-wider text-mathua-muted mt-8 mb-2">Learning activity</h3>
+                  <h3 className="font-mono text-[11px] uppercase tracking-wider text-mathua-muted mt-8 mb-2">Atividade de estudo</h3>
                   {activity.length === 0 ? (
                     <p className="text-sm text-mathua-secondary">
-                      No recorded activity in this period. This is an absence of records, not proof that no learning
-                      happened.
+                      Nenhuma atividade registrada neste período. Isso indica ausência de registros, não prova de que não houve
+                      aprendizado.
                     </p>
                   ) : (
                     <figure className="border border-[var(--border)] rounded-none p-4">
                       <figcaption className="text-xs text-mathua-secondary mb-3">
-                        Recorded answers per active day. Showing the most recent {activity.length} active days in the
-                        period, not a continuous calendar.
+                        Respostas registradas por dia ativo. Mostrando os {activity.length} dias ativos mais recentes no
+                        período, não um calendário contínuo.
                       </figcaption>
                       <div className="flex items-end gap-1 h-32" aria-hidden="true">
                         {activity.map((day) => (
@@ -348,14 +371,14 @@ export default function ReportsPage() {
                             key={day.date}
                             className="flex-1 min-w-[3px] bg-[var(--accent-blue)]/60 rounded-none"
                             style={{ height: `${Math.max(4, (day.questions / maxQuestions) * 100)}%` }}
-                            title={`${day.date}: ${day.questions} answers, ${day.correct} correct`}
+                            title={`${day.date}: ${day.questions} respostas, ${day.correct} corretas`}
                           />
                         ))}
                       </div>
                       <table className="sr-only">
-                        <caption>Answers per active day</caption>
+                        <caption>Respostas por dia ativo</caption>
                         <thead>
-                          <tr><th>Date</th><th>Answers</th><th>Correct</th></tr>
+                          <tr><th>Data</th><th>Respostas</th><th>Corretas</th></tr>
                         </thead>
                         <tbody>
                           {activity.map((day) => (
@@ -367,7 +390,7 @@ export default function ReportsPage() {
                   )}
 
                   <div className="mt-8 border border-[var(--border)] rounded-none p-4">
-                    <h3 className="font-mono text-[11px] uppercase tracking-wider text-mathua-muted">What this report can and cannot say</h3>
+                    <h3 className="font-mono text-[11px] uppercase tracking-wider text-mathua-muted">O que este relatório pode e não pode dizer</h3>
                     <ul className="mt-2 text-xs text-mathua-secondary space-y-1 list-disc pl-5">
                       {(report.limitations ?? []).map((item) => <li key={item}>{item}</li>)}
                     </ul>
@@ -381,25 +404,25 @@ export default function ReportsPage() {
                   data-report-panel
                   className={`pt-6 ${tab === 'mastery' ? '' : 'hidden'}`}
                 >
-                  <SectionHeader title="Mastery" />
+                  <SectionHeader title="Domínio" />
                   <p className="text-sm text-mathua-secondary mb-4 max-w-3xl">
-                    The state below comes from the same eligibility and mastery rules the rest of Mathua uses. A concept
-                    is mastered only when its stored progress says so, not because it was opened, unlocked or assessed
-                    by placement.
+                    O estado abaixo vem das mesmas regras de elegibilidade e domínio que o restante do Mathua usa. Um conceito
+                    só é considerado dominado quando seu progresso registrado indica isso, não por ter sido aberto,
+                    desbloqueado ou avaliado no diagnóstico.
                   </p>
                   {mastery.length === 0 ? (
-                    <p className="text-sm text-mathua-secondary">No concepts match this domain.</p>
+                    <p className="text-sm text-mathua-secondary">Nenhum conceito corresponde a este domínio.</p>
                   ) : (
                     <>
                       <div className="hidden md:block overflow-x-auto border border-[var(--border)] rounded-none">
                         <table className="w-full text-sm">
                           <thead>
                             <tr className="text-left font-mono text-[10px] uppercase tracking-wider text-mathua-muted border-b border-[var(--border)]">
-                              <th className="px-3 py-2">Concept</th>
-                              <th className="px-3 py-2">Domain</th>
-                              <th className="px-3 py-2">State</th>
-                              <th className="px-3 py-2 text-right">Mastery</th>
-                              <th className="px-3 py-2">Evidence</th>
+                              <th className="px-3 py-2">Conceito</th>
+                              <th className="px-3 py-2">Domínio</th>
+                              <th className="px-3 py-2">Estado</th>
+                              <th className="px-3 py-2 text-right">Domínio</th>
+                              <th className="px-3 py-2">Evidências</th>
                             </tr>
                           </thead>
                           <tbody>
@@ -409,23 +432,23 @@ export default function ReportsPage() {
                                   <Link href={row.href} className="hover:underline underline-offset-4">{row.label}</Link>
                                   <div className="text-[11px] text-mathua-muted font-mono">{row.concept_id}</div>
                                 </td>
-                                <td className="px-3 py-2 text-mathua-secondary">{row.domain}</td>
+                                <td className="px-3 py-2 text-mathua-secondary">{domainLabel(row.domain)}</td>
                                 <td className="px-3 py-2">
                                   <span className={`inline-block px-2 py-0.5 rounded-none border text-[11px] ${stateTone(row)}`}>
                                     {stateLabel(row)}
                                   </span>
                                   {row.placement_seeded && (
-                                    <div className="text-[11px] text-mathua-muted mt-1">Placement seeded</div>
+                                    <div className="text-[11px] text-mathua-muted mt-1">Definido pelo diagnóstico</div>
                                   )}
                                 </td>
                                 <td className="px-3 py-2 text-right tabular-nums">{Math.round(row.mastery_pct * 100)}%</td>
                                 <td className="px-3 py-2 text-xs text-mathua-secondary">
-                                  <div>{row.mastered_at ? `Mastered ${fmtDate(row.mastered_at)}` : 'No mastery date stored'}</div>
-                                  <div>{row.attempts} attempts, streak {row.streak}</div>
-                                  {row.next_review && <div>Review due {fmtDate(row.next_review)}</div>}
+                                  <div>{row.mastered_at ? `Dominado em ${fmtDate(row.mastered_at)}` : 'Sem data de domínio registrada'}</div>
+                                  <div>{row.attempts} tentativas, sequência {row.streak}</div>
+                                  {row.next_review && <div>Revisão em {fmtDate(row.next_review)}</div>}
                                   {(row.prerequisite_gaps ?? []).length > 0 && (
                                     <div className="mt-1">
-                                      Gaps: {(row.prerequisite_gaps ?? []).map((g) => g.label).join(', ')}
+                                      Lacunas: {(row.prerequisite_gaps ?? []).map((g) => g.label).join(', ')}
                                     </div>
                                   )}
                                 </td>
@@ -441,13 +464,13 @@ export default function ReportsPage() {
                               <Link href={row.href} className="font-medium hover:underline underline-offset-4">{row.label}</Link>
                               <span className={`shrink-0 px-2 py-0.5 rounded-none border text-[11px] ${stateTone(row)}`}>{stateLabel(row)}</span>
                             </div>
-                            <div className="text-[11px] text-mathua-muted font-mono mt-0.5">{row.domain} · {row.concept_id}</div>
+                            <div className="text-[11px] text-mathua-muted font-mono mt-0.5">{domainLabel(row.domain)} · {row.concept_id}</div>
                             <div className="text-xs text-mathua-secondary mt-2">
-                              <div>{Math.round(row.mastery_pct * 100)}% mastery · {row.attempts} attempts · streak {row.streak}</div>
-                              <div>{row.mastered_at ? `Mastered ${fmtDate(row.mastered_at)}` : 'No mastery date stored'}</div>
-                              {row.next_review && <div>Review due {fmtDate(row.next_review)}</div>}
+                              <div>{Math.round(row.mastery_pct * 100)}% de domínio · {row.attempts} tentativas · sequência {row.streak}</div>
+                              <div>{row.mastered_at ? `Dominado em ${fmtDate(row.mastered_at)}` : 'Sem data de domínio registrada'}</div>
+                              {row.next_review && <div>Revisão em {fmtDate(row.next_review)}</div>}
                               {(row.prerequisite_gaps ?? []).length > 0 && (
-                                <div className="mt-1">Gaps: {(row.prerequisite_gaps ?? []).map((g) => g.label).join(', ')}</div>
+                                <div className="mt-1">Lacunas: {(row.prerequisite_gaps ?? []).map((g) => g.label).join(', ')}</div>
                               )}
                             </div>
                           </div>
@@ -459,7 +482,7 @@ export default function ReportsPage() {
                           onClick={() => setVisibleMastery((n) => n + 100)}
                           className="mt-4 h-8 px-3 font-mono text-[11px] uppercase tracking-wider border border-[var(--border)] rounded-none report-no-print"
                         >
-                          Show 100 more ({mastery.length - visibleMastery} left)
+                          Mostrar mais 100 ({mastery.length - visibleMastery} restantes)
                         </button>
                       )}
                     </>
@@ -473,39 +496,39 @@ export default function ReportsPage() {
                   data-report-panel
                   className={`pt-6 ${tab === 'assessments' ? '' : 'hidden'}`}
                 >
-                  <SectionHeader title="Assessments" />
+                  <SectionHeader title="Avaliações" />
                   <p className="text-sm text-mathua-secondary mb-4 max-w-3xl">
-                    Quizzes and the diagnostic, as recorded. A quiz does not store a per-question score, so its status
-                    comes from the recorded session and completion rather than an invented percentage.
+                    Quizzes e diagnóstico, conforme registrados. Um quiz não armazena pontuação por questão, portanto seu
+                    estado vem da sessão registrada e da conclusão, em vez de uma porcentagem inventada.
                   </p>
                   {assessments.length === 0 ? (
-                    <p className="text-sm text-mathua-secondary">No assessments have been recorded.</p>
+                    <p className="text-sm text-mathua-secondary">Nenhuma avaliação foi registrada.</p>
                   ) : (
                     <div className="space-y-3">
                       {assessments.map((a: LearnerAssessment) => (
                         <div key={`${a.type}:${a.id}`} className="border border-[var(--border)] rounded-none p-4">
                           <div className="flex flex-wrap items-start justify-between gap-3">
                             <div className="min-w-0">
-                              <div className="text-[11px] font-mono uppercase tracking-wider text-mathua-muted">{a.type === 'quiz' ? 'Mastery check' : 'Diagnostic'}</div>
+                              <div className="text-[11px] font-mono uppercase tracking-wider text-mathua-muted">{a.type === 'quiz' ? 'Verificação de domínio' : 'Diagnóstico'}</div>
                               <h3 className="font-medium">{a.title}</h3>
                             </div>
                             <span className="shrink-0 px-2 py-0.5 rounded-none border border-[var(--border)] text-[11px]">{a.status}</span>
                           </div>
                           <div className="text-xs text-mathua-secondary mt-2 space-y-1">
                             <div>
-                              {a.completed_at ? `Completed ${fmtDateTime(a.completed_at)}` : a.started_at ? `Started ${fmtDateTime(a.started_at)}` : 'Time not recorded'}
+                              {a.completed_at ? `Concluído em ${fmtDateTime(a.completed_at)}` : a.started_at ? `Iniciado em ${fmtDateTime(a.started_at)}` : 'Horário não registrado'}
                             </div>
                             <div>
-                              {a.questions} answers, {a.correct} correct
+                              {a.questions} respostas, {a.correct} corretas
                               {typeof a.accuracy === 'number' ? ` (${Math.round(a.accuracy * 100)}%)` : ''}
                             </div>
                             {(a.findings ?? []).length > 0 && (
-                              <div>Concepts answered incorrectly: {(a.findings ?? []).map((f) => f.label).join(', ')}</div>
+                              <div>Conceitos respondidos incorretamente: {(a.findings ?? []).map((f) => f.label).join(', ')}</div>
                             )}
                             {a.note && <div>{a.note}</div>}
                           </div>
                           {a.href && (
-                            <Link href={a.href} className="inline-block mt-3 text-sm underline underline-offset-4">Open assessment</Link>
+                            <Link href={a.href} className="inline-block mt-3 text-sm underline underline-offset-4">Abrir avaliação</Link>
                           )}
                         </div>
                       ))}
@@ -520,13 +543,13 @@ export default function ReportsPage() {
                   data-report-panel
                   className={`pt-6 ${tab === 'history' ? '' : 'hidden'}`}
                 >
-                  <SectionHeader title="Learning history" />
+                  <SectionHeader title="Histórico de estudo" />
                   <p className="text-sm text-mathua-secondary mb-4 max-w-3xl">
-                    Answers, mastery transitions, quiz completions and the diagnostic completion. This list is
-                    paginated and newest first. It contains only events the system stored.
+                    Respostas, transições de domínio, conclusões de quizzes e conclusão do diagnóstico. Esta lista é
+                    paginada, da mais recente para a mais antiga, e contém apenas eventos armazenados pelo sistema.
                   </p>
                   {history.length === 0 ? (
-                    <p className="text-sm text-mathua-secondary">Nothing has been recorded yet.</p>
+                    <p className="text-sm text-mathua-secondary">Nada foi registrado ainda.</p>
                   ) : (
                     <ol className="border border-[var(--border)] rounded-none divide-y divide-[var(--border)]">
                       {history.map((event) => (
@@ -553,7 +576,7 @@ export default function ReportsPage() {
                       disabled={historyLoading}
                       className="mt-4 h-8 px-3 font-mono text-[11px] uppercase tracking-wider border border-[var(--border)] rounded-none disabled:opacity-50 report-no-print"
                     >
-                      {historyLoading ? 'Loading' : `Load more (${historyTotal - history.length} left)`}
+                      {historyLoading ? 'Carregando' : `Carregar mais (${historyTotal - history.length} restantes)`}
                     </button>
                   )}
                 </div>

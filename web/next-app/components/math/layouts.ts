@@ -122,13 +122,13 @@ const HIDE: Keycap = '[hide-keyboard]'
 // no payload beside it, *types* the glyph `␣` into the field. So the payload is stated.
 // `\\,` is the proven round-trip value -- the recorded corpus holds
 // `expression 5 R 3 <- 5\ R\ 3`, which comes back as the plain text `5 R 3` and grades.
-const SPACE: Keycap = { label: '␣', aside: 'space', latex: '\\,' }
+const SPACE: Keycap = { label: '␣', aside: 'espaço', latex: '\\,' }
 
 // Structural keycaps. Shared so a fraction looks and behaves identically in
 // every mode.
-const FRACTION: Keycap = { label: 'a⁄b', latex: '\\frac{#@}{#0}', aside: 'fraction', variants: [{ label: 'n⁄d', latex: '\\frac{#?}{#?}' }] }
-const ROOT: Keycap = { label: '√', latex: '\\sqrt{#0}', aside: 'square root', variants: [{ label: '∛', latex: '\\sqrt[#?]{#0}' }] }
-const POWER: Keycap = { label: 'xⁿ', latex: '#@^{#?}', aside: 'exponent' }
+const FRACTION: Keycap = { label: 'a⁄b', latex: '\\frac{#@}{#0}', aside: 'fração', variants: [{ label: 'n⁄d', latex: '\\frac{#?}{#?}' }] }
+const ROOT: Keycap = { label: '√', latex: '\\sqrt{#0}', aside: 'raiz quadrada', variants: [{ label: '∛', latex: '\\sqrt[#?]{#0}' }] }
+const POWER: Keycap = { label: 'xⁿ', latex: '#@^{#?}', aside: 'expoente' }
 // The separator. 14 concepts cannot be answered without it -- every `tuple` and
 // `ordering` answer is a list -- and 209 more are typed alongside their tap targets.
 // Absent until the editor went universal, at which point it stopped being optional.
@@ -137,7 +137,7 @@ const DECIMAL_COMMA: Keycap = { label: ',', latex: ',', variants: ['.'] }
 const SEMICOLON: Keycap = ';'
 // One key for the empty set, because the set-operations lesson spells it `{}`
 // and a learner should not need LaTeX or a macOS Option shortcut to answer.
-const EMPTY_SET: Keycap = { label: '∅', latex: '\\emptyset', aside: 'empty set' }
+const EMPTY_SET: Keycap = { label: '∅', latex: '\\emptyset', aside: 'conjunto vazio' }
 // `frac.ops.compare` and `dec.basics.compare` grade a comparison, and typing `<`
 // or `≥` on a phone keyboard means reaching for a symbol row that may not be there.
 const LESS: Keycap = { label: '<', latex: '<' }
@@ -154,7 +154,7 @@ const CLOSE: Keycap = ')'
 // Same story as BACKSPACE: `[0]` is a shortcut whose payload is `latex: "0"`, so
 // it has to be named in `label` or it inserts the two-character string `[0]`.
 const ZERO_WIDE: Keycap = { label: '[0]', width: 2 }
-const SCI: Keycap = { label: '×10ⁿ', latex: '#@\\times 10^{#?}', aside: 'scientific notation' }
+const SCI: Keycap = { label: '×10ⁿ', latex: '#@\\times 10^{#?}', aside: 'notação científica' }
 
 const digit = (n: 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9): Keycap => `[${n}]`
 
@@ -208,8 +208,8 @@ const LETTER_LAYERS: MathuaLayer[] = [
 // 44px touch-target floor. That costs one extra row and buys keys a thumb can hit
 // without a second attempt, worth it on the screen where mistakes cost the most.
 const ARITHMETIC: Layout = {
-  label: 'Arithmetic',
-  tooltip: 'Numbers, the four operations, fractions and powers',
+  label: 'Aritmética',
+  tooltip: 'Números, as quatro operações, frações e potências',
   layers: [
     { ...MAIN, rows: [
         [digit(7), digit(8), digit(9), DIVIDE, ROOT],
@@ -226,8 +226,8 @@ const ARITHMETIC: Layout = {
 }
 
 const FRACTIONS: Layout = {
-  label: 'Fractions',
-  tooltip: 'Numerator and denominator, mixed numbers',
+  label: 'Frações',
+  tooltip: 'Numerador e denominador, números mistos',
   layers: [
     {
       ...MAIN,
@@ -236,7 +236,7 @@ const FRACTIONS: Layout = {
         digitColumn(
           rows,
           [[FRACTION, BACKSPACE], [FRACTION, LEFT, RIGHT], [MINUS, PLUS, SEPARATOR]],
-          [{ label: 'n⁄d', latex: '\\frac{#?}{#?}', aside: 'empty fraction' }, HIDE],
+          [{ label: 'n⁄d', latex: '\\frac{#?}{#?}', aside: 'fração vazia' }, HIDE],
         )
         return rows
       })(),
@@ -248,8 +248,8 @@ const FRACTIONS: Layout = {
 }
 
 const ALGEBRA: Layout = {
-  label: 'Algebra',
-  tooltip: 'Letters, numbers, the four operations, structures',
+  label: 'Álgebra',
+  tooltip: 'Letras, números, as quatro operações, expressões',
   layers: [
     {
       ...MAIN,
@@ -268,8 +268,8 @@ const ALGEBRA: Layout = {
 }
 
 const GEOMETRY: Layout = {
-  label: 'Geometry',
-  tooltip: 'Measures, angles, roots and powers',
+  label: 'Geometria',
+  tooltip: 'Medidas, ângulos, raízes e potências',
   layers: [
     {
       ...MAIN,
@@ -290,8 +290,8 @@ const GEOMETRY: Layout = {
 }
 
 const CALCULUS: Layout = {
-  label: 'Calculus',
-  tooltip: 'Limits, derivatives, integrals, the four operations',
+  label: 'Cálculo',
+  tooltip: 'Limites, derivadas, integrais, as quatro operações',
   layers: [
     {
       ...MAIN,
@@ -313,7 +313,7 @@ const CALCULUS: Layout = {
           { latex: '\\sin', variants: ['\\cos', '\\tan', '\\arcsin'] },
           '\\ln',
           '\\log',
-          { label: '|x|', latex: '|#@|', aside: 'absolute value', variants: [{ label: 'ln|x|', latex: '\\ln|#@|' }] },
+          { label: '|x|', latex: '|#@|', aside: 'valor absoluto', variants: [{ label: 'ln|x|', latex: '\\ln|#@|' }] },
         ],
         STRUCTURE_ROW,
       ],

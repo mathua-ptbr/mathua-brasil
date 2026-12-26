@@ -9,16 +9,29 @@ import { LeaderboardTableSkeleton } from '@/components/skeletons/LeaderboardSkel
 import { Table, TableBody, TableCaption, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table'
 import { PeriodArrows, WeekPicker } from './period-picker'
 
+const TIER_LABELS: Record<string, string> = {
+  bronze: 'Bronze',
+  silver: 'Prata',
+  gold: 'Ouro',
+  platinum: 'Platina',
+  diamond: 'Diamante',
+}
+
+function tierLabel(tier?: string): string {
+  if (!tier) return ''
+  return TIER_LABELS[tier.toLowerCase()] ?? tier
+}
+
 function outcomeText(league: MyLeague): string {
   switch (league.movement) {
     case 'up':
-      return league.to_tier ? `Promoted to ${league.to_tier}` : 'Promoted'
+      return league.to_tier ? `Promovido para ${tierLabel(league.to_tier)}` : 'Promovido'
     case 'down':
-      return league.to_tier ? `Relegated to ${league.to_tier}` : 'Relegated'
+      return league.to_tier ? `Rebaixado para ${tierLabel(league.to_tier)}` : 'Rebaixado'
     case 'stay':
-      return league.to_tier ? `Stayed in ${league.to_tier}` : 'Stayed'
+      return league.to_tier ? `Permaneceu em ${tierLabel(league.to_tier)}` : 'Permaneceu'
     case 'new':
-      return 'New in this league'
+      return 'Novo nesta liga'
     default:
       return ''
   }
@@ -46,9 +59,9 @@ export default function LeagueBoard({
     return (
       <p className="px-2 py-8 text-center text-sm text-mathua-muted">
         <Link href="/login" className="text-mathua-blue hover:underline">
-          Sign in
+          Entre
         </Link>{' '}
-        to join a league.
+        para participar de uma liga.
       </p>
     )
   }
@@ -62,14 +75,14 @@ export default function LeagueBoard({
             onNext={() => onWeek(shiftWeekKey(week, 1))}
             prevDisabled={!canGoBack}
             nextDisabled={!canGoForward}
-            label="week"
+            label="semana"
           />
           <WeekPicker value={week} onChange={onWeek} min={earliest} max={current} />
         </div>
         <p className="px-2 py-8 text-center text-sm text-mathua-muted">
           {league.final
-            ? 'You were not in a league that week.'
-            : 'You are not in a league yet. Answer one question this week and you join a Bronze league with room.'}
+            ? 'Você não estava em uma liga naquela semana.'
+            : 'Você ainda não está em uma liga. Responda a uma questão nesta semana para entrar em uma liga Bronze com vaga.'}
         </p>
       </>
     )
@@ -84,13 +97,13 @@ export default function LeagueBoard({
             onNext={() => onWeek(shiftWeekKey(week, 1))}
             prevDisabled={!canGoBack}
             nextDisabled={!canGoForward}
-            label="week"
+            label="semana"
           />
           <WeekPicker value={week} onChange={onWeek} min={earliest} max={current} />
         </div>
         {league && (
           <p className="font-mono text-[11px] text-mathua-muted">
-            {shortDay(league.week_start)} to {shortDay(league.week_end)} · {league.size} learners
+            {shortDay(league.week_start)} a {shortDay(league.week_end)} · {league.size} {league.size === 1 ? 'estudante' : 'estudantes'}
           </p>
         )}
       </div>
@@ -99,33 +112,33 @@ export default function LeagueBoard({
         <>
           <div className="mb-4 flex flex-wrap items-baseline justify-between gap-2">
             <h2 className="font-mono text-xs uppercase tracking-wider text-mathua-primary">
-              {league.tier} league {league.league_no}
+              Liga {tierLabel(league.tier)} {league.league_no}
             </h2>
             <div className="flex items-center gap-2">
               {league.final ? (
-                <span className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">Final</span>
+                <span className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">Encerrado</span>
               ) : (
-                <span className="font-mono text-[10px] uppercase tracking-wider text-mathua-blue">Live</span>
+                <span className="font-mono text-[10px] uppercase tracking-wider text-mathua-blue">Ao vivo</span>
               )}
               {outcome && <span className="font-mono text-[11px] text-mathua-secondary">{outcome}</span>}
             </div>
           </div>
           <p className="mb-4 text-sm text-mathua-secondary">
             {league.final
-              ? 'This week is closed. The table is the result learners saw when it ended.'
-              : `Top ${league.promote} move up a tier next Monday, bottom ${league.demote} move down. Ties on XP are ordered by name so positions are stable.`}
+              ? 'Esta semana foi encerrada. A tabela mostra o resultado final ao término do período.'
+              : `Os ${league.promote} primeiros sobem de divisão na próxima segunda-feira e os ${league.demote} últimos descem. Empates em XP são ordenados por nome para manter as posições estáveis.`}
           </p>
         </>
       )}
 
       <Table className="min-w-[320px] border border-mathua-border bg-mathua-surface">
         <TableCaption className="sr-only">
-          {weekLabel(week)} league standings
+          Classificação da liga — {weekLabel(week)}
         </TableCaption>
         <TableHeader>
           <TableRow className="hover:bg-transparent">
             <TableHead className="w-10 bg-mathua-surface-elevated p-2.5 text-left sm:w-12 sm:p-[14px_20px]">#</TableHead>
-            <TableHead className="bg-mathua-surface-elevated p-2.5 sm:p-[14px_20px]">Learner</TableHead>
+            <TableHead className="bg-mathua-surface-elevated p-2.5 sm:p-[14px_20px]">Estudante</TableHead>
             <TableHead className="bg-mathua-surface-elevated p-2.5 text-right sm:p-[14px_20px]">XP</TableHead>
           </TableRow>
         </TableHeader>
@@ -150,12 +163,12 @@ export default function LeagueBoard({
                       {nameOf(member)}
                     </span>
                     {member.is_me && (
-                      <span className="shrink-0 font-mono text-[10px] uppercase text-mathua-blue">you</span>
+                      <span className="shrink-0 font-mono text-[10px] uppercase text-mathua-blue">você</span>
                     )}
                   </span>
                 </TableCell>
                 <TableCell className="whitespace-nowrap p-2.5 text-right text-sm text-mathua-green sm:p-[14px_20px]">
-                  {member.xp}
+                  {member.xp.toLocaleString('pt-BR')}
                 </TableCell>
               </TableRow>
             ))}

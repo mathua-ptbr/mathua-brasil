@@ -81,15 +81,15 @@ async function finishQuiz(retakeAvailable: boolean) {
     .mockResolvedValueOnce(finalAnswer(retakeAvailable))
 
   render(<QuizHost />)
-  fireEvent.click(screen.getByRole('button', { name: /start quiz/i }))
+  fireEvent.click(screen.getByRole('button', { name: /iniciar quiz/i }))
 
-  expect(await screen.findByText(/quiz question 1 of 2/i)).toBeTruthy()
+  expect(await screen.findByText(/questão 1 de 2 do quiz/i)).toBeTruthy()
   fireEvent.change(screen.getByLabelText('answer'), { target: { value: '5' } })
   fireEvent.click(screen.getByRole('button', { name: /verificar resposta/i }))
-  const next = await screen.findByRole('button', { name: /next/i })
+  const next = await screen.findByRole('button', { name: /próxima/i })
   fireEvent.click(next)
 
-  expect(await screen.findByText(/quiz question 2 of 2/i)).toBeTruthy()
+  expect(await screen.findByText(/questão 2 de 2 do quiz/i)).toBeTruthy()
   fireEvent.change(screen.getByLabelText('answer'), { target: { value: '7' } })
   fireEvent.click(screen.getByRole('button', { name: /verificar resposta/i }))
 
@@ -128,6 +128,6 @@ describe('QuizHost completion lifecycle', () => {
     fireEvent.click(retake)
 
     await waitFor(() => expect(startQuizSession).toHaveBeenCalledTimes(2))
-    expect(await screen.findByText(/quiz question 1 of 2/i)).toBeTruthy()
+    expect(await screen.findByText(/questão 1 de 2 do quiz/i)).toBeTruthy()
   })
 })

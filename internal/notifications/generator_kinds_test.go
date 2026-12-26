@@ -92,7 +92,7 @@ func TestGeneratorAnnouncesOnlyTheHighestMilestone(t *testing.T) {
 	if n.Kind != MilestoneKind || n.DedupeKey != "milestone:xp:1000" {
 		t.Fatalf("notification = %+v, want the highest crossed threshold", n)
 	}
-	if n.Title != "1000 XP reached" {
+	if n.Title != "1000 XP alcançados" {
 		t.Fatalf("title = %q", n.Title)
 	}
 }

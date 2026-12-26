@@ -15,59 +15,36 @@ vi.mock('../components/Header', () => ({ default: () => null }))
 vi.mock('../components/Footer', () => ({ default: () => null }))
 vi.mock('../components/BottomTabs', () => ({ default: () => null }))
 
-// The page's value is that it routes three different problems to three different
-// places. If a later edit collapses them into "email me", the account-problem
-// channel becomes a public issue tracker and the question channel loses the
-// captured context that makes a bug reproducible at all.
 describe('the contact page', () => {
   it('sends a wrong question to the report control, not to a mailbox', () => {
     render(<ContactPage />)
-    expect(screen.getByRole('heading', { name: 'A question is wrong' })).toBeInTheDocument()
-    expect(screen.getByText(/Report a problem/)).toBeInTheDocument()
-    expect(screen.getByText(/Learn, a quiz, a review, a diagnostic/)).toBeInTheDocument()
-    expect(screen.getByText(/In History, open the concept/)).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'Uma questão está errada' })).toBeInTheDocument()
+    expect(screen.getByText(/Reportar um problema/)).toBeInTheDocument()
+    expect(screen.getByText(/em Aprender, em um quiz, em uma revisão/)).toBeInTheDocument()
+    expect(screen.getByText(/No Histórico, abra o conceito/)).toBeInTheDocument()
   })
 
   it('offers the box on the page itself, not only an external channel', () => {
     render(<ContactPage />)
-    expect(screen.getByRole('heading', { name: 'Leave a message' })).toBeInTheDocument()
-    expect(screen.getByLabelText('Your message')).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'Envie uma mensagem' })).toBeInTheDocument()
+    expect(screen.getByLabelText('Sua mensagem')).toBeInTheDocument()
   })
 
-  it('publishes the two channels the owner reads', () => {
-    render(<ContactPage />)
+  it('points to the pt-BR fork repository and issues only (no upstream support links)', () => {
+    const { container } = render(<ContactPage />)
 
-    const x = screen.getByRole('link', { name: '@wisdomsglow' })
-    expect(x).toHaveAttribute('href', 'https://x.com/wisdomsglow')
-    expect(x).toHaveAttribute('target', '_blank')
-    expect(x).toHaveAttribute('rel', 'noreferrer')
+    const repo = screen.getByRole('link', { name: 'github.com/mathua-ptbr/mathua' })
+    expect(repo).toHaveAttribute('href', 'https://github.com/mathua-ptbr/mathua')
+    expect(repo).toHaveAttribute('target', '_blank')
+    expect(repo).toHaveAttribute('rel', 'noreferrer')
 
-    const issues = screen.getByRole('link', { name: /github\.com\/chuma-beep\/mathua\/issues/ })
-    expect(issues).toHaveAttribute('href', 'https://github.com/chuma-beep/mathua/issues')
-  })
+    const issues = screen.getByRole('link', { name: /github\.com\/mathua-ptbr\/mathua\/issues/ })
+    expect(issues).toHaveAttribute('href', 'https://github.com/mathua-ptbr/mathua/issues')
 
-  it('publishes the support page and the owner profiles', () => {
-    render(<ContactPage />)
-
-    const support = screen.getByRole('link', { name: 'tip Mathua on Myhappr' })
-    expect(support).toHaveAttribute('href', 'https://selar.com/showlove/wisddom')
-    expect(support).toHaveAttribute('target', '_blank')
-    expect(support).toHaveAttribute('rel', 'noreferrer')
-    expect(screen.getByText(/keep Mathua free/)).toBeInTheDocument()
-    expect(screen.getByText(/future app work such as a mobile app/)).toBeInTheDocument()
-
-    expect(screen.getByRole('link', { name: 'wisdomac.com' })).toHaveAttribute(
-      'href',
-      'https://wisdomac.com',
-    )
-    expect(screen.getByRole('link', { name: 'LinkedIn' })).toHaveAttribute(
-      'href',
-      'https://linkedin.com/in/wisdom-anwaegbu',
-    )
-    expect(screen.getByRole('link', { name: 'GitHub' })).toHaveAttribute(
-      'href',
-      'https://github.com/chuma-beep/mathua',
-    )
+    expect(container.innerHTML).not.toContain('chuma-beep')
+    expect(container.innerHTML).not.toContain('wisdomsglow')
+    expect(container.innerHTML).not.toContain('selar.com')
+    expect(container.innerHTML).not.toContain('discord.gg')
   })
 
   it('never asks for a password and publishes no address to harvest', () => {
@@ -75,6 +52,6 @@ describe('the contact page', () => {
 
     expect(container.querySelector('a[href^="mailto:"]')).toBeNull()
     expect(container.textContent).not.toMatch(/[\w.+-]+@[\w-]+\.[\w.]+/)
-    expect(container.textContent).toMatch(/Never send your password/)
+    expect(container.textContent).toMatch(/Nunca envie sua senha/)
   })
 })

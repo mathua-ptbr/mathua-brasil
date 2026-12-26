@@ -13,49 +13,49 @@ import {
   stepLiStyle,
   tableCellStyle,
   tableHeaderStyle,
-  bodyFont,
 } from './styles'
 import { CONCEPT_COUNT, DOMAIN_COUNT } from '../../lib/curriculumFacts'
 
 const StudentModelFlow = dynamic(() => import('../../components/StudentModelFlow'), {
   ssr: false,
-  loading: () => <div style={{ height: 320, border: '0.5px solid var(--border)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--text-muted)', fontFamily: monoFont, fontSize: '13px' }}>Loading&hellip;</div>,
+  loading: () => <div style={{ height: 320, border: '0.5px solid var(--border)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--text-muted)', fontFamily: monoFont, fontSize: '13px' }}>Carregando&hellip;</div>,
 })
 
 const DiagnosticFlow = dynamic(() => import('../../components/DiagnosticFlow'), {
   ssr: false,
-  loading: () => <div style={{ height: 420, border: '0.5px solid var(--border)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--text-muted)', fontFamily: monoFont, fontSize: '13px' }}>Loading&hellip;</div>,
+  loading: () => <div style={{ height: 420, border: '0.5px solid var(--border)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--text-muted)', fontFamily: monoFont, fontSize: '13px' }}>Carregando&hellip;</div>,
 })
 
 const SchedulerFlow = dynamic(() => import('../../components/SchedulerFlow'), {
   ssr: false,
-  loading: () => <div style={{ height: 320, border: '0.5px solid var(--border)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--text-muted)', fontFamily: monoFont, fontSize: '13px' }}>Loading&hellip;</div>,
+  loading: () => <div style={{ height: 320, border: '0.5px solid var(--border)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--text-muted)', fontFamily: monoFont, fontSize: '13px' }}>Carregando&hellip;</div>,
 })
 
 const GradingFlow = dynamic(() => import('../../components/GradingFlow'), {
   ssr: false,
-  loading: () => <div style={{ height: 300, border: '0.5px solid var(--border)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--text-muted)', fontFamily: monoFont, fontSize: '13px' }}>Loading&hellip;</div>,
+  loading: () => <div style={{ height: 300, border: '0.5px solid var(--border)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--text-muted)', fontFamily: monoFont, fontSize: '13px' }}>Carregando&hellip;</div>,
 })
 
 export function ConceptGraphSection() {
   return (
     <section id="concept-graph" className="mt-12 pt-6 scroll-mt-28">
-      <h2 style={h2Style}>The Concept Graph</h2>
+      <h2 style={h2Style}>O grafo de conceitos</h2>
       <p style={bodyStyle}>
-        Mathua represents all mathematical knowledge as a directed acyclic graph (a DAG). Each
-        node in the graph is an atomic concept: the smallest unit of mathematical knowledge
-        that can be practiced and mastered independently. Each directed edge is a prerequisite
-        relationship. If concept B has an edge from concept A, then A must be mastered before
-        B is ever shown to the student.
+        O Mathua Brasil representa o conhecimento matemático como um grafo acíclico direcionado
+        (DAG). Cada nó do grafo é um conceito atômico: a menor unidade de conhecimento matemático
+        que pode ser praticada e dominada de forma independente. Cada aresta direcionada indica
+        uma relação de pré-requisito. Se o conceito B recebe uma aresta do conceito A, então A
+        precisa ser dominado antes que B seja apresentado ao estudante.
       </p>
       <p style={bodyStyle}>
-        The graph currently contains {CONCEPT_COUNT} concepts spanning {DOMAIN_COUNT} domains:
-        from early Counting through Calculus, Linear Algebra and Topology.
+        Nesta edição em português, o grafo ativo reúne os conteúdos de Ensino Fundamental, Ensino
+        Médio e preparação para o ENEM (no currículo completo do projeto base há{' '}
+        {CONCEPT_COUNT} conceitos distribuídos em {DOMAIN_COUNT} domínios).
       </p>
       <pre style={codeBlockStyle}>
 {`{
   "id": "frac.add.diff",
-  "label": "Add fractions with different denominators",
+  "label": "Somar frações com denominadores diferentes",
   "domain": "fractions",
   "subdomain": "fractions.addition",
   "prerequisites": ["frac.add.same", "arith.factor.lcm"],
@@ -63,10 +63,10 @@ export function ConceptGraphSection() {
 }`}
       </pre>
       <p style={bodyStyle}>
-        The graph is stored as a flat JSON file:{' '}
-        <code style={inlineCodeStyle}>data/concepts.json</code>, and{' '}
-        is community-editable. A graph validator runs on every pull request and rejects the
-        change if it introduces a cycle.
+        O grafo é armazenado em um arquivo JSON simples:{' '}
+        <code style={inlineCodeStyle}>data/concepts.json</code>, e pode ser editado pela
+        comunidade. Um validador do grafo é executado a cada pull request e rejeita qualquer
+        alteração que introduza um ciclo.
       </p>
       <div className="flex items-center gap-2 flex-wrap my-6">
         <span style={{ fontFamily: monoFont, fontSize: '13px', color: 'var(--accent-blue)' }}>arith.factor.gcf</span>
@@ -83,17 +83,17 @@ export function ConceptGraphSection() {
 
 export function StudentModelSection() {
   const rows: [string, string, string][] = [
-    ['Single-digit addition', '5', '8 seconds'],
-    ['Multiplication tables', '7', '6 seconds'],
-    ['Add fractions with different denominators', '5', '18 seconds'],
-    ['Solve one-step addition equations', '5', '12 seconds'],
-    ['Long division', '5', '20 seconds'],
+    ['Adição com um dígito', '5', '8 segundos'],
+    ['Tabuada de multiplicação', '7', '6 segundos'],
+    ['Somar frações com denominadores diferentes', '5', '18 segundos'],
+    ['Resolver equações de adição de um passo', '5', '12 segundos'],
+    ['Divisão longa', '5', '20 segundos'],
   ]
   return (
     <section id="student-model" className="mt-12 pt-6 scroll-mt-28">
-      <h2 style={h2Style}>The Student Model</h2>
+      <h2 style={h2Style}>O modelo do estudante</h2>
       <p style={bodyStyle}>
-        Every concept in the graph has a state for each student:
+        Cada conceito do grafo possui um estado próprio para cada estudante:
       </p>
 
       <StudentModelFlow />
@@ -104,7 +104,7 @@ export function StudentModelSection() {
           <div key={`card-${concept}`} className="border-[0.5px] border-mathua-border p-3 min-w-0 overflow-hidden text-center">
             <div className="font-mono text-[12px] text-mathua-primary mb-1 break-words">{concept}</div>
             <div className="flex flex-wrap justify-center gap-x-4 gap-y-0.5 font-mono text-[11px] text-mathua-muted">
-              <span>{streak} correct in a row</span>
+              <span>{streak} acertos seguidos</span>
               <span>{time}</span>
             </div>
           </div>
@@ -123,9 +123,9 @@ export function StudentModelSection() {
         >
           <thead>
             <tr style={{ background: 'transparent' }}>
-              <th style={tableHeaderStyle}>Skill</th>
-              <th style={tableHeaderStyle}>Correct answers in a row needed</th>
-              <th style={tableHeaderStyle}>Time per question</th>
+              <th style={tableHeaderStyle}>Habilidade</th>
+              <th style={tableHeaderStyle}>Acertos seguidos necessários</th>
+              <th style={tableHeaderStyle}>Tempo por questão</th>
             </tr>
           </thead>
           <tbody>
@@ -146,23 +146,23 @@ export function StudentModelSection() {
 export function SpacedRepetitionSection() {
   return (
     <section id="spaced-repetition" className="mt-12 pt-6 scroll-mt-28">
-      <h2 style={h2Style}>Spaced Repetition</h2>
+      <h2 style={h2Style}>Repetição espaçada</h2>
       <p style={bodyStyle}>
-        When a concept reaches MASTERED, Mathua immediately schedules its next review using a
-        simplified SM-2 algorithm.
+        Quando um conceito atinge o estado MASTERED (dominado), o sistema agenda imediatamente
+        a próxima revisão usando uma versão simplificada do algoritmo SM-2.
       </p>
       <pre style={codeBlockStyle}>
 {`first review:   1 day
 second review:  3 days
 third review:  interval × ease_factor
-ease_factor: starts at 2.5
-decreases by 0.2 on each failed review
-minimum value: 1.3`}
+ease_factor: começa em 2.5
+diminui em 0.2 a cada revisão errada
+valor mínimo: 1.3`}
       </pre>
       <p style={bodyStyle}>
-        Reviews are never presented as a separate &quot;review mode.&quot; They are woven into every
-        session by the scheduler, which manages the 70/30 balance between new material and
-        review automatically.
+        As revisões não ficam isoladas em um &quot;modo de revisão&quot; separado: elas são
+        integradas em cada sessão pelo agendador, que mantém automaticamente o equilíbrio de
+        70/30 entre conteúdo novo e revisão.
       </p>
     </section>
   )
@@ -170,19 +170,19 @@ minimum value: 1.3`}
 
 export function DiagnosticSection() {
   const steps = [
-    'The concept graph is sorted topologically. The diagnostic builds a covering set from the graph roots and evenly spaced concepts.',
-    'If the student answers correctly within the time limit, the algorithm moves forward: it next tests a concept further along the prerequisite chain.',
-    'If the student answers incorrectly or exceeds twice the expected time, the algorithm moves backward: it tests a concept earlier in the chain.',
-    'The assessment continues with multiple probes per concept until the student\'s starting point is clearly established.',
-    'The diagnostic records a starting mastery estimate for every concept the student passed through. Concepts answered correctly count as LEARNING. Concepts answered quickly and accurately count as conditionally MASTERED and are skipped in early sessions.',
+    "O grafo de conceitos é ordenado topologicamente. O diagnóstico monta um conjunto de cobertura a partir das raízes do grafo e de conceitos espaçados de forma uniforme.",
+    "Se o estudante acerta dentro do limite de tempo, o algoritmo avança e testa um conceito mais adiante na cadeia de pré-requisitos.",
+    "Se o estudante erra ou ultrapassa o dobro do tempo esperado, o algoritmo recua e testa um conceito anterior na cadeia.",
+    "A avaliação continua com múltiplas sondagens por conceito até estabelecer claramente o ponto de partida do estudante.",
+    "O diagnóstico registra uma estimativa inicial de domínio para cada conceito percorrido. Conceitos acertados entram como LEARNING. Conceitos respondidos com rapidez e precisão contam como MASTERED condicionalmente e são pulados nas sessões iniciais.",
   ]
   return (
     <section id="diagnostic" className="mt-12 pt-6 scroll-mt-28">
-      <h2 style={h2Style}>The Diagnostic Algorithm</h2>
+      <h2 style={h2Style}>O algoritmo diagnóstico</h2>
       <p style={bodyStyle}>
-        When a student first opens Mathua, they enter a Computerised Adaptive Testing (CAT)
-        session. The goal is to find the student&apos;s starting point using as few questions
-        as possible.
+        Ao iniciar pela primeira vez no Mathua Brasil, o estudante faz uma sessão de Teste
+        Adaptativo Computadorizado (CAT). O objetivo é encontrar o ponto de partida ideal com o
+        menor número possível de questões.
       </p>
       <ol className="list-none my-4">
         {steps.map((step, i) => (
@@ -204,16 +204,16 @@ export function DiagnosticSection() {
       </ol>
       <DiagnosticFlow />
       <p style={bodyStyle}>
-        The diagnostic test asks as few questions as possible. Without this algorithm, a
-        naive assessment of {CONCEPT_COUNT} concepts would require up to {CONCEPT_COUNT} questions.
-        The CAT approach,
-        picking each question by information gain over a covering set, reduces this by roughly 94%.
+        O teste diagnóstico faz o mínimo possível de perguntas. Sem esse algoritmo, uma avaliação
+        simples de {CONCEPT_COUNT} conceitos poderia exigir até {CONCEPT_COUNT} questões. A
+        abordagem CAT, escolhendo cada questão por ganho de informação sobre um conjunto de
+        cobertura, reduz esse total em cerca de 94%.
       </p>
       <p style={bodyStyle}>
-        The diagnostic test can be retaken at any time from your profile. Retaking does not
-        delete progress: it creates a new knowledge estimate that is merged with existing
-        data, always preferring the more optimistic estimate so students are never penalised
-        for reassessing.
+        O teste diagnóstico pode ser refeito a qualquer momento pelo seu perfil. Refazê-lo não
+        apaga o progresso: ele cria uma nova estimativa de conhecimento que é combinada aos dados
+        existentes, sempre privilegiando a estimativa mais otimista para que ninguém seja
+        penalizado ao se reavaliar.
       </p>
       <style>{`ol { counter-reset: step-counter; }`}</style>
     </section>
@@ -222,16 +222,16 @@ export function DiagnosticSection() {
 
 export function SchedulerSection() {
   const rules = [
-    'A concept whose prerequisites are not all MASTERED is never surfaced.',
-    'The same concept is never shown twice in a row.',
-    'The scheduler targets a session composition of 70% new and practicing material, 30% review.',
+    "Um conceito cujos pré-requisitos não estão todos no estado MASTERED nunca é exibido.",
+    "O mesmo conceito nunca aparece duas vezes seguidas.",
+    "O agendador busca uma composição de sessão com 70% de conteúdo novo ou em prática e 30% de revisão.",
   ]
   return (
     <section id="scheduler" className="mt-12 pt-6 scroll-mt-28">
-      <h2 style={h2Style}>The Task Selection Algorithm</h2>
+      <h2 style={h2Style}>O algoritmo de seleção de tarefas</h2>
       <p style={bodyStyle}>
-        The scheduler runs after every question is submitted. It selects the next concept by
-        computing a priority score for every eligible concept.
+        O agendador é executado após o envio de cada resposta. Ele escolhe o próximo conceito
+        calculando uma pontuação de prioridade para cada conceito elegível.
       </p>
       <pre style={codeBlockStyle}>
 {`priority = (0.7 × days_since_last_seen)
@@ -240,13 +240,13 @@ export function SchedulerSection() {
 + 2.0   if newly unlocked this session`}
       </pre>
       <p style={bodyStyle}>
-        Three hard rules the scheduler enforces regardless of priority scores:
+        Três regras rígidas aplicadas pelo agendador independentemente da prioridade:
       </p>
       {rules.map((rule) => (
         <div
           key={rule}
           style={{
-            fontFamily: bodyFont,
+            fontFamily: bodyFontFallback,
             fontSize: '0.95rem',
             color: 'var(--text-secondary)',
             lineHeight: 1.7,
@@ -263,12 +263,14 @@ export function SchedulerSection() {
   )
 }
 
+const bodyFontFallback = "var(--font-space-grotesk), 'Space Grotesk', serif"
+
 export function ScoringSection() {
   return (
     <section id="scoring" className="mt-12 pt-6 scroll-mt-28">
-      <h2 style={h2Style}>Scoring and Ranking</h2>
+      <h2 style={h2Style}>Pontuação e ranking</h2>
       <p style={bodyStyle}>
-        Mathua tracks two separate scoring systems:
+        O Mathua Brasil acompanha dois sistemas de pontuação independentes:
       </p>
       <pre style={codeBlockStyle}>
 {`topic_score = (mastered_concepts × 100)
@@ -288,10 +290,10 @@ speed_bonus = max(0, (time_limit − avg_time) / time_limit × 50)`}
 export function GeneratorsSection() {
   return (
     <section id="generators" className="mt-12 pt-6 scroll-mt-28">
-      <h2 style={h2Style}>Generator-Based Problems</h2>
+      <h2 style={h2Style}>Problemas baseados em geradores</h2>
       <p style={bodyStyle}>
-        Every problem in Mathua is generated on demand by a parameterised Go function: a
-        generator. There is no static question bank.
+        Cada questão é criada sob demanda por uma função Go parametrizada: um gerador. Não há
+        um banco estático de questões.
       </p>
       <pre style={{ ...codeBlockStyle, whiteSpace: 'pre', overflowX: 'auto' }}>
 {`// internal/generator/arithmetic/add.go
@@ -310,8 +312,9 @@ func (g *AddSingleGen) Generate(difficulty float64) generator.Problem {
 }`}
       </pre>
       <p style={bodyStyle}>
-        The <code style={inlineCodeStyle}>difficulty</code> parameter scales operand size from 0.0 to 1.0.
-        The scheduler passes a difficulty value based on the student&apos;s current mastery score.
+        O parâmetro <code style={inlineCodeStyle}>difficulty</code> ajusta o tamanho dos
+        operandos de 0,0 a 1,0. O agendador informa esse valor com base na pontuação atual de
+        domínio do estudante.
       </p>
     </section>
   )
@@ -320,27 +323,26 @@ func (g *AddSingleGen) Generate(difficulty float64) generator.Problem {
 export function SymbolicGradingSection() {
   return (
     <section id="symbolic-grading" className="mt-12 pt-6 scroll-mt-28">
-      <h2 style={h2Style}>Expression Grading with SymPy</h2>
+      <h2 style={h2Style}>Correção de expressões com SymPy</h2>
       <p style={bodyStyle}>
-        From algebra onward, answers are expressions:{' '}
+        A partir da álgebra, as respostas passam a ser expressões:{' '}
         <code style={mutedCodeStyle}>x = 4</code>,{' '}
         <code style={mutedCodeStyle}>(x+2)(x+3)</code>,{' '}
-        <code style={mutedCodeStyle}>2x&#178; + 3x - 5</code>{' '}
-        where numeric comparison is no longer sufficient. Mathua uses a mixed Go/Python
-        grading system: the router dispatches nine grading types, six pure-Go graders and
-        mathematical equivalence for algebra, calculus, differential equations and
-        trigonometry is handled by a Python subprocess running{' '}
-        <code style={inlineCodeStyle}>sympy</code>, bundled into the production image.
+        <code style={mutedCodeStyle}>2x&#178; + 3x - 5</code>, em que uma comparação numérica
+        simples não basta. O sistema usa correção híbrida em Go e Python: o roteador despacha
+        nove tipos de correção (seis em Go puro), e a equivalência matemática para álgebra,
+        trigonometria e outros tópicos simbólicos é verificada por um subprocesso Python com{' '}
+        <code style={inlineCodeStyle}>sympy</code> empacotado na imagem de produção.
       </p>
       <p style={bodyStyle}>
-        The <code style={inlineCodeStyle}>Router</code> selects the
-        grader by <code style={mutedCodeStyle}>grading_type</code>.
-        Concepts with type <code style={mutedCodeStyle}>symbolic</code>,{' '}
-        <code style={mutedCodeStyle}>polynomial</code> or{' '}
-        <code style={mutedCodeStyle}>expression</code> route to{' '}
-        <code style={inlineCodeStyle}>gradeSymPy</code>, which
-        runs a long-lived Python 3 subprocess. The production image installs SymPy
-        (pinned) and fails the build if it cannot grade, so there is no fallback path.
+        O <code style={inlineCodeStyle}>Router</code> seleciona o corretor por{' '}
+        <code style={mutedCodeStyle}>grading_type</code>. Conceitos do tipo{' '}
+        <code style={mutedCodeStyle}>symbolic</code>,{' '}
+        <code style={mutedCodeStyle}>polynomial</code> ou{' '}
+        <code style={mutedCodeStyle}>expression</code> vão para{' '}
+        <code style={inlineCodeStyle}>gradeSymPy</code>, que mantém um subprocesso Python 3
+        ativo. A imagem de produção instala a versão fixada do SymPy e interrompe o build se
+        ele não conseguir corrigir expressões, evitando caminhos de contingência silenciosos.
       </p>
       <GradingFlow />
       <pre style={{ ...codeBlockStyle, whiteSpace: 'pre', overflowX: 'auto' }}>
@@ -364,7 +366,7 @@ func (r *Router) Grade(t GradingType, expected, answer string) Result {
     }
 }
 
-// internal/engine/engine.go, a generator may override the router:
+// internal/engine/engine.go, um gerador pode sobrescrever o roteador:
 func (e *Engine) gradeAnswer(conceptID, expected, answer string) grader.Result {
     if gen, err := e.registry.Get(conceptID); err == nil {
         if gg, ok := gen.(generator.GradedGenerator); ok {
@@ -375,10 +377,10 @@ func (e *Engine) gradeAnswer(conceptID, expected, answer string) grader.Result {
 }`}
       </pre>
       <p style={bodyStyle}>
-        The Go client sends JSON requests to the Python subprocess via stdin. SymPy parses
-        both expressions into trees and checks equivalence with{' '}
-        <code style={inlineCodeStyle}>simplify(expected - answer) == 0</code>.
-        This catches identities that string or coefficient comparison never could:
+        O cliente Go envia requisições JSON ao subprocesso Python via stdin. O SymPy analisa as
+        duas expressões em árvores sintáticas e verifica a equivalência com{' '}
+        <code style={inlineCodeStyle}>simplify(expected - answer) == 0</code>. Isso reconhece
+        identidades que comparações de texto ou de coeficientes jamais detectariam:
       </p>
       <pre style={codeBlockStyle}>
 {`# grading/sympy_service.py
@@ -393,7 +395,7 @@ for line in sys.stdin:
     print(json.dumps({"id": req["id"], "correct": correct}))`}
       </pre>
       <p style={bodyStyle}>
-        Examples of equivalences SymPy can detect:
+        Exemplos de equivalências que o SymPy detecta:
         <span style={{ display: 'block', fontFamily: monoFont, fontSize: '13px', marginTop: '0.5rem', color: 'var(--text-muted)' }}>
           x² + 2x + 1 == (x+1)²{' · '}
           sin²(x) + cos²(x) == 1{' · '}
@@ -407,20 +409,20 @@ for line in sys.stdin:
 
 export function MeasuringLearningSection() {
   const rows: [string, string][] = [
-    ['First-pass rate', 'Share of concepts answered correctly on the very first attempt.'],
-    ['Second-pass rate', 'Share correct within the first two attempts, the recovery metric. A gap between first- and second-pass means material is learnable with feedback but not yet automatic.'],
-    ['Average attempts per concept', 'Mean attempts across concepts; falls as fluency builds.'],
-    ['Retention', 'Students active in two or more distinct weeks ÷ all students who ever attempted. A coarse cohort signal, not a week-over-week curve.'],
-    ['First-pass trend', 'Last week minus first week. Positive means accuracy improved across the observed window; noisy at small N.'],
+    ['Taxa de acerto na 1ª tentativa', 'Proporção de conceitos acertados logo na primeira tentativa.'],
+    ['Taxa de acerto na 2ª tentativa', 'Proporção acertada nas duas primeiras tentativas — a métrica de recuperação. Uma distância grande entre a 1ª e a 2ª indica que o conteúdo é compreendido com feedback, mas ainda não está automático.'],
+    ['Média de tentativas por conceito', 'Média de tentativas por conceito; tende a cair conforme a fluência aumenta.'],
+    ['Retenção', 'Estudantes ativos em duas ou mais semanas distintas ÷ total de estudantes que já tentaram alguma questão. É um sinal agregado de coorte, não uma curva semanal.'],
+    ['Tendência da 1ª tentativa', 'Última semana menos primeira semana. Valores positivos indicam melhora de precisão no período observado, mas são ruidosos com poucos dados.'],
   ]
   return (
     <section id="measuring-learning" className="mt-12 pt-6 scroll-mt-28">
-      <h2 style={h2Style}>Measuring Learning</h2>
+      <h2 style={h2Style}>Medindo a aprendizagem</h2>
       <p style={bodyStyle}>
-        Every answer in Mathua writes one row to an attempt log: student, concept,
-        correctness, elapsed seconds, timestamp. Nothing is sampled or aggregated
-        at write time, every metric below is computed from that raw log, per
-        student or product-wide.
+        Cada resposta grava uma linha no registro de tentativas: estudante, conceito, acerto ou
+        erro, tempo decorrido e carimbo de data/hora. Nada é amostrado ou agregado na gravação;
+        todas as métricas abaixo são calculadas a partir desse log bruto, por estudante ou para
+        toda a plataforma.
       </p>
 
       {/* Mobile: stacked labeled cards */}
@@ -445,8 +447,8 @@ export function MeasuringLearningSection() {
         >
           <thead>
             <tr style={{ background: 'transparent' }}>
-              <th style={tableHeaderStyle}>Metric</th>
-              <th style={tableHeaderStyle}>What it means</th>
+              <th style={tableHeaderStyle}>Métrica</th>
+              <th style={tableHeaderStyle}>O que significa</th>
             </tr>
           </thead>
           <tbody>
@@ -467,27 +469,25 @@ export function MeasuringLearningSection() {
       }}>
         <Image
           src="/figures/efficacy-overview.svg"
-          alt="First-pass and second-pass rates across all learners, with Math Academy parity markers"
+          alt="Taxas de acerto na primeira e na segunda tentativa entre os estudantes, com marcadores de referência do Math Academy"
           width={1198}
           height={778}
           style={{ maxWidth: '100%', height: 'auto', display: 'block' }}
         />
       </div>
       <p style={bodyStyle}>
-        These are usage metrics, not an efficacy claim: no control group, no
-        randomisation. Compare within a student over weeks, not across learners
-        at different frontiers and always read a weekly rate alongside its
-        active-student count, since a week with three attempts can show 0% or
-        100% by accident.
+        Essas são métricas de uso, não uma alegação de eficácia causal: não há grupo de controle
+        nem randomização. Compare a evolução do mesmo estudante ao longo das semanas, e não
+        estudantes em fronteiras diferentes, e leia sempre a taxa semanal junto com o número de
+        estudantes ativos — uma semana com três tentativas pode mostrar 0% ou 100% por acaso.
       </p>
       <p style={{ fontFamily: monoFont, fontSize: '12px', color: 'var(--text-muted)', lineHeight: 1.7 }}>
-        The figure above refreshes weekly from the live product-wide log, read
-        it with its sample size, which rides in the caption. Early numbers move
-        a lot; that is normal, not a verdict. Your live per-student numbers are
-        on your{' '}
-        <a href="/profile#efficacy" className="link-underline" style={{ color: 'var(--accent-blue)' }}>Profile</a>,
-        and the full methodology with regeneration commands lives in{' '}
-        <a href="/docs/efficacy" className="link-underline" style={{ color: 'var(--accent-blue)' }}>Docs</a>.
+        A figura acima é atualizada semanalmente a partir do registro global da instância; leia-a
+        junto com o tamanho da amostra na legenda. Números iniciais oscilam bastante — isso é
+        normal, não um veredito. Seus indicadores individuais ficam no seu{' '}
+        <a href="/profile#efficacy" className="link-underline" style={{ color: 'var(--accent-blue)' }}>Perfil</a>,
+        e a metodologia completa com os comandos de geração está na{' '}
+        <a href="/docs/efficacy" className="link-underline" style={{ color: 'var(--accent-blue)' }}>Documentação</a>.
       </p>
     </section>
   )

@@ -5,9 +5,9 @@
             <path d="M221.162848,115.527171 L221.245131,115.564212 L229.245131,120.064212 C229.556638,120.239435 229.582597,120.665161 229.323007,120.882134 L229.245131,120.935788 L221.245131,125.435788 C221.004452,125.57117 220.699594,125.48581 220.564212,125.245131 C220.443873,125.031194 220.497947,124.766548 220.680485,124.615296 L220.754869,124.564212 L227.091,121 L212,121 C211.723858,121 211.5,120.776142 211.5,120.5 C211.5,120.25454 211.676875,120.050392 211.910124,120.008056 L212,120 L227.091,120 L220.754869,116.435788 C220.540933,116.315448 220.449717,116.061202 220.527171,115.837152 L220.564212,115.754869 C220.684552,115.540933 220.938798,115.449717 221.162848,115.527171 Z" fill="#BABABA" fill-rule="nonzero"></path>
             <line x1="178.5" y1="214.5" x2="178.5" y2="60.5" stroke="#999999" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4"></line>
             <text font-size="12" font-weight="normal" fill="#636363">
-                <tspan x="59" y="12">A symmetric bell-shaped curve centered </tspan>
-                <tspan x="59" y="28">at the mean μ with spread determined by </tspan>
-                <tspan x="59" y="44">the standard deviation 𝜎.</tspan>
+                <tspan x="59" y="12">Uma curva simétrica em forma de sino,</tspan>
+                <tspan x="59" y="28">centrada na média μ, com dispersão</tspan>
+                <tspan x="59" y="44">determinada pelo desvio padrão 𝜎.</tspan>
             </text>
             <text font-size="12" font-weight="normal" fill="#333333">
                 <tspan x="175" y="233">μ</tspan>

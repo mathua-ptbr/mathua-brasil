@@ -95,7 +95,7 @@ func TestGeneratorCreatesOneReminderPerLocalDay(t *testing.T) {
 	if n.Kind != ReviewKind || n.Href != "/review" || n.DedupeKey != "review:2026-11-11" {
 		t.Fatalf("notification = %+v", n)
 	}
-	if n.Title != "Reviews are waiting" || n.Body == "" {
+	if n.Title != "Há revisões pendentes" || n.Body == "" {
 		t.Fatalf("copy = %q / %q", n.Title, n.Body)
 	}
 

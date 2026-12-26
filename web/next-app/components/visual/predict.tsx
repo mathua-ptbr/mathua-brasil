@@ -70,7 +70,7 @@ export function PredictBlock({ predict }: { predict: PredictSpec }) {
       <div role="status" aria-live="polite" className="mt-2 min-h-[1.25rem]">
         {answered && (
           <p className={`font-mono text-[11px] ${correct ? 'text-mathua-green' : 'text-mathua-red'}`}>
-            {correct ? 'Yes. ' : 'Not quite. '}
+            {correct ? 'Sim. ' : 'Quase lá. '}
             <span className="text-mathua-secondary">{predict.explain}</span>
           </p>
         )}

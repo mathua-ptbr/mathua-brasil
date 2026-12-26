@@ -3,10 +3,10 @@
     <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
         <g transform="translate(0.000000, 0.000000)">
             <text font-size="11" font-weight="normal" line-spacing="13" fill="#636363">
-                <tspan x="47.5" y="11">The absolute difference of the </tspan>
-                <tspan x="47.5" y="24">distances forn any point P to the foci </tspan>
-                <tspan x="47.5" y="37">F₁ and F₂ remains constant as P </tspan>
-                <tspan x="47.5" y="50">moves along the curve</tspan>
+                <tspan x="47.5" y="11">A diferença absoluta das distâncias</tspan>
+                <tspan x="47.5" y="24">de qualquer ponto P aos focos F₁ e F₂</tspan>
+                <tspan x="47.5" y="37">permanece constante enquanto P se</tspan>
+                <tspan x="47.5" y="50">move ao longo da curva</tspan>
             </text>
             <line x1="87.5" y1="60.5" x2="87.5" y2="121.5" stroke="#BABABA" stroke-linecap="round"></line>
             <line x1="73.5" y1="195.5" x2="90.5" y2="177.5" stroke="#BABABA" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4"></line>

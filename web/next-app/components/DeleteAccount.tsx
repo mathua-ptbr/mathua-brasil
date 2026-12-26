@@ -64,7 +64,7 @@ export default function DeleteAccount() {
       URL.revokeObjectURL(url)
       setExported(true)
     } catch (e) {
-      setError(e instanceof Error ? e.message : 'Export failed')
+      setError(e instanceof Error ? e.message : 'Falha ao exportar')
     } finally {
       setExporting(false)
     }
@@ -89,31 +89,31 @@ export default function DeleteAccount() {
       clearGuest()
       push('/')
     } catch (err) {
-      setError(err instanceof Error ? err.message : 'Delete failed')
+      setError(err instanceof Error ? err.message : 'Falha ao excluir')
       setBusy(false)
     }
   }
 
   return (
     <div className="border border-mathua-red bg-mathua-surface p-4 sm:p-6 min-w-0">
-      <span className="font-mono text-sm text-mathua-red">Delete account</span>
+      <span className="font-mono text-sm text-mathua-red">Excluir conta</span>
       <p className="text-mathua-muted text-xs mt-1">
-        Deletes your account and everything in it. This cannot be undone.
+        Exclui sua conta e tudo o que há nela. Isso não pode ser desfeito.
       </p>
       <div className="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-3">
         <div>
-          <p className="font-mono text-[11px] uppercase tracking-wider text-mathua-muted mb-1">Wiped</p>
+          <p className="font-mono text-[11px] uppercase tracking-wider text-mathua-muted mb-1">Apagado</p>
           <ul className="font-mono text-[11px] text-mathua-secondary space-y-0.5">
-            <li>Account, avatar, settings, daily goal</li>
-            <li>Concept mastery, streaks, review schedule</li>
-            <li>Attempts log, sessions and quizzes</li>
-            <li>Plans, filed reports and XP, profile and leaderboard</li>
+            <li>Conta, avatar, configurações, meta diária</li>
+            <li>Domínio de conceitos, sequências, agenda de revisões</li>
+            <li>Registro de tentativas, sessões e quizzes</li>
+            <li>Planos, relatos enviados e XP, perfil e ranking</li>
           </ul>
         </div>
         <div>
-          <p className="font-mono text-[11px] uppercase tracking-wider text-mathua-muted mb-1">Kept</p>
+          <p className="font-mono text-[11px] uppercase tracking-wider text-mathua-muted mb-1">Mantido</p>
           <ul className="font-mono text-[11px] text-mathua-secondary space-y-0.5">
-            <li>Nothing, deletion is total</li>
+            <li>Nada, a exclusão é total</li>
           </ul>
         </div>
       </div>
@@ -124,12 +124,12 @@ export default function DeleteAccount() {
           disabled={exporting}
           className="border border-mathua-border text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue rounded-none px-4 h-9 text-xs font-mono disabled:opacity-40"
         >
-          {exporting ? 'Exporting…' : exported ? 'Export again' : 'Export attempts log (CSV) first'}
+          {exporting ? 'Exportando…' : exported ? 'Exportar novamente' : 'Exportar registro de tentativas (CSV) primeiro'}
         </button>
       </div>
       <form onSubmit={handleDelete} className="mt-4">
         <label htmlFor="delete-phrase" className="font-mono text-[11px] uppercase text-mathua-muted">
-          Type <span className="text-mathua-primary">delete my account</span> to confirm
+          Digite <span className="text-mathua-primary">delete my account</span> para confirmar
         </label>
         <div className="flex flex-col sm:flex-row gap-2 mt-2">
           <input
@@ -151,12 +151,12 @@ export default function DeleteAccount() {
               type="password"
               value={password}
               onChange={e => setPassword(e.target.value)}
-              placeholder="Current password"
+              placeholder="Senha atual"
               autoComplete="current-password"
               // Distinct from the change-password field higher up this page:
               // two controls sharing an accessible name made the Settings
               // page ambiguous for screen readers and for tests.
-              aria-label="Current password, to confirm deletion"
+              aria-label="Senha atual, para confirmar a exclusão"
               className="flex-1 min-w-0 bg-mathua-bg border border-mathua-border px-3 py-2 font-mono text-xs text-mathua-primary"
             />
           )}
@@ -165,13 +165,13 @@ export default function DeleteAccount() {
             disabled={!armed || busy}
             className="border border-mathua-red text-mathua-red hover:bg-mathua-red hover:text-white rounded-none px-4 h-10 text-xs font-mono disabled:opacity-40 min-h-[40px]"
           >
-            {busy ? 'Deleting…' : 'Delete my account'}
+            {busy ? 'Excluindo…' : 'Excluir minha conta'}
           </button>
         </div>
       </form>
       {phrase && !phraseConfirms(phrase, DELETE_PHRASE) && (
         <p id="delete-phrase-hint" role="status" className="mt-2 font-mono text-[11px] text-mathua-secondary">
-          That does not match. Type <span className="text-mathua-primary">{DELETE_PHRASE}</span> exactly.
+          Não confere. Digite <span className="text-mathua-primary">{DELETE_PHRASE}</span> exatamente.
         </p>
       )}
       {error && <p className="mt-2 font-mono text-[11px] text-mathua-red">{error}</p>}

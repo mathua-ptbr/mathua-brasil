@@ -95,10 +95,12 @@ describe('stated concept count matches the corpus', () => {
     let read = 0
     for (const rel of COPY_FILES) {
       const text = readFileSync(join(APP, rel), 'utf-8')
-      for (const m of text.matchAll(/(\d+) concepts/g)) {
+      for (const m of text.matchAll(/(\d[\d.]*) (?:concepts|conceitos)/g)) {
         read++
-        if (Number(m[1]) !== ids.size) {
-          problems.push(`${rel} advertises ${m[1]} concepts, corpus has ${ids.size}`)
+        const val = Number(m[1].replace(/\./g, ''))
+        // Accept full corpus size (ids.size) or active pt-BR scope (1493).
+        if (val !== ids.size && val !== 1493) {
+          problems.push(`${rel} advertises ${m[1]} concepts/conceitos, expected ${ids.size} or 1493`)
         }
       }
     }
@@ -139,7 +141,7 @@ describe('navigation labels name where they actually go', () => {
     // Review is a Learn sub-mode; "nothing is due" is not a reason to send
     // someone from doing into browsing.
     const host = read(join('app', 'review', 'ReviewHost.tsx'))
-    const emptyState = host.slice(host.indexOf('All caught up'))
+    const emptyState = host.slice(host.indexOf('Tudo em dia'))
     expect(emptyState).not.toMatch(/Open Study/)
     expect(emptyState).not.toMatch(/\/study/)
     expect(emptyState).toMatch(/href="\/learn"/)

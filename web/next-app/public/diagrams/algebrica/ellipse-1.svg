@@ -4,9 +4,9 @@
         <g>
             <line x1="65.5" y1="47.5" x2="65.5" y2="95.5" stroke="#BABABA" stroke-linecap="round"></line>
             <text font-size="11" font-weight="normal" line-spacing="13" fill="#636363">
-                <tspan x="4" y="11">A plane intersects one nappe of a </tspan>
-                <tspan x="4" y="24">double cone at an angle to the cone </tspan>
-                <tspan x="4" y="37">axis, producing an ellipse.</tspan>
+                <tspan x="4" y="11">Um plano intersecta uma folha de um cone duplo</tspan>
+                <tspan x="4" y="24">formando um ângulo com o eixo do cone,</tspan>
+                <tspan x="4" y="37">produzindo uma elipse.</tspan>
             </text>
             <ellipse stroke="#BABABA" cx="90.5" cy="122" rx="68" ry="16.5"></ellipse>
             <path d="M22.5,246 C22.5,255.388841 53.1684946,263 91,263 C128.831505,263 159.5,255.388841 159.5,246" stroke="#BABABA"></path>

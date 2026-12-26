@@ -4,9 +4,9 @@
         <g transform="translate(1.000000, 0.000000)">
             <path d="M386,190 C374.4386,193.557354 366.925445,201.000805 362.003743,210.536348 C352.539118,228.873569 352.65789,254.94751 352,276" stroke="#BEB8B7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5" transform="translate(369.000000, 233.000000) scale(-1, 1) translate(-369.000000, -233.000000) "></path>
             <text font-size="11" font-weight="normal" line-spacing="13" fill="#636060">
-                <tspan x="27" y="11">The cotangent function drops sharply near its vertical </tspan>
-                <tspan x="27" y="24">asymptotes and crosses the x-axis at every half-</tspan>
-                <tspan x="27" y="37">integer multiple of π.</tspan>
+                <tspan x="27" y="11">A função cotangente cai bruscamente perto de</tspan>
+                <tspan x="27" y="24">suas assíntotas verticais e cruza o eixo x em</tspan>
+                <tspan x="27" y="37">cada múltiplo semi-inteiro de π.</tspan>
             </text>
             <line x1="90.5" y1="43.5" x2="90.5" y2="78.5" stroke="#BEB8B7" stroke-linecap="round"></line>
             <path d="M395.309343,184.319082 L395.745131,184.564212 L403.745131,189.064212 L404.519864,189.5 L403.745131,189.935788 L395.745131,194.435788 L395.309343,194.680918 L394.819082,193.809343 L395.254869,193.564212 L401.591,190 L-0.5,190 L-0.5,189 L401.591,189 L395.254869,185.435788 L394.819082,185.190657 L395.309343,184.319082 Z" fill="#BEB8B7" fill-rule="nonzero"></path>

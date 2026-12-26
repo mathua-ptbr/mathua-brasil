@@ -3,8 +3,8 @@
     <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
         <g>
             <text font-size="11" font-weight="normal" line-spacing="13" fill="#636363">
-                <tspan x="6" y="11">An arc is a continuous portion of a </tspan>
-                <tspan x="6" y="24">circle lying between two of its points.</tspan>
+                <tspan x="6" y="11">Um arco é uma porção contínua de um círculo</tspan>
+                <tspan x="6" y="24">situada entre dois de seus pontos.</tspan>
             </text>
             <line x1="39.5" y1="36.5" x2="39.5" y2="73.5" stroke="#BABABA" stroke-linecap="round"></line>
             <circle stroke="#BABABA" cx="90" cy="159" r="89.5"></circle>

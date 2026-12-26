@@ -48,7 +48,7 @@ const baseReport: LearnerReport = {
   ],
   assessments: [
     {
-      id: 'quiz:1', type: 'quiz', title: 'Mastery check', status: 'completed',
+      id: 'quiz:1', type: 'quiz', title: 'Verificação de domínio', status: 'completed',
       started_at: '2026-10-22T09:00:00Z', completed_at: '2026-10-22T09:04:00Z', questions: 5, correct: 4,
       accuracy: 0.8, concepts: ['alg.linear'], findings: [{ concept_id: 'alg.linear', label: 'Linear equations' }],
       href: '/quiz', note: 'The completion stores the XP gate snapshot, not a score.',
@@ -79,19 +79,19 @@ describe('Reports page', () => {
   it('renders the overview for an established learner', async () => {
     vi.mocked(getLearnerReport).mockResolvedValue(baseReport)
     render(<ReportsPage />)
-    expect(await screen.findByRole('heading', { name: 'Reports' })).toBeDefined()
-    expect(screen.getAllByText('Mastered').length).toBeGreaterThan(0)
-    expect(screen.getByText(/concepts in view/)).toBeDefined()
-    expect(screen.getAllByText(/1,?200/).length).toBeGreaterThan(0)
-    expect(screen.getAllByText(/algebra/i).length).toBeGreaterThan(0)
-    expect(screen.getByRole('button', { name: 'Print report' })).not.toBeDisabled()
+    expect(await screen.findByRole('heading', { name: 'Relatórios' })).toBeDefined()
+    expect(screen.getAllByText('Dominados').length).toBeGreaterThan(0)
+    expect(screen.getByText(/conceitos em exibição/)).toBeDefined()
+    expect(screen.getAllByText(/1[.,]?200/).length).toBeGreaterThan(0)
+    expect(screen.getAllByText(/álgebra/i).length).toBeGreaterThan(0)
+    expect(screen.getByRole('button', { name: 'Imprimir relatório' })).not.toBeDisabled()
   })
 
   it('switches to mastery and shows gaps and evidence', async () => {
     vi.mocked(getLearnerReport).mockResolvedValue(baseReport)
     render(<ReportsPage />)
-    await screen.findByRole('heading', { name: 'Reports' })
-    fireEvent.click(screen.getByRole('tab', { name: 'Mastery' }))
+    await screen.findByRole('heading', { name: 'Relatórios' })
+    fireEvent.click(screen.getByRole('tab', { name: 'Domínio' }))
     expect((await screen.findAllByText('Quadratic equations')).length).toBeGreaterThan(0)
     expect(screen.getAllByText('Linear equations').length).toBeGreaterThan(0)
     expect(screen.getAllByText(/Linear equations/).length).toBeGreaterThan(1)
@@ -100,24 +100,24 @@ describe('Reports page', () => {
   it('switches to assessments and shows honest status', async () => {
     vi.mocked(getLearnerReport).mockResolvedValue(baseReport)
     render(<ReportsPage />)
-    await screen.findByRole('heading', { name: 'Reports' })
-    fireEvent.click(screen.getByRole('tab', { name: 'Assessments' }))
-    expect((await screen.findAllByText('Mastery check')).length).toBeGreaterThan(0)
-    expect(screen.getAllByText(/Completed/).length).toBeGreaterThan(0)
-    expect(screen.getByText(/not a score/)).toBeDefined()
+    await screen.findByRole('heading', { name: 'Relatórios' })
+    fireEvent.click(screen.getByRole('tab', { name: 'Avaliações' }))
+    expect((await screen.findAllByText('Verificação de domínio')).length).toBeGreaterThan(0)
+    expect(screen.getAllByText(/Concluído/).length).toBeGreaterThan(0)
+    expect(screen.getByText(/pontuação por questão/)).toBeDefined()
   })
 
   it('loads the next history page without replacing earlier events', async () => {
     vi.mocked(getLearnerReport).mockResolvedValue(baseReport)
     vi.mocked(getLearnerReportHistory).mockResolvedValue({
-      events: [{ id: 'quiz:1', kind: 'quiz', at: '2026-10-22T09:04:00Z', title: 'Mastery check', xp: 120, href: '/quiz' }],
+      events: [{ id: 'quiz:1', kind: 'quiz', at: '2026-10-22T09:04:00Z', title: 'Verificação de domínio', xp: 120, href: '/quiz' }],
       total: 2, limit: 25, offset: 1,
     })
     render(<ReportsPage />)
-    await screen.findByRole('heading', { name: 'Reports' })
-    fireEvent.click(screen.getByRole('tab', { name: 'Learning history' }))
-    fireEvent.click(await screen.findByRole('button', { name: /Load more/ }))
-    expect((await screen.findAllByText('Mastery check')).length).toBeGreaterThan(0)
+    await screen.findByRole('heading', { name: 'Relatórios' })
+    fireEvent.click(screen.getByRole('tab', { name: 'Histórico de estudo' }))
+    fireEvent.click(await screen.findByRole('button', { name: /Carregar mais/ }))
+    expect((await screen.findAllByText('Verificação de domínio')).length).toBeGreaterThan(0)
     expect(screen.getAllByText('Linear equations').length).toBeGreaterThan(0)
     expect(getLearnerReportHistory).toHaveBeenCalledWith({ offset: 2, limit: 25 })
   })
@@ -125,39 +125,39 @@ describe('Reports page', () => {
   it('shows negative XP ledger events in learning history', async () => {
     vi.mocked(getLearnerReport).mockResolvedValue(baseReport)
     render(<ReportsPage />)
-    await screen.findByRole('heading', { name: 'Reports' })
-    fireEvent.click(screen.getByRole('tab', { name: 'Learning history' }))
+    await screen.findByRole('heading', { name: 'Relatórios' })
+    fireEvent.click(screen.getByRole('tab', { name: 'Histórico de estudo' }))
     expect(await screen.findByText('-5 XP')).toBeDefined()
   })
 
   it('describes an empty record instead of inventing one', async () => {
     vi.mocked(getLearnerReport).mockResolvedValue(emptyReport)
     render(<ReportsPage />)
-    await screen.findByRole('heading', { name: 'Reports' })
-    expect(screen.getByText(/absence of records/)).toBeDefined()
-    fireEvent.click(screen.getByRole('tab', { name: 'Mastery' }))
-    expect(await screen.findByText('No concepts match this domain.')).toBeDefined()
-    fireEvent.click(screen.getByRole('tab', { name: 'Assessments' }))
-    expect(screen.getByText('No assessments have been recorded.')).toBeDefined()
+    await screen.findByRole('heading', { name: 'Relatórios' })
+    expect(screen.getByText(/ausência de registros/)).toBeDefined()
+    fireEvent.click(screen.getByRole('tab', { name: 'Domínio' }))
+    expect(await screen.findByText('Nenhum conceito corresponde a este domínio.')).toBeDefined()
+    fireEvent.click(screen.getByRole('tab', { name: 'Avaliações' }))
+    expect(screen.getByText('Nenhuma avaliação foi registrada.')).toBeDefined()
   })
 
   it('shows an error with a retry when the report cannot load', async () => {
     vi.mocked(getLearnerReport).mockRejectedValue(new Error('Reports fetch failed: 401'))
     render(<ReportsPage />)
-    const retry = await screen.findByRole('button', { name: 'Try again' })
+    const retry = await screen.findByRole('button', { name: 'Tentar novamente' })
     expect(retry).toBeDefined()
     vi.mocked(getLearnerReport).mockResolvedValue(baseReport)
     fireEvent.click(retry)
-    await waitFor(() => expect(screen.getAllByText('Mastered').length).toBeGreaterThan(0))
+    await waitFor(() => expect(screen.getAllByText('Dominados').length).toBeGreaterThan(0))
   })
 
   it('marks active filters and tabs with the same square blue treatment', async () => {
     vi.mocked(getLearnerReport).mockResolvedValue(baseReport)
     render(<ReportsPage />)
-    await screen.findByRole('heading', { name: 'Reports' })
+    await screen.findByRole('heading', { name: 'Relatórios' })
 
-    const period = screen.getByRole('button', { name: 'Last 30 days' })
-    const tab = screen.getByRole('tab', { name: 'Overview' })
+    const period = screen.getByRole('button', { name: 'Últimos 30 dias' })
+    const tab = screen.getByRole('tab', { name: 'Visão geral' })
     for (const control of [period, tab]) {
       expect(control.className).toContain('bg-mathua-blue')
       expect(control.className).toContain('text-white')

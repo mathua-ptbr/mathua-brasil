@@ -44,15 +44,15 @@
                     <tspan x="87.5" y="200">-π/2</tspan>
                 </text>
                 <text fill="#312F2F" fill-rule="nonzero" font-size="11" font-weight="normal">
-                    <tspan x="43.5" y="228">arctan(x)</tspan>
+                    <tspan x="43.5" y="228">arctg(x)</tspan>
                 </text>
                 <text fill="#BEB8B7" fill-rule="nonzero" font-size="11" font-weight="normal">
-                    <tspan x="177.5" y="105">tan(x)</tspan>
+                    <tspan x="177.5" y="105">tg(x)</tspan>
                 </text>
                 <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal">
-                    <tspan x="40.5" y="10">Only the branch between -π/2 and π/2, where the </tspan>
-                    <tspan x="40.5" y="23">tangent increases, is invertible. Reflecting it in the </tspan>
-                    <tspan x="40.5" y="36">line y = x gives the graph of the arctangent.</tspan>
+                    <tspan x="40.5" y="10">Apenas o ramo entre -π/2 e π/2, onde a tangente cresce, é invertível.</tspan>
+                    <tspan x="40.5" y="23">Refletindo-o na reta y = x obtém-se o gráfico</tspan>
+                    <tspan x="40.5" y="36">da arctangente.</tspan>
                 </text>
                 <line x1="117.5" y1="50.5" x2="117.5" y2="120.5" stroke="#BEB8B7" stroke-linecap="square"></line>
             </g>

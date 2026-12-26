@@ -58,14 +58,14 @@ func TestDigestEmailListsEveryItem(t *testing.T) {
 	}
 	body := DigestEmail("Ada", jobs, "https://mathua.com", "https://mathua.com/settings#notifications", "https://mathua.com/unsubscribe")
 	for _, want := range []string{
-		"Hello Ada,",
-		"You have 2 notifications waiting.",
+		"Olá, Ada,",
+		"Você tem 2 notificações pendentes.",
 		"Reviews are due",
 		"https://mathua.com/review",
 		"Study session",
 		"https://mathua.com/study",
-		"Notification settings:",
-		"Unsubscribe from email notifications:",
+		"Configurações de notificação:",
+		"Cancelar inscrição de notificações por e-mail:",
 	} {
 		if !strings.Contains(body, want) {
 			t.Errorf("digest body is missing %q:\n%s", want, body)

@@ -33,7 +33,7 @@ describe('predict before you reveal', () => {
   it('tells a wrong answer it is wrong and still explains why', () => {
     frame()
     fireEvent.click(screen.getByLabelText('the secant'))
-    expect(screen.getByText(/Not quite/)).toBeTruthy()
+    expect(screen.getByText(/Quase lá/)).toBeTruthy()
     expect(screen.getByText(/limit of the secant/)).toBeTruthy()
     // The figure stays usable: the prediction never blocks the drawing.
     expect(screen.getByTestId('drawing')).toBeTruthy()
@@ -42,7 +42,7 @@ describe('predict before you reveal', () => {
   it('confirms a correct answer', () => {
     frame()
     fireEvent.click(screen.getByLabelText('the tangent'))
-    expect(screen.getByText(/Yes\./)).toBeTruthy()
+    expect(screen.getByText(/Sim\./)).toBeTruthy()
   })
 
   it('renders no question when the visual carries none', () => {

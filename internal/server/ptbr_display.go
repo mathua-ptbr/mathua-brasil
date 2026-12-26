@@ -303,6 +303,7 @@ func formatPTBRAnswerResult(r *engine.AnswerResult, gradingType string) *engine.
 	}
 	cp := *r
 	cp.Feedback = formatPTBRText(r.Feedback)
+	cp.Diagnosis = formatPTBRText(r.Diagnosis)
 	cp.Explanation = formatPTBRText(r.Explanation)
 	cp.ExpectedAnswer = formatPTBRAnswer(r.ExpectedAnswer, gradingType)
 	return &cp

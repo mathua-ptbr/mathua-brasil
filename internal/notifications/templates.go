@@ -12,31 +12,31 @@ import (
 // turns line breaks into paragraphs.
 func ReviewReminderText(due int) (title, body string) {
 	if due == 1 {
-		return "One review is waiting", "You have one due review. A short session keeps it from piling up."
+		return "Há uma revisão pendente", "Você tem uma revisão pendente. Uma sessão curta evita que ela acumule."
 	}
-	return "Reviews are waiting", fmt.Sprintf("You have %d due reviews. A short session keeps them from piling up.", due)
+	return "Há revisões pendentes", fmt.Sprintf("Você tem %d revisões pendentes. Uma sessão curta evita que elas acumulem.", due)
 }
 
 // StudyReminderText is the nudge for a learner's chosen study day. It names no
 // count because the generator does not know what the learner intends to study,
 // and a reminder that guesses wrong is worse than one that does not guess.
 func StudyReminderText() (title, body string) {
-	return "Today is a study day", "You chose today for study. A short session keeps your streak of work moving."
+	return "Hoje é dia de estudo", "Você escolheu hoje para estudar. Uma sessão curta mantém sua sequência em dia."
 }
 
 // XPMilestoneText marks an XP threshold. Only the highest crossed threshold is
 // passed here, so the copy never lists the ones below it.
 func XPMilestoneText(xp int) (title, body string) {
-	return fmt.Sprintf("%d XP reached", xp), fmt.Sprintf("You have earned %d XP in total. The next milestone is further along the same path.", xp)
+	return fmt.Sprintf("%d XP alcançados", xp), fmt.Sprintf("Você já acumulou %d XP no total. O próximo marco está logo adiante no mesmo caminho.", xp)
 }
 
 // MasteryMilestoneText marks a mastered-concept count. Concepts are the unit
 // that matters, so the copy talks about them rather than about points.
 func MasteryMilestoneText(mastered int) (title, body string) {
 	if mastered == 1 {
-		return "First concept mastered", "One concept is now mastered. The next one builds on what you just proved you can do."
+		return "Primeiro conceito dominado", "Você dominou seu primeiro conceito. O próximo se apoia no que você acabou de demonstrar."
 	}
-	return fmt.Sprintf("%d concepts mastered", mastered), fmt.Sprintf("You have now mastered %d concepts. Keep going at the pace that works for you.", mastered)
+	return fmt.Sprintf("%d conceitos dominados", mastered), fmt.Sprintf("Você já domina %d conceitos. Continue no ritmo que funcionar melhor para você.", mastered)
 }
 
 // InactivityText invites a learner back after an absence. It states the length
@@ -44,9 +44,9 @@ func MasteryMilestoneText(mastered int) (title, body string) {
 // to know it has been longer.
 func InactivityText(days int) (title, body string) {
 	if days == 1 {
-		return "Ready for a short session?", "It has been a day since your last session. One review is enough to pick the thread back up."
+		return "Que tal uma sessão rápida?", "Faz um dia desde sua última sessão. Uma revisão já basta para retomar o ritmo."
 	}
-	return "Ready for a short session?", fmt.Sprintf("It has been %d days since your last session. One review is enough to pick the thread back up.", days)
+	return "Que tal uma sessão rápida?", fmt.Sprintf("Faz %d dias desde sua última sessão. Uma revisão já basta para retomar o ritmo.", days)
 }
 
 // ReminderEmail renders the email body for one delivery job. Every link is
@@ -55,19 +55,19 @@ func InactivityText(days int) (title, body string) {
 // depends on the kind, because "Start reviewing" is wrong on a study reminder.
 func ReminderEmail(job storage.NotificationDeliveryJob, actionLabel, actionURL, settingsURL, unsubscribeURL string) string {
 	name := strings.TrimSpace(job.StudentName)
-	greeting := "Hello,"
+	greeting := "Olá,"
 	if name != "" {
-		greeting = "Hello " + name + ","
+		greeting = "Olá, " + name + ","
 	}
 	if strings.TrimSpace(actionLabel) == "" {
-		actionLabel = "Open Mathua"
+		actionLabel = "Abrir Mathua"
 	}
 	lines := []string{
 		greeting,
 		job.Body,
 		actionLabel + ": " + actionURL,
-		"Notification settings: " + settingsURL,
-		"Unsubscribe from email notifications: " + unsubscribeURL,
+		"Configurações de notificação: " + settingsURL,
+		"Cancelar inscrição de notificações por e-mail: " + unsubscribeURL,
 	}
 	return strings.Join(lines, "\r\n\r\n") + "\r\n"
 }
@@ -77,13 +77,13 @@ func ReminderEmail(job storage.NotificationDeliveryJob, actionLabel, actionURL, 
 // shared settings and unsubscribe links stay at the end.
 func DigestEmail(studentName string, jobs []storage.NotificationDeliveryJob, frontendURL, settingsURL, unsubscribeURL string) string {
 	name := strings.TrimSpace(studentName)
-	greeting := "Hello,"
+	greeting := "Olá,"
 	if name != "" {
-		greeting = "Hello " + name + ","
+		greeting = "Olá, " + name + ","
 	}
 	lines := []string{
 		greeting,
-		fmt.Sprintf("You have %d notifications waiting.", len(jobs)),
+		fmt.Sprintf("Você tem %d notificações pendentes.", len(jobs)),
 	}
 	for _, job := range jobs {
 		title := strings.TrimSpace(job.Title)
@@ -94,8 +94,8 @@ func DigestEmail(studentName string, jobs []storage.NotificationDeliveryJob, fro
 			ReminderActionLabel(job.Kind)+": "+digestActionURL(job, frontendURL))
 	}
 	lines = append(lines,
-		"Notification settings: "+settingsURL,
-		"Unsubscribe from email notifications: "+unsubscribeURL,
+		"Configurações de notificação: "+settingsURL,
+		"Cancelar inscrição de notificações por e-mail: "+unsubscribeURL,
 	)
 	return strings.Join(lines, "\r\n\r\n") + "\r\n"
 }
@@ -114,15 +114,15 @@ func digestActionURL(job storage.NotificationDeliveryJob, frontendURL string) st
 func defaultDigestTitle(kind string) string {
 	switch kind {
 	case ReviewKind:
-		return "Reviews are due"
+		return "Há revisões pendentes"
 	case StudyKind:
-		return "A study session is waiting"
+		return "Uma sessão de estudo está esperando"
 	case MilestoneKind:
-		return "A milestone reached"
+		return "Marco alcançado"
 	case InactivityKind:
-		return "Ready for a short session?"
+		return "Que tal uma sessão rápida?"
 	default:
-		return "Mathua update"
+		return "Atualização do Mathua"
 	}
 }
 
@@ -132,14 +132,14 @@ func defaultDigestTitle(kind string) string {
 func ReminderActionLabel(kind string) string {
 	switch kind {
 	case ReviewKind:
-		return "Start reviewing"
+		return "Começar a revisar"
 	case StudyKind:
-		return "Start studying"
+		return "Começar a estudar"
 	case MilestoneKind:
-		return "See your progress"
+		return "Ver seu progresso"
 	case InactivityKind:
-		return "Start a short session"
+		return "Iniciar uma sessão rápida"
 	default:
-		return "Open Mathua"
+		return "Abrir Mathua"
 	}
 }

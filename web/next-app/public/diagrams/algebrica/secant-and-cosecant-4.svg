@@ -6,9 +6,9 @@
             <line x1="0.5" y1="158.5" x2="407.5" y2="158.5" stroke="#BEB8B7" stroke-linecap="square" stroke-dasharray="4"></line>
             <line x1="108.5" y1="290.5" x2="108.5" y2="258.5" stroke="#BEB8B7" stroke-linecap="round"></line>
             <text font-size="11" font-weight="normal" line-spacing="13" fill="#636060">
-                <tspan x="42" y="309">The cosecant function features an </tspan>
-                <tspan x="42" y="322">infinite, periodically repeating set of </tspan>
-                <tspan x="42" y="335">vertical asymptotes across its domain.</tspan>
+                <tspan x="42" y="309">A função cossecante apresenta um conjunto</tspan>
+                <tspan x="42" y="322">infinito e periódico de assíntotas verticais</tspan>
+                <tspan x="42" y="335">em todo o seu domínio.</tspan>
             </text>
             <path d="M396.809343,129.319082 L397.245131,129.564212 L405.245131,134.064212 L406.019864,134.5 L405.245131,134.935788 L397.245131,139.435788 L396.809343,139.680918 L396.319082,138.809343 L396.754869,138.564212 L403.091,135 L1,135 L1,134 L403.091,134 L396.754869,130.435788 L396.319082,130.190657 L396.809343,129.319082 Z" fill="#BEB8B7" fill-rule="nonzero"></path>
             <path d="M193.5,6.98013557 L193.935788,7.75486938 L198.435788,15.7548694 L198.680918,16.1906571 L197.809343,16.6809184 L197.564212,16.2451306 L194,9.908 L194,247 L193,247 L193,9.908 L189.435788,16.2451306 L189.190657,16.6809184 L188.319082,16.1906571 L188.564212,15.7548694 L193.064212,7.75486938 L193.5,6.98013557 Z" fill="#BEB8B7" fill-rule="nonzero"></path>

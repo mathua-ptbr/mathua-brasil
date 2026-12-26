@@ -15,18 +15,18 @@ import { useAuthState } from '@/hooks/useAuthState'
 // The badge and the dashboard only care about the newest unread items; this
 // page is where a learner can see what arrived last month and what kind it was.
 const KINDS: Array<{ value: string; label: string }> = [
-  { value: '', label: 'All kinds' },
-  { value: 'review', label: 'Reviews' },
-  { value: 'study', label: 'Study' },
-  { value: 'milestone', label: 'Milestones' },
-  { value: 'inactivity', label: 'Inactivity' },
+  { value: '', label: 'Todos os tipos' },
+  { value: 'review', label: 'Revisões' },
+  { value: 'study', label: 'Estudo' },
+  { value: 'milestone', label: 'Marcos' },
+  { value: 'inactivity', label: 'Inatividade' },
 ]
 
 function fmtDate(value?: string): string {
   if (!value) return ''
   const d = new Date(value)
   if (Number.isNaN(d.getTime())) return value
-  return d.toLocaleString(undefined, {
+  return d.toLocaleString('pt-BR', {
     year: 'numeric',
     month: 'short',
     day: 'numeric',
@@ -36,7 +36,7 @@ function fmtDate(value?: string): string {
 }
 
 function kindLabel(kind: string): string {
-  return KINDS.find(k => k.value === kind)?.label.replace(/s$/, '') || 'Notification'
+  return ({ review: 'Revisão', study: 'Estudo', milestone: 'Marco', inactivity: 'Inatividade' }[kind] || 'Notificação')
 }
 
 export default function NotificationsArchivePage() {
@@ -71,7 +71,7 @@ export default function NotificationsArchivePage() {
         setHasMore(page.has_more)
       } catch (e) {
         if (request !== requestRef.current) return
-        setError(e instanceof Error ? e.message : 'Your notification history could not be loaded.')
+        setError(e instanceof Error ? e.message : 'Não foi possível carregar seu histórico de notificações.')
       } finally {
         if (request === requestRef.current) setLoading(false)
       }
@@ -127,7 +127,7 @@ export default function NotificationsArchivePage() {
       setUnread(0)
       window.dispatchEvent(new Event('notifications-changed'))
     } catch (e) {
-      setError(e instanceof Error ? e.message : 'Could not mark notifications read.')
+      setError(e instanceof Error ? e.message : 'Não foi possível marcar as notificações como lidas.')
     } finally {
       setMarking(false)
     }
@@ -143,9 +143,9 @@ export default function NotificationsArchivePage() {
       <main className="max-w-container mx-auto px-4 md:px-6 py-10 pb-28">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
-            <h1 className="font-mono text-xl text-mathua-primary">Notification history</h1>
+            <h1 className="font-mono text-xl text-mathua-primary">Histórico de notificações</h1>
             <p className="mt-1 text-sm text-mathua-secondary">
-              Every reminder, milestone and nudge Mathua sent you, newest first.
+              Todos os lembretes, marcos e avisos que o Mathua enviou para você, do mais recente ao mais antigo.
             </p>
           </div>
           <button
@@ -154,7 +154,7 @@ export default function NotificationsArchivePage() {
             disabled={marking || unread === 0}
             className="font-mono text-[11px] text-mathua-muted underline underline-offset-2 hover:text-mathua-blue disabled:opacity-40"
           >
-            {marking ? 'Marking…' : 'Mark all read'}
+            {marking ? 'Marcando…' : 'Marcar todas como lidas'}
           </button>
         </div>
 
@@ -177,7 +177,7 @@ export default function NotificationsArchivePage() {
             onClick={() => selectUnread(false)}
             className={`border px-3 h-8 font-mono text-[11px] ${!unreadOnly ? 'border-mathua-blue text-mathua-blue bg-mathua-blue-faint' : 'border-mathua-border text-mathua-secondary'}`}
           >
-            All
+            Todas
           </button>
           <button
             type="button"
@@ -185,16 +185,16 @@ export default function NotificationsArchivePage() {
             onClick={() => selectUnread(true)}
             className={`border px-3 h-8 font-mono text-[11px] ${unreadOnly ? 'border-mathua-blue text-mathua-blue bg-mathua-blue-faint' : 'border-mathua-border text-mathua-secondary'}`}
           >
-            Unread{kind === '' && unread > 0 ? ` (${unread})` : ''}
+            Não lidas{kind === '' && unread > 0 ? ` (${unread})` : ''}
           </button>
         </div>
 
         {!loggedIn && (
           <p className="mt-8 border border-mathua-border bg-mathua-surface p-4 text-sm text-mathua-secondary">
             <Link href="/login" className="text-mathua-blue underline underline-offset-2">
-              Sign in
+              Entrar
             </Link>{' '}
-            to see your notification history.
+            para ver seu histórico de notificações.
           </p>
         )}
 
@@ -205,14 +205,14 @@ export default function NotificationsArchivePage() {
         )}
 
         {loggedIn && loading && notifications.length === 0 && (
-          <p className="mt-6 font-mono text-xs text-mathua-muted">Loading notifications.</p>
+          <p className="mt-6 font-mono text-xs text-mathua-muted">Carregando notificações.</p>
         )}
 
         {loggedIn && !loading && notifications.length === 0 && !error && (
           <p className="mt-6 border border-mathua-border bg-mathua-surface p-4 text-sm text-mathua-secondary">
             {unreadOnly
-              ? 'No unread notifications in this view.'
-              : 'Nothing here yet. Reminders and updates will appear as they are sent.'}
+              ? 'Nenhuma notificação não lida nesta visualização.'
+              : 'Nada por aqui ainda. Lembretes e atualizações aparecerão conforme forem enviados.'}
           </p>
         )}
 
@@ -225,7 +225,7 @@ export default function NotificationsArchivePage() {
                     {!notification.read && (
                       <span
                         className="h-2 w-2 shrink-0 rounded-full bg-mathua-blue"
-                        aria-label="Unread notification"
+                        aria-label="Notificação não lida"
                       />
                     )}
                     {notification.href ? (
@@ -262,7 +262,7 @@ export default function NotificationsArchivePage() {
             disabled={loading}
             className="mt-4 border border-mathua-border px-4 h-9 font-mono text-xs text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue disabled:opacity-50"
           >
-            {loading ? 'Loading…' : 'Load more'}
+            {loading ? 'Carregando…' : 'Carregar mais'}
           </button>
         )}
       </main>

@@ -39,7 +39,7 @@ export default function ReportMenu({ conceptId, lessonId, kind, question, blockI
       <button
         type="button"
         onClick={() => setOpen(o => !o)}
-        aria-label={`Report options, example ${blockId}`}
+        aria-label={`Opções de relato, exemplo ${blockId}`}
         aria-expanded={open}
         className="w-9 h-9 min-w-[36px] min-h-[36px] inline-flex items-center justify-center font-mono text-sm text-mathua-muted hover:text-mathua-blue hover:border-mathua-blue border border-transparent transition-colors"
       >
@@ -52,7 +52,7 @@ export default function ReportMenu({ conceptId, lessonId, kind, question, blockI
             lessonId={lessonId}
             kind={kind}
             question={question ? `[block ${blockId}] ${question}` : `[block ${blockId}]`}
-            label="Report a problem"
+            label="Reportar um problema"
           />
         </div>
       )}

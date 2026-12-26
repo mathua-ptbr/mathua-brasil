@@ -46,7 +46,7 @@ describe('the submit error block', () => {
     const onRetry = renderBlock({ status: 500, message: 'goal answer failed' })
 
     expect(screen.getByRole('alert')).toHaveTextContent(/will not change it/)
-    expect(screen.queryByRole('button', { name: 'Retry' })).toBeNull()
+    expect(screen.queryByRole('button', { name: 'Tentar novamente' })).toBeNull()
     act(() => {
       vi.advanceTimersByTime(10000)
     })

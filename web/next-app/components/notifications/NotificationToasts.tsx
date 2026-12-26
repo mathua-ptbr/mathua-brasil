@@ -26,17 +26,17 @@ const SUPPRESSED = [
 ]
 
 const KIND_LABELS: Record<string, string> = {
-  review: 'Review reminder',
-  study: 'Study reminder',
-  milestone: 'Milestone',
-  inactivity: 'Reminder',
+  review: 'Lembrete de revisão',
+  study: 'Lembrete de estudo',
+  milestone: 'Marco',
+  inactivity: 'Lembrete',
 }
 
 const REPORT_STATUS: Record<string, string> = {
-  open: 'open',
-  reviewing: 'being reviewed',
-  resolved: 'resolved',
-  dismissed: 'dismissed',
+  open: 'aberto',
+  reviewing: 'em análise',
+  resolved: 'resolvido',
+  dismissed: 'arquivado',
 }
 
 type Candidate = {
@@ -100,7 +100,7 @@ export default function NotificationToasts() {
           if (item.read) continue
           next.push({
             key: `announcement:${item.id}`,
-            label: 'Announcement',
+            label: 'Novidade',
             title: item.title,
             description: firstLine(item.body),
             href: '/announcements',
@@ -117,7 +117,7 @@ export default function NotificationToasts() {
           if (item.read) continue
           next.push({
             key: `notification:${item.id}`,
-            label: KIND_LABELS[item.kind] ?? 'Notification',
+            label: KIND_LABELS[item.kind] ?? 'Notificação',
             title: item.title,
             description: firstLine(item.body),
             href: item.href || '/notifications',
@@ -134,9 +134,9 @@ export default function NotificationToasts() {
           if (!report.unread) continue
           next.push({
             key: `report:${report.id}`,
-            label: 'Report update',
-            title: `Report #${report.id} is ${REPORT_STATUS[report.status] ?? report.status}`,
-            description: firstLine(report.resolution) || 'Open your reports to see the update.',
+            label: 'Atualização de relato',
+            title: `O relato #${report.id} está ${REPORT_STATUS[report.status] ?? report.status}`,
+            description: firstLine(report.resolution) || 'Abra seus relatos para ver a atualização.',
             href: '/my-reports',
             at: time(report.resolved_at || report.created_at),
             markRead: async () => {
@@ -183,7 +183,7 @@ export default function NotificationToasts() {
       description: `${next.label} · ${next.description}`,
       duration: 9000,
       action: {
-        label: 'Read',
+        label: 'Ler',
         onClick: () => {
           toast.dismiss(id)
           void next
@@ -195,7 +195,7 @@ export default function NotificationToasts() {
         },
       },
       cancel: {
-        label: 'Dismiss',
+        label: 'Dispensar',
         onClick: () => {
           // Dismissing is not reading: the bell keeps its dot.
         },

@@ -6,7 +6,7 @@ import { LeaderboardTableSkeleton, LeaguesSkeleton } from '../components/skeleto
 describe('skeletons', () => {
   it('ProfileSkeleton announces loading state', () => {
     render(<ProfileSkeleton />)
-    expect(screen.getByRole('status', { name: 'Loading profile' })).toBeInTheDocument()
+    expect(screen.getByRole('status', { name: 'Carregando perfil' })).toBeInTheDocument()
   })
 
   it('LeaderboardTableSkeleton renders placeholder rows', () => {
@@ -22,6 +22,6 @@ describe('skeletons', () => {
 
   it('LeaguesSkeleton announces loading state', () => {
     render(<LeaguesSkeleton />)
-    expect(screen.getByRole('status', { name: 'Loading leagues' })).toBeInTheDocument()
+    expect(screen.getByRole('status', { name: 'Carregando ligas' })).toBeInTheDocument()
   })
 })

@@ -28,9 +28,9 @@
                 <tspan x="82.5" y="170.5">1</tspan>
             </text>
             <text fill="#636060" fill-rule="nonzero" font-size="11" font-weight="normal" line-spacing="13">
-                <tspan x="54" y="245">The square root is the reflection of the </tspan>
-                <tspan x="54" y="258">parabola y = x² restricted to x ≥ 0, across the </tspan>
-                <tspan x="54" y="271">line y = x.</tspan>
+                <tspan x="54" y="245">A raiz quadrada é a reflexão da parábola y = x²</tspan>
+                <tspan x="54" y="258">restrita a x ≥ 0,</tspan>
+                <tspan x="54" y="271">em relação à reta y = x.</tspan>
             </text>
         </g>
     </g>

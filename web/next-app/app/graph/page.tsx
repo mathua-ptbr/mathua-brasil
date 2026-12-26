@@ -40,7 +40,7 @@ const ConceptGraphFlow = dynamic(
     ssr: false,
     loading: () => (
       <div style={graphLoadingStyle}>
-        <Loading label="LOADING GRAPH" />
+        <Loading label="CARREGANDO GRAFO" />
       </div>
     ),
   }
@@ -402,19 +402,19 @@ function GraphContent() {
             ← Back
           </button>
         </span>
-        <SectionHeader label="Your knowledge graph" title="Explore the concept map" />
+        <SectionHeader label="Seu grafo de conhecimento" title="Explore o mapa de conceitos" />
         {connected && loggedIn && scores ? (
           <ProgressSummary scores={scores} weakByDomain={weakByDomain} />
         ) : connected && !loggedIn ? (
           <p className="text-mathua-secondary text-sm text-center max-w-[600px] mx-auto mt-4 mb-8">
-            Sign in or{' '}
-            <Link href="/learn" className="text-mathua-blue hover:underline">start learning</Link>
-            {' '}to track your progress across the concept map.
+            Entre ou{' '}
+            <Link href="/learn" className="text-mathua-blue hover:underline">comece a aprender</Link>
+            {' '}para acompanhar seu progresso no mapa de conceitos.
           </p>
         ) : (
           <p className="text-mathua-secondary text-sm text-center max-w-[600px] mx-auto mt-4 mb-8">
-            <Link href="/learn" className="text-mathua-blue hover:underline">Start learning</Link>
-            {' '}to track your progress across the concept map.
+            <Link href="/learn" className="text-mathua-blue hover:underline">Comece a aprender</Link>
+            {' '}para acompanhar seu progresso no mapa de conceitos.
           </p>
         )}
       </section>
@@ -422,7 +422,7 @@ function GraphContent() {
       {!focusId && (
         <div
           role="group"
-          aria-label="Graph controls"
+          aria-label="Controles do grafo"
           className="sm:hidden grid grid-cols-2 gap-2 mb-4"
         >
           <button
@@ -435,7 +435,7 @@ function GraphContent() {
                 : 'border-mathua-border text-mathua-muted hover:text-mathua-blue'
             }`}
           >
-            All concepts
+            Todos os conceitos
           </button>
           <button
             type="button"
@@ -447,7 +447,7 @@ function GraphContent() {
                 : 'border-mathua-border text-mathua-muted hover:text-mathua-blue'
             }`}
           >
-            Goal
+            Meta
           </button>
         </div>
       )}
@@ -458,11 +458,11 @@ function GraphContent() {
           onClick={() => setGoalPickerOpen(true)}
           className="w-full max-w-[320px] sm:w-auto font-mono text-[10px] uppercase tracking-wider px-4 min-h-[40px] border border-mathua-blue text-mathua-blue hover:bg-mathua-blue hover:text-white transition-colors"
         >
-          {goalId ? 'Change goal' : 'Set a goal'}
+          {goalId ? 'Alterar meta' : 'Definir meta'}
         </button>
         {!goalId && (
           <p className="max-w-[420px] px-2 text-center text-[11px] text-mathua-secondary">
-            Pick any concept to set a goal. The full graph stays visible.
+            Escolha qualquer conceito para definir uma meta. O grafo completo continua visível.
           </p>
         )}
       </div>
@@ -478,7 +478,7 @@ function GraphContent() {
                 : 'border-mathua-border text-mathua-muted hover:text-mathua-blue hover:border-mathua-secondary'
             }`}
           >
-            All
+            Todos
           </button>
           {domains.map(d => (
             <button
@@ -501,11 +501,11 @@ function GraphContent() {
         {pendingLocalGoal && !goalId && (
           <div className="mb-6 border border-mathua-border bg-mathua-surface px-4 py-3">
             <p className="text-sm text-mathua-primary">
-              This device has a saved goal: {conceptById.get(pendingLocalGoal)?.label ?? pendingLocalGoal}.
+              Este dispositivo tem uma meta salva: {conceptById.get(pendingLocalGoal)?.label ?? pendingLocalGoal}.
             </p>
             <div className="mt-3 flex flex-col gap-2 sm:flex-row">
-              <button type="button" onClick={handleUseLocalGoal} className="w-full sm:w-auto font-mono text-[10px] uppercase tracking-wider px-3 min-h-[36px] border border-mathua-blue text-mathua-blue hover:bg-mathua-blue hover:text-white transition-colors">Use this goal</button>
-              <button type="button" onClick={handleDismissLocalGoal} className="w-full sm:w-auto font-mono text-[10px] uppercase tracking-wider px-3 min-h-[36px] border border-mathua-border text-mathua-muted hover:text-mathua-primary transition-colors">Not now</button>
+              <button type="button" onClick={handleUseLocalGoal} className="w-full sm:w-auto font-mono text-[10px] uppercase tracking-wider px-3 min-h-[36px] border border-mathua-blue text-mathua-blue hover:bg-mathua-blue hover:text-white transition-colors">Usar esta meta</button>
+              <button type="button" onClick={handleDismissLocalGoal} className="w-full sm:w-auto font-mono text-[10px] uppercase tracking-wider px-3 min-h-[36px] border border-mathua-border text-mathua-muted hover:text-mathua-primary transition-colors">Agora não</button>
             </div>
           </div>
         )}
@@ -515,19 +515,19 @@ function GraphContent() {
             <div className="mb-6 border border-mathua-blue bg-mathua-surface px-4 py-3">
             <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between sm:gap-3">
               <div className="min-w-0">
-                <p className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">Goal</p>
+                <p className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">Meta</p>
                 <p className="text-sm text-mathua-primary break-words">{goalConcept.label}</p>
               </div>
-              <button type="button" onClick={handleClearGoal} className="self-start shrink-0 font-mono text-[10px] uppercase tracking-wider text-mathua-muted hover:text-mathua-red transition-colors sm:self-auto">Clear goal</button>
+              <button type="button" onClick={handleClearGoal} className="self-start shrink-0 font-mono text-[10px] uppercase tracking-wider text-mathua-muted hover:text-mathua-red transition-colors sm:self-auto">Limpar meta</button>
             </div>
             <div className="mt-3 h-1.5 w-full bg-mathua-border" aria-hidden="true">
               <div className="h-full bg-mathua-blue" style={{ width: `${goalSummary.pct}%` }} />
             </div>
             <p className="mt-2 font-mono text-[10px] uppercase tracking-wider text-mathua-muted">
-              {goalSummary.learned} of {goalSummary.total} concepts learned
+              {goalSummary.learned} de {goalSummary.total} conceitos aprendidos
             </p>
             <div className="mt-3">
-              <p className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">View</p>
+              <p className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">Visualização</p>
               <div className="mt-1 grid grid-cols-2 gap-2 sm:flex sm:flex-wrap">
                 <button
                   type="button"
@@ -539,7 +539,7 @@ function GraphContent() {
                       : 'border-mathua-border text-mathua-muted hover:text-mathua-blue'
                   }`}
                 >
-                  Full graph
+                  Grafo completo
                 </button>
                 <button
                   type="button"
@@ -551,21 +551,21 @@ function GraphContent() {
                       : 'border-mathua-border text-mathua-muted hover:text-mathua-blue'
                   }`}
                 >
-                  Goal path
+                  Caminho da meta
                 </button>
               </div>
               <p className="mt-2 text-[11px] leading-snug text-mathua-secondary">
                 {goalPathOnly
-                  ? 'Showing the goal and its prerequisites.'
-                  : 'Showing all concepts. Pinch to zoom, or choose Goal path to read the route.'}
+                  ? 'Mostrando a meta e seus pré-requisitos.'
+                  : 'Mostrando todos os conceitos. Faça pinça para dar zoom ou escolha Caminho da meta para ver a rota.'}
               </p>
             </div>
             {nextStepConcept ? (
               <Link href={`/learn?concept=${encodeURIComponent(nextStepConcept.id)}`} className="mt-3 inline-flex max-w-full items-start gap-1 break-words text-left font-mono text-xs uppercase tracking-wider text-mathua-blue leading-snug hover:text-mathua-blue-hover">
-                Next step: {nextStepConcept.label} &#8594;
+                Próximo passo: {nextStepConcept.label} &#8594;
               </Link>
             ) : (
-              <p className="mt-3 text-sm text-mathua-secondary">No ready step yet. Review a prerequisite to unlock the next one.</p>
+              <p className="mt-3 text-sm text-mathua-secondary">Nenhum próximo passo disponível ainda. Revise um pré-requisito para desbloquear o seguinte.</p>
             )}
             </div>
           </div>
@@ -575,18 +575,18 @@ function GraphContent() {
           <div className="mb-6 border border-mathua-border bg-mathua-surface px-4 py-3">
             <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between sm:gap-3">
               <div className="min-w-0">
-                <p className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">Focus</p>
+                <p className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">Foco</p>
                 <p className="text-sm text-mathua-primary break-words">{focusConcept.label}</p>
               </div>
-              <button type="button" onClick={handleClearFocus} className="self-start shrink-0 font-mono text-[10px] uppercase tracking-wider text-mathua-muted hover:text-mathua-primary transition-colors sm:self-auto">Exit focus</button>
+              <button type="button" onClick={handleClearFocus} className="self-start shrink-0 font-mono text-[10px] uppercase tracking-wider text-mathua-muted hover:text-mathua-primary transition-colors sm:self-auto">Sair do foco</button>
             </div>
-            <p className="mt-2 text-sm text-mathua-secondary">Showing this concept, its prerequisite path and its direct unlocks.</p>
+            <p className="mt-2 text-sm text-mathua-secondary">Mostrando este conceito, seu caminho de pré-requisitos e o que ele desbloqueia diretamente.</p>
           </div>
         )}
 
         {graphError && (
           <div role="alert" className="mb-4 flex flex-wrap items-center gap-3 border border-mathua-red bg-mathua-surface px-4 py-3">
-            <span className="font-mono text-xs text-mathua-red">Couldn&apos;t load the live graph: showing the bundled fallback.</span>
+            <span className="font-mono text-xs text-mathua-red">Não foi possível carregar o grafo atualizado: exibindo a versão incluída.</span>
             <button
               type="button"
               onClick={loadGraph}

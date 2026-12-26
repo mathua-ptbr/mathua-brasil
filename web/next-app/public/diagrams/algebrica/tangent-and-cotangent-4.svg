@@ -3,9 +3,9 @@
     <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
         <g transform="translate(1.000000, 0.000000)">
             <text font-size="11" font-weight="normal" line-spacing="13" fill="#636060">
-                <tspan x="74" y="11">The tangent function grows rapidly as it approaches </tspan>
-                <tspan x="74" y="24">its vertical asymptotes and crosses the x-axis at </tspan>
-                <tspan x="74" y="37">every integer multiple of π.</tspan>
+                <tspan x="74" y="11">A função tangente cresce rapidamente ao se aproximar</tspan>
+                <tspan x="74" y="24">de suas assíntotas verticais e cruza o eixo x</tspan>
+                <tspan x="74" y="37">em cada múltiplo inteiro de π.</tspan>
             </text>
             <line x1="153.5" y1="46.5" x2="153.5" y2="81.5" stroke="#BEB8B7" stroke-linecap="round"></line>
             <path d="M395.309343,188.319082 L395.745131,188.564212 L403.745131,193.064212 L404.519864,193.5 L403.745131,193.935788 L395.745131,198.435788 L395.309343,198.680918 L394.819082,197.809343 L395.254869,197.564212 L401.591,194 L-0.5,194 L-0.5,193 L401.591,193 L395.254869,189.435788 L394.819082,189.190657 L395.309343,188.319082 Z" fill="#BEB8B7" fill-rule="nonzero"></path>

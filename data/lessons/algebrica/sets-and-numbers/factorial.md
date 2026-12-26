@@ -140,7 +140,7 @@ A razão entre \(n!\) e sua aproximação de Stirling tende a 1 à medida que \(
 \lim_{n \to \infty} \frac{n!}{\sqrt{2\pi n}\left(\dfrac{n}{e}\right)^n} = 1
 \]
 
-Essa aproximação se torna cada vez mais precisa à medida que \(n\) cresce. Em \(n = 10\), o valor exato \(10! = 3.628.800\) se compara com a estimativa de Stirling de aproximadamente \(3.598.696\), um erro abaixo de \(1\%\), enquanto para \(n > 100\) o erro relativo cai para menos de \(0,1\%\). Outra forma de expressar a aproximação é introduzindo um termo de correção:
+Essa aproximação se torna cada vez mais precisa à medida que \(n\) cresce. Em \(n = 10\), o valor exato \(10! = 3.628.800\) se compara com a estimativa de Stirling de aproximadamente 3.598.696, um erro abaixo de \(1\%\), enquanto para \(n > 100\) o erro relativo cai para menos de \(0,1\%\). Outra forma de expressar a aproximação é introduzindo um termo de correção:
 
 \[
 n! \approx \sqrt{2\pi n} \left(\frac{n}{e}\right)^n \left(1 + \frac{1}{12n}\right)

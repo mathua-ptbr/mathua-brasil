@@ -37,7 +37,7 @@ export function LeaguesSkeleton() {
       role="status"
       aria-live="polite"
       aria-busy="true"
-      aria-label="Loading leagues"
+      aria-label="Carregando ligas"
       className="grid grid-cols-1 md:grid-cols-2 gap-4 w-full max-w-full min-w-0 overflow-hidden"
     >
       {Array.from({ length: 2 }).map((_, c) => (

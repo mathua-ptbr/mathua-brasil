@@ -4,9 +4,9 @@
         <g>
             <line x1="67.5" y1="49.5" x2="67.5" y2="97.5" stroke="#BABABA" stroke-linecap="round"></line>
             <text font-size="11" font-weight="normal" line-spacing="13" fill="#636363">
-                <tspan x="0" y="11">A parabola is one of the conic sections </tspan>
-                <tspan x="0" y="24">obtained by intersecting a conical surface </tspan>
-                <tspan x="0" y="37">with a plane at a particular angle.</tspan>
+                <tspan x="0" y="11">A parábola é uma das seções cônicas obtidas</tspan>
+                <tspan x="0" y="24">ao intersectar uma superfície cônica com um plano</tspan>
+                <tspan x="0" y="37">em um ângulo particular.</tspan>
             </text>
             <ellipse stroke="#BABABA" cx="99.5" cy="123" rx="68" ry="16.5"></ellipse>
             <path d="M31.5,247 C31.5,256.388841 62.1684946,264 100,264 C137.831505,264 168.5,256.388841 168.5,247" stroke="#BABABA"></path>

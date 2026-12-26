@@ -127,7 +127,7 @@ export default function ContributingPage() {
         </p>
         <div style={{ textAlign: 'center', marginBottom: '1rem' }}>
           <a
-            href="https://github.com/chuma-beep/mathua/blob/main/CONTRIBUTING.md"
+            href="https://github.com/mathua-ptbr/mathua/blob/main/CONTRIBUTING.md"
             className="link-underline"
             style={{
               fontFamily: monoFont,
@@ -148,7 +148,7 @@ export default function ContributingPage() {
           You&apos;ll need Go 1.25+ and Node.js 18+. Clone the repo:
         </p>
         <pre style={codeBlockStyle}>
-{`git clone https://github.com/chuma-beep/mathua.git
+{`git clone https://github.com/mathua-ptbr/mathua.git
 cd mathua`}
         </pre>
 
@@ -659,7 +659,7 @@ func (g *AddSingleGen) Generate(ctx generator.GeneratorContext) generator.Proble
 
         <div style={{ ...calloutStyle, marginTop: '1.5rem' }}>
           Read the full design system in{' '}
-          <a href="https://github.com/chuma-beep/mathua/blob/main/DESIGN.md" style={{ color: 'var(--accent-blue)', textDecoration: 'underline' }}>
+          <a href="https://github.com/mathua-ptbr/mathua/blob/main/DESIGN.md" style={{ color: 'var(--accent-blue)', textDecoration: 'underline' }}>
             DESIGN.md
           </a>{' '}
           for color palette, typography, spacing and component patterns.

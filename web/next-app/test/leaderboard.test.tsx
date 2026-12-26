@@ -118,9 +118,9 @@ describe('the leaderboard page', () => {
     render(<LeaderboardPage />)
     await screen.findByRole('table')
 
-    fireEvent.mouseDown(screen.getByRole('tab', { name: 'All time' }))
+    fireEvent.mouseDown(screen.getByRole('tab', { name: 'Geral' }))
     await waitFor(() => expect(getLeaderboard).toHaveBeenLastCalledWith('all_time', 1, 25, undefined))
-    expect(screen.getByRole('tab', { name: 'All time' })).toHaveAttribute('aria-selected', 'true')
+    expect(screen.getByRole('tab', { name: 'Geral' })).toHaveAttribute('aria-selected', 'true')
   })
 
   it('pages through the standings without dropping the selected view', async () => {
@@ -131,7 +131,7 @@ describe('the leaderboard page', () => {
     render(<LeaderboardPage />)
     await screen.findByRole('table')
 
-    fireEvent.click(screen.getByRole('button', { name: 'Next' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Próxima' }))
     await waitFor(() => expect(getLeaderboard).toHaveBeenLastCalledWith('weekly', 2, 25, undefined))
     expect(getLeaderboard).not.toHaveBeenCalledWith('all_time', 2, 25, undefined)
     // A page turn is not a route change, so ScrollToTopOnNavigate cannot see
@@ -152,7 +152,7 @@ describe('the leaderboard page', () => {
     render(<LeaderboardPage />)
     await screen.findByRole('table')
 
-    expect(screen.getByText(/Your position:/)).toBeInTheDocument()
+    expect(screen.getByText(/Sua posição:/)).toBeInTheDocument()
     expect(screen.getByText('#57')).toBeInTheDocument()
     expect(screen.queryByText('Learner 57')).toBeNull()
   })
@@ -161,8 +161,8 @@ describe('the leaderboard page', () => {
     getLeaderboard.mockResolvedValue(board({ total: 0, total_pages: 1, entries: [] }))
     render(<LeaderboardPage />)
 
-    expect(await screen.findByText(/No one has earned XP this week yet/)).toBeInTheDocument()
-    expect(screen.getByRole('link', { name: 'Start learning' })).toHaveAttribute('href', '/learn')
+    expect(await screen.findByText(/Ninguém ganhou XP nesta semana ainda/)).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: 'Começar a aprender' })).toHaveAttribute('href', '/learn')
     expect(screen.queryByRole('table')).toBeNull()
   })
 
@@ -172,11 +172,11 @@ describe('the leaderboard page', () => {
     render(<LeaderboardPage />)
     await screen.findByRole('table')
 
-    fireEvent.mouseDown(screen.getByRole('tab', { name: 'My league' }))
-    expect(await screen.findByText('bronze league 1')).toBeInTheDocument()
-    expect(screen.getByText(/Top 5 move up a tier/)).toBeInTheDocument()
-    expect(screen.getByText('you')).toBeInTheDocument()
-    expect(screen.getByRole('table', { name: /league standings/i })).toBeInTheDocument()
+    fireEvent.mouseDown(screen.getByRole('tab', { name: 'Minha liga' }))
+    expect(await screen.findByText('Liga Bronze 1')).toBeInTheDocument()
+    expect(screen.getByText(/Os 5 primeiros sobem de divisão/)).toBeInTheDocument()
+    expect(screen.getByText('você')).toBeInTheDocument()
+    expect(screen.getByRole('table', { name: /classificação da liga/i })).toBeInTheDocument()
   })
 
   it('tells a signed-out reader to sign in rather than inventing a league', async () => {
@@ -185,16 +185,16 @@ describe('the leaderboard page', () => {
     render(<LeaderboardPage />)
     await screen.findByRole('table')
 
-    fireEvent.mouseDown(screen.getByRole('tab', { name: 'My league' }))
-    expect(await screen.findByRole('link', { name: 'Sign in' })).toHaveAttribute('href', '/login')
+    fireEvent.mouseDown(screen.getByRole('tab', { name: 'Minha liga' }))
+    expect(await screen.findByRole('link', { name: 'Entre' })).toHaveAttribute('href', '/login')
   })
 
   it('offers a retry when the board fails, and recovers', async () => {
     getLeaderboard.mockRejectedValueOnce(new Error('offline')).mockResolvedValue(board())
     render(<LeaderboardPage />)
 
-    expect(await screen.findByText(/Could not load this board/)).toBeInTheDocument()
-    fireEvent.click(screen.getByRole('button', { name: 'Retry' }))
+    expect(await screen.findByText(/Não foi possível carregar esta classificação/)).toBeInTheDocument()
+    fireEvent.click(screen.getByRole('button', { name: 'Tentar novamente' }))
     expect(await screen.findAllByText('Ada')).not.toHaveLength(0)
   })
 
@@ -208,11 +208,11 @@ describe('the leaderboard page', () => {
     getLeaderboard.mockResolvedValue(board())
     render(<LeaderboardPage />)
 
-    expect(await screen.findByText('Leaderboards are turned off')).toBeInTheDocument()
-    expect(screen.getByText(/anonymous on the public ranking/)).toBeInTheDocument()
+    expect(await screen.findByText('A classificação está desativada')).toBeInTheDocument()
+    expect(screen.getByText(/anônimo no ranking público/)).toBeInTheDocument()
     // Scoped to the state card: the app shell also carries a Settings rail link.
-    const card = screen.getByText('Leaderboards are turned off').closest('div')!
-    expect(within(card).getByRole('link', { name: 'Settings' })).toHaveAttribute('href', '/settings')
+    const card = screen.getByText('A classificação está desativada').closest('div')!
+    expect(within(card).getByRole('link', { name: 'Configurações' })).toHaveAttribute('href', '/settings')
     expect(screen.queryByRole('tablist')).toBeNull()
     expect(screen.queryByRole('table')).toBeNull()
   })
@@ -228,7 +228,7 @@ describe('the leaderboard page', () => {
     // returned when the real rows replace it. Ada appears twice (podium and row).
     expect(await screen.findAllByText('Ada')).not.toHaveLength(0)
     expect(screen.getByRole('table')).toBeInTheDocument()
-    expect(screen.queryByText('Leaderboards are turned off')).toBeNull()
+    expect(screen.queryByText('A classificação está desativada')).toBeNull()
   })
 
   it('never reads settings for a signed-out visitor', async () => {

@@ -4,13 +4,13 @@ import FlowDiagram, { type FlowNodeDef, type FlowEdgeDef } from './FlowDiagram'
 
 export default function GradingFlow() {
   const nodes: FlowNodeDef[] = [
-    { id: 'input', label: 'Student\nAnswer' },
-    { id: 'router', label: 'Router', variant: 'decision' },
-    { id: 'numeric', label: 'Numeric\nGo' },
+    { id: 'input', label: 'Resposta do\nestudante' },
+    { id: 'router', label: 'Roteador', variant: 'decision' },
+    { id: 'numeric', label: 'Numérico\nGo' },
     { id: 'sympy', label: 'SymPy\nPython' },
-    { id: 'choice', label: 'Choice\nGo' },
-    { id: 'comp', label: 'Comparison\nGo' },
-    { id: 'order', label: 'Ordering\nGo' },
+    { id: 'choice', label: 'Escolha\nGo' },
+    { id: 'comp', label: 'Comparação\nGo' },
+    { id: 'order', label: 'Ordenação\nGo' },
   ]
 
   const edges: FlowEdgeDef[] = [

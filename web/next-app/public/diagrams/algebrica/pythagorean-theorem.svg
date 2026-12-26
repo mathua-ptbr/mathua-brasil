@@ -10,5 +10,5 @@
 <text x="130" y="190" font-size="14" font-family="serif" fill="#2980b9" text-anchor="middle">b²</text>
 <polyline points="40,100 280,280 100.0,520.0 -140.0,340.0" fill="none" stroke="#27ae60" stroke-width="1.5"/>
 <text x="65.0" y="315.0" font-size="14" font-family="serif" fill="#27ae60" text-anchor="middle">c²</text>
-<text x="200" y="385" font-size="14" font-family="serif" fill="#333333" text-anchor="middle">Pythagorean Theorem: a² + b² = c²</text>
+<text x="200" y="385" font-size="14" font-family="serif" fill="#333333" text-anchor="middle">Teorema de Pitágoras: a² + b² = c²</text>
 </svg>

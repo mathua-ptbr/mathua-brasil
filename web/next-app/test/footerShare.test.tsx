@@ -16,7 +16,7 @@ describe('the footer share action', () => {
   it('shows the support-by-sharing message', () => {
     render(<Footer />)
     expect(
-      screen.getByText('Know someone who wants to learn? Share Mathua with them.')
+      screen.getByText('Conhece alguém que quer aprender? Compartilhe o Mathua Brasil.')
     ).toBeInTheDocument()
   })
 
@@ -25,12 +25,12 @@ describe('the footer share action', () => {
     Object.defineProperty(navigator, 'share', { configurable: true, value: share })
 
     render(<Footer />)
-    fireEvent.click(screen.getByRole('button', { name: 'Share Mathua' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Compartilhar' }))
 
     await waitFor(() =>
       expect(share).toHaveBeenCalledWith({
-        title: 'Mathua',
-        text: 'Learn math with Mathua.',
+        title: 'Mathua Brasil',
+        text: 'Aprenda matemática com o Mathua Brasil (pt-BR).',
         url: SITE_URL,
       })
     )
@@ -45,9 +45,9 @@ describe('the footer share action', () => {
     })
 
     render(<Footer />)
-    fireEvent.click(screen.getByRole('button', { name: 'Share Mathua' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Compartilhar' }))
 
     await waitFor(() => expect(writeText).toHaveBeenCalledWith(SITE_URL))
-    expect(await screen.findByRole('button', { name: 'Link copied' })).toBeInTheDocument()
+    expect(await screen.findByRole('button', { name: 'Link copiado' })).toBeInTheDocument()
   })
 })

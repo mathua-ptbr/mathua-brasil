@@ -16,17 +16,17 @@ func TestDiagnose_Numeric(t *testing.T) {
 	}{
 		"sign flipped": {
 			GradingNumeric, "-7", "7",
-			"You have the right number with the sign flipped, the answer is 7.",
+			"Você acertou o valor, mas com o sinal invertido; você respondeu 7.",
 			"the magnitude is right and only the sign is wrong",
 		},
 		"off by one": {
 			GradingNumeric, "12", "13",
-			"You are exactly one away, so a count or a boundary is off by one.",
+			"Você errou por exatamente uma unidade; verifique a contagem ou os limites.",
 			"an adjacent integer is a distinct, common error",
 		},
 		"rounded too early": {
 			GradingNumeric, "3.14", "3.1",
-			"That is the answer rounded to fewer decimal places than it needs, 3.14 keeps them.",
+			"Essa resposta está arredondada com menos casas decimais do que o necessário; 3.14 mantém a precisão.",
 			"the answer is the right value with precision lost",
 		},
 		"unrelated numbers": {
@@ -63,8 +63,8 @@ func TestDiagnose_ComparisonReversed(t *testing.T) {
 	cases := map[string]struct {
 		expected, answer, want string
 	}{
-		"reversed":       {">", "<", "The comparison goes the other way round, it should be >, not <."},
-		"other way":      {"<", ">", "The comparison goes the other way round, it should be <, not >."},
+		"reversed":       {">", "<", "A comparação está no sentido contrário: deveria ser >, e não <."},
+		"other way":      {"<", ">", "A comparação está no sentido contrário: deveria ser <, e não >."},
 		"not equal":      {"=", "<", ""},
 		"correct":        {">", ">", ""},
 		"nonsense input": {">", "banana", ""},
@@ -89,18 +89,18 @@ func TestDiagnose_NamesTheOneWrongValue(t *testing.T) {
 		answer      string
 		want        string
 	}{
-		{"second value wrong", GradingTuple, "(2, 7)", "(2, 8)", "Only the 2nd value is wrong; the rest match."},
-		{"third value wrong", GradingTuple, "(2, 7, 9)", "(2, 7, 4)", "Only the 3rd value is wrong; the rest match."},
+		{"second value wrong", GradingTuple, "(2, 7)", "(2, 8)", "Apenas o 2º valor está errado; os demais conferem."},
+		{"third value wrong", GradingTuple, "(2, 7, 9)", "(2, 7, 4)", "Apenas o 3º valor está errado; os demais conferem."},
 		{
 			"eleventh value uses the right suffix", GradingOrdering,
 			"1,2,3,4,5,6,7,8,9,10,11", "1,2,3,4,5,6,7,8,9,10,99",
-			"Only the 11th value is wrong; the rest match.",
+			"Apenas o 11º valor está errado; os demais conferem.",
 		},
 		{"two values wrong says nothing", GradingTuple, "(2, 7, 9)", "(3, 8, 9)", ""},
 		{"length mismatch says nothing", GradingTuple, "(2, 7)", "(2, 7, 9)", ""},
-		{"bare commas are accepted", GradingTuple, "2,7", "2,8", "Only the 2nd value is wrong; the rest match."},
-		{"reversed tuple elements diagnosed", GradingTuple, "(2, 7)", "(7, 2)", "You have the correct values, but they must be entered in the requested order."},
-		{"permuted tuple elements diagnosed", GradingTuple, "(1, 2, 3)", "(3, 1, 2)", "You have the correct values, but they must be entered in the requested order."},
+		{"bare commas are accepted", GradingTuple, "2,7", "2,8", "Apenas o 2º valor está errado; os demais conferem."},
+		{"reversed tuple elements diagnosed", GradingTuple, "(2, 7)", "(7, 2)", "Os valores estão corretos, mas precisam ser inseridos na ordem solicitada."},
+		{"permuted tuple elements diagnosed", GradingTuple, "(1, 2, 3)", "(3, 1, 2)", "Os valores estão corretos, mas precisam ser inseridos na ordem solicitada."},
 	}
 	for _, tc := range cases {
 		t.Run(tc.name, func(t *testing.T) {
@@ -112,7 +112,7 @@ func TestDiagnose_NamesTheOneWrongValue(t *testing.T) {
 }
 
 func TestOrdinal(t *testing.T) {
-	for n, want := range map[int]string{1: "1st", 2: "2nd", 3: "3rd", 4: "4th", 11: "11th", 12: "12th", 13: "13th", 21: "21st", 22: "22nd", 23: "23rd", 101: "101st"} {
+	for n, want := range map[int]string{1: "1º", 2: "2º", 3: "3º", 4: "4º", 11: "11º", 12: "12º", 13: "13º", 21: "21º", 22: "22º", 23: "23º", 101: "101º"} {
 		if got := ordinal(n); got != want {
 			t.Errorf("ordinal(%d) = %q, want %q", n, got, want)
 		}

@@ -49,11 +49,11 @@ export function recommendationResToShelf(res: RecommendationRes): Shelf {
     ? recommendationToShelfItem(res.primary)
     : {
         kind: 'new' as const,
-        badge: 'All learned',
-        title: 'Concept graph',
-        detail: 'Nothing is due right now, the graph shows what builds on what you have',
+        badge: 'Tudo aprendido',
+        title: 'Grafo de conceitos',
+        detail: 'Nada pendente no momento; o grafo mostra o que se conecta ao que você já aprendeu',
         href: '/graph',
-        cta: 'See the graph →',
+        cta: 'Ver o grafo →',
         xp: 0,
       }
   return {

@@ -34,8 +34,8 @@ export default function ActivityHeatmap({ data }: Props) {
     <div className="w-full max-w-full min-w-0 overflow-hidden">
       <div className="flex flex-col gap-2 mb-4 sm:flex-row sm:items-center sm:justify-between sm:gap-3">
         <div className="font-mono text-[11px] text-mathua-muted min-w-0 truncate">
-          {totalDays} active days · {totalQuestions} questions ·{' '}
-          {totalQuestions > 0 ? Math.round((totalCorrect / totalQuestions) * 100) : 0}% correct
+          {totalDays} {totalDays === 1 ? 'dia ativo' : 'dias ativos'} · {totalQuestions} {totalQuestions === 1 ? 'questão' : 'questões'} ·{' '}
+          {totalQuestions > 0 ? Math.round((totalCorrect / totalQuestions) * 100) : 0}% de acerto
         </div>
 
         <div className="inline-flex shrink-0 self-start sm:self-auto border-[0.5px] border-mathua-border-strong rounded-none overflow-hidden">
@@ -47,7 +47,7 @@ export default function ActivityHeatmap({ data }: Props) {
               view === 'monthly' ? 'bg-mathua-blue text-white' : 'bg-transparent text-mathua-muted hover:text-mathua-primary'
             }`}
           >
-            Monthly
+            Mensal
           </button>
           <button
             type="button"
@@ -57,7 +57,7 @@ export default function ActivityHeatmap({ data }: Props) {
               view === 'yearly' ? 'bg-mathua-blue text-white' : 'bg-transparent text-mathua-muted hover:text-mathua-primary'
             }`}
           >
-            Yearly
+            Anual
           </button>
         </div>
       </div>

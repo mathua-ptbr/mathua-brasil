@@ -3,10 +3,10 @@
     <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
         <g transform="translate(1.000000, 0.000000)">
             <text font-size="11" font-weight="normal" line-spacing="13" fill="#636363">
-                <tspan x="84" y="218">The function | x | is symmetric with respect to </tspan>
-                <tspan x="84" y="231">the y-axis. This symmetry implies that the </tspan>
-                <tspan x="84" y="244">function is even. It has an absolute minimum at </tspan>
-                <tspan x="84" y="257">the origin, but it is not differentiable there.</tspan>
+                <tspan x="84" y="218">A função | x | é simétrica em relação ao eixo y.</tspan>
+                <tspan x="84" y="231">Essa simetria implica que a função é par.</tspan>
+                <tspan x="84" y="244">Tem um mínimo absoluto na origem,</tspan>
+                <tspan x="84" y="257">mas não é diferenciável nesse ponto.</tspan>
             </text>
             <line x1="195.5" y1="115.5" x2="195.5" y2="198.5" stroke="#BABABA" stroke-linecap="square"></line>
             <text font-size="14" font-weight="normal" fill="#BABABA">

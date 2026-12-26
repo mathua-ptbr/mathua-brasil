@@ -19,7 +19,7 @@ import { act, fireEvent, waitFor } from '@testing-library/react'
 
 type Field = Element
 
-const PLACEHOLDER = /your answer/i
+const PLACEHOLDER = /your answer|sua resposta/i
 
 /**
  * Every answer control currently on screen, oldest first.

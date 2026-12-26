@@ -41,13 +41,13 @@ export default function ContactBox() {
     }
     if (file.size > 4 * 1024 * 1024) {
       setImage(null)
-      setImageError('Screenshot must be 4MB or smaller.')
+      setImageError('A captura de tela deve ter até 4 MB.')
       event.target.value = ''
       return
     }
     if (!['image/png', 'image/jpeg', 'image/webp', 'image/gif'].includes(file.type)) {
       setImage(null)
-      setImageError('Screenshot must be PNG, JPEG, GIF, or WebP.')
+      setImageError('A captura de tela deve estar em PNG, JPEG, GIF ou WebP.')
       event.target.value = ''
       return
     }
@@ -58,7 +58,7 @@ export default function ContactBox() {
     event.preventDefault()
     if (!canSend) return
     if (trimmed.length < MIN) {
-      setError(`Add at least ${MIN} characters so the message is actionable.`)
+      setError(`Escreva pelo menos ${MIN} caracteres para que a mensagem possa ser analisada.`)
       return
     }
     if (imageError) return
@@ -81,8 +81,8 @@ export default function ContactBox() {
       const message = err instanceof Error ? err.message : ''
       setError(
         message.includes('429')
-          ? 'Too many messages in the last hour. Try again later.'
-          : 'The message did not send. Try again, or use the X link below.',
+          ? 'Muitas mensagens na última hora. Tente novamente mais tarde.'
+          : 'Não foi possível enviar a mensagem. Tente novamente mais tarde.',
       )
     } finally {
       setBusy(false)
@@ -93,14 +93,14 @@ export default function ContactBox() {
     return (
       <div className="border border-mathua-border bg-mathua-surface p-4">
         <p role="status" className="font-mono text-xs text-mathua-primary">
-          Message received. It is in the queue and will be read.
+          Mensagem recebida. Ela entrou na fila e será lida.
         </p>
         <button
           type="button"
           onClick={() => setSent(false)}
           className="mt-3 border border-mathua-border px-3 h-9 font-mono text-xs text-mathua-muted hover:text-mathua-blue transition-colors"
         >
-          Write another
+          Escrever outra
         </button>
       </div>
     )
@@ -109,11 +109,10 @@ export default function ContactBox() {
   return (
     <form onSubmit={send} className="border border-mathua-border bg-mathua-surface p-4">
       <label htmlFor={fieldId} className="font-mono text-[10px] uppercase tracking-wider text-mathua-secondary">
-        Your message
+        Sua mensagem
       </label>
       <p id={`${fieldId}-hint`} className="mt-1 font-mono text-[10px] leading-relaxed text-mathua-muted">
-        Say what happened and where. Do not include a password, yours or anyone else&rsquo;s.
-        If you need an answer, message me on X instead.
+        Descreva o que aconteceu e em qual página. Não inclua senhas, suas nem de terceiros.
       </p>
       <textarea
         id={fieldId}
@@ -127,17 +126,17 @@ export default function ContactBox() {
         required
         aria-describedby={`${fieldId}-hint ${fieldId}-count`}
         className="mt-2 w-full resize-y border border-mathua-border bg-mathua-bg px-2 py-2 font-mono text-xs text-mathua-primary outline-none placeholder:text-mathua-muted focus:border-mathua-blue"
-        placeholder="What went wrong, and on which page."
+        placeholder="O que deu errado e em qual página."
       />
       <div className="mt-1 flex items-baseline justify-between gap-3 font-mono text-[10px] text-mathua-muted">
         <span id={`${fieldId}-count`}>
           {text.length}/{MAX}
         </span>
-        <span>{trimmed.length > 0 && trimmed.length < MIN ? `at least ${MIN} characters` : ''}</span>
+        <span>{trimmed.length > 0 && trimmed.length < MIN ? `pelo menos ${MIN} caracteres` : ''}</span>
       </div>
       <div className="mt-3">
         <label htmlFor={`${fieldId}-shot`} className="font-mono text-[10px] uppercase tracking-wider text-mathua-secondary">
-          Screenshot (optional)
+          Captura de tela (opcional)
         </label>
         <input
           ref={fileRef}
@@ -148,11 +147,11 @@ export default function ContactBox() {
           className="mt-1 block w-full font-mono text-[10px] text-mathua-muted file:mr-3 file:border file:border-mathua-border file:bg-mathua-bg file:px-2 file:py-1 file:font-mono file:text-[10px] file:text-mathua-secondary"
         />
         <p className="mt-1 font-mono text-[10px] text-mathua-muted">
-          PNG, JPEG, GIF or WebP, up to 4MB. It is visible only to the moderator.
+          PNG, JPEG, GIF ou WebP, até 4 MB. Visível apenas para a moderação.
         </p>
         {image && (
           <p className="mt-1 font-mono text-[10px] text-mathua-secondary">
-            Attached: {image.name}
+            Anexado: {image.name}
           </p>
         )}
       </div>
@@ -166,7 +165,7 @@ export default function ContactBox() {
         disabled={!canSend}
         className="mt-3 border border-mathua-blue px-3 h-9 font-mono text-xs text-mathua-blue hover:bg-mathua-blue-faint transition-colors disabled:border-mathua-border disabled:text-mathua-muted disabled:hover:bg-transparent"
       >
-        {busy ? 'Sending...' : 'Send message'}
+        {busy ? 'Enviando...' : 'Enviar mensagem'}
       </button>
     </form>
   )

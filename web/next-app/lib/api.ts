@@ -1396,14 +1396,14 @@ export async function getNext(exclude?: string[]): Promise<RecommendationRes> {
     primary: {
       id: 'graph',
       conceptId: '',
-      conceptTitle: 'Concept graph',
+      conceptTitle: 'Grafo de conceitos',
       kind: 'learn',
       reason: 'new',
       priority: 0,
       action: { type: 'learn', href: '/graph' },
-      badge: 'All learned',
-      detail: 'Nothing is due right now, the graph shows what builds on what you have',
-      cta: 'See the graph →',
+      badge: 'Tudo aprendido',
+      detail: 'Nada pendente no momento; o grafo mostra o que se conecta ao que você já aprendeu',
+      cta: 'Ver o grafo →',
     },
     alternatives: [],
     generatedAt: new Date().toISOString(),
@@ -1412,7 +1412,7 @@ export async function getNext(exclude?: string[]): Promise<RecommendationRes> {
   if (exclude?.length) params.set('exclude', exclude.join(','))
   const qs = params.toString()
   const res = await authedFetch(`${API_BASE}/api/next${qs ? `?${qs}` : ''}`, { cache: 'no-store', timeoutMs: 10000 })
-  if (!res.ok) await throwWithResponse(res, 'Could not load what to study next')
+  if (!res.ok) await throwWithResponse(res, 'Não foi possível carregar o que estudar em seguida')
   const data = (await res.json()) as Partial<RecommendationRes>
   if (!data.primary) return fallback
   return { primary: data.primary, alternatives: data.alternatives ?? [], generatedAt: data.generatedAt ?? '' }

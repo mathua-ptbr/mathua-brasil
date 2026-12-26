@@ -5,15 +5,15 @@ export const bodyFont = "var(--font-space-grotesk), 'Space Grotesk', serif"
 export const monoFont = "var(--font-jetbrains-mono), 'JetBrains Mono', monospace"
 
 export const sections = [
-  { id: 'concept-graph', label: 'Concept graph' },
-  { id: 'student-model', label: 'Student model' },
-  { id: 'spaced-repetition', label: 'Spaced repetition' },
-  { id: 'diagnostic', label: 'Diagnostic' },
-  { id: 'scheduler', label: 'Scheduler' },
-  { id: 'scoring', label: 'Scoring' },
-  { id: 'generators', label: 'Generators' },
-  { id: 'symbolic-grading', label: 'Expression grading' },
-  { id: 'measuring-learning', label: 'Measuring learning' },
+  { id: 'concept-graph', label: 'Grafo de conceitos' },
+  { id: 'student-model', label: 'Modelo do estudante' },
+  { id: 'spaced-repetition', label: 'Repetição espaçada' },
+  { id: 'diagnostic', label: 'Diagnóstico' },
+  { id: 'scheduler', label: 'Agendador' },
+  { id: 'scoring', label: 'Pontuação' },
+  { id: 'generators', label: 'Geradores' },
+  { id: 'symbolic-grading', label: 'Correção de expressões' },
+  { id: 'measuring-learning', label: 'Medindo a aprendizagem' },
 ]
 
 export const inlineCodeStyle: CSSProperties = {

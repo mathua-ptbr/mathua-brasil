@@ -6,7 +6,7 @@
     <circle cx="50" cy="130" r="10"/><circle cx="78" cy="130" r="10"/><circle cx="106" cy="130" r="10"/>
     <circle cx="50" cy="160" r="10"/><circle cx="78" cy="160" r="10"/><circle cx="106" cy="160" r="10"/>
   </g>
-  <text x="180" y="100" font-size="13" fill="#8a8f98">4 rows</text>
+  <text x="180" y="100" font-size="13" fill="#8a8f98">4 linhas</text>
   <text x="180" y="120" font-size="13" fill="#8a8f98">of 3</text>
-  <text x="180" y="192" font-size="12" fill="#8a8f98" text-anchor="middle">multiplication counts equal groups</text>
+  <text x="180" y="192" font-size="12" fill="#8a8f98" text-anchor="middle">multiplicação conta grupos iguais</text>
 </svg>

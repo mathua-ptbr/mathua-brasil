@@ -4,9 +4,9 @@ import { useMemo } from 'react'
 import type { DailyActivity } from '../lib/api'
 import { heatColor } from '../lib/heatColor'
 
-const DAY_HEADERS = ['Su', 'Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa']
-const SHOWN_DAY_HEADERS = new Set(['Mo', 'We', 'Fr'])
-export const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+const DAY_HEADERS = ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb']
+const SHOWN_DAY_HEADERS = new Set(['Seg', 'Qua', 'Sex'])
+export const MONTH_NAMES = ['Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho', 'Julho', 'Agosto', 'Setembro', 'Outubro', 'Novembro', 'Dezembro']
 
 interface Props {
   year: number
@@ -93,16 +93,16 @@ export default function MonthCard({ year, month, data }: Props) {
         <p className="min-w-0 truncate text-left text-[13px] font-normal font-mono text-mathua-primary">
           {MONTH_NAMES[month]} {year}
           <span className="ml-2 text-[11px] text-mathua-muted">
-            {activeDays} day{activeDays !== 1 ? 's' : ''}
+            {activeDays} {activeDays === 1 ? 'dia' : 'dias'}
           </span>
         </p>
       </div>
 
       <div className="px-3 pb-3 pt-0 border-t-[0.5px] border-mathua-border w-full min-w-0 overflow-hidden">
         <div className="flex flex-wrap gap-x-4 gap-y-1 py-2 font-mono text-[11px] text-mathua-secondary">
-          <span>{stats.questions} questions</span>
-          <span className="text-mathua-muted">{stats.accuracy}% correct</span>
-          <span className="text-mathua-muted">{stats.concepts} topics</span>
+          <span>{stats.questions} {stats.questions === 1 ? 'questão' : 'questões'}</span>
+          <span className="text-mathua-muted">{stats.accuracy}% de acerto</span>
+          <span className="text-mathua-muted">{stats.concepts} {stats.concepts === 1 ? 'tópico' : 'tópicos'}</span>
         </div>
 
         <div className="flex justify-center w-full max-w-full min-w-0 overflow-hidden">

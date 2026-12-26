@@ -179,9 +179,9 @@ describe('Header mobile nav menu', () => {
     // Whatever is left after the tab bar is subtracted out. Domains is not here: it holds a
     // tab, having taken the slot the closed Study route occupied, so it is always one tap away
     // on mobile instead of hiding one level deep.
-    expect(labels).toEqual(['Ranking', 'Glossário', 'Contato', 'Entrar', 'Discord', 'Favoritar'])
+    expect(labels).toEqual(['Ranking', 'Glossário', 'Contato', 'Entrar', 'Favoritar'])
     const hrefs = items.map(i => (i as HTMLAnchorElement).getAttribute('href'))
-    expect(hrefs).toEqual(['/leaderboard', '/glossary', '/contact', '/login', 'https://discord.gg/qXPeQ2jys', 'https://github.com/chuma-beep/mathua'])
+    expect(hrefs).toEqual(['/leaderboard', '/glossary', '/contact', '/login', 'https://github.com/mathua-ptbr/mathua'])
     // The invariant behind the exact list: nothing appears twice on one screen.
     for (const href of hrefs) {
       expect(hrefs.filter(h => h === href)).toHaveLength(1)
@@ -205,7 +205,7 @@ describe('Header mobile nav menu', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Abrir menu de navegação' }))
     const menu = screen.getByRole('menu', { name: 'Navegação do site' })
     const labels = within(menu).getAllByRole('menuitem').map(i => i.textContent?.replace(/\d[\d.]*k?$/, ''))
-    expect(labels).toEqual(['Graph', 'Docs', 'Architecture', 'Contributing', 'Note', 'Discord', 'Favoritar'])
+    expect(labels).toEqual(['Graph', 'Docs', 'Architecture', 'Contributing', 'Note', 'Favoritar'])
   })
 
   it('folds secondary signed-in destinations into a desktop More menu', () => {
@@ -233,7 +233,6 @@ describe('Header mobile nav menu', () => {
       'Relatórios',
       'Perfil',
       'Configurações',
-      'Discord',
     ])
     expect(items.map(i => i.getAttribute('href'))).toEqual([
       '/glossary',
@@ -242,7 +241,6 @@ describe('Header mobile nav menu', () => {
       '/reports',
       '/profile',
       '/settings',
-      'https://discord.gg/qXPeQ2jys',
     ])
 
     fireEvent.click(items[0])
@@ -282,7 +280,7 @@ describe('Header mobile nav menu', () => {
   it('closes on Escape', () => {
     render(<Header />)
     fireEvent.click(screen.getByRole('button', { name: 'Abrir menu de navegação' }))
-    expect(screen.getAllByRole('menuitem')).toHaveLength(6)
+    expect(screen.getAllByRole('menuitem')).toHaveLength(5)
     fireEvent.keyDown(document, { key: 'Escape' })
     expect(screen.queryAllByRole('menuitem')).toHaveLength(0)
   })
@@ -291,11 +289,11 @@ describe('Header mobile nav menu', () => {
     render(<Header />)
     const button = screen.getByRole('button', { name: 'Abrir menu de navegação' })
     fireEvent.click(button)
-    expect(screen.getAllByRole('menuitem')).toHaveLength(6)
+    expect(screen.getAllByRole('menuitem')).toHaveLength(5)
     fireEvent.click(button)
     expect(screen.queryAllByRole('menuitem')).toHaveLength(0)
     fireEvent.click(button)
-    expect(screen.getAllByRole('menuitem')).toHaveLength(6)
+    expect(screen.getAllByRole('menuitem')).toHaveLength(5)
   })
 
   it('closes when a link is clicked', () => {
@@ -314,8 +312,8 @@ describe('Header mobile nav menu', () => {
 
   it('offers the GitHub star link beside the theme control', () => {
     render(<Header />)
-    const link = screen.getByRole('link', { name: 'Favoritar o Mathua no GitHub' })
-    expect(link).toHaveAttribute('href', 'https://github.com/chuma-beep/mathua')
+    const link = screen.getByRole('link', { name: 'Favoritar o Mathua Brasil no GitHub' })
+    expect(link).toHaveAttribute('href', 'https://github.com/mathua-ptbr/mathua')
     expect(link).toHaveAttribute('target', '_blank')
     expect(link).toHaveAttribute('rel', 'noreferrer')
     expect(within(link).getByText('Favoritar')).toBeInTheDocument()
@@ -326,7 +324,7 @@ describe('Header mobile nav menu', () => {
     expect(await screen.findByText('1.2k')).toBeInTheDocument()
     expect(fetchMock).toHaveBeenCalledTimes(1)
     expect(String(fetchMock.mock.calls[0][0])).toBe('/api/github-stars')
-    expect(screen.getByRole('link', { name: 'Favoritar o Mathua no GitHub' }))
+    expect(screen.getByRole('link', { name: 'Favoritar o Mathua Brasil no GitHub' }))
       .toHaveAttribute('title', '1,234 GitHub stars')
   })
 
@@ -334,8 +332,8 @@ describe('Header mobile nav menu', () => {
     render(<Header />)
     fireEvent.click(screen.getByRole('button', { name: 'Abrir menu de navegação' }))
     const menu = screen.getByRole('menu', { name: 'Navegação do site' })
-    const link = within(menu).getByRole('menuitem', { name: 'Favoritar o Mathua no GitHub' })
-    expect(link).toHaveAttribute('href', 'https://github.com/chuma-beep/mathua')
+    const link = within(menu).getByRole('menuitem', { name: 'Favoritar o Mathua Brasil no GitHub' })
+    expect(link).toHaveAttribute('href', 'https://github.com/mathua-ptbr/mathua')
     expect(link).toHaveAttribute('target', '_blank')
     expect(link).toHaveAttribute('rel', 'noreferrer')
   })

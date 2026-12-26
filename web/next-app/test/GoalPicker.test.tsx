@@ -14,8 +14,8 @@ describe('GoalPicker', () => {
     const onClose = vi.fn()
     render(<GoalPicker concepts={concepts} onSelect={onSelect} onClose={onClose} />)
 
-    expect(screen.getByRole('dialog', { name: 'Choose a goal' })).toBeInTheDocument()
-    fireEvent.change(screen.getByLabelText('Search concepts for a goal'), {
+    expect(screen.getByRole('dialog', { name: 'Escolher uma meta' })).toBeInTheDocument()
+    fireEvent.change(screen.getByLabelText('Buscar conceitos para uma meta'), {
       target: { value: 'Beta' },
     })
 
@@ -50,7 +50,7 @@ describe('GoalPicker', () => {
       />,
     )
 
-    expect(screen.getByText('Current goal')).toBeInTheDocument()
+    expect(screen.getByText('Meta atual')).toBeInTheDocument()
     fireEvent.keyDown(window, { key: 'Escape' })
     expect(onClose).toHaveBeenCalled()
   })

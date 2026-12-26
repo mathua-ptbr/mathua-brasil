@@ -187,8 +187,8 @@ describe('/learn figures', () => {
     })
     const { container } = await renderStepper()
     // The loop must still be live: a lesson can answer every question it is asked.
-    fireEvent.click(await screen.findByRole('button', { name: 'Next →' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Próxima →' }))
     await waitFor(() => expect(container.textContent).toContain('2 + 3 = ?'))
-    expect(screen.getByRole('button', { name: 'Check' })).toBeTruthy()
+    expect(screen.getByRole('button', { name: 'Verificar' })).toBeTruthy()
   })
 })

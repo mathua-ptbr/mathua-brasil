@@ -27,5 +27,5 @@ export function nameOf(row: Named): string {
 export function shortDay(iso: string): string {
   const d = new Date(iso)
   if (Number.isNaN(d.getTime())) return ''
-  return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' })
+  return d.toLocaleDateString('pt-BR', { day: 'numeric', month: 'short', timeZone: 'UTC' })
 }

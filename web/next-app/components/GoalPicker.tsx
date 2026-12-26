@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useMemo, useRef, useState } from 'react'
+import { domainLabel } from '../lib/graphDomains'
 
 export interface GoalOption {
   id: string
@@ -60,15 +61,15 @@ export default function GoalPicker({ concepts, currentGoalId, onSelect, onClose 
       <div
         role="dialog"
         aria-modal="true"
-        aria-label="Choose a goal"
+        aria-label="Escolher uma meta"
         onClick={event => event.stopPropagation()}
         className="w-full max-w-lg border border-mathua-border bg-mathua-surface p-4 font-mono"
       >
         <div className="flex items-start justify-between gap-4">
           <div className="min-w-0">
-            <h2 className="text-sm text-mathua-primary">Choose a goal</h2>
+            <h2 className="text-sm text-mathua-primary">Escolher uma meta</h2>
             <p className="mt-1 text-[11px] text-mathua-secondary">
-              Choose a goal to highlight its path. The full graph stays visible.
+              Escolha uma meta para destacar o caminho até ela. O grafo completo continua visível.
             </p>
           </div>
           <button
@@ -76,7 +77,7 @@ export default function GoalPicker({ concepts, currentGoalId, onSelect, onClose 
             onClick={onClose}
             className="shrink-0 text-[10px] uppercase tracking-wider text-mathua-muted hover:text-mathua-primary"
           >
-            Close
+            Fechar
           </button>
         </div>
 
@@ -84,14 +85,14 @@ export default function GoalPicker({ concepts, currentGoalId, onSelect, onClose 
           ref={inputRef}
           value={query}
           onChange={event => setQuery(event.target.value)}
-          placeholder="Search concepts..."
-          aria-label="Search concepts for a goal"
+          placeholder="Buscar conceitos..."
+          aria-label="Buscar conceitos para uma meta"
           className="mt-4 w-full min-h-[44px] border-[0.5px] border-mathua-border-strong bg-mathua-surface-elevated px-3 text-[12px] text-mathua-primary outline-none"
         />
 
         <div className="mt-2 max-h-[min(55dvh,360px)] overflow-y-auto">
           {results.length === 0 ? (
-            <p className="px-1 py-4 text-[11px] text-mathua-secondary">No matching concepts.</p>
+            <p className="px-1 py-4 text-[11px] text-mathua-secondary">Nenhum conceito encontrado.</p>
           ) : (
             <ul className="m-0 list-none p-0">
               {results.map(concept => (
@@ -103,7 +104,7 @@ export default function GoalPicker({ concepts, currentGoalId, onSelect, onClose 
                   >
                     <span className="min-w-0 flex-1 truncate">{concept.label}</span>
                     <span className="shrink-0 text-[9px] uppercase tracking-wider text-mathua-muted">
-                      {currentGoalId === concept.id ? 'Current goal' : concept.domain.replace(/_/g, ' ')}
+                      {currentGoalId === concept.id ? 'Meta atual' : domainLabel(concept.domain)}
                     </span>
                   </button>
                 </li>

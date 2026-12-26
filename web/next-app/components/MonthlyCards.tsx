@@ -54,10 +54,10 @@ export default function MonthlyCards({ data }: Props) {
             type="button"
             onClick={() => setSelected(clamped - 1)}
             disabled={clamped <= 0}
-            aria-label="Previous month"
+            aria-label="Mês anterior"
             className="border border-mathua-border px-4 py-2 font-mono text-xs text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue disabled:opacity-40 min-h-[44px] inline-flex items-center"
           >
-            ‹ Prev
+            ‹ Anterior
           </button>
           <span className="font-mono text-xs text-mathua-primary" aria-live="polite">
             {months.length > 0 ? `${MONTH_NAMES[shown.month]} ${shown.year}` : ''}
@@ -66,10 +66,10 @@ export default function MonthlyCards({ data }: Props) {
             type="button"
             onClick={() => setSelected(clamped + 1)}
             disabled={clamped >= months.length - 1}
-            aria-label="Next month"
+            aria-label="Próximo mês"
             className="border border-mathua-border px-4 py-2 font-mono text-xs text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue disabled:opacity-40 min-h-[44px] inline-flex items-center"
           >
-            Next ›
+            Próximo ›
           </button>
         </div>
         {shown && (

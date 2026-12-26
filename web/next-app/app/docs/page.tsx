@@ -101,7 +101,7 @@ export default function DocsIndexPage() {
           maxWidth: '100%',
           minWidth: 0,
         }}>
-{`git clone https://github.com/chuma-beep/mathua.git
+{`git clone https://github.com/mathua-ptbr/mathua.git
 cd mathua
 go build -o bin/mathua ./cmd/mathua
 

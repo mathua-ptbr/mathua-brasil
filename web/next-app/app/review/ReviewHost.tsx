@@ -117,12 +117,12 @@ export default function ReviewHost() {
       const data = await submitReviewAnswer(reviewSessionId.current, answer, elapsed, reviewAttemptId.current)
       // Grader unavailable: never counts as a miss; ask the student to retry.
       if (data.result?.ungraded) {
-        setSubmitError({ message: 'Grading is temporarily unavailable, please try again.' })
+        setSubmitError({ message: 'A correção está temporariamente indisponível. Tente novamente.' })
         setLoading(false)
         return
       }
       const correct = data.result?.correct || false
-      const feedback = data.result?.feedback || (correct ? 'Correct!' : 'Not quite.')
+      const feedback = data.result?.feedback || (correct ? 'Correto!' : 'Ainda não.')
       const xp = data.result?.xp ?? 0
       const xpAdjustment = data.result?.xp_adjustment ?? 0
       setReviewAccuracy(prev => ({ correct: prev.correct + (correct ? 1 : 0), total: prev.total + 1 }))
@@ -154,14 +154,14 @@ export default function ReviewHost() {
       // the answer was not recorded, and the only way forward is a fresh run.
       if (getErrorStatus(e) === 409) {
         setSubmitError({
-          headline: 'This review session is no longer active.',
-          message: 'The server did not record this answer. Restart the review to continue.',
+          headline: 'Esta sessão de revisão não está mais ativa.',
+          message: 'O servidor não registrou esta resposta. Reinicie a revisão para continuar.',
           status: 409,
         })
         setLoading(false)
         return
       }
-      setSubmitError(toSubmitError(e, 'Failed to submit review answer.'))
+      setSubmitError(toSubmitError(e, 'Não foi possível enviar a resposta da revisão.'))
       setLoading(false)
     }
   }
@@ -198,9 +198,9 @@ export default function ReviewHost() {
   if (phase === 'intro') {
     return (
       <>
-        <SectionHeader label="Review" title="Due for review" />
+        <SectionHeader label="Revisão" title="Pendente de revisão" />
         <div className="max-w-2xl mx-auto min-w-0 overflow-hidden px-2 sm:px-0">
-          <BriefingCard eyebrow="Before you start" items={REVIEW_BRIEFING} />
+          <BriefingCard eyebrow="Antes de começar" items={REVIEW_BRIEFING} />
           <div className="mt-6 text-center">
             <button
               type="button"
@@ -208,7 +208,7 @@ export default function ReviewHost() {
               disabled={loading}
               className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-12 px-8 font-medium text-sm disabled:opacity-50"
             >
-              Start review →
+              Iniciar revisão →
             </button>
           </div>
         </div>
@@ -219,7 +219,7 @@ export default function ReviewHost() {
   if (phase === 'loading') {
     return (
       <div className="py-20 text-center">
-        <Loading label="LOADING REVIEW" />
+        <Loading label="CARREGANDO REVISÃO" />
       </div>
     )
   }
@@ -229,21 +229,21 @@ export default function ReviewHost() {
       <div className="max-w-2xl mx-auto text-center">
         {empty ? (
           <>
-            <SectionHeader label="Review" title="All caught up" />
-            <p className="font-mono text-sm text-mathua-secondary mt-4">Nothing is due for review right now. New reviews appear here as memories fade.</p>
+            <SectionHeader label="Revisão" title="Tudo em dia" />
+            <p className="font-mono text-sm text-mathua-secondary mt-4">Nada pendente de revisão no momento. Novas revisões aparecem aqui conforme a memória enfraquece.</p>
             <div className="mt-6 flex gap-3 justify-center">
               {/* A review run is a Learn sub-mode that has finished. Sending
                   the learner into the reference library at that point is the
                   exact confusion this app is trying to avoid, so both exits go
                   back to doing. */}
-              <Link href="/learn" className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-12 px-8 text-sm inline-flex items-center">Answer more questions →</Link>
-              <Link href="/profile" className="border border-mathua-border text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue rounded-none h-12 px-8 text-sm inline-flex items-center">Back to Profile →</Link>
+              <Link href="/learn" className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-12 px-8 text-sm inline-flex items-center">Responder mais questões →</Link>
+              <Link href="/profile" className="border border-mathua-border text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue rounded-none h-12 px-8 text-sm inline-flex items-center">Voltar ao perfil →</Link>
             </div>
           </>
         ) : (
           <>
-            <SectionHeader label="Review complete" title={`${reviewAccuracy.correct}/${reviewAccuracy.total} correct`} />
-            <p className="font-mono text-sm text-mathua-secondary mt-4">Reviews record progress like practice{reviewXp !== 0 ? ` · ${reviewXp > 0 ? '+' : ''}${reviewXp} XP this run` : ''}.</p>
+            <SectionHeader label="Revisão concluída" title={`${reviewAccuracy.correct}/${reviewAccuracy.total} corretas`} />
+            <p className="font-mono text-sm text-mathua-secondary mt-4">As revisões registram progresso como a prática{reviewXp !== 0 ? ` · ${reviewXp > 0 ? '+' : ''}${reviewXp} XP nesta sessão` : ''}.</p>
             <XPTaskSummary
               answerXP={reviewAnswerXp}
               adjustment={reviewAdjustment}
@@ -252,11 +252,11 @@ export default function ReviewHost() {
               className="mt-4 text-left"
             />
             <div className="mt-6 flex gap-3 justify-center">
-              <button type="button" onClick={restartReview} className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-12 px-8 text-sm">Review again →</button>
-              <Link href="/profile" className="border border-mathua-border text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue rounded-none h-12 px-8 text-sm inline-flex items-center">Back to Profile →</Link>
+              <button type="button" onClick={restartReview} className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-12 px-8 text-sm">Revisar novamente →</button>
+              <Link href="/profile" className="border border-mathua-border text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue rounded-none h-12 px-8 text-sm inline-flex items-center">Voltar ao perfil →</Link>
             </div>
             <div className="mt-3 text-center">
-              <Link href="/history" className="font-mono text-xs text-mathua-muted hover:text-mathua-primary">Every question you&apos;ve answered →</Link>
+              <Link href="/history" className="font-mono text-xs text-mathua-muted hover:text-mathua-primary">Todas as questões que você respondeu →</Link>
             </div>
           </>
         )}
@@ -266,14 +266,14 @@ export default function ReviewHost() {
 
   return (
     <>
-      <SectionHeader label={`Review question ${reviewCount}`} title={reviewConceptName} />
+      <SectionHeader label={`Questão de revisão ${reviewCount}`} title={reviewConceptName} />
       <div className="max-w-2xl mx-auto min-w-0 overflow-hidden px-2 sm:px-0">
         <div className="mb-4 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-mono text-mathua-muted justify-center">
-          <span className={reviewAccuracy.correct / Math.max(reviewAccuracy.total, 1) >= 0.7 ? 'text-mathua-green' : ''}>{reviewAccuracy.correct}/{reviewAccuracy.total} correct</span>
+          <span className={reviewAccuracy.correct / Math.max(reviewAccuracy.total, 1) >= 0.7 ? 'text-mathua-green' : ''}>{reviewAccuracy.correct}/{reviewAccuracy.total} corretas</span>
           {reviewXp !== 0 ? <span className={reviewXp > 0 ? 'text-yellow-400' : 'text-mathua-red'}>{reviewXp > 0 ? '+' : ''}{reviewXp} XP</span> : null}
           {reviewConcept ? (
             <Link href={`/learn?concept=${encodeURIComponent(reviewConcept)}`} className="text-mathua-blue hover:underline">
-              Read the lesson →
+              Ler a lição →
             </Link>
           ) : null}
         </div>
@@ -285,7 +285,7 @@ export default function ReviewHost() {
           {!reviewLastResult ? (
             <>
               <form onSubmit={e => { e.preventDefault(); void submitReviewFn() }} className="flex flex-col sm:flex-row gap-3 min-w-0">
-                <label htmlFor="review-answer" className="sr-only">Your answer</label>
+                <label htmlFor="review-answer" className="sr-only">Sua resposta</label>
                 <MathAnswerInput
                   id="review-answer"
                   value={reviewAnswerInput}
@@ -296,11 +296,11 @@ export default function ReviewHost() {
                   disabled={loading}
                   status={reviewLastResult ? (reviewLastResult.correct ? 'correct' : 'incorrect') : 'default'}
                   inputMode={answerFormat.inputMode}
-              placeholder="Your answer..."
+              placeholder="Sua resposta..."
                   className="sm:flex-1"
                   focusRef={reviewInputRef}
                 />
-                <button type="submit" disabled={!reviewAnswerInput.trim() || loading} className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-12 px-6 font-medium text-sm disabled:opacity-50 shrink-0 w-auto self-end sm:self-auto">Check Answer</button>
+                <button type="submit" disabled={!reviewAnswerInput.trim() || loading} className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-12 px-6 font-medium text-sm disabled:opacity-50 shrink-0 w-auto self-end sm:self-auto">Verificar resposta</button>
               </form>
               <div className="mt-2 flex items-center justify-between gap-2">
                 <p className="font-mono text-[11px] text-mathua-muted">{answerFormat.hint}</p>
@@ -322,7 +322,7 @@ export default function ReviewHost() {
             </>
           ) : (
             <div className="animate-fadeIn">
-              <p className={`text-base font-medium mb-2 text-center ${reviewLastResult.correct ? 'text-mathua-green' : 'text-mathua-red'}`}>{reviewLastResult.correct ? '✓ Correct!' : '✗ Not quite'}</p>
+              <p className={`text-base font-medium mb-2 text-center ${reviewLastResult.correct ? 'text-mathua-green' : 'text-mathua-red'}`}>{reviewLastResult.correct ? '✓ Correto!' : '✗ Ainda não'}</p>
               {/* The explanation is the solution for this instance and is the
                   body of the result; `feedback` is the grader's verdict token
                   ("Incorrect"), so showing it above the working is noise. Fall
@@ -339,7 +339,7 @@ export default function ReviewHost() {
               {reviewConcept ? (
                 <p className="mt-3 text-center">
                   <Link href={`/learn?concept=${encodeURIComponent(reviewConcept)}`} className="font-mono text-[11px] text-mathua-blue hover:underline">
-                    Read the lesson →
+                    Ler a lição →
                   </Link>
                 </p>
               ) : null}
@@ -359,7 +359,7 @@ export default function ReviewHost() {
               error={submitError}
               onRetry={() => { void submitReviewFn() }}
               onRestart={restartReview}
-              restartLabel="Restart review"
+              restartLabel="Reiniciar revisão"
               retrying={loading}
             />
           </div>
@@ -371,12 +371,12 @@ export default function ReviewHost() {
               onClick={goNext}
               className="clear-of-tabs border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-12 px-8 font-medium text-sm shrink-0"
             >
-              Next →
+              Próxima →
             </button>
           </div>
         ) : reviewLastResult && finished ? (
           <div className="mb-6 text-center text-mathua-muted text-xs font-mono">
-            Wrapping up…
+            Concluindo…
           </div>
         ) : null}
       </div>

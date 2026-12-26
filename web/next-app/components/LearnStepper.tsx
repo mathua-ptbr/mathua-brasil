@@ -27,6 +27,7 @@ import { REQUIRED_IN_A_ROW } from '../lib/progression'
 import { formatForGradingType, type AnswerFormat } from '../lib/answerFormat'
 import { countsAsMastered } from '../lib/progress'
 import { MathAnswerInput, type MathFocusHandle } from './math/MathInput'
+import { formatBrazilianDisplay } from './math/plainAnswer'
 import { concepts } from '../lib/conceptData'
 
 // Append-only learning feed: intro once, then each submit locks its card and
@@ -189,8 +190,8 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
     const answerControl =
       active?.tagName === 'MATH-FIELD' ||
       (active?.tagName === 'INPUT' &&
-        (active.getAttribute('aria-label') === 'Your answer' ||
-          active.getAttribute('placeholder') === 'Your answer'))
+        (active.getAttribute('aria-label') === 'Sua resposta' ||
+          active.getAttribute('placeholder') === 'Sua resposta'))
     const interactiveInsideCard =
       active !== null &&
       active !== document.body &&
@@ -244,7 +245,7 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
       }
       setEntries([{ key: nextKey(), kind: 'intro', kpIndex: 0 }])
     } catch (e) {
-      setError(e instanceof Error ? e.message : 'Failed to load lesson')
+      setError(e instanceof Error ? e.message : 'Não foi possível carregar a lição')
     } finally {
       setLoading(false)
     }
@@ -373,7 +374,7 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
     setStartingPractice(false)
     if (!q) {
       practiceStartedRef.current = false
-      setError('Could not load a question. Check your connection and try again.')
+      setError('Não foi possível carregar uma questão. Verifique sua conexão e tente novamente.')
       return
     }
     const entry: QEntry = { key: nextKey(), kind: 'q', kpIndex, q, answer: '', checking: false, servedAt: Date.now(), feedback: null }
@@ -393,7 +394,7 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
   async function advanceSection(from: QEntry, why: 'complete' | 'exhausted') {
     const total = Math.max(kps.length, 1)
     const note = why === 'exhausted'
-      ? 'This topic ran out of new questions, so the section ended here.'
+      ? 'Este tópico ficou sem questões novas, então a seção terminou aqui.'
       : undefined
     if (from.kpIndex + 1 >= total) {
       setEntries(prev => [...prev, { key: nextKey(), kind: 'done', note }])
@@ -431,7 +432,7 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
         {
           key: nextKey(),
           kind: 'done',
-          note: note ?? 'This topic ran out of new questions, so there was nothing left to work through.',
+          note: note ?? 'Este tópico ficou sem questões novas, então não havia mais itens para praticar.',
         },
       ])
     }
@@ -471,7 +472,7 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
     try {
       const res = await submitStudyAnswer(conceptId, entry.answer.trim(), elapsed, entry.q.question)
       if (res.ungraded) {
-        setEntry(key, { error: 'The grader is temporarily unavailable. Your answer is kept. Press Check to retry.' })
+        setEntry(key, { error: 'O corretor está temporariamente indisponível. Sua resposta foi mantida. Clique em Verificar para tentar novamente.' })
         return
       }
       setAnsweredCount(n => n + 1)
@@ -557,7 +558,7 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
       if (blockedPrerequisiteIds !== null) {
         setEntry(key, {
           blockedPrerequisiteIds,
-          error: 'This topic now needs prerequisite practice before you can continue. This answer was not graded.',
+          error: 'Este tópico agora exige prática de pré-requisitos antes de continuar. Esta resposta não foi corrigida.',
         })
         return
       }
@@ -576,24 +577,24 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
           if (practiceEpochRef.current !== epoch) return
           if (fresh.length > 0) {
             seenRef.current = [...seenRef.current, fresh[0].question].slice(-20)
-            setEntry(key, { q: fresh[0], answer: '', servedAt: Date.now(), error: 'That question could not be graded. Here is a fresh one. Enter your answer and press Check.' })
+            setEntry(key, { q: fresh[0], answer: '', servedAt: Date.now(), error: 'Não foi possível corrigir essa questão. Aqui está uma nova. Digite sua resposta e clique em Verificar.' })
             setBuffer(prev => [...prev, ...fresh.slice(1)].slice(0, 6))
             return
           }
         } catch {
           // Replacement failures must also release the submit control.
         }
-        setEntry(key, { error: 'That question could not be graded and no replacement could be loaded. Press Check to try again or reload the lesson.' })
+        setEntry(key, { error: 'Não foi possível corrigir essa questão e nenhuma substituta pôde ser carregada. Clique em Verificar para tentar novamente ou recarregue a lição.' })
         return
       }
       const status = getErrorStatus(e)
       const message = status === 401
-        ? 'Your session ended. Sign in again to submit your answer.'
+        ? 'Sua sessão expirou. Entre novamente para enviar sua resposta.'
         : status === 429
-          ? 'Too many requests. Wait a moment and press Check again. Your answer is kept.'
+          ? 'Muitas requisições. Aguarde um momento e clique em Verificar novamente. Sua resposta foi mantida.'
           : status !== undefined
-            ? `The server could not grade this answer (HTTP ${status}). Your answer is kept. Press Check to retry.`
-            : 'Could not reach the server to grade that answer. Check your connection and press Check to retry. Your answer is kept.'
+            ? `O servidor não conseguiu corrigir esta resposta (HTTP ${status}). Sua resposta foi mantida. Clique em Verificar para tentar novamente.`
+            : 'Não foi possível alcançar o servidor para corrigir esta resposta. Verifique sua conexão e clique em Verificar para tentar novamente. Sua resposta foi mantida.'
       setEntry(key, { error: message })
     } finally {
       setEntry(key, { checking: false })
@@ -611,7 +612,7 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
   }, [entries])
 
   if (loading && entries.length === 0) {
-    return <div className="p-6 border border-mathua-border bg-mathua-surface"><p className="font-mono text-xs text-mathua-muted">Loading lesson…</p></div>
+    return <div className="p-6 border border-mathua-border bg-mathua-surface"><p className="font-mono text-xs text-mathua-muted">Carregando lição…</p></div>
   }
 
   // A locked topic is explained, never started. The server refused the questions;
@@ -627,10 +628,10 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
         />
         <div className="mt-4 flex flex-wrap gap-3">
           <Link href="/domains" className="border border-mathua-border px-4 py-2 font-mono text-[11px] text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue">
-            ← Choose another topic
+            ← Escolher outro tópico
           </Link>
           <Link href="/profile" className="border border-mathua-border px-4 py-2 font-mono text-[11px] text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue">
-            Back to Profile
+            Voltar ao perfil
           </Link>
         </div>
       </div>
@@ -663,15 +664,15 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
       .slice(0, 3).map(p => p.title).join(', ')
     if (unmetPrereqs.length === 0 && unstartedPrereqs.length > 0) {
       const unstarted = unstartedPrereqs.slice(0, 3).map(p => p.title).join(', ')
-      return `These prerequisites are not started yet: ${unstarted}. Study them first or continue anyway.`
+      return `Estes pré-requisitos ainda não foram iniciados: ${unstarted}. Estude-os primeiro ou continue assim mesmo.`
     }
     if (unmetPrereqs.length === 0 && dueReviewPrereqs.length > 0) {
-      return `You have already learned ${names}, a short check is due or continue anyway.`
+      return `Você já aprendeu ${names}; uma verificação rápida está pendente ou continue assim mesmo.`
     }
     if (unmetPrereqs.length === 0) {
-      return 'You have already learned what this builds on. You can revisit it any time.'
+      return 'Você já aprendeu os pré-requisitos deste conteúdo. Você pode revisitá-los quando quiser.'
     }
-    return `This builds on ${names}. A quick study helps or continue anyway.`
+    return `Este tópico se apoia em ${names}. Um estudo rápido ajuda ou continue assim mesmo.`
   })()
   const totalAnswered = answeredCount
   const totalCorrect = correctCount
@@ -686,11 +687,11 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
   return (
     <div className="max-w-2xl mx-auto">
       <div className="sticky top-0 z-10 bg-mathua-bg backdrop-blur py-2 mb-4 flex items-center gap-2 font-mono text-[11px] text-mathua-muted border-b border-mathua-border">
-        <span>Section {Math.min(kpIndex + 1, Math.max(kps.length, 1))} of {Math.max(kps.length, 1)}</span>
-        {totalAnswered > 0 && <span>· {totalCorrect}/{totalAnswered} correct</span>}
+        <span>Seção {Math.min(kpIndex + 1, Math.max(kps.length, 1))} de {Math.max(kps.length, 1)}</span>
+        {totalAnswered > 0 && <span>· {totalCorrect}/{totalAnswered} corretas</span>}
         {totalXP !== 0 && <span className={totalXP > 0 ? 'text-yellow-400' : 'text-mathua-red'}>· {totalXP > 0 ? '+' : ''}{totalXP} XP</span>}
         {band && (
-          <span title="How you're doing on this concept, from your recent answers. Progress only, mastery is decided separately.">
+          <span title="Como você está indo neste conceito, pelas suas respostas recentes. Apenas acompanhamento; o domínio é decidido separadamente.">
             · {band}
           </span>
         )}
@@ -700,7 +701,7 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
         <PrerequisitePanel
           prerequisites={prerequisites}
           returnStack={prereqStack}
-          heading={`Prerequisites (${prerequisites.length})`}
+          heading={`Pré-requisitos (${prerequisites.length})`}
           intro={prereqIntro}
           onDismiss={() => setBannerDismissed(true)}
         />
@@ -712,9 +713,9 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
         <div className="border border-mathua-green-faint bg-mathua-surface p-5 mb-4">
           <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
             <div>
-              <p className="font-mono text-xs text-green-400">✓ You have mastered this concept</p>
+              <p className="font-mono text-xs text-green-400">✓ Você dominou este conceito</p>
               <p className="mt-1 font-mono text-[11px] text-mathua-secondary">
-                You can move on to the next recommended concept or practice this lesson again below.
+                Você pode seguir para o próximo conceito recomendado ou praticar esta lição novamente abaixo.
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-2 shrink-0">
@@ -723,12 +724,12 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
                   href={nextShelf.next.href}
                   className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint px-4 py-2 font-mono text-xs inline-flex items-center min-h-[40px]"
                 >
-                  Continue to Next Concept ({nextShelf.next.title}) →
+                  Continuar para o próximo conceito ({nextShelf.next.title}) →
                 </Link>
               )}
               {nextLoading && (
                 <span className="font-mono text-xs text-mathua-muted px-4 py-2 inline-flex items-center min-h-[40px]">
-                  Finding next concept…
+                  Buscando próximo conceito…
                 </span>
               )}
               {!nextLoading && nextSettled && !canContinue && (
@@ -736,14 +737,14 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
                   href="/learn"
                   className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint px-4 py-2 font-mono text-xs inline-flex items-center min-h-[40px]"
                 >
-                  Continue to Next Concept →
+                  Continuar para o próximo conceito →
                 </Link>
               )}
               <Link
                 href="/profile"
                 className="border border-mathua-border px-4 py-2 font-mono text-xs text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue inline-flex items-center min-h-[40px]"
               >
-                Profile
+                Perfil
               </Link>
             </div>
           </div>
@@ -765,8 +766,8 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
             const ikp = kps[e.kpIndex]
             return (
               <div key={e.key} className="border border-mathua-border bg-mathua-surface p-6">
-                <p className="font-mono text-[11px] uppercase tracking-wider text-mathua-muted">{ikp?.label || 'Learn'}</p>
-                <KatexContent className="mt-3 text-sm text-mathua-primary whitespace-pre-wrap">{ikp?.worked_example || 'Worked example unavailable, start practicing instead.'}</KatexContent>
+                <p className="font-mono text-[11px] uppercase tracking-wider text-mathua-muted">{ikp?.label || 'Aprender'}</p>
+                <KatexContent className="mt-3 text-sm text-mathua-primary whitespace-pre-wrap">{ikp?.worked_example || 'Exemplo resolvido indisponível; comece a praticar.'}</KatexContent>
                 {/* Figures for this knowledge point, plus the concept's own diagram. The
                     worked example is text lifted out of the lesson body, so its figures do
                     not come with it; selecting them per knowledge point is what keeps the
@@ -778,7 +779,7 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
                     <LessonAssets assets={ikp?.assets} />
                     {diagram && (
                       <figure className="mt-4">
-                        <LessonDiagram src={diagram} alt={`Diagram for ${ikp?.label || 'this topic'}`} />
+                        <LessonDiagram src={diagram} alt={`Diagrama para ${ikp?.label || 'este tópico'}`} />
                       </figure>
                     )}
                   </>
@@ -790,9 +791,9 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
                     in sync and no way for the two to disagree. */}
                 {ikp?.subgoals && ikp.subgoals.length > 0 && answeredSections.has(e.kpIndex) && (
                   <details className="mt-3">
-                    <summary className="font-mono text-[11px] text-mathua-muted cursor-pointer hover:text-mathua-blue">Steps ({ikp.subgoals.length})</summary>
+                    <summary className="font-mono text-[11px] text-mathua-muted cursor-pointer hover:text-mathua-blue">Passos ({ikp.subgoals.length})</summary>
                     <ol className="mt-2 space-y-1.5">
-                      {ikp.subgoals.map((s, i) => <li key={i} className="font-mono text-xs text-mathua-secondary">Step {i + 1}: <KatexContent>{s}</KatexContent></li>)}
+                      {ikp.subgoals.map((s, i) => <li key={i} className="font-mono text-xs text-mathua-secondary">Passo {i + 1}: <KatexContent>{s}</KatexContent></li>)}
                     </ol>
                   </details>
                 )}
@@ -805,7 +806,7 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
                 <div className="mt-5 flex flex-wrap items-center gap-3">
                   {!practiceStarted && (
                     <button type="button" onClick={startPracticing} disabled={startingPractice} className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint px-6 py-2.5 font-mono text-xs min-h-[44px] disabled:opacity-50">
-                      {isMastered ? 'Practice again →' : 'Next →'}
+                      {isMastered ? 'Praticar novamente →' : 'Próxima →'}
                     </button>
                   )}
                   {isMastered && canContinue && nextShelf && (
@@ -813,7 +814,7 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
                       href={nextShelf.next.href}
                       className="border border-mathua-border text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue px-6 py-2.5 font-mono text-xs min-h-[44px] inline-flex items-center"
                     >
-                      Continue to Next Concept →
+                      Continuar para o próximo conceito →
                     </Link>
                   )}
                 </div>
@@ -825,7 +826,7 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
             return (
               <div key={e.key} className="border-t-2 border-mathua-blue pt-4">
                 <details>
-                  <summary className="font-mono text-[11px] uppercase tracking-wider text-mathua-blue cursor-pointer">Next: {ikp?.label || `Knowledge point ${e.kpIndex + 1}`} (worked example)</summary>
+                  <summary className="font-mono text-[11px] uppercase tracking-wider text-mathua-blue cursor-pointer">Próximo: {ikp?.label || `Ponto de conhecimento ${e.kpIndex + 1}`} (exemplo resolvido)</summary>
                   <KatexContent className="mt-2 text-sm text-mathua-primary whitespace-pre-wrap">{ikp?.worked_example || ''}</KatexContent>
                   <LessonAssets assets={ikp?.assets} />
                 </details>
@@ -835,15 +836,15 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
           if (e.kind === 'halt') {
             return (
               <div key={e.key} className="border border-mathua-red-faint bg-mathua-surface p-5">
-                <p className="font-mono text-xs text-red-400">Stepping down a level, easier question below.</p>
+                <p className="font-mono text-xs text-red-400">Descendo um nível; questão mais fácil abaixo.</p>
                 <div className="mt-3 flex flex-wrap gap-2">
                   {/* A prerequisite is reference here too: study the material rather than being
                       sent to a tutorial under the name of a check. Practising it is a separate,
                       eligibility-gated step on that concept's own page. */}
                   {prerequisites.slice(0, 2).map(p => (
-                    <Link key={p.conceptId} href={withReturnStack(studyConceptPath(p.conceptId), prereqStack)} className="border border-mathua-border px-4 py-2 font-mono text-[11px] text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue inline-flex items-center">Study {p.title}</Link>
+                    <Link key={p.conceptId} href={withReturnStack(studyConceptPath(p.conceptId), prereqStack)} className="border border-mathua-border px-4 py-2 font-mono text-[11px] text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue inline-flex items-center">Estudar {p.title}</Link>
                   ))}
-                  <Link href="/profile" className="border border-mathua-border px-4 py-2 font-mono text-[11px] text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue inline-flex items-center">Other task →</Link>
+                  <Link href="/profile" className="border border-mathua-border px-4 py-2 font-mono text-[11px] text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue inline-flex items-center">Outra tarefa →</Link>
                 </div>
               </div>
             )
@@ -852,7 +853,7 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
             const upcoming: LockedSuccessor[] = upcomingLocked(catalogEntries(), shelfProgress, conceptId)
             return (
               <div key={e.key} className="border border-mathua-green-faint bg-mathua-surface p-6">
-                <p className="font-mono text-xs text-green-400">✓ Complete, {totalCorrect}/{totalAnswered} correct · {band}</p>
+                <p className="font-mono text-xs text-green-400">✓ Concluído, {totalCorrect}/{totalAnswered} corretas · {band}</p>
                 <XPTaskSummary
                   answerXP={totalAnswerXP}
                   adjustment={totalAdjustment}
@@ -861,22 +862,22 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
                   className="mt-4"
                 />
                 {e.note && <p role="status" className="mt-2 font-mono text-[11px] text-mathua-secondary">{e.note}</p>}
-                <p className="mt-2 font-mono text-[11px] text-mathua-secondary">Scroll up to review anything. Reviews are scheduled automatically.</p>
+                <p className="mt-2 font-mono text-[11px] text-mathua-secondary">Role para cima para revisar qualquer parte. As revisões são agendadas automaticamente.</p>
                 <div className="mt-4 flex flex-wrap gap-2">
-                  {back && <Link href={back.href} className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint px-5 py-2 font-mono text-xs inline-flex items-center min-h-[40px]">← Back to {returnToLabel}</Link>}
-                  {nextLoading && <span className="font-mono text-xs text-mathua-muted inline-flex items-center min-h-[40px]">Finding what&apos;s next…</span>}
+                  {back && <Link href={back.href} className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint px-5 py-2 font-mono text-xs inline-flex items-center min-h-[40px]">← Voltar para {returnToLabel}</Link>}
+                  {nextLoading && <span className="font-mono text-xs text-mathua-muted inline-flex items-center min-h-[40px]">Buscando o próximo passo…</span>}
                   {canContinue && nextShelf && (
                     <Link href={nextShelf.next.href} className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint px-5 py-2 font-mono text-xs inline-flex items-center min-h-[40px]">{nextShelf.next.badge}: {nextShelf.next.title} →</Link>
                   )}
                   {!nextLoading && !nextShelf && (
-                    <Link href="/profile" className="border border-mathua-border px-5 py-2 font-mono text-xs text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue inline-flex items-center min-h-[40px]">Back to Profile</Link>
+                    <Link href="/profile" className="border border-mathua-border px-5 py-2 font-mono text-xs text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue inline-flex items-center min-h-[40px]">Voltar ao perfil</Link>
                   )}
-                  <button type="button" onClick={practiceAgain} className="border border-mathua-border px-5 py-2 font-mono text-xs text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue inline-flex items-center min-h-[40px]">Practice again</button>
+                  <button type="button" onClick={practiceAgain} className="border border-mathua-border px-5 py-2 font-mono text-xs text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue inline-flex items-center min-h-[40px]">Praticar novamente</button>
                 </div>
                 {!nextLoading && nextShelf && nextShelf.alternatives.length > 0 && (
                   <details className="mt-3 border border-mathua-border">
                     <summary className="font-mono text-[11px] text-mathua-secondary cursor-pointer px-4 py-2.5">
-                      Or pick something else ({nextShelf.alternatives.length})
+                      Ou escolha outra atividade ({nextShelf.alternatives.length})
                     </summary>
                     <div className="px-4 pb-4 grid grid-cols-1 sm:grid-cols-2 gap-2">
                       {nextShelf.alternatives.map((it, i) => (
@@ -895,7 +896,7 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
                 {upcoming.length > 0 && (
                   <div className="mt-3 border border-mathua-border">
                     <p className="font-mono text-[11px] text-mathua-secondary px-4 py-2.5">
-                      Coming up, unlocks once this concept is mastered
+                      A seguir, desbloqueia ao dominar este conceito
                     </p>
                     <div className="px-4 pb-4 grid grid-cols-1 sm:grid-cols-2 gap-2">
                       {upcoming.map(u => (
@@ -905,7 +906,7 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
                           className="border border-mathua-border p-3 hover:border-mathua-blue transition-colors block min-w-0"
                         >
                           <div className="font-mono text-xs text-mathua-primary truncate">{u.label}</div>
-                          <div className="mt-1 font-mono text-[11px] text-mathua-muted">Needs: {u.missing.join(', ')}</div>
+                          <div className="mt-1 font-mono text-[11px] text-mathua-muted">Precisa de: {u.missing.join(', ')}</div>
                         </Link>
                       ))}
                     </div>
@@ -923,7 +924,7 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
               <ChoiceOptions question={qe.q.question} value={qe.answer} onPick={v => setEntry(qe.key, { answer: v })} disabled={locked || blocked || qe.checking} />
               {!locked && !blocked && (
                 <form ref={qe.key === lastEntryKey ? answerFormRef : undefined} onSubmit={ev => { ev.preventDefault(); handleCheck(qe.key) }} className="clear-of-tabs mt-3 flex flex-col sm:flex-row gap-2">
-                  <label htmlFor={`learn-answer-${qe.key}`} className="sr-only">Your answer</label>
+                  <label htmlFor={`learn-answer-${qe.key}`} className="sr-only">Sua resposta</label>
                   <MathAnswerInput
                     id={`learn-answer-${qe.key}`}
                     focusRef={qe.key === lastEntryKey ? answerFocusRef : undefined}
@@ -935,20 +936,20 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
                     disabled={qe.checking}
                     status={qe.feedback ? (qe.feedback.correct ? 'correct' : 'incorrect') : 'default'}
                     inputMode={format.inputMode}
-                  placeholder="Your answer"
+                  placeholder="Sua resposta"
                     className="sm:flex-1"
                   />
-                  <button type="submit" disabled={qe.checking || !qe.answer.trim()} className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint px-6 h-12 text-sm font-mono disabled:opacity-50 w-auto self-end sm:self-auto shrink-0">Check</button>
+                  <button type="submit" disabled={qe.checking || !qe.answer.trim()} className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint px-6 h-12 text-sm font-mono disabled:opacity-50 w-auto self-end sm:self-auto shrink-0">Verificar</button>
                 </form>
               )}
               {!locked && !blocked && <p className="mt-2 font-mono text-[11px] text-mathua-muted">{format.hint}</p>}
               {!locked && qe.error && <p role="alert" className="mt-2 font-mono text-xs text-red-400">{qe.error}</p>}
               {blocked && (
                 <div>
-                  <p className="mt-2 font-mono text-xs text-mathua-secondary">Your answer: {qe.answer}</p>
+                  <p className="mt-2 font-mono text-xs text-mathua-secondary">Sua resposta: {formatBrazilianDisplay(qe.answer, conceptGradingType)}</p>
                   <PrerequisitePanel
-                    heading="Review prerequisites to continue"
-                    intro="Study the prerequisites below, then use their practice action. Return here when you are ready."
+                    heading="Revise os pré-requisitos para continuar"
+                    intro="Estude os pré-requisitos abaixo e use a ação de prática deles. Volte aqui quando estiver pronto."
                     prerequisites={(qe.blockedPrerequisiteIds?.length ? qe.blockedPrerequisiteIds : prerequisites.flatMap(p => p.met ? [] : [p.conceptId])).map(id => ({
                       conceptId: id,
                       title: prerequisites.find(p => p.conceptId === id)?.title ?? concepts.find(c => c.id === id)?.label ?? id,
@@ -957,7 +958,7 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
                     }))}
                     returnStack={prereqStack}
                   />
-                  <button type="button" onClick={practiceAgain} className="mt-3 border border-mathua-border px-4 py-2 font-mono text-xs text-mathua-secondary hover:text-mathua-blue">Restart lesson</button>
+                  <button type="button" onClick={practiceAgain} className="mt-3 border border-mathua-border px-4 py-2 font-mono text-xs text-mathua-secondary hover:text-mathua-blue">Reiniciar lição</button>
                 </div>
               )}
               <div className="mt-2 flex justify-end">
@@ -976,8 +977,8 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
               {locked && qe.feedback && (
                 <div className="mt-3">
                   <p className={`font-mono text-xs ${qe.feedback.correct ? 'text-green-400' : 'text-red-400'}`}>
-                    {qe.feedback.correct ? `✓ ${qe.feedback.xp ? `+${qe.feedback.xp} XP` : 'Correct'}` : '✗ Not quite.'}{' '}
-                    <span className="text-mathua-muted">you answered “{qe.answer}”</span>
+                    {qe.feedback.correct ? `✓ ${qe.feedback.xp ? `+${qe.feedback.xp} XP` : 'Correto'}` : '✗ Ainda não.'}{' '}
+                    <span className="text-mathua-muted">você respondeu “{formatBrazilianDisplay(qe.answer, conceptGradingType)}”</span>
                   </p>
                   <XPAdjustmentNote
                     adjustment={qe.feedback.xpAdjustment}
@@ -986,7 +987,7 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
                     className="mt-2"
                   />
                   <p className="mt-1.5 font-mono text-xs text-mathua-primary">
-                    Answer: <KatexContent>{qe.feedback.expected}</KatexContent>
+                    Resposta: <KatexContent>{qe.feedback.expected}</KatexContent>
                   </p>
                   {/* The explanation is the solution for *this* instance, shown
                       on both verdicts: a correct answer still needs the
@@ -1002,7 +1003,7 @@ export default function LearnStepper({ conceptId, returnStack = [] }: Props) {
                   {qe.feedback.text && (
                     <div className="mt-1.5">
                       <p className="font-mono text-[11px] uppercase tracking-wider text-mathua-muted">
-                        {qe.feedback.correct ? 'Why' : 'How'}
+                        {qe.feedback.correct ? 'Por quê' : 'Como'}
                       </p>
                       <KatexContent className="mt-1 text-xs font-mono text-mathua-secondary whitespace-pre-wrap">{qe.feedback.text}</KatexContent>
                     </div>

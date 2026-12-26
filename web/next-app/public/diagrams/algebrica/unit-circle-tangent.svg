@@ -17,6 +17,6 @@
 <text x="313.24622203665695" y="104.0097346438845" font-size="13" font-family="serif" fill="#333333">P</text>
 <text x="346" y="194" font-size="13" font-family="serif" fill="#333333">S</text>
 <text x="346" y="86.52605163518083" font-size="13" font-family="serif" fill="#333333">T</text>
-<text x="350" y="141.0" font-size="13" font-family="serif" fill="#27ae60">tan(θ)</text>
+<text x="350" y="141.0" font-size="13" font-family="serif" fill="#27ae60">tg(θ)</text>
 <text x="410" y="60" font-size="11" font-family="serif" fill="#636363" text-anchor="end">x = 1</text>
 </svg>

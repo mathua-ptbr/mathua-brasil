@@ -13,7 +13,7 @@ function fmtDate(value?: string): string {
   if (!value) return ''
   const date = new Date(value)
   if (Number.isNaN(date.getTime())) return ''
-  return date.toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' })
+  return date.toLocaleDateString('pt-BR', { year: 'numeric', month: 'short', day: 'numeric' })
 }
 
 /**
@@ -42,9 +42,9 @@ export default function AnnouncementsPage() {
         <div className="mx-auto max-w-2xl">
           <div className="flex flex-wrap items-end justify-between gap-3">
             <div>
-              <h1 className="text-lg text-mathua-primary">Announcements</h1>
+              <h1 className="text-lg text-mathua-primary">Novidades</h1>
               <p className="mt-1 text-[13px] text-mathua-secondary">
-                Product news and what changed. {unread > 0 ? `${unread} unread.` : 'Nothing unread.'}
+                Novidades do produto e o que mudou. {unread > 0 ? `${unread} não ${unread === 1 ? 'lida' : 'lidas'}.` : 'Nenhuma não lida.'}
               </p>
             </div>
             {unread > 0 ? (
@@ -54,7 +54,7 @@ export default function AnnouncementsPage() {
                 disabled={marking}
                 className="border border-mathua-border px-3 py-1 font-mono text-[11px] text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue disabled:opacity-40"
               >
-                {marking ? 'Marking…' : 'Mark all read'}
+                {marking ? 'Marcando…' : 'Marcar todas como lidas'}
               </button>
             ) : null}
           </div>
@@ -63,9 +63,9 @@ export default function AnnouncementsPage() {
             {!loggedIn ? (
               <p className="font-mono text-[11px] text-mathua-muted">
                 <a href="/login" className="text-mathua-blue hover:underline">
-                  Sign in
+                  Entrar
                 </a>{' '}
-                to see announcements for your account.
+                para ver as novidades da sua conta.
               </p>
             ) : loading ? (
               <div className="space-y-4" aria-hidden="true">
@@ -80,11 +80,11 @@ export default function AnnouncementsPage() {
                   onClick={() => void reload()}
                   className="mt-3 border border-mathua-border px-3 py-1 font-mono text-[11px] text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue"
                 >
-                  Try again
+                  Tentar novamente
                 </button>
               </div>
             ) : items.length === 0 ? (
-              <p className="font-mono text-[11px] text-mathua-muted">No announcements yet.</p>
+              <p className="font-mono text-[11px] text-mathua-muted">Nenhuma novidade por enquanto.</p>
             ) : (
               <ol className="space-y-4">
                 {items.map((item) => (
@@ -103,7 +103,7 @@ export default function AnnouncementsPage() {
                         onClick={() => void markRead(item.id)}
                         className="mt-3 font-mono text-[11px] text-mathua-blue hover:underline"
                       >
-                        Mark read
+                        Marcar como lida
                       </button>
                     ) : null}
                   </li>
@@ -113,7 +113,7 @@ export default function AnnouncementsPage() {
           </section>
 
           <section className="mt-6">
-            <p className="font-mono text-[10px] tracking-wider text-mathua-muted">From the figures</p>
+            <p className="font-mono text-[10px] tracking-wider text-mathua-muted">Em números</p>
             <div className="mt-2 grid grid-cols-1 gap-4">
               {FEATURED_FIGURES.map((figure) => (
                 <VisualFigure key={figure.type} visual={figure} />

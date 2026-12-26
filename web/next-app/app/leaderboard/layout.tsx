@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Leaderboard \u00b7 Mathua',
-  description: 'Weekly leaderboard for Mathua · compete, improve and rise through the ranks.',
+  title: 'Classificação \u00b7 Mathua',
+  description: 'Classificação semanal no Mathua · pratique, evolua e suba nas ligas.',
 }
 
 export default function LeaderboardLayout({ children }: { children: React.ReactNode }) {

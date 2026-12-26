@@ -1,6 +1,6 @@
 <svg width="500px" height="300px" viewBox="0 0 500 300" xmlns="http://www.w3.org/2000/svg">
 <rect width="500" height="300" fill="white"/>
-<text x="250" y="20" font-size="15" font-family="serif" fill="#333333" text-anchor="middle">Pascal's Triangle</text>
+<text x="250" y="20" font-size="15" font-family="serif" fill="#333333" text-anchor="middle">Triângulo de Pascal</text>
 <text x="250.0" y="40" font-size="12" font-family="serif" fill="#333333" text-anchor="middle">1</text>
 <text x="225.0" y="75" font-size="12" font-family="serif" fill="#333333" text-anchor="middle">1</text>
 <text x="275.0" y="75" font-size="12" font-family="serif" fill="#333333" text-anchor="middle">1</text>

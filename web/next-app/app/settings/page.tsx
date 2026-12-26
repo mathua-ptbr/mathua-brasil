@@ -24,27 +24,27 @@ type LeaderboardPrivacy = NonNullable<UserSettings['leaderboard_privacy']>
 type FriendsVisibility = NonNullable<UserSettings['friends_visibility']>
 
 const FRIENDS_VISIBILITY_CHOICES: { value: FriendsVisibility; label: string }[] = [
-  { value: 'friends', label: 'Visible to friends' },
-  { value: 'nobody', label: 'Turn off friends' },
+  { value: 'friends', label: 'Visível para amigos' },
+  { value: 'nobody', label: 'Desativar amigos' },
 ]
 
 // Three explicit choices, because the middle one is the point: a learner who
 // wants to compete but not be named should not have to disappear from the board
 // to get that. `named` is first so the default reads as the normal state.
 const LEADERBOARD_PRIVACY_CHOICES: { value: LeaderboardPrivacy; label: string }[] = [
-  { value: 'named', label: 'Show my name' },
-  { value: 'anonymous', label: 'Show as anonymous' },
-  { value: 'hidden', label: 'Turn off leaderboards' },
+  { value: 'named', label: 'Mostrar meu nome' },
+  { value: 'anonymous', label: 'Mostrar como anônimo' },
+  { value: 'hidden', label: 'Desativar rankings' },
 ]
 
 const STUDY_DAYS = [
-  { value: 'mon', label: 'Mon' },
-  { value: 'tue', label: 'Tue' },
-  { value: 'wed', label: 'Wed' },
-  { value: 'thu', label: 'Thu' },
-  { value: 'fri', label: 'Fri' },
-  { value: 'sat', label: 'Sat' },
-  { value: 'sun', label: 'Sun' },
+  { value: 'mon', label: 'Seg' },
+  { value: 'tue', label: 'Ter' },
+  { value: 'wed', label: 'Qua' },
+  { value: 'thu', label: 'Qui' },
+  { value: 'fri', label: 'Sex' },
+  { value: 'sat', label: 'Sáb' },
+  { value: 'sun', label: 'Dom' },
 ]
 
 function minuteToClock(min: number): string {
@@ -138,10 +138,10 @@ export default function SettingsPage() {
         if (prefs.push_enabled) {
           listPushDevices()
             .then(setPushDevices)
-            .catch(() => setNotificationPrefsMsg('Push devices could not be loaded.'))
+            .catch(() => setNotificationPrefsMsg('Não foi possível carregar os dispositivos de notificação push.'))
         }
       })
-      .catch(() => setNotificationPrefsMsg('Notification preferences could not be loaded.'))
+      .catch(() => setNotificationPrefsMsg('Não foi possível carregar as preferências de notificação.'))
     setPushSupported(browserPushSupported())
     setDisplayName(getUserInfo()?.name ?? '')
     setRecoveryEmail(getUserInfo()?.email ?? '')
@@ -163,7 +163,7 @@ export default function SettingsPage() {
       // Keep optimistic state so the toggle still works when the API is
       // unreachable (e.g. static preview). Persist will apply on next save.
       console.error('updateSettings failed')
-      setSaveError('Couldn\u2019t save, check your connection and try again.')
+      setSaveError('Não foi possível salvar. Verifique sua conexão e tente novamente.')
       setTimeout(() => setSaveError(''), 3000)
     }
   }
@@ -206,7 +206,7 @@ export default function SettingsPage() {
     } catch {
       console.error('updateSettings failed')
       setSettings(current => ({ ...current, leaderboard_privacy: previous }))
-      setSaveError('Couldn\u2019t save, check your connection and try again.')
+      setSaveError('Não foi possível salvar. Verifique sua conexão e tente novamente.')
       setTimeout(() => setSaveError(''), 3000)
     }
   }
@@ -231,7 +231,7 @@ export default function SettingsPage() {
     } catch {
       console.error('updateSettings failed')
       setSettings(current => ({ ...current, friends_visibility: previous }))
-      setSaveError('Couldn\u2019t save, check your connection and try again.')
+      setSaveError('Não foi possível salvar. Verifique sua conexão e tente novamente.')
       setTimeout(() => setSaveError(''), 3000)
     }
   }
@@ -252,7 +252,7 @@ export default function SettingsPage() {
       setTimeout(() => setNotificationPrefsMsg(''), 2000)
     } catch (e) {
       setNotificationPrefs(previous)
-      setNotificationPrefsMsg(e instanceof Error ? e.message : 'Could not save notification preferences.')
+      setNotificationPrefsMsg(e instanceof Error ? e.message : 'Não foi possível salvar as preferências de notificação.')
       setTimeout(() => setNotificationPrefsMsg(''), 4000)
     } finally {
       setNotificationPrefsBusy(false)
@@ -277,11 +277,11 @@ export default function SettingsPage() {
         if (result === 'subscribed') {
           await saveNotificationPrefs({ ...notificationPrefs, push_enabled: true })
         } else if (result === 'unavailable') {
-          setNotificationPrefsMsg('Browser push is not configured on this deployment.')
+          setNotificationPrefsMsg('O push no navegador não está configurado neste servidor.')
         } else if (result === 'denied') {
-          setNotificationPrefsMsg('Notifications are blocked in this browser. Allow them in site settings, then try again.')
+          setNotificationPrefsMsg('As notificações estão bloqueadas neste navegador. Permita-as nas configurações do site e tente novamente.')
         } else {
-          setNotificationPrefsMsg('This browser cannot receive push messages.')
+          setNotificationPrefsMsg('Este navegador não suporta mensagens push.')
         }
       } else {
         await unsubscribeBrowserPush()
@@ -290,9 +290,9 @@ export default function SettingsPage() {
       }
       listPushDevices()
         .then(setPushDevices)
-        .catch(() => setNotificationPrefsMsg('Push devices could not be loaded.'))
+        .catch(() => setNotificationPrefsMsg('Não foi possível carregar os dispositivos de notificação push.'))
     } catch (e) {
-      setNotificationPrefsMsg(e instanceof Error ? e.message : 'Could not change browser push.')
+      setNotificationPrefsMsg(e instanceof Error ? e.message : 'Não foi possível alterar o push no navegador.')
     } finally {
       setNotificationPrefsBusy(false)
     }
@@ -302,7 +302,7 @@ export default function SettingsPage() {
   const pausedLabel = (() => {
     if (!settings.pause_until) return ''
     const d = new Date(settings.pause_until + 'T00:00:00Z')
-    return isNaN(d.getTime()) ? settings.pause_until : d.toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' })
+    return isNaN(d.getTime()) ? settings.pause_until : d.toLocaleDateString('pt-BR', { year: 'numeric', month: 'short', day: 'numeric' })
   })()
 
   const handleShare = async (enable: boolean) => {
@@ -346,7 +346,7 @@ export default function SettingsPage() {
   const handleSaveName = async () => {
     const name = displayName.trim()
     if (!name) {
-      setNameMsg('Name can’t be empty.')
+      setNameMsg('O nome não pode ficar em branco.')
       return
     }
     setNameBusy(true)
@@ -356,12 +356,12 @@ export default function SettingsPage() {
       const info = getUserInfo()
       if (info) setUserInfo({ ...info, name: res.name, email: res.email || info.email })
       setDisplayName(res.name)
-      setNameMsg('Profile saved.')
+      setNameMsg('Perfil salvo.')
     } catch (e) {
       // Surface friendly server messages (e.g. "email already in use");
       // fall back to the generic notice for network failures.
       const serverMessage = (e as { serverMessage?: string })?.serverMessage
-      setNameMsg(serverMessage || 'Couldn’t save, check your connection and try again.')
+      setNameMsg(serverMessage || 'Não foi possível salvar. Verifique sua conexão e tente novamente.')
     } finally {
       setNameBusy(false)
     }
@@ -397,13 +397,13 @@ export default function SettingsPage() {
       if (settings.avatar_custom) await deleteAvatar().catch(() => {})
       setPhotoVersion(null)
       setPendingDice(null)
-      setImageMsg('Image saved.')
+      setImageMsg('Imagem salva.')
       // Broadcast so the Header picture refreshes in-tab (same object, 
       // setUserInfo always dispatches auth-changed).
       const savedInfo = getUserInfo()
       if (savedInfo) setUserInfo({ ...savedInfo })
     } catch {
-      setImageMsg('Couldn’t save, check your connection and try again.')
+      setImageMsg('Não foi possível salvar. Verifique sua conexão e tente novamente.')
     } finally {
       setImageBusy(false)
     }
@@ -412,7 +412,7 @@ export default function SettingsPage() {
   const handleUpload = async (file: File | undefined) => {
     if (!file) return
     if (file.size > 512 * 1024) {
-      setPhotoMsg('Photo must be 512KB or smaller.')
+      setPhotoMsg('A foto deve ter no máximo 512 KB.')
       return
     }
     setPhotoBusy(true)
@@ -423,11 +423,11 @@ export default function SettingsPage() {
       setSettings(next)
       setPendingDice(null)
       setPhotoVersion(Date.now())
-      setPhotoMsg('Photo updated.')
+      setPhotoMsg('Foto atualizada.')
       const uploadedInfo = getUserInfo()
       if (uploadedInfo) setUserInfo({ ...uploadedInfo })
     } catch {
-      setPhotoMsg('Upload failed, use PNG, JPEG, GIF or WebP up to 512KB.')
+      setPhotoMsg('Falha no envio; use PNG, JPEG, GIF ou WebP de até 512 KB.')
     } finally {
       setPhotoBusy(false)
     }
@@ -449,7 +449,7 @@ export default function SettingsPage() {
 
   const handleChangePassword = async () => {
     if (!cpCurrent || !cpNew) {
-      setCpMsg('Enter your current and a new password.')
+      setCpMsg('Digite sua senha atual e uma nova senha.')
       return
     }
     setCpBusy(true)
@@ -458,9 +458,9 @@ export default function SettingsPage() {
       await changePassword(cpCurrent, cpNew)
       setCpCurrent('')
       setCpNew('')
-      setCpMsg('Password changed.')
+      setCpMsg('Senha alterada.')
     } catch (e: unknown) {
-      setCpMsg(e instanceof Error ? e.message : 'Change failed, try again.')
+      setCpMsg(e instanceof Error ? e.message : 'Não foi possível alterar a senha. Tente novamente.')
     } finally {
       setCpBusy(false)
     }
@@ -478,11 +478,11 @@ export default function SettingsPage() {
     setVerifyMsg('')
     try {
       await requestEmailVerification()
-      setVerifyMsg('Verification link sent, check your inbox.')
+      setVerifyMsg('Link de verificação enviado; verifique sua caixa de entrada.')
       const info = getUserInfo()
       if (info) setUserInfo({ ...info })
     } catch (e: unknown) {
-      setVerifyMsg(e instanceof Error ? e.message : 'Request failed, try again.')
+      setVerifyMsg(e instanceof Error ? e.message : 'Falha na solicitação. Tente novamente.')
     } finally {
       setVerifyBusy(false)
     }
@@ -495,7 +495,7 @@ export default function SettingsPage() {
       const linkToken = await createLinkToken()
       startOAuthLogin(provider, { intent: 'link', linkToken })
     } catch {
-      setIdMsg('Couldn’t start connecting, try again.')
+      setIdMsg('Não foi possível iniciar a conexão. Tente novamente.')
       setIdBusy(false)
     }
   }
@@ -507,7 +507,7 @@ export default function SettingsPage() {
       await deleteIdentity(provider)
       refreshIdentities()
     } catch (e: unknown) {
-      setIdMsg(e instanceof Error ? e.message : 'Disconnect failed, try again.')
+      setIdMsg(e instanceof Error ? e.message : 'Não foi possível desconectar. Tente novamente.')
     } finally {
       setIdBusy(false)
     }
@@ -523,8 +523,8 @@ export default function SettingsPage() {
     return (
       <AppShell>
         <div className="max-w-container mx-auto px-4 sm:px-6 py-20 pb-[calc(80px+env(safe-area-inset-bottom))] lg:pb-20 text-center overflow-x-hidden min-w-0">
-          <p className="font-mono text-xs text-mathua-secondary mb-4">Settings needs an account: your preferences are stored per account.</p>
-          <Link href="/login" className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint px-6 py-2 font-mono text-xs min-h-[36px] inline-flex items-center justify-center">Sign in</Link>
+          <p className="font-mono text-xs text-mathua-secondary mb-4">As configurações exigem uma conta: suas preferências são salvas por conta.</p>
+          <Link href="/login" className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint px-6 py-2 font-mono text-xs min-h-[36px] inline-flex items-center justify-center">Entrar</Link>
         </div>
         <Footer />
       </AppShell>
@@ -535,7 +535,7 @@ export default function SettingsPage() {
     return (
       <AppShell>
         <div className="max-w-container mx-auto px-4 sm:px-6 pb-[calc(80px+env(safe-area-inset-bottom))] lg:pb-0 text-center overflow-x-hidden min-w-0">
-          <Loading label="LOADING SETTINGS" />
+          <Loading label="CARREGANDO CONFIGURAÇÕES" />
         </div>
         <Footer />
       </AppShell>
@@ -553,30 +553,30 @@ export default function SettingsPage() {
           </span>
 
           <div className="max-w-lg mx-auto mt-8 sm:mt-12 w-full max-w-full min-w-0 px-2 sm:px-0">
-            <SectionHeader label="Settings" title="Preferences" />
+            <SectionHeader label="Configurações" title="Preferências" />
             <p className="text-mathua-secondary text-sm text-center mt-2 mb-8">
-              Customize your learning experience.
+              Personalize sua experiência de estudo.
             </p>
 
             <div className="bg-mathua-surface border border-mathua-border rounded-none p-4 sm:p-6 space-y-6 w-full max-w-full min-w-0 overflow-hidden">
               <div className="flex items-center justify-between gap-4 min-w-0">
                 <div className="min-w-0 flex-1">
-                  <span className="font-mono text-sm text-mathua-primary">Show answer timer</span>
+                  <span className="font-mono text-sm text-mathua-primary">Mostrar cronômetro de resposta</span>
                   <p className="text-mathua-muted text-xs mt-1">
-                    Display elapsed time while answering questions.
+                    Exibe o tempo decorrido ao responder às questões.
                   </p>
                 </div>
                 <Switch
                   checked={!!settings.show_timer}
                   onCheckedChange={handleCheckedChange}
-                  aria-label="Toggle answer timer"
+                  aria-label="Alternar cronômetro de resposta"
                 />
               </div>
 
               <div className="border-t border-mathua-border pt-6 min-w-0">
-                <span className="font-mono text-sm text-mathua-primary">Daily XP target</span>
+                <span className="font-mono text-sm text-mathua-primary">Meta diária de XP</span>
                 <p className="text-mathua-muted text-xs mt-1">
-                  How much you aim to earn each day. See finish-date estimates in <Link href="/plan" className="text-mathua-blue hover:text-mathua-blue-hover">Plan</Link>.
+                  Quanto você pretende ganhar por dia. Veja estimativas de conclusão em <Link href="/plan" className="text-mathua-blue hover:text-mathua-blue-hover">Plano</Link>.
                 </p>
                 <div className="mt-3">
                   <DailyGoalControl current={dailyGoal} onSaved={setDailyGoal} bare />
@@ -584,9 +584,9 @@ export default function SettingsPage() {
               </div>
 
               <div className="border-t border-mathua-border pt-6 min-w-0">
-                <span className="font-mono text-sm text-mathua-primary">Learning plan</span>
+                <span className="font-mono text-sm text-mathua-primary">Plano de estudos</span>
                 <p className="text-mathua-muted text-xs mt-1">
-                  Destination, pace and rest days. Full workload estimates live in <Link href="/plan" className="text-mathua-blue hover:text-mathua-blue-hover">Plan</Link>.
+                  Objetivo, ritmo e dias de descanso. As estimativas completas ficam em <Link href="/plan" className="text-mathua-blue hover:text-mathua-blue-hover">Plano</Link>.
                 </p>
                 <div className="mt-2">
                   <PlanEditor compact />
@@ -594,11 +594,11 @@ export default function SettingsPage() {
               </div>
 
               <div className="border-t border-mathua-border pt-6 min-w-0">
-                <span className="font-mono text-sm text-mathua-primary">Pause learning</span>
+                <span className="font-mono text-sm text-mathua-primary">Pausar estudos</span>
                 <p className="text-mathua-muted text-xs mt-1">
                   {paused
-                    ? `Paused until ${pausedLabel}. Due reviews are hidden while paused. Pick another duration to change it, or resume.`
-                    : 'Take a break for 30, 60 or 90 days. Due reviews are hidden while paused.'}
+                    ? `Pausado até ${pausedLabel}. As revisões pendentes ficam ocultas durante a pausa. Escolha outra duração para alterar ou retome.`
+                    : 'Faça uma pausa de 30, 60 ou 90 dias. As revisões pendentes ficam ocultas durante a pausa.'}
                 </p>
                 <div className="flex flex-wrap gap-2 mt-3">
                   {[30, 60, 90].map(d => (
@@ -608,7 +608,7 @@ export default function SettingsPage() {
                       onClick={() => handlePause(d)}
                       className="border border-mathua-border text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue rounded-none px-4 h-9 text-xs font-mono disabled:opacity-40"
                     >
-                      Pause {d} days
+                      Pausar {d} dias
                     </button>
                   ))}
                   {paused && (
@@ -617,80 +617,80 @@ export default function SettingsPage() {
                       onClick={() => handlePause(null)}
                       className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none px-4 h-9 text-xs font-mono"
                     >
-                      Resume now
+                      Retomar agora
                     </button>
                   )}
                 </div>
               </div>
 
               <div id="notifications" className="border-t border-mathua-border pt-6 min-w-0 scroll-mt-24">
-                <span className="font-mono text-sm text-mathua-primary">Notifications</span>
+                <span className="font-mono text-sm text-mathua-primary">Notificações</span>
                 <p className="text-mathua-muted text-xs mt-1">
-                  Choose what Mathua may remind you about. In-app items appear in your notifications centre. Email requires a verified address and is off until you turn it on.
+                  Escolha sobre o que o Mathua pode lembrar você. Os avisos no aplicativo aparecem na sua central de notificações. O e-mail exige um endereço verificado e fica desativado até você ativá-lo.
                 </p>
                 {!notificationPrefs ? (
                   <p className="mt-3 font-mono text-[11px] text-mathua-muted">
-                    {notificationPrefsMsg || 'Loading notification preferences.'}
+                    {notificationPrefsMsg || 'Carregando preferências de notificação.'}
                   </p>
                 ) : (
                   <div className="mt-3 space-y-3">
                     <div className="flex items-center justify-between gap-4 min-w-0">
                       <div className="min-w-0">
-                        <span className="font-mono text-xs text-mathua-primary">In-app notifications</span>
-                        <p className="text-mathua-muted text-[11px] mt-0.5">Reminders and updates in your notifications centre.</p>
+                        <span className="font-mono text-xs text-mathua-primary">Notificações no aplicativo</span>
+                        <p className="text-mathua-muted text-[11px] mt-0.5">Lembretes e atualizações na sua central de notificações.</p>
                       </div>
                       <Switch
                         checked={notificationPrefs.in_app_enabled}
                         disabled={notificationPrefsBusy}
                         onCheckedChange={checked => patchNotificationPrefs({ in_app_enabled: checked })}
-                        aria-label="Toggle in-app notifications"
+                        aria-label="Alternar notificações no aplicativo"
                       />
                     </div>
 
                     <div className="flex items-center justify-between gap-4 min-w-0">
                       <div className="min-w-0">
-                        <span className="font-mono text-xs text-mathua-primary">Reviews due</span>
-                        <p className="text-mathua-muted text-[11px] mt-0.5">A nudge when spaced review is waiting.</p>
+                        <span className="font-mono text-xs text-mathua-primary">Revisões pendentes</span>
+                        <p className="text-mathua-muted text-[11px] mt-0.5">Um aviso quando houver revisão espaçada aguardando.</p>
                       </div>
                       <Switch
                         checked={notificationPrefs.reviews_enabled}
                         disabled={notificationPrefsBusy}
                         onCheckedChange={checked => patchNotificationPrefs({ reviews_enabled: checked })}
-                        aria-label="Toggle review reminders"
+                        aria-label="Alternar lembretes de revisão"
                       />
                     </div>
 
                     <div className="flex items-center justify-between gap-4 min-w-0">
                       <div className="min-w-0">
-                        <span className="font-mono text-xs text-mathua-primary">Milestones</span>
-                        <p className="text-mathua-muted text-[11px] mt-0.5">Mastery thresholds and goal completion.</p>
+                        <span className="font-mono text-xs text-mathua-primary">Marcos</span>
+                        <p className="text-mathua-muted text-[11px] mt-0.5">Limiares de domínio e conclusão de metas.</p>
                       </div>
                       <Switch
                         checked={notificationPrefs.milestones_enabled}
                         disabled={notificationPrefsBusy}
                         onCheckedChange={checked => patchNotificationPrefs({ milestones_enabled: checked })}
-                        aria-label="Toggle milestone notifications"
+                        aria-label="Alternar notificações de marcos"
                       />
                     </div>
 
                     <div className="flex items-center justify-between gap-4 min-w-0">
                       <div className="min-w-0">
-                        <span className="font-mono text-xs text-mathua-primary">Inactivity</span>
-                        <p className="text-mathua-muted text-[11px] mt-0.5">A return reminder after a few quiet days.</p>
+                        <span className="font-mono text-xs text-mathua-primary">Inatividade</span>
+                        <p className="text-mathua-muted text-[11px] mt-0.5">Um lembrete de retorno após alguns dias sem atividade.</p>
                       </div>
                       <Switch
                         checked={notificationPrefs.inactivity_enabled}
                         disabled={notificationPrefsBusy}
                         onCheckedChange={checked => patchNotificationPrefs({ inactivity_enabled: checked })}
-                        aria-label="Toggle inactivity notifications"
+                        aria-label="Alternar notificações de inatividade"
                       />
                     </div>
 
                     <div className="border-t border-mathua-border pt-3">
                       <div className="flex items-center justify-between gap-4 min-w-0">
                         <div className="min-w-0">
-                          <span className="font-mono text-xs text-mathua-primary">Study reminders</span>
-                          <p className="text-mathua-muted text-[11px] mt-0.5">A reminder on the days you choose.</p>
+                          <span className="font-mono text-xs text-mathua-primary">Lembretes de estudo</span>
+                          <p className="text-mathua-muted text-[11px] mt-0.5">Um lembrete nos dias que você escolher.</p>
                         </div>
                         <Switch
                           checked={notificationPrefs.study_enabled}
@@ -699,13 +699,13 @@ export default function SettingsPage() {
                             study_enabled: checked,
                             ...(checked && !notificationPrefs.study_days ? { study_days: 'mon,tue,wed,thu,fri' } : {}),
                           })}
-                          aria-label="Toggle study reminders"
+                          aria-label="Alternar lembretes de estudo"
                         />
                       </div>
                       {notificationPrefs.study_enabled && (
                         <div className="mt-3 space-y-3">
                           <div>
-                            <span className="font-mono text-[11px] text-mathua-muted">Days</span>
+                            <span className="font-mono text-[11px] text-mathua-muted">Dias</span>
                             <div className="mt-1 flex flex-wrap gap-1.5">
                               {STUDY_DAYS.map(day => {
                                 const selected = notificationPrefs.study_days.split(',').includes(day.value)
@@ -725,7 +725,7 @@ export default function SettingsPage() {
                             </div>
                           </div>
                           <label className="flex items-center justify-between gap-4 min-w-0">
-                            <span className="font-mono text-xs text-mathua-secondary">Study time</span>
+                            <span className="font-mono text-xs text-mathua-secondary">Horário de estudo</span>
                             <input
                               type="time"
                               value={minuteToClock(notificationPrefs.study_time_min)}
@@ -741,18 +741,18 @@ export default function SettingsPage() {
                     <div className="border-t border-mathua-border pt-3 space-y-3">
                       <div className="flex items-center justify-between gap-4 min-w-0">
                         <div className="min-w-0">
-                          <span className="font-mono text-xs text-mathua-primary">Email</span>
-                          <p className="text-mathua-muted text-[11px] mt-0.5">Requires a verified email. Review reminders arrive at the time below.</p>
+                          <span className="font-mono text-xs text-mathua-primary">E-mail</span>
+                          <p className="text-mathua-muted text-[11px] mt-0.5">Exige um e-mail verificado. Os lembretes de revisão chegam no horário abaixo.</p>
                         </div>
                         <Switch
                           checked={notificationPrefs.email_enabled}
                           disabled={notificationPrefsBusy}
                           onCheckedChange={checked => patchNotificationPrefs({ email_enabled: checked })}
-                          aria-label="Toggle email notifications"
+                          aria-label="Alternar notificações por e-mail"
                         />
                       </div>
                       <label className="flex items-center justify-between gap-4 min-w-0">
-                        <span className="font-mono text-xs text-mathua-secondary">Review reminder time</span>
+                        <span className="font-mono text-xs text-mathua-secondary">Horário do lembrete de revisão</span>
                         <input
                           type="time"
                           value={minuteToClock(notificationPrefs.preferred_time_min)}
@@ -762,33 +762,33 @@ export default function SettingsPage() {
                         />
                       </label>
                       <label className="flex items-center justify-between gap-4 min-w-0">
-                        <span className="font-mono text-xs text-mathua-secondary">Email and push digest</span>
+                        <span className="font-mono text-xs text-mathua-secondary">Resumo por e-mail e push</span>
                         <select
                           value={notificationPrefs.digest || 'immediate'}
                           disabled={notificationPrefsBusy}
                           onChange={e => patchNotificationPrefs({ digest: e.target.value })}
                           className="bg-mathua-code border border-mathua-border h-9 px-2 font-mono text-xs text-mathua-primary disabled:opacity-50"
                         >
-                          <option value="immediate">Send each one</option>
-                          <option value="daily">One daily digest</option>
-                          <option value="weekly">One weekly digest</option>
+                          <option value="immediate">Enviar cada um</option>
+                          <option value="daily">Um resumo diário</option>
+                          <option value="weekly">Um resumo semanal</option>
                         </select>
                       </label>
                       <div className="flex flex-wrap items-center justify-between gap-3 min-w-0">
-                        <span className="font-mono text-xs text-mathua-secondary">Quiet hours</span>
+                        <span className="font-mono text-xs text-mathua-secondary">Horário de silêncio</span>
                         <div className="flex items-center gap-2">
                           <input
                             type="time"
-                            aria-label="Quiet hours start"
+                            aria-label="Início do horário de silêncio"
                             value={minuteToClock(notificationPrefs.quiet_start_min)}
                             disabled={notificationPrefsBusy}
                             onChange={e => patchNotificationPrefs({ quiet_start_min: clockToMinute(e.target.value) })}
                             className="bg-mathua-code border border-mathua-border h-9 px-2 font-mono text-xs text-mathua-primary disabled:opacity-50"
                           />
-                          <span className="font-mono text-[11px] text-mathua-muted">to</span>
+                          <span className="font-mono text-[11px] text-mathua-muted">até</span>
                           <input
                             type="time"
-                            aria-label="Quiet hours end"
+                            aria-label="Fim do horário de silêncio"
                             value={minuteToClock(notificationPrefs.quiet_end_min)}
                             disabled={notificationPrefsBusy}
                             onChange={e => patchNotificationPrefs({ quiet_end_min: clockToMinute(e.target.value) })}
@@ -797,7 +797,7 @@ export default function SettingsPage() {
                         </div>
                       </div>
                       <label className="block min-w-0">
-                        <span className="font-mono text-xs text-mathua-secondary">Timezone</span>
+                        <span className="font-mono text-xs text-mathua-secondary">Fuso horário</span>
                         <input
                           type="text"
                           value={notificationTimezoneDraft}
@@ -808,12 +808,12 @@ export default function SettingsPage() {
                               patchNotificationPrefs({ timezone: notificationTimezoneDraft.trim() })
                             }
                           }}
-                          placeholder="America/New_York"
+                          placeholder="America/Sao_Paulo"
                           className="mt-1 w-full bg-mathua-code border border-mathua-border h-9 px-3 font-mono text-xs text-mathua-primary focus:outline-none focus:border-mathua-blue disabled:opacity-50"
                         />
                       </label>
                       <label className="flex items-center justify-between gap-4 min-w-0">
-                        <span className="font-mono text-xs text-mathua-secondary">Pause notifications until</span>
+                        <span className="font-mono text-xs text-mathua-secondary">Pausar notificações até</span>
                         <input
                           type="date"
                           value={notificationPrefs.paused_until ? notificationPrefs.paused_until.slice(0, 10) : ''}
@@ -831,7 +831,7 @@ export default function SettingsPage() {
                           onClick={() => patchNotificationPrefs({ paused_until: null })}
                           className="font-mono text-[11px] text-mathua-muted underline underline-offset-2 hover:text-mathua-blue disabled:opacity-50"
                         >
-                          Resume notifications now
+                          Retomar notificações agora
                         </button>
                       )}
                     </div>
@@ -839,23 +839,23 @@ export default function SettingsPage() {
                     <div className="border-t border-mathua-border pt-3">
                       <div className="flex items-center justify-between gap-4 min-w-0">
                         <div className="min-w-0">
-                          <span className="font-mono text-xs text-mathua-primary">Browser push</span>
+                          <span className="font-mono text-xs text-mathua-primary">Push no navegador</span>
                           <p className="text-mathua-muted text-[11px] mt-0.5">
                             {pushSupported === false
-                              ? 'This browser cannot receive push messages.'
-                              : 'The same reminders on this device, even when Mathua is closed.'}
+                              ? 'Este navegador não suporta mensagens push.'
+                              : 'Os mesmos lembretes neste dispositivo, mesmo quando o Mathua estiver fechado.'}
                           </p>
                         </div>
                         <Switch
                           checked={notificationPrefs.push_enabled}
                           disabled={notificationPrefsBusy || pushSupported === false}
                           onCheckedChange={checked => void toggleBrowserPush(checked)}
-                          aria-label="Toggle browser push"
+                          aria-label="Alternar push no navegador"
                         />
                       </div>
                       {notificationPrefs.push_enabled && pushDevices.length === 0 && (
                         <p className="mt-3 font-mono text-[10px] text-mathua-muted">
-                          No device is registered for push on this account.
+                          Nenhum dispositivo está registrado para push nesta conta.
                         </p>
                       )}
                       {pushDevices.length > 0 && (
@@ -864,12 +864,12 @@ export default function SettingsPage() {
                             <li key={device.id} className="flex items-center justify-between gap-3 border border-mathua-border bg-mathua-code px-3 py-2">
                               <div className="min-w-0">
                                 <p className="font-mono text-[11px] text-mathua-primary truncate">
-                                  {device.user_agent || 'Unknown browser'}
+                                  {device.user_agent || 'Navegador desconhecido'}
                                 </p>
                                 <p className="font-mono text-[10px] text-mathua-muted">
-                                  Added {device.created_at.slice(0, 10)}
-                                  {device.last_success_at ? ` · Last used ${device.last_success_at.slice(0, 10)}` : ''}
-                                  {device.failures > 0 ? ` · ${device.failures} failed sends` : ''}
+                                  Adicionado em {device.created_at.slice(0, 10)}
+                                  {device.last_success_at ? ` · Último uso ${device.last_success_at.slice(0, 10)}` : ''}
+                                  {device.failures > 0 ? ` · ${device.failures} falhas de envio` : ''}
                                 </p>
                               </div>
                               <button
@@ -881,14 +881,14 @@ export default function SettingsPage() {
                                   revokePushDevice(device.id)
                                     .then(() => {
                                       setPushDevices(current => current.filter(row => row.id !== device.id))
-                                      setNotificationPrefsMsg('Device revoked.')
+                                      setNotificationPrefsMsg('Dispositivo revogado.')
                                     })
-                                    .catch(e => setNotificationPrefsMsg(e instanceof Error ? e.message : 'Could not revoke the device.'))
+                                    .catch(e => setNotificationPrefsMsg(e instanceof Error ? e.message : 'Não foi possível revogar o dispositivo.'))
                                     .finally(() => setRevokingDevice(''))
                                 }}
                                 className="shrink-0 border border-mathua-border px-2 h-8 font-mono text-[10px] uppercase tracking-wider text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue disabled:opacity-50"
                               >
-                                Revoke
+                                Revogar
                               </button>
                             </li>
                           ))}
@@ -903,9 +903,9 @@ export default function SettingsPage() {
               </div>
 
               <div className="border-t border-mathua-border pt-6 min-w-0">
-                <span id="leaderboard-privacy-label" className="font-mono text-sm text-mathua-primary">Leaderboard privacy</span>
+                <span id="leaderboard-privacy-label" className="font-mono text-sm text-mathua-primary">Privacidade no ranking</span>
                 <p id="leaderboard-privacy-help" className="text-mathua-muted text-xs mt-1">
-                  Anonymous gives you a random name on the public board. Turning leaderboards off also removes the leaderboard from navigation. You can turn them back on here at any time.
+                  O modo anônimo dá a você um nome aleatório no ranking público. Desativar os rankings também remove o ranking da navegação. Você pode reativá-los aqui a qualquer momento.
                 </p>
                 <div
                   role="group"
@@ -916,7 +916,7 @@ export default function SettingsPage() {
                   {LEADERBOARD_PRIVACY_CHOICES.map(choice => {
                     const selected = leaderboardPrivacy === choice.value
                     const isOffToggle = choice.value === 'hidden'
-                    const label = isOffToggle && selected ? 'Turn on leaderboards' : choice.label
+                    const label = isOffToggle && selected ? 'Ativar rankings' : choice.label
                     const nextValue = isOffToggle && selected ? 'named' : choice.value
                     return (
                       <button
@@ -939,9 +939,9 @@ export default function SettingsPage() {
 
               {friendsEnabled && (
                 <div className="border-t border-mathua-border pt-6 min-w-0">
-                  <span id="friends-visibility-label" className="font-mono text-sm text-mathua-primary">Friends</span>
+                  <span id="friends-visibility-label" className="font-mono text-sm text-mathua-primary">Amigos</span>
                   <p id="friends-visibility-help" className="text-mathua-muted text-xs mt-1">
-                    Friends see your name and a shared view of mastered concepts. Turning friends off hides you from their lists and stops new requests. Nothing about answers, attempts or weaknesses is shared either way.
+                    Amigos veem seu nome e uma visão compartilhada dos conceitos dominados. Desativar amigos oculta você das listas deles e interrompe novas solicitações. Nada sobre respostas, tentativas ou dificuldades é compartilhado em nenhum dos casos.
                   </p>
                   <div
                     role="group"
@@ -972,11 +972,11 @@ export default function SettingsPage() {
               )}
 
               <div className="border-t border-mathua-border pt-6 min-w-0">
-                <span className="font-mono text-sm text-mathua-primary">Profile</span>
+                <span className="font-mono text-sm text-mathua-primary">Perfil</span>
                 <p className="text-mathua-muted text-xs mt-1">
-                  Your display name and profile picture. Username stays the same.
+                  Seu nome de exibição e foto de perfil. O nome de usuário permanece o mesmo.
                 </p>
-                <label htmlFor="display-name" className="font-mono text-[11px] uppercase text-mathua-muted mt-4 block">Display name</label>
+                <label htmlFor="display-name" className="font-mono text-[11px] uppercase text-mathua-muted mt-4 block">Nome de exibição</label>
                 <form onSubmit={e => { e.preventDefault(); handleSaveName() }} className="flex flex-col sm:flex-row gap-2 mt-2">
                   <Input
                     id="display-name"
@@ -984,7 +984,7 @@ export default function SettingsPage() {
                     value={displayName}
                     maxLength={50}
                     onChange={(e) => setDisplayName(e.target.value)}
-                    placeholder="Your name"
+                    placeholder="Seu nome"
                     enterKeyHint="done"
                     className="flex-1 h-14"
                   />
@@ -993,34 +993,34 @@ export default function SettingsPage() {
                     disabled={nameBusy}
                     className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none px-4 h-10 text-xs font-mono disabled:opacity-50 shrink-0 inline-flex items-center gap-2"
                   >
-                    {nameBusy ? (<><Loading inline size={11} /> Saving…</>) : 'Save profile'}
+                    {nameBusy ? (<><Loading inline size={11} /> Salvando…</>) : 'Salvar perfil'}
                   </button>
                 </form>
                 {nameMsg && <p className="font-mono text-[11px] text-mathua-secondary mt-2">{nameMsg}</p>}
 
-                <label htmlFor="recovery-email" className="font-mono text-[11px] uppercase text-mathua-muted mt-4 block">Recovery email (optional)</label>
-                <p className="text-mathua-muted text-xs mt-1">Used only for password reset. Empty clears it.</p>
+                <label htmlFor="recovery-email" className="font-mono text-[11px] uppercase text-mathua-muted mt-4 block">E-mail de recuperação (opcional)</label>
+                <p className="text-mathua-muted text-xs mt-1">Usado apenas para redefinição de senha. Deixar vazio limpa o campo.</p>
                 <div className="flex flex-col sm:flex-row gap-2 mt-2">
                   <Input
                     id="recovery-email"
                     type="email"
                     value={recoveryEmail}
                     onChange={(e) => setRecoveryEmail(e.target.value)}
-                    placeholder="you@example.com"
+                    placeholder="voce@exemplo.com"
                     autoComplete="email"
                     className="flex-1 h-14"
                   />
                 </div>
                 {userEmail !== '' && !userEmailVerified && (
                   <div className="mt-2 flex flex-wrap items-center gap-2">
-                    <span className="font-mono text-[11px] text-mathua-muted">Email unverified: logins won’t merge until you verify.</span>
+                    <span className="font-mono text-[11px] text-mathua-muted">E-mail não verificado: os logins não serão unidos até você verificar.</span>
                     <button
                       type="button"
                       onClick={handleVerifyEmail}
                       disabled={verifyBusy}
                       className="border border-mathua-border text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue rounded-none px-3 h-8 text-[11px] font-mono disabled:opacity-50"
                     >
-                      {verifyBusy ? 'Sending…' : 'Verify email'}
+                      {verifyBusy ? 'Enviando…' : 'Verificar e-mail'}
                     </button>
                   </div>
                 )}
@@ -1029,21 +1029,21 @@ export default function SettingsPage() {
                 <div className="flex items-center gap-4 mt-6">
                   <Avatar
                     seed={gridSeed}
-                    name={displayName || 'You'}
+                    name={displayName || 'Você'}
                     size={56}
                     url={pendingDice ? dicebearUrl(pendingDice.style, pendingDice.seed) : currentPhotoUrl ?? (currentDice ? dicebearUrl(currentDice.style as DicebearPick['style'], currentDice.seed) : undefined)}
                   />
                   <div className="min-w-0">
-                    <p className="font-mono text-[11px] uppercase text-mathua-muted">Current picture</p>
+                    <p className="font-mono text-[11px] uppercase text-mathua-muted">Imagem atual</p>
                     <p className="text-mathua-muted text-xs mt-1 break-words">
                       {pendingDice
-                        ? 'New preview, not saved yet.'
-                        : settings.avatar_custom ? 'Your uploaded photo.' : currentDice ? 'Your DiceBear character.' : 'Automatic, pick a character or upload a photo.'}
+                        ? 'Nova prévia, ainda não salva.'
+                        : settings.avatar_custom ? 'Sua foto enviada.' : currentDice ? 'Seu personagem DiceBear.' : 'Automático; escolha um personagem ou envie uma foto.'}
                     </p>
                   </div>
                 </div>
 
-                <p className="font-mono text-[11px] uppercase text-mathua-muted mt-6 mb-2">Pick a character</p>
+                <p className="font-mono text-[11px] uppercase text-mathua-muted mt-6 mb-2">Escolha um personagem</p>
                 <div className="grid grid-cols-4 sm:grid-cols-6 gap-2">
                   {DICEBEAR_STYLES.map((style) => {
                     const shown = pendingDice ?? currentDice
@@ -1054,11 +1054,11 @@ export default function SettingsPage() {
                         key={style}
                         onClick={() => handlePickStyle(style)}
                         title={style}
-                        aria-label={`Pick ${style} character`}
+                        aria-label={`Escolher personagem ${style}`}
                         className={`p-1 border rounded-none transition-colors bg-mathua-code ${selected ? 'border-mathua-blue' : 'border-transparent hover:border-mathua-border'}`}
                       >
                         {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img src={dicebearUrl(style, gridSeed)} alt={`${style} avatar character`} width={64} height={64} loading="lazy" className="w-full h-auto" />
+                        <img src={dicebearUrl(style, gridSeed)} alt={`Avatar ${style}`} width={64} height={64} loading="lazy" className="w-full h-auto" />
                       </button>
                     )
                   })}
@@ -1070,7 +1070,7 @@ export default function SettingsPage() {
                     className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none px-4 h-9 text-xs font-mono inline-flex items-center gap-2"
                   >
                     <Dices className="size-4" aria-hidden />
-                    Surprise me
+                    Surpreenda-me
                   </button>
                   <button
                     type="button"
@@ -1078,14 +1078,14 @@ export default function SettingsPage() {
                     disabled={!pendingDiffers || imageBusy}
                     className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none px-4 h-9 text-xs font-mono disabled:opacity-50 inline-flex items-center gap-2"
                   >
-                    {imageBusy ? (<><Loading inline size={11} /> Saving…</>) : 'Save image'}
+                    {imageBusy ? (<><Loading inline size={11} /> Salvando…</>) : 'Salvar imagem'}
                   </button>
                   <label className="border border-mathua-border text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue rounded-none px-4 h-9 text-xs font-mono inline-flex items-center gap-2 cursor-pointer focus-within:border-mathua-blue focus-within:text-mathua-blue">
-                    {photoBusy ? (<><Loading inline size={11} /> Uploading…</>) : 'Upload photo'}
+                    {photoBusy ? (<><Loading inline size={11} /> Enviando…</>) : 'Enviar foto'}
                     <input
                       type="file"
                       accept="image/png,image/jpeg,image/gif,image/webp"
-                      aria-label="Upload profile photo"
+                      aria-label="Enviar foto de perfil"
                       aria-describedby="photo-limits"
                       className="hidden"
                       disabled={photoBusy}
@@ -1099,39 +1099,39 @@ export default function SettingsPage() {
                       disabled={photoBusy}
                       className="border border-mathua-border text-mathua-secondary hover:border-mathua-red hover:text-mathua-red rounded-none px-4 h-9 text-xs font-mono disabled:opacity-50"
                     >
-                      Remove photo
+                      Remover foto
                     </button>
                   )}
                 </div>
                 {photoMsg && <p className="font-mono text-[11px] text-mathua-secondary mt-2">{photoMsg}</p>}
                 {imageMsg && <p className="font-mono text-[11px] text-mathua-secondary mt-2">{imageMsg}</p>}
                 <p id="photo-limits" className="text-mathua-muted text-[11px] mt-3">
-                  Characters by <a href="https://www.dicebear.com" target="_blank" rel="noreferrer" className="text-mathua-blue hover:text-mathua-blue-hover">DiceBear</a>. Photos up to 512KB.
+                  Personagens por <a href="https://www.dicebear.com" target="_blank" rel="noreferrer" className="text-mathua-blue hover:text-mathua-blue-hover">DiceBear</a>. Fotos de até 512 KB.
                 </p>
               </div>
 
               <div className="border-t border-mathua-border pt-6 min-w-0">
-                <span className="font-mono text-sm text-mathua-primary">Change password</span>
+                <span className="font-mono text-sm text-mathua-primary">Alterar senha</span>
                 <p className="text-mathua-muted text-xs mt-1">
-                  Needs your current password. Forgot it? Sign out and use “Forgot password?” on the login page.
+                  Exige sua senha atual. Esqueceu? Saia e use “Esqueci minha senha?” na página de login.
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-3">
                   <input
                     type="password"
                     value={cpCurrent}
                     onChange={(e) => setCpCurrent(e.target.value)}
-                    placeholder="Current password"
+                    placeholder="Senha atual"
                     autoComplete="current-password"
-                    aria-label="Current password"
+                    aria-label="Senha atual"
                     className="min-w-0 bg-mathua-code border border-mathua-border rounded-none h-10 px-3 font-mono text-sm text-mathua-primary placeholder:text-mathua-muted focus:outline-none focus:border-mathua-blue"
                   />
                   <input
                     type="password"
                     value={cpNew}
                     onChange={(e) => setCpNew(e.target.value)}
-                    placeholder="New password"
+                    placeholder="Nova senha"
                     autoComplete="new-password"
-                    aria-label="New password"
+                    aria-label="Nova senha"
                     className="min-w-0 bg-mathua-code border border-mathua-border rounded-none h-10 px-3 font-mono text-sm text-mathua-primary placeholder:text-mathua-muted focus:outline-none focus:border-mathua-blue"
                   />
                 </div>
@@ -1141,15 +1141,15 @@ export default function SettingsPage() {
                   disabled={cpBusy}
                   className="mt-3 border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none px-4 h-10 text-xs font-mono disabled:opacity-50 inline-flex items-center gap-2"
                 >
-                  {cpBusy ? (<><Loading inline size={11} /> Saving…</>) : 'Change password'}
+                  {cpBusy ? (<><Loading inline size={11} /> Salvando…</>) : 'Alterar senha'}
                 </button>
                 {cpMsg && <p className="font-mono text-[11px] text-mathua-secondary mt-2">{cpMsg}</p>}
               </div>
 
               <div className="border-t border-mathua-border pt-6 min-w-0">
-                <span className="font-mono text-sm text-mathua-primary">Connected accounts</span>
+                <span className="font-mono text-sm text-mathua-primary">Contas conectadas</span>
                 <p className="text-mathua-muted text-xs mt-1">
-                  Sign in with any of these: verified emails merge into this account, never a new one.
+                  Entre com qualquer uma delas: e-mails verificados são unidos a esta conta, nunca a uma nova.
                 </p>
                 <div className="mt-3 space-y-2">
                   {identities.map(id => (
@@ -1164,7 +1164,7 @@ export default function SettingsPage() {
                         disabled={idBusy}
                         className="shrink-0 font-mono text-[11px] text-mathua-muted hover:text-mathua-red disabled:opacity-50"
                       >
-                        Disconnect
+                        Desconectar
                       </button>
                     </div>
                   ))}
@@ -1176,18 +1176,18 @@ export default function SettingsPage() {
                       disabled={idBusy}
                       className="w-full border border-mathua-border text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue rounded-none px-4 h-10 text-xs font-mono disabled:opacity-50"
                     >
-                      Connect {OAUTH_LABELS[p]}
+                      Conectar {OAUTH_LABELS[p]}
                     </button>
                   ])}
                   {providers.length === 0 && (
-                    <p className="font-mono text-[11px] text-mathua-muted">No external login services configured on this server.</p>
+                    <p className="font-mono text-[11px] text-mathua-muted">Nenhum serviço de login externo configurado neste servidor.</p>
                   )}
                 </div>
                 {idMsg && <p className="font-mono text-[11px] text-mathua-secondary mt-2">{idMsg}</p>}
               </div>
 
               <div className="border-t border-mathua-border pt-6 min-w-0">
-                <span className="font-mono text-sm text-mathua-primary">Share with parent / teacher</span>
+                <span className="font-mono text-sm text-mathua-primary">Compartilhar com responsável / professor</span>
                 <p className="text-mathua-muted text-xs mt-1">
                   Generate a read-only link to this student&apos;s progress, activity and weak spots.
                 </p>
@@ -1196,7 +1196,7 @@ export default function SettingsPage() {
                     <input
                       readOnly
                       value={shareUrl}
-                      aria-label="Share link"
+                      aria-label="Link de compartilhamento"
                       onFocus={e => e.currentTarget.select()}
                       className="w-full bg-mathua-code border border-mathua-border rounded-none h-10 px-3 font-mono text-xs text-mathua-primary focus:outline-none focus:border-mathua-blue min-w-0"
                     />
@@ -1211,7 +1211,7 @@ export default function SettingsPage() {
                         }}
                         className="border border-mathua-border text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue rounded-none px-4 h-9 text-xs font-mono"
                       >
-                        {copied ? 'Copied!' : 'Copy link'}
+                        {copied ? 'Copiado!' : 'Copiar link'}
                       </button>
                       <button
                         type="button"
@@ -1219,7 +1219,7 @@ export default function SettingsPage() {
                         disabled={shareBusy}
                         className="border border-mathua-red text-mathua-red hover:bg-mathua-red hover:text-white rounded-none px-4 h-9 text-xs font-mono disabled:opacity-50"
                       >
-                        Disable share
+                        Desativar compartilhamento
                       </button>
                     </div>
                   </div>
@@ -1230,7 +1230,7 @@ export default function SettingsPage() {
                     disabled={shareBusy}
                     className="mt-3 border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none px-4 h-9 text-xs font-mono disabled:opacity-50"
                   >
-                    {shareBusy ? 'Generating…' : 'Enable share link'}
+                    {shareBusy ? 'Gerando…' : 'Ativar link de compartilhamento'}
                   </button>
                 )}
               </div>
@@ -1238,7 +1238,7 @@ export default function SettingsPage() {
 
             {saved && (
               <p className="text-mathua-green text-xs text-center mt-4 font-mono">
-                Settings saved.
+                Configurações salvas.
               </p>
             )}
             {saveError && (

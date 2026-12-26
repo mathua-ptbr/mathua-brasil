@@ -8,6 +8,7 @@ import XPAdjustmentNote from '../../components/XPAdjustmentNote'
 import XPTaskSummary from '../../components/XPTaskSummary'
 import { MathAnswerInput, type MathFocusHandle } from '../../components/math/MathInput'
 import { formatForQuestion } from '../../lib/answerFormat'
+import { formatBrazilianDisplay } from '../../components/math/plainAnswer'
 import { stemWithoutChoices } from '../../lib/choices'
 import {
   finalizeTimedQuiz,
@@ -170,7 +171,7 @@ export default function TimedQuizHost() {
     try {
       finish(await getTimedQuizResult(summary.latest.run_id))
     } catch {
-      setError('The last timed quiz result could not be loaded.')
+      setError('Não foi possível carregar o último resultado do quiz cronometrado.')
     } finally {
       setBusy(false)
     }
@@ -263,9 +264,9 @@ export default function TimedQuizHost() {
         <div className="border border-mathua-border rounded-none p-5 mb-6">
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
             <Stat label="Corretas" value={`${result.correct_count}/${result.question_count}`} />
-            <Stat label="Unanswered" value={String(result.unanswered_count)} />
-            <Stat label="XP earned" value={`+${result.xp_earned}`} />
-            <Stat label="Score" value={`${result.score_percent}%`} />
+            <Stat label="Sem resposta" value={String(result.unanswered_count)} />
+            <Stat label="XP ganho" value={`+${result.xp_earned}`} />
+            <Stat label="Aproveitamento" value={`${result.score_percent}%`} />
           </div>
         </div>
 
@@ -289,7 +290,7 @@ export default function TimedQuizHost() {
               <KatexContent className="text-mathua-primary text-sm whitespace-pre-wrap break-words">{stemWithoutChoices(item.question)}</KatexContent>
               {item.status !== 'skipped' && (
                 <p className="mt-2 font-mono text-xs text-mathua-secondary">
-                  Your answer: {item.answer || 'None'} · Expected: {item.expected_answer}
+                  Sua resposta: {item.answer ? formatBrazilianDisplay(item.answer) : 'Nenhuma'} · Esperada: {item.expected_answer}
                 </p>
               )}
               {item.explanation && (
@@ -332,7 +333,7 @@ export default function TimedQuizHost() {
     return (
       <div className="max-w-2xl mx-auto min-w-0">
         <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
-          <SectionHeader label={`Timed question ${index + 1} of ${session.items.length}`} title={item.concept_name} />
+          <SectionHeader label={`Questão cronometrada ${index + 1} de ${session.items.length}`} title={item.concept_name} />
           <span className={`font-mono text-sm tabular-nums ${remaining <= 60_000 ? 'text-mathua-red' : 'text-mathua-secondary'}`}>
             {formatRemaining(remaining)}
           </span>
@@ -364,7 +365,7 @@ export default function TimedQuizHost() {
                   inputMode={answerFormat.inputMode}
                   enterKeyHint="go"
                   autoComplete="off"
-                  placeholder="Your answer..."
+                  placeholder="Sua resposta..."
                   disabled={busy}
                   className="flex-1 min-w-0 border border-mathua-border rounded-none bg-mathua-bg px-3 py-2 font-mono text-sm text-mathua-primary focus:border-mathua-blue focus:outline-none disabled:opacity-50"
                 />
@@ -377,7 +378,7 @@ export default function TimedQuizHost() {
                   gradingType={item.grading_type}
                   conceptId={item.concept_id}
                   disabled={busy}
-                  placeholder="Your answer..."
+                  placeholder="Sua resposta..."
                   inputMode={answerFormat.inputMode}
                   focusRef={mathFocusRef}
                   className="flex-1 min-w-0"
@@ -411,7 +412,7 @@ export default function TimedQuizHost() {
               <p className="font-mono text-[11px] text-mathua-muted">{answerFormat.hint}</p>
               <div className="flex gap-3">
                 <button type="button" onClick={() => void submit(true)} disabled={busy} className="font-mono text-[11px] text-mathua-muted hover:text-mathua-red underline underline-offset-2">
-                  I don&apos;t know
+                  Não sei
                 </button>
                 <button type="button" onClick={() => void skip()} disabled={busy} className="font-mono text-[11px] text-mathua-muted hover:text-mathua-blue underline underline-offset-2">
                   Pular
@@ -430,7 +431,7 @@ export default function TimedQuizHost() {
       <SectionHeader label="Quiz cronometrado" title="Meça sua fluência com tempo limitado" />
       <div className="border border-mathua-border rounded-none p-5">
         <p className="text-mathua-secondary text-sm mb-4">
-          A timed quiz samples concepts you have already studied. It uses the same grading and XP rules as practice, but it never moves your spaced-review schedule.
+          Um quiz cronometrado seleciona conceitos que você já estudou. Ele usa as mesmas regras de correção e XP da prática, mas nunca altera seu cronograma de revisão espaçada.
         </p>
         {summary && (
           <div className="grid grid-cols-2 gap-4 mb-5">
@@ -440,7 +441,7 @@ export default function TimedQuizHost() {
         )}
         {summary?.active && (
           <button type="button" onClick={() => void start()} disabled={busy} className="w-full border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-11 px-6 text-sm mb-3">
-            Resume timed quiz
+            Retomar quiz cronometrado
           </button>
         )}
         {!summary?.active && summary?.due && (
@@ -450,12 +451,12 @@ export default function TimedQuizHost() {
         )}
         {!summary?.active && summary && !summary.due && (
           <p className="font-mono text-xs text-mathua-muted mb-3">
-            Earn {Math.max(0, summary.gate_xp - summary.eligible_xp)} more eligible XP to unlock the next timed quiz.
+            Ganhe mais {Math.max(0, summary.gate_xp - summary.eligible_xp)} XP elegível para liberar o próximo quiz cronometrado.
           </p>
         )}
         {summary?.latest && (
           <button type="button" onClick={() => void viewLatest()} disabled={busy} className="w-full border border-mathua-border text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue rounded-none h-11 px-6 text-sm">
-            View last result ({summary.latest.correct_count}/{summary.latest.question_count})
+            Ver último resultado ({summary.latest.correct_count}/{summary.latest.question_count})
           </button>
         )}
         {error && <p className="mt-3 text-mathua-red text-sm font-mono">{error}</p>}

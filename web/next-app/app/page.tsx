@@ -21,7 +21,6 @@ const LINKS = [
   { label: 'Learn', href: '/learn' },
   { label: 'How it works', href: '/how-it-works' },
   { label: 'Docs', href: '/docs' },
-  { label: 'Note', href: '/note' },
   { label: 'Leaderboard', href: '/leaderboard' },
   { label: 'Login', href: '/login' },
 ]

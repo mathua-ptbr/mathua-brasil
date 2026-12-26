@@ -14,5 +14,5 @@
 <text x="85" y="145" font-size="14" font-family="serif" fill="#2980b9" text-anchor="end">b</text>
 <path d="M 75.0 240.0 A 25 25 0 0 0 59.701425001453316 263.0408843784516" fill="none" stroke="#BABABA" stroke-width="1.5"/>
 <text x="85" y="272.64906125414194" font-size="13" font-family="serif" fill="#636363">γ</text>
-<text x="190" y="285" font-size="12" font-family="serif" fill="#333333" text-anchor="middle">Law of Cosines: c² = a² + b² - 2ab·cos(γ)</text>
+<text x="190" y="285" font-size="12" font-family="serif" fill="#333333" text-anchor="middle">Lei dos Cossenos: c² = a² + b² - 2ab·cos(γ)</text>
 </svg>

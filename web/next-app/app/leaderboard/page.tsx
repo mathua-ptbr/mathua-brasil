@@ -72,27 +72,27 @@ function PositionStrip({
   if (me.guest) {
     return (
       <p className="mb-4 text-sm text-mathua-secondary">
-        You are browsing as a guest.{' '}
+        Você está navegando como visitante.{' '}
         <Link href="/login" className="text-mathua-blue hover:underline">
-          Sign in
+          Entre
         </Link>{' '}
-        to compete on the board.
+        para competir na classificação.
       </p>
     )
   }
   if (!me.eligible || me.rank === 0) {
     const period =
-      view === 'weekly' ? (final ? ' that week' : ' this week') : view === 'monthly' ? (final ? ' that month' : ' this month') : ''
+      view === 'weekly' ? (final ? ' naquela semana' : ' nesta semana') : view === 'monthly' ? (final ? ' naquele mês' : ' neste mês') : ''
     return (
       <p className="mb-4 text-sm text-mathua-secondary">
-        You have no place yet{period}. Answer one question and your XP puts you on the board.
+        Você ainda não tem posição{period}. Responda a uma questão para entrar na classificação com seu XP.
       </p>
     )
   }
   if (me.in_page) return null
   return (
     <p className="mb-4 border border-mathua-border bg-mathua-blue-faint px-3 py-2 font-mono text-xs text-mathua-primary">
-      Your position: <span className="text-mathua-blue">#{me.rank}</span> with {me.xp} XP
+      Sua posição: <span className="text-mathua-blue">#{me.rank}</span> com {me.xp.toLocaleString('pt-BR')} XP
     </p>
   )
 }
@@ -111,7 +111,7 @@ function PageControls({
   return (
     <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
       <p className="font-mono text-[11px] text-mathua-muted" aria-live="polite">
-        {board.total === 0 ? 'No learners' : `${start}–${end} of ${board.total}`}
+        {board.total === 0 ? 'Nenhum estudante' : `${start}–${end} de ${board.total.toLocaleString('pt-BR')}`}
       </p>
       <div className="flex items-center gap-2">
         <Button
@@ -121,10 +121,10 @@ function PageControls({
           disabled={busy || board.page <= 1}
           className="h-8 rounded-none border-mathua-border font-mono text-xs"
         >
-          Previous
+          Anterior
         </Button>
         <span className="font-mono text-[11px] text-mathua-muted">
-          Page {board.page} of {Math.max(board.total_pages, 1)}
+          Página {board.page} de {Math.max(board.total_pages, 1)}
         </span>
         <Button
           type="button"
@@ -133,7 +133,7 @@ function PageControls({
           disabled={busy || board.page >= board.total_pages}
           className="h-8 rounded-none border-mathua-border font-mono text-xs"
         >
-          Next
+          Próxima
         </Button>
       </div>
     </div>
@@ -145,7 +145,7 @@ function LeaderboardFallback() {
     <AppShell>
       <div className="mx-auto max-w-container px-4 pb-[calc(80px+env(safe-area-inset-bottom))] sm:px-6 lg:pb-0">
         <section className="pt-8">
-          <SectionHeader label="Competition" title="Leaderboard" />
+          <SectionHeader label="Competição" title="Classificação" />
         </section>
       </div>
       <Footer />
@@ -298,16 +298,16 @@ function LeaderboardPageInner() {
                 }}
                 className="text-sm text-mathua-secondary hover:text-mathua-blue"
               >
-                ← Back
+                ← Voltar
               </button>
             </span>
-            <SectionHeader label="Competition" title="Leaderboard" />
+            <SectionHeader label="Competição" title="Classificação" />
             <div className="mx-auto mt-6 max-w-[560px] border border-mathua-border bg-mathua-surface p-6 text-center">
-              <p className="font-mono text-sm text-mathua-primary">Leaderboards are turned off</p>
+              <p className="font-mono text-sm text-mathua-primary">A classificação está desativada</p>
               <p className="mt-2 text-sm text-mathua-secondary">
-                You are anonymous on the public ranking, so your name never appears on it. Change this in{' '}
+                Você está anônimo no ranking público, portanto seu nome nunca aparece nele. Altere isso em{' '}
                 <Link href="/settings" className="text-mathua-blue hover:underline">
-                  Settings
+                  Configurações
                 </Link>
                 .
               </p>
@@ -320,10 +320,10 @@ function LeaderboardPageInner() {
   }
 
   const tabs: { id: Tab; label: string }[] = [
-    { id: 'weekly', label: 'Week' },
-    ...(showMonth ? [{ id: 'monthly' as const, label: 'Month' }] : []),
-    { id: 'all_time', label: 'All time' },
-    { id: 'league', label: 'My league' },
+    { id: 'weekly', label: 'Semana' },
+    ...(showMonth ? [{ id: 'monthly' as const, label: 'Mês' }] : []),
+    { id: 'all_time', label: 'Geral' },
+    { id: 'league', label: 'Minha liga' },
   ]
 
   const atEarliest =
@@ -345,16 +345,16 @@ function LeaderboardPageInner() {
               }}
               className="text-sm text-mathua-secondary hover:text-mathua-blue"
             >
-              ← Back
+              ← Voltar
             </button>
           </span>
 
-          <SectionHeader label="Competition" title="Leaderboard" />
+          <SectionHeader label="Competição" title="Classificação" />
 
           <p className="mx-auto mb-6 mt-4 max-w-[560px] px-2 text-center text-sm text-mathua-secondary">
-            XP comes from answered questions, not from time spent. Weeks run Monday 00:00 to Monday
-            00:00 UTC and months are calendar months in UTC. The current board is live; a closed
-            period stays fixed.
+            O XP vem das questões respondidas, não do tempo gasto. As semanas vão de segunda 00:00 a segunda
+            00:00 UTC e os meses seguem o calendário em UTC. O quadro atual é ao vivo; um período
+            encerrado permanece fixo.
           </p>
 
           <div className="mb-5 flex flex-wrap items-center justify-center gap-2">
@@ -371,7 +371,7 @@ function LeaderboardPageInner() {
                   }}
                   prevDisabled={atEarliest}
                   nextDisabled={!board?.final}
-                  label="week"
+                  label="semana"
                 />
                 <WeekPicker
                   value={weekValue}
@@ -384,12 +384,12 @@ function LeaderboardPageInner() {
                 />
                 {board && !board.final && (
                   <span className="border border-mathua-border bg-mathua-surface px-3 py-2 font-mono text-[10px] uppercase text-mathua-muted">
-                    Resets in <span className="text-mathua-blue">{countdown}</span>
+                    Reinicia em <span className="text-mathua-blue">{countdown}</span>
                   </span>
                 )}
                 {board?.final && (
                   <span className="border border-mathua-border bg-mathua-surface px-3 py-2 font-mono text-[10px] uppercase text-mathua-muted">
-                    Final
+                    Encerrado
                   </span>
                 )}
               </>
@@ -407,7 +407,7 @@ function LeaderboardPageInner() {
                   }}
                   prevDisabled={atEarliest}
                   nextDisabled={!board?.final}
-                  label="month"
+                  label="mês"
                 />
                 <MonthPicker
                   value={monthValue}
@@ -420,11 +420,11 @@ function LeaderboardPageInner() {
                 />
                 {board?.final ? (
                   <span className="border border-mathua-border bg-mathua-surface px-3 py-2 font-mono text-[10px] uppercase text-mathua-muted">
-                    Final
+                    Encerrado
                   </span>
                 ) : (
                   <span className="border border-mathua-border bg-mathua-surface px-3 py-2 font-mono text-[10px] uppercase text-mathua-muted">
-                    Live
+                    Ao vivo
                   </span>
                 )}
               </>
@@ -457,9 +457,9 @@ function LeaderboardPageInner() {
             <>
               {failed && (
                 <p className="py-8 text-center text-sm text-mathua-muted">
-                  Could not load this board.{' '}
+                  Não foi possível carregar esta classificação.{' '}
                   <Button type="button" variant="link" onClick={retry} className="h-auto p-0 font-mono text-xs">
-                    Retry
+                    Tentar novamente
                   </Button>
                 </p>
               )}
@@ -470,14 +470,14 @@ function LeaderboardPageInner() {
                       entries={board.entries}
                       score={
                         view === 'all_time'
-                          ? 'lifetime'
+                          ? 'total'
                           : view === 'weekly'
                             ? board?.final
-                              ? 'that week'
-                              : 'this week'
+                              ? 'naquela semana'
+                              : 'nesta semana'
                             : board?.final
-                              ? 'that month'
-                              : 'this month'
+                              ? 'naquele mês'
+                              : 'neste mês'
                       }
                     />
                   )}
@@ -485,15 +485,15 @@ function LeaderboardPageInner() {
                   {!loading && board && board.entries.length === 0 && (
                     <p className="px-2 py-8 text-center text-sm text-mathua-muted">
                       {board.final
-                        ? 'No one scored in this period.'
+                        ? 'Ninguém pontuou neste período.'
                         : view === 'weekly'
-                          ? 'No one has earned XP this week yet. Answer a question and the board starts with you.'
+                          ? 'Ninguém ganhou XP nesta semana ainda. Responda a uma questão para estrear a tabela.'
                           : view === 'monthly'
-                            ? 'No one has earned XP this month yet. Answer a question and the board starts with you.'
-                            : 'No learner has earned XP yet. The first answer puts the first name here.'}{' '}
+                            ? 'Ninguém ganhou XP neste mês ainda. Responda a uma questão para estrear a tabela.'
+                            : 'Nenhum estudante ganhou XP ainda. A primeira resposta coloca o primeiro nome aqui.'}{' '}
                       {!board.final && (
                         <Link href="/learn" className="text-mathua-blue hover:underline">
-                          Start learning
+                          Começar a aprender
                         </Link>
                       )}
                     </p>
@@ -503,7 +503,7 @@ function LeaderboardPageInner() {
                       board={board}
                       view={view}
                       loading={loading}
-                      caption={`${periodLabel(view, board?.period_start)} XP standings`}
+                      caption={`Classificação de XP: ${periodLabel(view, board?.period_start)}`}
                     />
                   )}
                   {!loading && board && board.entries.length > 0 && (
@@ -518,9 +518,9 @@ function LeaderboardPageInner() {
             <>
               {failed && (
                 <p className="py-8 text-center text-sm text-mathua-muted">
-                  Could not load your league.{' '}
+                  Não foi possível carregar sua liga.{' '}
                   <Button type="button" variant="link" onClick={retry} className="h-auto p-0 font-mono text-xs">
-                    Retry
+                    Tentar novamente
                   </Button>
                 </p>
               )}

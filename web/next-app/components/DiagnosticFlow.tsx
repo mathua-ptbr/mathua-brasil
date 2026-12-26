@@ -117,12 +117,12 @@ export default function DiagnosticFlow() {
 
   const initialNodes: Node[] = [
     { id: 'start', type: 'startNode', position: { x: CX - 14, y: yStart }, data: { label: '' } },
-    { id: 'cover', type: 'decisionNode', position: { x: midX, y: yCover }, data: { label: 'Build covering set\nroots + evenly spaced\ntarget 30 concepts' } },
-    { id: 'pick', type: 'processNode', position: { x: midX, y: yPick }, data: { label: 'Pick highest\ninformation gain' } },
-    { id: 'question', type: 'processNode', position: { x: midX, y: yQuestion }, data: { label: 'Ask one question\nrecord evidence' } },
-    { id: 'propagate', type: 'processNode', position: { x: midX, y: yPropagate }, data: { label: 'Propagate evidence\n±0.3 to neighbours' } },
-    { id: 'stop', type: 'decisionNode', position: { x: midX, y: yStop }, data: { label: 'Cover done AND\nasked ≥ 25,\nor asked ≥ 45' } },
-    { id: 'frontier', type: 'terminalNode', position: { x: midX, y: yFrontier }, data: { label: 'FRONTIER AT\nLARGEST BELIEF DROP' } },
+    { id: 'cover', type: 'decisionNode', position: { x: midX, y: yCover }, data: { label: 'Montar conjunto de cobertura\nraízes + espaçamento regular\nmeta: 30 conceitos' } },
+    { id: 'pick', type: 'processNode', position: { x: midX, y: yPick }, data: { label: 'Escolher maior\nganho de informação' } },
+    { id: 'question', type: 'processNode', position: { x: midX, y: yQuestion }, data: { label: 'Fazer uma questão\nregistrar evidência' } },
+    { id: 'propagate', type: 'processNode', position: { x: midX, y: yPropagate }, data: { label: 'Propagar evidência\n±0,3 aos vizinhos' } },
+    { id: 'stop', type: 'decisionNode', position: { x: midX, y: yStop }, data: { label: 'Cobertura concluída E\nperguntas ≥ 25,\nou perguntas ≥ 45' } },
+    { id: 'frontier', type: 'terminalNode', position: { x: midX, y: yFrontier }, data: { label: 'FRONTEIRA NA MAIOR\nQUEDA DE CRENÇA' } },
   ]
 
   const [nodes, , onNodesChange] = useNodesState(initialNodes)
@@ -139,13 +139,13 @@ export default function DiagnosticFlow() {
       { id: 'e-propagate-stop', source: 'propagate', target: 'stop', style: edgeStyle(c.borderStrong) },
       {
         id: 'e-stop-frontier', source: 'stop', target: 'frontier',
-        label: 'Yes', animated: true,
+        label: 'Sim', animated: true,
         labelStyle: labelStyle(c.accentGreen),
         style: edgeStyle(c.accentGreen),
       },
       {
         id: 'e-stop-pick', source: 'stop', target: 'pick',
-        label: 'No',
+        label: 'Não',
         labelStyle: labelStyle(c.accentBlue),
         style: { ...edgeStyle(c.accentBlue), strokeDasharray: '5 5' },
         type: 'smoothstep',

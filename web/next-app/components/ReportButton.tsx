@@ -26,11 +26,11 @@ interface ReportButtonProps {
 }
 
 const REASONS: { value: ReportReason; label: string }[] = [
-  { value: 'wrong_answer', label: 'Wrong answer' },
-  { value: 'bad_explanation', label: 'Bad explanation' },
-  { value: 'unclear', label: 'Unclear / confusing' },
-  { value: 'formatting', label: 'Formatting / math rendering' },
-  { value: 'other', label: 'Other' },
+  { value: 'wrong_answer', label: 'Resposta incorreta' },
+  { value: 'bad_explanation', label: 'Explicação ruim' },
+  { value: 'unclear', label: 'Confuso / pouco claro' },
+  { value: 'formatting', label: 'Formatação / exibição matemática' },
+  { value: 'other', label: 'Outro' },
 ]
 
 export default function ReportButton(props: ReportButtonProps) {
@@ -79,7 +79,7 @@ export default function ReportButton(props: ReportButtonProps) {
       setSent(true)
       setOpen(false)
     } catch (e) {
-      setError(e instanceof Error ? e.message : 'Could not send report')
+      setError(e instanceof Error ? e.message : 'Não foi possível enviar o relato')
     } finally {
       setSending(false)
     }
@@ -90,10 +90,10 @@ export default function ReportButton(props: ReportButtonProps) {
       <button
         type="button"
         onClick={() => setSent(false)}
-        title="Dismiss confirmation"
+        title="Dispensar confirmação"
         className="font-mono text-[10px] text-mathua-green hover:underline uppercase tracking-wider"
       >
-        ✓ Thanks, reported
+        ✓ Obrigado, relatado
       </button>
     )
   }
@@ -103,10 +103,10 @@ export default function ReportButton(props: ReportButtonProps) {
       <button
         type="button"
         onClick={() => setOpen(true)}
-        title="Complain about this question or explanation"
+        title="Relatar um problema nesta questão ou explicação"
         className="font-mono text-[10px] text-mathua-muted hover:text-mathua-blue transition-colors uppercase tracking-wider"
       >
-        {props.label ?? 'Report a problem'}
+        {props.label ?? 'Reportar um problema'}
       </button>
     )
   }
@@ -119,20 +119,20 @@ export default function ReportButton(props: ReportButtonProps) {
     <div
       role="dialog"
       aria-modal="true"
-      aria-label="Report a problem"
+      aria-label="Reportar um problema"
       className="fixed inset-0 z-[3000] flex items-end sm:items-center justify-center bg-black/60 px-3 sm:p-4"
     >
     <div className="w-full sm:max-w-md max-h-[85vh] overflow-y-auto border border-mathua-border bg-mathua-bg p-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))]">
       <div className="flex items-center justify-between mb-2">
         <span className="font-mono text-[10px] text-mathua-secondary uppercase tracking-wider">
-          What&apos;s wrong?
+          O que há de errado?
         </span>
         <button
           type="button"
           onClick={() => setOpen(false)}
           className="font-mono text-[10px] text-mathua-muted hover:text-mathua-primary"
         >
-          Cancel
+          Cancelar
         </button>
       </div>
       <div className="relative">
@@ -154,7 +154,7 @@ export default function ReportButton(props: ReportButtonProps) {
         autoFocus
         value={detail}
         onChange={e => setDetail(e.target.value)}
-        placeholder="Optional details (what did you expect?)"
+        placeholder="Detalhes opcionais (o que você esperava?)"
         rows={2}
         maxLength={2000}
         className="mt-2 w-full bg-mathua-surface border border-mathua-border px-2 py-2 text-xs font-mono text-mathua-primary placeholder:text-mathua-muted outline-none resize-y"
@@ -168,7 +168,7 @@ export default function ReportButton(props: ReportButtonProps) {
         disabled={sending}
         className="mt-2 border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint transition-colors px-3 h-9 text-xs font-mono disabled:opacity-50"
       >
-        {sending ? 'Sending…' : 'Send report'}
+        {sending ? 'Enviando…' : 'Enviar relato'}
       </button>
     </div>
     </div>

@@ -1,5 +1,5 @@
 <svg width="360" height="200" viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg">
-  <text x="30" y="28" font-size="13" fill="#8a8f98">12 eggs, 5 used for breakfast</text>
+  <text x="30" y="28" font-size="13" fill="#8a8f98">12 ovos, 5 usados no café da manhã</text>
   <g>
     <ellipse cx="55" cy="75" rx="11" ry="14" fill="none" stroke="#BABABA" stroke-width="2"/>
     <ellipse cx="85" cy="75" rx="11" ry="14" fill="none" stroke="#BABABA" stroke-width="2"/>
@@ -24,6 +24,6 @@
   <line x1="160" y1="100" x2="130" y2="130" stroke="#8a8f98" stroke-width="2"/>
   <line x1="160" y1="100" x2="190" y2="130" stroke="#8a8f98" stroke-width="2"/>
   <line x1="190" y1="100" x2="160" y2="130" stroke="#8a8f98" stroke-width="2"/>
-  <text x="230" y="115" font-size="14" fill="#BABABA">12 − 5 = 7 left</text>
-  <text x="30" y="175" font-size="12" fill="#8a8f98">cross out what is taken, count the rest</text>
+  <text x="230" y="115" font-size="14" fill="#BABABA">12 − 5 = 7 restam</text>
+  <text x="30" y="175" font-size="12" fill="#8a8f98">risque o que foi tirado, conte o resto</text>
 </svg>

@@ -100,9 +100,9 @@ describe('NotificationToasts', () => {
     const [title, options] = state.toast.mock.calls[0]
     expect(title).toBe('Reviews are waiting')
     expect(options.id).toBe('mathua-notification:n1')
-    expect(options.description).toBe('Review reminder · You have 4 due reviews.')
-    expect(options.action.label).toBe('Read')
-    expect(options.cancel.label).toBe('Dismiss')
+    expect(options.description).toBe('Lembrete de revisão · You have 4 due reviews.')
+    expect(options.action.label).toBe('Ler')
+    expect(options.cancel.label).toBe('Dispensar')
   })
 
   it('records the item and opens its page from the read action', async () => {

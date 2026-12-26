@@ -144,6 +144,16 @@ export function normalizeBrazilianNumbers(s: string, gradingType?: string): stri
  * format to what a plain `<input>` produced; only the fidelity improves, so a
  * structured fraction or exponent now grades instead of erroring.
  */
+/** Format a canonical answer string for pt-BR display (decimal comma, semicolon separator for tuples/ordering). */
+export function formatBrazilianDisplay(s: string, gradingType?: string): string {
+  if (!s) return s
+  let out = s.replace(/(?<=\d)\.(?=\d)/g, ',')
+  if (gradingType === 'tuple' || gradingType === 'ordering') {
+    out = out.replace(/,(?=\s*[-+\da-zA-Z(])/g, ';')
+  }
+  return out
+}
+
 export function toPlainAnswer(plainText: string, gradingType?: string): string {
   // Normalize Brazilian `,` / `.` / `;` before fixFractionParens so `(1,5)/(2)`
   // unwraps to `1.5/2`, and keep fixImplicitLetterSpacing last.

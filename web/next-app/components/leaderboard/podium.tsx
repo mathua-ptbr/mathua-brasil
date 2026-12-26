@@ -30,7 +30,7 @@ export default function Podium({ entries, score }: { entries: LeaderboardEntry[]
               {nameOf(row)}
             </span>
             <span className="block font-mono text-[10px] uppercase tracking-wider text-mathua-muted">
-              {row.xp} XP {score}
+              {row.xp.toLocaleString('pt-BR')} XP {score}
             </span>
           </span>
         </li>

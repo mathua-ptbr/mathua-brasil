@@ -10,8 +10,8 @@ const GAP = 2
 const LABEL_W = 28
 const COLS = 53
 
-const DAY_LABELS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
-const MONTH_LABELS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+const DAY_LABELS = ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb']
+const MONTH_LABELS = ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez']
 
 function intensityLevel(count: number, max: number): number {
   if (count === 0 || max === 0) return 0
@@ -24,7 +24,7 @@ function intensityLevel(count: number, max: number): number {
 
 function formatDate(dateStr: string): string {
   const d = new Date(dateStr + 'T00:00:00')
-  return d.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' })
+  return d.toLocaleDateString('pt-BR', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' })
 }
 
 interface Props {
@@ -176,7 +176,7 @@ export default function YearlyGrid({ data }: Props) {
         ))}
 
         <text x={svgW - 180} y={svgH - 6} style={{ fontSize: 9, fill: 'var(--text-muted)' }}>
-          Less
+          Menos
         </text>
         {[0, 1, 2, 3, 4].map((level) => (
           <rect
@@ -194,7 +194,7 @@ export default function YearlyGrid({ data }: Props) {
           />
         ))}
         <text x={svgW - 64} y={svgH - 6} style={{ fontSize: 9, fill: 'var(--text-muted)' }}>
-          More
+          Mais
         </text>
       </svg>
 
@@ -210,11 +210,11 @@ export default function YearlyGrid({ data }: Props) {
         >
           <div className="truncate">{formatDate(tooltip.date)}</div>
           <div>
-            {tooltip.questions} questions ·{' '}
+            {tooltip.questions} {tooltip.questions === 1 ? 'questão' : 'questões'} ·{' '}
             {tooltip.questions > 0
               ? Math.round((tooltip.correct / tooltip.questions) * 100)
               : 0}
-            % correct
+            % de acerto
           </div>
         </div>
       )}

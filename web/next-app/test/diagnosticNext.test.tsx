@@ -595,7 +595,7 @@ describe('QuizHost manual advance', () => {
     expect(screen.getByText('Antes de começar')).toBeInTheDocument()
     expect(screen.getByText('Até 5 questões · sem consulta')).toBeInTheDocument()
     expect(screen.queryByText('Quiz Q1 text')).toBeNull()
-    fireEvent.click(screen.getByRole('button', { name: 'Start quiz →' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Iniciar quiz →' }))
     await screen.findByText('Quiz Q1 text')
 
     typeAnswer(await findAnswerField(), '8')
@@ -604,9 +604,9 @@ describe('QuizHost manual advance', () => {
     await screen.findByText('Good!')
     expect(screen.queryByText('Quiz Q2 text')).toBeNull()
 
-    fireEvent.click(screen.getByRole('button', { name: 'Next →' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Próxima →' }))
     await screen.findByText('Quiz Q2 text')
-    expect(screen.queryByRole('button', { name: 'Next →' })).toBeNull()
+    expect(screen.queryByRole('button', { name: 'Próxima →' })).toBeNull()
     expect(await findAnswerField()).toBe(document.activeElement)
   })
 
@@ -629,7 +629,7 @@ describe('QuizHost manual advance', () => {
       time_limit_seconds: 30,
     })
     render(<QuizHost />)
-    fireEvent.click(await screen.findByRole('button', { name: 'Start quiz →' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Iniciar quiz →' }))
     await screen.findByText('Quiz Q1 text')
     typeAnswer(await findAnswerField(), '9')
     fireEvent.click(screen.getByRole('button', { name: 'Verificar resposta' }))
@@ -654,12 +654,12 @@ describe('QuizHost manual advance', () => {
       time_limit_seconds: 30,
     })
     render(<QuizHost />)
-    fireEvent.click(await screen.findByRole('button', { name: 'Start quiz →' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Iniciar quiz →' }))
     await screen.findByText('Quiz Q1 text')
     typeAnswer(await findAnswerField(), '8')
     fireEvent.click(screen.getByRole('button', { name: 'Verificar resposta' }))
 
-    expect(await screen.findByText('Correto!')).toBeInTheDocument()
+    expect((await screen.findAllByText('Correto!')).length).toBeGreaterThan(0)
     // Correct offers no "Learn this concept" hand-off: there is nothing to remediate, and the
     // hand-off's absence on a hit is what keeps it a signal of a miss rather than decoration.
     expect(screen.queryByText(/checked by counting on from 3/)).toBeNull()
@@ -688,7 +688,7 @@ describe('QuizHost manual advance', () => {
       diagnosis: 'You are exactly one away, so a count or a boundary is off by one.',
     } as never)
     render(<QuizHost />)
-    fireEvent.click(await screen.findByRole('button', { name: 'Start quiz →' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Iniciar quiz →' }))
     await screen.findByText('Quiz Q1 text')
     typeAnswer(await findAnswerField(), '9')
     fireEvent.click(screen.getByRole('button', { name: 'Verificar resposta' }))
@@ -707,7 +707,7 @@ describe('QuizHost manual advance', () => {
       }),
     )
     render(<QuizHost />)
-    fireEvent.click(screen.getByRole('button', { name: 'Start quiz →' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Iniciar quiz →' }))
     await screen.findByText('Quiz Q1 text')
 
     typeAnswer(await findAnswerField(), '8')
@@ -733,7 +733,7 @@ describe('QuizHost manual advance', () => {
       time_limit_seconds: 30,
     })
     render(<QuizHost />)
-    fireEvent.click(screen.getByRole('button', { name: 'Start quiz →' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Iniciar quiz →' }))
     await screen.findByText('Quiz Q1 text')
 
     expect(screen.getByRole('button', { name: 'Verificar resposta' })).toBeDisabled()

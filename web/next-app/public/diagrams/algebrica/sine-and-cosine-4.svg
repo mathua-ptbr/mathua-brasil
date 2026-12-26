@@ -5,9 +5,9 @@
             <path d="M395.309343,150.319082 L395.745131,150.564212 L403.745131,155.064212 L404.519864,155.5 L403.745131,155.935788 L395.745131,160.435788 L395.309343,160.680918 L394.819082,159.809343 L395.254869,159.564212 L401.591,156 L-0.5,156 L-0.5,155 L401.591,155 L395.254869,151.435788 L394.819082,151.190657 L395.309343,150.319082 Z" fill="#BEB8B7" fill-rule="nonzero"></path>
             <line x1="323" y1="91.5" x2="167" y2="91.5" stroke="#BEB8B7" stroke-linecap="square" stroke-dasharray="4"></line>
             <text font-size="11" font-weight="normal" line-spacing="13" fill="#636060">
-                <tspan x="185.5" y="11">Cosine is a periodic function with period 2π. </tspan>
-                <tspan x="185.5" y="24">It completes one full cycle for every </tspan>
-                <tspan x="185.5" y="37">complete revolution on the unit circle.</tspan>
+                <tspan x="185.5" y="11">O cosseno é uma função periódica de período 2π.</tspan>
+                <tspan x="185.5" y="24">Completa um ciclo completo a cada</tspan>
+                <tspan x="185.5" y="37">volta completa no círculo unitário.</tspan>
             </text>
             <line x1="327.5" y1="45.5" x2="327.5" y2="81.5" stroke="#BEB8B7" stroke-linecap="round"></line>
             <line x1="244.5" y1="219.5" x2="166.5" y2="219.5" stroke="#BEB8B7" stroke-linecap="square" stroke-dasharray="4"></line>

@@ -7,9 +7,9 @@
             <path d="M294.809343,182.319082 L295.245131,182.564212 L303.245131,187.064212 L304.019864,187.5 L303.245131,187.935788 L295.245131,192.435788 L294.809343,192.680918 L294.319082,191.809343 L294.754869,191.564212 L301.093,187.999 L295,188 L3.85379111e-16,188 L-0.5,188 L-0.5,187 L-3.85379111e-16,187 L295,187 L301.089,186.999 L294.754869,183.435788 L294.319082,183.190657 L294.809343,182.319082 Z" fill="#BABABA" fill-rule="nonzero"></path>
             <line x1="224.5" y1="46.5" x2="224.5" y2="127.5" stroke="#BABABA" stroke-linecap="round"></line>
             <text font-size="11" font-weight="normal" line-spacing="13" fill="#636363">
-                <tspan x="29" y="11">The parabola is the set of all points equidistant from </tspan>
-                <tspan x="29" y="24">the focus F and the directrix d. For the point P, the </tspan>
-                <tspan x="29" y="37">lengths of the segments FP and PD are equal.</tspan>
+                <tspan x="29" y="11">A parábola é o conjunto de todos os pontos equidistantes</tspan>
+                <tspan x="29" y="24">do foco F e da diretriz d. Para o ponto P,</tspan>
+                <tspan x="29" y="37">os comprimentos dos segmentos FP e PD são iguais.</tspan>
             </text>
             <text font-size="13" font-weight="normal" fill="#BABABA">
                 <tspan x="296.5" y="204.260949">x</tspan>

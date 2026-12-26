@@ -18,5 +18,5 @@
   <polygon points="254,118 246,108 244,120" fill="#8a8f98"/>
   <circle cx="254" cy="130" r="5" fill="#E6E6E6"/>
   <text x="190" y="45" font-size="14" fill="#BABABA" text-anchor="middle">3 + 4 = 7</text>
-  <text x="190" y="180" font-size="12" fill="#8a8f98" text-anchor="middle">start at 3, jump forward 4</text>
+  <text x="190" y="180" font-size="12" fill="#8a8f98" text-anchor="middle">comece em 3, salte 4 para frente</text>
 </svg>

@@ -17,8 +17,8 @@
                 <tspan x="140" y="208">x₁ = x₂</tspan>
             </text>
             <text font-size="11" font-weight="normal" line-spacing="13" fill="#636363">
-                <tspan x="0" y="14.6994171">When Δ = 0 the curve always </tspan>
-                <tspan x="0" y="27.6994171">takes positive values.</tspan>
+                <tspan x="0" y="14.6994171">Quando Δ = 0, a curva sempre</tspan>
+                <tspan x="0" y="27.6994171">assume valores positivos.</tspan>
             </text>
             <line x1="59.5" y1="38.5" x2="59.5" y2="123.5" stroke="#BABABA" stroke-linecap="round"></line>
             <path d="M40,49 C76.6000331,143 114.600033,190 154,190 C193.399967,190 233.7333,143 275,49" stroke="#333333" stroke-width="2" stroke-linecap="round"></path>

@@ -126,7 +126,7 @@ describe('fetchShelf', () => {
     vi.stubGlobal('fetch', vi.fn(async () => ({
       ok: false, status: 503, json: async () => ({ error: 'unavailable' }),
     })))
-    await expect(fetchShelf()).rejects.toThrow(/Could not load what to study next/)
+    await expect(fetchShelf()).rejects.toThrow(/Não foi possível carregar o que estudar em seguida/)
   })
 
   it('maps the paused head to a diagnostic, not a browse', () => {

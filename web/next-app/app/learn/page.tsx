@@ -54,9 +54,9 @@ function LearnEntry() {
     return (
       <div className="mt-6 mb-16 px-4">
         <div className="max-w-2xl mx-auto border border-mathua-border bg-mathua-surface p-4">
-          <p className="text-mathua-primary text-sm">Could not load what to study next.</p>
+          <p className="text-mathua-primary text-sm">Não foi possível carregar o que estudar em seguida.</p>
           <p className="mt-1 font-mono text-xs text-mathua-muted">
-            The engine could not be reached, so your queue was not read. Nothing was lost.
+            Não foi possível alcançar o sistema, então sua fila não foi lida. Nada foi perdido.
           </p>
           <div className="mt-3 flex flex-wrap items-center gap-3">
             <button
@@ -64,10 +64,10 @@ function LearnEntry() {
               onClick={() => setAttempt(n => n + 1)}
               className="font-mono text-xs px-3 py-1.5 border border-mathua-border text-mathua-primary hover:border-mathua-blue"
             >
-              Try again
+              Tentar novamente
             </button>
             <Link href="/domains" className="font-mono text-xs text-mathua-blue hover:underline">
-              Browse domains
+              Explorar domínios
             </Link>
           </div>
         </div>
@@ -93,23 +93,23 @@ function LearnEntry() {
       <div className="max-w-2xl mx-auto">
         {hasDiag && (
           <div className="mb-4 border border-mathua-blue bg-mathua-surface p-4">
-            <p className="font-mono text-xs text-mathua-blue">Diagnostic test in progress</p>
+            <p className="font-mono text-xs text-mathua-blue">Teste diagnóstico em andamento</p>
             <p className="mt-1 font-mono text-[11px] text-mathua-secondary">
-              You have an active diagnostic session. Resume it to find your starting point.
+              Você tem uma sessão diagnóstica ativa. Retome-a para encontrar seu ponto de partida.
             </p>
             <div className="mt-3">
               <Link
                 href="/onboard"
                 className="border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint px-4 py-1.5 font-mono text-xs inline-flex items-center"
               >
-                Resume diagnostic test →
+                Retomar teste diagnóstico →
               </Link>
             </div>
           </div>
         )}
         <GoalContinueCard />
         <NextUpCard shelf={shelf} />
-        <Link href="/profile" className="mt-4 inline-block font-mono text-xs text-mathua-secondary hover:text-mathua-blue">← Profile</Link>
+        <Link href="/profile" className="mt-4 inline-block font-mono text-xs text-mathua-secondary hover:text-mathua-blue">← Perfil</Link>
       </div>
     </div>
   )
@@ -139,13 +139,13 @@ function LearnContent() {
   }
 
   if (!identityReady) {
-    return <div className="p-6 font-mono text-xs text-mathua-muted">Loading…</div>
+    return <div className="p-6 font-mono text-xs text-mathua-muted">Carregando…</div>
   }
 
   return (
     <div className="mt-6 mb-16 px-4">
       <div className="max-w-2xl mx-auto mb-4">
-        <Link href="/profile" className="font-mono text-xs text-mathua-secondary hover:text-mathua-blue">← Profile</Link>
+        <Link href="/profile" className="font-mono text-xs text-mathua-secondary hover:text-mathua-blue">← Perfil</Link>
       </div>
       {/* Key the stepper on the concept. A Continue link is a client-side
           navigation from /learn?concept=A to /learn?concept=B, and without a
@@ -163,7 +163,7 @@ function LearnContent() {
 export default function LearnPage() {
   return (
     <AppShell>
-      <Suspense fallback={<div className="p-6 font-mono text-xs text-mathua-muted">Loading…</div>}>
+      <Suspense fallback={<div className="p-6 font-mono text-xs text-mathua-muted">Carregando…</div>}>
         <LearnContent />
       </Suspense>
       <Footer />

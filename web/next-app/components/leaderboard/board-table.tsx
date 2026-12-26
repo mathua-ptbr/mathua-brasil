@@ -25,12 +25,12 @@ export default function BoardTable({
         <TableHeader>
           <TableRow className="hover:bg-transparent">
             <TableHead className="w-10 bg-mathua-surface-elevated p-2.5 text-left sm:w-12 sm:p-[14px_20px]">#</TableHead>
-            <TableHead className="bg-mathua-surface-elevated p-2.5 sm:p-[14px_20px]">Learner</TableHead>
+            <TableHead className="bg-mathua-surface-elevated p-2.5 sm:p-[14px_20px]">Estudante</TableHead>
             <TableHead className="bg-mathua-surface-elevated p-2.5 text-right sm:p-[14px_20px]">
               {scoreLabel(view, board?.final)}
             </TableHead>
             <TableHead className="hidden bg-mathua-surface-elevated p-2.5 text-right md:table-cell sm:p-[14px_20px]">
-              Level
+              Nível
             </TableHead>
           </TableRow>
         </TableHeader>
@@ -58,12 +58,12 @@ export default function BoardTable({
                       {nameOf(row)}
                     </span>
                     {row.is_me && (
-                      <span className="shrink-0 font-mono text-[10px] uppercase text-mathua-blue">you</span>
+                      <span className="shrink-0 font-mono text-[10px] uppercase text-mathua-blue">você</span>
                     )}
                   </span>
                 </TableCell>
                 <TableCell className="whitespace-nowrap p-2.5 text-right text-sm text-mathua-green sm:p-[14px_20px]">
-                  {row.xp}
+                  {row.xp.toLocaleString('pt-BR')}
                 </TableCell>
                 <TableCell className="hidden whitespace-nowrap p-2.5 text-right text-sm text-mathua-secondary md:table-cell sm:p-[14px_20px]">
                   {row.level}

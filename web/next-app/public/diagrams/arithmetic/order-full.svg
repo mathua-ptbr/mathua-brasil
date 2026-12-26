@@ -1,5 +1,5 @@
 <svg width="360" height="200" viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg">
-  <text x="180" y="28" font-size="14" fill="#BABABA" text-anchor="middle">exponents before multiply before add</text>
+  <text x="180" y="28" font-size="14" fill="#BABABA" text-anchor="middle">expoentes antes de multiplicar antes de somar</text>
   <g font-size="19" fill="#BABABA" text-anchor="middle" font-family="monospace">
     <text x="100" y="85">2 + 3² × 2</text>
   </g>
@@ -10,5 +10,5 @@
   <g font-size="19" fill="#BABABA" text-anchor="middle" font-family="monospace">
     <text x="180" y="135">= 2 + 18 = 20</text>
   </g>
-  <text x="180" y="175" font-size="12" fill="#8a8f98" text-anchor="middle">BODMAS: brackets, orders, ×÷, +−</text>
+  <text x="180" y="175" font-size="12" fill="#8a8f98" text-anchor="middle">PEMDAS: parênteses, expoentes, ×÷, +−</text>
 </svg>

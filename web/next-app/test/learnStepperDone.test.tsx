@@ -98,7 +98,7 @@ async function answerCurrent(value: string) {
   await waitFor(() => expect(answerField()).toBeTruthy())
   const input = answerField()
   typeAnswer(input, value)
-  fireEvent.click(within(answerCard(input)).getByRole('button', { name: 'Check' }))
+  fireEvent.click(within(answerCard(input)).getByRole('button', { name: 'Verificar' }))
 }
 
 describe('LearnStepper done state (PR5)', () => {
@@ -106,7 +106,7 @@ describe('LearnStepper done state (PR5)', () => {
     render(<LearnStepper conceptId={CID} />)
 
     // Intro → first question.
-    fireEvent.click(await screen.findByRole('button', { name: 'Next →' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Próxima →' }))
     expect(await screen.findByText('2 + 3 = ?', {}, { timeout: 4000 })).toBeTruthy()
 
     // Two in a row advances the single KP → done (REQUIRED_IN_A_ROW = 2).
@@ -115,7 +115,7 @@ describe('LearnStepper done state (PR5)', () => {
     await answerCurrent('5')
 
     // Closure card with mastery feedback…
-    expect(await screen.findByText(/Complete, 2\/2 correct/)).toBeTruthy()
+    expect(await screen.findByText(/Concluído, 2\/2 corretas/)).toBeTruthy()
 
     // …and a Continue naming the head re-fetched AFTER the last answer,
     // labeled with the reason so the jump reads as intentional.
@@ -127,10 +127,10 @@ describe('LearnStepper done state (PR5)', () => {
     expect(submitStudyAnswer).toHaveBeenCalledTimes(2)
 
     // Practice again is always offered as the secondary action.
-    expect(screen.getByRole('button', { name: 'Practice again' })).toBeTruthy()
+    expect(screen.getByRole('button', { name: 'Praticar novamente' })).toBeTruthy()
 
     // Alternatives stay available in done, learner disposes, no bounce.
-    expect(screen.getByText(/Or pick something else/)).toBeTruthy()
+    expect(screen.getByText(/Ou escolha outra atividade/)).toBeTruthy()
 
     // No auto-advance: only explicit navigation.
     //
@@ -146,7 +146,7 @@ describe('LearnStepper done state (PR5)', () => {
     vi.mocked(getNext).mockRejectedValue(new Error('offline'))
     render(<LearnStepper conceptId={CID} />)
 
-    fireEvent.click(await screen.findByRole('button', { name: 'Next →' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Próxima →' }))
     expect(await screen.findByText('2 + 3 = ?', {}, { timeout: 4000 })).toBeTruthy()
     await answerCurrent('5')
     expect(await screen.findByText('4 + 1 = ?', {}, { timeout: 4000 })).toBeTruthy()
@@ -156,10 +156,10 @@ describe('LearnStepper done state (PR5)', () => {
     // carries no concept id, so `canContinue` is false and the card falls through to its
     // failure branch. That branch is the guarantee: a way out, and never a link that points
     // back at the concept just finished.
-    expect(await screen.findByText(/Complete, 2\/2 correct/)).toBeTruthy()
-    const back = await screen.findByRole('link', { name: 'Back to Profile' })
+    expect(await screen.findByText(/Concluído, 2\/2 corretas/)).toBeTruthy()
+    const back = await screen.findByRole('link', { name: 'Voltar ao perfil' })
     expect(back.getAttribute('href')).toBe('/profile')
-    expect(screen.getByRole('button', { name: 'Practice again' })).toBeTruthy()
+    expect(screen.getByRole('button', { name: 'Praticar novamente' })).toBeTruthy()
     expect(screen.queryByRole('link', { name: 'Reference' })).toBeNull()
     const links = screen.getAllByRole('link').map((l) => l.getAttribute('href') ?? '')
     expect(links.some((h) => h.includes(`/learn?concept=${encodeURIComponent(CID)}`))).toBe(false)
@@ -176,11 +176,11 @@ describe('LearnStepper done state (PR5)', () => {
     })
     render(<LearnStepper conceptId={CID} />)
 
-    expect(await screen.findByText(/You have mastered this concept/)).toBeTruthy()
-    const links = await screen.findAllByRole('link', { name: /Continue to Next Concept/ })
+    expect(await screen.findByText(/Você dominou este conceito/)).toBeTruthy()
+    const links = await screen.findAllByRole('link', { name: /Continuar para o próximo conceito/ })
     expect(links.length).toBeGreaterThan(0)
     expect(links[0].getAttribute('href')).toMatch(/^\/learn\?concept=b/)
-    expect(screen.getByRole('button', { name: 'Practice again →' })).toBeTruthy()
+    expect(screen.getByRole('button', { name: 'Praticar novamente →' })).toBeTruthy()
   })
 
   it('never renders a Continue link back to the concept just mastered', async () => {
@@ -203,9 +203,9 @@ describe('LearnStepper done state (PR5)', () => {
     })
     render(<LearnStepper conceptId={CID} />)
 
-    expect(await screen.findByText(/You have mastered this concept/)).toBeTruthy()
+    expect(await screen.findByText(/Você dominou este conceito/)).toBeTruthy()
     // The fallback goes to the picker, never to this lesson again.
-    const links = await screen.findAllByRole('link', { name: /Continue to Next Concept/ })
+    const links = await screen.findAllByRole('link', { name: /Continuar para o próximo conceito/ })
     for (const link of links) {
       expect(link.getAttribute('href') ?? '').not.toContain(`concept=${CID}`)
     }
@@ -226,8 +226,8 @@ describe('LearnStepper done state (PR5)', () => {
     })
     render(<LearnStepper conceptId={CID} />)
 
-    expect(await screen.findByText(/These prerequisites are not started yet/)).toBeTruthy()
-    expect(screen.queryByText(/You have already learned what this builds on/)).toBeNull()
+    expect(await screen.findByText(/Estes pré-requisitos ainda não foram iniciados/)).toBeTruthy()
+    expect(screen.queryByText(/Você já aprendeu os pré-requisitos/)).toBeNull()
   })
 
   it('guards same-concept heads by id even when query params differ', () => {
@@ -255,22 +255,22 @@ describe('LearnStepper done state (PR5)', () => {
       render(<LearnStepper conceptId={CID} />)
       await act(async () => { await vi.advanceTimersByTimeAsync(10) })
 
-      fireEvent.click(screen.getByRole('button', { name: 'Next →' }))
+      fireEvent.click(screen.getByRole('button', { name: 'Próxima →' }))
       await act(async () => { await vi.advanceTimersByTimeAsync(10) })
 
       for (let i = 0; i < 2; i++) {
-        const inputs = screen.getAllByPlaceholderText(/Your answer/)
+        const inputs = screen.getAllByPlaceholderText(/Sua resposta/)
         const input = inputs[inputs.length - 1]
         typeAnswer(input, '5')
-        fireEvent.click(within(answerCard(input)).getByRole('button', { name: 'Check' }))
+        fireEvent.click(within(answerCard(input)).getByRole('button', { name: 'Verificar' }))
         await act(async () => { await vi.advanceTimersByTimeAsync(500) })
       }
 
-      expect(screen.getByText(/Complete, 2\/2 correct/)).toBeTruthy()
+      expect(screen.getByText(/Concluído, 2\/2 corretas/)).toBeTruthy()
       // Shelf fetch hangs: past the timeout the failure branch renders.
       await act(async () => { await vi.advanceTimersByTimeAsync(9000) })
-      expect(screen.getByRole('button', { name: 'Practice again' })).toBeTruthy()
-      const profile = screen.getByRole('link', { name: 'Back to Profile' })
+      expect(screen.getByRole('button', { name: 'Praticar novamente' })).toBeTruthy()
+      const profile = screen.getByRole('link', { name: 'Voltar ao perfil' })
       expect(profile.getAttribute('href')).toBe('/profile')
       // No self-link anywhere on the done card.
       for (const link of screen.getAllByRole('link')) {
@@ -297,16 +297,16 @@ describe('LearnStepper explanation after submission', () => {
     })
     render(<LearnStepper conceptId={CID} />)
 
-    fireEvent.click(await screen.findByRole('button', { name: 'Next →' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Próxima →' }))
     expect(await screen.findByText('2 + 3 = ?', {}, { timeout: 4000 })).toBeTruthy()
     await answerCurrent('5')
 
     // The reasoning for *this* instance, on the correct branch too.
     expect(await screen.findByText('2 and 3 make 5: start at 2 and count on 3.')).toBeTruthy()
-    expect(screen.getByText('Why')).toBeTruthy()
+    expect(screen.getByText('Por quê')).toBeTruthy()
     // The card locked: the answer returned by the submission is restated from
     // the response, because the practice DTO no longer carries it.
-    expect(screen.getByText('Answer:')).toBeTruthy()
+    expect(screen.getByText('Resposta:')).toBeTruthy()
     expect(screen.getByText('5')).toBeTruthy()
   }, 15000)
 
@@ -320,12 +320,12 @@ describe('LearnStepper explanation after submission', () => {
     })
     render(<LearnStepper conceptId={CID} />)
 
-    fireEvent.click(await screen.findByRole('button', { name: 'Next →' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Próxima →' }))
     expect(await screen.findByText('2 + 3 = ?', {}, { timeout: 4000 })).toBeTruthy()
     await answerCurrent('6')
 
     expect(await screen.findByText('Start at 2 and count on 3 to reach 5, not 6.')).toBeTruthy()
-    expect(screen.getByText('How')).toBeTruthy()
+    expect(screen.getByText('Como')).toBeTruthy()
     // The grader's status token must never stand in as the explanation.
     expect(screen.queryByText('Incorrect')).toBeNull()
   }, 15000)
@@ -343,7 +343,7 @@ describe('LearnStepper explanation after submission', () => {
       xp: 0,
     })
     render(<LearnStepper conceptId={CID} />)
-    fireEvent.click(await screen.findByRole('button', { name: 'Next →' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Próxima →' }))
     await answerCurrent('6')
     expect(await screen.findByText(/off by one/)).toBeTruthy()
   })
@@ -358,7 +358,7 @@ describe('LearnStepper explanation after submission', () => {
       xp: 0,
     })
     render(<LearnStepper conceptId={CID} />)
-    fireEvent.click(await screen.findByRole('button', { name: 'Next →' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Próxima →' }))
     await answerCurrent('6')
     expect(await screen.findByText(/Start at 2 and count on 3/)).toBeTruthy()
     // The explanation renders; the empty diagnosis contributes no node.
@@ -369,14 +369,14 @@ describe('LearnStepper explanation after submission', () => {
     vi.mocked(submitStudyAnswer).mockResolvedValue({ correct: true, feedback: 'Correct!', explanation: '', expected_answer: '5', xp: 1 })
     render(<LearnStepper conceptId={CID} />)
 
-    fireEvent.click(await screen.findByRole('button', { name: 'Next →' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Próxima →' }))
     expect(await screen.findByText('2 + 3 = ?', {}, { timeout: 4000 })).toBeTruthy()
     await answerCurrent('5')
 
     // Card still locked (the tally header and the card both report the XP).
     await waitFor(() => expect(screen.getAllByText(/\+1 XP/).length).toBeGreaterThan(0))
     // …but an absent explanation leaves no dangling heading.
-    expect(screen.queryByText('Why')).toBeNull()
+    expect(screen.queryByText('Por quê')).toBeNull()
   }, 15000)
 })
 
@@ -412,8 +412,8 @@ describe('Prerequisites section and decay', () => {
     render(<LearnStepper conceptId={CID} />)
     const panel = await screen.findByRole('note', { name: 'Pré-requisitos' })
     // "Before you start" would be false here: the learner did start, and finished.
-    expect(panel.textContent).toMatch(/already learned/i)
-    expect(panel.textContent).toMatch(/short check is due/i)
+    expect(panel.textContent).toMatch(/já aprendeu/i)
+    expect(panel.textContent).toMatch(/verificação rápida está pendente/i)
     const link = within(panel).getByRole('link', { name: /Estudar →/ })
     expect(link.getAttribute('href')).toContain('/study?concept=frac.add.word')
   })
@@ -459,7 +459,7 @@ describe('LearnStepper question exhaustion', () => {
       .mockResolvedValue({ questions: [], concept_id: CID })
 
     render(<LearnStepper conceptId={CID} />)
-    fireEvent.click(await screen.findByRole('button', { name: 'Next →' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Próxima →' }))
     expect(await screen.findByText('2 + 3 = ?', {}, { timeout: 4000 })).toBeTruthy()
 
     // Answer incorrectly so the 2-in-a-row rule does not advance the section, the only way
@@ -469,9 +469,9 @@ describe('LearnStepper question exhaustion', () => {
 
     // The learner must be told what happened and given somewhere to go, rather than being
     // left looking at a verdict.
-    expect(await screen.findByText(/ran out of new questions/)).toBeTruthy()
+    expect(await screen.findByText(/ficou sem questões novas/)).toBeTruthy()
     // The completion card is what offers the onward journey.
-    expect(await screen.findByRole('button', { name: /Practice again/ })).toBeTruthy()
+    expect(await screen.findByRole('button', { name: /Praticar novamente/ })).toBeTruthy()
   })
 
   it('still answers when the bank keeps serving repeats', async () => {
@@ -480,7 +480,7 @@ describe('LearnStepper question exhaustion', () => {
     vi.mocked(getLessonPractice).mockResolvedValue({ questions: [QS[0]], concept_id: CID })
 
     render(<LearnStepper conceptId={CID} />)
-    fireEvent.click(await screen.findByRole('button', { name: 'Next →' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Próxima →' }))
     expect(await screen.findByText('2 + 3 = ?', {}, { timeout: 4000 })).toBeTruthy()
 
     await answerCurrent('5')
@@ -490,7 +490,7 @@ describe('LearnStepper question exhaustion', () => {
     // `queryAllByText` because a repeat is exactly what is being asserted here, so the same
     // question text legitimately appears more than once in the scrollback.
     const stranded =
-      screen.queryByText(/ran out of new questions/) === null &&
+      screen.queryByText(/ficou sem questões novas/) === null &&
       screen.queryAllByText('2 + 3 = ?').length === 0 &&
       screen.queryAllByText('4 + 1 = ?').length === 0 &&
       screen.queryAllByText('1 + 6 = ?').length === 0
@@ -541,14 +541,14 @@ describe('LearnStepper section prefetch', () => {
     })
 
     render(<LearnStepper conceptId={CID} />)
-    fireEvent.click(await screen.findByRole('button', { name: 'Next →' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Próxima →' }))
     expect(await screen.findByText('2 + 3 = ?', undefined, { timeout: 4000 })).toBeTruthy()
     await answerCurrent('5')
     expect(await screen.findByText('4 + 1 = ?', undefined, { timeout: 4000 })).toBeTruthy()
     await answerCurrent('5')
 
     // The section heading and the first question both name the second worked example.
-    expect(await screen.findByText('Next: KP two (worked example)', undefined, { timeout: 4000 })).toBeTruthy()
+    expect(await screen.findByText('Próximo: KP two (exemplo resolvido)', undefined, { timeout: 4000 })).toBeTruthy()
     expect(await screen.findByText('7 + 5 = ?', undefined, { timeout: 4000 })).toBeTruthy()
     expect(screen.queryByText('8 + 6 = ?')).toBeNull()
 
@@ -603,7 +603,7 @@ describe('LearnStepper header tally', () => {
       xp: 1,
     }))
     render(<LearnStepper conceptId={CID} />)
-    fireEvent.click(await screen.findByRole('button', { name: 'Next →' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Próxima →' }))
     await screen.findByText('2 + 3 = ?', {}, { timeout: 4000 })
 
     // Answered one at a time, waiting for each card: `answerField()` returns the *newest*
@@ -620,7 +620,7 @@ describe('LearnStepper header tally', () => {
     // 3 answered, 3 correct across the concept. Under the old per-section tally this read
     // "0/1 correct" for the section the learner had just moved into.
     await answerCurrent('7')
-    await waitFor(() => expect(screen.getAllByText(/3\/3 correct/).length).toBeGreaterThan(0))
+    await waitFor(() => expect(screen.getAllByText(/3\/3 corretas/).length).toBeGreaterThan(0))
   })
 })
 
@@ -636,7 +636,7 @@ describe('LearnStepper grading recovery', () => {
       prerequisites: [{ conceptId: 'arith.mult.2_5_10', title: 'Times tables 2, 5 and 10', state: 'in_progress', met: true }],
     })
     render(<LearnStepper conceptId={CID} />)
-    fireEvent.click(await screen.findByRole('button', { name: 'Next →' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Próxima →' }))
     await answerCurrent('6')
     await screen.findByText('4 + 1 = ?', {}, { timeout: 4000 })
     vi.mocked(submitStudyAnswer).mockRejectedValueOnce(Object.assign(new Error('This topic has unmet prerequisites.'), {
@@ -644,83 +644,83 @@ describe('LearnStepper grading recovery', () => {
     }))
 
     await answerCurrent('5')
-    expect(await screen.findByRole('alert')).toHaveTextContent(/prerequisite practice/)
+    expect(await screen.findByRole('alert')).toHaveTextContent(/prática de pré-requisitos/)
     const panel = screen.getByRole('note', { name: 'Pré-requisitos' })
     expect(panel).toHaveTextContent('Times tables 2, 5 and 10')
     expect(panel).toHaveTextContent('Em andamento')
-    expect(screen.queryByText(/already learned what this builds on/)).toBeNull()
+    expect(screen.queryByText(/já aprendeu os pré-requisitos/)).toBeNull()
     const study = within(panel).getByRole('link', { name: 'Estudar →' })
     expect(study.getAttribute('href')).toContain('/study?concept=arith.mult.2_5_10')
     expect(study.getAttribute('href')).toContain(`return=${encodeURIComponent(`/learn?concept=${CID}`)}`)
-    expect(screen.getByText('Your answer: 5')).toBeTruthy()
-    expect(screen.getByText(/you answered “6”/)).toBeTruthy()
-    expect(screen.getByText(/0\/1 correct/)).toBeTruthy()
-    expect(screen.queryByRole('button', { name: 'Check' })).toBeNull()
+    expect(screen.getByText('Sua resposta: 5')).toBeTruthy()
+    expect(screen.getByText(/você respondeu “6”/)).toBeTruthy()
+    expect(screen.getByText(/0\/1 corretas/)).toBeTruthy()
+    expect(screen.queryByRole('button', { name: 'Verificar' })).toBeNull()
     expect(screen.queryByText(/connection/)).toBeNull()
 
-    fireEvent.click(screen.getByRole('button', { name: 'Restart lesson' }))
-    fireEvent.click(await screen.findByRole('button', { name: 'Next →' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Reiniciar lição' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Próxima →' }))
     await answerCurrent('5')
     // The restarted lesson refetches its practice set and waits 350ms before
     // appending the next card, so the verdict can arrive later than the default
     // one-second find window under a loaded CI worker. This is the same React 19
     // handoff the other stepper tests wait for.
-    expect(await screen.findByText(/1\/1 correct/, {}, { timeout: 10000 })).toBeTruthy()
+    expect(await screen.findByText(/1\/1 corretas/, {}, { timeout: 10000 })).toBeTruthy()
     expect(screen.queryByRole('alert')).toBeNull()
   })
 
   it('shows a failed submission beside the current question after a miss and clears it on retry', async () => {
     render(<LearnStepper conceptId={CID} />)
-    fireEvent.click(await screen.findByRole('button', { name: 'Next →' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Próxima →' }))
     await answerCurrent('6')
     await screen.findByText('4 + 1 = ?', {}, { timeout: 4000 })
     vi.mocked(submitStudyAnswer).mockRejectedValueOnce(new TypeError('Failed to fetch'))
 
     await answerCurrent('5')
     const card = answerCard(answerField())
-    expect(await within(card).findByRole('alert')).toHaveTextContent(/connection/i)
-    expect(within(card).getByRole('button', { name: 'Check' })).toBeEnabled()
-    expect(screen.getByText(/you answered “6”/)).toBeTruthy()
-    expect(screen.getByText(/0\/1 correct/)).toBeTruthy()
+    expect(await within(card).findByRole('alert')).toHaveTextContent(/conexão/i)
+    expect(within(card).getByRole('button', { name: 'Verificar' })).toBeEnabled()
+    expect(screen.getByText(/você respondeu “6”/)).toBeTruthy()
+    expect(screen.getByText(/0\/1 corretas/)).toBeTruthy()
 
     await answerCurrent('5')
-    await waitFor(() => expect(screen.getByText(/1\/2 correct/)).toBeTruthy())
+    await waitFor(() => expect(screen.getByText(/1\/2 corretas/)).toBeTruthy())
     expect(screen.queryByRole('alert')).toBeNull()
     expect(submitStudyAnswer).toHaveBeenLastCalledWith(CID, '5', expect.any(Number), '4 + 1 = ?')
   })
 
   it('unlocks Check when both the question expires and its replacement request fails', async () => {
     render(<LearnStepper conceptId={CID} />)
-    fireEvent.click(await screen.findByRole('button', { name: 'Next →' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Próxima →' }))
     await findMathField()
     vi.mocked(submitStudyAnswer).mockRejectedValueOnce(Object.assign(new Error('expired'), { status: 409 }))
     vi.mocked(getLessonPractice).mockRejectedValueOnce(new TypeError('Failed to fetch'))
 
     await answerCurrent('5')
     const card = answerCard(answerField())
-    expect(await within(card).findByRole('alert')).toHaveTextContent(/replacement/i)
-    expect(within(card).getByRole('button', { name: 'Check' })).toBeEnabled()
+    expect(await within(card).findByRole('alert')).toHaveTextContent(/substituta/i)
+    expect(within(card).getByRole('button', { name: 'Verificar' })).toBeEnabled()
     expect(answerField()).not.toBeDisabled()
     expect(screen.getByText('2 + 3 = ?')).toBeTruthy()
-    expect(screen.queryByText(/correct$/)).toBeNull()
+    expect(screen.queryByText(/corretas$/)).toBeNull()
 
     await answerCurrent('5')
-    expect(await screen.findByText(/1\/1 correct/)).toBeTruthy()
+    expect(await screen.findByText(/1\/1 corretas/)).toBeTruthy()
     expect(screen.queryByRole('alert')).toBeNull()
   })
 
   it('explains an unavailable grader without counting a miss', async () => {
     vi.mocked(submitStudyAnswer).mockResolvedValueOnce({ correct: false, ungraded: true, feedback: 'Grader unavailable', xp: 0 })
     render(<LearnStepper conceptId={CID} />)
-    fireEvent.click(await screen.findByRole('button', { name: 'Next →' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Próxima →' }))
     await answerCurrent('5')
 
     const card = answerCard(answerField())
-    expect(await within(card).findByRole('alert')).toHaveTextContent(/grader/i)
-    expect(within(card).getByRole('button', { name: 'Check' })).toBeEnabled()
-    expect(screen.queryByText(/Not quite/)).toBeNull()
+    expect(await within(card).findByRole('alert')).toHaveTextContent(/corretor/i)
+    expect(within(card).getByRole('button', { name: 'Verificar' })).toBeEnabled()
+    expect(screen.queryByText(/Ainda não/)).toBeNull()
     await answerCurrent('5')
-    expect(await screen.findByText(/1\/1 correct/)).toBeTruthy()
+    expect(await screen.findByText(/1\/1 corretas/)).toBeTruthy()
     expect(screen.queryByRole('alert')).toBeNull()
   }, 15000)
 })
@@ -736,16 +736,16 @@ describe('LearnStepper question handoff', () => {
 
   it('reveals the first question card and focuses its input without following edits', async () => {
     render(<LearnStepper conceptId={CID} />)
-    fireEvent.click(await screen.findByRole('button', { name: 'Next →' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Próxima →' }))
     const input = await findMathField()
     await waitFor(() => expect(input).toHaveFocus())
     const scroll = vi.mocked(Element.prototype.scrollIntoView)
     expect(scroll.mock.contexts.at(-1)).toBe(answerCard(input))
     expect(scroll).toHaveBeenLastCalledWith({ behavior: 'smooth', block: 'nearest' })
-    expect(screen.queryByRole('button', { name: 'Next →' })).toBeNull()
+    expect(screen.queryByRole('button', { name: 'Próxima →' })).toBeNull()
 
     const scrollCount = scroll.mock.calls.length
-    const report = within(answerCard(input)).getByRole('button', { name: /report a problem/i })
+    const report = within(answerCard(input)).getByRole('button', { name: /reportar um problema/i })
     report.focus()
     typeAnswer(input, '5')
     expect(report).toHaveFocus()
@@ -754,7 +754,7 @@ describe('LearnStepper question handoff', () => {
 
   it.each(['5', 'wrong'])('reveals and focuses the next card after answering %s', async value => {
     render(<LearnStepper conceptId={CID} />)
-    fireEvent.click(await screen.findByRole('button', { name: 'Next →' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Próxima →' }))
     const previous = await findMathField()
     await answerCurrent(value)
     // React 19 can take longer than the default second to hand off the next
@@ -776,7 +776,7 @@ describe('LearnStepper question handoff', () => {
         : rect
     })
     render(<LearnStepper conceptId={CID} />)
-    fireEvent.click(await screen.findByRole('button', { name: 'Next →' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Próxima →' }))
     const input = await findMathField()
     await waitFor(() => expect(input).toHaveFocus())
     expect(vi.mocked(Element.prototype.scrollIntoView).mock.contexts.at(-1)).toBe(input.closest('form'))
@@ -788,14 +788,14 @@ describe('LearnStepper question handoff', () => {
       ...matchMedia(query), matches: query === '(prefers-reduced-motion: reduce)',
     }))
     render(<LearnStepper conceptId={CID} />)
-    fireEvent.click(await screen.findByRole('button', { name: 'Next →' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Próxima →' }))
     await findMathField()
     await waitFor(() => expect(Element.prototype.scrollIntoView).toHaveBeenLastCalledWith({ behavior: 'auto', block: 'nearest' }))
   })
 
   it('starts only once even when Next is clicked repeatedly before rendering', async () => {
     render(<LearnStepper conceptId={CID} />)
-    const next = await screen.findByRole('button', { name: 'Next →' })
+    const next = await screen.findByRole('button', { name: 'Próxima →' })
     act(() => {
       fireEvent.click(next)
       fireEvent.click(next)
@@ -804,7 +804,7 @@ describe('LearnStepper question handoff', () => {
     await findMathField()
     expect(answerFields()).toHaveLength(1)
     expect(screen.queryByText('4 + 1 = ?')).toBeNull()
-    expect(screen.queryByRole('button', { name: 'Next →' })).toBeNull()
+    expect(screen.queryByRole('button', { name: 'Próxima →' })).toBeNull()
   })
 
   it('disables Next during loading and allows a retry after failure', async () => {
@@ -814,7 +814,7 @@ describe('LearnStepper question handoff', () => {
       rejectRequest = reject
     }))
     render(<LearnStepper conceptId={CID} />)
-    const next = await screen.findByRole('button', { name: 'Next →' })
+    const next = await screen.findByRole('button', { name: 'Próxima →' })
     fireEvent.click(next)
     expect(next).toBeDisabled()
     fireEvent.click(next)
@@ -822,23 +822,23 @@ describe('LearnStepper question handoff', () => {
 
     await act(async () => rejectRequest(new Error('offline')))
     expect(next).toBeEnabled()
-    expect(screen.getByText(/Could not load a question/)).toBeTruthy()
+    expect(screen.getByText(/Não foi possível carregar uma questão/)).toBeTruthy()
 
     fireEvent.click(next)
     await findMathField()
     expect(answerFields()).toHaveLength(1)
-    expect(screen.queryByText(/Could not load a question/)).toBeNull()
+    expect(screen.queryByText(/Não foi possível carregar uma questão/)).toBeNull()
   })
 
   it('can start again after completing and restarting the lesson', async () => {
     render(<LearnStepper conceptId={CID} />)
-    fireEvent.click(await screen.findByRole('button', { name: 'Next →' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Próxima →' }))
     await findMathField()
     await answerCurrent('5')
     await screen.findByText('4 + 1 = ?', {}, { timeout: 4000 })
     await answerCurrent('5')
-    fireEvent.click(await screen.findByRole('button', { name: 'Practice again' }))
-    fireEvent.click(await screen.findByRole('button', { name: 'Next →' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Praticar novamente' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Próxima →' }))
     const input = await findMathField()
     await waitFor(() => expect(input).toHaveFocus())
     expect(answerFields()).toHaveLength(1)

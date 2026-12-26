@@ -81,7 +81,7 @@ const answerOnce = async () => {
   await waitFor(() => expect(answerField()).toBeTruthy())
   const input = answerField()
   typeAnswer(input, '5')
-  fireEvent.click(within(answerCard(input)).getByRole('button', { name: 'Check' }))
+  fireEvent.click(within(answerCard(input)).getByRole('button', { name: 'Verificar' }))
 }
 
 describe('/learn chrome', () => {
@@ -102,7 +102,7 @@ describe('/learn chrome', () => {
   // "KP" is what the codebase calls the unit. The learner's unit is a section of the lesson.
   it('names the position in learner words', async () => {
     render(<LearnStepper conceptId={CID} />)
-    expect(await screen.findByText('Section 1 of 1')).toBeTruthy()
+    expect(await screen.findByText('Seção 1 de 1')).toBeTruthy()
     expect(document.body.textContent).not.toMatch(/\bKP \d/)
   })
 
@@ -118,20 +118,20 @@ describe('/learn chrome', () => {
   // and skip the work. They now appear once the section has actually been attempted.
   it('offers a report control on a Learn question', async () => {
     render(<LearnStepper conceptId={CID} />)
-    fireEvent.click(await screen.findByRole('button', { name: 'Next →' }))
-    const report = await screen.findByRole('button', { name: 'Report a problem' })
+    fireEvent.click(await screen.findByRole('button', { name: 'Próxima →' }))
+    const report = await screen.findByRole('button', { name: 'Reportar um problema' })
     fireEvent.click(report)
-    expect(await screen.findByRole('dialog', { name: 'Report a problem' })).toBeTruthy()
+    expect(await screen.findByRole('dialog', { name: 'Reportar um problema' })).toBeTruthy()
   })
 
   it('reveals the steps only after the section is attempted', async () => {
     render(<LearnStepper conceptId={CID} />)
-    fireEvent.click(await screen.findByRole('button', { name: 'Next →' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Próxima →' }))
     expect(await screen.findByText('2 + 3 = ?')).toBeTruthy()
-    expect(screen.queryByText('Steps (2)')).toBeNull()
+    expect(screen.queryByText('Passos (2)')).toBeNull()
 
     await answerOnce()
-    expect(await screen.findByText('Steps (2)')).toBeTruthy()
+    expect(await screen.findByText('Passos (2)')).toBeTruthy()
   })
 
   // Every prerequisite is openable, and it opens reference, not a tutorial. Mastering it is a

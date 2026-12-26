@@ -1,5 +1,7 @@
 'use client'
 
+import { domainLabel } from '../lib/graphDomains'
+
 import { useMemo, useState, useEffect, useCallback, useRef, memo, type MouseEvent as ReactMouseEvent } from 'react'
 import { PlayIcon } from '@animateicons/react/lucide'
 import { countsAsMastered } from '../lib/progress'
@@ -75,13 +77,13 @@ const STATUS_COLORS: Record<GraphStatus, string> = {
 }
 
 const STATUS_LABELS: Record<GraphStatus, string> = {
-  mastered: 'Mastered',
-  decaying: 'Due for review',
-  practicing: 'Practicing',
-  learning: 'Learning',
-  placed: 'Placed (Diagnostic)',
-  unseen: 'Unseen',
-  locked: 'Locked',
+  mastered: 'Dominado',
+  decaying: 'Revisão pendente',
+  practicing: 'Praticando',
+  learning: 'Aprendendo',
+  placed: 'Nivelado (Diagnóstico)',
+  unseen: 'Não iniciado',
+  locked: 'Bloqueado',
 }
 
 const AMBIENT_KEY = 'mathua_graph_flow'
@@ -118,7 +120,7 @@ const ConceptNode = memo(function ConceptNode({ id, data }: NodeProps<ConceptFlo
         : ''
   const progressPct =
     typeof data.progress === 'number' ? Math.round(data.progress * 100) : null
-  const ariaLabel = `${data.label}, ${data.domain.replace(/_/g, ' ')} domain, ${STATUS_LABELS[data.status] ?? data.status}${data.isGoal ? ', your goal' : ''}${progressPct !== null ? `, ${progressPct}% toward mastery` : ''}`
+  const ariaLabel = `${data.label}, domínio ${domainLabel(data.domain)}, ${STATUS_LABELS[data.status] ?? data.status}${data.isGoal ? ', sua meta' : ''}${progressPct !== null ? `, ${progressPct}% para o domínio` : ''}`
   return (
     <div
       className={`concept-node${pulseClass}`}
@@ -183,7 +185,7 @@ const ConceptNode = memo(function ConceptNode({ id, data }: NodeProps<ConceptFlo
               padding: '0 3px',
             }}
           >
-            Goal
+            Meta
           </span>
         )}
         <Handle type="source" position={Position.Right} style={{ opacity: 0, pointerEvents: 'none' }} />
@@ -228,10 +230,10 @@ const ConceptNode = memo(function ConceptNode({ id, data }: NodeProps<ConceptFlo
         }}
       >
         {data.status === 'decaying'
-          ? 'Due for review'
+          ? 'Revisão pendente'
           : progressPct !== null
-            ? `${progressPct}% toward mastery`
-            : 'Not started'}
+            ? `${progressPct}% para o domínio`
+            : 'Não iniciado'}
       </div>
     </div>
   )
@@ -397,7 +399,7 @@ function SearchOverlay({
           setOpen(true)
         }}
         onFocus={() => setOpen(true)}
-        aria-label="Search concepts"
+        aria-label="Buscar conceitos"
         onKeyDown={e => {
           if (e.key === 'Enter' && results.length > 0) {
             onSelect(results[0].id)
@@ -405,7 +407,7 @@ function SearchOverlay({
           }
           if (e.key === 'Escape') setOpen(false)
         }}
-        placeholder="Search concepts…"
+        placeholder="Buscar conceitos…"
         className="w-full min-h-[36px] h-9 px-2.5 text-[11px] font-mono text-mathua-primary bg-mathua-surface-elevated border-[0.5px] border-mathua-border-strong outline-none"
       />
       {open && results.length > 0 && (
@@ -442,8 +444,8 @@ function AmbientToggle({
     <button
       type="button"
       onClick={onToggle}
-      title="Toggle edge flow animation"
-      aria-label="Toggle edge flow animation"
+      title="Alternar animação de fluxo das conexões"
+      aria-label="Alternar animação de fluxo das conexões"
       style={{
         position: 'absolute',
         top: 10,
@@ -470,12 +472,12 @@ function AmbientToggle({
         className="inline-block align-[-1px]"
         aria-hidden="true"
       />
-      <span className="ml-1">Flow</span>
+      <span className="ml-1">Fluxo</span>
     </button>
   )
 }
 
-const LIST_TOGGLE_LABEL = 'List'
+const LIST_TOGGLE_LABEL = 'Lista'
 
 function ListToggleButton({
   open,
@@ -488,9 +490,9 @@ function ListToggleButton({
     <button
       type="button"
       onClick={onToggle}
-      title="Browse concepts as a keyboard-accessible list"
+      title="Explorar conceitos em uma lista acessível por teclado"
       aria-expanded={open}
-      aria-label={open ? 'Close concept list' : 'Open concept list'}
+      aria-label={open ? 'Fechar lista de conceitos' : 'Abrir lista de conceitos'}
       className={`absolute top-2.5 left-2.5 z-[6] min-h-[36px] h-9 px-2.5 text-[10px] uppercase tracking-[0.05em] font-mono border-[0.5px] border-mathua-border-strong cursor-pointer transition-colors ${open ? 'bg-mathua-teal text-white' : 'bg-mathua-surface-elevated text-mathua-muted hover:text-mathua-primary'}`}
     >
       {LIST_TOGGLE_LABEL}
@@ -545,7 +547,7 @@ function ListView({
   return (
     <div
       role="dialog"
-      aria-label="Concept list"
+      aria-label="Lista de conceitos"
       style={{
         position: 'absolute',
         inset: '48px 8px 8px 8px',
@@ -568,8 +570,8 @@ function ListView({
               onClose()
             }
           }}
-          placeholder="Filter concepts…"
-          aria-label="Filter concepts"
+          placeholder="Filtrar conceitos…"
+          aria-label="Filtrar conceitos"
           style={{
             width: '100%',
             height: 28,
@@ -671,7 +673,7 @@ function ListView({
               fontFamily: "var(--font-jetbrains-mono), 'JetBrains Mono', monospace",
             }}
           >
-            No matching concepts
+            Nenhum conceito encontrado
           </div>
         )}
       </div>
@@ -1117,7 +1119,7 @@ function GraphInner({
           height: isMobile ? 'clamp(320px,60dvh,520px)' : 'clamp(480px, calc(100dvh - 360px), 1400px)',
         }}
       >
-        No concepts to display
+        Nenhum conceito para exibir
       </div>
     )
   }
@@ -1203,7 +1205,7 @@ function GraphInner({
             userSelect: 'none' as const,
           }}
         >
-          + − zoom · 0 fit · ← → ↑ ↓ pan · Esc clear
+          + − zoom · 0 ajustar · ← → ↑ ↓ mover · Esc limpar
         </div>
       )}
 
@@ -1215,7 +1217,7 @@ function GraphInner({
               className="text-[10px] uppercase tracking-[0.05em] px-2 py-0.5 rounded-[3px] text-white shrink-0"
               style={{ background: domainColor(selected.domain) }}
             >
-              {selected.domain.replace(/_/g, ' ')}
+              {domainLabel(selected.domain)}
             </span>
             {selectedStatus && (
               <span className="text-[11px] shrink-0" style={{ color: STATUS_COLORS[selectedStatus] }}>● {STATUS_LABELS[selectedStatus]}</span>
@@ -1224,7 +1226,7 @@ function GraphInner({
               href={selectedLearned ? '/review' : `/learn?concept=${encodeURIComponent(selected.id)}`}
               className="text-[12px] font-mono text-[#60a5fa] bg-transparent border border-mathua-blue rounded-none px-3 py-1.5 min-h-[36px] sm:min-h-[36px] w-full sm:w-auto sm:ml-auto shrink-0 inline-flex items-center justify-center hover:bg-mathua-blue-faint transition-colors no-underline"
             >
-              {selectedLearned ? 'Check this →' : 'Learn this →'}
+              {selectedLearned ? 'Revisar →' : 'Aprender →'}
             </a>
           </div>
           {(onSetGoal || onFocus) && (
@@ -1236,7 +1238,7 @@ function GraphInner({
                     onClick={onClearGoal}
                     className="text-[11px] font-mono text-mathua-muted bg-transparent border-[0.5px] border-mathua-border rounded-none px-2.5 py-1.5 min-h-[36px] hover:text-mathua-red hover:border-mathua-red transition-colors"
                   >
-                    Goal set · Clear goal
+                    Meta definida · Limpar meta
                   </button>
                 ) : (
                   <button
@@ -1244,7 +1246,7 @@ function GraphInner({
                     onClick={() => onSetGoal(selected.id)}
                     className="text-[11px] font-mono text-mathua-blue bg-transparent border-[0.5px] border-mathua-blue rounded-none px-2.5 py-1.5 min-h-[36px] hover:bg-mathua-blue-faint transition-colors"
                   >
-                    Set as goal
+                    Definir como meta
                   </button>
                 )
               )}
@@ -1255,7 +1257,7 @@ function GraphInner({
                     onClick={onClearFocus}
                     className="text-[11px] font-mono text-mathua-muted bg-transparent border-[0.5px] border-mathua-border rounded-none px-2.5 py-1.5 min-h-[36px] hover:text-mathua-primary transition-colors"
                   >
-                    Exit focus
+                    Sair do foco
                   </button>
                 ) : (
                   <button
@@ -1263,7 +1265,7 @@ function GraphInner({
                     onClick={() => onFocus(selected.id)}
                     className="text-[11px] font-mono text-mathua-secondary bg-transparent border-[0.5px] border-mathua-border rounded-none px-2.5 py-1.5 min-h-[36px] hover:text-mathua-blue hover:border-mathua-blue transition-colors"
                   >
-                    Focus on this concept
+                    Focar neste conceito
                   </button>
                 )
               )}
@@ -1274,7 +1276,7 @@ function GraphInner({
               {prereqList.length > 0 && (
                 <div className="min-w-0 flex-1 sm:flex-none">
                   <div className="text-mathua-muted text-[11px] uppercase mb-1">
-                    requires
+                    requer
                   </div>
                   <div className="flex gap-1.5 flex-wrap">
                     {prereqList.map(p => (
@@ -1293,7 +1295,7 @@ function GraphInner({
               {unlocksList.length > 0 && (
                 <div className="min-w-0 flex-1 sm:flex-none">
                   <div className="text-mathua-muted text-[11px] uppercase mb-1">
-                    unlocks
+                    desbloqueia
                   </div>
                   <div className="flex gap-1.5 flex-wrap">
                     {unlocksList.map(u => (

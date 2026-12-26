@@ -27,13 +27,13 @@ describe('the notification unsubscribe page', () => {
   it('sends the signed token and confirms the change', async () => {
     render(<UnsubscribePage />)
     await waitFor(() => expect(unsubscribeNotifications).toHaveBeenCalledWith('abc123'))
-    expect(await screen.findByText('Email reminders are off.')).toBeTruthy()
-    expect(screen.getByRole('link', { name: /Notification settings/ })).toHaveAttribute('href', '/settings#notifications')
+    expect(await screen.findByText('Os lembretes por e-mail estão desativados.')).toBeTruthy()
+    expect(screen.getByRole('link', { name: /Configurações de notificação/ })).toHaveAttribute('href', '/settings#notifications')
   })
 
   it('shows the server message when the link is rejected', async () => {
-    vi.mocked(unsubscribeNotifications).mockRejectedValue(new Error('Unsubscribe failed, the link may have expired.'))
+    vi.mocked(unsubscribeNotifications).mockRejectedValue(new Error('Não foi possível cancelar a inscrição; o link pode ter expirado.'))
     render(<UnsubscribePage />)
-    expect(await screen.findByText('Unsubscribe failed, the link may have expired.')).toBeTruthy()
+    expect(await screen.findByText('Não foi possível cancelar a inscrição; o link pode ter expirado.')).toBeTruthy()
   })
 })
