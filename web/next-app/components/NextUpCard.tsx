@@ -12,9 +12,9 @@ import type { Shelf } from '../lib/nextUp'
 export default function NextUpCard({ shelf }: { shelf: Shelf }) {
   const { next, alternatives } = shelf
   return (
-    <section aria-label="Next up" className="mt-6 w-full max-w-full min-w-0 overflow-hidden">
+    <section aria-label="A seguir" className="mt-6 w-full max-w-full min-w-0 overflow-hidden">
       <h2 className="font-mono text-[11px] text-mathua-muted uppercase tracking-wider mb-3">
-        Next up
+        A seguir
       </h2>
       <Link
         href={next.href}
@@ -39,7 +39,7 @@ export default function NextUpCard({ shelf }: { shelf: Shelf }) {
       {alternatives.length > 0 && (
         <details className="mt-3 border border-mathua-border bg-mathua-surface">
           <summary className="font-mono text-[11px] text-mathua-secondary cursor-pointer px-4 py-3">
-            Or pick something else ({alternatives.length})
+            Ou escolha outra opção ({alternatives.length})
           </summary>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 px-4 pb-4">
             {alternatives.map((it, i) => (

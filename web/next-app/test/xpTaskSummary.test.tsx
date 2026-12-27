@@ -12,12 +12,12 @@ describe('XPTaskSummary', () => {
         source="performance"
       />,
     )
-    const summary = screen.getByRole('group', { name: 'Task XP summary' })
-    expect(summary.textContent).toContain('XP from answers')
+    const summary = screen.getByRole('group', { name: 'Resumo de XP da tarefa' })
+    expect(summary.textContent).toContain('XP das respostas')
     expect(summary.textContent).toContain('+3 XP')
-    expect(summary.textContent).toContain('Performance adjustment')
+    expect(summary.textContent).toContain('Ajuste de desempenho')
     expect(summary.textContent).toContain('-5 XP')
-    expect(summary.textContent).toContain('Net XP')
+    expect(summary.textContent).toContain('XP líquido')
     expect(summary.textContent).toContain('-2 XP')
     expect(summary.textContent).toContain('extremely poor')
   })
@@ -31,17 +31,17 @@ describe('XPTaskSummary', () => {
         source="performance"
       />,
     )
-    const summary = screen.getByRole('group', { name: 'Task XP summary' })
+    const summary = screen.getByRole('group', { name: 'Resumo de XP da tarefa' })
     expect(summary.textContent).toContain('0 XP')
     expect(summary.textContent).toContain('Task performance was poor')
-    expect(summary.textContent).not.toContain('No accountability adjustment')
+    expect(summary.textContent).not.toContain('Sem ajuste de responsabilidade')
   })
 
   it('shows no-adjustment copy when there is no adjustment or note', () => {
     render(<XPTaskSummary answerXP={4} adjustment={0} />)
-    const summary = screen.getByRole('group', { name: 'Task XP summary' })
+    const summary = screen.getByRole('group', { name: 'Resumo de XP da tarefa' })
     expect(summary.textContent).toContain('+4 XP')
-    expect(summary.textContent).toContain('No accountability adjustment on this task.')
+    expect(summary.textContent).toContain('Sem ajuste de responsabilidade nesta tarefa.')
   })
 
   it('uses the actual capped adjustment for net XP', () => {
@@ -53,7 +53,7 @@ describe('XPTaskSummary', () => {
         source="performance"
       />,
     )
-    const summary = screen.getByRole('group', { name: 'Task XP summary' })
+    const summary = screen.getByRole('group', { name: 'Resumo de XP da tarefa' })
     expect(summary.textContent).toContain('-1 XP')
     expect(summary.textContent).toContain('+2 XP')
     expect(summary.textContent).not.toContain('-2 XP')

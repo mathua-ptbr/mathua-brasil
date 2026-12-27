@@ -682,14 +682,14 @@ func (s *Server) learnerHistory(sid string, dag *concepts.DAG, limit, offset int
 
 func learnerReportLimitations(domain string) []string {
 	limitations := []string{
-		"Mastery counts describe the current state. The system records when a concept reached mastery, but not every earlier transition, so there is no full audit trail.",
-		"Quiz completion records store the XP gate snapshot, not a score. A quiz percentage is therefore not shown.",
-		"Activity comes from recorded answers. A day with no record is absent from the series rather than shown as zero.",
-		"Assessment sessions are matched to completion records by time because completion rows do not store a session id.",
-		"Session duration is not stored. Individual answer times are recorded, but their sum is not the wall-clock length of the assessment.",
+		"As contagens de domínio descrevem o estado atual. O sistema registra quando um conceito atingiu o domínio, mas não todas as transições anteriores, portanto não há um histórico completo de auditoria.",
+		"Os registros de conclusão de quiz armazenam o estado do limite de XP, não uma pontuação. Por isso, a porcentagem de acerto no quiz não é exibida.",
+		"A atividade vem das respostas registradas. Um dia sem registros fica ausente da série em vez de aparecer como zero.",
+		"As sessões de avaliação são associadas aos registros de conclusão pelo horário, pois os registros de conclusão não armazenam um ID de sessão.",
+		"A duração da sessão não é armazenada. Os tempos individuais de resposta são registrados, mas a soma deles não representa a duração total da avaliação.",
 	}
 	if domain != "" {
-		limitations = append(limitations, "The domain filter applies to the overview, domain and mastery views. XP, activity and history are not domain scoped because answers and XP events do not store a domain.")
+		limitations = append(limitations, "O filtro de domínio se aplica às visões geral, por domínio e de domínio de conceitos. XP, atividade e histórico não são filtrados por domínio porque respostas e eventos de XP não armazenam um domínio.")
 	}
 	return limitations
 }

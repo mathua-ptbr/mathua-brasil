@@ -184,9 +184,9 @@ func (s *Scheduler) Recommend(in RecommendInput) RecommendationResponse {
 			Kind:   KindLearn,
 			Reason: ReasonNew,
 			Action: Action{Type: KindLearn, Href: "/onboard"},
-			Badge:  "Recommended",
-			Detail: "A short adaptive test finds where to start",
-			CTA:    "Start test →",
+			Badge:  "Recomendado",
+			Detail: "Um teste adaptativo curto indica por onde começar",
+			CTA:    "Iniciar teste →",
 		}
 		// Everything available is still offered as alternatives, so the learner has agency
 		// rather than a single unskippable command.
@@ -513,23 +513,23 @@ func (s *Scheduler) render(c *concepts.Concept, kind Kind, reason Reason, priori
 	switch kind {
 	case KindReview:
 		r.Action.Href = "/review"
-		r.Badge = "Review"
-		r.Detail = "Something you have learned is due a check"
-		r.CTA = "Review →"
+		r.Badge = "Revisão"
+		r.Detail = "Algo que você já aprendeu precisa de revisão"
+		r.CTA = "Revisar →"
 	case KindPractice:
 		if reason == ReasonPrerequisite {
-			r.Badge = "Remediation"
-			r.Detail = "Strengthen this prerequisite to break through a downstream block"
-			r.CTA = "Review prerequisite →"
+			r.Badge = "Reforço"
+			r.Detail = "Reforce este pré-requisito para destravar conteúdos seguintes"
+			r.CTA = "Revisar pré-requisito →"
 		} else {
-			r.Badge = "Practice"
-			r.Detail = "Worth another go, this one has not stuck yet"
-			r.CTA = "Keep practicing →"
+			r.Badge = "Prática"
+			r.Detail = "Vale tentar de novo: este ponto ainda não firmou"
+			r.CTA = "Continuar praticando →"
 		}
 	default:
-		r.Badge = "New"
-		r.Detail = "Ready to learn, everything it needs, you have done"
-		r.CTA = "Start →"
+		r.Badge = "Novo"
+		r.Detail = "Pronto para aprender: você já concluiu todos os pré-requisitos"
+		r.CTA = "Começar →"
 	}
 	return r
 }

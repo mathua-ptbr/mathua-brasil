@@ -38,5 +38,5 @@ export function daysFor(xpRemaining: number, dailyRate: number, restDaysPerWeek:
 export function monthLabel(isoDate: string): string {
   const d = new Date(`${isoDate}T12:00:00Z`)
   if (Number.isNaN(d.getTime())) return ''
-  return d.toLocaleString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' })
+  return d.toLocaleString('pt-BR', { month: 'long', year: 'numeric', timeZone: 'UTC' })
 }

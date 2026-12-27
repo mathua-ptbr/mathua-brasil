@@ -36,14 +36,14 @@ describe('plan page next steps', () => {
 
   it('offers the diagnostic and Learn to a visitor without an account', () => {
     render(<PlanPage />)
-    expect(screen.getByRole('link', { name: 'Take the diagnostic' })).toHaveAttribute('href', '/onboard')
-    expect(screen.getByRole('link', { name: 'Start learning' })).toHaveAttribute('href', '/learn')
-    expect(screen.queryByRole('link', { name: 'Back to profile' })).toBeNull()
+    expect(screen.getByRole('link', { name: 'Fazer o diagnóstico' })).toHaveAttribute('href', '/onboard')
+    expect(screen.getByRole('link', { name: 'Começar a estudar' })).toHaveAttribute('href', '/learn')
+    expect(screen.queryByRole('link', { name: 'Voltar ao perfil' })).toBeNull()
   })
 
   it('adds the profile exit only when there is a profile', () => {
     vi.mocked(isLoggedIn).mockReturnValue(true)
     render(<PlanPage />)
-    expect(screen.getByRole('link', { name: 'Back to profile' })).toHaveAttribute('href', '/profile')
+    expect(screen.getByRole('link', { name: 'Voltar ao perfil' })).toHaveAttribute('href', '/profile')
   })
 })

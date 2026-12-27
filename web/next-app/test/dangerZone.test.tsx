@@ -31,11 +31,11 @@ beforeEach(() => {
 describe('DangerZone', () => {
   it('keeps reset disabled until the exact phrase is typed', () => {
     render(<DangerZone />)
-    const button = screen.getByRole('button', { name: /Reset everything above/ })
+    const button = screen.getByRole('button', { name: /Redefinir tudo acima/ })
     expect(button).toBeDisabled()
-    fireEvent.change(screen.getByLabelText(/Type.*to confirm/i), { target: { value: 'reset' } })
+    fireEvent.change(screen.getByLabelText(/Digite.*para confirmar/i), { target: { value: 'reset' } })
     expect(button).toBeDisabled()
-    fireEvent.change(screen.getByLabelText(/Type.*to confirm/i), { target: { value: 'reset my progress' } })
+    fireEvent.change(screen.getByLabelText(/Digite.*para confirmar/i), { target: { value: 'reset my progress' } })
     expect(button).not.toBeDisabled()
   })
 
@@ -50,7 +50,7 @@ describe('DangerZone', () => {
     // why the whole suite was green.
     render(<DangerZone />)
     const input = screen.getByLabelText(/reset my progress/i) as HTMLInputElement
-    const submit = screen.getByRole('button', { name: /reset everything/i })
+    const submit = screen.getByRole('button', { name: /redefinir tudo/i })
 
     // The OS must not be allowed to mangle it in the first place.
     expect(input.getAttribute('autocapitalize')).toBe('none')
@@ -68,7 +68,7 @@ describe('DangerZone', () => {
   it('says why the button is disabled instead of leaving a grey rectangle', () => {
     render(<DangerZone />)
     const input = screen.getByLabelText(/reset my progress/i)
-    const submit = screen.getByRole('button', { name: /reset everything/i })
+    const submit = screen.getByRole('button', { name: /redefinir tudo/i })
 
     expect(submit).toBeDisabled()
     // Nothing typed yet: nothing to say.
@@ -77,13 +77,13 @@ describe('DangerZone', () => {
     fireEvent.change(input, { target: { value: 'reset my' } })
     expect(submit).toBeDisabled()
     // Something typed and it is wrong: say so, instead of a control that just greys out.
-    expect(screen.getByRole('status').textContent).toMatch(/does not match/i)
+    expect(screen.getByRole('status').textContent).toMatch(/não confere/i)
   })
 
   it('states the keeps list including destination, deadline and pace', () => {
     render(<DangerZone />)
-    expect(screen.getByText(/Destination, deadline and pace/i)).toBeTruthy()
-    expect(screen.getByText(/profile and leaderboard/i)).toBeTruthy()
+    expect(screen.getByText(/Objetivo, prazo e ritmo/i)).toBeTruthy()
+    expect(screen.getByText(/perfil e ranking/i)).toBeTruthy()
   })
 })
 

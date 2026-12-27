@@ -47,7 +47,7 @@ describe('daysFor', () => {
 
 describe('monthLabel', () => {
   it('drops day precision', () => {
-    expect(monthLabel('2026-03-27')).toBe('March 2026')
+    expect(monthLabel('2026-03-27')).toBe('março de 2026')
     expect(monthLabel('nope')).toBe('')
   })
 })

@@ -34,42 +34,42 @@ function PlanContent() {
 
   return (
     <div className="max-w-2xl mx-auto mt-6 mb-16 px-4">
-      <p className="font-mono text-[11px] uppercase tracking-wider text-mathua-muted">Learning planner</p>
-      <h1 className="font-serif text-2xl text-mathua-primary mt-1">Plan your learning</h1>
+      <p className="font-mono text-[11px] uppercase tracking-wider text-mathua-muted">Planejador de estudos</p>
+      <h1 className="font-serif text-2xl text-mathua-primary mt-1">Planeje seus estudos</h1>
       <PlanEditor initialDestination={destination} onSaved={() => setJustSaved(true)} />
 
       {justSaved && (
         <p role="status" className="mt-5 border border-mathua-border bg-mathua-surface px-3 py-2.5 font-mono text-xs text-mathua-secondary">
-          Plan saved. A pace is not a starting point, use the diagnostic below to find out
-          which concept you belong at.
+          Plano salvo. Um ritmo não define um ponto de partida — use o diagnóstico abaixo para descobrir
+          por qual conceito começar.
         </p>
       )}
 
       <section className="mt-8 border-t border-mathua-border pt-4">
-        <h2 className="font-mono text-[11px] uppercase tracking-wider text-mathua-muted">What to do next</h2>
+        <h2 className="font-mono text-[11px] uppercase tracking-wider text-mathua-muted">Próximos passos</h2>
         <p className="mt-1 text-sm text-mathua-secondary">
-          A plan sets how much you study per day. It does not say where to begin: the
-          diagnostic measures what you already know, then starts you at the right concept.
+          Um plano define quanto você estuda por dia. Ele não diz por onde começar: o
+          diagnóstico avalia o que você já sabe e leva você ao conceito certo.
         </p>
         <div className="mt-3 flex flex-wrap gap-2">
           <Link
             href="/onboard"
             className="inline-flex min-h-[44px] items-center border border-mathua-blue px-4 py-2.5 font-mono text-xs text-mathua-blue hover:bg-mathua-blue-faint"
           >
-            Take the diagnostic
+            Fazer o diagnóstico
           </Link>
           <Link
             href="/learn"
             className="inline-flex min-h-[44px] items-center border border-mathua-border px-4 py-2.5 font-mono text-xs text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue"
           >
-            Start learning
+            Começar a estudar
           </Link>
           {registered && (
             <Link
               href="/profile"
               className="inline-flex min-h-[44px] items-center border border-mathua-border px-4 py-2.5 font-mono text-xs text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue"
             >
-              Back to profile
+              Voltar ao perfil
             </Link>
           )}
         </div>
@@ -81,7 +81,7 @@ function PlanContent() {
 export default function PlanPage() {
   return (
     <AppShell>
-      <Suspense fallback={<div className="p-6 font-mono text-xs text-mathua-muted">Loading…</div>}>
+      <Suspense fallback={<div className="p-6 font-mono text-xs text-mathua-muted">Carregando…</div>}>
         <PlanContent />
       </Suspense>
       <Footer />

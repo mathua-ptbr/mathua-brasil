@@ -11,14 +11,14 @@ type Props = {
 }
 
 function adjustmentLabel(source?: string): string {
-  if (source === 'performance') return 'Performance adjustment'
-  if (source === 'effort') return 'Effort adjustment'
-  if (source === 'legacy') return 'Fast-answer rule'
-  return 'Task adjustment'
+  if (source === 'performance') return 'Ajuste de desempenho'
+  if (source === 'effort') return 'Ajuste de esforço'
+  if (source === 'legacy') return 'Regra de resposta rápida'
+  return 'Ajuste da tarefa'
 }
 
 function signed(value: number): string {
-  return `${value > 0 ? '+' : ''}${value} XP`
+  return `${value > 0 ? '+' : ''}${value.toLocaleString('pt-BR')} XP`
 }
 
 function tone(value: number): string {
@@ -33,11 +33,11 @@ function tone(value: number): string {
 export default function XPTaskSummary({ answerXP, adjustment, note, source, className = '' }: Props) {
   const net = answerXP + adjustment
   return (
-    <div className={`border border-mathua-border bg-mathua-surface p-4 ${className}`} role="group" aria-label="Task XP summary">
-      <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-mathua-muted">Task XP summary</p>
+    <div className={`border border-mathua-border bg-mathua-surface p-4 ${className}`} role="group" aria-label="Resumo de XP da tarefa">
+      <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-mathua-muted">Resumo de XP da tarefa</p>
       <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-3">
         <div>
-          <p className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">XP from answers</p>
+          <p className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">XP das respostas</p>
           <p className={`mt-1 font-mono text-sm ${tone(answerXP)}`}>{signed(answerXP)}</p>
         </div>
         <div>
@@ -45,14 +45,14 @@ export default function XPTaskSummary({ answerXP, adjustment, note, source, clas
           <p className={`mt-1 font-mono text-sm ${tone(adjustment)}`}>{signed(adjustment)}</p>
         </div>
         <div>
-          <p className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">Net XP</p>
+          <p className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">XP líquido</p>
           <p className={`mt-1 font-mono text-sm ${tone(net)}`}>{signed(net)}</p>
         </div>
       </div>
       {note ? (
         <XPAdjustmentNote adjustment={adjustment} note={note} source={source} className="mt-3" />
       ) : adjustment === 0 ? (
-        <p className="mt-3 font-mono text-[11px] text-mathua-muted">No accountability adjustment on this task.</p>
+        <p className="mt-3 font-mono text-[11px] text-mathua-muted">Sem ajuste de responsabilidade nesta tarefa.</p>
       ) : null}
     </div>
   )

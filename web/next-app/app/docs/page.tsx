@@ -2,8 +2,8 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: 'Documentation \u2014 Mathua',
-  description: 'Architecture, system design, administration, math input and the contributing guide for Mathua, the open-source adaptive math learning engine.',
+  title: 'Documentação \u2014 Mathua',
+  description: 'Arquitetura, design do sistema, administração, entrada matemática e guia de contribuição do Mathua Brasil.',
 }
 
 const monoFont = "var(--font-jetbrains-mono), 'JetBrains Mono', monospace"
@@ -13,12 +13,12 @@ const bodyFont = "var(--font-space-grotesk), 'Space Grotesk', serif"
 // generated docs module, so the index and the page it links to cannot disagree. Adding a doc is
 // one line here and a route beside the others.
 const DOCS = [
-  { href: '/docs/architecture', title: 'Architecture', blurb: 'The five-layer stack, UI, API, core engine, grading and storage and the computerised adaptive diagnostic.' },
-  { href: '/docs/system-design', title: 'System design', blurb: 'Schema, scheduler, SM-2, grading, the API surface, and the trade-offs behind each.' },
-  { href: '/docs/administration', title: 'Administration', blurb: 'Roles, the permission model, staff invitations, the last-owner invariant and the audit trail.' },
-  { href: '/docs/math-input', title: 'Math input', blurb: 'How a typed answer reaches a verdict: MathLive, MathJSON, the plain-text shim, and the mobile keypad.' },
-  { href: '/docs/contributing', title: 'Contributing', blurb: 'Add a concept, write a generator, pass the validator.' },
-  { href: '/docs/efficacy', title: 'Efficacy', blurb: 'How Mathua measures learning, and the honest limits of those measurements.' },
+  { href: '/docs/architecture', title: 'Arquitetura', blurb: 'A arquitetura em cinco camadas (interface, API, motor principal, correção e armazenamento) e o diagnóstico adaptativo computadorizado.' },
+  { href: '/docs/system-design', title: 'Design do sistema', blurb: 'Esquema de dados, agendador, SM-2, correção, superfície da API e as decisões por trás de cada parte.' },
+  { href: '/docs/administration', title: 'Administração', blurb: 'Papéis, modelo de permissões, convites para a equipe, regra do último proprietário e registro de auditoria.' },
+  { href: '/docs/math-input', title: 'Entrada matemática', blurb: 'Como uma resposta digitada vira veredito: MathLive, MathJSON, camada de texto simples e teclado móvel.' },
+  { href: '/docs/contributing', title: 'Como contribuir', blurb: 'Adicione um conceito, escreva um gerador e passe pelo validador.' },
+  { href: '/docs/efficacy', title: 'Eficácia', blurb: 'Como o Mathua mede a aprendizagem e os limites honestos dessas medições.' },
 ]
 
 export default function DocsIndexPage() {
@@ -41,7 +41,7 @@ export default function DocsIndexPage() {
   return (
     <div className="max-w-[720px] mx-auto px-4 sm:px-6 py-12 sm:py-20 pb-[calc(80px+env(safe-area-inset-bottom))] lg:pb-20 overflow-x-hidden min-w-0">
       <Link href="/" style={{ fontFamily: monoFont, fontSize: '13px', color: 'var(--text-muted)' }}>
-        ← Back
+        ← Voltar
       </Link>
       <h1 style={{
         fontFamily: "var(--font-space-grotesk), 'Space Grotesk', serif",
@@ -52,12 +52,13 @@ export default function DocsIndexPage() {
         borderBottom: '0.5px solid var(--border)',
         paddingBottom: '0.5rem',
       }}>
-        Documentation
+        Documentação
       </h1>
 
       <p style={{ ...textStyle, marginBottom: '2.5rem' }}>
-        Architecture, design and the contributing guide. Every page is generated from the same
-        markdown the repository holds, so the two cannot drift apart.
+        Arquitetura, design e guia de contribuição. Cada página é gerada a partir do mesmo
+        Markdown mantido no repositório, evitando divergências. (A documentação técnica
+        de engenharia derivada do repositório original ainda pode aparecer em inglês.)
       </p>
 
       <div style={{ marginBottom: '3rem' }}>
@@ -86,7 +87,7 @@ export default function DocsIndexPage() {
           color: 'var(--text-primary)',
           marginBottom: '1rem',
         }}>
-          Quickstart <span style={{ fontFamily: monoFont, fontSize: '12px', color: 'var(--text-muted)' }}>(for contributors)</span>
+          Início rápido <span style={{ fontFamily: monoFont, fontSize: '12px', color: 'var(--text-muted)' }}>(para contribuidores)</span>
         </h2>
 
         <pre style={{
@@ -105,7 +106,7 @@ export default function DocsIndexPage() {
 cd mathua
 go build -o bin/mathua ./cmd/mathua
 
-# Run the web server (SQLite by default)
+# Execute o servidor web (SQLite por padrão)
 ./bin/mathua --serve --port 8080`}
         </pre>
 
@@ -117,7 +118,7 @@ go build -o bin/mathua ./cmd/mathua
           marginTop: '1rem',
           lineHeight: 1.7,
         }}>
-          Requirements: Go 1.26+ · New to Mathua? Start with <Link href="/how-it-works" className="link-underline" style={{ color: 'var(--accent-blue)' }}>How it works</Link>. Licenses are at <Link href="/licenses" className="link-underline" style={{ color: 'var(--accent-blue)' }}>Licenses</Link>.
+          Requisitos: Go 1.26+ · Novo no Mathua? Comece por <Link href="/how-it-works" className="link-underline" style={{ color: 'var(--accent-blue)' }}>Como funciona</Link>. Veja as licenças em <Link href="/licenses" className="link-underline" style={{ color: 'var(--accent-blue)' }}>Licenças</Link>.
         </p>
       </div>
     </div>

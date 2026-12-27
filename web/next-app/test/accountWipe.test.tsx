@@ -38,8 +38,8 @@ beforeEach(() => {
 describe('DangerZone reset: the learner-visible outcome', () => {
   it('sends the exact phrase and lands on /profile', async () => {
     render(<DangerZone />)
-    fireEvent.change(screen.getByLabelText(/Type.*to confirm/i), { target: { value: 'reset my progress' } })
-    fireEvent.click(screen.getByRole('button', { name: /Reset everything above/i }))
+    fireEvent.change(screen.getByLabelText(/Digite.*para confirmar/i), { target: { value: 'reset my progress' } })
+    fireEvent.click(screen.getByRole('button', { name: /Redefinir tudo acima/i }))
     await waitFor(() => expect(pushMock).toHaveBeenCalledWith('/profile'))
     expect(vi.mocked(resetAccount).mock.calls[0][0]).toBe('reset my progress')
   })
@@ -47,8 +47,8 @@ describe('DangerZone reset: the learner-visible outcome', () => {
   it('shows a readable sentence, not a raw JSON envelope, when the server refuses', async () => {
     vi.mocked(resetAccount).mockRejectedValue(new Error('confirmation phrase does not match'))
     render(<DangerZone />)
-    fireEvent.change(screen.getByLabelText(/Type.*to confirm/i), { target: { value: 'reset my progress' } })
-    fireEvent.click(screen.getByRole('button', { name: /Reset everything above/i }))
+    fireEvent.change(screen.getByLabelText(/Digite.*para confirmar/i), { target: { value: 'reset my progress' } })
+    fireEvent.click(screen.getByRole('button', { name: /Redefinir tudo acima/i }))
     await waitFor(() => expect(screen.getByText(/confirmation phrase does not match/i)).toBeTruthy())
     expect(pushMock).not.toHaveBeenCalled()
   })
@@ -56,11 +56,11 @@ describe('DangerZone reset: the learner-visible outcome', () => {
   it('re-arms after a failure so a retry is possible', async () => {
     vi.mocked(resetAccount).mockRejectedValueOnce(new Error('confirmation phrase does not match'))
     render(<DangerZone />)
-    fireEvent.change(screen.getByLabelText(/Type.*to confirm/i), { target: { value: 'reset my progress' } })
-    fireEvent.click(screen.getByRole('button', { name: /Reset everything above/i }))
+    fireEvent.change(screen.getByLabelText(/Digite.*para confirmar/i), { target: { value: 'reset my progress' } })
+    fireEvent.click(screen.getByRole('button', { name: /Redefinir tudo acima/i }))
     await waitFor(() => expect(vi.mocked(resetAccount)).toHaveBeenCalledTimes(1))
     // The button must not stay disabled, or the learner is stranded.
-    expect(screen.getByRole('button', { name: /Reset everything above/i })).not.toBeDisabled()
+    expect(screen.getByRole('button', { name: /Redefinir tudo acima/i })).not.toBeDisabled()
   })
 })
 

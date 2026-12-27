@@ -548,7 +548,7 @@ export default function SettingsPage() {
         <section className="pt-8 min-w-0 overflow-hidden">
           <span className="flex justify-between items-center mb-4">
             <button type="button" onClick={() => { if (window.history.length > 1) window.history.back(); else push('/profile') }} className="text-mathua-secondary text-sm hover:text-mathua-primary">
-              ← Back
+              ← Voltar
             </button>
           </span>
 
@@ -1189,7 +1189,7 @@ export default function SettingsPage() {
               <div className="border-t border-mathua-border pt-6 min-w-0">
                 <span className="font-mono text-sm text-mathua-primary">Compartilhar com responsável / professor</span>
                 <p className="text-mathua-muted text-xs mt-1">
-                  Generate a read-only link to this student&apos;s progress, activity and weak spots.
+                  Gere um link somente leitura para o progresso, a atividade e os pontos fracos deste estudante.
                 </p>
                 {shareUrl ? (
                   <div className="mt-3 min-w-0">

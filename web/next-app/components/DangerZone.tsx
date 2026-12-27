@@ -68,7 +68,7 @@ export default function DangerZone() {
       URL.revokeObjectURL(url)
       setExported(true)
     } catch (e) {
-      setError(e instanceof Error ? e.message : 'Export failed')
+      setError(e instanceof Error ? e.message : 'Falha ao exportar')
     } finally {
       setExporting(false)
     }
@@ -84,33 +84,33 @@ export default function DangerZone() {
       await resetAccount(RESET_PHRASE)
       push('/profile')
     } catch (err) {
-      setError(err instanceof Error ? err.message : 'Reset failed')
+      setError(err instanceof Error ? err.message : 'Falha ao redefinir')
       setBusy(false)
     }
   }
 
   return (
     <div className="border border-mathua-red bg-mathua-surface p-4 sm:p-6 min-w-0">
-      <span className="font-mono text-sm text-mathua-red">Reset progress</span>
+      <span className="font-mono text-sm text-mathua-red">Redefinir progresso</span>
       <p className="text-mathua-muted text-xs mt-1">
-        Wipes your learning record. This cannot be undone.
+        Apaga seu histórico de aprendizagem. Esta ação não pode ser desfeita.
       </p>
       <div className="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-3">
         <div>
-          <p className="font-mono text-[11px] uppercase tracking-wider text-mathua-muted mb-1">Wiped</p>
+          <p className="font-mono text-[11px] uppercase tracking-wider text-mathua-muted mb-1">Será apagado</p>
           <ul className="font-mono text-[11px] text-mathua-secondary space-y-0.5">
-            <li>Concept mastery, streaks, review schedule</li>
-            <li>Attempts log and sessions</li>
-            <li>XP, profile and leaderboard</li>
-            <li>Diagnostic flag and plan evidence</li>
+            <li>Domínio de conceitos, sequências e agenda de revisões</li>
+            <li>Registro de tentativas e sessões</li>
+            <li>XP, perfil e ranking</li>
+            <li>Status do diagnóstico e evidências do plano</li>
           </ul>
         </div>
         <div>
-          <p className="font-mono text-[11px] uppercase tracking-wider text-mathua-muted mb-1">Kept</p>
+          <p className="font-mono text-[11px] uppercase tracking-wider text-mathua-muted mb-1">Será mantido</p>
           <ul className="font-mono text-[11px] text-mathua-secondary space-y-0.5">
-            <li>Account, avatar, settings, daily goal</li>
-            <li>Course enrollment</li>
-            <li>Destination, deadline and pace</li>
+            <li>Conta, avatar, configurações e meta diária</li>
+            <li>Matrícula em cursos</li>
+            <li>Objetivo, prazo e ritmo</li>
           </ul>
         </div>
       </div>
@@ -121,12 +121,12 @@ export default function DangerZone() {
           disabled={exporting}
           className="border border-mathua-border text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue rounded-none px-4 h-9 text-xs font-mono disabled:opacity-40"
         >
-          {exporting ? 'Exporting…' : exported ? 'Export again' : 'Export attempts log (CSV)'}
+          {exporting ? 'Exportando…' : exported ? 'Exportar novamente' : 'Exportar histórico de tentativas (CSV)'}
         </button>
       </div>
       <form onSubmit={handleReset} className="mt-4">
         <label htmlFor="reset-phrase" className="font-mono text-[11px] uppercase text-mathua-muted">
-          Type <span className="text-mathua-primary">reset my progress</span> to confirm
+          Digite <span className="text-mathua-primary">reset my progress</span> para confirmar
         </label>
         <div className="flex flex-col sm:flex-row gap-2 mt-2">
           <input
@@ -148,7 +148,7 @@ export default function DangerZone() {
             disabled={!armed || busy}
             className="border border-mathua-red text-mathua-red hover:bg-mathua-red hover:text-white rounded-none px-4 h-10 text-xs font-mono disabled:opacity-40 min-h-[40px]"
           >
-            {busy ? 'Resetting…' : 'Reset everything above'}
+            {busy ? 'Redefinindo…' : 'Redefinir tudo acima'}
           </button>
         </div>
       </form>
@@ -156,7 +156,7 @@ export default function DangerZone() {
           one, which is how this hid for as long as it did. */}
       {phrase && !armed && (
         <p id="reset-phrase-hint" role="status" className="mt-2 font-mono text-[11px] text-mathua-secondary">
-          That does not match. Type <span className="text-mathua-primary">{RESET_PHRASE}</span> exactly.
+          O texto não confere. Digite <span className="text-mathua-primary">{RESET_PHRASE}</span> exatamente.
         </p>
       )}
       {error && <p className="mt-2 font-mono text-[11px] text-mathua-red">{error}</p>}

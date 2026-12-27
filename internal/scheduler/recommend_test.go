@@ -152,11 +152,11 @@ func TestRecommend_MasteredPrerequisiteWithWeaknessOfferedForRemediation(t *test
 	if remediation.Reason != ReasonPrerequisite {
 		t.Errorf("remediation reason = %q, want %q", remediation.Reason, ReasonPrerequisite)
 	}
-	if remediation.Badge != "Remediation" {
-		t.Errorf("remediation badge = %q, want Remediation", remediation.Badge)
+	if remediation.Badge != "Reforço" {
+		t.Errorf("remediation badge = %q, want Reforço", remediation.Badge)
 	}
-	if remediation.CTA != "Review prerequisite →" {
-		t.Errorf("remediation cta = %q, want Review prerequisite →", remediation.CTA)
+	if remediation.CTA != "Revisar pré-requisito →" {
+		t.Errorf("remediation cta = %q, want Revisar pré-requisito →", remediation.CTA)
 	}
 }
 
@@ -486,11 +486,11 @@ func TestRecommend_TargetedRemediation_KeyPrerequisitesInjectedAtFront(t *testin
 	if got.Primary.Reason != ReasonPrerequisite {
 		t.Errorf("primary reason = %q, want %q", got.Primary.Reason, ReasonPrerequisite)
 	}
-	if got.Primary.Badge != "Remediation" {
-		t.Errorf("primary badge = %q, want Remediation", got.Primary.Badge)
+	if got.Primary.Badge != "Reforço" {
+		t.Errorf("primary badge = %q, want Reforço", got.Primary.Badge)
 	}
-	if got.Primary.CTA != "Review prerequisite →" {
-		t.Errorf("primary cta = %q, want Review prerequisite →", got.Primary.CTA)
+	if got.Primary.CTA != "Revisar pré-requisito →" {
+		t.Errorf("primary cta = %q, want Revisar pré-requisito →", got.Primary.CTA)
 	}
 	if got.Primary.Action.Href != "/learn?concept=a" {
 		t.Errorf("primary href = %q, want /learn?concept=a", got.Primary.Action.Href)

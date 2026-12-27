@@ -29,8 +29,8 @@ export default function LessonCredits({
   if (credit !== 'orcca') return null
   return (
     <p className={`mt-3 font-mono text-[11px] leading-relaxed text-mathua-muted ${className}`}>
-      Original source material, products with readable and accessible math content and other
-      information are freely available at{' '}
+      O material original, produtos com conteúdo matemático legível e acessível e outras
+      informações estão disponíveis gratuitamente em{' '}
       <a href="https://pcc.edu/orcca" className="text-mathua-blue hover:underline">
         pcc.edu/orcca
       </a>
