@@ -2,6 +2,7 @@
 package server
 
 import (
+	"github.com/chuma-beep/mathua/internal/concepts"
 	"github.com/chuma-beep/mathua/internal/engine"
 	"github.com/chuma-beep/mathua/internal/planning"
 )
@@ -50,6 +51,18 @@ var ptbrActiveCourses = map[string]bool{
 var ptbrActiveDestinations = map[string]bool{
 	"linear-algebra":    true,
 	"probability-stats": true,
+}
+
+func appendPTBRExcludedConcepts(dag *concepts.DAG, exclude []string) []string {
+	if ptbrShowUniversity || dag == nil {
+		return exclude
+	}
+	for _, c := range dag.Order() {
+		if !ptbrActiveDomains[c.Domain] {
+			exclude = append(exclude, c.ID)
+		}
+	}
+	return exclude
 }
 
 func isPTBRActiveDomain(id string) bool {

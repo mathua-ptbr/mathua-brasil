@@ -47,9 +47,9 @@ export default function VisualFigure({ visual }: VisualFigureProps) {
 
   if (!entry || !parsed || !parsed.success || !Template) {
     return (
-      <FigureFrame title={visual.title || 'Interactive figure'} caption={visual.caption} readout={[]}>
+      <FigureFrame title={visual.title || 'Figura interativa'} caption={visual.caption} readout={[]}>
         <p className="font-mono text-[11px] text-mathua-muted">
-          This figure could not be shown. The lesson continues below.
+          Não foi possível exibir esta figura. A aula continua abaixo.
         </p>
       </FigureFrame>
     )
@@ -58,16 +58,16 @@ export default function VisualFigure({ visual }: VisualFigureProps) {
   return (
     <VisualErrorBoundary
       fallback={
-        <FigureFrame title={visual.title || 'Interactive figure'} caption={visual.caption} readout={[]}>
+        <FigureFrame title={visual.title || 'Figura interativa'} caption={visual.caption} readout={[]}>
           <p className="font-mono text-[11px] text-mathua-muted">
-            This figure could not be shown. The lesson continues below.
+            Não foi possível exibir esta figura. A aula continua abaixo.
           </p>
         </FigureFrame>
       }
     >
       <Suspense
         fallback={
-          <FigureFrame title={visual.title || 'Interactive figure'} readout={[]}>
+          <FigureFrame title={visual.title || 'Figura interativa'} readout={[]}>
             <div
               className={`h-[260px] w-full bg-mathua-surface ${reducedMotion ? '' : 'animate-pulse'}`}
               aria-hidden="true"

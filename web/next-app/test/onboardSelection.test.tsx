@@ -82,11 +82,13 @@ describe('/onboard domain selection', () => {
     expect(Number(scopeShown())).toBeGreaterThanOrEqual(one)
   })
 
-  it('selects every domain, and the scope is the whole corpus', async () => {
+  it('selects every active domain, and the scope matches them', async () => {
+    const active = new Set<string>(DOMAIN_ORDER)
+    const activeIds = concepts.filter(c => active.has(c.domain)).map(c => c.id)
     render(<OnboardPage />)
     await waitFor(() => expect(screen.getByText('Selecionar tudo')).toBeTruthy())
     fireEvent.click(screen.getByText('Selecionar tudo'))
-    expect(Number(scopeShown())).toBe(concepts.length)
+    expect(Number(scopeShown())).toBe(scopeSize(activeIds))
     expect(startButton().disabled).toBe(false)
   })
 

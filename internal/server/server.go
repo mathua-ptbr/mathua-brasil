@@ -2602,6 +2602,7 @@ func (s *Server) handleNext(w http.ResponseWriter, r *http.Request) {
 			}
 		}
 	}
+	exclude = appendPTBRExcludedConcepts(s.eng.GetDAG(), exclude)
 	resp, err := s.eng.RecommendNext(studentID, exclude)
 	if err != nil {
 		writeJSON(w, map[string]interface{}{

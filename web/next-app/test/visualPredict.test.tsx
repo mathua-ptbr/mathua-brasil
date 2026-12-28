@@ -53,6 +53,6 @@ describe('predict before you reveal', () => {
         </FigureFrame>
       </PredictProvider>,
     )
-    expect(screen.queryByText('Predict first')).toBeNull()
+    expect(screen.queryByText('Faça uma previsão')).toBeNull()
   })
 })

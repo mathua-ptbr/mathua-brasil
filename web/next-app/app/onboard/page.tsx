@@ -185,8 +185,10 @@ export default function OnboardPage() {
 
   useEffect(() => {
     if (!mounted) return
+    const activeDomains = new Set(domainOrder)
     const map = new Map<string, string[]>()
     for (const c of conceptsData) {
+      if (!activeDomains.has(c.domain)) continue
       const list = map.get(c.domain) || []
       list.push(c.id)
       map.set(c.domain, list)

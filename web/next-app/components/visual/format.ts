@@ -6,7 +6,7 @@ export function fmt(value: number, digits = 2): string {
   const safe = Math.abs(value) < 1e-10 ? 0 : value
   const text = safe.toFixed(digits)
   if (!text.includes('.')) return text
-  return text.replace(/0+$/, '').replace(/\.$/, '')
+  return text.replace(/0+$/, '').replace(/\.$/, '').replace('.', ',')
 }
 
 export function fmtSigned(value: number, digits = 2): string {
@@ -15,7 +15,7 @@ export function fmtSigned(value: number, digits = 2): string {
 }
 
 export function fmtVec(v: [number, number], digits = 2): string {
-  return `(${fmt(v[0], digits)}, ${fmt(v[1], digits)})`
+  return `(${fmt(v[0], digits)}; ${fmt(v[1], digits)})`
 }
 
 export function fmtRadians(value: number): string {

@@ -48,7 +48,7 @@ export default function UnitCircle({ params, title, caption }: TemplateProps) {
   const theta = point.theta
   const normalizedDegrees = radiansToDegrees(theta)
   const selectedAngle = COMMON_ANGLES.find((value) => Math.abs(value - normalizedDegrees) < 0.5)
-  const tanValue = point.tan === null ? 'undefined' : fmt(point.tan, 3)
+  const tanValue = point.tan === null ? 'indefinida' : fmt(point.tan, 3)
 
   const toX = invertLinear(-1.25, 1.25, PLOT_X0, PLOT_X1)
   const toY = invertLinear(1.25, -1.25, PLOT_Y0, PLOT_Y1)
@@ -89,30 +89,30 @@ export default function UnitCircle({ params, title, caption }: TemplateProps) {
 
   return (
     <FigureFrame
-      title={title ?? 'One angle, one point, two graphs'}
-      hint="Drag the point around the circle, or change the angle. Sine is the height, cosine is the horizontal coordinate, and both reappear on the graph below."
+      title={title ?? 'Um ângulo, um ponto, dois gráficos'}
+      hint="Arraste o ponto pela circunferência ou altere o ângulo. O seno é a altura, o cosseno é a coordenada horizontal, e ambos reaparecem no gráfico abaixo."
       caption={
         caption ??
-        'A point on the unit circle has coordinates (cos θ, sin θ). The angle turns counterclockwise from the positive x-axis, and the same angle marks the sine and cosine values on the graph below. Adding 360° returns to the same point.'
+        'Um ponto no círculo unitário tem coordenadas (cos θ; sen θ). O ângulo gira no sentido anti-horário a partir do eixo x positivo, e o mesmo ângulo marca os valores de seno e cosseno no gráfico abaixo. Somar 360° retorna ao mesmo ponto.'
       }
       onReset={reset}
       controls={
         <div className="space-y-2">
-          <Slider label="Angle" value={angle} min={-360} max={360} step={1} onChange={setAngle} suffix="°" />
+          <Slider label="Ângulo" value={angle} min={-360} max={360} step={1} onChange={setAngle} suffix="°" />
           <div className="flex items-center gap-2">
             <label htmlFor="unit-circle-common-angle" className="shrink-0 font-mono text-xs text-mathua-muted">
-              Common angle
+              Ângulo notável
             </label>
             <select
               id="unit-circle-common-angle"
-              aria-label="Common angle"
+              aria-label="Ângulo notável"
               value={selectedAngle === undefined ? '' : String(selectedAngle)}
               onChange={(event) => {
                 if (event.target.value !== '') setAngle(Number(event.target.value))
               }}
               className="h-10 min-w-0 border border-mathua-border bg-transparent px-2 font-mono text-xs text-mathua-secondary"
             >
-              {selectedAngle === undefined && <option value="">Custom</option>}
+              {selectedAngle === undefined && <option value="">Personalizado</option>}
               {COMMON_ANGLES.map((value) => (
                 <option key={value} value={value}>
                   {value}°
@@ -121,22 +121,22 @@ export default function UnitCircle({ params, title, caption }: TemplateProps) {
             </select>
           </div>
           <div className="grid grid-cols-2 gap-2">
-            <Toggle label="Show sine" checked={showSin} onChange={setShowSin} />
-            <Toggle label="Show cosine" checked={showCos} onChange={setShowCos} />
+            <Toggle label="Mostrar seno" checked={showSin} onChange={setShowSin} />
+            <Toggle label="Mostrar cosseno" checked={showCos} onChange={setShowCos} />
           </div>
         </div>
       }
       readout={[
-        { label: 'angle', value: angleLabel(angle) },
-        { label: 'angle on circle', value: angleLabel(normalizedDegrees) },
-        { label: 'radians', value: `${fmt(theta, 3)} rad` },
-        { label: 'point', value: `(${fmt(point.cos, 3)}, ${fmt(point.sin, 3)})` },
+        { label: 'ângulo', value: angleLabel(angle) },
+        { label: 'ângulo no círculo', value: angleLabel(normalizedDegrees) },
+        { label: 'radianos', value: `${fmt(theta, 3)} rad` },
+        { label: 'ponto', value: `(${fmt(point.cos, 3)}; ${fmt(point.sin, 3)})` },
         { label: 'cos θ', value: fmt(point.cos, 4) },
-        { label: 'sin θ', value: fmt(point.sin, 4) },
-        { label: 'tan θ', value: tanValue },
-        { label: 'quadrant', value: point.quadrant === 'axis' ? 'on an axis' : point.quadrant },
-        { label: 'reference angle', value: angleLabel(radiansToDegrees(point.referenceAngle)) },
-        { label: 'sin² + cos²', value: fmt(point.sin * point.sin + point.cos * point.cos, 6) },
+        { label: 'sen θ', value: fmt(point.sin, 4) },
+        { label: 'tg θ', value: tanValue },
+        { label: 'quadrante', value: point.quadrant === 'axis' ? 'sobre um eixo' : point.quadrant },
+        { label: 'ângulo de referência', value: angleLabel(radiansToDegrees(point.referenceAngle)) },
+        { label: 'sen² + cos²', value: fmt(point.sin * point.sin + point.cos * point.cos, 6) },
       ]}
     >
       <svg
@@ -145,7 +145,7 @@ export default function UnitCircle({ params, title, caption }: TemplateProps) {
         className="mx-auto block h-auto w-full max-w-[420px] font-mono"
         style={{ touchAction: 'none' }}
         role="img"
-        aria-label={`Unit circle at ${angleLabel(normalizedDegrees)} with its sine and cosine graph`}
+        aria-label={`Círculo unitário em ${angleLabel(normalizedDegrees)} com os gráficos de seno e cosseno`}
       >
         <line x1={PLOT_X0} y1={CY} x2={PLOT_X1} y2={CY} stroke="var(--text-muted)" strokeWidth="0.8" />
         <line x1={CX} y1={PLOT_Y0} x2={CX} y2={PLOT_Y1} stroke="var(--text-muted)" strokeWidth="0.8" />
@@ -229,7 +229,7 @@ export default function UnitCircle({ params, title, caption }: TemplateProps) {
           θ
         </text>
         <text x={PLOT_X0 + 2} y={PLOT_Y0 + 10} fontSize="9" fill="var(--text-muted)">
-          unit circle
+          círculo unitário
         </text>
 
         <line x1={GRAPH_X0} y1={graphY(0)} x2={GRAPH_X1} y2={graphY(0)} stroke="var(--text-muted)" strokeWidth="0.8" />
@@ -287,7 +287,7 @@ export default function UnitCircle({ params, title, caption }: TemplateProps) {
         ))}
 
         <text x={GRAPH_X0 + 2} y={GRAPH_Y0 + 8} fontSize="9" fill="var(--accent-blue)">
-          sin
+          sen
         </text>
         <text x={GRAPH_X0 + 26} y={GRAPH_Y0 + 8} fontSize="9" fill="var(--accent-teal)">
           cos

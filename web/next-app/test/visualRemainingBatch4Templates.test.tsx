@@ -13,10 +13,10 @@ const readout = () => screen.getByTestId('visual-readout').textContent ?? ''
 describe('arithmetic and algebra lab', () => {
   it('shows signed order and a balanced equation', () => {
     const { unmount } = render(<NumberLineLab params={{ mode: 'signed', a: -4, b: 2 }} />)
-    expect(readout()).toContain('-4 is left of 2')
+    expect(readout()).toContain('-4 está à esquerda de 2')
     unmount()
     render(<NumberLineLab params={{ mode: 'balance', guess: 2, constant: 3, total: 8 }} />)
-    expect(readout()).toContain('solution5')
+    expect(readout()).toContain('solução5')
   })
 })
 
@@ -86,7 +86,7 @@ describe('machine-learning fit', () => {
     unmount()
     render(<ModelFit params={{ mode: 'logistic', threshold: 0 }} />)
     expect(readout()).toContain('probability at x = 1')
-    expect(readout()).toContain('0.88')
+    expect(readout()).toContain('0,88')
   })
 
   it('keeps a keyboard-operable rate slider', () => {

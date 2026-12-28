@@ -16,7 +16,7 @@ describe('sinusoid explorer', () => {
     expect(text).toContain('equationy = sin(x)')
     expect(text).toContain('amplitude1')
     expect(text).toContain('period2π')
-    expect(text).toContain('frequency0.159 cycles/unit')
+    expect(text).toContain('frequency0,159 cycles/unit')
     expect(text).toContain('phase shift0')
     expect(text).toContain('maximum1')
     expect(text).toContain('minimum-1')
@@ -40,7 +40,7 @@ describe('sinusoid explorer', () => {
     render(<SinusoidExplorer title="The sinusoid" params={{}} />)
     setSlider('Coefficient B', 2)
     expect(readout()).toContain('periodπ')
-    expect(readout()).toContain('frequency0.318 cycles/unit')
+    expect(readout()).toContain('frequency0,318 cycles/unit')
     expect(readout()).toContain('equationy = sin(2x)')
   })
 

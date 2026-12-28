@@ -46,7 +46,7 @@ export function PredictBlock({ predict }: { predict: PredictSpec }) {
 
   return (
     <fieldset className="mb-3 border border-mathua-border px-3 py-2">
-      <legend className="px-1 font-mono text-[10px] tracking-wide text-mathua-muted">Predict first</legend>
+      <legend className="px-1 font-mono text-[10px] tracking-wide text-mathua-muted">Faça uma previsão</legend>
       <p className="font-mono text-[11px] leading-relaxed text-mathua-primary">{predict.question}</p>
       <div className="mt-2 space-y-1">
         {predict.options.map((option, index) => {

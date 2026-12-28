@@ -1,28 +1,24 @@
 import type { VisualSpec } from '@/components/visual/types'
 
-// The three figures the announcement shows. They are the ones that read without
-// a caption: the unit circle driving a sine wave, a vortex whose circulation is
-// the curl times the area, and a washer slice that is the volume formula.
-//
-// This is launch content, not a gallery. Change these three specs to change what
-// the announcement page shows.
+// Três figuras interativas de Ensino Fundamental e Médio exibidas na página
+// inicial e em /announcements ("Em números").
 export const FEATURED_FIGURES: VisualSpec[] = [
   {
     type: 'trig.unitcircle',
-    title: 'The unit circle and the sine wave',
-    caption: 'Turn the angle and the height of the point is the sine. The wave beside it is the same height, unrolled.',
+    title: 'O círculo unitário e a onda senoidal',
+    caption: 'Gire o ângulo e a altura do ponto é o seno. A onda ao lado é essa mesma altura, desenrolada.',
     params: { angle: 45, showSin: true, showCos: true },
   },
   {
-    type: 'calc.vectorfield',
-    title: 'Circulation is curl times area',
-    caption: 'The red loop is the path. The circulation around it equals the curl at the centre times the area inside, which is Green\'s theorem drawn rather than asserted.',
-    params: { preset: 'vortex', radius: 1.2, showStreamlines: true },
+    type: 'arith.line',
+    title: 'Porcentagem é parte de um todo',
+    caption: 'Altere a porcentagem ou a base e veja na barra e na leitura quanto o valor aumenta ou diminui.',
+    params: { mode: 'percent', percent: 25, base: 80 },
   },
   {
-    type: 'calc.solidrev',
-    title: 'The slice is the formula',
-    caption: 'A washer is the outer disk minus the hole. Move the slice and the volume it contributes is the number in the readout.',
-    params: { mode: 'washer', slice: 1.2 },
+    type: 'frac.line',
+    title: 'A mesma quantidade, de duas formas',
+    caption: 'Compare duas frações na reta numérica e em barras do mesmo tamanho para ver equivalência e soma.',
+    params: { numerator: 3, denominator: 4, otherNumerator: 1, otherDenominator: 2 },
   },
 ]

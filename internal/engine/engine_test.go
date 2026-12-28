@@ -617,10 +617,10 @@ func TestEngine_Halt_KeyPrerequisites_TargetedRemediation(t *testing.T) {
 	if rec.Primary == nil || rec.Primary.ConceptID != "a" {
 		t.Fatalf("expected primary recommendation to be key prerequisite a, got %+v", rec.Primary)
 	}
-	if rec.Primary.Badge != "Remediation" {
+	if rec.Primary.Badge != "Reforço" {
 		t.Errorf("expected badge Remediation, got %s", rec.Primary.Badge)
 	}
-	if rec.Primary.CTA != "Review prerequisite →" {
+	if rec.Primary.CTA != "Revisar pré-requisito →" {
 		t.Errorf("expected cta 'Review prerequisite →', got %s", rec.Primary.CTA)
 	}
 
@@ -761,7 +761,7 @@ func TestEngine_RemedialQueue_PersistenceAcrossRestart(t *testing.T) {
 	if rec.Primary == nil || rec.Primary.ConceptID != "a" {
 		t.Fatalf("expected primary recommendation 'a', got %+v", rec.Primary)
 	}
-	if rec.Primary.Badge != "Remediation" {
+	if rec.Primary.Badge != "Reforço" {
 		t.Errorf("expected badge Remediation, got %s", rec.Primary.Badge)
 	}
 

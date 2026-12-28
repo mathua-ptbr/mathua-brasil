@@ -196,6 +196,9 @@ func TestReadiness_DecayedPrereqAgreesWithGate(t *testing.T) {
 // A completed diagnostic is never offered back as the active task, even when the
 // seeded rows leave mastery at zero.
 func TestNext_CompletedDiagnosticIsNotAnActiveTask(t *testing.T) {
+	prev := ptbrShowUniversity
+	ptbrShowUniversity = true
+	defer func() { ptbrShowUniversity = prev }()
 	mux, store := gatedServer(t)
 	token, sid := guestTokenAndID(t, mux)
 

@@ -49,7 +49,7 @@ const gcd = (a: number, b: number): number => {
 export function compareSigned(a: number, b: number): SignedComparison {
   const order = a < b ? -1 : a > b ? 1 : 0
   const sentence =
-    order === 0 ? `${a} and ${b} are the same point` : order < 0 ? `${a} is left of ${b}` : `${a} is right of ${b}`
+    order === 0 ? `${a} e ${b} são o mesmo ponto` : order < 0 ? `${a} está à esquerda de ${b}` : `${a} está à direita de ${b}`
   return { order, left: Math.min(a, b), right: Math.max(a, b), sentence }
 }
 
@@ -73,7 +73,7 @@ export function ratioForm(a: number, b: number): RatioForm {
     b: Math.trunc(b),
     simplifiedA,
     simplifiedB,
-    sentence: `${Math.trunc(a)} : ${Math.trunc(b)} simplifies to ${simplifiedA} : ${simplifiedB}`,
+    sentence: `${Math.trunc(a)} : ${Math.trunc(b)} simplifica para ${simplifiedA} : ${simplifiedB}`,
   }
 }
 

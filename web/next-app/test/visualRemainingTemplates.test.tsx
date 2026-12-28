@@ -20,7 +20,7 @@ describe('slope field figure', () => {
     expect(readout()).toContain("y' = y")
     expect(readout()).toContain('(0, 1)')
     expect(readout()).toContain('RK4')
-    expect(readout()).toContain('0.1')
+    expect(readout()).toContain('0,1')
     expect(readout()).not.toContain('NaN')
     expect(screen.getByRole('img').getAttribute('aria-label')).toContain("y' = y")
     expect(document.querySelectorAll('line').length).toBeGreaterThan(100)
@@ -36,9 +36,9 @@ describe('slope field figure', () => {
   it('switches integrator and step size', () => {
     render(<SlopeField title="Slope field" params={{ method: 'euler', step: 0.25 }} />)
     expect(readout()).toContain('Euler')
-    expect(readout()).toContain('0.25')
+    expect(readout()).toContain('0,25')
     setSlider('step h', 0.05)
-    expect(readout()).toContain('0.05')
+    expect(readout()).toContain('0,05')
   })
 
   it('keeps the curve finite when it leaves the window', () => {
@@ -55,7 +55,7 @@ describe('root iteration figure', () => {
     expect(readout()).toContain('x² − 2')
     expect(readout()).toContain('Newton')
     expect(readout()).toContain('√2')
-    expect(readout()).toContain('1.414')
+    expect(readout()).toContain('1,414')
     expect(readout()).not.toContain('NaN')
   })
 

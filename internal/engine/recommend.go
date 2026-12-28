@@ -263,7 +263,7 @@ func (e *Engine) ReviewsDueReadOnly(studentID string) (int, error) {
 func (e *Engine) RecommendNext(studentID string, exclude []string) (scheduler.RecommendationResponse, error) {
 	if studentID == "" {
 		return scheduler.New(e.dag).Recommend(scheduler.RecommendInput{
-			Now: time.Now(), Weakness: map[string]float64{},
+			Now: time.Now(), Weakness: map[string]float64{}, ExcludeConceptIds: exclude,
 		}), nil
 	}
 	progress, err := e.repo.GetAllProgress(studentID)

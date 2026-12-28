@@ -14,7 +14,7 @@ describe('contour integral template', () => {
         params={{ path: 'circle', fn: 'inv', reverse: false, radius: 1, centerX: 0, t: 1 }}
       />,
     )
-    expect(readout()).toContain('0 + 6.28i')
+    expect(readout()).toContain('0 + 6,28i')
     expect(readout()).toContain('poleclear')
   })
 
@@ -26,7 +26,7 @@ describe('contour integral template', () => {
       />,
     )
     fireEvent.click(screen.getByLabelText('Traverse backwards'))
-    expect(readout()).toContain('0 − 6.28i')
+    expect(readout()).toContain('0 − 6,28i')
   })
 
   it('gives zero for a circle that does not enclose the pole', () => {

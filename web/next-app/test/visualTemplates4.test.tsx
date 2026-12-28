@@ -9,7 +9,7 @@ function readout() {
 describe('complex level curves', () => {
   it('reports the right angle between the families at a regular point', () => {
     render(<ComplexLevels title="Levels" params={{ fn: 'square', probe: [1, 0.6], levels: 5, showImag: true }} />)
-    expect(readout()).toContain('f(z)0.64 + 1.2i')
+    expect(readout()).toContain('f(z)0,64 + 1,2i')
     expect(readout()).toContain('Cauchy-Riemannsatisfied')
     expect(readout()).toContain('angle90°')
   })

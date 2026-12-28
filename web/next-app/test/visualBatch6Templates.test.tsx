@@ -23,7 +23,7 @@ describe('VectorFieldLab', () => {
     const text = readout()
     expect(text).toContain('divergence0')
     expect(text).toContain('curl2')
-    expect(text).toContain('circulation9.048')
+    expect(text).toContain('circulation9,048')
     expect(text).toContain('Green checkholds')
     expect(screen.getByRole('img').getAttribute('aria-label')).toContain('Vector field')
   })
@@ -33,14 +33,14 @@ describe('VectorFieldLab', () => {
     choose('Field', 'source')
     const text = readout()
     expect(text).toContain('divergence2')
-    expect(text).toContain('flux9.048')
+    expect(text).toContain('flux9,048')
     expect(text).toContain('circulation0')
   })
 
   it('grows the loop and the integral with it', () => {
     render(<VectorFieldLab title="Field" params={params} />)
     setSlider('Loop radius', 2)
-    expect(readout()).toContain('circulation25.133')
+    expect(readout()).toContain('circulation25,133')
   })
 })
 
@@ -50,8 +50,8 @@ describe('SurfaceLab', () => {
   it('draws the tangent plane at the probe', () => {
     render(<SurfaceLab title="Surface" params={params} />)
     const text = readout()
-    expect(text).toContain('z at probe1.36')
-    expect(text).toContain('gradient(2, 1.2)')
+    expect(text).toContain('z at probe1,36')
+    expect(text).toContain('gradient(2, 1,2)')
     expect(text).toContain('classificationminimum')
     expect(screen.getByRole('img').getAttribute('aria-label')).toContain('tangent plane')
   })
@@ -73,7 +73,7 @@ describe('RegionIntegral', () => {
   it('reports the estimate and the exact area', () => {
     render(<RegionIntegral title="Region" params={params} />)
     const text = readout()
-    expect(text).toContain('exact0.1667')
+    expect(text).toContain('exact0,1667')
     expect(text).toContain('cells inside')
     expect(text).toContain('area elementdx dy')
     expect(screen.getByRole('img').getAttribute('aria-label')).toContain('partitioned')
@@ -83,14 +83,14 @@ describe('RegionIntegral', () => {
     render(<RegionIntegral title="Region" params={params} />)
     setSlider('Cells per side', 40)
     expect(readout()).toContain('cells inside')
-    expect(readout()).toContain('exact0.1667')
+    expect(readout()).toContain('exact0,1667')
   })
 
   it('switches to the polar region and names its area element', () => {
     render(<RegionIntegral title="Region" params={params} />)
     choose('Region', 'polar')
     const text = readout()
-    expect(text).toContain('exact0.7854')
+    expect(text).toContain('exact0,7854')
     expect(text).toContain('area elementr dr dθ')
   })
 })
@@ -103,8 +103,8 @@ describe('SeriesLab', () => {
     const text = readout()
     expect(text).toContain('statusconverges')
     expect(text).toContain('limit1')
-    expect(text).toContain('partial sum0.99976')
-    expect(text).toContain('ratio |aₙ₊₁/aₙ|0.5')
+    expect(text).toContain('partial sum0,99976')
+    expect(text).toContain('ratio |aₙ₊₁/aₙ|0,5')
   })
 
   it('shows the harmonic series diverging', () => {
@@ -118,7 +118,7 @@ describe('SeriesLab', () => {
   it('adds terms on demand', () => {
     render(<SeriesLab title="Series" params={params} />)
     setSlider('Terms', 2)
-    expect(readout()).toContain('partial sum0.75')
+    expect(readout()).toContain('partial sum0,75')
   })
 })
 
@@ -128,7 +128,7 @@ describe('AccumulationLab', () => {
   it('differentiates the area back to f(x)', () => {
     render(<AccumulationLab title="Area" params={params} />)
     const text = readout()
-    expect(text).toContain('area A(x)2.625')
+    expect(text).toContain('area A(x)2,625')
     expect(text).toContain('f(x)4')
     expect(text).toContain('theorem holds')
     expect(screen.getByRole('img').getAttribute('aria-label')).toContain('Area under')
@@ -149,9 +149,9 @@ describe('SolidRevolution', () => {
   it('reports the washer slice and the total volume', () => {
     render(<SolidRevolution title="Solid" params={params} />)
     const text = readout()
-    expect(text).toContain('radius there1.24')
-    expect(text).toContain('slice area4.3279')
-    expect(text).toContain('total volume8.1263')
+    expect(text).toContain('radius there1,24')
+    expect(text).toContain('slice area4,3279')
+    expect(text).toContain('total volume8,1263')
     expect(screen.getByRole('img').getAttribute('aria-label')).toContain('Washer body')
   })
 
@@ -166,7 +166,7 @@ describe('SolidRevolution', () => {
   it('moves the slice', () => {
     render(<SolidRevolution title="Solid" params={params} />)
     setSlider('Slice position', 2)
-    expect(readout()).toContain('radius there1.4')
+    expect(readout()).toContain('radius there1,4')
   })
 })
 
@@ -176,8 +176,8 @@ describe('ConditionalArea', () => {
   it('draws the multiplication rule as an area', () => {
     render(<ConditionalArea title="Conditional" params={params} />)
     const text = readout()
-    expect(text).toContain('P(A ∩ B)0.32')
-    expect(text).toContain('P(A)0.5')
+    expect(text).toContain('P(A ∩ B)0,32')
+    expect(text).toContain('P(A)0,5')
     expect(text).toContain('independencefails')
     expect(screen.getByRole('img').getAttribute('aria-label')).toContain('Unit square split')
   })

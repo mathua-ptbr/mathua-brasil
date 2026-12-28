@@ -20,9 +20,9 @@ describe('visual templates', () => {
         params={{ matrix: [1, 0.5, 0.5, 1], vector: [2, 1], showGrid: true }}
       />,
     )
-    expect(readout()).toContain('0.75')
+    expect(readout()).toContain('0,75')
     fireEvent.change(screen.getByLabelText('a'), { target: { value: '2' } })
-    expect(readout()).toContain('1.75')
+    expect(readout()).toContain('1,75')
   })
 
   it('tangent line moves its point and recomputes f(x)', () => {
@@ -57,7 +57,7 @@ describe('visual templates', () => {
       />,
     )
     fireEvent.change(screen.getByLabelText('z re'), { target: { value: '2' } })
-    expect(readout()).toContain('2.15')
+    expect(readout()).toContain('2,15')
   })
 
   it('normal curve reports the probability at the moved point', () => {
@@ -67,9 +67,9 @@ describe('visual templates', () => {
         params={{ mu: 0, sigma: 1, x: 1, bands: true }}
       />,
     )
-    expect(readout()).toContain('0.84')
+    expect(readout()).toContain('0,84')
     fireEvent.change(screen.getByLabelText('x'), { target: { value: '0' } })
-    expect(readout()).toContain('P(X ≤ x)0.5')
+    expect(readout()).toContain('P(X ≤ x)0,5')
   })
 
   it('rotation leaves distances unchanged and moves the vertex', () => {
@@ -87,9 +87,9 @@ describe('visual templates', () => {
         }}
       />,
     )
-    expect(readout()).toContain('1.73')
+    expect(readout()).toContain('1,73')
     fireEvent.change(screen.getByLabelText('angle'), { target: { value: '90' } })
-    expect(readout()).toContain('(0, 2)')
+    expect(readout()).toContain('(0; 2)')
     expect(readout()).toContain('side')
   })
 
@@ -113,7 +113,7 @@ describe('visual templates', () => {
     // The first vertex is selected by default, and moving it moves its image:
     // a 30 degree turn sends (1, 0) to (0.87, 0.5).
     fireEvent.change(screen.getByLabelText('x'), { target: { value: '1' } })
-    expect(readout()).toContain('(0.87, 0.5)')
+    expect(readout()).toContain('(0,87; 0,5)')
 
     fireEvent.click(screen.getByRole('button', { name: 'Add vertex' }))
     expect(readout()).toContain('vertices4')
@@ -125,7 +125,7 @@ describe('visual templates', () => {
 describe('visual dispatcher', () => {
   it('explains an unknown template without breaking the lesson', () => {
     render(<VisualFigure visual={{ type: 'not.a.template' }} />)
-    expect(screen.getByText(/This figure could not be shown/)).toBeInTheDocument()
+    expect(screen.getByText(/Não foi possível exibir esta figura/)).toBeInTheDocument()
   })
 })
 
@@ -144,8 +144,8 @@ describe('matrix edge cases', () => {
         }}
       />,
     )
-    expect(readout()).toContain('|Av|2.83')
-    expect(readout()).toContain('|BAv|4.47')
+    expect(readout()).toContain('|Av|2,83')
+    expect(readout()).toContain('|BAv|4,47')
   })
 
   it('collapses a singular matrix and keeps a zero vector finite', () => {
@@ -157,7 +157,7 @@ describe('matrix edge cases', () => {
     )
     expect(readout()).toContain('orientationcollapsed')
     expect(readout()).toContain('area0')
-    expect(readout()).toContain('v(0, 0)')
+    expect(readout()).toContain('v(0; 0)')
     expect(readout()).toContain('|Av|0')
     expect(readout()).not.toContain('NaN')
     expect(readout()).not.toContain('—')
@@ -185,7 +185,7 @@ describe('matrix determinant cases', () => {
       />,
     )
     expect(readout()).toContain('orientationpreserved')
-    expect(readout()).toContain('area1.44')
+    expect(readout()).toContain('area1,44')
     positive.unmount()
 
     const negative = render(
@@ -194,7 +194,7 @@ describe('matrix determinant cases', () => {
         params={{ matrix: [0.2, 1, 1, 0.2], vector: [2, 1], showGrid: true, showBasis: true }}
       />,
     )
-    expect(readout()).toContain('det A-0.96')
+    expect(readout()).toContain('det A-0,96')
     expect(readout()).toContain('orientationreversed')
     negative.unmount()
 
@@ -243,7 +243,7 @@ describe('tangent line edge cases', () => {
   it('stays finite at the minimum h', () => {
     renderTangent({ coeffs: [0, 0, 1], x: 1, h: 0.05, window: [-2, 3] })
     expect(readout()).not.toContain('NaN')
-    expect(readout()).toContain('h0.05')
+    expect(readout()).toContain('h0,05')
   })
 })
 
@@ -259,13 +259,13 @@ describe('Riemann sum edge cases', () => {
 
   it('treats a reversed interval as the same interval rather than a mirrored one', () => {
     const forward = render(<RiemannSum title="Forward" params={{ coeffs: [0, 0, 1], a: 0, b: 2, n: 4, rule: 'left' }} />)
-    expect(readout()).toContain('sum1.75')
+    expect(readout()).toContain('sum1,75')
     expect(rectCount()).toBe(4)
     forward.unmount()
     // a > b used to draw a mirrored curve with zero-width rectangles, because the
     // rectangle width was computed as X(x1) - X(x0) and clamped at zero.
     render(<RiemannSum title="Reversed" params={{ coeffs: [0, 0, 1], a: 2, b: 0, n: 4, rule: 'left' }} />)
-    expect(readout()).toContain('sum1.75')
+    expect(readout()).toContain('sum1,75')
     expect(rectCount()).toBe(4)
     const widths = Array.from(screen.getByRole('img').querySelectorAll('rect')).map((r) => Number(r.getAttribute('width')))
     expect(Math.min(...widths)).toBeGreaterThan(0)
@@ -296,8 +296,8 @@ describe('complex multiplication edge cases', () => {
       />,
     )
     // 120 degrees plus 120 degrees is 240, which the product reports as -120.
-    expect(readout()).toContain('arg zw-2.09')
-    expect(readout()).toContain('arg sum-2.09')
+    expect(readout()).toContain('arg zw-2,09')
+    expect(readout()).toContain('arg sum-2,09')
   })
 
   it('says the argument is undefined at the origin instead of calling it zero', () => {
@@ -314,12 +314,12 @@ describe('normal curve edge cases', () => {
   it('keeps a fixed window so sigma visibly widens the curve', () => {
     render(<NormalCurve title="Normal" params={{ mu: 0, sigma: 1, x: 1, bands: true }} />)
     // peak density is 1/sqrt(2 pi) at sigma 1 and a quarter of that at sigma 4
-    expect(readout()).toContain('peak0.399')
+    expect(readout()).toContain('peak0,399')
     fireEvent.change(screen.getByLabelText('σ'), { target: { value: '4' } })
-    expect(readout()).toContain('peak0.1')
+    expect(readout()).toContain('peak0,1')
     expect(readout()).toContain('σ4')
     // the band probability is the same curve area at every sigma
-    expect(readout()).toContain('μ ± σ0.6827')
+    expect(readout()).toContain('μ ± σ0,6827')
   })
 
   it('reports a value outside the window without pretending the marker is there', () => {
@@ -330,8 +330,8 @@ describe('normal curve edge cases', () => {
 
   it('survives the smallest sigma the schema allows', () => {
     render(<NormalCurve title="Normal" params={{ mu: 0, sigma: 0.1, x: 0.1, bands: true }} />)
-    expect(readout()).toContain('σ0.1')
-    expect(readout()).toContain('peak3.989')
+    expect(readout()).toContain('σ0,1')
+    expect(readout()).toContain('peak3,989')
     expect(readout()).not.toContain('NaN')
   })
 })
@@ -342,7 +342,7 @@ describe('transform edge cases', () => {
   it('keeps the matrix, offset and area scale honest for translation and reflection', () => {
     const first = render(<Transform2D title="T" params={{ ...base, kind: 'translation' }} />)
     expect(readout()).toContain('matrix[[1, 0], [0, 1]]')
-    expect(readout()).toContain('offset(1, 0.5)')
+    expect(readout()).toContain('offset(1; 0,5)')
     expect(readout()).toContain('area scale1')
     first.unmount()
 
@@ -421,7 +421,7 @@ describe('matrix column combination', () => {
     const text = screen.getByTestId('visual-readout').textContent ?? ''
     // The arrows draw the two scaled columns; the readout has to say that their sum
     // is Av, because a reader should not have to infer the equation from the picture.
-    expect(text).toContain('Av = 2·(1.2, 0.4) + 1·(0.6, 1.4)')
-    expect(text).toContain('(3, 2.2)')
+    expect(text).toContain('Av = 2·(1,2, 0,4) + 1·(0,6, 1,4)')
+    expect(text).toContain('(3; 2,2)')
   })
 })

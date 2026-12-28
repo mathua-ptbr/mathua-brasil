@@ -47,7 +47,7 @@ describe('matrix figure: what the numbers say', () => {
     expect(readout()).toContain('orientationpreserved')
     // The determinant is printed at four decimals so it does not read as zero
     // beside an inverse that exists.
-    expect(readout()).toContain('det A0.005')
+    expect(readout()).toContain('det A0,005')
   })
 
   it('keeps the intermediate and composed results apart', () => {
@@ -57,8 +57,8 @@ describe('matrix figure: what the numbers say', () => {
         params={params([2, 0, 0, 1], { then: [2, 0, 0, 1], vector: [1, 2] })}
       />,
     )
-    expect(readout()).toContain('|Av|2.83')
-    expect(readout()).toContain('|BAv|4.47')
+    expect(readout()).toContain('|Av|2,83')
+    expect(readout()).toContain('|BAv|4,47')
     expect(readout()).toContain('det BA4')
   })
 
@@ -75,7 +75,7 @@ describe('matrix figure: what the numbers say', () => {
         <MatrixTransform2D title="Predict" params={params([1.2, 0.6, 0.4, 1.4])} />
       </PredictProvider>,
     )
-    expect(screen.getByText('Predict first')).toBeInTheDocument()
+    expect(screen.getByText('Faça uma previsão')).toBeInTheDocument()
     expect(screen.getAllByRole('radio')).toHaveLength(2)
   })
 })

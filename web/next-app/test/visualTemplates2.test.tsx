@@ -27,7 +27,7 @@ describe('second-tranche templates', () => {
       />,
     )
     // Identity, then a quarter turn: BA is the rotation, so (2, 1) lands on (-1, 2).
-    expect(readout()).toContain('BAv(-1, 2)')
+    expect(readout()).toContain('BAv(-1; 2)')
     expect(readout()).toContain('det BA1')
   })
 
@@ -84,9 +84,9 @@ describe('second-tranche templates', () => {
         params={{ population: 'skewed', n: 9, draws: 200, seed: 7 }}
       />,
     )
-    expect(readout()).toContain('standard error0.333')
+    expect(readout()).toContain('standard error0,333')
     fireEvent.change(screen.getByLabelText('n'), { target: { value: '25' } })
-    expect(readout()).toContain('standard error0.2')
+    expect(readout()).toContain('standard error0,2')
   })
 
   it('adds vectors and rescales one', () => {
@@ -96,10 +96,10 @@ describe('second-tranche templates', () => {
         params={{ a: [1, 2], b: [2, 0.5], k: -1.5, showSum: true }}
       />,
     )
-    expect(readout()).toContain('a + b3, 2.5')
-    expect(readout()).toContain('k b-3, -0.75')
+    expect(readout()).toContain('a + b3, 2,5')
+    expect(readout()).toContain('k b-3, -0,75')
     fireEvent.change(screen.getByLabelText('a x'), { target: { value: '3' } })
-    expect(readout()).toContain('a + b5, 2.5')
+    expect(readout()).toContain('a + b5, 2,5')
   })
 
   it('moves the least-squares line when a point moves', () => {
@@ -118,7 +118,7 @@ describe('second-tranche templates', () => {
         }}
       />,
     )
-    expect(readout()).toContain('slope1.2')
+    expect(readout()).toContain('slope1,2')
     const before = readout()
     fireEvent.change(screen.getByLabelText('y'), { target: { value: '8' } })
     expect(readout()).not.toBe(before)

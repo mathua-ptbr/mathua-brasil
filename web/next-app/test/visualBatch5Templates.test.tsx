@@ -20,8 +20,8 @@ describe('InferenceLab', () => {
     render(<InferenceLab title="Inference" params={params} />)
     const text = readout()
     expect(text).toContain('null distributionstandard normal')
-    expect(text).toContain('critical value1.96')
-    expect(text).toContain('p-value0.0574')
+    expect(text).toContain('critical value1,96')
+    expect(text).toContain('p-value0,0574')
     expect(text).toContain('decisionfail to reject')
     expect(text).toContain('Type II error')
     expect(screen.getByRole('img').getAttribute('aria-label')).toContain('Two-sided z test')
@@ -30,7 +30,7 @@ describe('InferenceLab', () => {
   it('moves the observation across the critical value', () => {
     render(<InferenceLab title="Inference" params={params} />)
     setSlider('Observed statistic', 2.5)
-    expect(readout()).toContain('p-value0.0124')
+    expect(readout()).toContain('p-value0,0124')
     expect(readout()).toContain('decisionreject')
   })
 
@@ -46,8 +46,8 @@ describe('InferenceLab', () => {
   it('changes alpha and the interval', () => {
     render(<InferenceLab title="Inference" params={params} />)
     setSlider('Alpha', 0.1)
-    expect(readout()).toContain('critical value1.645')
-    expect(readout()).toContain('alpha0.1')
+    expect(readout()).toContain('critical value1,645')
+    expect(readout()).toContain('alpha0,1')
   })
 })
 
@@ -80,7 +80,7 @@ describe('PhasePortrait', () => {
     choose('View', 'plane')
     choose('System', 'spiral')
     expect(readout()).toContain('classificationstable spiral')
-    expect(readout()).toContain('eigenvalues-0.5 ± 1i')
+    expect(readout()).toContain('eigenvalues-0,5 ± 1i')
     fireEvent.click(screen.getByLabelText('Show trajectories'))
     expect(readout()).toContain('trajectorieshidden')
   })
@@ -143,7 +143,7 @@ describe('OptimizationLab nonlinear modes', () => {
   it('shows that a non-stationary candidate has a nonzero along-constraint derivative', () => {
     render(<OptimizationLab title="Optimization" params={params} />)
     expect(readout()).toContain('statusnot stationary')
-    expect(readout()).toContain('along constraint-1.414')
+    expect(readout()).toContain('along constraint-1,414')
   })
 
   it('takes a Newton step from the current guess', () => {
@@ -151,9 +151,9 @@ describe('OptimizationLab nonlinear modes', () => {
     choose('Model', 'newton')
     setSlider('Steps', 1)
     const text = readout()
-    expect(text).toContain('last x1.5')
-    expect(text).toContain('next x1.2381')
-    expect(text).toContain('f′(x)5.5')
+    expect(text).toContain('last x1,5')
+    expect(text).toContain('next x1,2381')
+    expect(text).toContain('f′(x)5,5')
     expect(text).toContain('f″(x)21')
   })
 

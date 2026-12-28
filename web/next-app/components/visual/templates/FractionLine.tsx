@@ -63,7 +63,7 @@ export default function FractionLine({ params, title, caption }: TemplateProps) 
         ))}
         <circle cx={x(value)} cy={y} r="4" fill={color} />
         <text x={x(value)} y={y - 9} textAnchor="middle" fontSize="9" fill={color}>
-          {value.toFixed(3).replace(/0+$/, '').replace(/\.$/, '')}
+          {fmt(value, 3)}
         </text>
       </g>
     )
@@ -109,31 +109,31 @@ export default function FractionLine({ params, title, caption }: TemplateProps) 
 
   return (
     <FigureFrame
-      title={title ?? 'The same amount, two ways'}
-      hint="Move the numerators and denominators. The number line places each fraction, and the bars split the same whole into its denominator's parts."
+      title={title ?? 'A mesma quantidade, de duas formas'}
+      hint="Mova os numeradores e denominadores. A reta numérica posiciona cada fração, e as barras dividem o mesmo inteiro nas partes do denominador."
       caption={
         caption ??
-        'A fraction is a point on the number line and an area of a whole. Dividing every part into more equal pieces changes the numerator and denominator but not the point, which is why two different fraction symbols can name the same amount.'
+        'Uma fração é um ponto na reta numérica e uma parte de um inteiro. Dividir cada parte em mais pedaços iguais muda o numerador e o denominador, mas não o ponto — por isso duas frações diferentes podem representar a mesma quantidade.'
       }
       onReset={reset}
       readout={[
-        { label: 'first fraction', value: `${numerator}/${denominator}` },
-        { label: 'first decimal', value: fmt(firstValue, 4) },
-        { label: 'first simplified', value: `${firstSimplified.numerator}/${firstSimplified.denominator}` },
-        { label: 'second fraction', value: `${otherNumerator}/${otherDenominator}` },
-        { label: 'second decimal', value: fmt(secondValue, 4) },
-        { label: 'second simplified', value: `${secondSimplified.numerator}/${secondSimplified.denominator}` },
-        { label: 'comparison', value: comparison < 0 ? '<' : comparison > 0 ? '>' : '=' },
-        { label: 'equivalent', value: same ? 'yes' : 'no' },
-        { label: 'sum', value: `${sum.numerator}/${sum.denominator}` },
-        { label: 'common denominator', value: String(sum.denominator) },
+        { label: '1ª fração', value: `${numerator}/${denominator}` },
+        { label: '1º decimal', value: fmt(firstValue, 4) },
+        { label: '1ª simplificada', value: `${firstSimplified.numerator}/${firstSimplified.denominator}` },
+        { label: '2ª fração', value: `${otherNumerator}/${otherDenominator}` },
+        { label: '2º decimal', value: fmt(secondValue, 4) },
+        { label: '2ª simplificada', value: `${secondSimplified.numerator}/${secondSimplified.denominator}` },
+        { label: 'comparação', value: comparison < 0 ? '<' : comparison > 0 ? '>' : '=' },
+        { label: 'equivalentes', value: same ? 'sim' : 'não' },
+        { label: 'soma', value: `${sum.numerator}/${sum.denominator}` },
+        { label: 'denominador comum', value: String(sum.denominator) },
       ]}
     >
       <svg
         viewBox={`0 0 ${W} ${H}`}
         className="mx-auto block h-auto w-full max-w-[420px] font-mono"
         role="img"
-        aria-label={`Number line and fraction bars comparing ${numerator}/${denominator} with ${otherNumerator}/${otherDenominator}`}
+        aria-label={`Reta numérica e barras de fração comparando ${numerator}/${denominator} com ${otherNumerator}/${otherDenominator}`}
       >
         <text x={LEFT} y={22} fontSize="8" fill="var(--text-primary)">
           {`${numerator}/${denominator}`}
@@ -148,10 +148,10 @@ export default function FractionLine({ params, title, caption }: TemplateProps) 
         {bar(secondValue, otherDenominator, 228, 'var(--accent-green)', 'second-bar')}
 
         <text x={LEFT} y={176} fontSize="8" fill="var(--accent-blue)">
-          {`${numerator} of ${denominator} equal parts`}
+          {`${numerator} de ${denominator} partes iguais`}
         </text>
         <text x={LEFT} y={216} fontSize="8" fill="var(--accent-green)">
-          {`${otherNumerator} of ${otherDenominator} equal parts`}
+          {`${otherNumerator} de ${otherDenominator} partes iguais`}
         </text>
         <text x={LEFT} y={278} fontSize="9" fill="var(--text-primary)">
           {`${numerator}/${denominator} ${comparison < 0 ? '<' : comparison > 0 ? '>' : '='} ${otherNumerator}/${otherDenominator}`}
@@ -159,10 +159,10 @@ export default function FractionLine({ params, title, caption }: TemplateProps) 
       </svg>
 
       <div className="mt-3 grid grid-cols-1 gap-1.5">
-        <Slider label="Numerator" value={numerator} min={0} max={8} step={1} onChange={setNumerator} />
-        <Slider label="Denominator" value={denominator} min={1} max={8} step={1} onChange={setDenominator} />
+        <Slider label="Numerador" value={numerator} min={0} max={8} step={1} onChange={setNumerator} />
+        <Slider label="Denominador" value={denominator} min={1} max={8} step={1} onChange={setDenominator} />
         <Slider
-          label="Other numerator"
+          label="Outro numerador"
           value={otherNumerator}
           min={0}
           max={8}
@@ -170,7 +170,7 @@ export default function FractionLine({ params, title, caption }: TemplateProps) 
           onChange={setOtherNumerator}
         />
         <Slider
-          label="Other denominator"
+          label="Outro denominador"
           value={otherDenominator}
           min={1}
           max={8}

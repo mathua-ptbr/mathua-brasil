@@ -43,7 +43,7 @@ export default function FigureFrame({ title, caption, readout, hint, onReset, co
             onClick={onReset}
             className="inline-flex h-9 items-center border border-mathua-border px-3 font-mono text-xs text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue"
           >
-            Reset
+            Redefinir
           </button>
         )}
       </div>

@@ -147,6 +147,9 @@ func journeyGet(t *testing.T, mux *http.ServeMux, token, path string) (int, map[
 // G2, after plan-apply, /api/next offers the placed frontier (never the
 // diagnostic again), and readiness plus practice agree on it.
 func TestJourney_NextServesPlacedFrontier(t *testing.T) {
+	prev := ptbrShowUniversity
+	ptbrShowUniversity = true
+	defer func() { ptbrShowUniversity = prev }()
 	mux, _ := journeyAuthedServer(t)
 	token, _ := guestTokenAndID(t, mux)
 

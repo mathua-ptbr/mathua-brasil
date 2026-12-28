@@ -87,7 +87,7 @@ describe('function graph template', () => {
       />,
     )
     setSlider('Scale a', 0.5)
-    fireEvent.click(screen.getByRole('button', { name: 'Reset' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Redefinir' }))
     const text = readout()
     expect(text).toContain('Cubic')
     expect(text).toContain('−(x − 1)³ − 2')

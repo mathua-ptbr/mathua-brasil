@@ -17,7 +17,7 @@ describe('basis-change template', () => {
     render(<BasisChange title="Basis" params={{ u: [1.5, 0.5], v: [0.5, 1.5], point: [2, 1] }} />)
     // P = [[1.5, 0.5], [0.5, 1.5]], det = 2, and (2, 1) is 1.25 u + 0.25 v.
     expect(readout()).toContain('det P2')
-    expect(readout()).toContain('(α, β) = (1.25, 0.25)')
+    expect(readout()).toContain('(α, β) = (1,25, 0,25)')
     expect(readout()).toContain('point(2, 1)')
   })
 
@@ -25,7 +25,7 @@ describe('basis-change template', () => {
     render(<BasisChange title="Basis" params={{ u: [1.5, 0.5], v: [0.5, 1.5], point: [2, 1] }} />)
     fireEvent.change(screen.getByLabelText('ux'), { target: { value: '3' } })
     expect(readout()).toContain('det P4')
-    expect(readout()).toContain('(α, β) = (0.59, 0.47)')
+    expect(readout()).toContain('(α, β) = (0,59, 0,47)')
   })
 })
 
@@ -41,7 +41,7 @@ describe('spread template', () => {
 
   it('switches to the population denominator', () => {
     render(<SpreadMeasure title="Spread" params={{ values: [1, 2, 2, 4, 6], squared: true, sample: false }} />)
-    expect(readout()).toContain('variance3.2')
+    expect(readout()).toContain('variance3,2')
     expect(readout()).toContain('divides byn = 5')
   })
 
@@ -68,7 +68,7 @@ describe('contour map template', () => {
   it('reports the value and the gradient at the probe', () => {
     render(<ContourMap title="Contours" params={{ field: 'bowl', levels: 7, probe: [1, 1] }} />)
     // x^2 + y^2 at (1, 1) is 2, its gradient is (2, 2), and |grad| is sqrt 8.
-    expect(readout()).toContain('2.828')
+    expect(readout()).toContain('2,828')
     fireEvent.change(screen.getByLabelText('x'), { target: { value: '0' } })
     // At (0, 1) the value is 1 and the gradient is vertical with length 2.
     expect(readout()).toContain('gradient angle90°')
@@ -96,8 +96,8 @@ describe('coordinate workbench', () => {
 
   it('shows the distance and midpoint working, and follows a typed coordinate', () => {
     render(<CoordinateWorkbench title="Coordinates" params={params} />)
-    expect(readout()).toContain('distance5.831')
-    expect(readout()).toContain('midpoint(-0.5, 2.5)')
+    expect(readout()).toContain('distance5,831')
+    expect(readout()).toContain('midpoint(-0,5, 2,5)')
     expect(screen.getByTestId('visual-working').textContent).toContain('√34')
     fireEvent.change(screen.getByLabelText('x'), { target: { value: '2' } })
     expect(readout()).toContain('distance3')
@@ -116,12 +116,12 @@ describe('coordinate workbench', () => {
 describe('distribution families template', () => {
   it('puts the same interval at different probabilities for each family', () => {
     render(<DistributionFamilies title="Families" params={{ emphasis: 'uniform', x: 1 }} />)
-    expect(readout()).toContain('P uniform0.7887')
-    expect(readout()).toContain('P exp0.6321')
+    expect(readout()).toContain('P uniform0,7887')
+    expect(readout()).toContain('P exp0,6321')
     expect(readout()).toContain('mean0')
     fireEvent.change(screen.getByLabelText('x'), { target: { value: '0' } })
-    expect(readout()).toContain('P uniform0.5')
-    expect(readout()).toContain('P normal0.5')
+    expect(readout()).toContain('P uniform0,5')
+    expect(readout()).toContain('P normal0,5')
   })
 })
 
@@ -189,7 +189,7 @@ describe('contour edge cases', () => {
 
   it('reports the gradient of x times y and its angle off the axes', () => {
     render(<ContourMap title="Contour" params={{ field: 'product', levels: 5, probe: [1, 1] }} />)
-    expect(readout()).toContain('|∇f|1.414')
+    expect(readout()).toContain('|∇f|1,414')
     expect(readout()).toContain('gradient angle45°')
   })
 
@@ -283,17 +283,17 @@ describe('distribution family edge cases', () => {
     render(<DistributionFamilies title="Families" params={{ emphasis: 'normal', x: 5.5 }} />)
     expect(readout()).toContain('P normal1')
     expect(readout()).toContain('P uniform1')
-    expect(readout()).toContain('P exp0.9959')
+    expect(readout()).toContain('P exp0,9959')
     expect(readout()).toContain('P(X > x)0')
   })
 
   it('keeps the three probabilities distinct at the same x and updates with the slider', () => {
     render(<DistributionFamilies title="Families" params={{ emphasis: 'normal', x: 1 }} />)
-    expect(readout()).toContain('P normal0.8413')
-    expect(readout()).toContain('P uniform0.7887')
-    expect(readout()).toContain('P exp0.6321')
+    expect(readout()).toContain('P normal0,8413')
+    expect(readout()).toContain('P uniform0,7887')
+    expect(readout()).toContain('P exp0,6321')
     fireEvent.change(screen.getByLabelText('x'), { target: { value: '3' } })
-    expect(readout()).toContain('P exp0.9502')
-    expect(readout()).toContain('P(X > x)0.0013')
+    expect(readout()).toContain('P exp0,9502')
+    expect(readout()).toContain('P(X > x)0,0013')
   })
 })
