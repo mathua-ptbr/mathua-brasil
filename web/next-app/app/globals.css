@@ -658,8 +658,8 @@ footer .link-underline:hover {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 2rem;
-  padding: 2.5rem 1rem 2rem;
+  gap: 1.5rem;
+  padding: 1.5rem 1rem 1.75rem;
 }
 
 .footer-content-row {
@@ -674,7 +674,7 @@ footer .link-underline:hover {
    space" described. */
 @media (max-width: 639px) {
   .footer-content {
-    padding: 1.75rem 1rem 1.5rem;
+    padding: 1.25rem 1rem 1.25rem;
     gap: 1.5rem;
   }
 
@@ -689,7 +689,7 @@ footer .link-underline:hover {
 
 @media (min-width: 768px) {
   .footer-content {
-    padding: 3.5rem 2.5rem 2.5rem;
+    padding: 1.5rem 2.5rem 2rem;
   }
 
   .footer-content-row {
@@ -702,7 +702,7 @@ footer .link-underline:hover {
 
 @media (min-width: 1024px) {
   .footer-content {
-    padding: 3.5rem 2.5rem 2.5rem;
+    padding: 1.5rem 2.5rem 2rem;
   }
 }
 

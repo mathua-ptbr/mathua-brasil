@@ -142,7 +142,7 @@ describe('Reports page', () => {
   })
 
   it('shows an error with a retry when the report cannot load', async () => {
-    vi.mocked(getLearnerReport).mockRejectedValue(new Error('Reports fetch failed: 401'))
+    vi.mocked(getLearnerReport).mockRejectedValue(new Error('Falha ao carregar o relatório: 401'))
     render(<ReportsPage />)
     const retry = await screen.findByRole('button', { name: 'Tentar novamente' })
     expect(retry).toBeDefined()

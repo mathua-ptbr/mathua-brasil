@@ -60,16 +60,16 @@ function AssistantText({ text }: { text: string }) {
 
 type Bubble = AssistantTurn & { parts?: AssistantPart[] }
 
-const SUGGESTIONS = ['What is Mathua?', 'Where should I start?']
+const SUGGESTIONS = ['O que é o Mathua?', 'Por onde devo começar?']
 
 // AREAS is what the panel offers when the assistant cannot answer. These are
 // routes the app owns regardless of AI, so the dock is useful in a deployment
 // with no provider, which is every fresh checkout until a key is set.
 const AREAS = [
-	{ label: 'Start learning', href: '/learn' },
-	{ label: 'Take the diagnostic', href: '/diagnose' },
-	{ label: 'Plan a goal', href: '/plan' },
-	{ label: 'Concept graph', href: '/graph' },
+	{ label: 'Começar a aprender', href: '/learn' },
+	{ label: 'Fazer o diagnóstico', href: '/diagnose' },
+	{ label: 'Planejar uma meta', href: '/plan' },
+	{ label: 'Grafo de conceitos', href: '/graph' },
 	{ label: 'Glossário', href: '/glossary' },
 ]
 
@@ -99,9 +99,9 @@ type Consent = 'unknown' | 'given' | 'needed'
 function failureCopy(e: unknown): string {
 	const message = e instanceof Error ? e.message : ''
 	if (message.includes('429')) {
-		return 'That is today\u2019s limit for the assistant. The rest of Mathua works as usual.'
+		return 'Você atingiu o limite diário do assistente. O restante do Mathua continua funcionando normalmente.'
 	}
-	return 'The assistant is unavailable right now. Everything else still works.'
+	return 'O assistente está indisponível no momento. Todo o restante continua funcionando.'
 }
 
 export default function AssistantDock() {
@@ -208,16 +208,16 @@ export default function AssistantDock() {
 			{open && (
 				<section
 					role="dialog"
-					aria-label="Mathua assistant"
+					aria-label="Assistente do Mathua"
 					className="flex h-[min(28rem,70dvh)] w-[min(22rem,calc(100vw-2rem))] flex-col overflow-hidden rounded-none border border-mathua-border bg-mathua-bg shadow-xl"
 				>
 					<header className="flex items-center justify-between border-b border-mathua-border px-3 py-2">
-						<p className="font-mono text-[11px] tracking-wider text-mathua-muted uppercase">Assistant</p>
+						<p className="font-mono text-[11px] tracking-wider text-mathua-muted uppercase">Assistente</p>
 						<button
 							type="button"
 							onClick={() => setOpen(false)}
 							className="rounded-none p-1 text-mathua-muted hover:bg-mathua-surface-elevated hover:text-mathua-primary"
-							aria-label="Close assistant"
+							aria-label="Fechar assistente"
 						>
 							<Close size={14} />
 						</button>
@@ -227,8 +227,8 @@ export default function AssistantDock() {
 						<div className="flex-1 space-y-3 overflow-y-auto px-3 py-3">
 							<p className="text-[13px] leading-relaxed text-mathua-muted">
 								{status === 'loading'
-									? 'Connecting to the assistant…'
-									: 'The assistant is unavailable right now. These go to the same places:'}
+									? 'Conectando ao assistente…'
+									: 'O assistente está indisponível no momento. Estes links levam aos mesmos lugares:'}
 							</p>
 							{status === 'off' && (
 								<div className="flex flex-wrap gap-2">
@@ -250,15 +250,15 @@ export default function AssistantDock() {
 					{status === 'on' && consent === 'needed' && (
 						<div className="flex-1 space-y-3 overflow-y-auto px-3 py-3">
 							<p className="font-mono text-[11px] tracking-wider text-mathua-muted uppercase">
-								Before you send a message
+								Antes de enviar uma mensagem
 							</p>
 							<p className="text-[13px] leading-relaxed text-mathua-primary">
-								Your text goes to an AI provider so it can answer. Do not type names, email
-								addresses, school details or anything about another person.
+								Seu texto é enviado a um provedor de IA para gerar a resposta. Não digite nomes,
+								endereços de e-mail, dados da escola nem informações sobre outras pessoas.
 							</p>
 							<p className="text-[12px] leading-relaxed text-mathua-muted">
-								Your answers, progress and account details are not sent. The message is not
-								stored after it is answered. Replies can be wrong.
+								Suas respostas, seu progresso e os dados da sua conta não são enviados. A mensagem não
+								fica salva após a resposta. As respostas podem conter erros.
 							</p>
 							<label className="flex cursor-pointer items-start gap-2 text-[12px] leading-relaxed text-mathua-primary">
 								<input
@@ -267,7 +267,7 @@ export default function AssistantDock() {
 									onChange={e => setConsentChecked(e.target.checked)}
 									className="mt-0.5 accent-mathua-blue"
 								/>
-								<span>I am 13 or older, and I understand this.</span>
+								<span>Tenho 13 anos ou mais e entendo isso.</span>
 							</label>
 							<div className="flex items-center gap-2">
 								<button
@@ -276,14 +276,14 @@ export default function AssistantDock() {
 									disabled={!consentChecked}
 									className="rounded-none border border-mathua-blue bg-mathua-blue-faint px-3 py-1.5 font-mono text-[11px] text-mathua-blue disabled:border-mathua-border disabled:bg-transparent disabled:text-mathua-muted"
 								>
-									Start
+									Começar
 								</button>
 								<Link
 									href="/privacy"
 									onClick={() => setOpen(false)}
 									className="font-mono text-[11px] text-mathua-muted underline decoration-mathua-border underline-offset-2 hover:text-mathua-blue"
 								>
-									Privacy notice
+									Aviso de privacidade
 								</Link>
 							</div>
 						</div>
@@ -295,7 +295,7 @@ export default function AssistantDock() {
 						{turns.length === 0 && (
 							<div className="space-y-2">
 								<p className="text-[13px] leading-relaxed text-mathua-muted">
-									Ask what Mathua is or where to begin. Answers are short, and you can follow the links.
+									Pergunte o que é o Mathua ou por onde começar. As respostas são curtas e você pode seguir os links.
 								</p>
 								<div className="flex flex-wrap gap-2">
 									{SUGGESTIONS.map(s => (
@@ -342,7 +342,7 @@ export default function AssistantDock() {
 							</div>
 						))}
 
-						{busy && <p className="font-mono text-[11px] text-mathua-muted">Thinking…</p>}
+						{busy && <p className="font-mono text-[11px] text-mathua-muted">Pensando…</p>}
 						{error && <p className="text-[12px] text-mathua-red">{error}</p>}
 					</div>
 
@@ -358,14 +358,14 @@ export default function AssistantDock() {
 							value={draft}
 							onChange={e => setDraft(e.target.value)}
 							maxLength={2000}
-							placeholder="Ask about Mathua"
-							aria-label="Your question"
+							placeholder="Pergunte sobre o Mathua"
+							aria-label="Sua pergunta"
 							className="min-w-0 flex-1 bg-transparent px-1 text-[13px] text-mathua-primary outline-none placeholder:text-mathua-muted"
 						/>
 						<button
 							type="submit"
 							disabled={busy || !draft.trim()}
-							aria-label="Send"
+							aria-label="Enviar"
 							className="rounded-none p-1.5 text-mathua-blue disabled:text-mathua-muted"
 						>
 							<ArrowUp size={16} />
@@ -380,7 +380,7 @@ export default function AssistantDock() {
 				type="button"
 				onClick={() => setOpen(v => !v)}
 				aria-expanded={open}
-				aria-label={open ? 'Close assistant' : 'Open assistant'}
+				aria-label={open ? 'Fechar assistente' : 'Abrir assistente'}
 				className="flex h-11 w-11 items-center justify-center rounded-none text-mathua-primary hover:text-mathua-blue"
 			>
 				{open ? <Close size={18} /> : <MessagesSquare size={18} />}
@@ -390,7 +390,7 @@ export default function AssistantDock() {
 				<Link
 					href="/announcements"
 					onClick={() => void announcements.markRead(unreadAnnouncement.id)}
-					aria-label={`Unread announcement: ${unreadAnnouncement.title}`}
+					aria-label={`Aviso não lido: ${unreadAnnouncement.title}`}
 					title={unreadAnnouncement.title}
 					className="relative flex h-11 w-11 items-center justify-center rounded-none text-mathua-muted hover:text-mathua-blue"
 				>

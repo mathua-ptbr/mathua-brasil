@@ -5067,7 +5067,7 @@ func (s *Server) handleGuestToken(w http.ResponseWriter, r *http.Request) {
 	sid := strings.TrimSpace(req.StudentID)
 	name := strings.TrimSpace(req.Name)
 	if sid == "" && name == "" {
-		name = "Guest"
+		name = "Convidado"
 	}
 	if name != "" {
 		if err := auth.ValidateDisplayName(name); err != nil {

@@ -466,7 +466,7 @@ test('the assistant trigger does not cover the contents button', async ({ page }
   await page.goto('/how-it-works')
 
   const contents = page.getByRole('button', { name: 'Índice' })
-  const assistant = page.getByRole('button', { name: 'Open assistant' })
+  const assistant = page.getByRole('button', { name: 'Abrir assistente' })
   await expect(contents).toBeVisible()
   await expect(assistant).toBeVisible()
 

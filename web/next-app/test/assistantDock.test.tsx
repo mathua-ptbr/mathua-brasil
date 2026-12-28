@@ -42,7 +42,7 @@ vi.mock('../components/icons', () => ({
 }))
 
 function openPanel() {
-	fireEvent.click(screen.getByRole('button', { name: 'Open assistant' }))
+	fireEvent.click(screen.getByRole('button', { name: 'Abrir assistente' }))
 }
 
 beforeEach(() => {
@@ -60,25 +60,25 @@ describe('AssistantDock', () => {
 		getConfigMock.mockResolvedValue({ ai_enabled: false })
 		render(<AssistantDock />)
 
-		const trigger = await screen.findByRole('button', { name: 'Open assistant' })
+		const trigger = await screen.findByRole('button', { name: 'Abrir assistente' })
 		openPanel()
 
 		expect(trigger).toBeInTheDocument()
-		expect(await screen.findByText(/assistant is unavailable right now/i)).toBeInTheDocument()
+		expect(await screen.findByText(/assistente está indisponível no momento/i)).toBeInTheDocument()
 		// The panel still routes a visitor somewhere useful, without a provider.
-		expect(screen.getByRole('link', { name: 'Start learning' })).toHaveAttribute('href', '/learn')
+		expect(screen.getByRole('link', { name: 'Começar a aprender' })).toHaveAttribute('href', '/learn')
 		// And it does not offer an input that cannot answer.
-		expect(screen.queryByLabelText('Your question')).toBeNull()
+		expect(screen.queryByLabelText('Sua pergunta')).toBeNull()
 	})
 
 	it('still offers the button when the config read fails', async () => {
 		getConfigMock.mockRejectedValue(new Error('offline'))
 		render(<AssistantDock />)
 
-		expect(await screen.findByRole('button', { name: 'Open assistant' })).toBeInTheDocument()
+		expect(await screen.findByRole('button', { name: 'Abrir assistente' })).toBeInTheDocument()
 		openPanel()
 
-		expect(await screen.findByText(/assistant is unavailable right now/i)).toBeInTheDocument()
+		expect(await screen.findByText(/assistente está indisponível no momento/i)).toBeInTheDocument()
 	})
 
 	it('answers, replays history and renders the reply as text', async () => {
@@ -92,12 +92,12 @@ describe('AssistantDock', () => {
 		})
 		render(<AssistantDock />)
 
-		await screen.findByRole('button', { name: 'Open assistant' })
+		await screen.findByRole('button', { name: 'Abrir assistente' })
 		openPanel()
 
-		const input = await screen.findByLabelText('Your question')
+		const input = await screen.findByLabelText('Sua pergunta')
 		fireEvent.change(input, { target: { value: 'Where do I start?' } })
-		fireEvent.click(screen.getByRole('button', { name: 'Send' }))
+		fireEvent.click(screen.getByRole('button', { name: 'Enviar' }))
 
 		expect(await screen.findByText('<b>not markup</b>')).toBeInTheDocument()
 		expect(screen.queryByText('not markup', { selector: 'b' })).toBeNull()
@@ -116,13 +116,13 @@ describe('AssistantDock', () => {
 		askAssistantMock.mockResolvedValue({ reply, segments: [{ text: reply }] })
 		render(<AssistantDock />)
 
-		await screen.findByRole('button', { name: 'Open assistant' })
+		await screen.findByRole('button', { name: 'Abrir assistente' })
 		openPanel()
 
-		fireEvent.change(await screen.findByLabelText('Your question'), {
+		fireEvent.change(await screen.findByLabelText('Sua pergunta'), {
 			target: { value: 'how do i find a derivative' },
 		})
-		fireEvent.click(screen.getByRole('button', { name: 'Send' }))
+		fireEvent.click(screen.getByRole('button', { name: 'Enviar' }))
 
 		const math = await screen.findByTestId('math')
 		expect(math).toHaveTextContent(String.raw`f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}{h}`)
@@ -137,16 +137,16 @@ describe('AssistantDock', () => {
 		askAssistantMock.mockResolvedValue({ reply: 'Yes.', segments: [] })
 		render(<AssistantDock />)
 
-		await screen.findByRole('button', { name: 'Open assistant' })
+		await screen.findByRole('button', { name: 'Abrir assistente' })
 		openPanel()
 
-		const input = await screen.findByLabelText('Your question')
+		const input = await screen.findByLabelText('Sua pergunta')
 		fireEvent.change(input, { target: { value: 'What is Mathua?' } })
-		fireEvent.click(screen.getByRole('button', { name: 'Send' }))
+		fireEvent.click(screen.getByRole('button', { name: 'Enviar' }))
 		await screen.findByText('Yes.')
 
 		fireEvent.change(input, { target: { value: 'And where do I start?' } })
-		fireEvent.click(screen.getByRole('button', { name: 'Send' }))
+		fireEvent.click(screen.getByRole('button', { name: 'Enviar' }))
 
 		await waitFor(() => expect(askAssistantMock).toHaveBeenCalledTimes(2))
 		expect(askAssistantMock.mock.calls[1][0]).toEqual({
@@ -163,13 +163,13 @@ describe('AssistantDock', () => {
 		askAssistantMock.mockRejectedValue(new Error('429 Too Many Requests'))
 		render(<AssistantDock />)
 
-		await screen.findByRole('button', { name: 'Open assistant' })
+		await screen.findByRole('button', { name: 'Abrir assistente' })
 		openPanel()
 
-		fireEvent.change(await screen.findByLabelText('Your question'), { target: { value: 'hi' } })
-		fireEvent.click(screen.getByRole('button', { name: 'Send' }))
+		fireEvent.change(await screen.findByLabelText('Sua pergunta'), { target: { value: 'hi' } })
+		fireEvent.click(screen.getByRole('button', { name: 'Enviar' }))
 
-		expect(await screen.findByText(/today’s limit/i)).toBeInTheDocument()
+		expect(await screen.findByText(/limite diário/i)).toBeInTheDocument()
 	})
 })
 
@@ -185,22 +185,22 @@ describe('AssistantDock consent', () => {
 		getConfigMock.mockResolvedValue({ ai_enabled: true })
 		render(<AssistantDock />)
 
-		await screen.findByRole('button', { name: 'Open assistant' })
+		await screen.findByRole('button', { name: 'Abrir assistente' })
 		openPanel()
 
-		expect(await screen.findByText(/before you send a message/i)).toBeInTheDocument()
-		expect(screen.queryByLabelText('Your question')).toBeNull()
+		expect(await screen.findByText(/antes de enviar uma mensagem/i)).toBeInTheDocument()
+		expect(screen.queryByLabelText('Sua pergunta')).toBeNull()
 
-		const start = screen.getByRole('button', { name: 'Start' })
+		const start = screen.getByRole('button', { name: 'Começar' })
 		expect(start).toBeDisabled()
 		fireEvent.click(start)
-		expect(screen.queryByLabelText('Your question')).toBeNull()
+		expect(screen.queryByLabelText('Sua pergunta')).toBeNull()
 
-		fireEvent.click(screen.getByRole('checkbox', { name: /13 or older/i }))
+		fireEvent.click(screen.getByRole('checkbox', { name: /13 anos ou mais/i }))
 		expect(start).toBeEnabled()
 		fireEvent.click(start)
 
-		expect(await screen.findByLabelText('Your question')).toBeInTheDocument()
+		expect(await screen.findByLabelText('Sua pergunta')).toBeInTheDocument()
 		expect(window.localStorage.getItem(ASSISTANT_CONSENT_KEY)).toBe(ASSISTANT_CONSENT_VERSION)
 	})
 
@@ -209,11 +209,11 @@ describe('AssistantDock consent', () => {
 		getConfigMock.mockResolvedValue({ ai_enabled: true })
 		render(<AssistantDock />)
 
-		await screen.findByRole('button', { name: 'Open assistant' })
+		await screen.findByRole('button', { name: 'Abrir assistente' })
 		openPanel()
 
-		expect(await screen.findByLabelText('Your question')).toBeInTheDocument()
-		expect(screen.queryByText(/before you send a message/i)).toBeNull()
+		expect(await screen.findByLabelText('Sua pergunta')).toBeInTheDocument()
+		expect(screen.queryByText(/antes de enviar uma mensagem/i)).toBeNull()
 	})
 
 	it('asks again when the notice changes', async () => {
@@ -223,10 +223,10 @@ describe('AssistantDock consent', () => {
 		getConfigMock.mockResolvedValue({ ai_enabled: true })
 		render(<AssistantDock />)
 
-		await screen.findByRole('button', { name: 'Open assistant' })
+		await screen.findByRole('button', { name: 'Abrir assistente' })
 		openPanel()
 
-		expect(await screen.findByText(/before you send a message/i)).toBeInTheDocument()
-		expect(screen.queryByLabelText('Your question')).toBeNull()
+		expect(await screen.findByText(/antes de enviar uma mensagem/i)).toBeInTheDocument()
+		expect(screen.queryByLabelText('Sua pergunta')).toBeNull()
 	})
 })

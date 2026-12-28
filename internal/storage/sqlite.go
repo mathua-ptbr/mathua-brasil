@@ -428,7 +428,7 @@ func (s *SQLiteStore) ClaimGuestStudent(id, name string) (*Student, error) {
 	}
 	name = strings.TrimSpace(name)
 	if name == "" {
-		name = "Guest"
+		name = "Convidado"
 	}
 	now := time.Now().UTC()
 	profileID, err := newProfileID()

@@ -2,7 +2,6 @@
 
 import Link from 'next/link'
 import { useEffect, useLayoutEffect, useState } from 'react'
-import { DICEBEAR_VERSION } from '../lib/dicebear'
 import { SITE_URL } from '../lib/site'
 
 interface FooterProps {
@@ -91,9 +90,6 @@ export const FOOTER_ART: FooterArt[] = [
   },
 ]
 
-const FOOTER_SHAPES = ['alpha', 'beta', 'gamma']
-const shapeUrl = (seed: string) =>
-  `https://api.dicebear.com/${DICEBEAR_VERSION}/shapes/svg?seed=${seed}&backgroundColor=1c3a5e`
 
 // Every word here is drawn on the artwork, so the ink comes from the picture's
 // tone rather than from the page theme.
@@ -221,55 +217,67 @@ export default function Footer({ className = '' }: FooterProps) {
       <div aria-hidden="true" className="footer-scrim pointer-events-none" />
 
       <div className="footer-content">
-        <div className="footer-content-row">
-          <div className="md:max-w-[34ch]">
-            <div>
-              <div className="font-sans text-lg">λ Mathua Brasil (pt-BR)</div>
-              <div className="mt-2 flex gap-2 md:mt-3">
-                {FOOTER_SHAPES.map(seed => (
-                  <img
-                    key={seed}
-                    src={shapeUrl(seed)}
-                    alt=""
-                    width={24}
-                    height={24}
-                    className="size-6 ring-1 ring-white/10 md:size-8"
-                    loading="lazy"
-                    referrerPolicy="no-referrer"
-                  />
-                ))}
-              </div>
-            </div>
-            <p className="mt-3 text-sm leading-relaxed text-[var(--footer-ink-muted)]">
-              Plataforma aberta e adaptativa de ensino de matemática em português.
-              Fork comunitário independente do{' '}
-              <a
-                href="https://github.com/chuma-beep/mathua"
-                target="_blank"
-                rel="noreferrer"
-                className="underline underline-offset-4 hover:no-underline"
-              >
-                Mathua
-              </a>{' '}
-              (MIT), voltado a estudantes do Ensino Fundamental, Ensino Médio e ENEM,
-              sem afiliação ou suporte oficial do projeto original.
-            </p>
+        <div className="flex flex-col gap-3 border-b border-[var(--footer-rule)] pb-4">
+          <nav aria-labelledby="footer-learn" className="flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:items-baseline sm:gap-x-6">
+            <h2 id="footer-learn" className={`${headingClass} sm:w-24 sm:shrink-0`}>Aprender</h2>
+            <ul className="flex flex-wrap gap-x-5 gap-y-2 font-mono text-xs">
+              <li><Link href="/learn" className={linkClass}>Aprender</Link></li>
+              <li><Link href="/domains" className={linkClass}>Domínios</Link></li>
+              <li><Link href="/leaderboard" className={linkClass}>Ranking</Link></li>
+              <li><Link href="/graph" className={linkClass}>Grafo de conceitos</Link></li>
+            </ul>
+          </nav>
+
+          <nav aria-labelledby="footer-resources" className="flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:items-baseline sm:gap-x-6">
+            <h2 id="footer-resources" className={`${headingClass} sm:w-24 sm:shrink-0`}>Recursos</h2>
+            <ul className="flex flex-wrap gap-x-5 gap-y-2 font-mono text-xs">
+              <li><Link href="/how-it-works" className={linkClass}>Como funciona</Link></li>
+              <li><Link href="/docs" className={linkClass}>Contribuir</Link></li>
+              <li><Link href="/contact" className={linkClass}>Contato (instância)</Link></li>
+              <li>
+                <a
+                  href="https://github.com/mathua-ptbr/mathua"
+                  target="_blank"
+                  rel="noreferrer"
+                  className={linkClass}
+                >
+                  GitHub (pt-BR)
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+
+        <div className="w-full">
+          <div className="font-sans text-lg">Mathua Brasil (pt-BR)</div>
+          <p className="mt-3 text-sm leading-relaxed text-[var(--footer-ink-muted)]">
+            Plataforma aberta e adaptativa de ensino de matemática em português.
+            Fork comunitário independente do{' '}
+            <a
+              href="https://github.com/chuma-beep/mathua"
+              target="_blank"
+              rel="noreferrer"
+              className="underline underline-offset-4 hover:no-underline"
+            >
+              Mathua
+            </a>{' '}
+            (MIT), voltado a estudantes do Ensino Fundamental, Ensino Médio e ENEM,
+            sem afiliação ou suporte oficial do projeto original.
+          </p>
+          <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-3">
             <a
               href="https://github.com/mathua-ptbr/mathua"
               target="_blank"
               rel="noreferrer"
-              className="mt-4 inline-block border border-current px-2.5 py-1 font-mono text-[11px] uppercase tracking-[0.12em] transition-colors hover:bg-white/10"
+              className="inline-block border border-current px-2.5 py-1 font-mono text-[11px] uppercase tracking-[0.12em] transition-colors hover:bg-white/10"
             >
               Fork pt-BR no GitHub
             </a>
-            <div className="mt-4 max-w-[260px]">
-              <p className="text-sm leading-relaxed text-[var(--footer-ink-muted)]">
-                Conhece alguém que quer aprender? Compartilhe o Mathua Brasil.
-              </p>
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
               <button
                 type="button"
                 onClick={shareMathua}
-                className="mt-2 inline-flex min-h-[32px] items-center justify-center bg-mathua-blue px-2.5 py-1 font-mono text-[11px] uppercase tracking-[0.12em] text-white transition-colors hover:bg-mathua-blue-hover"
+                className="inline-flex min-h-[32px] items-center justify-center bg-mathua-blue px-2.5 py-1 font-mono text-[11px] uppercase tracking-[0.12em] text-white transition-colors hover:bg-mathua-blue-hover"
               >
                 {shareStatus === 'copied'
                   ? 'Link copiado'
@@ -277,6 +285,9 @@ export default function Footer({ className = '' }: FooterProps) {
                     ? 'Falha ao copiar'
                     : 'Compartilhar'}
               </button>
+              <span className="text-sm text-[var(--footer-ink-muted)]">
+                Conhece alguém que quer aprender? Compartilhe o Mathua Brasil.
+              </span>
               <span className="sr-only" aria-live="polite">
                 {shareStatus === 'copied'
                   ? 'Link copiado'
@@ -285,37 +296,6 @@ export default function Footer({ className = '' }: FooterProps) {
                     : ''}
               </span>
             </div>
-          </div>
-
-          <div className="grid grid-cols-2 gap-x-10 gap-y-8 sm:gap-x-12">
-            <nav aria-labelledby="footer-learn">
-              <h2 id="footer-learn" className={headingClass}>Aprender</h2>
-              <ul className="mt-3 space-y-2 font-mono text-xs">
-                <li><Link href="/domains" className={linkClass}>Domínios</Link></li>
-                <li><Link href="/leaderboard" className={linkClass}>Ranking</Link></li>
-                <li><Link href="/graph" className={linkClass}>Grafo de conceitos</Link></li>
-              </ul>
-            </nav>
-
-            <nav aria-labelledby="footer-resources">
-              <h2 id="footer-resources" className={headingClass}>Recursos</h2>
-              <ul className="mt-3 space-y-2 font-mono text-xs">
-                <li><Link href="/how-it-works" className={linkClass}>Como funciona</Link></li>
-                <li><Link href="/docs" className={linkClass}>Contribuir</Link></li>
-                <li><Link href="/contact" className={linkClass}>Contato (instância)</Link></li>
-                <li>
-                  <a
-                    href="https://github.com/mathua-ptbr/mathua"
-                    target="_blank"
-                    rel="noreferrer"
-                    className={linkClass}
-                  >
-                    GitHub (pt-BR)
-                  </a>
-                </li>
-              </ul>
-            </nav>
-
           </div>
         </div>
 

@@ -3552,7 +3552,7 @@ export async function getLearnerReport(params: { days?: number; domain?: string 
     headers: { ...getAuthHeaders() },
     cache: 'no-store',
   })
-  if (!res.ok) throw new Error(`Reports fetch failed: ${res.status}`)
+  if (!res.ok) throw new Error(`Falha ao carregar o relatório: ${res.status}`)
   return res.json()
 }
 
@@ -3565,6 +3565,6 @@ export async function getLearnerReportHistory(params: { limit?: number; offset?:
     headers: { ...getAuthHeaders() },
     cache: 'no-store',
   })
-  if (!res.ok) throw new Error(`Report history fetch failed: ${res.status}`)
+  if (!res.ok) throw new Error(`Falha ao carregar o histórico do relatório: ${res.status}`)
   return res.json()
 }

@@ -113,7 +113,12 @@ export default function ReportsPage() {
       setVisibleMastery(100)
       if (!nextDomain) setDomainOptions((data.domains ?? []).filter((d) => SHOW_UNIVERSITY || VISIBLE_DOMAINS.has(d.id)))
     } catch (err) {
-      setError(err instanceof Error ? err.message : 'Não foi possível carregar o relatório.')
+      const msg = err instanceof Error ? err.message : ''
+      if (msg.endsWith(': 404')) {
+        setError('Nenhum relatório disponível ainda. Conclua uma atividade ou entre na sua conta para registrar seu progresso.')
+      } else {
+        setError(msg || 'Não foi possível carregar o relatório.')
+      }
     } finally {
       setLoading(false)
     }

@@ -246,7 +246,7 @@ export default function AppShell({ children, ...overrides }: AppShellProps) {
     <>
       <SidebarProvider>
         <AppSidebar
-          name={overrides.name ?? user?.name ?? 'Guest'}
+          name={overrides.name ?? user?.name ?? 'Convidado'}
           studentId={overrides.studentId ?? user?.student_id ?? 'guest'}
           isAdmin={overrides.isAdmin ?? canOpenAdminConsole(user?.role)}
           username={overrides.username ?? user?.username}
