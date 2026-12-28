@@ -174,6 +174,8 @@ if (typeof window !== 'undefined' && !(window as { mathVirtualKeyboard?: unknown
 export const MathfieldElement = Object.assign(StubMathField, {
   soundsDirectory: './sounds' as string | null,
   keypressVibration: true,
+  locale: 'en',
+  strings: {} as Record<string, Record<string, string>>,
 })
 
 export const version = { mathlive: '0.111.0-stub' }

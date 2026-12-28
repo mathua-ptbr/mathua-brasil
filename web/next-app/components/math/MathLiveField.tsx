@@ -84,6 +84,105 @@ interface Props {
   autoFocus?: boolean
 }
 
+// Brazilian Portuguese localization for MathLive's hamburger menu, toolbar tooltips, and swatches.
+const PT_BR_MATHLIVE_STRINGS: Record<string, string> = {
+  'keyboard.tooltip.symbols': 'Símbolos',
+  'keyboard.tooltip.greek': 'Letras gregas',
+  'keyboard.tooltip.numeric': 'Numérico',
+  'keyboard.tooltip.alphabetic': 'Letras romanas',
+  'tooltip.copy to clipboard': 'Copiar para a área de transferência',
+  'tooltip.cut to clipboard': 'Recortar para a área de transferência',
+  'tooltip.paste from clipboard': 'Colar da área de transferência',
+  'tooltip.redo': 'Refazer',
+  'tooltip.toggle virtual keyboard': 'Alternar teclado virtual',
+  'tooltip.menu': 'Menu',
+  'tooltip.undo': 'Desfazer',
+  'menu.borders': 'Delimitadores',
+  'menu.insert matrix': 'Inserir matriz',
+  'menu.array.add row above': 'Adicionar linha acima',
+  'menu.array.add row below': 'Adicionar linha abaixo',
+  'menu.array.add column after': 'Adicionar coluna depois',
+  'menu.array.add column before': 'Adicionar coluna antes',
+  'menu.array.delete row': 'Excluir linha',
+  'menu.array.delete rows': 'Excluir linhas selecionadas',
+  'menu.array.delete column': 'Excluir coluna',
+  'menu.array.delete columns': 'Excluir colunas selecionadas',
+  'menu.mode': 'Modo',
+  'menu.mode-math': 'Matemática',
+  'menu.mode-text': 'Texto',
+  'menu.mode-latex': 'LaTeX',
+  'menu.insert': 'Inserir',
+  'menu.insert.abs': 'Valor absoluto',
+  'menu.insert.nth-root': 'Raiz n-ésima',
+  'menu.insert.log-base': 'Logaritmo na base a',
+  'menu.insert.heading-calculus': 'Cálculo',
+  'menu.insert.derivative': 'Derivada',
+  'menu.insert.nth-derivative': 'Derivada de ordem n',
+  'menu.insert.integral': 'Integral',
+  'menu.insert.sum': 'Somatório',
+  'menu.insert.product': 'Produtório',
+  'menu.insert.heading-complex-numbers': 'Números complexos',
+  'menu.insert.modulus': 'Módulo',
+  'menu.insert.argument': 'Argumento',
+  'menu.insert.real-part': 'Parte real',
+  'menu.insert.imaginary-part': 'Parte imaginária',
+  'menu.insert.conjugate': 'Conjugado',
+  'tooltip.blackboard': 'Quadro-negro',
+  'tooltip.bold': 'Negrito',
+  'tooltip.italic': 'Itálico',
+  'tooltip.fraktur': 'Fraktur',
+  'tooltip.script': 'Manuscrito',
+  'tooltip.caligraphic': 'Caligráfico',
+  'tooltip.typewriter': 'Monoespaçado',
+  'tooltip.roman-upright': 'Romano vertical',
+  'tooltip.row-by-col': '%@ × %@',
+  'menu.font-style': 'Estilo da fonte',
+  'menu.accent': 'Acento',
+  'menu.decoration': 'Decoração',
+  'menu.color': 'Cor',
+  'menu.background-color': 'Cor de fundo',
+  'menu.cut': 'Recortar',
+  'menu.copy': 'Copiar',
+  'menu.copy-as-latex': 'Copiar como LaTeX',
+  'menu.copy-as-typst': 'Copiar como Typst',
+  'menu.copy-as-ascii-math': 'Copiar como ASCII Math',
+  'menu.copy-as-mathml': 'Copiar como MathML',
+  'menu.paste': 'Colar',
+  'menu.select-all': 'Selecionar tudo',
+  'color.red': 'Vermelho',
+  'color.orange': 'Laranja',
+  'color.yellow': 'Amarelo',
+  'color.lime': 'Verde-lima',
+  'color.green': 'Verde',
+  'color.teal': 'Verde-azulado',
+  'color.cyan': 'Ciano',
+  'color.blue': 'Azul',
+  'color.indigo': 'Índigo',
+  'color.purple': 'Roxo',
+  'color.magenta': 'Magenta',
+  'color.black': 'Preto',
+  'color.dark-grey': 'Cinza-escuro',
+  'color.grey': 'Cinza',
+  'color.light-grey': 'Cinza-claro',
+  'color.white': 'Branco',
+}
+
+let mathLiveGlobalsConfigured = false
+function configureMathLiveGlobals() {
+  if (mathLiveGlobalsConfigured || typeof customElements === 'undefined') return
+  const ctor = customElements.get('math-field') as typeof MathfieldElement | undefined
+  if (!ctor) return
+  ctor.soundsDirectory = null
+  ctor.keypressVibration = false
+  ctor.strings = { 'pt-BR': PT_BR_MATHLIVE_STRINGS }
+  ctor.locale = 'pt-BR'
+  mathLiveGlobalsConfigured = true
+}
+
+if (typeof window !== 'undefined') {
+  configureMathLiveGlobals()
+}
+
 export default function MathLiveField({
   value,
   mode,
@@ -110,10 +209,7 @@ export default function MathLiveField({
   // is the documented way to prevent any sound from being loaded, and `keypressVibration`
   // is the same idea for the vibration API.
   useEffect(() => {
-    const ctor = customElements.get('math-field') as typeof MathfieldElement | undefined
-    if (!ctor) return
-    ctor.soundsDirectory = null
-    ctor.keypressVibration = false
+    configureMathLiveGlobals()
   }, [])
 
   const ref = useRef<MathfieldElement | null>(null)

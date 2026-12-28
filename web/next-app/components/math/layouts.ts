@@ -307,8 +307,8 @@ const CALCULUS: Layout = {
     },
     { ...MAIN, rows: [
         [
-          { latex: '\\lim', variants: ['\\lim_{#@\\to #?}', '\\lim_{#@\\to \\infty}'], aside: 'limit' },
-          { latex: '\\frac{d#@}{d#?}', aside: 'derivative' },
+          { latex: '\\lim', variants: ['\\lim_{#@\\to #?}', '\\lim_{#@\\to \\infty}'], aside: 'limite' },
+          { latex: '\\frac{d#@}{d#?}', aside: 'derivada' },
           { latex: '\\int', variants: ['\\int_#@^{#?}', '\\oint'] },
           { latex: '\\sin', variants: ['\\cos', '\\tan', '\\arcsin'] },
           '\\ln',
