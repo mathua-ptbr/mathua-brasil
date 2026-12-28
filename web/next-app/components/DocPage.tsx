@@ -25,7 +25,7 @@ type DocEntry = {
   headings: { id: string; text: string; level: number }[]
 }
 
-export default function DocPage({ slug, label = 'Documentation' }: { slug: string; label?: string }) {
+export default function DocPage({ slug, label = 'Documentação' }: { slug: string; label?: string }) {
   const doc = (docs as Record<string, DocEntry>)[slug]
   if (!doc) return null
 
@@ -40,7 +40,7 @@ export default function DocPage({ slug, label = 'Documentation' }: { slug: strin
         className="inline-block mt-8"
         style={{ fontFamily: monoFont, fontSize: '13px', color: 'var(--text-muted)' }}
       >
-        ← Docs
+        ← Documentação
       </Link>
       <section className="pt-8 min-w-0 overflow-hidden">
         <SectionHeader label={label} title={doc.title} />
@@ -63,7 +63,7 @@ export default function DocPage({ slug, label = 'Documentation' }: { slug: strin
           <DocsMarkdown body={doc.body} />
 
           <p style={{ marginTop: '2.5rem', fontFamily: monoFont, fontSize: '12px', color: 'var(--text-muted)' }}>
-            Source:{' '}
+            Fonte:{' '}
             <a href={REPO_BLOB + doc.source} target="_blank" rel="noreferrer" className="link-underline" style={{ color: 'var(--accent-blue)' }}>
               {doc.source}
             </a>

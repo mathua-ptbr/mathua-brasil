@@ -37,16 +37,16 @@ describe('landing hero', () => {
 
   it('opens the start panel instead of leaving the page', async () => {
     render(<HomePage />)
-    const cta = await screen.findByRole('button', { name: 'Start learning for free' })
+    const cta = await screen.findByRole('button', { name: 'Começar grátis' })
     cta.click()
     expect(await screen.findByTestId('start-panel')).toBeInTheDocument()
-    expect(screen.getByRole('link', { name: 'Continue as a guest' })).toHaveAttribute('href', '/learn')
+    expect(screen.getByRole('link', { name: 'Continuar como visitante' })).toHaveAttribute('href', '/learn')
     expect(pushMock).not.toHaveBeenCalled()
   })
 
   it('does not mint a guest identity when the start panel opens', async () => {
     render(<HomePage />)
-    ;(await screen.findByRole('button', { name: 'Start learning for free' })).click()
+    ;(await screen.findByRole('button', { name: 'Começar grátis' })).click()
     await screen.findByTestId('start-panel')
     // The anchor that grades the first answer is keyed by student, and the
     // practice endpoint only resolves one from a bearer token, so the guest
@@ -63,8 +63,8 @@ describe('landing hero', () => {
 
   it('keeps the two hero actions on separate, non-conflicting backgrounds', async () => {
     render(<HomePage />)
-    const primary = await screen.findByRole('button', { name: 'Start learning for free' })
-    const ghost = await screen.findByRole('link', { name: 'See how it works' })
+    const primary = await screen.findByRole('button', { name: 'Começar grátis' })
+    const ghost = await screen.findByRole('link', { name: 'Veja como funciona' })
     // The ghost button was once the primary button plus overrides, so both
     // `bg-mathua-blue` and `bg-transparent` (and both hover backgrounds) sat on one
     // element. Same property, same specificity: Tailwind's emitted order decided the

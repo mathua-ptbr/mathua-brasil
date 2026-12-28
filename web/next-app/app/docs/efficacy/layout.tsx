@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Efficacy · Mathua Docs',
-  description: 'How Mathua measures learning: first/second-pass instrumentation, retention, and the evidence figure.',
+  title: 'Eficácia · Documentação Mathua',
+  description: 'Como o Mathua mede a aprendizagem: instrumentação de primeira e segunda passagem, retenção e a figura de evidência.',
 }
 
 export default function EfficacyLayout({ children }: { children: React.ReactNode }) {

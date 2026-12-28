@@ -27,7 +27,6 @@ const DOC_ROUTES: Record<string, string> = {
   'system-design.md': '/docs/system-design',
   'math-input.md': '/docs/math-input',
   'efficacy.md': '/docs/efficacy',
-  'CONTRIBUTING.md': '/docs/contributing',
   'THIRD_PARTY_NOTICES.md': '/licenses',
 }
 const REPO_BLOB = 'https://github.com/mathua-ptbr/mathua/blob/main/'

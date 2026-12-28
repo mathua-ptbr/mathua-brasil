@@ -11,7 +11,6 @@ import {
   ChevronsLeft,
   ChevronsRight,
   FileText,
-  Handshake,
   House,
   Layers,
   LogOut,
@@ -81,7 +80,6 @@ const NAV_ITEMS: SidebarNavItem[] = [
     { label: 'Novidades', href: '/announcements', icon: Bell },
     { label: 'Documentação', href: '/docs', icon: FileText },
     { label: 'Glossário', href: '/glossary', icon: BookOpen },
-    { label: 'Contribuir', href: '/docs/contributing', icon: Handshake },
     { label: 'Como funciona', href: '/how-it-works', icon: House },
   ]
 

@@ -28,7 +28,7 @@ test('graph controls are desktop-sized and minimap is readable at 1280px', async
 })
 
 test('stacked table cards hidden on desktop, real table shown', async ({ page }) => {
-  for (const path of ['/docs/contributing', '/how-it-works']) {
+  for (const path of ['/how-it-works']) {
     await page.goto(path)
     // Pages may carry several card/table pairs (one per section): every
     // mobile-only stack stays hidden, every real table stays visible.

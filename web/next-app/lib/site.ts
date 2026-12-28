@@ -19,7 +19,6 @@ export const INDEXABLE_ROUTES = [
   '/docs',
   '/docs/architecture',
   '/docs/administration',
-  '/docs/contributing',
   '/docs/efficacy',
   '/docs/math-input',
   '/docs/system-design',

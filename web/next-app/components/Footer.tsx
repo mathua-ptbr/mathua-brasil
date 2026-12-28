@@ -303,7 +303,6 @@ export default function Footer({ className = '' }: FooterProps) {
               <ul className="mt-3 space-y-2 font-mono text-xs">
                 <li><Link href="/how-it-works" className={linkClass}>Como funciona</Link></li>
                 <li><Link href="/docs" className={linkClass}>Documentação</Link></li>
-                <li><Link href="/docs/contributing" className={linkClass}>Como contribuir</Link></li>
                 <li><Link href="/contact" className={linkClass}>Contato (instância)</Link></li>
                 <li>
                   <a

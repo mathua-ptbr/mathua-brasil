@@ -17,7 +17,6 @@ const DOCS = [
   { href: '/docs/system-design', title: 'Design do sistema', blurb: 'Esquema de dados, agendador, SM-2, correção, superfície da API e as decisões por trás de cada parte.' },
   { href: '/docs/administration', title: 'Administração', blurb: 'Papéis, modelo de permissões, convites para a equipe, regra do último proprietário e registro de auditoria.' },
   { href: '/docs/math-input', title: 'Entrada matemática', blurb: 'Como uma resposta digitada vira veredito: MathLive, MathJSON, camada de texto simples e teclado móvel.' },
-  { href: '/docs/contributing', title: 'Como contribuir', blurb: 'Adicione um conceito, escreva um gerador e passe pelo validador.' },
   { href: '/docs/efficacy', title: 'Eficácia', blurb: 'Como o Mathua mede a aprendizagem e os limites honestos dessas medições.' },
 ]
 

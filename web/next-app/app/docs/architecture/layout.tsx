@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Architecture \u00b7 Mathua Docs',
-  description: 'How the engine, scheduler, generators, graders and storage layers compose into a single Go binary.',
+  title: 'Arquitetura · Documentação Mathua',
+  description: 'Como o motor, o agendador, os geradores, os avaliadores e a camada de armazenamento formam um único binário Go.',
 }
 
 export default function ArchitectureLayout({ children }: { children: React.ReactNode }) {

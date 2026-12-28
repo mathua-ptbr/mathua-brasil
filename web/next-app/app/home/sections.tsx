@@ -420,8 +420,8 @@ export function OpenSourceSection() {
           >
             Ver no GitHub
           </a>
-          <Link href="/docs/contributing" className="font-mono text-[11px] text-mathua-muted hover:text-mathua-blue">
-            Ler o guia de contribuição →
+          <Link href="/docs" className="font-mono text-[11px] text-mathua-muted hover:text-mathua-blue">
+            Ler a documentação →
           </Link>
         </div>
       </div>

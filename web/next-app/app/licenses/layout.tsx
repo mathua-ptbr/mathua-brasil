@@ -8,10 +8,10 @@ export default function LicensesLayout({ children }: { children: React.ReactNode
   return (
     <>
       <Header links={[
-        { label: 'Domains', href: '/domains' },
-        { label: 'Docs', href: '/docs' },
-        { label: 'Architecture', href: '/docs/architecture' },
-        { label: 'Contributing', href: '/docs/contributing' },
+        { label: 'Domínios', href: '/domains' },
+        { label: 'Documentação', href: '/docs' },
+        { label: 'Arquitetura', href: '/docs/architecture' },
+        { label: 'Design do sistema', href: '/docs/system-design' },
       ]} />
       <main>{children}</main>
       <Footer />

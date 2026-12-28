@@ -22,7 +22,7 @@ const mono = "var(--font-jetbrains-mono), 'JetBrains Mono', monospace"
 
 export default function TableOfContents({
   headings,
-  label = 'On this page',
+  label = 'Nesta página',
 }: {
   headings: TocItem[]
   label?: string
@@ -43,7 +43,7 @@ export default function TableOfContents({
   return (
     <>
       <nav
-        aria-label="Table of contents"
+        aria-label="Índice"
         className="hidden lg:block w-[220px] flex-shrink-0 sticky top-[100px] h-fit max-h-[calc(100vh-130px)] overflow-y-auto"
       >
         <div className="mb-3 font-mono text-[10px] uppercase tracking-[0.2em]" style={{ color: 'var(--text-muted)' }}>
@@ -74,7 +74,7 @@ export default function TableOfContents({
         <SheetTrigger asChild>
           <button
             type="button"
-            aria-label="Table of contents"
+            aria-label="Índice"
             className="lg:hidden fixed right-4 z-40 flex items-center gap-2 border border-mathua-border bg-mathua-surface px-3 font-mono text-[11px] text-mathua-secondary min-h-[44px]"
             // Clear the bottom tab bar, which is itself fixed at the safe-area bottom,
             // and clear the assistant trigger above it: both float in this corner, and
@@ -84,7 +84,7 @@ export default function TableOfContents({
             style={{ bottom: 'calc(136px + env(safe-area-inset-bottom))' }}
           >
             <Layers size={16} />
-            Contents
+            Índice
           </button>
         </SheetTrigger>
         {/* A card at the bottom-right, not a full-width bar: nine entries used to fill the whole
@@ -98,7 +98,7 @@ export default function TableOfContents({
           <SheetTitle style={{ fontFamily: mono, fontSize: '11px', letterSpacing: '0.15em', textTransform: 'uppercase', color: 'var(--text-muted)' }}>
             {label}
           </SheetTitle>
-          <nav aria-label="Table of contents" className="mt-1 flex flex-col">
+          <nav aria-label="Índice" className="mt-1 flex flex-col">
             {headings.map(h => (
               <button
                 key={h.id}

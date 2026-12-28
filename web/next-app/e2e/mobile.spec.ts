@@ -32,7 +32,6 @@ const ROUTES = [
   '/how-it-works',
   '/docs',
   '/docs/architecture',
-  '/docs/contributing',
 ]
 
 for (const route of ROUTES) {
@@ -324,7 +323,7 @@ test('graph zoom controls are 44px on mobile', async ({ page }) => {
 })
 
 test('stacked table cards are centered with equal gutters', async ({ page }) => {
-  for (const path of ['/docs/contributing', '/how-it-works']) {
+  for (const path of ['/how-it-works']) {
     await page.goto(path)
     const stack = page.locator('div.sm\\:hidden.space-y-2').first()
     await expect(stack).toBeVisible()
