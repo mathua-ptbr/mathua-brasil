@@ -17,7 +17,7 @@ export const PIPELINE_STATES = [
   { label: 'DECAYING', status: 'decaying' as const },
 ]
 
-export const conceptCount = graphMeta.conceptCount
+export const conceptCount = DOMAIN_ORDER.reduce((sum, d) => sum + (graphMeta.domainCounts[d] ?? 0), 0)
 
 // The graph artifact still carries the mastery-check gate so the generated payload and
 // TestLandingQuizGateMatchesEngine can detect policy drift. No learner surface prints it.
