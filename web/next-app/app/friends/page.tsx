@@ -66,7 +66,7 @@ function PersonAvatar({ person, size = 40 }: { person: { profile_id: string; nam
 function dateLabel(value?: string): string {
   if (!value) return ''
   const date = new Date(value)
-  return isNaN(date.getTime()) ? '' : date.toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' })
+  return isNaN(date.getTime()) ? '' : date.toLocaleDateString('pt-BR', { year: 'numeric', month: 'short', day: 'numeric' })
 }
 
 type CombinedFriend = {
@@ -114,21 +114,21 @@ function FriendRow({ friend, rank, onRemove, onBlock, busy }: {
       <PersonAvatar person={friend} />
       <div className="min-w-0 flex-1">
         {friend.is_me ? (
-          <span className="block truncate text-sm text-mathua-primary">{friend.name} (you)</span>
+          <span className="block truncate text-sm text-mathua-primary">{friend.name} (você)</span>
         ) : (
           <Link href={`/friends/view?id=${encodeURIComponent(friend.profile_id)}`} className="block truncate text-sm text-mathua-primary hover:text-mathua-blue">
             {friend.name}
           </Link>
         )}
         <p className="truncate font-mono text-[11px] text-mathua-muted">
-          {friend.mastered} mastered
+          {friend.mastered} {friend.mastered === 1 ? 'dominado' : 'dominados'}
           {friend.friends_since && (
-            <span className="hidden sm:inline"> · since {dateLabel(friend.friends_since)}</span>
+            <span className="hidden sm:inline"> · desde {dateLabel(friend.friends_since)}</span>
           )}
         </p>
       </div>
       <span className="shrink-0 font-mono text-[11px] tabular-nums text-mathua-secondary">
-        {friend.xp == null ? '—' : `${friend.xp} XP`}
+        {friend.xp == null ? '—' : `${friend.xp.toLocaleString('pt-BR')} XP`}
       </span>
       {!friend.is_me && (
         <div ref={menuRef} className="relative shrink-0">
@@ -138,7 +138,7 @@ function FriendRow({ friend, rank, onRemove, onBlock, busy }: {
             disabled={busy}
             aria-haspopup="menu"
             aria-expanded={menuOpen}
-            aria-label={`More actions for ${friend.name}`}
+            aria-label={`Mais ações para ${friend.name}`}
             className="flex h-8 w-8 items-center justify-center text-mathua-secondary hover:text-mathua-blue disabled:opacity-50"
           >
             <EllipsisVertical />
@@ -146,7 +146,7 @@ function FriendRow({ friend, rank, onRemove, onBlock, busy }: {
           {menuOpen && (
             <div
               role="menu"
-              aria-label={`Actions for ${friend.name}`}
+              aria-label={`Ações para ${friend.name}`}
               className="absolute right-0 top-9 z-20 w-44 border border-mathua-border bg-mathua-surface shadow-lg"
             >
               <button
@@ -155,7 +155,7 @@ function FriendRow({ friend, rank, onRemove, onBlock, busy }: {
                 onClick={() => { setMenuOpen(false); onBlock?.() }}
                 className="block w-full px-3 py-2 text-left font-mono text-[11px] uppercase tracking-wider text-mathua-secondary hover:bg-mathua-code hover:text-mathua-primary"
               >
-                Block
+                Bloquear
               </button>
               <button
                 type="button"
@@ -163,7 +163,7 @@ function FriendRow({ friend, rank, onRemove, onBlock, busy }: {
                 onClick={() => { setMenuOpen(false); onRemove?.() }}
                 className="block w-full border-t border-mathua-border px-3 py-2 text-left font-mono text-[11px] uppercase tracking-wider text-mathua-red hover:bg-mathua-red hover:text-white"
               >
-                Remove friend
+                Remover amigo
               </button>
             </div>
           )}
@@ -186,22 +186,22 @@ function RequestRow({ request, onAccept, onDecline, onCancel, busy }: {
       <div className="min-w-0 flex-1">
         <p className="truncate text-sm text-mathua-primary">{request.name}</p>
         <p className="font-mono text-[11px] text-mathua-muted">
-          {request.direction === 'incoming' ? 'Wants to be friends' : 'Request sent'} · {dateLabel(request.created_at)}
+          {request.direction === 'incoming' ? 'Quer ser seu amigo' : 'Pedido enviado'} · {dateLabel(request.created_at)}
         </p>
       </div>
       <div className="flex shrink-0 gap-1">
         {request.direction === 'incoming' ? (
           <>
             <button type="button" onClick={onAccept} disabled={busy} className="h-8 bg-mathua-blue px-3 font-mono text-[10px] uppercase tracking-wider text-white disabled:opacity-50">
-              Accept
+              Aceitar
             </button>
             <button type="button" onClick={onDecline} disabled={busy} className="h-8 border border-mathua-border px-3 font-mono text-[10px] uppercase tracking-wider text-mathua-secondary hover:border-mathua-red hover:text-mathua-red disabled:opacity-50">
-              Decline
+              Recusar
             </button>
           </>
         ) : (
           <button type="button" onClick={onCancel} disabled={busy} className="h-8 border border-mathua-border px-3 font-mono text-[10px] uppercase tracking-wider text-mathua-secondary hover:border-mathua-red hover:text-mathua-red disabled:opacity-50">
-            Cancel
+            Cancelar
           </button>
         )}
       </div>
@@ -301,7 +301,7 @@ export default function FriendsPage() {
       const status = await sendFriendRequest(value)
       setQuery('')
       await load()
-      setNotice(status === 'accepted' ? 'You are now friends.' : 'Friend request sent.')
+      setNotice(status === 'accepted' ? 'Vocês agora são amigos.' : 'Pedido de amizade enviado.')
     } catch (e) {
       setError(getErrorMessage(e))
     } finally {
@@ -316,7 +316,7 @@ export default function FriendsPage() {
       setCopied(true)
       setTimeout(() => setCopied(false), 2000)
     } catch {
-      setError('Could not copy the code. Select it and copy manually.')
+      setError('Não foi possível copiar o código. Selecione e copie manualmente.')
     }
   }
 
@@ -338,7 +338,7 @@ export default function FriendsPage() {
     return (
       <AppShell>
         <div className="mx-auto w-full max-w-[920px] px-4 py-16 text-center">
-          <Loading label="LOADING FRIENDS" />
+          <Loading label="CARREGANDO AMIGOS" />
         </div>
         <Footer />
       </AppShell>
@@ -349,14 +349,14 @@ export default function FriendsPage() {
     return (
       <AppShell>
         <div className="mx-auto w-full max-w-[920px] px-4 sm:px-6 py-8 sm:py-12 min-w-0">
-          <SectionHeader label="Your circle" title="Friends" />
+          <SectionHeader label="Seu círculo" title="Amigos" />
           <div className="border border-mathua-border bg-mathua-surface p-6">
-            <p className="text-sm text-mathua-primary">Sign in to use friends.</p>
+            <p className="text-sm text-mathua-primary">Entre para usar a área de amigos.</p>
             <p className="mt-2 font-mono text-[11px] text-mathua-muted">
-              Friends are per account, so this page needs a signed-in learner.
+              Os amigos são vinculados à conta, portanto é preciso estar conectado.
             </p>
             <Link href="/login" className="mt-4 inline-block font-mono text-[11px] uppercase tracking-wider text-mathua-blue hover:underline">
-              Sign in
+              Entrar
             </Link>
           </div>
         </div>
@@ -369,11 +369,11 @@ export default function FriendsPage() {
     return (
       <AppShell>
         <div className="mx-auto w-full max-w-[920px] px-4 sm:px-6 py-8 sm:py-12 min-w-0">
-          <SectionHeader label="Your circle" title="Friends" />
+          <SectionHeader label="Seu círculo" title="Amigos" />
           <div className="border border-mathua-border bg-mathua-surface p-6">
-            <p className="text-sm text-mathua-primary">Friends are not enabled on this server.</p>
+            <p className="text-sm text-mathua-primary">A função de amigos não está ativada neste servidor.</p>
             <p className="mt-2 font-mono text-[11px] text-mathua-muted">
-              Start the API with MATHUA_FRIENDS=on to preview this page locally.
+              Inicie a API com MATHUA_FRIENDS=on para testar esta página localmente.
             </p>
           </div>
         </div>
@@ -386,17 +386,17 @@ export default function FriendsPage() {
     return (
       <AppShell>
         <div className="mx-auto w-full max-w-[920px] px-4 sm:px-6 py-8 sm:py-12 min-w-0">
-          <SectionHeader label="Your circle" title="Friends" />
+          <SectionHeader label="Seu círculo" title="Amigos" />
           <div className="border border-mathua-border bg-mathua-surface p-6">
             <p role="alert" className="text-sm text-mathua-primary">
-              {error || 'Could not load friends.'}
+              {error || 'Não foi possível carregar os amigos.'}
             </p>
             <button
               type="button"
               onClick={() => setAttempt((value) => value + 1)}
               className="mt-4 h-9 border border-mathua-border px-3 font-mono text-[10px] uppercase tracking-wider text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue"
             >
-              Try again
+              Tentar novamente
             </button>
           </div>
         </div>
@@ -443,10 +443,10 @@ export default function FriendsPage() {
   return (
     <AppShell>
       <div className="mx-auto w-full max-w-[1040px] min-w-0 px-4 sm:px-6 py-8 sm:py-12 overflow-x-hidden">
-        <SectionHeader label="Your circle" title="Friends" />
+        <SectionHeader label="Seu círculo" title="Amigos" />
         <p className="mb-6 max-w-[62ch] text-sm text-mathua-secondary">
-          Add someone by username or friend code. Friends see each other&apos;s names and a shared view of mastered
-          concepts. Nothing about answers, attempts or weaknesses is shared.
+          Adicione alguém pelo nome de usuário ou código de amigo. Amigos veem os nomes uns dos outros e uma visão
+          compartilhada dos conceitos dominados. Nada sobre respostas, tentativas ou dificuldades é compartilhado.
         </p>
 
         {error && (
@@ -464,10 +464,10 @@ export default function FriendsPage() {
             panel. Splitting them into two cards made the page read as two
             unrelated forms and put the primary action below the fold on a
             phone. */}
-        <section aria-label="Connect" className="mb-8 border border-mathua-border bg-mathua-surface">
+        <section aria-label="Conectar" className="mb-8 border border-mathua-border bg-mathua-surface">
           <div className="grid md:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]">
             <div className="min-w-0 p-4 sm:p-5 md:border-r md:border-mathua-border">
-              <p className="font-mono text-[10px] uppercase tracking-[0.15em] text-mathua-muted">Your friend code</p>
+              <p className="font-mono text-[10px] uppercase tracking-[0.15em] text-mathua-muted">Seu código de amigo</p>
               <div className="mt-1 flex flex-wrap items-center gap-3">
                 <p className="font-mono text-[1.6rem] leading-none tracking-[0.2em] text-mathua-primary">
                   {feed?.identity.friend_code ?? '-'}
@@ -477,11 +477,11 @@ export default function FriendsPage() {
                   onClick={copyCode}
                   className="h-8 border border-mathua-border px-2 font-mono text-[10px] uppercase tracking-wider text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue"
                 >
-                  {copied ? 'Copied' : 'Copy'}
+                  {copied ? 'Copiado' : 'Copiar'}
                 </button>
               </div>
               <p className="mt-2 break-all font-mono text-[10px] text-mathua-muted">
-                Profile {feed?.identity.profile_id ?? '-'}
+                Perfil {feed?.identity.profile_id ?? '-'}
               </p>
               <div className="mt-4 flex flex-wrap items-center gap-2">
                 {confirmRotate ? (
@@ -492,14 +492,14 @@ export default function FriendsPage() {
                       disabled={busy}
                       className="h-8 bg-mathua-red px-3 font-mono text-[10px] uppercase tracking-wider text-white disabled:opacity-50"
                     >
-                      Confirm rotate
+                      Confirmar novo código
                     </button>
                     <button
                       type="button"
                       onClick={() => setConfirmRotate(false)}
                       className="h-8 border border-mathua-border px-3 font-mono text-[10px] uppercase tracking-wider text-mathua-secondary"
                     >
-                      Cancel
+                      Cancelar
                     </button>
                   </>
                 ) : (
@@ -508,27 +508,27 @@ export default function FriendsPage() {
                     onClick={() => setConfirmRotate(true)}
                     className="h-8 border border-mathua-border px-3 font-mono text-[10px] uppercase tracking-wider text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue"
                   >
-                    Rotate code
+                    Gerar novo código
                   </button>
                 )}
               </div>
               {confirmRotate && (
                 <p className="mt-2 font-mono text-[10px] text-mathua-red">
-                  Rotating invalidates the old code. Anyone who saved it cannot use it to find you again.
+                  Gerar um novo código invalida o antigo. Quem salvou o código anterior não poderá mais usá-lo para encontrar você.
                 </p>
               )}
             </div>
 
             <div className="min-w-0 border-t border-mathua-border p-4 sm:p-5 md:border-t-0">
               <label htmlFor="friend-query" className="font-mono text-[10px] uppercase tracking-[0.15em] text-mathua-muted">
-                Add a friend
+                Adicionar amigo
               </label>
               <form onSubmit={handleSend} className="mt-2 flex flex-wrap gap-2">
                 <input
                   id="friend-query"
                   value={query}
                   onChange={(event) => setQuery(event.target.value)}
-                  placeholder="username or friend code"
+                  placeholder="nome de usuário ou código de amigo"
                   autoComplete="off"
                   className="h-11 min-w-0 flex-1 border border-mathua-border bg-mathua-code px-3 font-mono text-xs text-mathua-primary outline-none focus:border-mathua-blue"
                 />
@@ -537,11 +537,11 @@ export default function FriendsPage() {
                   disabled={busy || !query.trim()}
                   className="h-11 bg-mathua-blue px-4 font-mono text-[11px] uppercase tracking-wider text-white disabled:opacity-50"
                 >
-                  Send request
+                  Enviar pedido
                 </button>
               </form>
               <p className="mt-2 font-mono text-[10px] text-mathua-muted">
-                A request is accepted when the other learner accepts it, or sends one back.
+                O pedido é confirmado quando a outra pessoa aceita ou envia um pedido de volta.
               </p>
             </div>
           </div>
@@ -550,17 +550,17 @@ export default function FriendsPage() {
         <div className="min-w-0">
           <div className="min-w-0">
             {(incomingCount > 0 || outgoingCount > 0) && (
-              <section className="mb-8" aria-label="Requests">
+              <section className="mb-8" aria-label="Pedidos">
                 <h2 className="mb-3 font-serif text-[1.05rem] text-mathua-primary">
-                  Requests
+                  Pedidos
                   {incomingCount > 0 && (
-                    <span className="ml-2 font-mono text-xs text-mathua-muted">{incomingCount} waiting</span>
+                    <span className="ml-2 font-mono text-xs text-mathua-muted">{incomingCount} aguardando</span>
                   )}
                 </h2>
                 {incomingCount > 0 && (
                   <>
                     <h3 className="mb-2 font-mono text-[10px] uppercase tracking-[0.15em] text-mathua-muted">
-                      Waiting for you
+                      Aguardando você
                     </h3>
                     <ul className="mb-4 space-y-2">
                       {incomingShown.map((request) => (
@@ -568,8 +568,8 @@ export default function FriendsPage() {
                           key={`in-${request.profile_id}`}
                           request={request}
                           busy={busy}
-                          onAccept={() => run(() => acceptFriendRequest(request.profile_id), 'Friend request accepted.')}
-                          onDecline={() => run(() => declineFriendRequest(request.profile_id), 'Friend request declined.')}
+                          onAccept={() => run(() => acceptFriendRequest(request.profile_id), 'Pedido de amizade aceito.')}
+                          onDecline={() => run(() => declineFriendRequest(request.profile_id), 'Pedido de amizade recusado.')}
                         />
                       ))}
                     </ul>
@@ -577,14 +577,14 @@ export default function FriendsPage() {
                 )}
                 {outgoingCount > 0 && (
                   <>
-                    <h3 className="mb-2 font-mono text-[10px] uppercase tracking-[0.15em] text-mathua-muted">Sent</h3>
+                    <h3 className="mb-2 font-mono text-[10px] uppercase tracking-[0.15em] text-mathua-muted">Enviados</h3>
                     <ul className="space-y-2">
                       {outgoingShown.map((request) => (
                         <RequestRow
                           key={`out-${request.profile_id}`}
                           request={request}
                           busy={busy}
-                          onCancel={() => run(() => cancelFriendRequest(request.profile_id), 'Friend request cancelled.')}
+                          onCancel={() => run(() => cancelFriendRequest(request.profile_id), 'Pedido de amizade cancelado.')}
                         />
                       ))}
                     </ul>
@@ -596,18 +596,18 @@ export default function FriendsPage() {
                     onClick={() => setShowAllRequests((value) => !value)}
                     className="mt-3 h-8 border border-mathua-border px-3 font-mono text-[10px] uppercase tracking-wider text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue"
                   >
-                    {showAllRequests ? 'Show fewer requests' : `Show all ${incomingCount + outgoingCount} requests`}
+                    {showAllRequests ? 'Mostrar menos pedidos' : `Mostrar todos os ${incomingCount + outgoingCount} pedidos`}
                   </button>
                 )}
               </section>
             )}
 
-            <section aria-label="Friends">
+            <section aria-label="Amigos">
               <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
                 <h2 className="font-serif text-[1.05rem] text-mathua-primary">
-                  Friends <span className="ml-1 font-mono text-xs text-mathua-muted">{friendCount}</span>
+                  Amigos <span className="ml-1 font-mono text-xs text-mathua-muted">{friendCount}</span>
                 </h2>
-                <div className="flex gap-1" role="tablist" aria-label="Friends standings period">
+                <div className="flex gap-1" role="tablist" aria-label="Período do ranking de amigos">
                   {(['weekly', 'all_time'] as LeaderboardView[]).map((id) => (
                     <button
                       key={id}
@@ -621,16 +621,16 @@ export default function FriendsPage() {
                           : 'border-mathua-border text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue'
                       }`}
                     >
-                      {id === 'weekly' ? 'Week' : 'All time'}
+                      {id === 'weekly' ? 'Semana' : 'Todo o período'}
                     </button>
                   ))}
                 </div>
               </div>
               {friendCount === 0 ? (
                 <div className="border border-mathua-border bg-mathua-surface p-6">
-                  <p className="text-sm text-mathua-primary">No friends yet.</p>
+                  <p className="text-sm text-mathua-primary">Nenhum amigo ainda.</p>
                   <p className="mt-1 font-mono text-[11px] text-mathua-muted">
-                    Share the code above, or add someone with theirs.
+                    Compartilhe o código acima ou adicione alguém usando o código dessa pessoa.
                   </p>
                 </div>
               ) : (
@@ -641,8 +641,8 @@ export default function FriendsPage() {
                       friend={friend}
                       rank={index + 1}
                       busy={busy}
-                      onRemove={friend.is_me ? undefined : () => run(() => removeFriend(friend.profile_id), `${friend.name} removed.`)}
-                      onBlock={friend.is_me ? undefined : () => run(() => blockFriend(friend.profile_id), `${friend.name} blocked.`)}
+                      onRemove={friend.is_me ? undefined : () => run(() => removeFriend(friend.profile_id), `${friend.name} removido.`)}
+                      onBlock={friend.is_me ? undefined : () => run(() => blockFriend(friend.profile_id), `${friend.name} bloqueado.`)}
                     />
                   ))}
                 </ul>

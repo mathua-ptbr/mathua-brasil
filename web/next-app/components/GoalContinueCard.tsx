@@ -58,17 +58,17 @@ export default function GoalContinueCard() {
   if (!state) return null
 
   return (
-    <section aria-label="Your goal" className="mb-4 border border-mathua-border bg-mathua-surface p-4">
+    <section aria-label="Sua meta" className="mb-4 border border-mathua-border bg-mathua-surface p-4">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div className="min-w-0">
-          <p className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">Your goal</p>
+          <p className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">Sua meta</p>
           <h2 className="mt-1 font-mono text-sm text-mathua-primary break-words">{state.goal.label}</h2>
         </div>
         <Link
           href={`/graph?goal=${encodeURIComponent(state.goal.id)}`}
           className="shrink-0 font-mono text-[10px] uppercase tracking-wider text-mathua-blue hover:underline"
         >
-          View path
+          Ver trilha
         </Link>
       </div>
 
@@ -76,7 +76,7 @@ export default function GoalContinueCard() {
         <div className="h-full bg-mathua-blue" style={{ width: `${state.pct}%` }} />
       </div>
       <p className="mt-2 font-mono text-[10px] uppercase tracking-wider text-mathua-muted">
-        {state.learned} of {state.total} concepts learned
+        {state.learned} de {state.total} {state.total === 1 ? 'conceito aprendido' : 'conceitos aprendidos'}
       </p>
 
       {state.step ? (
@@ -84,11 +84,11 @@ export default function GoalContinueCard() {
           href={`/learn?concept=${encodeURIComponent(state.step.id)}`}
           className="mt-3 inline-flex items-center gap-1 font-mono text-xs uppercase tracking-wider text-mathua-blue hover:text-mathua-blue-hover"
         >
-          Continue toward {state.step.label} &#8594;
+          Continuar para {state.step.label} &#8594;
         </Link>
       ) : (
         <p className="mt-3 text-sm text-mathua-secondary">
-          No ready step yet. Review a prerequisite to unlock the next one.
+          Nenhuma etapa disponível ainda. Revise um pré-requisito para desbloquear a próxima.
         </p>
       )}
     </section>

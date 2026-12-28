@@ -39,7 +39,7 @@ function FriendView() {
 
   useEffect(() => {
     if (!profileID) {
-      setError('Missing friend.')
+      setError('Amigo não informado.')
       setLoading(false)
       return
     }
@@ -63,7 +63,7 @@ function FriendView() {
     return (
       <AppShell>
         <div className="mx-auto w-full max-w-[920px] px-4 py-16 text-center">
-          <Loading label="LOADING FRIEND" />
+          <Loading label="CARREGANDO AMIGO" />
         </div>
         <Footer />
       </AppShell>
@@ -74,14 +74,14 @@ function FriendView() {
     return (
       <AppShell>
         <div className="mx-auto w-full max-w-[920px] px-4 sm:px-6 py-8 sm:py-12 min-w-0">
-          <SectionHeader label="Your circle" title="Friend" />
+          <SectionHeader label="Seu círculo" title="Amigo" />
           <div className="border border-mathua-border bg-mathua-surface p-6">
-            <p className="text-sm text-mathua-primary">{error || 'This profile is not available.'}</p>
+            <p className="text-sm text-mathua-primary">{error || 'Este perfil não está disponível.'}</p>
             <p className="mt-2 font-mono text-[11px] text-mathua-muted">
-              A friend may have turned off friends or removed the friendship.
+              Essa pessoa pode ter desativado os amigos ou removido a amizade.
             </p>
             <Link href="/friends" className="mt-4 inline-block font-mono text-[11px] uppercase tracking-wider text-mathua-blue hover:underline">
-              Back to friends
+              Voltar para amigos
             </Link>
           </div>
         </div>
@@ -101,9 +101,9 @@ function FriendView() {
     <AppShell>
       <div className="mx-auto w-full max-w-[920px] min-w-0 px-4 sm:px-6 py-8 sm:py-12 overflow-x-hidden">
         <Link href="/friends" className="mb-4 inline-block font-mono text-[11px] uppercase tracking-wider text-mathua-muted hover:text-mathua-blue">
-          Back to friends
+          Voltar para amigos
         </Link>
-        <SectionHeader label="Shared graph" title={profile.name} />
+        <SectionHeader label="Grafo compartilhado" title={profile.name} />
 
         <section className="mb-8 flex flex-wrap items-center gap-4 border border-mathua-border bg-mathua-surface p-4">
           <Avatar
@@ -116,23 +116,23 @@ function FriendView() {
           <div className="min-w-0 flex-1">
             {profile.username && <p className="font-mono text-[11px] text-mathua-muted">@{profile.username}</p>}
             <p className="mt-1 text-sm text-mathua-primary">
-              {mastered} concept{mastered === 1 ? '' : 's'} mastered
+              {mastered} {mastered === 1 ? 'conceito dominado' : 'conceitos dominados'}
             </p>
             <p className="font-mono text-[11px] text-mathua-muted">
-              {profile.xp_total} XP total
-              {profile.friends_since ? ` · friends since ${new Date(profile.friends_since).toLocaleDateString()}` : ''}
+              {profile.xp_total.toLocaleString('pt-BR')} XP no total
+              {profile.friends_since ? ` · amigos desde ${new Date(profile.friends_since).toLocaleDateString('pt-BR')}` : ''}
             </p>
           </div>
         </section>
 
         <p className="mb-4 max-w-[62ch] text-sm text-mathua-secondary">
-          Only concept states are shared. Answers, attempts, weaknesses and review dates stay private.
+          Apenas os estados dos conceitos são compartilhados. Respostas, tentativas, dificuldades e datas de revisão permanecem privadas.
         </p>
 
         {rows.length === 0 ? (
           <div className="border border-mathua-border bg-mathua-surface p-6">
-            <p className="text-sm text-mathua-primary">Nothing to show yet.</p>
-            <p className="mt-1 font-mono text-[11px] text-mathua-muted">Concepts appear as they are studied.</p>
+            <p className="text-sm text-mathua-primary">Nada para mostrar ainda.</p>
+            <p className="mt-1 font-mono text-[11px] text-mathua-muted">Os conceitos aparecem conforme são estudados.</p>
           </div>
         ) : (
           <DomainTable rows={rows} links={false} />
@@ -148,7 +148,7 @@ export default function FriendViewPage() {
     <Suspense fallback={
       <AppShell>
         <div className="mx-auto w-full max-w-[920px] px-4 py-16 text-center">
-          <Loading label="LOADING FRIEND" />
+          <Loading label="CARREGANDO AMIGO" />
         </div>
       </AppShell>
     }>

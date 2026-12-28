@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Goals \u00b7 Mathua',
-  description: 'Set learning goals and run a diagnostic to build a personalized study plan.',
+  title: 'Metas \u00b7 Mathua',
+  description: 'Defina metas de estudo e faça um diagnóstico para montar um plano personalizado.',
 }
 
 export default function GoalsLayout({ children }: { children: React.ReactNode }) {

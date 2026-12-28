@@ -41,12 +41,12 @@ describe('GoalContinueCard', () => {
     render(<GoalContinueCard />)
 
     expect(await screen.findByRole('heading', { name: 'Beta' })).toBeInTheDocument()
-    expect(screen.getByText('1 of 2 concepts learned')).toBeInTheDocument()
-    expect(screen.getByRole('link', { name: /Continue toward Beta/ })).toHaveAttribute(
+    expect(screen.getByText('1 de 2 conceitos aprendidos')).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: /Continuar para Beta/ })).toHaveAttribute(
       'href',
       '/learn?concept=b',
     )
-    expect(screen.getByRole('link', { name: 'View path' })).toHaveAttribute(
+    expect(screen.getByRole('link', { name: 'Ver trilha' })).toHaveAttribute(
       'href',
       '/graph?goal=b',
     )
@@ -55,6 +55,6 @@ describe('GoalContinueCard', () => {
   it('renders nothing for a signed-out learner', () => {
     authMocks.getUserInfo.mockReturnValue(null)
     render(<GoalContinueCard />)
-    expect(screen.queryByLabelText('Your goal')).not.toBeInTheDocument()
+    expect(screen.queryByLabelText('Sua meta')).not.toBeInTheDocument()
   })
 })

@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Onboarding \u00b7 Mathua',
-  description: 'Select what you want to learn and let Mathua build a personalized study plan.',
+  title: 'Primeiros passos \u00b7 Mathua',
+  description: 'Escolha o que deseja aprender e deixe o Mathua montar um plano de estudos personalizado.',
 }
 
 export default function OnboardLayout({ children }: { children: React.ReactNode }) {

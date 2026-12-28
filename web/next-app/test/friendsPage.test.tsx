@@ -53,22 +53,22 @@ describe('FriendsPage', () => {
     render(<FriendsPage />)
     expect(await screen.findByText('ABCD2345')).toBeDefined()
     expect(await screen.findByText('Grace Hopper')).toBeDefined()
-    expect(screen.getByText(/4 mastered/)).toBeDefined()
+    expect(screen.getByText(/4 dominados/)).toBeDefined()
     // One list, not a friends list plus a separate standings block.
-    expect(screen.queryByText('Friends leaderboard')).toBeNull()
+    expect(screen.queryByText('Ranking de amigos')).toBeNull()
     expect(screen.getAllByText('—').length).toBeGreaterThan(0)
   })
 
   it('explains that the surface is off when the API answers 404', async () => {
     vi.mocked(getFriends).mockRejectedValue(Object.assign(new Error('not found'), { status: 404 }))
     render(<FriendsPage />)
-    expect(await screen.findByText('Friends are not enabled on this server.')).toBeDefined()
+    expect(await screen.findByText('A função de amigos não está ativada neste servidor.')).toBeDefined()
   })
 
   it('asks a signed-out learner to sign in instead of claiming the feature is off', async () => {
     vi.mocked(getFriends).mockRejectedValue(Object.assign(new Error('not authenticated'), { status: 401 }))
     render(<FriendsPage />)
-    expect(await screen.findByText('Sign in to use friends.')).toBeDefined()
+    expect(await screen.findByText('Entre para usar a área de amigos.')).toBeDefined()
   })
 })
 
@@ -76,8 +76,8 @@ describe('friend row actions', () => {
   it('keeps Block and Remove behind one menu', async () => {
     vi.mocked(getFriends).mockResolvedValue(feed)
     render(<FriendsPage />)
-    fireEvent.click(await screen.findByRole('button', { name: 'More actions for Grace Hopper' }))
-    expect(screen.getByRole('menuitem', { name: 'Block' })).toBeDefined()
-    expect(screen.getByRole('menuitem', { name: 'Remove friend' })).toBeDefined()
+    fireEvent.click(await screen.findByRole('button', { name: 'Mais ações para Grace Hopper' }))
+    expect(screen.getByRole('menuitem', { name: 'Bloquear' })).toBeDefined()
+    expect(screen.getByRole('menuitem', { name: 'Remover amigo' })).toBeDefined()
   })
 })

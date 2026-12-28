@@ -39,13 +39,13 @@ const spaceGrotesk = localFont({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: 'Mathua',
-  applicationName: 'Mathua',
-  description: 'An open-source adaptive math learning platform. Mastery-gated, 3015 concepts, generated problems, mastery checks.',
+  title: 'Mathua Brasil',
+  applicationName: 'Mathua Brasil',
+  description: 'Plataforma aberta de aprendizagem adaptativa de matemática. 1.493 conceitos, progressão por domínio, exercícios gerados e verificações de domínio.',
   manifest: '/manifest.webmanifest',
   openGraph: {
-    title: 'Mathua',
-    description: 'Master prerequisites before you advance. Open-source, 3015 concepts, spaced repetition, mastery checks.',
+    title: 'Mathua Brasil',
+    description: 'Domine os pré-requisitos antes de avançar. Código aberto, 1.493 conceitos, repetição espaçada e verificações de domínio.',
     type: 'website',
     siteName: 'Mathua Brasil',
     images: [{ url: '/og.png', width: 1200, height: 630, alt: 'Mathua Brasil: plataforma adaptativa de matemática' }],

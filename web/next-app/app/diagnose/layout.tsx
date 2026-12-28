@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Diagnostic Test \u00b7 Mathua',
-  description: 'A Computerised Adaptive Testing session that locates your position in the concept graph.',
+  title: 'Avaliação diagnóstica \u00b7 Mathua',
+  description: 'Sessão de Teste Adaptativo Computadorizado que identifica sua posição no grafo de conceitos.',
 }
 
 export default function DiagnoseLayout({ children }: { children: React.ReactNode }) {

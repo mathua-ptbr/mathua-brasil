@@ -1230,7 +1230,7 @@
     "reading": "“sem perda de generalidade”.",
     "examples": [
       {
-        "tex": "\\text{Suponha } a \\le b \\text{ WLOG}",
+        "tex": "\\text{Suponha } a \\le b \\text{ (SPDG)}",
         "explanation": "Quando a e b têm papéis simétricos, provar sob a ≤ b cobre todos os casos."
       }
     ],
