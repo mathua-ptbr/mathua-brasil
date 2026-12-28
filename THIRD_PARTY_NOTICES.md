@@ -14,9 +14,9 @@ dependency changes.
 > page-view attribution preserved). University-only domains/courses are kept dormant
 > on disk and hidden by a single toggle (`ptbrShowUniversity` in
 > `internal/server/ptbr_scope.go` and `SHOW_UNIVERSITY` in
-> `web/next-app/lib/graphDomains.ts`). The footer artwork in
-> `web/next-app/public/footer/` remains **UNRESOLVED** below and must be replaced
-> before public deployment.
+> `web/next-app/lib/graphDomains.ts`). For `mathua-ptbr`, the footer artwork in
+> `web/next-app/public/footer/` has been replaced with original MIT-licensed SVGs
+> (see below).
 
 ## Software dependencies
 
@@ -133,45 +133,16 @@ Profile avatars are served by [DiceBear](https://www.dicebear.com). Individual a
 styles carry their own licences; see their
 [license overview](https://www.dicebear.com/licenses/).
 
-### Footer artwork, UNRESOLVED, do not ship without settling this
+### Footer artwork (resolved for `mathua-ptbr`, MIT)
 
-The nine prints in `web/next-app/public/footer/` are shipped to every visitor: three
-desktop landscapes and six phone portraits, drawn full-bleed behind the footer.
+In upstream `chuma-beep/mathua`, the nine raster prints originally placed in
+`web/next-app/public/footer/` lacked recorded provenance and licence information.
 
-**Their provenance and licence are not established.** The harbour print and the six
-portraits were collected from image search without a recorded source, author, or
-licence. The two coastal engravings added on 2026-10-18 have a recorded source -- the
-Pinterest pins below -- but still no author and no licence. Nothing in the repository
-establishes a right to redistribute any of them. This entry is here because the
-obligation is real and unsatisfied, not because it is settled.
-
-The two added prints:
-
-| File | Source | Original |
-| --- | --- | --- |
-| `coastal-temple.jpg` | [Pinterest pin 774900679681807221](https://www.pinterest.com/pin/774900679681807221/), pinned from <https://justabhinozblog.wordpress.com> | 1672x941, cropped to 2.6:1 |
-| `coastal-villa.jpg` | [Pinterest pin 774900679681807215](https://www.pinterest.com/pin/774900679681807215/), pinned from <https://justabhinozblog.wordpress.com> | 1672x941, cropped to 2.6:1 |
-
-Both pins are titled as aesthetic blue-and-white laptop wallpapers. Neither names an
-author or a licence, and the pinner's blog is the only attribution the platform gives --
-it is the person who pinned the image, not necessarily the person who made it. The
-2.6:1 crop is the footer's, not the original's: the desktop slot holds one ratio so the
-footer's height does not change between visits.
-
-What follows from that, stated plainly:
-
-- The files are **not** covered by Mathua's MIT licence. A licence covers what the
-  licensor may give; nothing here establishes that anyone did.
-- Redistributing them is the risk. Mathua publishes this repository and deploys the
-  static site from it, so the prints leave the machine.
-- Replacing them is the clean fix. The footer's contract is only that each file
-  exists, declares the real dimensions, and carries a tone, `test/footerArt.test.tsx`
-  holds that contract, and it names no particular picture. Dropping in known-provenance
-  artwork needs no code change.
-
-To resolve this: record the author, source URL and licence for each print below, or
-replace the set. Until one of those happens, treat every print in that directory as
-unlicensed.
+**Resolved for `mathua-ptbr`:** All nine files in `web/next-app/public/footer/`
+(`desktop-arcs.svg`, `desktop-lattice.svg`, `desktop-sine.svg`, `mobile-arcs.svg`,
+`mobile-clouds.svg`, `mobile-coast.svg`, `mobile-field.svg`, `mobile-lattice.svg`,
+`mobile-sine.svg`) were replaced with original geometric/line-art SVGs created for
+`mathua-ptbr` and are shipped under the repository's **MIT License**.
 
 ### OpenStax, CC BY-NC-SA 4.0
 

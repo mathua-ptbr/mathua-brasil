@@ -2,19 +2,17 @@
 
 import Link from 'next/link'
 import { usePathname, useRouter } from 'next/navigation'
-import { useRef, useState } from 'react'
+import { useRef } from 'react'
 import {
   Bell,
   BookOpen,
   ChartNoAxesColumn,
-  ChevronDown,
   ChevronsLeft,
   ChevronsRight,
   FileText,
   House,
   Layers,
   LogOut,
-  Mail,
   Network,
   Play,
   Settings,
@@ -33,9 +31,6 @@ import {
   SidebarGroupLabel,
   SidebarHeader,
   SidebarMenu,
-  SidebarMenuSub,
-  SidebarMenuSubButton,
-  SidebarMenuSubItem,
   SidebarMenuBadge,
   SidebarMenuButton,
   SidebarMenuItem,
@@ -69,19 +64,9 @@ const NAV_ITEMS: SidebarNavItem[] = [
   { label: 'Amigos', href: '/friends', icon: Users },
   { label: 'Histórico', href: '/history', icon: ChartNoAxesColumn },
   { label: 'Relatórios', href: '/reports', icon: FileText },
+  { label: 'Glossário', href: '/glossary', icon: BookOpen },
   { label: 'Configurações', href: '/settings', icon: Settings },
 ]
-
-// Resources group: docs, glossary, contributing, creator's note, how it works.
-  // Informational pages only, never Diagnostic / Quiz / Review (no CTA
-  // duplication). The glossary is a standalone reference with no progress,
-  // XP or gating, so it sits here rather than beside Learn.
-  const RESOURCE_ITEMS: SidebarNavItem[] = [
-    { label: 'Novidades', href: '/announcements', icon: Bell },
-    { label: 'Documentação', href: '/docs', icon: FileText },
-    { label: 'Glossário', href: '/glossary', icon: BookOpen },
-    { label: 'Como funciona', href: '/how-it-works', icon: House },
-  ]
 
 export interface AppSidebarProps {
   name: string
@@ -137,14 +122,6 @@ export function AppSidebar({
   adminReports = 0,
 }: AppSidebarProps) {
   const pathname = usePathname()
-  // Contact is one control, not two destinations: the page and the Discord
-  // server answer different needs, so the choice belongs after the click.
-  const [contactOpen, setContactOpen] = useState(false)
-  // The five reference links are not part of the daily learning loop, so they
-  // stay folded away. Eight primary destinations plus one disclosure is a
-  // shorter rail than thirteen links, and every reference page remains one
-  // click away.
-  const [resourcesOpen, setResourcesOpen] = useState(false)
   const router = useRouter()
   const { toggleSidebar } = useSidebar()
   // The theme control used to live only in Header, and /profile does not render one, so this
@@ -245,73 +222,9 @@ export function AppSidebar({
             </SidebarMenu>
           </SidebarGroupContent>
         </SidebarGroup>
-        <SidebarGroup>
-          <SidebarGroupContent>
-            <SidebarMenu>
-              <SidebarMenuItem>
-                <SidebarMenuButton
-                  type="button"
-                  tooltip="Recursos"
-                  aria-expanded={resourcesOpen}
-                  onClick={() => setResourcesOpen((open) => !open)}
-                >
-                  <BookOpen className="shrink-0" />
-                  <span className="group-data-[collapsible=icon]:hidden">Recursos</span>
-                  <ChevronDown
-                    className={`ml-auto shrink-0 transition-transform group-data-[collapsible=icon]:hidden ${resourcesOpen ? 'rotate-180' : ''}`}
-                  />
-                </SidebarMenuButton>
-                {resourcesOpen && (
-                  <SidebarMenuSub>
-                    {RESOURCE_ITEMS.map((item) => {
-                      const active = pathname === item.href || pathname.startsWith(item.href + '/')
-                      const Icon = item.icon
-                      return (
-                        <SidebarMenuSubItem key={item.href}>
-                          <SidebarMenuSubButton asChild isActive={active}>
-                            <Link href={item.href}>
-                              <Icon className="shrink-0" />
-                              <span className="group-data-[collapsible=icon]:hidden">{item.label}</span>
-                            </Link>
-                          </SidebarMenuSubButton>
-                        </SidebarMenuSubItem>
-                      )
-                    })}
-                    <SidebarMenuSubItem>
-                      <SidebarMenuSubButton
-                        type="button"
-                        isActive={pathname === '/contact'}
-                        aria-expanded={contactOpen}
-                        onClick={() => setContactOpen((open) => !open)}
-                      >
-                        <Mail className="shrink-0" />
-                        <span className="group-data-[collapsible=icon]:hidden">Contatar administradores</span>
-                        <ChevronDown
-                          className={`ml-auto shrink-0 transition-transform group-data-[collapsible=icon]:hidden ${contactOpen ? 'rotate-180' : ''}`}
-                        />
-                      </SidebarMenuSubButton>
-                      {contactOpen && (
-                        <SidebarMenuSub>
-                          <SidebarMenuSubItem>
-                            <SidebarMenuSubButton asChild>
-                              <Link href="/contact">
-                                <span>Página de contato</span>
-                              </Link>
-                            </SidebarMenuSubButton>
-                          </SidebarMenuSubItem>
-                        </SidebarMenuSub>
-                      )}	      
-                    </SidebarMenuSubItem>
-                  </SidebarMenuSub>
-                )}
-              </SidebarMenuItem>
-            </SidebarMenu>
-          </SidebarGroupContent>
-        </SidebarGroup>
-        {/* Notifications sits below the reference library because it is a
-            mailbox, not a daily learning destination. It stays outside the
-            folded Resources disclosure so an unread report is always one
-            click away. */}
+        {/* Notifications sits below the navigation group because it is a
+            mailbox, not a daily learning destination, so an unread report
+            remains one click away. */}
         <SidebarGroup>
           <SidebarGroupContent>
             <SidebarMenu>

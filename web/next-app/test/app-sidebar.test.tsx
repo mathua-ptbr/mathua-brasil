@@ -65,7 +65,7 @@ describe('AppSidebar', () => {
   it('renders Navigate group without a Diagnostic entry (no CTA duplication)', () => {
     renderSidebar()
     expect(screen.getByText('Navegar')).toBeInTheDocument()    
-    for (const label of ['Aprender', 'Grafo', 'Domínios', 'Ranking', 'Histórico', 'Notificações', 'Relatórios', 'Configurações']) {    
+    for (const label of ['Aprender', 'Grafo', 'Domínios', 'Ranking', 'Histórico', 'Relatórios', 'Glossário', 'Notificações', 'Configurações']) {    
       expect(screen.getByText(label)).toBeInTheDocument()
     }
     expect(screen.queryByText('Diagnostic')).toBeNull()
@@ -73,13 +73,13 @@ describe('AppSidebar', () => {
     expect(screen.queryByText('Review Now')).toBeNull()
   })
 
-  it('places Notifications below the Resources group', () => {
+  it('places Notifications below the Navigate group', () => {
     renderSidebar()
-    const resources = screen.getByRole('button', { name: 'Recursos' })
-    const notifications = screen.getByText('Notificações').closest('a')    
+    const navigate = screen.getByText('Navegar')
+    const notifications = screen.getByText('Notificações').closest('a')
     expect(notifications).not.toBeNull()
     expect(
-      resources.compareDocumentPosition(notifications as Node) & Node.DOCUMENT_POSITION_FOLLOWING,
+      navigate.compareDocumentPosition(notifications as Node) & Node.DOCUMENT_POSITION_FOLLOWING,
     ).toBeTruthy()
   })
 
@@ -106,28 +106,14 @@ describe('AppSidebar', () => {
     expect(learn).toBeLessThan(graph)
   })
 
-  it('folds reference links behind a Resources disclosure', () => {
+  it('promotes Glossary into main navigation and omits Resources/Novidades', () => {
     renderSidebar()
-    expect(screen.getByText('Recursos')).toBeInTheDocument()    
-    // The five reference pages are not part of the daily loop and stay closed
-    // until asked for, so the rail shows nine rows rather than thirteen.
-    expect(screen.queryByText('Documentação')).toBeNull()
-    fireEvent.click(screen.getByRole('button', { name: 'Recursos' }))
-    expect(screen.getByText('Documentação')).toBeInTheDocument()    
-  })
-
-  it('renders Resources links with Docs and Glossary links', () => {
-    renderSidebar()
-    fireEvent.click(screen.getByRole('button', { name: 'Recursos' }))
-    for (const label of ['Documentação', 'Glossário']) {
-      expect(screen.getByText(label)).toBeInTheDocument()
-    }
+    expect(screen.queryByRole('button', { name: 'Recursos' })).toBeNull()
+    expect(screen.queryByText('Novidades')).toBeNull()
     const sidebar = screen.getByTestId('profile-sidebar')
-    for (const href of ['/docs', '/glossary']) {
-      const link = sidebar.querySelector(`a[href="${href}"]`)!
-      expect(link).not.toBeNull()
-      expectFixedBox(link)
-    }
+    const glossary = sidebar.querySelector('a[href="/glossary"]')!
+    expect(glossary).not.toBeNull()
+    expectFixedBox(glossary)
   })
 
   it('renders slim sidebar without Next up / Goals / On-this-page duplication', () => {
@@ -159,8 +145,8 @@ describe('AppSidebar', () => {
   it('nav buttons render fixed-size Lucide icons (even collapsed rail)', () => {
     renderSidebar()
     const sidebar = screen.getByTestId('profile-sidebar')
-    const hrefs = ['/learn', '/graph', '/domains', '/leaderboard', '/history', '/settings']
-    expect(hrefs).toHaveLength(6)
+    const hrefs = ['/learn', '/graph', '/domains', '/leaderboard', '/history', '/glossary', '/settings']
+    expect(hrefs).toHaveLength(7)
     for (const href of hrefs) {
       const link = sidebar.querySelector(`a[href="${href}"]`)!
       expect(link).not.toBeNull()
@@ -189,11 +175,10 @@ describe('AppSidebar', () => {
 
   it('menu labels hide in icon-collapse mode (icons only, no text peek)', () => {
     renderSidebar()
-    fireEvent.click(screen.getByRole('button', { name: 'Recursos' }))    
     const sidebar = screen.getByTestId('profile-sidebar')
     // Every text label next to an icon carries the collapse-hide class;
     // tooltips (not visible text) carry the label when collapsed.
-    const labels = ['Mathua', 'Aprender', 'Grafo', 'Domínios', 'Ranking', 'Histórico', 'Notificações', 'Configurações', 'Recursos', 'Documentação', 'Glossário', 'Sair']    
+    const labels = ['Mathua', 'Aprender', 'Grafo', 'Domínios', 'Ranking', 'Histórico', 'Glossário', 'Notificações', 'Configurações', 'Sair']
     for (const label of labels) {
       const el = screen.getByText(label, { exact: true })
       expect(sidebar.contains(el)).toBe(true)

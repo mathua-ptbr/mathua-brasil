@@ -48,11 +48,10 @@ interface FooterProps {
 // 7.35 and 5.42 against 4.73), so the two bands above carry them without a corner
 // layer.
 //
-// PROVENANCE: every file named below is shipped, and none of them has a recorded
-// author or licence. See the "Footer artwork" entry in THIRD_PARTY_NOTICES.md. The
-// contract `test/footerArt.test.tsx` enforces is about the files -- they exist,
-// declare their real dimensions, and carry a tone -- so replacing this set with
-// known-provenance artwork needs no change here.
+// PROVENANCE (mathua-ptbr): the unresolved upstream prints were replaced with
+// original MIT-licensed SVGs (see THIRD_PARTY_NOTICES.md). The contract
+// `test/footerArt.test.tsx` enforces that each file exists, declares its real
+// dimensions, and carries a tone.
 export interface FooterArtVariant {
   file: string
   width: number
@@ -302,7 +301,7 @@ export default function Footer({ className = '' }: FooterProps) {
               <h2 id="footer-resources" className={headingClass}>Recursos</h2>
               <ul className="mt-3 space-y-2 font-mono text-xs">
                 <li><Link href="/how-it-works" className={linkClass}>Como funciona</Link></li>
-                <li><Link href="/docs" className={linkClass}>Documentação</Link></li>
+                <li><Link href="/docs" className={linkClass}>Contribuir</Link></li>
                 <li><Link href="/contact" className={linkClass}>Contato (instância)</Link></li>
                 <li>
                   <a

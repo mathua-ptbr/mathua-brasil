@@ -2,8 +2,8 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: 'Documentação \u2014 Mathua',
-  description: 'Arquitetura, design do sistema, administração, entrada matemática e guia de contribuição do Mathua Brasil.',
+  title: 'Contribuir e Documentação \u2014 Mathua',
+  description: 'Como contribuir no projeto original em inglês, escopo estático da edição pt-BR e documentação técnica do Mathua.',
 }
 
 const monoFont = "var(--font-jetbrains-mono), 'JetBrains Mono', monospace"
@@ -51,13 +51,26 @@ export default function DocsIndexPage() {
         borderBottom: '0.5px solid var(--border)',
         paddingBottom: '0.5rem',
       }}>
-        Documentação
+        Contribuir e Documentação
       </h1>
 
+      <p style={{ ...textStyle, marginBottom: '1rem' }}>
+        O <strong>Mathua Brasil</strong> é uma edição estática em português (Ensino Fundamental,
+        Ensino Médio e ENEM) e não recebe desenvolvimento contínuo de recursos aqui. Se você
+        deseja contribuir com código, novas funcionalidades ou correções no motor, participe do
+        projeto original{' '}
+        <a href="https://github.com/chuma-beep/mathua" target="_blank" rel="noreferrer" className="link-underline" style={{ color: 'var(--accent-blue)' }}>
+          chuma-beep/mathua
+        </a>{' '}
+        (o desenvolvimento lá ocorre em <strong>inglês</strong>, e melhorias feitas no projeto
+        original não são incorporadas automaticamente aqui). Para erros de tradução ou problemas
+        nesta instância, use a página de{' '}
+        <Link href="/contact" className="link-underline" style={{ color: 'var(--accent-blue)' }}>Contato</Link>.
+      </p>
+
       <p style={{ ...textStyle, marginBottom: '2.5rem' }}>
-        Arquitetura, design e guia de contribuição. Cada página é gerada a partir do mesmo
-        Markdown mantido no repositório, evitando divergências. (A documentação técnica
-        de engenharia derivada do repositório original ainda pode aparecer em inglês.)
+        Abaixo está a documentação técnica de engenharia derivada do repositório original
+        (mantida em inglês).
       </p>
 
       <div style={{ marginBottom: '3rem' }}>
@@ -86,7 +99,7 @@ export default function DocsIndexPage() {
           color: 'var(--text-primary)',
           marginBottom: '1rem',
         }}>
-          Início rápido <span style={{ fontFamily: monoFont, fontSize: '12px', color: 'var(--text-muted)' }}>(para contribuidores)</span>
+          Início rápido <span style={{ fontFamily: monoFont, fontSize: '12px', color: 'var(--text-muted)' }}>(executar localmente)</span>
         </h2>
 
         <pre style={{
