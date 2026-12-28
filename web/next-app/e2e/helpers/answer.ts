@@ -15,7 +15,7 @@ import { expect, type Locator, type Page } from '@playwright/test'
 // transient control that disappears a moment later, and a tap aimed at the editor
 // silently lands on nothing. It is marked `data-mathua-loading` for exactly this.
 const ANSWER =
-  'math-field[placeholder*="Your answer"], input[placeholder*="Your answer"]:not([data-mathua-loading])'
+  'math-field[placeholder*="Sua resposta"], math-field[placeholder*="Your answer"], input[placeholder*="Sua resposta"]:not([data-mathua-loading]), input[placeholder*="Your answer"]:not([data-mathua-loading])'
 
 export function answerField(page: Page): Locator {
   return page.locator(ANSWER).first()

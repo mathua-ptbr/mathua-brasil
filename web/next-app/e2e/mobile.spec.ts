@@ -45,7 +45,7 @@ for (const route of ROUTES) {
 
 test('landing FAQ stays inside the viewport', async ({ page }) => {
   await page.goto('/')
-  const section = page.locator('section', { hasText: 'Questions, answered' })
+  const section = page.locator('section', { hasText: 'Perguntas frequentes' })
   await section.scrollIntoViewIfNeeded()
   const vw = page.viewportSize()!.width
 
@@ -190,7 +190,7 @@ test('chrome control appears wherever there is chrome, and only there', async ({
 // the same thing checked on a real phone viewport, through the real tab bar.
 test('/profile keeps the tab bar, so it is not a dead end on mobile', async ({ page }) => {
   await page.goto('/profile')
-  for (const label of ['Home', 'Learn', 'Domains', 'Graph']) {
+  for (const label of ['Início', 'Aprender', 'Domínios', 'Grafo']) {
     await expect(page.getByRole('link', { name: label, exact: true }).last()).toBeVisible()
   }
 
@@ -207,7 +207,7 @@ test('/profile keeps the tab bar, so it is not a dead end on mobile', async ({ p
   await expect(opener.locator('svg')).toHaveCount(1)
 
   // And it is live, not just painted: the tab bar is the way out.
-  await page.getByRole('link', { name: 'Learn', exact: true }).last().click()
+  await page.getByRole('link', { name: 'Aprender', exact: true }).last().click()
   await expect(page).toHaveURL(/\/learn/)
 })
 
@@ -262,7 +262,7 @@ test('mobile graph renders and is usable', async ({ page }) => {
   expect(await overflowPx(page)).toBeLessThanOrEqual(1)
 
   // search overlay stays inside viewport and remains usable
-  const input = page.getByPlaceholder('Search concepts…')
+  const input = page.getByPlaceholder('Buscar conceitos…')
   await input.fill(sample[5].label.slice(0, 5))
   const box = await input.boundingBox()
   expect(box).toBeTruthy()
@@ -272,7 +272,7 @@ test('mobile graph renders and is usable', async ({ page }) => {
   expect(box!.height).toBeGreaterThanOrEqual(36)
 
   // ambient toggle must NOT be offered on mobile (forced off there)
-  await expect(page.getByTitle('Toggle edge flow animation')).toHaveCount(0)
+  await expect(page.getByTitle('Alternar animação de fluxo das conexões')).toHaveCount(0)
 })
 
 test('mobile pinch-zoom works on the concept map', async ({ page }) => {
@@ -294,7 +294,7 @@ test('mobile info panel wraps without overflowing', async ({ page }) => {
   // "Open concept". With no progress stubbed the concept reads as unseen, so it is the Learn
   // half and it is a link, because clicking a concept on the graph takes the learner to the
   // place that teaches it rather than to an article they can read instead.
-  const action = page.getByRole('link', { name: 'Learn this →' })
+  const action = page.getByRole('link', { name: 'Aprender →' })
   await expect(action).toBeVisible({ timeout: 30_000 })
   const box = await action.boundingBox()
   expect(box).toBeTruthy()
@@ -305,7 +305,7 @@ test('mobile info panel wraps without overflowing', async ({ page }) => {
 
 test('graph list toggle and search buttons meet 36px hit area', async ({ page }) => {
   await page.goto('/graph')
-  const listBtn = page.locator('button[aria-label="Open concept list"]')
+  const listBtn = page.locator('button[aria-label="Abrir lista de conceitos"]')
   await expect(listBtn).toBeVisible({ timeout: 30_000 })
   const listBox = await listBtn.boundingBox()
   expect(listBox).toBeTruthy()
@@ -371,7 +371,7 @@ test('scroll containers are edge-to-edge and horizontally scrollable', async ({ 
   // Yearly heatmap (switch view first). It is on the hub, with the rest of the
   // report.
   await page.goto('/profile')
-  await page.getByRole('button', { name: 'Yearly' }).click()
+  await page.getByRole('button', { name: 'Anual' }).click()
   const yearly = page.locator('div.overflow-x-auto').first()
   await expect(yearly).toBeVisible()
   const yBox = await yearly.boundingBox()
@@ -419,7 +419,7 @@ test('double-clicking Check Answer fires exactly one POST', async ({ page }) => 
   // The teaching slice comes first and the question is behind it: the worked example is what
   // the learner reads before being asked anything, and it is not the question itself.
   await expect(page.getByText('5+4=?')).toHaveCount(0)
-  await page.getByRole('button', { name: 'Next →' }).click()
+  await page.getByRole('button', { name: 'Próxima →' }).click()
   await expect(page.getByText('5+4=?')).toBeVisible({ timeout: 30_000 })
 
   const input = answerField(page)
@@ -431,7 +431,7 @@ test('double-clicking Check Answer fires exactly one POST', async ({ page }) => 
   expect(inputBox?.height).toBeGreaterThanOrEqual(48)
   await focusAnswerField(page)
   // Submit hugs its label instead of stretching to the column width.
-  const submit = page.getByRole('button', { name: 'Check', exact: true }).first()
+  const submit = page.getByRole('button', { name: 'Verificar', exact: true }).first()
   const submitBox = await submit.boundingBox()
   expect(submitBox?.height).toBe(48)
   expect(submitBox?.width ?? 0).toBeLessThan(inputBox?.width ?? 0)
@@ -453,7 +453,7 @@ test('double-clicking Check Answer fires exactly one POST', async ({ page }) => 
   await page.waitForTimeout(500)
 
   expect(answerPosts).toBe(1)
-  await expect(page.getByText('Failed to submit answer')).toHaveCount(0)
+  await expect(page.getByText('Não foi possível alcançar o servidor')).toHaveCount(0)
 })
 
 // The assistant trigger and the table-of-contents button both float in the
@@ -465,7 +465,7 @@ test('double-clicking Check Answer fires exactly one POST', async ({ page }) => 
 test('the assistant trigger does not cover the contents button', async ({ page }) => {
   await page.goto('/how-it-works')
 
-  const contents = page.getByRole('button', { name: 'Table of contents' })
+  const contents = page.getByRole('button', { name: 'Índice' })
   const assistant = page.getByRole('button', { name: 'Open assistant' })
   await expect(contents).toBeVisible()
   await expect(assistant).toBeVisible()
@@ -485,7 +485,7 @@ test('the assistant trigger does not cover the contents button', async ({ page }
 // is 62% of a Pixel 7 and 75% of a 320px phone, and every label sits on one line.
 test('the contents sheet stays a card with the page visible beside it', async ({ page }) => {
   await page.goto('/how-it-works')
-  await page.getByRole('button', { name: 'Table of contents' }).click()
+  await page.getByRole('button', { name: 'Índice' }).click()
 
   const sheet = page.locator('[role=dialog]')
   await expect(sheet).toBeVisible()
@@ -529,26 +529,26 @@ test('Next is tappable after an answer, not under the tab bar', async ({ page })
   )
 
   await page.goto('/goals')
-  await page.getByRole('button', { name: /Arithmetic/ }).first().tap()
-  await page.getByRole('button', { name: /Start diagnostic test/ }).tap()
-  await page.getByRole('button', { name: 'Begin diagnostic →' }).tap()
+  await page.getByRole('button', { name: /Aritmética/ }).first().tap()
+  await page.getByRole('button', { name: /Iniciar teste diagnóstico/ }).tap()
+  await page.getByRole('button', { name: 'Iniciar diagnóstico →' }).tap()
   await expect(page.getByText('2 + 3 = ?')).toBeVisible({ timeout: 20_000 })
 
   await enterAnswer(page, '5')
   // At 320x568 the open keypad covers Check. A learner scrolls it up into view, which the
   // page allows because <body> is padded by the keypad's height while it is open.
   await page.evaluate(() => {
-    const check = [...document.querySelectorAll('button')].find(b => b.textContent?.trim() === 'Check Answer')
+    const check = [...document.querySelectorAll('button')].find(b => b.textContent?.trim() === 'Verificar resposta')
     const plate = [...document.querySelectorAll('.MLK__plate')].find(p => p.getBoundingClientRect().height > 0)
     if (!check || !plate) return
     const overlap = check.getBoundingClientRect().bottom - plate.getBoundingClientRect().top + 12
     if (overlap > 0) window.scrollBy(0, overlap)
   })
-  const check = await page.getByRole('button', { name: 'Check Answer' }).first().boundingBox()
+  const check = await page.getByRole('button', { name: 'Verificar resposta' }).first().boundingBox()
   if (!check) throw new Error('no Check Answer button')
   await page.touchscreen.tap(check.x + check.width / 2, check.y + check.height / 2)
 
-  const next = page.getByRole('button', { name: 'Next →' })
+  const next = page.getByRole('button', { name: 'Próxima →' })
   await expect(next).toBeFocused({ timeout: 20_000 })
   // MathLive hides the keypad 300ms after focus leaves the field.
   await page.waitForTimeout(500)
@@ -561,7 +561,7 @@ test('Next is tappable after an answer, not under the tab bar', async ({ page })
     },
     [box.x + box.width / 2, box.y + box.height / 2],
   )
-  expect(hit, 'something is drawn over the centre of Next').toBe('Next →')
+  expect(hit, 'something is drawn over the centre of Next').toBe('Próxima →')
   await page.touchscreen.tap(box.x + box.width / 2, box.y + box.height / 2)
   await expect(page.getByText('4 + 4 = ?')).toBeVisible()
 })
