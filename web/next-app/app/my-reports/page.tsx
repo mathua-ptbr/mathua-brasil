@@ -11,13 +11,13 @@ import { useAuthState } from '@/hooks/useAuthState'
 function statusLabel(status: string): string {
   switch (status) {
     case 'reviewing':
-      return 'Reviewing'
+      return 'Em análise'
     case 'resolved':
-      return 'Resolved'
+      return 'Resolvido'
     case 'dismissed':
-      return 'Dismissed'
+      return 'Descartado'
     default:
-      return 'Open'
+      return 'Aberto'
   }
 }
 
@@ -38,7 +38,7 @@ function fmtDate(value?: string): string {
   if (!value) return ''
   const d = new Date(value)
   if (Number.isNaN(d.getTime())) return value
-  return d.toLocaleString(undefined, {
+  return d.toLocaleString('pt-BR', {
     year: 'numeric',
     month: 'short',
     day: 'numeric',
@@ -81,7 +81,7 @@ export default function MyReportsPage() {
       setNotificationCursor(page.next_cursor)
       setNotificationHasMore(page.has_more)
     } catch (e) {
-      setNotificationError(e instanceof Error ? e.message : 'Your notifications could not be loaded.')
+      setNotificationError(e instanceof Error ? e.message : 'Não foi possível carregar suas notificações.')
     } finally {
       setNotificationLoading(false)
     }
@@ -123,7 +123,7 @@ export default function MyReportsPage() {
       // not mark itself read on open: the learner decides what to acknowledge.
       await loadNotifications({ unreadOnly: false, append: false })
     } catch (e) {
-      setError(e instanceof Error ? e.message : 'Your reports could not be loaded.')
+      setError(e instanceof Error ? e.message : 'Não foi possível carregar seus relatos.')
     } finally {
       setLoading(false)
     }
@@ -157,7 +157,7 @@ export default function MyReportsPage() {
       failed = true
     }
     if (failed) {
-      setClearError('Some notifications could not be cleared. Try again.')
+      setClearError('Não foi possível limpar algumas notificações. Tente novamente.')
     } else {
       setConfirmClear(false)
     }
@@ -172,7 +172,7 @@ export default function MyReportsPage() {
       setNotificationUnread(remaining)
       window.dispatchEvent(new Event('notifications-changed'))
     } catch (e) {
-      setNotificationError(e instanceof Error ? e.message : 'Could not mark the notification read.')
+      setNotificationError(e instanceof Error ? e.message : 'Não foi possível marcar a notificação como lida.')
     }
   }
 
@@ -189,7 +189,7 @@ export default function MyReportsPage() {
       }
       window.dispatchEvent(new Event('notifications-changed'))
     } catch (e) {
-      setNotificationError(e instanceof Error ? e.message : 'Could not mark notifications read.')
+      setNotificationError(e instanceof Error ? e.message : 'Não foi possível marcar as notificações como lidas.')
     } finally {
       setNotificationMarking(false)
     }
@@ -222,9 +222,9 @@ export default function MyReportsPage() {
         <main className="max-w-container mx-auto px-4 md:px-6 py-10 pb-28">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
-            <h1 className="font-mono text-xl text-mathua-primary">Notifications</h1>
+            <h1 className="font-mono text-xl text-mathua-primary">Notificações</h1>
             <p className="mt-1 text-sm text-mathua-secondary">
-              Product updates and the verdicts on the problems you reported.
+              Atualizações do sistema e os pareceres sobre os problemas que você relatou.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-3">
@@ -234,14 +234,14 @@ export default function MyReportsPage() {
                 onClick={() => { setConfirmClear(true); setClearError('') }}
                 className="font-mono text-[11px] text-mathua-muted underline underline-offset-2 hover:text-mathua-red"
               >
-                Clear reports and announcements
+                Limpar relatos e avisos
               </button>
             )}
             <Link
               href="/contact"
               className="font-mono text-[11px] text-mathua-muted underline underline-offset-2 hover:text-mathua-blue"
             >
-              Report another problem
+              Relatar outro problema
             </Link>
           </div>
         </div>
@@ -250,12 +250,12 @@ export default function MyReportsPage() {
           <div className="flex flex-wrap items-end justify-between gap-3">
             <div>
               <h2 id="notifications-heading" className="font-mono text-sm uppercase tracking-wider text-mathua-muted">
-                Your notifications
+                Suas notificações
               </h2>
               <p className="mt-1 text-sm text-mathua-secondary">
-                Reminders and updates from Mathua.{' '}
+                Lembretes e atualizações do Mathua.{' '}
                 <Link href="/notifications" className="text-mathua-blue underline underline-offset-2">
-                  See the full history
+                  Ver histórico completo
                 </Link>
                 .
               </p>
@@ -267,7 +267,7 @@ export default function MyReportsPage() {
                 onClick={() => handleNotificationFilter(false)}
                 className={`border px-3 h-8 font-mono text-[11px] ${!notificationUnreadOnly ? 'border-mathua-blue text-mathua-blue bg-mathua-blue-faint' : 'border-mathua-border text-mathua-secondary'}`}
               >
-                All
+                Todas
               </button>
               <button
                 type="button"
@@ -275,7 +275,7 @@ export default function MyReportsPage() {
                 onClick={() => handleNotificationFilter(true)}
                 className={`border px-3 h-8 font-mono text-[11px] ${notificationUnreadOnly ? 'border-mathua-blue text-mathua-blue bg-mathua-blue-faint' : 'border-mathua-border text-mathua-secondary'}`}
               >
-                Unread{notificationUnread > 0 ? ` (${notificationUnread})` : ''}
+                Não lidas{notificationUnread > 0 ? ` (${notificationUnread})` : ''}
               </button>
               <button
                 type="button"
@@ -283,7 +283,7 @@ export default function MyReportsPage() {
                 disabled={notificationMarking || notificationUnread === 0}
                 className="font-mono text-[11px] text-mathua-muted underline underline-offset-2 hover:text-mathua-blue disabled:opacity-40"
               >
-                {notificationMarking ? 'Marking…' : 'Mark all read'}
+                {notificationMarking ? 'Marcando…' : 'Marcar todas como lidas'}
               </button>
             </div>
           </div>
@@ -295,14 +295,14 @@ export default function MyReportsPage() {
           )}
 
           {notificationLoading && visibleNotifications.length === 0 && (
-            <p className="mt-3 font-mono text-xs text-mathua-muted">Loading notifications.</p>
+            <p className="mt-3 font-mono text-xs text-mathua-muted">Carregando notificações.</p>
           )}
 
           {!notificationLoading && visibleNotifications.length === 0 && !notificationError && (
             <p className="mt-3 border border-mathua-border bg-mathua-surface p-4 text-sm text-mathua-secondary">
               {notificationUnreadOnly
-                ? 'No unread notifications.'
-                : 'No notifications yet. Reminders and updates will appear here.'}
+                ? 'Nenhuma notificação não lida.'
+                : 'Nenhuma notificação ainda. Lembretes e atualizações aparecerão aqui.'}
             </p>
           )}
 
@@ -312,7 +312,7 @@ export default function MyReportsPage() {
                 <li key={notification.id} className="border border-mathua-border bg-mathua-surface p-4">
                   <div className="flex flex-wrap items-baseline justify-between gap-2">
                     <div className="flex min-w-0 items-baseline gap-2">
-                      {!notification.read && <span className="h-2 w-2 shrink-0 rounded-full bg-mathua-blue" aria-label="Unread notification" />}
+                      {!notification.read && <span className="h-2 w-2 shrink-0 rounded-full bg-mathua-blue" aria-label="Notificação não lida" />}
                       {notification.href ? (
                         <Link
                           href={notification.href}
@@ -336,7 +336,7 @@ export default function MyReportsPage() {
                       onClick={() => void handleNotificationRead(notification)}
                       className="mt-2 font-mono text-[11px] text-mathua-muted underline underline-offset-2 hover:text-mathua-blue"
                     >
-                      Mark read
+                      Marcar como lida
                     </button>
                   )}
                 </li>
@@ -351,7 +351,7 @@ export default function MyReportsPage() {
               disabled={notificationLoading}
               className="mt-3 border border-mathua-border px-4 h-9 font-mono text-xs text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue disabled:opacity-50"
             >
-              {notificationLoading ? 'Loading…' : 'Load more'}
+              {notificationLoading ? 'Carregando…' : 'Carregar mais'}
             </button>
           )}
         </section>
@@ -359,8 +359,8 @@ export default function MyReportsPage() {
         {confirmClear && (
           <div className="mt-6 border border-mathua-border bg-mathua-surface p-4">
             <p className="text-sm text-mathua-secondary">
-              Clear your reports and announcements? Your report history will be cleared and announcements will leave
-              your feed. The reports themselves stay with moderation.
+              Limpar seus relatos e avisos? Seu histórico de relatos será limpo e os avisos sairão
+              do seu feed. Os relatos em si continuam com a moderação.
             </p>
             <div className="mt-3 flex flex-wrap gap-2">
               <button
@@ -369,14 +369,14 @@ export default function MyReportsPage() {
                 disabled={clearing}
                 className="border border-mathua-red px-3 h-9 font-mono text-xs text-mathua-red disabled:opacity-50"
               >
-                {clearing ? 'Clearing…' : 'Yes, clear reports and announcements'}
+                {clearing ? 'Limpando…' : 'Sim, limpar relatos e avisos'}
               </button>
               <button
                 type="button"
                 onClick={() => setConfirmClear(false)}
                 className="border border-mathua-border px-3 h-9 font-mono text-xs text-mathua-secondary"
               >
-                Cancel
+                Cancelar
               </button>
             </div>
             {clearError && <p className="mt-2 font-mono text-[11px] text-mathua-red">{clearError}</p>}
@@ -385,26 +385,26 @@ export default function MyReportsPage() {
 
         {unread > 0 && (
           <p className="mt-6 border border-[var(--accent-blue)]/40 bg-mathua-surface px-4 py-3 font-mono text-[11px] text-mathua-secondary">
-            {unread === 1 ? '1 report has a new verdict.' : `${unread} reports have new verdicts.`}
+            {unread === 1 ? '1 relato tem um novo parecer.' : `${unread} relatos têm novos pareceres.`}
           </p>
         )}
 
         {announcementUnread > 0 && (
           <p className="mt-6 border border-[var(--accent-blue)]/40 bg-mathua-surface px-4 py-3 font-mono text-[11px] text-mathua-secondary">
-            {announcementUnread === 1 ? '1 new announcement.' : `${announcementUnread} new announcements.`}
+            {announcementUnread === 1 ? '1 novo aviso.' : `${announcementUnread} novos avisos.`}
           </p>
         )}
 
         {!loggedIn && (
           <p className="mt-8 border border-mathua-border bg-mathua-surface p-4 text-sm text-mathua-secondary">
             <Link href="/login" className="text-mathua-blue underline underline-offset-2">
-              Sign in
+              Entre
             </Link>{' '}
-            to track the reports you filed.
+            para acompanhar os relatos que você enviou.
           </p>
         )}
 
-        {loggedIn && loading && <p className="mt-8 font-mono text-xs text-mathua-muted">Loading reports.</p>}
+        {loggedIn && loading && <p className="mt-8 font-mono text-xs text-mathua-muted">Carregando relatos.</p>}
 
         {error && (
           <p className="mt-8 border border-[var(--accent-red)]/40 bg-mathua-surface p-4 font-mono text-xs text-mathua-secondary">
@@ -415,7 +415,7 @@ export default function MyReportsPage() {
         {loggedIn && !loading && !error && announcements.length > 0 && (
           <section className="mt-8" aria-labelledby="announcements-heading">
             <h2 id="announcements-heading" className="font-mono text-sm uppercase tracking-wider text-mathua-muted">
-              Announcements
+              Avisos
             </h2>
             <ul className="mt-3 space-y-3">
               {announcements.map((announcement) => (
@@ -435,8 +435,8 @@ export default function MyReportsPage() {
 
         {loggedIn && !loading && !error && reports.length === 0 && (
           <p className="mt-8 border border-mathua-border bg-mathua-surface p-4 text-sm text-mathua-secondary">
-            You have not reported a problem yet. Reporting a problem keeps the exact answer and
-            format you saw.
+            Você ainda não relatou nenhum problema. Ao relatar um problema, a resposta e a
+            formatação exatas que você viu são preservadas.
           </p>
         )}
 
@@ -446,14 +446,14 @@ export default function MyReportsPage() {
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="min-w-0">
                   <span className="font-mono text-xs text-mathua-primary">
-                    {report.concept_id || 'General report'}
+                    {report.concept_id || 'Relato geral'}
                   </span>
                   <span className="ml-2 font-mono text-[11px] text-mathua-muted">
                     {report.kind} · {report.reason}
                   </span>
                 </div>
                 <div className="flex items-center gap-2">
-                  {report.unread && <span className="h-2 w-2 rounded-full bg-mathua-blue" aria-label="Unread update" />}
+                  {report.unread && <span className="h-2 w-2 rounded-full bg-mathua-blue" aria-label="Atualização não lida" />}
                   <span className={`border px-2 py-0.5 font-mono text-[10px] uppercase tracking-wider ${statusTone(report.status)}`}>
                     {statusLabel(report.status)}
                   </span>
@@ -472,12 +472,12 @@ export default function MyReportsPage() {
                 </p>
               )}
               <p className="mt-3 font-mono text-[10px] text-mathua-muted">
-                Sent {fmtDate(report.created_at)}
-                {report.resolved_at ? ` · ${statusLabel(report.status)} ${fmtDate(report.resolved_at)}` : ''}
+                Enviado em {fmtDate(report.created_at)}
+                {report.resolved_at ? ` · ${statusLabel(report.status)} em ${fmtDate(report.resolved_at)}` : ''}
               </p>
               {report.resolution && (
                 <p className="mt-2 border border-mathua-border bg-mathua-code p-3 font-mono text-[11px] text-mathua-secondary">
-                  <span className="text-mathua-muted">Moderator: </span>
+                  <span className="text-mathua-muted">Moderador: </span>
                   {report.resolution}
                 </p>
               )}
@@ -487,7 +487,7 @@ export default function MyReportsPage() {
 
         {loggedIn && user && (
           <p className="mt-8 font-mono text-[10px] text-mathua-muted">
-            Reports are tied to @{user.username || user.name}. Signing out does not remove them.
+            Os relatos ficam vinculados a @{user.username || user.name}. Sair da conta não os remove.
           </p>
         )}
       </main>

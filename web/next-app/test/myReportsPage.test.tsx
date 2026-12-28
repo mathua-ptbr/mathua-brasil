@@ -84,10 +84,10 @@ describe('the learner report history', () => {
 
     render(<MyReportsPage />)
 
-    expect(screen.getByRole('heading', { name: 'Notifications' })).toBeTruthy()
-    expect(await screen.findByText('Resolved')).toBeTruthy()
+    expect(screen.getByRole('heading', { name: 'Notificações' })).toBeTruthy()
+    expect(await screen.findByText('Resolvido')).toBeTruthy()
     expect(screen.getByText('The expected answer was corrected.')).toBeTruthy()
-    expect(screen.getByText(/1 report has a new verdict/)).toBeTruthy()
+    expect(screen.getByText(/1 relato tem um novo parecer/)).toBeTruthy()
     expect(screen.queryByText(/unread marker/i)).toBeNull()
     expect(markMyReportsRead).toHaveBeenCalledTimes(1)
   })
@@ -100,7 +100,7 @@ describe('the learner report history', () => {
     render(<MyReportsPage />)
 
     await waitFor(() => expect(markMyReportsRead).toHaveBeenCalledTimes(1))
-    expect(screen.getByText(/2 reports have new verdicts/)).toBeTruthy()
+    expect(screen.getByText(/2 relatos têm novos pareceres/)).toBeTruthy()
   })
 
   it('shows announcements above the report history', async () => {
@@ -122,10 +122,10 @@ describe('the learner report history', () => {
 
     render(<MyReportsPage />)
 
-    expect(await screen.findByRole('heading', { name: 'Announcements' })).toBeTruthy()
+    expect(await screen.findByRole('heading', { name: 'Avisos' })).toBeTruthy()
     expect(screen.getByText('Timed quizzes are live')).toBeTruthy()
     expect(screen.getByText(/Try the new/)).toBeTruthy()
-    expect(screen.getByText(/1 new announcement/)).toBeTruthy()
+    expect(screen.getByText(/1 novo aviso/)).toBeTruthy()
     expect(screen.queryByText(/unread marker/i)).toBeNull()
     expect(markAnnouncementsRead).toHaveBeenCalledTimes(1)
   })
@@ -147,7 +147,7 @@ describe('the learner report history', () => {
 
     render(<MyReportsPage />)
 
-    expect(await screen.findByText('Resolved')).toBeTruthy()
+    expect(await screen.findByText('Resolvido')).toBeTruthy()
     expect(screen.getByText('Fixed.')).toBeTruthy()
     await waitFor(() => expect(markMyReportsRead).toHaveBeenCalledTimes(1))
     expect(screen.queryByText(/marker failed/)).toBeNull()
@@ -174,14 +174,14 @@ describe('the learner report history', () => {
     })
     render(<MyReportsPage />)
 
-    fireEvent.click(await screen.findByRole('button', { name: 'Clear reports and announcements' }))
-    expect(screen.getByText(/Clear your reports and announcements/)).toBeTruthy()
-    fireEvent.click(screen.getByRole('button', { name: 'Yes, clear reports and announcements' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Limpar relatos e avisos' }))
+    expect(screen.getByText(/Limpar seus relatos e avisos/)).toBeTruthy()
+    fireEvent.click(screen.getByRole('button', { name: 'Sim, limpar relatos e avisos' }))
 
     await waitFor(() => expect(clearMyReports).toHaveBeenCalledTimes(1))
     expect(clearAnnouncements).toHaveBeenCalledTimes(1)
     await waitFor(() => expect(screen.queryByText('An announcement to clear')).toBeNull())
-    expect(await screen.findByText(/You have not reported a problem yet/)).toBeTruthy()
+    expect(await screen.findByText(/Você ainda não relatou nenhum problema/)).toBeTruthy()
   })
 
   it('offers to clear when only announcements exist', async () => {
@@ -202,14 +202,14 @@ describe('the learner report history', () => {
     })
     render(<MyReportsPage />)
 
-    expect(await screen.findByRole('button', { name: 'Clear reports and announcements' })).toBeTruthy()
+    expect(await screen.findByRole('button', { name: 'Limpar relatos e avisos' })).toBeTruthy()
   })
 
   it('explains the empty state without pretending there is history', async () => {
     vi.mocked(listMyReports).mockResolvedValue({ unread: 0, reports: [] })
     render(<MyReportsPage />)
 
-    expect(await screen.findByText(/You have not reported a problem yet/)).toBeTruthy()
+    expect(await screen.findByText(/Você ainda não relatou nenhum problema/)).toBeTruthy()
     expect(markMyReportsRead).not.toHaveBeenCalled()
   })
 
@@ -243,10 +243,10 @@ describe('the learner report history', () => {
     render(<MyReportsPage />)
 
     expect(await screen.findByText('Reviews are waiting')).toBeTruthy()
-    expect(screen.getByLabelText('Unread notification')).toBeTruthy()
-    fireEvent.click(screen.getByRole('button', { name: 'Mark all read' }))
+    expect(screen.getByLabelText('Notificação não lida')).toBeTruthy()
+    fireEvent.click(screen.getByRole('button', { name: 'Marcar todas como lidas' }))
     await waitFor(() => expect(markAllNotificationsRead).toHaveBeenCalledTimes(1))
-    expect(screen.queryByLabelText('Unread notification')).toBeNull()
+    expect(screen.queryByLabelText('Notificação não lida')).toBeNull()
   })
 
   it('loads the next notification page with the cursor', async () => {
@@ -273,7 +273,7 @@ describe('the learner report history', () => {
     render(<MyReportsPage />)
 
     expect(await screen.findByText('First page')).toBeTruthy()
-    fireEvent.click(screen.getByRole('button', { name: 'Load more' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Carregar mais' }))
     expect(await screen.findByText('Second page')).toBeTruthy()
     expect(vi.mocked(listNotifications).mock.calls[1][0]).toMatchObject({ cursor: 'cursor-1', unreadOnly: false })
   })
@@ -282,8 +282,8 @@ describe('the learner report history', () => {
     vi.mocked(listMyReports).mockResolvedValue({ unread: 0, reports: [] })
     render(<MyReportsPage />)
 
-    await screen.findByText('No notifications yet. Reminders and updates will appear here.')
-    fireEvent.click(screen.getByRole('button', { name: /Unread/ }))
+    await screen.findByText('Nenhuma notificação ainda. Lembretes e atualizações aparecerão aqui.')
+    fireEvent.click(screen.getByRole('button', { name: /Não lidas/ }))
     await waitFor(() => {
       expect(vi.mocked(listNotifications).mock.calls.some(call => call[0]?.unreadOnly === true)).toBe(true)
     })
