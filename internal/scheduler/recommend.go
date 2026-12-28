@@ -180,13 +180,14 @@ func (s *Scheduler) Recommend(in RecommendInput) RecommendationResponse {
 	// once. A completed diagnostic is placement, not an active task, so the gate excludes it.
 	if !in.DiagnosticCompleted && in.ConceptsMastered == 0 && in.AttemptedDays == 0 {
 		resp.Primary = &Recommendation{
-			ID:     "diagnostic",
-			Kind:   KindLearn,
-			Reason: ReasonNew,
-			Action: Action{Type: KindLearn, Href: "/onboard"},
-			Badge:  "Recomendado",
-			Detail: "Um teste adaptativo curto indica por onde começar",
-			CTA:    "Iniciar teste →",
+			ID:           "diagnostic",
+			ConceptTitle: "Diagnóstico",
+			Kind:         KindLearn,
+			Reason:       ReasonNew,
+			Action:       Action{Type: KindLearn, Href: "/onboard"},
+			Badge:        "Recomendado",
+			Detail:       "Um teste adaptativo curto indica por onde começar",
+			CTA:          "Iniciar teste →",
 		}
 		// Everything available is still offered as alternatives, so the learner has agency
 		// rather than a single unskippable command.

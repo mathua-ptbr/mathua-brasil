@@ -18,11 +18,11 @@ import {
 } from './home/sections'
 
 const LINKS = [
-  { label: 'Learn', href: '/learn' },
-  { label: 'How it works', href: '/how-it-works' },
+  { label: 'Estudar', href: '/learn' },
+  { label: 'Como funciona', href: '/how-it-works' },
   { label: 'Docs', href: '/docs' },
-  { label: 'Leaderboard', href: '/leaderboard' },
-  { label: 'Login', href: '/login' },
+  { label: 'Ranking', href: '/leaderboard' },
+  { label: 'Entrar', href: '/login' },
 ]
 
 export default function HomePage() {

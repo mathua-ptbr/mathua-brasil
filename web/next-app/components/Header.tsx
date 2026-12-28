@@ -298,7 +298,7 @@ export default function Header({ links }: HeaderProps) {
                 target="_blank"
                 rel="noreferrer"
                 aria-label="Favoritar o Mathua Brasil no GitHub"
-                title={stars !== null ? `${stars.toLocaleString()} GitHub stars` : 'Favoritar o Mathua Brasil no GitHub'}
+                title={stars !== null ? `${stars.toLocaleString('pt-BR')} estrelas no GitHub` : 'Favoritar o Mathua Brasil no GitHub'}
                 onMouseEnter={() => animateGithub(githubRef)}
                 onMouseLeave={() => githubRef.current?.stopAnimation()}
                 className="group flex h-11 items-center gap-1.5 font-mono text-xs leading-none whitespace-nowrap text-mathua-muted transition-colors hover:text-mathua-blue"

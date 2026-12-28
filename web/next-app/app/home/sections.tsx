@@ -122,36 +122,36 @@ function StartPanel({ onClose }: { onClose: () => void }) {
 
   return (
     <div className="reveal mt-6 border border-mathua-border bg-mathua-bg p-4 sm:p-5" data-testid="start-panel">
-      <p className="font-mono text-[10px] uppercase tracking-wide text-mathua-muted">Start learning</p>
+      <p className="font-mono text-[10px] uppercase tracking-wide text-mathua-muted">Começar a estudar</p>
       <p className="mt-2 max-w-[52ch] text-[13px] leading-relaxed text-mathua-secondary">
         {busy
-          ? 'Signing you in…'
+          ? 'Entrando…'
           : prompted
-            ? 'Choose an account in the Google prompt, or continue as a guest.'
-            : 'Continue with Google to keep progress across devices, or start as a guest.'}
+            ? 'Escolha uma conta na janela do Google ou continue como visitante.'
+            : 'Entre com Google para manter seu progresso em todos os dispositivos ou comece como visitante.'}
       </p>
       <div className="mt-3 flex flex-col gap-2 sm:flex-row sm:items-center">
         <a
           href={`${API_BASE}/api/auth/google/login?return=${encodeURIComponent('/learn')}`}
           className="inline-flex min-h-[44px] items-center justify-center border border-mathua-blue px-5 text-sm font-medium text-mathua-blue transition-colors hover:bg-mathua-blue-faint"
         >
-          Continue with Google
+          Continuar com Google
         </a>
         <Link
           href="/learn"
           className="inline-flex min-h-[44px] items-center justify-center px-5 text-sm font-medium text-mathua-secondary underline-offset-4 hover:text-mathua-primary hover:underline"
         >
-          Continue as a guest
+          Continuar como visitante
         </Link>
         <button
           type="button"
           onClick={onClose}
           className="ml-auto min-h-[44px] px-2 font-mono text-[11px] text-mathua-muted hover:text-mathua-primary"
         >
-          Close
+          Fechar
         </button>
       </div>
-      <p className="mt-3 font-mono text-[10px] text-mathua-muted">No account needed. Progress stays on this device.</p>
+      <p className="mt-3 font-mono text-[10px] text-mathua-muted">Não precisa de conta. O progresso fica neste dispositivo.</p>
     </div>
   )
 }
@@ -175,19 +175,19 @@ export function HeroSection() {
         <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/65 to-black/55 lg:hidden" />
       </div>
       <div className="relative max-w-[72ch] px-4 py-16 [text-shadow:0_1px_14px_rgba(0,0,0,0.45)] md:py-24 lg:order-1 lg:px-0 lg:[text-shadow:none]">
-        <div className="section-label">( 01 · Title Block )</div>
+        <div className="section-label">( 01 · Apresentação )</div>
         <h1
           className="reveal mt-5 max-w-[18ch] text-balance font-serif text-[clamp(2.5rem,6vw,4.5rem)] font-normal leading-[1.05] sm:leading-[0.95] tracking-tight text-white lg:text-mathua-primary"
           style={{ transitionDelay: '80ms' }}
         >
-          Don’t just finish mathematics. Understand it.
+          Não apenas termine a matemática. Entenda de verdade.
         </h1>
         <p
           className="reveal mt-6 max-w-[46ch] text-pretty text-base sm:text-[15px] leading-relaxed text-white/85 lg:text-mathua-secondary"
           style={{ transitionDelay: '160ms' }}
         >
-          Mathua adapts to what you know, strengthens what you don’t, and makes sure you master the foundations
-          before moving forward.
+          O Mathua se adapta ao que você já sabe, reforça o que ainda falta e garante que você domine a base
+          antes de avançar.
         </p>
         <div className="reveal mt-8 flex flex-col items-start gap-3 sm:flex-row sm:items-center" style={{ transitionDelay: '240ms' }}>
           <button
@@ -197,14 +197,14 @@ export function HeroSection() {
             aria-controls="start-panel"
             className={CTA_PRIMARY}
           >
-            Start learning for free
+            Começar grátis
           </button>
           <a href="#how-learning-works" className={CTA_GHOST_ON_ART}>
-            <GhostLabel>See how it works</GhostLabel>
+            <GhostLabel>Veja como funciona</GhostLabel>
           </a>
         </div>
         <p className="reveal mt-4 font-mono text-[11px] text-mathua-blue" style={{ transitionDelay: '320ms' }}>
-          No account needed. Progress stays on this device.
+          Não precisa de conta. O progresso fica neste dispositivo.
         </p>
         <div id="start-panel">
           {panelOpen && <StartPanel onClose={() => setPanelOpen(false)} />}
@@ -215,10 +215,10 @@ export function HeroSection() {
 }
 
 const PRACTICE = {
-  question: 'What is 7 × 8?',
+  question: 'Quanto é 7 × 8?',
   options: [54, 56, 58, 64],
   answer: 56,
-  working: '7 × 8 = 56. The multiplication table row for 7 lands on 56 at the eighth step.',
+  working: '7 × 8 = 56. Na tabuada do 7, o oitavo passo chega a 56.',
 }
 
 /** A real question, answered locally, in the same markup as a lesson card. */
@@ -227,12 +227,12 @@ export function PracticePreview() {
   const correct = picked === PRACTICE.answer
   return (
     <section data-reveal className="border-b border-mathua-division py-16" aria-labelledby="practice-heading">
-      <div className="section-label">( 02 · A session, not a screenshot )</div>
+      <div className="section-label">( 02 · Uma sessão real, não uma captura de tela )</div>
       <div className="mt-4 grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_260px] lg:gap-10">
         <div className="border border-mathua-border bg-mathua-surface p-5 sm:p-6">
           <div className="flex items-center justify-between gap-3 font-mono text-[10px] uppercase text-mathua-muted">
-            <span>Practice · arithmetic</span>
-            <span>Example</span>
+            <span>Prática · aritmética</span>
+            <span>Exemplo</span>
           </div>
           <h2 id="practice-heading" className="mt-3 font-serif text-xl text-mathua-primary sm:text-2xl">
             {PRACTICE.question}
@@ -267,23 +267,23 @@ export function PracticePreview() {
           <div aria-live="polite" className="mt-4 min-h-[48px]">
             {picked !== null && (
               <p className={'text-[13px] leading-relaxed ' + (correct ? 'text-mathua-primary' : 'text-mathua-secondary')}>
-                <span className="font-mono text-[10px] uppercase text-mathua-muted">{correct ? 'Correct · ' : 'Not yet · '}</span>
+                <span className="font-mono text-[10px] uppercase text-mathua-muted">{correct ? 'Correto · ' : 'Ainda não · '}</span>
                 {PRACTICE.working}
               </p>
             )}
           </div>
         </div>
         <div className="border border-mathua-border bg-mathua-surface p-5">
-          <p className="font-mono text-[10px] uppercase text-mathua-muted">Concept progress</p>
-          <p className="mt-2 text-sm text-mathua-primary">Multiplication facts</p>
-          <div className="mt-4 h-1.5 w-full bg-mathua-division" role="img" aria-label="Mastery 4 of 5 checks">
+          <p className="font-mono text-[10px] uppercase text-mathua-muted">Progresso no conceito</p>
+          <p className="mt-2 text-sm text-mathua-primary">Tabuada de multiplicação</p>
+          <div className="mt-4 h-1.5 w-full bg-mathua-division" role="img" aria-label="Domínio: 4 de 5 verificações">
             <div
               className={'h-full bg-mathua-blue transition-[width] duration-300 ' + (correct ? 'w-full' : 'w-4/5')}
             />
           </div>
-          <p className="mt-2 font-mono text-[10px] text-mathua-muted">{correct ? '5 of 5 checks' : '4 of 5 checks'}</p>
+          <p className="mt-2 font-mono text-[10px] text-mathua-muted">{correct ? '5 de 5 verificações' : '4 de 5 verificações'}</p>
           <p className="mt-4 text-[12px] leading-relaxed text-mathua-secondary">
-            A concept is mastered from recent evidence: accuracy, speed, variety and time since the last attempt.
+            Um conceito é dominado com base em evidências recentes: acerto, velocidade, variedade e tempo desde a última tentativa.
           </p>
         </div>
       </div>
@@ -292,16 +292,16 @@ export function PracticePreview() {
 }
 
 const STEPS = [
-  { title: 'Learn', body: 'A short lesson introduces the idea and works one example. The figure and the algebra stay on the same screen.' },
-  { title: 'Practice', body: 'Problems are generated for the concept, so you cannot memorise one set of answers and move on.' },
-  { title: 'Master', body: 'Mastery needs a run of correct answers at the target speed, across different forms of the same idea.' },
-  { title: 'Review', body: 'What you mastered comes back on a schedule, before it fades, rather than all at once.' },
+  { title: 'Estudar', body: 'Uma aula curta apresenta a ideia e resolve um exemplo. A figura e a álgebra ficam na mesma tela.' },
+  { title: 'Praticar', body: 'Os exercícios são gerados dinamicamente para cada conceito, então não dá para decorar um conjunto fixo de respostas.' },
+  { title: 'Dominar', body: 'O domínio exige uma sequência de acertos na velocidade-alvo, em diferentes formas da mesma ideia.' },
+  { title: 'Revisar', body: 'O que você já dominou volta no momento certo, antes que você esqueça, e não tudo de uma vez.' },
 ]
 
 export function StepsSection() {
   return (
     <section id="how-learning-works" data-reveal className="border-b border-mathua-division py-16">
-      <div className="section-label">( 03 · How learning works )</div>
+      <div className="section-label">( 03 · Como funciona o aprendizado )</div>
       <div className="mt-4 grid gap-px border border-mathua-division bg-mathua-division sm:grid-cols-2 lg:grid-cols-4">
         {STEPS.map((step, index) => (
           <div key={step.title} className="bg-mathua-bg p-6">
@@ -312,7 +312,7 @@ export function StepsSection() {
         ))}
       </div>
       <Link href="/how-it-works" className="mt-4 inline-block font-mono text-[11px] text-mathua-muted hover:text-mathua-blue">
-        How the engine decides →
+        Como o motor decide →
       </Link>
     </section>
   )
@@ -321,9 +321,9 @@ export function StepsSection() {
 export function FiguresSection() {
   return (
     <section data-reveal className="border-b border-mathua-division py-16">
-      <div className="section-label">( 04 · Interactive mathematics )</div>
+      <div className="section-label">( 04 · Matemática interativa )</div>
       <p className="mt-3 max-w-[62ch] text-[15px] leading-relaxed text-mathua-secondary">
-        Some ideas are easier to see than to read. Change the angle, the field or the slice and the result follows.
+        Algumas ideias são mais fáceis de ver do que de ler. Mude o ângulo, o valor ou a fração e veja o resultado na hora.
       </p>
       <div className="mt-6 grid gap-4 lg:grid-cols-3">
         {FEATURED_FIGURES.map((figure) => (
@@ -337,7 +337,7 @@ export function FiguresSection() {
         ))}
       </div>
       <Link href="/announcements" className="mt-4 inline-block font-mono text-[11px] text-mathua-muted hover:text-mathua-blue">
-        More about the interactive figures →
+        Mais sobre as figuras interativas →
       </Link>
     </section>
   )
@@ -345,23 +345,23 @@ export function FiguresSection() {
 
 const ADAPTIVE = [
   {
-    title: 'Prerequisites are enforced',
-    body: 'A concept unlocks only when the ideas under it are mastered. The map is a check, not a suggestion.',
+    title: 'Pré-requisitos são respeitados',
+    body: 'Um conceito só é liberado quando as ideias anteriores são dominadas. O mapa é uma verificação real, não apenas uma sugestão.',
   },
   {
-    title: 'Mastery is evidence',
-    body: 'Correctness alone is not enough. Speed, variety across question forms and the time since the last attempt all count.',
+    title: 'Domínio é evidência',
+    body: 'Apenas acertar não basta. Velocidade, variedade entre formatos de questão e o tempo desde a última tentativa também contam.',
   },
   {
-    title: 'Review is scheduled',
-    body: 'Mastered ideas return on a spacing schedule built from how quickly each one was answered.',
+    title: 'A revisão é agendada',
+    body: 'Ideias dominadas voltam em intervalos espaçados definidos conforme a rapidez com que você respondeu a cada uma.',
   },
 ]
 
 export function AdaptiveSection() {
   return (
     <section data-reveal className="border-b border-mathua-division py-16">
-      <div className="section-label">( 05 · Adaptive learning )</div>
+      <div className="section-label">( 05 · Aprendizado adaptativo )</div>
       <div className="mt-4 grid gap-px border border-mathua-division bg-mathua-division md:grid-cols-3">
         {ADAPTIVE.map((item) => (
           <div key={item.title} className="bg-mathua-bg p-6">
@@ -378,9 +378,9 @@ export function CoverageSection() {
   return (
     <section data-reveal className="border-b border-mathua-division py-16">
       <div className="flex flex-wrap items-baseline justify-between gap-3">
-        <div className="section-label">( 06 · What Mathua covers )</div>
+        <div className="section-label">( 06 · O que o Mathua abrange )</div>
         <Link href="/domains" className="font-mono text-[11px] text-mathua-muted hover:text-mathua-blue">
-          All {conceptCount} concepts by subject →
+          Todos os {conceptCount.toLocaleString('pt-BR')} conceitos por tema →
         </Link>
       </div>
       <div className="mt-4 grid gap-px border border-mathua-division bg-mathua-division sm:grid-cols-2 lg:grid-cols-3">
@@ -396,7 +396,7 @@ export function CoverageSection() {
         ))}
       </div>
       <p className="mt-4 max-w-[62ch] text-[12px] leading-relaxed text-mathua-muted">
-        Every concept has a lesson and generated problems. Nothing is a fixed answer key.
+        Cada conceito tem uma aula e exercícios gerados na hora. Nada é um gabarito fixo.
       </p>
     </section>
   )
@@ -405,11 +405,11 @@ export function CoverageSection() {
 export function OpenSourceSection() {
   return (
     <section data-reveal className="border-b border-mathua-division py-16">
-      <div className="section-label">( 07 · Open source )</div>
+      <div className="section-label">( 07 · Código aberto )</div>
       <div className="mt-4 grid gap-6 md:grid-cols-2">
         <p className="max-w-[52ch] text-[14px] leading-relaxed text-mathua-secondary">
-          Mathua is MIT licensed. Lessons draw on OpenStax (CC BY-NC-SA 4.0) and Algebrica (CC BY-NC 4.0), and the
-          engine, generators and interface are in one repository. You can read it, run it, or change it.
+          O Mathua tem licença MIT. As aulas baseiam-se em OpenStax (CC BY-NC-SA 4.0), Algebrica (CC BY-NC 4.0) e
+          ORCCA (CC BY 4.0), e o motor, os geradores e a interface ficam em um único repositório. Você pode ler, executar ou modificar.
         </p>
         <div className="flex flex-col items-start gap-3 sm:flex-row sm:items-center">
           <a
@@ -418,10 +418,10 @@ export function OpenSourceSection() {
             rel="noreferrer"
             className="inline-flex min-h-[44px] items-center border border-mathua-border px-5 text-sm text-mathua-primary transition-colors hover:border-mathua-blue hover:text-mathua-blue"
           >
-            View on GitHub
+            Ver no GitHub
           </a>
           <Link href="/docs/contributing" className="font-mono text-[11px] text-mathua-muted hover:text-mathua-blue">
-            Read the contributing guide →
+            Ler o guia de contribuição →
           </Link>
         </div>
       </div>
@@ -433,23 +433,23 @@ export function ClosingCta() {
   return (
     <section data-reveal className="border-b border-mathua-division py-16">
       <div className="border border-mathua-border bg-mathua-primary p-8 text-mathua-bg dark:bg-mathua-code dark:text-mathua-primary">
-        <div className="section-label text-mathua-bg dark:text-mathua-muted">( 08 · Start here )</div>
-        <h2 className="mt-3 font-serif text-2xl sm:text-3xl">Start with what you know.</h2>
+        <div className="section-label text-mathua-bg dark:text-mathua-muted">( 08 · Comece aqui )</div>
+        <h2 className="mt-3 font-serif text-2xl sm:text-3xl">Comece pelo que você já sabe.</h2>
         <p className="mt-2 max-w-[52ch] text-[14px] leading-relaxed opacity-80">
-          A short diagnostic finds the edge of what you can do, and the plan starts there.
+          Um teste diagnóstico curto identifica até onde você já domina, e o plano começa a partir dali.
         </p>
         <div className="mt-6 flex flex-col gap-3 sm:flex-row">
           <Link
             href="/learn"
             className="inline-flex min-h-[44px] items-center justify-center bg-mathua-blue px-6 text-sm font-medium text-white transition-colors hover:bg-mathua-blue-hover"
           >
-            Start learning for free
+            Começar grátis
           </Link>
           <Link
             href="/login"
             className="inline-flex min-h-[44px] items-center justify-center border border-mathua-bg px-6 text-sm font-medium transition-colors dark:border-mathua-border dark:hover:border-mathua-primary"
           >
-            Create an account
+            Criar uma conta
           </Link>
         </div>
       </div>
@@ -459,23 +459,23 @@ export function ClosingCta() {
 
 const FAQS = [
   {
-    q: 'Do I need an account?',
-    a: 'No. Guest practice works in the browser. An account keeps progress across devices and lets reminders reach you.',
+    q: 'Preciso criar uma conta?',
+    a: 'Não. A prática como visitante funciona direto no navegador. Uma conta salva o progresso entre dispositivos e ativa os lembretes.',
   },
   {
-    q: 'Why does speed count?',
-    a: 'A mastered fact is one you can use without stopping to rebuild it. The check measures a run of correct answers at a target pace, not a single lucky answer.',
+    q: 'Por que a velocidade conta?',
+    a: 'Dominar um conceito significa usá-lo sem precisar parar para reconstruí-lo do zero. A verificação mede uma sequência de acertos no ritmo-alvo, não apenas um palpite de sorte.',
   },
   {
-    q: 'Is it free?',
-    a: 'Yes. Mathua is MIT licensed and has no paywall. You can also self-host it.',
+    q: 'É gratuito?',
+    a: 'Sim. O Mathua tem licença MIT e não tem paywall. Você também pode hospedá-lo por conta própria.',
   },
 ]
 
 export function FaqSection() {
   return (
     <section data-reveal className="py-16">
-      <div className="section-label">( 09 · Questions, answered. )</div>
+      <div className="section-label">( 09 · Perguntas frequentes )</div>
       <div className="mt-4 max-w-[72ch]">
         {FAQS.map((item) => (
           <details key={item.q} className="group border-b border-mathua-division py-3">

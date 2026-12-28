@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Login \u00b7 Mathua',
-  description: 'Sign in or create an account to track your progress across the concept map.',
+  title: 'Entrar \u00b7 Mathua',
+  description: 'Entre ou crie uma conta para acompanhar seu progresso no mapa de conceitos.',
 }
 
 export default function LoginLayout({ children }: { children: React.ReactNode }) {

@@ -122,10 +122,10 @@ function loginReducer(state: LoginState, action: LoginAction): LoginState {
 // and a special = neither Unicode letter nor digit (Go: unicode.IsLetter).
 function passwordIssues(pw: string): string[] {
   const issues: string[] = []
-  if (pw.length < 8) issues.push('at least 8 characters')
-  if (new TextEncoder().encode(pw).length > 72) issues.push('at most 72 characters')
-  if (!/\p{Nd}/u.test(pw)) issues.push('a number')
-  if (!/[^\p{L}\p{Nd}]/u.test(pw)) issues.push('a special character')
+  if (pw.length < 8) issues.push('pelo menos 8 caracteres')
+  if (new TextEncoder().encode(pw).length > 72) issues.push('no máximo 72 caracteres')
+  if (!/\p{Nd}/u.test(pw)) issues.push('um número')
+  if (!/[^\p{L}\p{Nd}]/u.test(pw)) issues.push('um caractere especial')
   return issues
 }
 
@@ -133,8 +133,8 @@ function passwordIssues(pw: string): string[] {
 // trimmed) form, keep both in sync.
 function usernameIssues(username: string): string | null {
   const u = username.trim().toLowerCase()
-  if (u.length < 3 || [...u].length > 20) return 'Username must be 3-20 characters'
-  if (!/^[a-z0-9_.]+$/.test(u)) return 'Username may only contain letters, numbers, underscore and dot'
+  if (u.length < 3 || [...u].length > 20) return 'O nome de usuário deve ter entre 3 e 20 caracteres'
+  if (!/^[a-z0-9_.]+$/.test(u)) return 'O nome de usuário pode conter apenas letras, números, sublinhado e ponto'
   return null
 }
 
@@ -142,7 +142,7 @@ function usernameIssues(username: string): string | null {
 // sync. Empty is handled by validateFields (required on signup).
 function emailIssues(email: string): string | null {
   const e = email.trim()
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)) return 'Enter a valid email address'
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)) return 'Informe um e-mail válido'
   return null
 }
 
@@ -151,16 +151,16 @@ function validateFields(
   values: { name: string; username: string; email: string; password: string }
 ): LoginState['fieldErrors'] {
   const errors: LoginState['fieldErrors'] = {}
-  if (tab === 'signup' && !values.name.trim()) errors.name = 'Name is required'
+  if (tab === 'signup' && !values.name.trim()) errors.name = 'Informe seu nome'
   if (!values.username.trim()) {
-    errors.username = 'Username is required'
+    errors.username = 'Informe o nome de usuário'
   } else if (tab === 'signup') {
     const issue = usernameIssues(values.username)
     if (issue) errors.username = issue
   }
   if (tab === 'signup') {
     if (!values.email.trim()) {
-      errors.email = 'Email is required'
+      errors.email = 'Informe seu e-mail'
     } else {
       const issue = emailIssues(values.email)
       if (issue) errors.email = issue
@@ -168,11 +168,11 @@ function validateFields(
   }
   if (!values.password) {
     // aislop-ignore-next-line security/hardcoded-secret -- validation message string, not a credential
-    errors.password = 'Password is required'
+    errors.password = 'Informe a senha'
   } else if (tab === 'signup') {
     const issues = passwordIssues(values.password)
     // aislop-ignore-next-line security/hardcoded-secret -- validation message string, not a credential
-    if (issues.length > 0) errors.password = 'Password needs ' + issues.join(', ')
+    if (issues.length > 0) errors.password = 'A senha precisa de ' + issues.join(', ')
   }
   return errors
 }
@@ -265,9 +265,9 @@ function LoginInner() {
     if (err) {
       const label = err.replace(/_(denied|failed|taken|expired)$/, '')
       const pretty = label.charAt(0).toUpperCase() + label.slice(1)
-      if (err === 'google_denied') setGoogleError('Google sign-in was cancelled')
-      else if (err.endsWith('_denied')) setGoogleError(`${pretty} sign-in was cancelled`)
-      else setGoogleError(`${pretty} sign-in failed, try again`)
+      if (err === 'google_denied') setGoogleError('O login com Google foi cancelado')
+      else if (err.endsWith('_denied')) setGoogleError(`O login com ${pretty} foi cancelado`)
+      else setGoogleError(`Falha ao entrar com ${pretty}. Tente novamente`)
     }
     if (token && id) {
       establishSession(token, { student_id: id, name: name || 'Google user', username: '', concepts_mastered: 0, current_streak: 0, level: 'Iniciante', diagnostic_completed: false })
@@ -312,7 +312,7 @@ function LoginInner() {
                 await establishSession(data.token, { student_id: data.student_id, name: data.name, username: '', concepts_mastered: 0, current_streak: 0, level: 'Iniciante', diagnostic_completed: data.diagnostic_completed })
                 push(ret)
               } catch (e) {
-                setGoogleError((e as Error).message || 'Google sign-in failed')
+                setGoogleError((e as Error).message || 'Falha ao entrar com Google')
               } finally {
                 setGoogleLoading(false)
               }
@@ -333,7 +333,7 @@ function LoginInner() {
       s.defer = true
       s.onload = init
       document.head.appendChild(s)
-    }).catch(() => { if (!cancelled) setGoogleError('Could not reach the server, check your connection and reload') })
+    }).catch(() => { if (!cancelled) setGoogleError('Não foi possível conectar ao servidor. Verifique sua conexão e recarregue a página') })
     return () => { cancelled = true }
   }, [push, ret])
 
@@ -397,16 +397,16 @@ function LoginInner() {
 
   const handleForgot = async () => {
     if (!forgotId.trim()) {
-      setForgotMsg('Enter your username or email.')
+      setForgotMsg('Informe seu nome de usuário ou e-mail.')
       return
     }
     setForgotBusy(true)
     setForgotMsg('')
     try {
       await requestPasswordReset(forgotId.trim())
-      setForgotMsg('If an account with a recovery email exists, a reset link is on its way.')
+      setForgotMsg('Se houver uma conta com e-mail de recuperação cadastrado, um link de redefinição foi enviado.')
     } catch (e: unknown) {
-      setForgotMsg(e instanceof Error ? e.message : 'Request failed, try again.')
+      setForgotMsg(e instanceof Error ? e.message : 'Falha na solicitação. Tente novamente.')
     } finally {
       setForgotBusy(false)
     }
@@ -415,7 +415,7 @@ function LoginInner() {
   const handleReset = async () => {
     const issues = passwordIssues(resetPw)
     if (issues.length > 0) {
-      setResetMsg('Password needs ' + issues.join(', '))
+      setResetMsg('A senha precisa de ' + issues.join(', '))
       return
     }
     if (!resetToken) return
@@ -426,7 +426,7 @@ function LoginInner() {
       await establishSession(res.token, { student_id: res.student_id, name: res.name, username: '', concepts_mastered: 0, current_streak: 0, level: 'Iniciante', diagnostic_completed: res.diagnostic_completed })
       push(ret)
     } catch (e: unknown) {
-      setResetMsg(e instanceof Error ? e.message : 'Reset failed, the link may have expired.')
+      setResetMsg(e instanceof Error ? e.message : 'Falha ao redefinir. O link pode ter expirado.')
     } finally {
       setResetBusy(false)
     }
@@ -456,7 +456,7 @@ function LoginInner() {
     dispatch({ type: 'SET_FIELD_ERRORS', fieldErrors })
     if (Object.keys(fieldErrors).length > 0) return
     if (TURNSTILE_SITE_KEY && !turnstileToken) {
-      dispatch({ type: 'SET_ERROR', error: 'Complete the verification and try again.' })
+      dispatch({ type: 'SET_ERROR', error: 'Conclua a verificação e tente novamente.' })
       return
     }
     dispatch({ type: 'SET_ERROR', error: '' })
@@ -476,7 +476,7 @@ function LoginInner() {
         turnstileApi()?.reset(turnstileWidget.current ?? undefined)
         setTurnstileToken('')
       }
-      dispatch({ type: 'SET_ERROR', error: e.message || 'Authentication failed' })
+      dispatch({ type: 'SET_ERROR', error: e.message || 'Falha na autenticação' })
     } finally { dispatch({ type: 'SET_LOADING', loading: false }) }
   }
 
@@ -537,74 +537,74 @@ function LoginInner() {
               onClick={goBack}
               className="text-mathua-secondary text-sm hover:text-mathua-blue min-h-[44px]"
             >
-              Back
+              Voltar
             </button>
           </div>
-          <SectionHeader label="Account" title={state.tab === 'login' ? 'Welcome back' : 'Create account'} />
+          <SectionHeader label="Conta" title={state.tab === 'login' ? 'Bem-vindo de volta' : 'Criar conta'} />
           {authDisabled && (
             <p className="font-mono text-xs text-mathua-secondary text-center mt-4 mb-4">
-              Accounts are disabled on this server: continue as guest from the Study page.
+              As contas estão desativadas neste servidor: continue como visitante pela página Estudar.
             </p>
           )}
           <div className="flex gap-2 mt-6 mb-4 min-w-0">
-            <button type="button" onClick={() => dispatch({ type: 'SET_TAB', tab: 'login' })} className={`flex-1 min-w-0 min-h-[44px] rounded-none h-12 text-sm font-medium px-2 ${state.tab === 'login' ? 'bg-mathua-blue text-white' : 'bg-mathua-surface-elevated border border-mathua-border text-mathua-secondary'}`}>Login</button>
-            <button type="button" onClick={() => dispatch({ type: 'SET_TAB', tab: 'signup' })} className={`flex-1 min-w-0 min-h-[44px] rounded-none h-12 text-sm font-medium px-2 ${state.tab === 'signup' ? 'bg-mathua-blue text-white' : 'bg-mathua-surface-elevated border border-mathua-border text-mathua-secondary'}`}>Sign Up</button>
+            <button type="button" onClick={() => dispatch({ type: 'SET_TAB', tab: 'login' })} className={`flex-1 min-w-0 min-h-[44px] rounded-none h-12 text-sm font-medium px-2 ${state.tab === 'login' ? 'bg-mathua-blue text-white' : 'bg-mathua-surface-elevated border border-mathua-border text-mathua-secondary'}`}>Entrar</button>
+            <button type="button" onClick={() => dispatch({ type: 'SET_TAB', tab: 'signup' })} className={`flex-1 min-w-0 min-h-[44px] rounded-none h-12 text-sm font-medium px-2 ${state.tab === 'signup' ? 'bg-mathua-blue text-white' : 'bg-mathua-surface-elevated border border-mathua-border text-mathua-secondary'}`}>Cadastrar</button>
           </div>
           <div className="bg-mathua-surface border border-mathua-border rounded-none p-4 sm:p-6 space-y-4 w-full max-w-full min-w-0 overflow-hidden">
             {resetToken ? (
               <form onSubmit={e => { e.preventDefault(); handleReset() }} className="space-y-4">
-                <p className="font-mono text-xs text-mathua-secondary">Choose a new password.</p>
+                <p className="font-mono text-xs text-mathua-secondary">Escolha uma nova senha.</p>
                 <div>
-                  <label htmlFor="reset-password" className="font-mono text-[10px] uppercase text-mathua-muted">New password</label>
+                  <label htmlFor="reset-password" className="font-mono text-[10px] uppercase text-mathua-muted">Nova senha</label>
                   <input
                     id="reset-password"
                     type="password"
                     value={resetPw}
                     onChange={(e) => setResetPw(e.target.value)}
-                    placeholder="new password"
+                    placeholder="nova senha"
                     autoComplete="new-password"
                     className={inputClassName(false)}
                   />
                 </div>
                 {resetMsg && <p className="text-mathua-red text-xs">{resetMsg}</p>}
                 <button type="submit" disabled={resetBusy} className="w-full border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-12 font-medium text-sm disabled:opacity-50 inline-flex items-center justify-center gap-2">
-                  {resetBusy ? (<><Loading inline size={13} /> Saving…</>) : 'Set new password'}
+                  {resetBusy ? (<><Loading inline size={13} /> Salvando…</>) : 'Definir nova senha'}
                 </button>
               </form>
             ) : forgotMode ? (
               <form onSubmit={e => { e.preventDefault(); handleForgot() }} className="space-y-4">
-                <p className="font-mono text-xs text-mathua-secondary">Enter your username or email: if a recovery email is on file, we’ll send a reset link.</p>
+                <p className="font-mono text-xs text-mathua-secondary">Informe seu nome de usuário ou e-mail: se houver um e-mail de recuperação cadastrado, enviaremos um link de redefinição.</p>
                 <div>
-                  <label htmlFor="forgot-id" className="font-mono text-[10px] uppercase text-mathua-muted">Username or email</label>
+                  <label htmlFor="forgot-id" className="font-mono text-[10px] uppercase text-mathua-muted">Nome de usuário ou e-mail</label>
                   <input
                     id="forgot-id"
                     type="text"
                     value={forgotId}
                     onChange={(e) => setForgotId(e.target.value)}
-                    placeholder="username or email"
+                    placeholder="nome de usuário ou e-mail"
                     autoComplete="username"
                     className={inputClassName(false)}
                   />
                 </div>
                 {forgotMsg && <p className="font-mono text-xs text-mathua-secondary">{forgotMsg}</p>}
                 <button type="submit" disabled={forgotBusy} className="w-full border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-12 font-medium text-sm disabled:opacity-50 inline-flex items-center justify-center gap-2">
-                  {forgotBusy ? (<><Loading inline size={13} /> Sending…</>) : 'Send reset link'}
+                  {forgotBusy ? (<><Loading inline size={13} /> Enviando…</>) : 'Enviar link de redefinição'}
                 </button>
                 <button type="button" onClick={() => { setForgotMode(false); setForgotMsg('') }} className="w-full text-mathua-muted text-xs hover:text-mathua-secondary">
-                  ← Back to login
+                  ← Voltar para entrar
                 </button>
               </form>
             ) : (
             <form onSubmit={e => { e.preventDefault(); handleSubmit() }}>
             {state.tab === 'signup' && (
               <div>
-                <label htmlFor="name" className="font-mono text-[10px] uppercase text-mathua-muted">Name</label>
+                <label htmlFor="name" className="font-mono text-[10px] uppercase text-mathua-muted">Nome</label>
                 <input
                   id="name"
                   type="text"
                   value={state.name}
                   onChange={(e) => updateField({ type: 'SET_NAME', name: e.target.value })}
-                  placeholder="Your name"
+                  placeholder="Seu nome"
                   autoComplete="name"
                   aria-invalid={!!state.fieldErrors.name}
                   aria-describedby={state.fieldErrors.name ? 'name-error' : undefined}
@@ -614,13 +614,13 @@ function LoginInner() {
               </div>
             )}
             <div>
-              <label htmlFor="username" className="font-mono text-[10px] uppercase text-mathua-muted">Username</label>
+              <label htmlFor="username" className="font-mono text-[10px] uppercase text-mathua-muted">Nome de usuário</label>
               <input
                 id="username"
                 type="text"
                 value={state.username}
                 onChange={(e) => updateField({ type: 'SET_USERNAME', username: e.target.value })}
-                placeholder="username"
+                placeholder="nome de usuário"
                 autoComplete="username"
                 aria-invalid={!!state.fieldErrors.username}
                 aria-describedby={state.fieldErrors.username ? 'username-error' : undefined}
@@ -630,31 +630,31 @@ function LoginInner() {
             </div>
             {state.tab === 'signup' && (
               <div>
-                <label htmlFor="email" className="font-mono text-[10px] uppercase text-mathua-muted">Email</label>
+                <label htmlFor="email" className="font-mono text-[10px] uppercase text-mathua-muted">E-mail</label>
                 <input
                   id="email"
                   type="email"
                   value={state.email}
                   onChange={(e) => updateField({ type: 'SET_EMAIL', email: e.target.value })}
-                  placeholder="you@example.com"
+                  placeholder="voce@exemplo.com"
                   autoComplete="email"
                   aria-invalid={!!state.fieldErrors.email}
                   aria-describedby={state.fieldErrors.email ? 'email-error' : undefined}
                   className={inputClassName(!!state.fieldErrors.email)}
                 />
-                <p className="font-mono text-[11px] text-mathua-muted mt-1">Required for password reset and matching your Google login.</p>
+                <p className="font-mono text-[11px] text-mathua-muted mt-1">Necessário para redefinir a senha e vincular seu login com Google.</p>
                 {state.fieldErrors.email && <p id="email-error" className="text-mathua-red text-xs mt-1">{state.fieldErrors.email}</p>}
               </div>
             )}
             <div>
-              <label htmlFor="password" className="font-mono text-[10px] uppercase text-mathua-muted">Password</label>
+              <label htmlFor="password" className="font-mono text-[10px] uppercase text-mathua-muted">Senha</label>
               <div className="relative">
                 <input
                   id="password"
                   type={state.showPassword ? 'text' : 'password'}
                   value={state.password}
                   onChange={(e) => updateField({ type: 'SET_PASSWORD', password: e.target.value })}
-                  placeholder="password"
+                  placeholder="senha"
                   autoComplete={state.tab === 'signup' ? 'new-password' : 'current-password'}
                   aria-invalid={!!state.fieldErrors.password}
                   aria-describedby={state.fieldErrors.password ? 'password-error' : undefined}
@@ -663,9 +663,9 @@ function LoginInner() {
                 <button
                   type="button"
                   onClick={() => dispatch({ type: 'TOGGLE_SHOW_PASSWORD' })}
-                  aria-label={state.showPassword ? 'Hide password' : 'Show password'}
+                  aria-label={state.showPassword ? 'Ocultar senha' : 'Mostrar senha'}
                   aria-pressed={state.showPassword}
-                  title={state.showPassword ? 'Hide password' : 'Show password'}
+                  title={state.showPassword ? 'Ocultar senha' : 'Mostrar senha'}
                   className="absolute right-3 top-1/2 -translate-y-1/2 mt-0.5 text-mathua-muted hover:text-mathua-blue"
                 >
                   <EyeIcon off={state.showPassword} />
@@ -678,11 +678,11 @@ function LoginInner() {
               <div ref={turnstileRef} className="flex min-h-[65px] justify-center" />
             )}
             <button type="submit" disabled={state.loading || authDisabled} data-testid="auth-submit" className="w-full border border-mathua-blue text-mathua-blue hover:bg-mathua-blue-faint rounded-none h-12 font-medium text-sm disabled:opacity-50">
-              {state.loading ? (<><Loading inline size={13} /> Loading…</>) : state.tab === 'signup' ? 'Create Account' : 'Login'}
+              {state.loading ? (<><Loading inline size={13} /> Carregando…</>) : state.tab === 'signup' ? 'Criar conta' : 'Entrar'}
             </button>
             <div className="flex items-center gap-3 my-2">
               <div className="h-px flex-1 bg-mathua-border" />
-              <span className="font-mono text-[10px] uppercase text-mathua-muted">or</span>
+              <span className="font-mono text-[10px] uppercase text-mathua-muted">ou</span>
               <div className="h-px flex-1 bg-mathua-border" />
             </div>
             <div className="grid grid-cols-2 gap-2">
@@ -694,7 +694,7 @@ function LoginInner() {
                     type="button"
                     onClick={isGoogle ? handleGoogleRedirect : () => startOAuthLogin(p)}
                     disabled={isGoogle && googleLoading}
-                    aria-label={`Continue with ${OAUTH_LABELS[p]}`}
+                    aria-label={`Continuar com ${OAUTH_LABELS[p]}`}
                     className="flex h-12 w-full min-w-0 items-center justify-center gap-2 overflow-hidden rounded-none border border-mathua-border bg-mathua-surface px-3 text-sm font-medium text-mathua-secondary transition-colors hover:border-mathua-blue hover:bg-mathua-surface-elevated hover:text-mathua-blue disabled:opacity-50"
                   >
                     {isGoogle && <Chrome size={18} />}
@@ -702,7 +702,7 @@ function LoginInner() {
                     {p === 'github' && <Github size={18} />}
                     {p === 'discord' && <Discord size={18} />}
                     {p === 'microsoft' && <LayoutGrid size={18} />}
-                    <span className="truncate">{isGoogle && googleLoading ? 'Connecting…' : OAUTH_LABELS[p]}</span>
+                    <span className="truncate">{isGoogle && googleLoading ? 'Conectando…' : OAUTH_LABELS[p]}</span>
                   </button>
                 )
               })}
@@ -711,11 +711,11 @@ function LoginInner() {
             <div className="mt-3 text-center">
               {state.tab === 'login' && !forgotMode && !resetToken && (
                 <button type="button" onClick={() => setForgotMode(true)} className="block mx-auto text-mathua-muted text-xs hover:text-mathua-secondary mb-2">
-                  Forgot password?
+                  Esqueceu a senha?
                 </button>
               )}
               <Link href="/profile" className="text-mathua-muted text-xs hover:text-mathua-secondary">
-                Skip for now: try without account (progress stays on this device)
+                Pular por enquanto: testar sem conta (o progresso fica neste dispositivo)
               </Link>
             </div>
             </form>

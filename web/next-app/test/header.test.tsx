@@ -325,7 +325,7 @@ describe('Header mobile nav menu', () => {
     expect(fetchMock).toHaveBeenCalledTimes(1)
     expect(String(fetchMock.mock.calls[0][0])).toBe('/api/github-stars')
     expect(screen.getByRole('link', { name: 'Favoritar o Mathua Brasil no GitHub' }))
-      .toHaveAttribute('title', '1,234 GitHub stars')
+      .toHaveAttribute('title', '1.234 estrelas no GitHub')
   })
 
   it('offers the labelled star link from the mobile navigation menu', () => {
