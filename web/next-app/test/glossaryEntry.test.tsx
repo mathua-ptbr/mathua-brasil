@@ -13,9 +13,9 @@ describe('glossary entry reading label', () => {
       const entry = GLOSSARY_ENTRIES.find(e => e.id === id)
       expect(entry?.reading).toBeTruthy()
       render(<GlossaryEntryCard entry={entry!} onSelectRelated={() => {}} />)
-      const labels = screen.getAllByText(/Read as/)
+      const labels = screen.getAllByText(/Lê-se/)
       expect(labels).toHaveLength(1)
-      expect(labels[0].textContent).toBe(`Read as ${entry!.reading}`)
+      expect(labels[0].textContent).toBe(`Lê-se ${entry!.reading}`)
     })
   }
 })

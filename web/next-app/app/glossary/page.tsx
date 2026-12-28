@@ -59,12 +59,12 @@ function PaginationControls({
   const idle = 'border-mathua-border text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue'
   const current = 'border-mathua-blue text-mathua-blue'
   return (
-    <nav aria-label="Glossary pages" className="flex flex-wrap items-center gap-2">
+    <nav aria-label="Páginas do glossário" className="flex flex-wrap items-center gap-2">
       <button
         type="button"
         onClick={() => onGo(page - 1)}
         disabled={page <= 1}
-        aria-label="Previous page"
+        aria-label="Página anterior"
         className={`${btn} ${idle}`}
       >
         ←
@@ -80,7 +80,7 @@ function PaginationControls({
             type="button"
             onClick={() => onGo(p)}
             disabled={p === page}
-            aria-label={`Go to page ${p}`}
+            aria-label={`Ir para a página ${p}`}
             aria-current={p === page ? 'page' : undefined}
             className={`${btn} ${p === page ? current : idle}`}
           >
@@ -92,7 +92,7 @@ function PaginationControls({
         type="button"
         onClick={() => onGo(page + 1)}
         disabled={page >= totalPages}
-        aria-label="Next page"
+        aria-label="Próxima página"
         className={`${btn} ${idle}`}
       >
         →
@@ -208,7 +208,7 @@ function GlossaryPageInner() {
     [results],
   )
 
-  if (!mounted) return <Loading label="Loading glossary" full />
+  if (!mounted) return <Loading label="Carregando glossário" full />
 
   const pageEntries = paginateEntries(results, page)
   const rangeStart = results.length === 0 ? 0 : (page - 1) * GLOSSARY_PAGE_SIZE + 1
@@ -219,7 +219,7 @@ function GlossaryPageInner() {
     <>
       <Header />
       <main className="mx-auto w-full max-w-[820px] min-w-0 px-4 sm:px-6 py-8 sm:py-12 overflow-x-hidden">
-        <SectionHeader label="Reference" title="Mathematical glossary" />
+        <SectionHeader label="Referência" title="Glossário matemático" />
 
         <GlossarySearch
           query={query}
@@ -240,18 +240,18 @@ function GlossaryPageInner() {
           {results.length === 0 ? (
             <div className="border border-mathua-border bg-mathua-surface px-4 py-8 text-center">
               <p className="font-mono text-xs text-mathua-primary">
-                No entries match{query.trim() && <> “{query.trim()}”</>}.
+                Nenhum verbete corresponde{query.trim() && <> a “{query.trim()}”</>}.
               </p>
               <p className="mt-2 font-mono text-[11px] text-mathua-secondary">
-                Try a symbol (∀, ∫, λ), a name (integral, lambda) or a word
-                from a definition.
+                Tente um símbolo (∀, ∫, λ), um nome (integral, lambda) ou uma
+                palavra de uma definição.
               </p>
               <button
                 type="button"
                 onClick={clear}
                 className="mt-4 border border-mathua-blue px-4 py-2 font-mono text-[11px] text-mathua-blue hover:bg-mathua-blue-faint min-h-[44px]"
               >
-                Clear search and filters
+                Limpar busca e filtros
               </button>
             </div>
           ) : (

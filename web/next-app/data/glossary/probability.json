@@ -3,21 +3,21 @@
     "id": "probability-of-event",
     "symbol": "P(A)",
     "latex": "P(A)",
-    "name": "Probability of an event",
+    "name": "Probabilidade de um evento",
     "aliases": [
-      "probability",
-      "P of A",
+      "probabilidade",
+      "P de A",
       "chance",
-      "likelihood event",
-      "omega sample space"
+      "probabilidade de um evento",
+      "espaço amostral ômega"
     ],
     "category": "probability",
-    "definition": "Measures how likely an event A is, from 0 (impossible) to 1 (certain). For equally likely outcomes it is the ratio of favorable to total outcomes.",
-    "reading": "“the probability of A”.",
+    "definition": "Mede quão provável é um evento A, de 0 (impossível) a 1 (certo). Para resultados igualmente prováveis, é a razão entre os casos favoráveis e o total de casos.",
+    "reading": "“a probabilidade de A”.",
     "examples": [
       {
-        "tex": "P(\\text{six}) = \\frac{1}{6}",
-        "explanation": "One face in six on a fair die."
+        "tex": "P(\\text{seis}) = \\frac{1}{6}",
+        "explanation": "Uma face em seis em um dado honesto."
       }
     ],
     "relatedSymbols": [
@@ -29,7 +29,7 @@
       {
         "label": "OpenStax Introductory Statistics",
         "url": "https://openstax.org/details/books/introductory-statistics",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -37,21 +37,21 @@
     "id": "conditional-probability",
     "symbol": "P(A|B)",
     "latex": "P(A \\mid B)",
-    "name": "Conditional probability",
+    "name": "Probabilidade condicional",
     "aliases": [
-      "conditional probability",
-      "given",
-      "P A given B",
+      "probabilidade condicional",
+      "dado que",
+      "P de A dado B",
       "bayes",
-      "posterior"
+      "a posteriori"
     ],
     "category": "probability",
-    "definition": "The probability of A given that B occurred: restrict attention to B's outcomes and measure A's share. Bayes' theorem reverses the conditioning.",
-    "reading": "“the probability of A given B”.",
+    "definition": "A probabilidade de A dado que B ocorreu: restringe-se aos resultados de B e mede-se a parcela de A. O teorema de Bayes inverte o condicionamento.",
+    "reading": "“a probabilidade de A dado B”.",
     "examples": [
       {
         "tex": "P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)}",
-        "explanation": "A's share among B outcomes."
+        "explanation": "A parcela de A entre os resultados de B."
       }
     ],
     "relatedSymbols": [
@@ -63,7 +63,7 @@
       {
         "label": "OpenStax Introductory Statistics",
         "url": "https://openstax.org/details/books/introductory-statistics",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -71,21 +71,21 @@
     "id": "random-variable",
     "symbol": "X",
     "latex": "X",
-    "name": "Random variable",
+    "name": "Variável aleatória",
     "aliases": [
-      "random variable",
-      "capital X random",
-      "rv",
-      "distribution variable",
+      "variável aleatória",
+      "X maiúsculo aleatório",
+      "va",
+      "variável de distribuição",
       "iid"
     ],
     "category": "probability",
-    "definition": "A variable whose value is the outcome of chance. Uppercase X names the variable; lowercase x names an observed value. Its distribution lists each value's probability.",
-    "reading": "“random variable X”.",
+    "definition": "Uma variável cujo valor é o resultado do acaso. A letra maiúscula X nomeia a variável; a minúscula x nomeia um valor observado. Sua distribuição lista a probabilidade de cada valor.",
+    "reading": "“variável aleatória X”.",
     "examples": [
       {
         "tex": "P(X = 6) = \\frac{1}{6}",
-        "explanation": "The die-roll variable equals six with probability one sixth."
+        "explanation": "A variável do lançamento do dado é igual a seis com probabilidade de um sexto."
       }
     ],
     "relatedSymbols": [
@@ -98,7 +98,7 @@
       {
         "label": "OpenStax Introductory Statistics",
         "url": "https://openstax.org/details/books/introductory-statistics",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -106,22 +106,22 @@
     "id": "expectation",
     "symbol": "E[X]",
     "latex": "E[X]",
-    "name": "Expected value",
+    "name": "Valor esperado",
     "aliases": [
-      "expected value",
-      "expectation",
-      "mean random",
+      "valor esperado",
+      "esperança",
+      "média aleatória",
       "E X",
-      "population mean",
-      "mu expectation"
+      "média populacional",
+      "mi esperança"
     ],
     "category": "probability",
-    "definition": "The long-run average of a random variable: each value weighted by its probability. For a population it is denoted μ.",
-    "reading": "“the expected value of X”.",
+    "definition": "A média de longo prazo de uma variável aleatória: cada valor ponderado por sua probabilidade. Para uma população, é denotado por μ.",
+    "reading": "“o valor esperado de X”.",
     "examples": [
       {
-        "tex": "E[X] = 3.5 \\text{ for a fair die}",
-        "explanation": "Average of 1 through 6."
+        "tex": "E[X] = 3{,}5 \\text{ para um dado honesto}",
+        "explanation": "Média de 1 a 6."
       }
     ],
     "relatedSymbols": [
@@ -134,7 +134,7 @@
       {
         "label": "OpenStax Introductory Statistics",
         "url": "https://openstax.org/details/books/introductory-statistics",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -142,20 +142,20 @@
     "id": "population-mean",
     "symbol": "μ",
     "latex": "\\mu",
-    "name": "Population mean",
+    "name": "Média populacional",
     "aliases": [
-      "population mean",
-      "mu mean",
-      "true mean",
-      "parameter mean"
+      "média populacional",
+      "média mi",
+      "média verdadeira",
+      "parâmetro média"
     ],
     "category": "probability",
-    "definition": "The mean of an entire population, as opposed to a sample mean x̄. It is a fixed (usually unknown) parameter that samples estimate.",
-    "reading": "“myoo”.",
+    "definition": "A média de uma população inteira, em oposição à média amostral x̄. É um parâmetro fixo (geralmente desconhecido) que as amostras estimam.",
+    "reading": "“mi”.",
     "examples": [
       {
         "tex": "\\mu = E[X]",
-        "explanation": "The population mean is the expected value."
+        "explanation": "A média populacional é o valor esperado."
       }
     ],
     "relatedSymbols": [
@@ -168,7 +168,7 @@
       {
         "label": "OpenStax Introductory Statistics",
         "url": "https://openstax.org/details/books/introductory-statistics",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -176,21 +176,21 @@
     "id": "variance",
     "symbol": "Var(X)",
     "latex": "\\operatorname{Var}(X)",
-    "name": "Variance",
+    "name": "Variância",
     "aliases": [
-      "variance",
+      "variância",
       "Var",
-      "sigma squared",
-      "spread",
-      "dispersion"
+      "sigma ao quadrado",
+      "dispersão",
+      "espalhamento"
     ],
     "category": "probability",
-    "definition": "Measures spread as the average squared distance from the mean: E[(X − μ)²]. Squaring keeps units squared; the standard deviation restores original units.",
-    "reading": "“the variance of X”.",
+    "definition": "Mede a dispersão como a média das distâncias ao quadrado em relação à média: E[(X − μ)²]. O quadrado mantém as unidades ao quadrado; o desvio padrão restaura as unidades originais.",
+    "reading": "“a variância de X”.",
     "examples": [
       {
         "tex": "\\operatorname{Var}(X) = E[X^2] - E[X]^2",
-        "explanation": "Mean of squares minus square of the mean."
+        "explanation": "Média dos quadrados menos o quadrado da média."
       }
     ],
     "relatedSymbols": [
@@ -202,7 +202,7 @@
       {
         "label": "OpenStax Introductory Statistics",
         "url": "https://openstax.org/details/books/introductory-statistics",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -210,32 +210,32 @@
     "id": "standard-deviation",
     "symbol": "σ",
     "latex": "\\sigma",
-    "name": "Standard deviation",
+    "name": "Desvio padrão",
     "aliases": [
-      "standard deviation",
-      "sigma std",
-      "std dev",
-      "sample s",
-      "spread measure",
-      "68 95 99 rule"
+      "desvio padrão",
+      "sigma dp",
+      "dp",
+      "s amostral",
+      "medida de dispersão",
+      "regra 68 95 99"
     ],
     "category": "probability",
-    "definition": "The square root of variance: typical distance from the mean in original units. σ denotes the population value; s denotes a sample's. About 68-95-99.7% of normal data falls within 1-2-3 standard deviations.",
+    "definition": "A raiz quadrada da variância: a distância típica em relação à média nas unidades originais. σ denota o valor populacional; s denota o de uma amostra. Cerca de 68-95-99,7% dos dados normais ficam dentro de 1-2-3 desvios padrão.",
     "reading": "“sigma”.",
     "examples": [
       {
         "tex": "\\sigma = \\sqrt{\\operatorname{Var}(X)}",
-        "explanation": "Root of variance restores the original units."
+        "explanation": "A raiz da variância restaura as unidades originais."
       }
     ],
     "contexts": [
       {
-        "context": "Population",
-        "meaning": "σ is the fixed population standard deviation."
+        "context": "População",
+        "meaning": "σ é o desvio padrão populacional fixo."
       },
       {
-        "context": "Sample",
-        "meaning": "s estimates σ from observed data."
+        "context": "Amostra",
+        "meaning": "s estima σ a partir dos dados observados."
       }
     ],
     "relatedSymbols": [
@@ -248,7 +248,7 @@
       {
         "label": "OpenStax Introductory Statistics",
         "url": "https://openstax.org/details/books/introductory-statistics",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -256,20 +256,20 @@
     "id": "covariance",
     "symbol": "Cov(X, Y)",
     "latex": "\\operatorname{Cov}(X, Y)",
-    "name": "Covariance",
+    "name": "Covariância",
     "aliases": [
-      "covariance",
+      "covariância",
       "Cov",
-      "joint variability",
-      "co-movement"
+      "variabilidade conjunta",
+      "co-movimento"
     ],
     "category": "probability",
-    "definition": "Measures how two variables move together: positive when both run above or below their means simultaneously, negative when they oppose. Its size depends on units, so correlation standardizes it.",
-    "reading": "“the covariance of X and Y”.",
+    "definition": "Mede como duas variáveis se movem juntas: positiva quando ambas ficam acima ou abaixo de suas médias simultaneamente, negativa quando se opõem. Seu tamanho depende das unidades, então a correlação a padroniza.",
+    "reading": "“a covariância de X e Y”.",
     "examples": [
       {
         "tex": "\\operatorname{Cov}(X, Y) = E[(X - \\mu_X)(Y - \\mu_Y)]",
-        "explanation": "Average product of joint deviations."
+        "explanation": "Média do produto dos desvios conjuntos."
       }
     ],
     "relatedSymbols": [
@@ -281,7 +281,7 @@
       {
         "label": "OpenStax Introductory Statistics",
         "url": "https://openstax.org/details/books/introductory-statistics",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -289,25 +289,25 @@
     "id": "correlation",
     "symbol": "ρ r",
     "latex": "\\rho, r",
-    "name": "Correlation",
+    "name": "Correlação",
     "aliases": [
-      "correlation",
-      "rho correlation",
-      "pearson r",
-      "linear association",
-      "negative correlation"
+      "correlação",
+      "correlação rô",
+      "r de pearson",
+      "associação linear",
+      "correlação negativa"
     ],
     "category": "probability",
-    "definition": "Standardized covariance between −1 and 1. ρ denotes the population value, r the sample value. Near ±1 means a tight linear relationship; near 0 means little linear link (other patterns may exist).",
-    "reading": "“rho” (population) or “r” (sample).",
+    "definition": "Covariância padronizada entre −1 e 1. ρ denota o valor populacional, r o valor amostral. Próximo de ±1 significa uma relação linear forte; próximo de 0 significa pouca ligação linear (outros padrões podem existir).",
+    "reading": "“rô” (população) ou “r” (amostra).",
     "examples": [
       {
-        "tex": "r = 0.9",
-        "explanation": "A strong positive linear association in the sample."
+        "tex": "r = 0{,}9",
+        "explanation": "Uma forte associação linear positiva na amostra."
       }
     ],
     "commonMistakes": [
-      "Reading correlation as causation; it measures linear association only."
+      "Interpretar correlação como causalidade; ela mede apenas associação linear."
     ],
     "relatedSymbols": [
       "rho",
@@ -318,7 +318,7 @@
       {
         "label": "OpenStax Introductory Statistics",
         "url": "https://openstax.org/details/books/introductory-statistics",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -326,22 +326,22 @@
     "id": "normal-distribution",
     "symbol": "N(μ, σ²)",
     "latex": "N(\\mu, \\sigma^2)",
-    "name": "Normal distribution",
+    "name": "Distribuição normal",
     "aliases": [
-      "normal distribution",
-      "gaussian",
-      "bell curve",
-      "N mu sigma",
-      "standard normal",
-      "z distribution"
+      "distribuição normal",
+      "gaussiana",
+      "curva em sino",
+      "N mi sigma",
+      "normal padrão",
+      "distribuição z"
     ],
     "category": "probability",
-    "definition": "The bell-shaped distribution set by its mean μ and variance σ². Sums and averages of many small effects are approximately normal (central limit theorem); the standard normal N(0,1) is the tabulated reference.",
-    "reading": "“N of mu sigma-squared”.",
+    "definition": "A distribuição em forma de sino definida por sua média μ e variância σ². Somas e médias de muitos pequenos efeitos são aproximadamente normais (teorema central do limite); a normal padrão N(0,1) é a referência tabelada.",
+    "reading": "“N de mi sigma ao quadrado”.",
     "examples": [
       {
         "tex": "X \\sim N(0, 1)",
-        "explanation": "X follows the standard normal distribution."
+        "explanation": "X segue a distribuição normal padrão."
       }
     ],
     "relatedSymbols": [
@@ -355,35 +355,35 @@
       {
         "label": "OpenStax Introductory Statistics",
         "url": "https://openstax.org/details/books/introductory-statistics",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ],
-    "notes": "Convention split: probability theory usually writes N(mu, sigma-squared) with the variance, while some textbooks (including OpenStax) write N(mu, sigma) with the standard deviation. Check which the local text uses."
+    "notes": "Divergência de convenção: a teoria das probabilidades geralmente escreve N(mi, sigma ao quadrado) com a variância, enquanto alguns livros didáticos (incluindo o OpenStax) escrevem N(mi, sigma) com o desvio padrão. Verifique qual o texto local usa."
   },
   {
     "id": "discrete-distributions",
     "symbol": "Bin(n, p)",
     "latex": "\\operatorname{Bin}(n, p)",
-    "name": "Binomial and Poisson distributions",
+    "name": "Distribuições binomial e de Poisson",
     "aliases": [
-      "binomial distribution",
+      "distribuição binomial",
       "Bin",
       "poisson",
       "bernoulli",
-      "chi squared distribution",
-      "count data"
+      "distribuição qui-quadrado",
+      "dados de contagem"
     ],
     "category": "probability",
-    "definition": "Models for counts: Bin(n,p) counts successes in n trials with success chance p; Poisson(λ) counts events in a fixed window at rate λ. The chi-squared (χ²) distribution separately models sums of squared normals in tests.",
-    "reading": "“Binomial n p” or “Poisson lambda”.",
+    "definition": "Modelos para contagens: Bin(n,p) conta sucessos em n tentativas com chance de sucesso p; Poisson(λ) conta eventos em uma janela fixa a uma taxa λ. A distribuição qui-quadrado (χ²) modela separadamente somas de quadrados de normais em testes.",
+    "reading": "“Binomial n p” ou “Poisson lambda”.",
     "examples": [
       {
-        "tex": "X \\sim \\operatorname{Bin}(10, 0.5)",
-        "explanation": "Heads in 10 fair coin flips."
+        "tex": "X \\sim \\operatorname{Bin}(10, 0{,}5)",
+        "explanation": "Caras em 10 lançamentos de uma moeda honesta."
       },
       {
         "tex": "P(X = k) = \\binom{n}{k} p^k (1-p)^{n-k}",
-        "explanation": "Choose the successful trials, then weight by chance."
+        "explanation": "Escolha as tentativas bem-sucedidas e pondere pela chance."
       }
     ],
     "relatedSymbols": [
@@ -396,7 +396,7 @@
       {
         "label": "OpenStax Introductory Statistics",
         "url": "https://openstax.org/details/books/introductory-statistics",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -404,21 +404,21 @@
     "id": "z-score",
     "symbol": "z",
     "latex": "z",
-    "name": "z-score",
+    "name": "Escore z",
     "aliases": [
+      "escore z",
       "z-score",
-      "z score",
-      "standardized value",
-      "standard score",
-      "normal deviate"
+      "valor padronizado",
+      "escore padrão",
+      "desvio normal"
     ],
     "category": "probability",
-    "definition": "Counts how many standard deviations a value sits from the mean: z = (x − μ)/σ. It puts different datasets on one scale for normal tables and tests.",
-    "reading": "“zed-score” or “zee-score”.",
+    "definition": "Conta quantos desvios padrão um valor está da média: z = (x − μ)/σ. Coloca conjuntos de dados diferentes em uma mesma escala para tabelas e testes normais.",
+    "reading": "“escore z”.",
     "examples": [
       {
         "tex": "z = \\frac{70 - 60}{5} = 2",
-        "explanation": "Seventy sits two standard deviations above the mean."
+        "explanation": "Setenta está a dois desvios padrão acima da média."
       }
     ],
     "relatedSymbols": [
@@ -430,7 +430,7 @@
       {
         "label": "OpenStax Introductory Statistics",
         "url": "https://openstax.org/details/books/introductory-statistics",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -438,20 +438,20 @@
     "id": "sample-mean",
     "symbol": "x̄",
     "latex": "\\bar{x}",
-    "name": "Sample mean",
+    "name": "Média amostral",
     "aliases": [
-      "sample mean",
-      "x bar",
-      "average sample",
-      "mean estimator"
+      "média amostral",
+      "x barra",
+      "média da amostra",
+      "estimador da média"
     ],
     "category": "probability",
-    "definition": "Averages observed values to estimate the population mean μ. It varies from sample to sample; larger samples cluster tighter around μ.",
-    "reading": "“x bar”.",
+    "definition": "Calcula a média dos valores observados para estimar a média populacional μ. Varia de amostra para amostra; amostras maiores se agrupam mais próximas de μ.",
+    "reading": "“x barra”.",
     "examples": [
       {
         "tex": "\\bar{x} = \\frac{1}{n}\\sum_{i=1}^{n} x_i",
-        "explanation": "Add the observations, divide by how many there are."
+        "explanation": "Some as observações e divida pela quantidade delas."
       }
     ],
     "relatedSymbols": [
@@ -463,7 +463,7 @@
       {
         "label": "OpenStax Introductory Statistics",
         "url": "https://openstax.org/details/books/introductory-statistics",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -471,20 +471,20 @@
     "id": "proportion-phat",
     "symbol": "p̂",
     "latex": "\\hat{p}",
-    "name": "Sample proportion",
+    "name": "Proporção amostral",
     "aliases": [
-      "p-hat",
-      "sample proportion",
+      "p-chapéu",
+      "proporção amostral",
       "phat",
-      "observed proportion"
+      "proporção observada"
     ],
     "category": "probability",
-    "definition": "The fraction of successes in a sample, estimating the population proportion p. The hat marks it as computed from data.",
-    "reading": "“p hat”.",
+    "definition": "A fração de sucessos em uma amostra, estimando a proporção populacional p. O chapéu indica que foi calculada a partir dos dados.",
+    "reading": "“p chapéu”.",
     "examples": [
       {
-        "tex": "\\hat{p} = \\frac{60}{100} = 0.6",
-        "explanation": "Sixty successes in a hundred trials."
+        "tex": "\\hat{p} = \\frac{60}{100} = 0{,}6",
+        "explanation": "Sessenta sucessos em cem tentativas."
       }
     ],
     "relatedSymbols": [
@@ -496,7 +496,7 @@
       {
         "label": "OpenStax Introductory Statistics",
         "url": "https://openstax.org/details/books/introductory-statistics",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -504,21 +504,21 @@
     "id": "estimator-hat",
     "symbol": "θ̂",
     "latex": "\\hat{\\theta}",
-    "name": "Estimator (hat notation)",
+    "name": "Estimador (notação com chapéu)",
     "aliases": [
-      "estimator",
-      "hat notation",
-      "theta hat",
-      "estimate",
-      "statistic"
+      "estimador",
+      "notação com chapéu",
+      "teta chapéu",
+      "estimativa",
+      "estatística"
     ],
     "category": "probability",
-    "definition": "A hat marks an estimate computed from data: θ̂ estimates the unknown parameter θ. Good estimators center on the target (unbiased) and tighten with more data.",
-    "reading": "“theta hat”.",
+    "definition": "Um chapéu marca uma estimativa calculada a partir dos dados: θ̂ estima o parâmetro desconhecido θ. Bons estimadores se centram no alvo (não viesados) e se estreitam com mais dados.",
+    "reading": "“teta chapéu”.",
     "examples": [
       {
         "tex": "\\hat{\\theta} = \\bar{x}",
-        "explanation": "The sample mean estimates the population mean."
+        "explanation": "A média amostral estima a média populacional."
       }
     ],
     "relatedSymbols": [
@@ -530,7 +530,7 @@
       {
         "label": "OpenStax Introductory Statistics",
         "url": "https://openstax.org/details/books/introductory-statistics",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -538,23 +538,23 @@
     "id": "hypothesis-h0",
     "symbol": "H₀ H₁",
     "latex": "H_0, H_1",
-    "name": "Null and alternative hypotheses",
+    "name": "Hipóteses nula e alternativa",
     "aliases": [
-      "null hypothesis",
+      "hipótese nula",
       "H0",
-      "H naught",
-      "alternative hypothesis",
+      "H zero",
+      "hipótese alternativa",
       "H1",
-      "significance level alpha",
-      "hypothesis test"
+      "nível de significância alfa",
+      "teste de hipóteses"
     ],
     "category": "probability",
-    "definition": "Frames a test: H₀ states the default (no effect), H₁ the claim under investigation. Evidence against H₀ is measured by the p-value at a preset significance level α.",
-    "reading": "“H naught” and “H one”.",
+    "definition": "Estrutura um teste: H₀ afirma o padrão (sem efeito), H₁ a afirmação sob investigação. A evidência contra H₀ é medida pelo valor-p em um nível de significância α preestabelecido.",
+    "reading": "“H zero” e “H um”.",
     "examples": [
       {
         "tex": "H_0: \\mu = 0,\\quad H_1: \\mu > 0",
-        "explanation": "Testing whether a mean is positive."
+        "explanation": "Testar se uma média é positiva."
       }
     ],
     "relatedSymbols": [
@@ -566,7 +566,7 @@
       {
         "label": "OpenStax Introductory Statistics",
         "url": "https://openstax.org/details/books/introductory-statistics",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -574,24 +574,24 @@
     "id": "p-value",
     "symbol": "p",
     "latex": "p",
-    "name": "p-value",
+    "name": "Valor-p",
     "aliases": [
-      "p-value",
-      "p value",
-      "significance probability",
-      "observed significance"
+      "valor-p",
+      "valor p",
+      "probabilidade de significância",
+      "significância observada"
     ],
     "category": "probability",
-    "definition": "The chance of data this extreme if the null hypothesis held. A small p-value (below α, often 0.05) counts as evidence against H₀; it is not the chance H₀ is true.",
-    "reading": "“pee value”.",
+    "definition": "A probabilidade de obter dados tão extremos quanto os observados se a hipótese nula fosse verdadeira. Um valor-p pequeno (abaixo de α, geralmente 0,05) conta como evidência contra H₀; não é a probabilidade de H₀ ser verdadeira.",
+    "reading": "“valor pê”.",
     "examples": [
       {
-        "tex": "p = 0.03 < 0.05",
-        "explanation": "Reject H₀ at the 5% level."
+        "tex": "p = 0{,}03 < 0{,}05",
+        "explanation": "Rejeitar H₀ ao nível de 5%."
       }
     ],
     "commonMistakes": [
-      "Reading p as the probability the null is true; it assumes the null."
+      "Ler o valor-p como a probabilidade de a hipótese nula ser verdadeira; ele pressupõe a nula."
     ],
     "relatedSymbols": [
       "hypothesis-h0",
@@ -602,7 +602,7 @@
       {
         "label": "OpenStax Introductory Statistics",
         "url": "https://openstax.org/details/books/introductory-statistics",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -610,22 +610,22 @@
     "id": "regression-note",
     "symbol": "ŷ",
     "latex": "\\hat{y}",
-    "name": "Regression prediction (y-hat)",
+    "name": "Predição da regressão (y-chapéu)",
     "aliases": [
-      "y-hat",
-      "predicted y",
-      "regression line",
-      "least squares",
-      "fitted value",
-      "residual"
+      "y-chapéu",
+      "y previsto",
+      "reta de regressão",
+      "mínimos quadrados",
+      "valor ajustado",
+      "resíduo"
     ],
     "category": "probability",
-    "definition": "The value a regression line predicts at a given x. Residuals (observed minus predicted) diagnose the fit; the least-squares line minimizes their squares.",
-    "reading": "“y hat”.",
+    "definition": "O valor que uma reta de regressão prevê para um dado x. Os resíduos (observado menos previsto) diagnosticam o ajuste; a reta de mínimos quadrados minimiza a soma dos quadrados dos resíduos.",
+    "reading": "“y chapéu”.",
     "examples": [
       {
         "tex": "\\hat{y} = 2 + 3x",
-        "explanation": "At x = 4 the line predicts 14."
+        "explanation": "Em x = 4 a reta prevê 14."
       }
     ],
     "relatedSymbols": [
@@ -638,7 +638,7 @@
       {
         "label": "OpenStax Introductory Statistics",
         "url": "https://openstax.org/details/books/introductory-statistics",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -646,26 +646,26 @@
     "id": "bayes-theorem",
     "symbol": "P(A|B) = P(B|A)P(A)/P(B)",
     "latex": "P(A \\mid B)",
-    "name": "Bayes' theorem",
+    "name": "Teorema de Bayes",
     "aliases": [
-      "bayes theorem",
-      "bayes rule",
-      "posterior",
-      "invert conditional",
-      "base rate",
-      "prior posterior"
+      "teorema de bayes",
+      "regra de bayes",
+      "probabilidade a posteriori",
+      "inverter condicional",
+      "taxa base",
+      "a priori e a posteriori"
     ],
     "category": "probability",
-    "definition": "Reverses conditioning: P(A|B) = P(B|A)·P(A)/P(B). The prior P(A) updates with evidence B into the posterior; ignoring the base rate is the classic error.",
-    "reading": "“Bayes' theorem”.",
+    "definition": "Inverte o condicionamento: P(A|B) = P(B|A)·P(A)/P(B). A probabilidade a priori P(A) é atualizada com a evidência B, resultando na probabilidade a posteriori; ignorar a taxa base é o erro clássico.",
+    "reading": "“teorema de Bayes”.",
     "examples": [
       {
-        "tex": "P(D|+) = \\frac{0.99 \\cdot 0.01}{0.99 \\cdot 0.01 + 0.05 \\cdot 0.99} \\approx 0.17",
-        "explanation": "A 99%-sensitive, 95%-specific test for a 1% condition: most positives are healthy because the disease is rare."
+        "tex": "P(D|+) = \\frac{0{,}99 \\cdot 0{,}01}{0{,}99 \\cdot 0{,}01 + 0{,}05 \\cdot 0{,}99} \\approx 0{,}17",
+        "explanation": "Um teste com 99% de sensibilidade e 95% de especificidade para uma condição com prevalência de 1%: a maioria dos positivos é saudável, pois a doença é rara."
       }
     ],
     "commonMistakes": [
-      "Confusing P(A|B) with P(B|A); the theorem exists because they differ."
+      "Confundir P(A|B) com P(B|A); o teorema existe justamente porque são diferentes."
     ],
     "relatedSymbols": [
       "conditional-probability",
@@ -677,7 +677,7 @@
       {
         "label": "OpenStax Introductory Statistics",
         "url": "https://openstax.org/details/books/introductory-statistics",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -685,25 +685,25 @@
     "id": "independence-events",
     "symbol": "P(A∩B)",
     "latex": "P(A \\cap B)",
-    "name": "Independent events",
+    "name": "Eventos independentes",
     "aliases": [
-      "independence",
-      "independent events",
-      "multiply probabilities",
-      "P A and B",
-      "disjoint vs independent"
+      "independência",
+      "eventos independentes",
+      "multiplicar probabilidades",
+      "P A e B",
+      "mutuamente exclusivos versus independentes"
     ],
     "category": "probability",
-    "definition": "Two events are independent when neither gives information about the other: P(A∩B) = P(A)·P(B). Separate fair-coin tosses qualify; drawing cards without replacement does not.",
-    "reading": "“A and B are independent”.",
+    "definition": "Dois eventos são independentes quando nenhum fornece informação sobre o outro: P(A∩B) = P(A)·P(B). Lançamentos separados de uma moeda honesta se qualificam; retirar cartas sem reposição, não.",
+    "reading": "“A e B são independentes”.",
     "examples": [
       {
-        "tex": "P(\\text{six then six}) = \\frac{1}{6} \\cdot \\frac{1}{6} = \\frac{1}{36}",
-        "explanation": "The second die ignores the first, so the probabilities multiply."
+        "tex": "P(\\text{seis e depois seis}) = \\frac{1}{6} \\cdot \\frac{1}{6} = \\frac{1}{36}",
+        "explanation": "O segundo dado ignora o primeiro, então as probabilidades se multiplicam."
       }
     ],
     "commonMistakes": [
-      "Confusing independent with mutually exclusive; disjoint events with positive probability are never independent."
+      "Confundir independente com mutuamente exclusivo; eventos disjuntos com probabilidade positiva nunca são independentes."
     ],
     "relatedSymbols": [
       "probability-of-event",
@@ -715,7 +715,7 @@
       {
         "label": "OpenStax Introductory Statistics",
         "url": "https://openstax.org/details/books/introductory-statistics",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -723,21 +723,21 @@
     "id": "standard-error",
     "symbol": "SE = σ/√n",
     "latex": "\\frac{\\sigma}{\\sqrt{n}}",
-    "name": "Standard error",
+    "name": "Erro padrão",
     "aliases": [
-      "standard error",
-      "SE",
-      "sampling variability",
-      "sigma root n",
-      "error of the mean"
+      "erro padrão",
+      "EP",
+      "variabilidade amostral",
+      "sigma sobre raiz de n",
+      "erro da média"
     ],
     "category": "probability",
-    "definition": "The standard deviation of a sample mean: σ/√n. Averages of larger samples vary less; quadrupling the sample size halves the error.",
-    "reading": "“the standard error”.",
+    "definition": "O desvio padrão da média amostral: σ/√n. Médias de amostras maiores variam menos; quadruplicar o tamanho da amostra reduz o erro pela metade.",
+    "reading": "“o erro padrão”.",
     "examples": [
       {
-        "tex": "\\frac{15}{\\sqrt{100}} = 1.5",
-        "explanation": "With σ = 15 and n = 100, sample means typically fall within 1.5 of μ."
+        "tex": "\\frac{15}{\\sqrt{100}} = 1{,}5",
+        "explanation": "Com σ = 15 e n = 100, as médias amostrais tipicamente ficam dentro de 1,5 de μ."
       }
     ],
     "relatedSymbols": [
@@ -750,7 +750,7 @@
       {
         "label": "OpenStax Introductory Statistics",
         "url": "https://openstax.org/details/books/introductory-statistics",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -758,26 +758,26 @@
     "id": "confidence-interval",
     "symbol": "x̄ ± z*·σ/√n",
     "latex": "\\bar{x} \\pm z^*\\frac{\\sigma}{\\sqrt{n}}",
-    "name": "Confidence interval",
+    "name": "Intervalo de confiança",
     "aliases": [
-      "confidence interval",
-      "CI",
-      "margin of error",
-      "95 percent interval",
-      "z star",
-      "plus minus interval"
+      "intervalo de confiança",
+      "IC",
+      "margem de erro",
+      "intervalo de 95 por cento",
+      "z estrela",
+      "intervalo mais ou menos"
     ],
     "category": "probability",
-    "definition": "A range plausibly containing the parameter: estimate ± margin. A 95% interval comes from a procedure capturing the truth in 95% of samples, not a 95% chance this particular interval holds it.",
-    "reading": "“x bar plus or minus the margin”.",
+    "definition": "Um intervalo que provavelmente contém o parâmetro: estimativa ± margem. Um intervalo de 95% vem de um procedimento que captura a verdade em 95% das amostras, e não de uma chance de 95% de que este intervalo específico a contenha.",
+    "reading": "“x barra mais ou menos a margem”.",
     "examples": [
       {
-        "tex": "\\bar{x} \\pm 1.96\\frac{10}{\\sqrt{100}} = 50 \\pm 1.96",
-        "explanation": "With x̄ = 50, σ = 10, n = 100: the interval (48.04, 51.96)."
+        "tex": "\\bar{x} \\pm 1{,}96\\frac{10}{\\sqrt{100}} = 50 \\pm 1{,}96",
+        "explanation": "Com x̄ = 50, σ = 10, n = 100: o intervalo (48,04; 51,96)."
       }
     ],
     "commonMistakes": [
-      "Reading 95% as the chance the parameter sits inside this interval; it describes the procedure."
+      "Ler 95% como a chance de o parâmetro estar dentro deste intervalo; ele descreve o procedimento."
     ],
     "relatedSymbols": [
       "sample-mean",
@@ -790,7 +790,7 @@
       {
         "label": "OpenStax Introductory Statistics",
         "url": "https://openstax.org/details/books/introductory-statistics",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -798,21 +798,21 @@
     "id": "central-limit-theorem",
     "symbol": "X̄ₙ → N",
     "latex": "\\bar{X}_n \\to N",
-    "name": "Central limit theorem",
+    "name": "Teorema central do limite",
     "aliases": [
-      "central limit theorem",
-      "CLT",
-      "normal approximation",
-      "sampling distribution",
-      "averages are normal"
+      "teorema central do limite",
+      "TCL",
+      "aproximação normal",
+      "distribuição amostral",
+      "médias são normais"
     ],
     "category": "probability",
-    "definition": "Averages of many independent, identically distributed observations are approximately normal, whatever the original distribution. This is why normal models and z-procedures work so widely.",
-    "reading": "“the central limit theorem”.",
+    "definition": "Médias de muitas observações independentes e identicamente distribuídas são aproximadamente normais, qualquer que seja a distribuição original. É por isso que modelos normais e procedimentos com z funcionam tão amplamente.",
+    "reading": "“o teorema central do limite”.",
     "examples": [
       {
         "tex": "\\bar{X}_n \\approx N\\left(\\mu, \\frac{\\sigma^2}{n}\\right)",
-        "explanation": "Averaging n die rolls clusters around 3.5 with spread shrinking like 1/√n."
+        "explanation": "A média de n lançamentos de dado se concentra em torno de 3,5 com dispersão que diminui como 1/√n."
       }
     ],
     "relatedSymbols": [
@@ -826,7 +826,7 @@
       {
         "label": "OpenStax Introductory Statistics",
         "url": "https://openstax.org/details/books/introductory-statistics",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -834,25 +834,25 @@
     "id": "law-of-large-numbers",
     "symbol": "X̄ₙ → μ",
     "latex": "\\bar{X}_n \\to \\mu",
-    "name": "Law of large numbers",
+    "name": "Lei dos grandes números",
     "aliases": [
-      "law of large numbers",
-      "LLN",
-      "averages converge",
-      "long-run average",
-      "gambler fallacy antidote"
+      "lei dos grandes números",
+      "LGN",
+      "médias convergem",
+      "média de longo prazo",
+      "antídoto da falácia do apostador"
     ],
     "category": "probability",
-    "definition": "Sample averages converge to the expected value as samples grow: X̄ₙ → μ. It justifies learning probabilities from frequencies, but gives no timetable, so short runs still surprise.",
-    "reading": "“the law of large numbers”.",
+    "definition": "As médias amostrais convergem para o valor esperado à medida que as amostras crescem: X̄ₙ → μ. Isso justifica aprender probabilidades a partir de frequências, mas não dá prazo, então sequências curtas ainda surpreendem.",
+    "reading": "“a lei dos grandes números”.",
     "examples": [
       {
         "tex": "\\hat{p}_n \\to \\frac{1}{2}",
-        "explanation": "Heads proportions approach one half over many fair flips, however streaky the start."
+        "explanation": "A proporção de caras se aproxima de um meio ao longo de muitos lançamentos honestos, por mais irregular que seja o início."
       }
     ],
     "commonMistakes": [
-      "Expecting small samples to self-correct (the gambler's fallacy); convergence has no deadline."
+      "Esperar que amostras pequenas se autocorrijam (a falácia do apostador); a convergência não tem prazo."
     ],
     "relatedSymbols": [
       "sample-mean",
@@ -865,7 +865,7 @@
       {
         "label": "OpenStax Introductory Statistics",
         "url": "https://openstax.org/details/books/introductory-statistics",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   }

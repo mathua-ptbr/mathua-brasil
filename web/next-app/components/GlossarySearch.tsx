@@ -53,7 +53,7 @@ export default function GlossarySearch({
   const [tagsOpen, setTagsOpen] = useState(false)
   return (
     <div className="space-y-3">
-      <div role="group" aria-label="Search input type" className="flex gap-2">
+      <div role="group" aria-label="Tipo de entrada da busca" className="flex gap-2">
         {(['text', 'math'] as const).map(m => (
           <button
             key={m}
@@ -66,7 +66,7 @@ export default function GlossarySearch({
                 : 'border-mathua-border text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue'
             }`}
           >
-            {m === 'text' ? 'Text' : 'Math: f(x)'}
+            {m === 'text' ? 'Texto' : 'Fórmula: f(x)'}
           </button>
         ))}
       </div>
@@ -75,7 +75,7 @@ export default function GlossarySearch({
           {mode === 'text' ? (
             <>
               <label htmlFor="glossary-search" className="sr-only">
-                Search symbols, names or meanings
+                Buscar símbolos, nomes ou significados
               </label>
               <input
                 id="glossary-search"
@@ -84,7 +84,7 @@ export default function GlossarySearch({
                 spellCheck={false}
                 value={query}
                 onChange={e => onQueryChange(e.target.value)}
-                placeholder="Search a symbol, name or meaning, e.g. ∀, integral, lambda"
+                placeholder="Busque um símbolo, nome ou significado, ex.: ∀, integral, lambda"
                 className="w-full border border-mathua-border bg-mathua-surface px-4 py-2 font-mono text-sm text-mathua-primary placeholder:text-mathua-muted focus:border-mathua-blue focus:outline-none min-h-[44px]"
               />
             </>
@@ -92,8 +92,8 @@ export default function GlossarySearch({
             <MathInput
               value={mathLatex}
               mode="algebra"
-              ariaLabel="Search by math notation"
-              placeholder="Type a symbol, e.g. ∫ or \alpha"
+              ariaLabel="Buscar por notação matemática"
+              placeholder="Digite um símbolo, ex.: ∫ ou \alpha"
               onChange={v => onMathChange(v.latex)}
             />
           )}
@@ -104,7 +104,7 @@ export default function GlossarySearch({
             onClick={onClear}
             className="shrink-0 border border-mathua-border px-4 py-2 font-mono text-xs text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue min-h-[44px]"
           >
-            Clear search and filters
+            Limpar busca e filtros
           </button>
         )}
       </div>
@@ -122,10 +122,10 @@ export default function GlossarySearch({
             aria-hidden="true"
             className={`transition-transform duration-200 motion-reduce:transition-none motion-reduce:transform-none ${tagsOpen ? 'rotate-45' : ''}`}
           />
-          Tags
+          Categorias
         </button>
         {tagsOpen && (
-          <div id="glossary-tags" className="flex flex-wrap gap-2 mt-2" role="group" aria-label="Filter by category">
+          <div id="glossary-tags" className="flex flex-wrap gap-2 mt-2" role="group" aria-label="Filtrar por categoria">
         <button
           type="button"
           onClick={() => onCategoryChange('all')}
@@ -136,7 +136,7 @@ export default function GlossarySearch({
               : 'border-mathua-border text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue'
           }`}
         >
-          All
+          Todas
         </button>
         {GLOSSARY_CATEGORIES.map(c => (
           <button
@@ -160,12 +160,12 @@ export default function GlossarySearch({
 
       <p role="status" aria-live="polite" className="font-mono text-[11px] text-mathua-muted">
         {resultCount === 0
-          ? '0 entries'
+          ? '0 verbetes'
           : resultCount === 1
-            ? '1 entry'
+            ? '1 verbete'
             : rangeEnd - rangeStart + 1 === resultCount
-              ? `${resultCount} entries`
-              : `Showing ${rangeStart}–${rangeEnd} of ${resultCount} entries`}
+              ? `${resultCount} verbetes`
+              : `Mostrando ${rangeStart}–${rangeEnd} de ${resultCount} verbetes`}
       </p>
     </div>
   )

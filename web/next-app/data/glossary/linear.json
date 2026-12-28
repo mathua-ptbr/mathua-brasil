@@ -3,21 +3,21 @@
     "id": "vector-notation",
     "symbol": "v",
     "latex": "\\mathbf{v}",
-    "name": "Vector (linear algebra)",
+    "name": "Vetor (álgebra linear)",
     "aliases": [
-      "vector",
-      "column vector",
-      "bold v",
-      "n-tuple vector",
-      "state vector"
+      "vetor",
+      "vetor coluna",
+      "v em negrito",
+      "vetor n-upla",
+      "vetor de estado"
     ],
     "category": "linear-discrete",
-    "definition": "An ordered list of numbers treated as one object: a point, a direction, or data. Vectors add component-wise and scale by multiplying every component.",
-    "reading": "“vector v”.",
+    "definition": "Uma lista ordenada de números tratada como um único objeto: um ponto, uma direção ou dados. Vetores se somam componente a componente e se multiplicam por um escalar multiplicando cada componente.",
+    "reading": "“vetor v”.",
     "examples": [
       {
         "tex": "\\mathbf{v} = (1, 2, 3)",
-        "explanation": "A three-component vector."
+        "explanation": "Um vetor de três componentes."
       }
     ],
     "relatedSymbols": [
@@ -29,7 +29,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -37,21 +37,21 @@
     "id": "matrix-notation",
     "symbol": "A",
     "latex": "A",
-    "name": "Matrix",
+    "name": "Matriz",
     "aliases": [
-      "matrix",
-      "matrices",
-      "capital A matrix",
-      "array matrix",
-      "linear map matrix"
+      "matriz",
+      "matrizes",
+      "matriz A maiúscula",
+      "matriz arranjo",
+      "matriz de transformação linear"
     ],
     "category": "linear-discrete",
-    "definition": "A rectangular array of numbers that acts on vectors by matrix multiplication. Matrices compose linear transformations: applying B then A is the product AB.",
-    "reading": "“matrix A”.",
+    "definition": "Um arranjo retangular de números que age sobre vetores por meio da multiplicação de matrizes. Matrizes compõem transformações lineares: aplicar B e depois A é o produto AB.",
+    "reading": "“matriz A”.",
     "examples": [
       {
         "tex": "A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}",
-        "explanation": "A two-by-two matrix with rows (1,2) and (3,4)."
+        "explanation": "Uma matriz dois por dois com linhas (1,2) e (3,4)."
       }
     ],
     "relatedSymbols": [
@@ -64,7 +64,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -72,20 +72,20 @@
     "id": "transpose",
     "symbol": "Aᵀ",
     "latex": "A^T",
-    "name": "Matrix transpose",
+    "name": "Transposta de matriz",
     "aliases": [
-      "transpose",
-      "A transpose",
-      "flip matrix",
-      "rows columns swap"
+      "transposta",
+      "A transposta",
+      "matriz transposta",
+      "trocar linhas por colunas"
     ],
     "category": "linear-discrete",
-    "definition": "Flips a matrix across its diagonal: rows become columns. The entry in row i, column j of Aᵀ is the entry in row j, column i of A.",
-    "reading": "“A transpose”.",
+    "definition": "Inverte uma matriz em relação à sua diagonal: as linhas se tornam colunas. A entrada na linha i, coluna j de Aᵀ é a entrada na linha j, coluna i de A.",
+    "reading": "“A transposta”.",
     "examples": [
       {
         "tex": "\\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}^T = \\begin{pmatrix} 1 & 3 \\\\ 2 & 4 \\end{pmatrix}",
-        "explanation": "Rows and columns exchange places."
+        "explanation": "Linhas e colunas trocam de lugar."
       }
     ],
     "relatedSymbols": [
@@ -97,7 +97,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -105,20 +105,20 @@
     "id": "inverse-matrix",
     "symbol": "A⁻¹",
     "latex": "A^{-1}",
-    "name": "Matrix inverse",
+    "name": "Inversa de matriz",
     "aliases": [
-      "inverse matrix",
-      "A inverse",
-      "invertible",
-      "nonsingular"
+      "matriz inversa",
+      "A inversa",
+      "invertível",
+      "não singular"
     ],
     "category": "linear-discrete",
-    "definition": "The matrix that undoes A: AA⁻¹ = A⁻¹A = I. Only square matrices with nonzero determinant have one; others are singular.",
-    "reading": "“A inverse”.",
+    "definition": "A matriz que desfaz A: AA⁻¹ = A⁻¹A = I. Apenas matrizes quadradas com determinante não nulo têm inversa; as demais são singulares.",
+    "reading": "“A inversa”.",
     "examples": [
       {
         "tex": "A\\mathbf{x} = \\mathbf{b} \\Rightarrow \\mathbf{x} = A^{-1}\\mathbf{b}",
-        "explanation": "Solving a linear system by inverting A."
+        "explanation": "Resolver um sistema linear invertendo A."
       }
     ],
     "relatedSymbols": [
@@ -132,7 +132,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -140,20 +140,20 @@
     "id": "determinant",
     "symbol": "det(A)",
     "latex": "\\det(A)",
-    "name": "Determinant",
+    "name": "Determinante",
     "aliases": [
-      "determinant",
+      "determinante",
       "det",
-      "vertical bars matrix",
-      "volume scaling"
+      "barras verticais matriz",
+      "escala de volume"
     ],
     "category": "linear-discrete",
-    "definition": "A single number measuring how a matrix scales volume: zero means the transformation flattens space (no inverse), and the sign records orientation flips.",
-    "reading": "“the determinant of A”.",
+    "definition": "Um único número que mede como uma matriz escala o volume: zero significa que a transformação achata o espaço (sem inversa), e o sinal registra inversões de orientação.",
+    "reading": "“o determinante de A”.",
     "examples": [
       {
         "tex": "\\det\\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix} = ad - bc",
-        "explanation": "The two-by-two determinant formula."
+        "explanation": "A fórmula do determinante dois por dois."
       }
     ],
     "relatedSymbols": [
@@ -166,7 +166,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -174,19 +174,19 @@
     "id": "trace",
     "symbol": "tr(A)",
     "latex": "\\operatorname{tr}(A)",
-    "name": "Matrix trace",
+    "name": "Traço de matriz",
     "aliases": [
-      "trace",
+      "traço",
       "tr",
-      "diagonal sum"
+      "soma da diagonal"
     ],
     "category": "linear-discrete",
-    "definition": "Sums the diagonal entries of a square matrix. The trace equals the sum of the eigenvalues and is unchanged by cyclic reorderings of products.",
-    "reading": "“the trace of A”.",
+    "definition": "Soma as entradas da diagonal de uma matriz quadrada. O traço é igual à soma dos autovalores e não muda com reordenações cíclicas de produtos.",
+    "reading": "“o traço de A”.",
     "examples": [
       {
         "tex": "\\operatorname{tr}\\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix} = 5",
-        "explanation": "One plus four."
+        "explanation": "Um mais quatro."
       }
     ],
     "relatedSymbols": [
@@ -198,7 +198,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -206,21 +206,21 @@
     "id": "rank",
     "symbol": "rank(A)",
     "latex": "\\operatorname{rank}(A)",
-    "name": "Matrix rank",
+    "name": "Posto de matriz",
     "aliases": [
-      "rank",
-      "rank of matrix",
-      "independent rows",
-      "column rank",
-      "full rank"
+      "posto",
+      "posto da matriz",
+      "linhas independentes",
+      "posto coluna",
+      "posto completo"
     ],
     "category": "linear-discrete",
-    "definition": "Counts the independent rows (equivalently, columns) of a matrix: the dimension of its image. Full rank means no redundancy; rank deficiency means some rows repeat information.",
-    "reading": "“the rank of A”.",
+    "definition": "Conta as linhas independentes (equivalentemente, as colunas) de uma matriz: a dimensão de sua imagem. Posto completo significa sem redundância; deficiência de posto significa que algumas linhas repetem informação.",
+    "reading": "“o posto de A”.",
     "examples": [
       {
         "tex": "\\operatorname{rank}\\begin{pmatrix} 1 & 2 \\\\ 2 & 4 \\end{pmatrix} = 1",
-        "explanation": "The second row is twice the first, so one direction survives."
+        "explanation": "A segunda linha é o dobro da primeira, então uma direção sobrevive."
       }
     ],
     "relatedSymbols": [
@@ -232,7 +232,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -240,21 +240,21 @@
     "id": "eigenvalue",
     "symbol": "λ",
     "latex": "\\lambda",
-    "name": "Eigenvalue",
+    "name": "Autovalor",
     "aliases": [
-      "eigenvalue",
-      "lambda eigenvalue",
-      "characteristic value",
-      "spectrum",
+      "autovalor",
+      "lambda autovalor",
+      "valor característico",
+      "espectro",
       "eig"
     ],
     "category": "linear-discrete",
-    "definition": "A scalar λ for which Av = λv for some nonzero vector v: the transformation stretches v by λ without changing its direction. Eigenvalues reveal stability, vibration modes and principal directions.",
-    "reading": "“eigenvalue lambda”.",
+    "definition": "Um escalar λ para o qual Av = λv para algum vetor não nulo v: a transformação estica v por λ sem mudar sua direção. Autovalores revelam estabilidade, modos de vibração e direções principais.",
+    "reading": "“autovalor lambda”.",
     "examples": [
       {
         "tex": "\\det(A - \\lambda I) = 0",
-        "explanation": "The characteristic equation whose roots are the eigenvalues."
+        "explanation": "A equação característica cujas raízes são os autovalores."
       }
     ],
     "relatedSymbols": [
@@ -267,7 +267,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -275,20 +275,20 @@
     "id": "eigenvector",
     "symbol": "v (Av = λv)",
     "latex": "Av = \\lambda v",
-    "name": "Eigenvector",
+    "name": "Autovetor",
     "aliases": [
-      "eigenvector",
-      "characteristic vector",
-      "eigendirection",
-      "invariant direction"
+      "autovetor",
+      "vetor característico",
+      "direção própria",
+      "direção invariante"
     ],
     "category": "linear-discrete",
-    "definition": "A nonzero vector a transformation only stretches: Av = λv. The direction is preserved while the eigenvalue λ sets the scale (possibly flipping or collapsing it).",
-    "reading": "“eigenvector v for eigenvalue lambda”.",
+    "definition": "Um vetor não nulo que uma transformação apenas estica: Av = λv. A direção é preservada enquanto o autovalor λ define a escala (podendo invertê-la ou colapsá-la).",
+    "reading": "“autovetor v para o autovalor lambda”.",
     "examples": [
       {
         "tex": "\\begin{pmatrix} 2 & 0 \\\\ 0 & 3 \\end{pmatrix}\\begin{pmatrix} 1 \\\\ 0 \\end{pmatrix} = 2\\begin{pmatrix} 1 \\\\ 0 \\end{pmatrix}",
-        "explanation": "(1,0) is stretched by 2 along the x-axis."
+        "explanation": "(1,0) é esticado por 2 ao longo do eixo x."
       }
     ],
     "relatedSymbols": [
@@ -300,7 +300,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -308,32 +308,31 @@
     "id": "inner-product",
     "symbol": "⟨u, v⟩",
     "latex": "\\langle u, v \\rangle",
-    "name": "Inner product",
+    "name": "Produto interno",
     "aliases": [
-      "inner product",
-      "angle brackets",
-      "dot product",
-      "scalar product",
+      "produto interno",
+      "colchetes angulares",
+      "produto escalar",
       "braket",
-      "u dot v"
+      "u ponto v"
     ],
     "category": "linear-discrete",
-    "definition": "Generalizes the dot product: a scalar measuring alignment of two vectors. Zero means orthogonal. Lengths, angles and projections all derive from it.",
-    "reading": "“the inner product of u and v”.",
+    "definition": "Generaliza o produto escalar: um escalar que mede o alinhamento de dois vetores. Zero significa ortogonal. Comprimentos, ângulos e projeções derivam dele.",
+    "reading": "“o produto interno de u e v”.",
     "examples": [
       {
         "tex": "\\langle (1, 0), (0, 1) \\rangle = 0",
-        "explanation": "The axes are perpendicular."
+        "explanation": "Os eixos são perpendiculares."
       }
     ],
     "contexts": [
       {
-        "context": "Euclidean vectors",
-        "meaning": "The dot product: sum of component-wise products."
+        "context": "Vetores euclidianos",
+        "meaning": "O produto escalar: soma dos produtos componente a componente."
       },
       {
-        "context": "Functions",
-        "meaning": "Often an integral of the product over a domain."
+        "context": "Funções",
+        "meaning": "Frequentemente uma integral do produto sobre um domínio."
       }
     ],
     "relatedSymbols": [
@@ -346,7 +345,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -354,19 +353,19 @@
     "id": "dot-product-note",
     "symbol": "u · v",
     "latex": "u \\cdot v",
-    "name": "Dot product",
+    "name": "Produto escalar",
     "aliases": [
-      "dot product",
-      "u dot v",
-      "scalar product vectors"
+      "produto escalar",
+      "u ponto v",
+      "produto escalar de vetores"
     ],
     "category": "linear-discrete",
-    "definition": "The Euclidean inner product: multiply matching components and add. It equals |u||v|cos θ, linking algebra to the angle between vectors.",
-    "reading": "“u dot v”.",
+    "definition": "O produto interno euclidiano: multiplique as componentes correspondentes e some. É igual a |u||v|cos θ, ligando a álgebra ao ângulo entre vetores.",
+    "reading": "“u ponto v”.",
     "examples": [
       {
         "tex": "(1, 2) \\cdot (3, 4) = 11",
-        "explanation": "One times three plus two times four."
+        "explanation": "Um vezes três mais dois vezes quatro."
       }
     ],
     "relatedSymbols": [
@@ -378,7 +377,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -386,27 +385,27 @@
     "id": "cross-product",
     "symbol": "u × v",
     "latex": "u \\times v",
-    "name": "Cross product",
+    "name": "Produto vetorial",
     "aliases": [
-      "cross product",
-      "u cross v",
-      "vector product",
-      "right hand rule"
+      "produto vetorial",
+      "u vetorial v",
+      "u cruz v",
+      "regra da mão direita"
     ],
     "category": "linear-discrete",
     "relatedCategories": [
       "geometry-trig"
     ],
-    "definition": "Produces a vector perpendicular to two 3D vectors, with length equal to the parallelogram area they span. Direction follows the right-hand rule; order matters (u × v = −v × u).",
-    "reading": "“u cross v”.",
+    "definition": "Produz um vetor perpendicular a dois vetores do espaço tridimensional, com comprimento igual à área do paralelogramo que eles determinam. A direção segue a regra da mão direita; a ordem importa (u × v = −v × u).",
+    "reading": "“u vetorial v”.",
     "examples": [
       {
         "tex": "(1, 0, 0) \\times (0, 1, 0) = (0, 0, 1)",
-        "explanation": "x cross y gives z."
+        "explanation": "x vetorial y dá z."
       }
     ],
     "commonMistakes": [
-      "Treating × as ordinary multiplication; the result is a vector, not a scalar."
+      "Tratar × como multiplicação comum; o resultado é um vetor, não um escalar."
     ],
     "relatedSymbols": [
       "dot-product-note",
@@ -418,7 +417,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -426,20 +425,20 @@
     "id": "kronecker-delta",
     "symbol": "δᵢⱼ",
     "latex": "\\delta_{ij}",
-    "name": "Kronecker delta",
+    "name": "Delta de Kronecker",
     "aliases": [
-      "kronecker delta",
+      "delta de Kronecker",
       "delta ij",
-      "identity tensor",
-      "discrete delta"
+      "tensor identidade",
+      "delta discreto"
     ],
     "category": "linear-discrete",
-    "definition": "Equals 1 when its indices match and 0 otherwise. It writes the identity matrix compactly and sifts sums to a single term.",
-    "reading": "“kronecker delta i j”.",
+    "definition": "É igual a 1 quando seus índices coincidem e 0 caso contrário. Ele escreve a matriz identidade de forma compacta e reduz somatórios a um único termo.",
+    "reading": "“delta de Kronecker i j”.",
     "examples": [
       {
         "tex": "\\sum_j \\delta_{ij} a_j = a_i",
-        "explanation": "Only the j = i term survives the sum."
+        "explanation": "Apenas o termo j = i sobrevive ao somatório."
       }
     ],
     "relatedSymbols": [
@@ -451,7 +450,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -459,20 +458,20 @@
     "id": "identity-matrix",
     "symbol": "I",
     "latex": "I",
-    "name": "Identity matrix",
+    "name": "Matriz identidade",
     "aliases": [
-      "identity matrix",
-      "I matrix",
-      "unit matrix",
-      "ones diagonal"
+      "matriz identidade",
+      "matriz I",
+      "matriz unidade",
+      "diagonal de uns"
     ],
     "category": "linear-discrete",
-    "definition": "The matrix with ones on the diagonal and zeros elsewhere. Multiplying by I leaves any compatible matrix or vector unchanged.",
-    "reading": "“the identity matrix”.",
+    "definition": "A matriz com uns na diagonal e zeros nas demais posições. Multiplicar por I deixa qualquer matriz ou vetor compatível inalterado.",
+    "reading": "“a matriz identidade”.",
     "examples": [
       {
         "tex": "I = \\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}",
-        "explanation": "The two-by-two identity."
+        "explanation": "A identidade dois por dois."
       }
     ],
     "relatedSymbols": [
@@ -484,7 +483,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -492,21 +491,21 @@
     "id": "permutation",
     "symbol": "P(n, k)",
     "latex": "P(n, k)",
-    "name": "Permutation",
+    "name": "Permutação",
     "aliases": [
-      "permutation",
+      "permutação",
       "P n k",
-      "ordered selection",
-      "arrangements",
+      "seleção ordenada",
+      "arranjo",
       "nPk"
     ],
     "category": "linear-discrete",
-    "definition": "Counts ordered selections of k objects from n: n!/(n−k)!. Order matters here, which distinguishes permutations from combinations.",
-    "reading": "“P of n k” or “permutations of n taken k at a time”.",
+    "definition": "Conta seleções ordenadas de k objetos entre n: n!/(n−k)!. A ordem importa aqui, o que distingue permutações de combinações.",
+    "reading": "“P de n k” ou “permutações de n tomados k a k”.",
     "examples": [
       {
         "tex": "P(5, 2) = 5 \\cdot 4 = 20",
-        "explanation": "Twenty ordered pairs from five objects."
+        "explanation": "Vinte pares ordenados a partir de cinco objetos."
       }
     ],
     "relatedSymbols": [
@@ -518,12 +517,12 @@
       {
         "label": "OpenStax Precalculus 2e",
         "url": "https://openstax.org/details/books/precalculus-2e",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       },
       {
         "label": "NIST Digital Library of Mathematical Functions, ch. 26",
         "url": "https://dlmf.nist.gov/26",
-        "license": "NIST DLMF; see site for citing guidance; consulted, original wording"
+        "license": "NIST DLMF; ver orientações de citação no site; consultado, redação original"
       }
     ]
   },
@@ -531,24 +530,25 @@
     "id": "combination",
     "symbol": "C(n, k)",
     "latex": "C(n, k)",
-    "name": "Combination",
+    "name": "Combinação",
     "aliases": [
-      "combination",
+      "combinação",
       "C n k",
-      "unordered selection",
+      "seleção não ordenada",
       "nCk",
-      "choose notation C"
+      "notação de escolha C",
+      "combinação simples"
     ],
     "category": "linear-discrete",
     "relatedCategories": [
       "probability"
     ],
-    "definition": "Counts unordered selections of k objects from n, equal to the binomial coefficient. Same count as C(n,k); the C-notation is common in probability texts.",
-    "reading": "“C of n k” or “n choose k”.",
+    "definition": "Conta as seleções não ordenadas de k objetos entre n, igual ao coeficiente binomial. Mesma contagem que C(n,k); a notação C é comum em textos de probabilidade.",
+    "reading": "“C de n k” ou “n escolhe k”.",
     "examples": [
       {
         "tex": "C(5, 2) = 10",
-        "explanation": "Ten unordered pairs from five objects."
+        "explanation": "Dez pares não ordenados a partir de cinco objetos."
       }
     ],
     "relatedSymbols": [
@@ -560,7 +560,7 @@
       {
         "label": "OpenStax Precalculus 2e",
         "url": "https://openstax.org/details/books/precalculus-2e",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -568,22 +568,22 @@
     "id": "graph-notation",
     "symbol": "G = (V, E)",
     "latex": "G = (V, E)",
-    "name": "Graph (vertices and edges)",
+    "name": "Grafo (vértices e arestas)",
     "aliases": [
-      "graph",
-      "vertices edges",
+      "grafo",
+      "vértices e arestas",
       "G V E",
-      "network graph",
-      "tree graph",
-      "path graph"
+      "grafo de rede",
+      "grafo em árvore",
+      "grafo caminho"
     ],
     "category": "linear-discrete",
-    "definition": "A graph G pairs a vertex set V with an edge set E of vertex pairs. Paths, cycles and trees are all special graphs; edges may carry direction or weights.",
-    "reading": "“G equals V E: vertices and edges”.",
+    "definition": "Um grafo G associa um conjunto de vértices V a um conjunto de arestas E formado por pares de vértices. Caminhos, ciclos e árvores são grafos especiais; as arestas podem ter direção ou pesos.",
+    "reading": "“G igual a V E: vértices e arestas”.",
     "examples": [
       {
         "tex": "V = \\{a, b\\},\\; E = \\{\\{a, b\\}\\}",
-        "explanation": "Two vertices joined by one edge."
+        "explanation": "Dois vértices ligados por uma aresta."
       }
     ],
     "relatedSymbols": [
@@ -595,7 +595,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -603,29 +603,29 @@
     "id": "mod-arithmetic",
     "symbol": "a mod n",
     "latex": "a \\bmod n",
-    "name": "Modular arithmetic",
+    "name": "Aritmética modular",
     "aliases": [
       "mod",
-      "modulo",
-      "modular arithmetic",
-      "clock arithmetic",
-      "remainder mod",
+      "módulo",
+      "aritmética modular",
+      "aritmética do relógio",
+      "resto mod",
       "Z n Z"
     ],
     "category": "linear-discrete",
     "relatedCategories": [
       "advanced"
     ],
-    "definition": "Arithmetic on remainders after division by n: numbers differing by a multiple of n are treated as equal. Powers, sums and products all reduce mod n.",
-    "reading": "“a mod n”.",
+    "definition": "Aritmética sobre os restos da divisão por n: números que diferem por um múltiplo de n são considerados iguais. Potências, somas e produtos são todos reduzidos módulo n.",
+    "reading": "“a módulo n”.",
     "examples": [
       {
         "tex": "17 \\bmod 5 = 2",
-        "explanation": "Seventeen leaves remainder 2 on division by 5."
+        "explanation": "Dezessete deixa resto 2 na divisão por 5."
       },
       {
         "tex": "(7 + 8) \\bmod 10 = 5",
-        "explanation": "Add, then keep the remainder."
+        "explanation": "Some e depois mantenha o resto."
       }
     ],
     "relatedSymbols": [
@@ -638,12 +638,12 @@
       {
         "label": "NIST Digital Library of Mathematical Functions, ch. 27",
         "url": "https://dlmf.nist.gov/27",
-        "license": "NIST DLMF; see site for citing guidance; consulted, original wording"
+        "license": "NIST DLMF; ver orientações de citação no site; consultado, redação original"
       },
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -651,28 +651,30 @@
     "id": "floor-ceiling",
     "symbol": "⌊x⌋ ⌈x⌉",
     "latex": "\\lfloor x \\rfloor, \\lceil x \\rceil",
-    "name": "Floor and ceiling",
+    "name": "Função piso e função teto",
     "aliases": [
-      "floor",
-      "ceiling",
-      "greatest integer",
-      "round down",
-      "round up"
+      "piso",
+      "teto",
+      "maior inteiro",
+      "arredondar para baixo",
+      "arredondar para cima",
+      "função piso",
+      "função teto"
     ],
     "category": "linear-discrete",
     "relatedCategories": [
       "arithmetic"
     ],
-    "definition": "Floor rounds down to the nearest integer at or below x; ceiling rounds up to the nearest integer at or above x. Brackets point down for floor, up for ceiling.",
-    "reading": "“floor of x” and “ceiling of x”.",
+    "definition": "A função piso arredonda para baixo até o inteiro mais próximo menor ou igual a x; a função teto arredonda para cima até o inteiro mais próximo maior ou igual a x. Os colchetes apontam para baixo no piso e para cima no teto.",
+    "reading": "“piso de x” e “teto de x”.",
     "examples": [
       {
-        "tex": "\\lfloor 3.7 \\rfloor = 3",
-        "explanation": "Round down to 3."
+        "tex": "\\lfloor 3{,}7 \\rfloor = 3",
+        "explanation": "Arredonda para baixo até 3."
       },
       {
-        "tex": "\\lceil 3.2 \\rceil = 4",
-        "explanation": "Round up to 4."
+        "tex": "\\lceil 3{,}2 \\rceil = 4",
+        "explanation": "Arredonda para cima até 4."
       }
     ],
     "relatedSymbols": [
@@ -684,7 +686,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -692,21 +694,22 @@
     "id": "linear-span",
     "symbol": "Span{…}",
     "latex": "\\operatorname{Span}",
-    "name": "Linear span",
+    "name": "Espaço gerado (span)",
     "aliases": [
       "span",
-      "spanning set",
-      "linear combinations",
-      "generate a space",
-      "span vectors"
+      "espaço gerado",
+      "conjunto gerador",
+      "combinações lineares",
+      "gerar um espaço",
+      "gerado por vetores"
     ],
     "category": "linear-discrete",
-    "definition": "All vectors obtainable by combining the given ones with scalar weights. A set of vectors spans a space when every vector there is such a combination.",
-    "reading": "“the span of the vectors”.",
+    "definition": "Todos os vetores obtidos combinando os vetores dados com pesos escalares. Um conjunto de vetores gera um espaço quando todo vetor desse espaço é uma combinação desse tipo.",
+    "reading": "“o espaço gerado pelos vetores”.",
     "examples": [
       {
         "tex": "\\operatorname{Span}\\{(1,0), (0,1)\\} = \\mathbb{R}^2",
-        "explanation": "Weighted combinations a·(1,0) + b·(0,1) reach every point (a, b)."
+        "explanation": "As combinações ponderadas a·(1,0) + b·(0,1) alcançam todo ponto (a, b)."
       }
     ],
     "relatedSymbols": [
@@ -719,7 +722,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -727,22 +730,22 @@
     "id": "null-space-kernel",
     "symbol": "ker(T)",
     "latex": "\\ker(T)",
-    "name": "Kernel (null space)",
+    "name": "Núcleo (espaço nulo)",
     "aliases": [
+      "núcleo",
+      "espaço nulo",
       "kernel",
-      "null space",
-      "nullspace",
       "ker",
-      "kernel of a matrix",
-      "nullity"
+      "núcleo de uma matriz",
+      "nulidade"
     ],
     "category": "linear-discrete",
-    "definition": "All inputs a linear map sends to zero. Its dimension (the nullity) plus the rank equals the number of columns: the rank–nullity theorem.",
-    "reading": "“the kernel of T”.",
+    "definition": "Todos os vetores de entrada que uma transformação linear leva em zero. Sua dimensão (a nulidade) somada ao posto é igual ao número de colunas: o teorema do posto e da nulidade.",
+    "reading": "“o núcleo de T”.",
     "examples": [
       {
         "tex": "\\ker\\begin{pmatrix} 1 & 2 \\\\ 2 & 4 \\end{pmatrix} = \\operatorname{Span}\\{(-2, 1)\\}",
-        "explanation": "Both rows dot (−2, 1) to zero: −2 + 2 = 0."
+        "explanation": "Ambas as linhas dão produto escalar zero com (−2, 1): −2 + 2 = 0."
       }
     ],
     "relatedSymbols": [
@@ -755,7 +758,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -763,24 +766,24 @@
     "id": "orthogonal-matrix",
     "symbol": "QᵀQ = I",
     "latex": "Q^TQ = I",
-    "name": "Orthogonal matrix",
+    "name": "Matriz ortogonal",
     "aliases": [
-      "orthogonal matrix",
-      "rotation matrix",
-      "orthonormal columns",
-      "Q transpose Q",
-      "isometry matrix"
+      "matriz ortogonal",
+      "matriz de rotação",
+      "colunas ortonormais",
+      "Q transposta Q",
+      "matriz de isometria"
     ],
     "category": "linear-discrete",
     "relatedCategories": [
       "geometry-trig"
     ],
-    "definition": "A square matrix with orthonormal columns: QᵀQ = I, so Q⁻¹ = Qᵀ and lengths and angles are preserved. Rotations and reflections are the geometric examples.",
-    "reading": "“Q transpose Q equals I”.",
+    "definition": "Uma matriz quadrada com colunas ortonormais: QᵀQ = I, logo Q⁻¹ = Qᵀ e comprimentos e ângulos são preservados. Rotações e reflexões são os exemplos geométricos.",
+    "reading": "“Q transposta Q igual a I”.",
     "examples": [
       {
         "tex": "\\begin{pmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{pmatrix}^T\\begin{pmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{pmatrix} = I",
-        "explanation": "The rotation columns are unit vectors at right angles, so the product is the identity."
+        "explanation": "As colunas da rotação são vetores unitários em ângulos retos, então o produto é a identidade."
       }
     ],
     "relatedSymbols": [
@@ -794,7 +797,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -802,21 +805,21 @@
     "id": "generating-function",
     "symbol": "G(x)",
     "latex": "G(x)",
-    "name": "Generating function",
+    "name": "Função geradora",
     "aliases": [
-      "generating function",
-      "ordinary generating function",
-      "EGF",
-      "power series combinatorics",
-      "sequence encoder"
+      "função geradora",
+      "função geradora ordinária",
+      "FGO",
+      "combinatória com séries de potências",
+      "codificadora de sequências"
     ],
     "category": "linear-discrete",
-    "definition": "Encodes a whole sequence as the coefficients of a power series: G(x) = a₀ + a₁x + a₂x² + …. Recurrences become algebra on G, and extracting coefficients solves counting problems.",
-    "reading": "“the generating function”.",
+    "definition": "Codifica uma sequência inteira como os coeficientes de uma série de potências: G(x) = a₀ + a₁x + a₂x² + …. Recorrências viram álgebra sobre G, e extrair coeficientes resolve problemas de contagem.",
+    "reading": "“a função geradora”.",
     "examples": [
       {
         "tex": "F(x) = \\frac{x}{1 - x - x^2}",
-        "explanation": "For F₀ = 0, F₁ = 1: expanding gives x + x² + 2x³ + 3x⁴ + 5x⁵, the Fibonacci numbers."
+        "explanation": "Para F₀ = 0, F₁ = 1: expandindo obtém-se x + x² + 2x³ + 3x⁴ + 5x⁵, os números de Fibonacci."
       }
     ],
     "relatedSymbols": [
@@ -829,12 +832,12 @@
       {
         "label": "UCSD Combinatorics text, ch.10 (Bender)",
         "url": "https://mathweb.ucsd.edu/~ebender/CombText/ch-10.pdf",
-        "license": "Author/university course notes; consulted as reference, original wording, no text reused"
+        "license": "Notas de aula de autor/universidade; consultado como referência, redação original, sem reutilização de texto"
       },
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -842,20 +845,20 @@
     "id": "pigeonhole-principle",
     "symbol": "m+1 → m",
     "latex": "m+1 \\to m",
-    "name": "Pigeonhole principle",
+    "name": "Princípio da casa dos pombos",
     "aliases": [
-      "pigeonhole principle",
-      "dirichlet principle",
-      "box principle",
-      "pigeons and holes"
+      "princípio da casa dos pombos",
+      "princípio de Dirichlet",
+      "princípio das caixas",
+      "pombos e casas"
     ],
     "category": "linear-discrete",
-    "definition": "Putting more items than containers forces sharing: with m+1 items in m boxes, some box holds at least two. Simple to state, surprisingly powerful for existence proofs.",
-    "reading": "“by pigeonhole”.",
+    "definition": "Colocar mais itens do que recipientes força compartilhamento: com m+1 itens em m caixas, alguma caixa contém pelo menos dois. Simples de enunciar, surpreendentemente poderoso para provas de existência.",
+    "reading": "“pelo princípio da casa dos pombos”.",
     "examples": [
       {
-        "tex": "13 \\text{ people } \\Rightarrow \\text{ shared birth month}",
-        "explanation": "Thirteen people and twelve months force two into one month."
+        "tex": "13 \\text{ pessoas } \\Rightarrow \\text{ mês de nascimento compartilhado}",
+        "explanation": "Treze pessoas e doze meses forçam duas no mesmo mês."
       }
     ],
     "relatedSymbols": [
@@ -868,7 +871,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -876,23 +879,23 @@
     "id": "binomial-theorem",
     "symbol": "(a+b)ⁿ",
     "latex": "(a + b)^n",
-    "name": "Binomial theorem",
+    "name": "Teorema binomial",
     "aliases": [
-      "binomial theorem",
-      "binomial expansion",
-      "a plus b to the n",
-      "pascal triangle"
+      "teorema binomial",
+      "expansão binomial",
+      "a mais b elevado a n",
+      "triângulo de Pascal"
     ],
     "category": "linear-discrete",
     "relatedCategories": [
       "algebra"
     ],
-    "definition": "Expands powers of a sum with binomial coefficients: (a+b)ⁿ = Σ C(n,k) aⁿ⁻ᵏbᵏ. Each term chooses which factors contribute b.",
-    "reading": "“a plus b to the n”.",
+    "definition": "Expande potências de uma soma com coeficientes binomiais: (a+b)ⁿ = Σ C(n,k) aⁿ⁻ᵏbᵏ. Cada termo escolhe quais fatores contribuem com b.",
+    "reading": "“a mais b elevado a n”.",
     "examples": [
       {
         "tex": "(x + 1)^2 = x^2 + 2x + 1",
-        "explanation": "Coefficients 1, 2, 1 count the ways to choose zero, one, or two ones."
+        "explanation": "Os coeficientes 1, 2, 1 contam as maneiras de escolher zero, um ou dois uns."
       }
     ],
     "relatedSymbols": [
@@ -905,7 +908,7 @@
       {
         "label": "OpenStax Precalculus 2e",
         "url": "https://openstax.org/details/books/precalculus-2e",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -913,22 +916,22 @@
     "id": "basis-dimension",
     "symbol": "dim(V)",
     "latex": "\\dim(V)",
-    "name": "Basis and dimension",
+    "name": "Base e dimensão",
     "aliases": [
-      "basis",
-      "dimension",
+      "base",
+      "dimensão",
       "dim V",
-      "standard basis",
-      "coordinates",
-      "finite dimensional"
+      "base canônica",
+      "coordenadas",
+      "dimensão finita"
     ],
     "category": "linear-discrete",
-    "definition": "A basis is a minimal spanning set: independent vectors from which every vector is uniquely combined. Its size is the dimension, an invariant of the space, not of the choice.",
-    "reading": "“the dimension of V”.",
+    "definition": "Uma base é um conjunto gerador minimal: vetores independentes a partir dos quais todo vetor é combinado de forma única. Seu tamanho é a dimensão, um invariante do espaço, não da escolha.",
+    "reading": "“a dimensão de V”.",
     "examples": [
       {
         "tex": "\\dim(\\mathbb{R}^3) = 3",
-        "explanation": "The three unit vectors e₁, e₂, e₃ form one basis; every basis has three vectors."
+        "explanation": "Os três vetores unitários e₁, e₂, e₃ formam uma base; toda base tem três vetores."
       }
     ],
     "relatedSymbols": [
@@ -941,7 +944,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -949,21 +952,21 @@
     "id": "linear-independence",
     "symbol": "c₁v₁ + … = 0",
     "latex": "c_1v_1 + \\cdots = 0",
-    "name": "Linear independence",
+    "name": "Independência linear",
     "aliases": [
-      "linearly independent",
-      "linear dependence",
-      "independent vectors",
-      "trivial combination",
-      "redundant vector"
+      "linearmente independentes",
+      "dependência linear",
+      "vetores independentes",
+      "combinação trivial",
+      "vetor redundante"
     ],
     "category": "linear-discrete",
-    "definition": "Vectors are independent when only the all-zero combination gives zero: none is redundant. A dependent set contains a vector already spanned by the rest.",
-    "reading": "“linearly independent”.",
+    "definition": "Vetores são independentes quando apenas a combinação toda nula dá zero: nenhum é redundante. Um conjunto dependente contém um vetor já gerado pelos demais.",
+    "reading": "“linearmente independentes”.",
     "examples": [
       {
         "tex": "c_1(1, 2) + c_2(2, 4) = 0 \\Rightarrow c_1 = -2c_2",
-        "explanation": "Nonzero solutions exist (e.g. c₁ = 2, c₂ = −1), so the pair is dependent."
+        "explanation": "Existem soluções não nulas (por exemplo, c₁ = 2, c₂ = −1), então o par é dependente."
       }
     ],
     "relatedSymbols": [
@@ -976,7 +979,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -984,21 +987,21 @@
     "id": "diagonalization",
     "symbol": "A = PDP⁻¹",
     "latex": "A = PDP^{-1}",
-    "name": "Diagonalization",
+    "name": "Diagonalização",
     "aliases": [
-      "diagonalization",
-      "diagonalizable",
-      "PDP inverse",
-      "eigenbasis",
-      "similar to diagonal"
+      "diagonalização",
+      "diagonalizável",
+      "PDP inversa",
+      "base de autovetores",
+      "semelhante a uma diagonal"
     ],
     "category": "linear-discrete",
-    "definition": "Writing A = PDP⁻¹ with D diagonal: in the eigenvector basis, the map is pure scaling. Possible exactly when eigenvectors span the space; distinct eigenvalues always suffice.",
-    "reading": "“A equals P D P inverse”.",
+    "definition": "Escrever A = PDP⁻¹ com D diagonal: na base de autovetores, a transformação é puro escalonamento. É possível exatamente quando os autovetores geram o espaço; autovalores distintos sempre bastam.",
+    "reading": "“A igual a P D P inversa”.",
     "examples": [
       {
         "tex": "\\begin{pmatrix} 2 & 0 \\\\ 0 & 3 \\end{pmatrix}",
-        "explanation": "Already diagonal: eigenvalues 2 and 3 act along the axes."
+        "explanation": "Já diagonal: os autovalores 2 e 3 atuam ao longo dos eixos."
       }
     ],
     "relatedSymbols": [
@@ -1012,7 +1015,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   }

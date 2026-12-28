@@ -3,21 +3,21 @@
     "id": "element-of",
     "symbol": "∈",
     "latex": "\\in",
-    "name": "Element of",
+    "name": "Pertence a",
     "aliases": [
-      "element of",
-      "in",
-      "member",
-      "belongs to",
-      "epsilon membership"
+      "pertence a",
+      "é elemento de",
+      "membro de",
+      "está em",
+      "pertence"
     ],
     "category": "logic-sets",
-    "definition": "States that an object belongs to a set. x ∈ A means x is one of the members of A.",
-    "reading": "“x is an element of A”.",
+    "definition": "Afirma que um objeto pertence a um conjunto. x ∈ A significa que x é um dos elementos de A.",
+    "reading": "“x pertence a A”.",
     "examples": [
       {
         "tex": "3 \\in \\{1, 2, 3\\}",
-        "explanation": "Three is a member of the set containing 1, 2 and 3."
+        "explanation": "Três é um elemento do conjunto formado por 1, 2 e 3."
       }
     ],
     "relatedSymbols": [
@@ -29,12 +29,12 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       },
       {
         "label": "Unicode Mathematical Operators code chart",
         "url": "https://www.unicode.org/charts/PDF/U2200.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       }
     ]
   },
@@ -42,20 +42,20 @@
     "id": "not-element",
     "symbol": "∉",
     "latex": "\\notin",
-    "name": "Not an element of",
+    "name": "Não pertence a",
     "aliases": [
-      "not element",
-      "not in",
-      "not member",
-      "notin"
+      "não pertence a",
+      "não é elemento de",
+      "não está em",
+      "não é membro de"
     ],
     "category": "logic-sets",
-    "definition": "States that an object is not a member of a set. It negates ∈.",
-    "reading": "“x is not an element of A”.",
+    "definition": "Afirma que um objeto não é membro de um conjunto. É a negação de ∈.",
+    "reading": "“x não pertence a A”.",
     "examples": [
       {
         "tex": "4 \\notin \\{1, 2, 3\\}",
-        "explanation": "Four is absent from the set."
+        "explanation": "Quatro não está no conjunto."
       }
     ],
     "relatedSymbols": [
@@ -67,12 +67,12 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       },
       {
         "label": "Unicode Mathematical Operators code chart",
         "url": "https://www.unicode.org/charts/PDF/U2200.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       }
     ]
   },
@@ -80,23 +80,24 @@
     "id": "subset",
     "symbol": "⊂",
     "latex": "\\subset",
-    "name": "Proper subset",
+    "name": "Subconjunto próprio",
     "aliases": [
-      "subset",
-      "proper subset",
-      "contained in"
+      "subconjunto",
+      "subconjunto próprio",
+      "contido em",
+      "está contido em"
     ],
     "category": "logic-sets",
-    "definition": "States that every member of one set is a member of another, and the two sets differ. Convention varies: some authors let ⊂ include equality, so check the local definition.",
-    "reading": "“A is a proper subset of B”.",
+    "definition": "Afirma que todo elemento de um conjunto é elemento de outro, e que os dois conjuntos são diferentes. A convenção varia: alguns autores usam ⊂ incluindo a igualdade, então verifique a definição adotada no texto.",
+    "reading": "“A é um subconjunto próprio de B”.",
     "examples": [
       {
         "tex": "\\{1, 2\\} \\subset \\{1, 2, 3\\}",
-        "explanation": "Both members sit inside the larger set, which has more."
+        "explanation": "Ambos os elementos estão dentro do conjunto maior, que tem mais elementos."
       }
     ],
     "commonMistakes": [
-      "Assuming ⊂ always excludes equality; some texts use it for ⊆."
+      "Supor que ⊂ sempre exclui a igualdade; alguns textos usam ⊂ com o sentido de ⊆."
     ],
     "relatedSymbols": [
       "subset-equal",
@@ -107,12 +108,12 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       },
       {
         "label": "Unicode Mathematical Operators code chart",
         "url": "https://www.unicode.org/charts/PDF/U2200.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       }
     ]
   },
@@ -120,20 +121,20 @@
     "id": "subset-equal",
     "symbol": "⊆",
     "latex": "\\subseteq",
-    "name": "Subset or equal",
+    "name": "Subconjunto ou igual",
     "aliases": [
-      "subset equal",
-      "subseteq",
-      "contained in or equal",
-      "subsumed"
+      "subconjunto ou igual",
+      "subconjunto",
+      "contido ou igual",
+      "está contido ou é igual"
     ],
     "category": "logic-sets",
-    "definition": "States that every member of one set lies in another, allowing the sets to be equal. Every set is a subset of itself under ⊆.",
-    "reading": "“A is a subset of B”.",
+    "definition": "Afirma que todo elemento de um conjunto está em outro, permitindo que os conjuntos sejam iguais. Todo conjunto é subconjunto de si mesmo com ⊆.",
+    "reading": "“A é um subconjunto de B”.",
     "examples": [
       {
         "tex": "\\{1, 2\\} \\subseteq \\{1, 2\\}",
-        "explanation": "A set is always a subset of itself."
+        "explanation": "Um conjunto é sempre subconjunto de si mesmo."
       }
     ],
     "relatedSymbols": [
@@ -145,12 +146,12 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       },
       {
         "label": "Unicode Mathematical Operators code chart",
         "url": "https://www.unicode.org/charts/PDF/U2200.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       }
     ]
   },
@@ -158,19 +159,20 @@
     "id": "superset",
     "symbol": "⊃",
     "latex": "\\supset",
-    "name": "Proper superset",
+    "name": "Superconjunto próprio",
     "aliases": [
-      "superset",
-      "proper superset",
-      "contains"
+      "superconjunto",
+      "superconjunto próprio",
+      "contém",
+      "contém propriamente"
     ],
     "category": "logic-sets",
-    "definition": "The mirror of proper subset: A ⊃ B means A contains everything in B and strictly more.",
-    "reading": "“A is a proper superset of B”.",
+    "definition": "É o espelho do subconjunto próprio: A ⊃ B significa que A contém tudo o que está em B e estritamente mais.",
+    "reading": "“A é um superconjunto próprio de B”.",
     "examples": [
       {
         "tex": "\\{1, 2, 3\\} \\supset \\{1, 2\\}",
-        "explanation": "The larger set contains the smaller and more."
+        "explanation": "O conjunto maior contém o menor e mais elementos."
       }
     ],
     "relatedSymbols": [
@@ -182,12 +184,12 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       },
       {
         "label": "Unicode Mathematical Operators code chart",
         "url": "https://www.unicode.org/charts/PDF/U2200.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       }
     ]
   },
@@ -195,19 +197,20 @@
     "id": "superset-equal",
     "symbol": "⊇",
     "latex": "\\supseteq",
-    "name": "Superset or equal",
+    "name": "Superconjunto ou igual",
     "aliases": [
-      "superset equal",
-      "supseteq",
-      "contains or equal"
+      "superconjunto ou igual",
+      "superconjunto",
+      "contém ou é igual",
+      "contém ou igual"
     ],
     "category": "logic-sets",
-    "definition": "The mirror of ⊆: every member of the right set lies in the left set, with equality allowed.",
-    "reading": "“A is a superset of B”.",
+    "definition": "É o espelho de ⊆: todo elemento do conjunto da direita está no conjunto da esquerda, permitindo a igualdade.",
+    "reading": "“A é um superconjunto de B”.",
     "examples": [
       {
         "tex": "\\mathbb{R} \\supseteq \\mathbb{Q}",
-        "explanation": "Every rational number is real."
+        "explanation": "Todo número racional é real."
       }
     ],
     "relatedSymbols": [
@@ -219,12 +222,12 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       },
       {
         "label": "Unicode Mathematical Operators code chart",
         "url": "https://www.unicode.org/charts/PDF/U2200.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       }
     ]
   },
@@ -232,20 +235,20 @@
     "id": "union",
     "symbol": "∪",
     "latex": "\\cup",
-    "name": "Union",
+    "name": "União",
     "aliases": [
-      "union",
-      "cup",
-      "or set",
-      "join sets"
+      "união",
+      "união de conjuntos",
+      "reunião",
+      "ou"
     ],
     "category": "logic-sets",
-    "definition": "Collects everything in either set. An element belongs to A ∪ B when it belongs to A, to B, or to both.",
-    "reading": "“A union B”.",
+    "definition": "Reúne tudo o que está em qualquer um dos conjuntos. Um elemento pertence a A ∪ B quando pertence a A, a B, ou a ambos.",
+    "reading": "“A união B”.",
     "examples": [
       {
         "tex": "\\{1, 2\\} \\cup \\{2, 3\\} = \\{1, 2, 3\\}",
-        "explanation": "Shared members appear once; sets have no duplicates."
+        "explanation": "Elementos comuns aparecem uma única vez; conjuntos não têm repetições."
       }
     ],
     "relatedSymbols": [
@@ -257,12 +260,12 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       },
       {
         "label": "Unicode Mathematical Operators code chart",
         "url": "https://www.unicode.org/charts/PDF/U2200.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       }
     ]
   },
@@ -270,20 +273,20 @@
     "id": "intersection",
     "symbol": "∩",
     "latex": "\\cap",
-    "name": "Intersection",
+    "name": "Interseção",
     "aliases": [
-      "intersection",
-      "cap",
-      "and set",
-      "common elements"
+      "interseção",
+      "intersecção",
+      "elementos comuns",
+      "e"
     ],
     "category": "logic-sets",
-    "definition": "Keeps only what the sets share. An element belongs to A ∩ B when it belongs to both A and B.",
-    "reading": "“A intersect B”.",
+    "definition": "Mantém apenas o que os conjuntos têm em comum. Um elemento pertence a A ∩ B quando pertence a A e a B ao mesmo tempo.",
+    "reading": "“A interseção B”.",
     "examples": [
       {
         "tex": "\\{1, 2\\} \\cap \\{2, 3\\} = \\{2\\}",
-        "explanation": "Only 2 sits in both sets."
+        "explanation": "Apenas o 2 está nos dois conjuntos."
       }
     ],
     "relatedSymbols": [
@@ -295,12 +298,12 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       },
       {
         "label": "Unicode Mathematical Operators code chart",
         "url": "https://www.unicode.org/charts/PDF/U2200.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       }
     ]
   },
@@ -308,21 +311,20 @@
     "id": "set-difference",
     "symbol": "∖",
     "latex": "\\setminus",
-    "name": "Set difference",
+    "name": "Diferença de conjuntos",
     "aliases": [
-      "set difference",
-      "setminus",
-      "minus set",
-      "relative complement",
-      "backslash set"
+      "diferença de conjuntos",
+      "menos",
+      "complemento relativo",
+      "A menos B"
     ],
     "category": "logic-sets",
-    "definition": "Keeps the members of A that are absent from B. Unlike subtraction of numbers, order matters: A ∖ B usually differs from B ∖ A.",
-    "reading": "“A minus B”.",
+    "definition": "Mantém os elementos de A que não estão em B. Diferentemente da subtração de números, a ordem importa: A ∖ B geralmente é diferente de B ∖ A.",
+    "reading": "“A menos B”.",
     "examples": [
       {
         "tex": "\\{1, 2, 3\\} \\setminus \\{2\\} = \\{1, 3\\}",
-        "explanation": "Remove 2 from the set."
+        "explanation": "Remova o 2 do conjunto."
       }
     ],
     "relatedSymbols": [
@@ -335,12 +337,12 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       },
       {
         "label": "Unicode Mathematical Operators code chart",
         "url": "https://www.unicode.org/charts/PDF/U2200.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       }
     ]
   },
@@ -348,20 +350,20 @@
     "id": "complement",
     "symbol": "Aᶜ",
     "latex": "A^c",
-    "name": "Set complement",
+    "name": "Complemento de um conjunto",
     "aliases": [
-      "complement",
-      "A complement",
-      "not A set",
-      "A prime set"
+      "complemento",
+      "complementar",
+      "complemento de A",
+      "não A"
     ],
     "category": "logic-sets",
-    "definition": "Collects everything outside A but inside the understood universal set. The complement depends on that universe, which must be clear from context.",
-    "reading": "“A complement”.",
+    "definition": "Reúne tudo o que está fora de A, mas dentro do conjunto universo considerado. O complemento depende desse universo, que deve estar claro no contexto.",
+    "reading": "“complemento de A”.",
     "examples": [
       {
         "tex": "U = \\{1, 2, 3\\},\\quad \\{1\\}^c = \\{2, 3\\}",
-        "explanation": "Within the universe U, the complement of {1} is {2, 3}."
+        "explanation": "Dentro do universo U, o complemento de {1} é {2, 3}."
       }
     ],
     "relatedSymbols": [
@@ -373,7 +375,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -381,24 +383,24 @@
     "id": "empty-set",
     "symbol": "∅",
     "latex": "\\emptyset",
-    "name": "Empty set",
+    "name": "Conjunto vazio",
     "aliases": [
-      "empty set",
-      "null set",
-      "void set",
-      "phi set"
+      "conjunto vazio",
+      "vazio",
+      "conjunto nulo",
+      "phi"
     ],
     "category": "logic-sets",
-    "definition": "The unique set with no members. It is a subset of every set, and it differs from zero, from nothing, and from a set containing the empty set.",
-    "reading": "“the empty set”.",
+    "definition": "O único conjunto sem elementos. É subconjunto de todo conjunto e é diferente de zero, de nada e de um conjunto que contém o conjunto vazio.",
+    "reading": "“o conjunto vazio”.",
     "examples": [
       {
         "tex": "A \\cap A^c = \\emptyset",
-        "explanation": "Nothing is both inside and outside A."
+        "explanation": "Nada está ao mesmo tempo dentro e fora de A."
       }
     ],
     "commonMistakes": [
-      "Writing {∅} for the empty set; that is a set containing one member."
+      "Escrever {∅} para o conjunto vazio; isso é um conjunto com um elemento."
     ],
     "relatedSymbols": [
       "subset-equal",
@@ -409,12 +411,12 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       },
       {
         "label": "Unicode Mathematical Operators code chart",
         "url": "https://www.unicode.org/charts/PDF/U2200.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       }
     ]
   },
@@ -422,20 +424,20 @@
     "id": "power-set",
     "symbol": "℘(A)",
     "latex": "\\wp(A)",
-    "name": "Power set",
+    "name": "Conjunto das partes",
     "aliases": [
-      "power set",
-      "weierstrass p",
-      "set of subsets",
+      "conjunto das partes",
+      "conjunto potência",
+      "conjunto de todos os subconjuntos",
       "P(A)"
     ],
     "category": "logic-sets",
-    "definition": "The set of all subsets of A. A set with n members has 2ⁿ subsets, including the empty set and itself.",
-    "reading": "“the power set of A”.",
+    "definition": "O conjunto de todos os subconjuntos de A. Um conjunto com n elementos tem 2ⁿ subconjuntos, incluindo o conjunto vazio e ele mesmo.",
+    "reading": "“o conjunto das partes de A”.",
     "examples": [
       {
         "tex": "\\wp(\\{1, 2\\}) = \\{\\emptyset, \\{1\\}, \\{2\\}, \\{1, 2\\}\\}",
-        "explanation": "All four subsets of a two-element set."
+        "explanation": "Todos os quatro subconjuntos de um conjunto com dois elementos."
       }
     ],
     "relatedSymbols": [
@@ -447,7 +449,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -455,21 +457,21 @@
     "id": "set-builder",
     "symbol": "{ x | … }",
     "latex": "\\{ x \\mid \\dots \\}",
-    "name": "Set-builder notation",
+    "name": "Notação de construção de conjuntos",
     "aliases": [
-      "set builder",
-      "such that",
-      "vertical bar set",
-      "colon set",
-      "roster vs rule"
+      "notação de construção",
+      "tal que",
+      "notação de conjunto por compreensão",
+      "barra vertical",
+      "dois-pontos"
     ],
     "category": "logic-sets",
-    "definition": "Defines a set by a rule instead of listing members: the set of all x satisfying the stated condition. The bar (or a colon) reads as “such that”.",
-    "reading": "“the set of all x such that…”.",
+    "definition": "Define um conjunto por uma regra em vez de listar seus elementos: o conjunto de todos os x que satisfazem a condição indicada. A barra (ou os dois-pontos) lê-se como “tal que”.",
+    "reading": "“o conjunto de todos os x tais que…”.",
     "examples": [
       {
         "tex": "\\{x \\mid x > 0\\}",
-        "explanation": "All positive numbers, without listing them."
+        "explanation": "Todos os números positivos, sem listá-los."
       }
     ],
     "relatedSymbols": [
@@ -481,7 +483,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -489,25 +491,25 @@
     "id": "forall",
     "symbol": "∀",
     "latex": "\\forall",
-    "name": "Universal quantifier",
+    "name": "Quantificador universal",
     "aliases": [
-      "for all",
-      "for every",
-      "for each",
-      "universal quantifier",
-      "upside down A"
+      "para todo",
+      "para todos",
+      "para qualquer",
+      "para cada",
+      "quantificador universal"
     ],
     "category": "logic-sets",
-    "definition": "States that something holds for every member of a set. A single counterexample defeats a for-all claim.",
-    "reading": "“for all” or “for every”.",
+    "definition": "Afirma que algo vale para todo elemento de um conjunto. Um único contraexemplo derruba uma afirmação com “para todo”.",
+    "reading": "“para todo” ou “para qualquer”.",
     "examples": [
       {
         "tex": "\\forall x \\in \\mathbb{R},\\; x^2 \\geq 0",
-        "explanation": "Every real number has a nonnegative square."
+        "explanation": "Todo número real tem quadrado não negativo."
       }
     ],
     "commonMistakes": [
-      "Confusing “for every” with “there exists”."
+      "Confundir “para todo” com “existe”."
     ],
     "relatedSymbols": [
       "exists",
@@ -518,12 +520,12 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       },
       {
         "label": "Unicode Mathematical Operators code chart",
         "url": "https://www.unicode.org/charts/PDF/U2200.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       }
     ]
   },
@@ -531,22 +533,21 @@
     "id": "exists",
     "symbol": "∃",
     "latex": "\\exists",
-    "name": "Existential quantifier",
+    "name": "Quantificador existencial",
     "aliases": [
-      "there exists",
-      "exists",
-      "for some",
-      "existential quantifier",
-      "backwards E",
-      "there exist"
+      "existe",
+      "existem",
+      "para algum",
+      "quantificador existencial",
+      "há"
     ],
     "category": "logic-sets",
-    "definition": "States that at least one member of a set has a property. One example proves an existence claim.",
-    "reading": "“there exists”.",
+    "definition": "Afirma que pelo menos um elemento de um conjunto tem uma propriedade. Um exemplo já prova uma afirmação de existência.",
+    "reading": "“existe”.",
     "examples": [
       {
         "tex": "\\exists n \\in \\mathbb{N},\\; n > 100",
-        "explanation": "Some natural number exceeds 100; 101 will do."
+        "explanation": "Algum número natural é maior que 100; 101 serve."
       }
     ],
     "relatedSymbols": [
@@ -558,12 +559,12 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       },
       {
         "label": "Unicode Mathematical Operators code chart",
         "url": "https://www.unicode.org/charts/PDF/U2200.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       }
     ]
   },
@@ -571,21 +572,21 @@
     "id": "negation",
     "symbol": "¬",
     "latex": "\\neg",
-    "name": "Logical negation",
+    "name": "Negação lógica",
     "aliases": [
-      "not",
-      "negation",
-      "neg",
-      "logical not",
-      "tilde logic"
+      "não",
+      "negação",
+      "negação lógica",
+      "não lógico",
+      "til lógico"
     ],
     "category": "logic-sets",
-    "definition": "Flips a statement's truth value: ¬P is true exactly when P is false. Negating a quantified statement swaps for-all with there-exists.",
-    "reading": "“not P”.",
+    "definition": "Inverte o valor-verdade de uma proposição: ¬P é verdadeira exatamente quando P é falsa. Negar uma proposição quantificada troca o para todo pelo existe.",
+    "reading": "“não P”.",
     "examples": [
       {
         "tex": "\\neg (x > 0)\\; \\equiv\\; x \\leq 0",
-        "explanation": "Denying “x is positive” leaves zero or negative."
+        "explanation": "Negar “x é positivo” deixa zero ou negativo."
       }
     ],
     "relatedSymbols": [
@@ -598,12 +599,12 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       },
       {
         "label": "Unicode Mathematical Operators code chart",
         "url": "https://www.unicode.org/charts/PDF/U2200.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       }
     ]
   },
@@ -611,21 +612,21 @@
     "id": "conjunction",
     "symbol": "∧",
     "latex": "\\land",
-    "name": "Logical conjunction (and)",
+    "name": "Conjunção lógica (e)",
     "aliases": [
-      "and",
-      "conjunction",
-      "wedge",
-      "logical and",
-      "both"
+      "e",
+      "conjunção",
+      "conjunção lógica",
+      "ambos",
+      "e lógico"
     ],
     "category": "logic-sets",
-    "definition": "Joins two statements so the combination holds only when both hold. P ∧ Q is true exactly when P and Q are each true.",
-    "reading": "“P and Q”.",
+    "definition": "Une duas proposições de modo que a combinação seja verdadeira apenas quando ambas forem verdadeiras. P ∧ Q é verdadeira exatamente quando P e Q são verdadeiras.",
+    "reading": "“P e Q”.",
     "examples": [
       {
         "tex": "(x > 0) \\land (x < 5)",
-        "explanation": "x is both positive and below 5: strictly between."
+        "explanation": "x é positivo e menor que 5: estritamente entre."
       }
     ],
     "relatedSymbols": [
@@ -637,12 +638,12 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       },
       {
         "label": "Unicode Mathematical Operators code chart",
         "url": "https://www.unicode.org/charts/PDF/U2200.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       }
     ]
   },
@@ -650,25 +651,25 @@
     "id": "disjunction",
     "symbol": "∨",
     "latex": "\\lor",
-    "name": "Logical disjunction (or)",
+    "name": "Disjunção lógica (ou)",
     "aliases": [
-      "or",
-      "disjunction",
-      "vee",
-      "logical or",
-      "either"
+      "ou",
+      "disjunção",
+      "disjunção lógica",
+      "ou lógico",
+      "qualquer um"
     ],
     "category": "logic-sets",
-    "definition": "Joins two statements so the combination holds when at least one holds. Mathematical “or” is inclusive: both may hold.",
-    "reading": "“P or Q”.",
+    "definition": "Une duas proposições de modo que a combinação seja verdadeira quando pelo menos uma for verdadeira. O “ou” matemático é inclusivo: ambas podem ser verdadeiras.",
+    "reading": "“P ou Q”.",
     "examples": [
       {
         "tex": "(x = 0) \\lor (x = 1)",
-        "explanation": "x is 0 or x is 1. Mathematical or is inclusive: both sides may hold, though here they cannot both hold at once."
+        "explanation": "x é 0 ou x é 1. O ou matemático é inclusivo: ambos os lados podem ser verdadeiros, embora aqui não possam ser verdadeiros ao mesmo tempo."
       }
     ],
     "commonMistakes": [
-      "Reading or as exclusive; mathematics allows both sides true."
+      "Ler o ou como exclusivo; a matemática permite que ambos os lados sejam verdadeiros."
     ],
     "relatedSymbols": [
       "conjunction",
@@ -679,12 +680,12 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       },
       {
         "label": "Unicode Mathematical Operators code chart",
         "url": "https://www.unicode.org/charts/PDF/U2200.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       }
     ]
   },
@@ -692,25 +693,25 @@
     "id": "implies",
     "symbol": "⇒",
     "latex": "\\Rightarrow",
-    "name": "Implication",
+    "name": "Implicação",
     "aliases": [
-      "implies",
-      "if then",
-      "therefore arrow",
-      "material implication",
-      "double arrow right"
+      "implica",
+      "se então",
+      "implicação",
+      "implicação material",
+      "seta dupla para a direita"
     ],
     "category": "logic-sets",
-    "definition": "States that whenever the left side holds, the right side follows. P ⇒ Q is falsified only by P true with Q false.",
-    "reading": "“P implies Q” or “if P then Q”.",
+    "definition": "Afirma que, sempre que o lado esquerdo for verdadeiro, o lado direito se segue. P ⇒ Q só é falsa quando P é verdadeira e Q é falsa.",
+    "reading": "“P implica Q” ou “se P então Q”.",
     "examples": [
       {
         "tex": "x > 5 \\Rightarrow x > 0",
-        "explanation": "Anything above 5 is automatically above 0."
+        "explanation": "Qualquer número maior que 5 é automaticamente maior que 0."
       }
     ],
     "commonMistakes": [
-      "Assuming the converse: Q ⇒ P does not follow from P ⇒ Q."
+      "Supor a recíproca: Q ⇒ P não decorre de P ⇒ Q."
     ],
     "relatedSymbols": [
       "equivalent-iff",
@@ -721,7 +722,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -729,21 +730,21 @@
     "id": "equivalent-iff",
     "symbol": "⇔",
     "latex": "\\Leftrightarrow",
-    "name": "Logical equivalence (if and only if)",
+    "name": "Equivalência lógica (se e somente se)",
     "aliases": [
-      "if and only if",
-      "iff",
-      "equivalent",
-      "double arrow",
-      "necessary and sufficient"
+      "se e somente se",
+      "equivalente",
+      "equivalência lógica",
+      "seta dupla",
+      "necessário e suficiente"
     ],
     "category": "logic-sets",
-    "definition": "States that two statements imply each other: each holds exactly when the other does. Proving ⇔ needs both directions.",
-    "reading": "“P if and only if Q”.",
+    "definition": "Afirma que duas proposições se implicam mutuamente: cada uma é verdadeira exatamente quando a outra é. Provar ⇔ exige as duas direções.",
+    "reading": "“P se e somente se Q”.",
     "examples": [
       {
-        "tex": "n \\text{ is even } \\Leftrightarrow n^2 \\text{ is even}",
-        "explanation": "Each direction holds: even input, even square, and conversely."
+        "tex": "n \\text{ é par } \\Leftrightarrow n^2 \\text{ é par}",
+        "explanation": "Cada direção vale: entrada par, quadrado par, e reciprocamente."
       }
     ],
     "relatedSymbols": [
@@ -755,7 +756,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -763,20 +764,20 @@
     "id": "therefore",
     "symbol": "∴",
     "latex": "\\therefore",
-    "name": "Therefore",
+    "name": "Portanto",
     "aliases": [
-      "therefore",
-      "hence",
-      "thus",
-      "three dots triangle"
+      "portanto",
+      "logo",
+      "assim",
+      "três pontos em triângulo"
     ],
     "category": "logic-sets",
-    "definition": "Marks a conclusion drawn from preceding statements. It signals the result step of an argument, not a new assumption.",
-    "reading": "“therefore”.",
+    "definition": "Marca uma conclusão obtida a partir das proposições anteriores. Sinaliza o passo de resultado de um argumento, não uma nova hipótese.",
+    "reading": "“portanto”.",
     "examples": [
       {
         "tex": "x = 2,\\; y = 3 \\;\\therefore\\; x + y = 5",
-        "explanation": "The sum follows from the two values."
+        "explanation": "A soma decorre dos dois valores."
       }
     ],
     "relatedSymbols": [
@@ -788,12 +789,12 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       },
       {
         "label": "Unicode Mathematical Operators code chart",
         "url": "https://www.unicode.org/charts/PDF/U2200.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       }
     ]
   },
@@ -801,20 +802,20 @@
     "id": "because",
     "symbol": "∵",
     "latex": "\\because",
-    "name": "Because",
+    "name": "Porque",
     "aliases": [
-      "because",
-      "since",
-      "as",
-      "three dots inverted"
+      "porque",
+      "pois",
+      "já que",
+      "três pontos invertidos"
     ],
     "category": "logic-sets",
-    "definition": "Marks a reason supporting a claim: the statement after ∵ justifies what came before. It is the mirror of ∴.",
-    "reading": "“because”.",
+    "definition": "Marca uma razão que sustenta uma afirmação: a proposição após ∵ justifica o que veio antes. É o espelho de ∴.",
+    "reading": "“porque”.",
     "examples": [
       {
         "tex": "x + y = 5 \\;\\because\\; x = 2,\\; y = 3",
-        "explanation": "The values justify the sum."
+        "explanation": "Os valores justificam a soma."
       }
     ],
     "relatedSymbols": [
@@ -826,12 +827,12 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       },
       {
         "label": "Unicode Mathematical Operators code chart",
         "url": "https://www.unicode.org/charts/PDF/U2200.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       }
     ]
   },
@@ -839,25 +840,25 @@
     "id": "cardinality",
     "symbol": "|A|",
     "latex": "|A|",
-    "name": "Cardinality",
+    "name": "Cardinalidade",
     "aliases": [
-      "cardinality",
-      "size of set",
-      "number of elements",
-      "order of set",
-      "absolute set"
+      "cardinalidade",
+      "tamanho do conjunto",
+      "número de elementos",
+      "ordem do conjunto",
+      "cardinal do conjunto"
     ],
     "category": "logic-sets",
-    "definition": "Counts the members of a finite set. For infinite sets, cardinality compares sizes: two sets share a cardinality when their members can be paired one-to-one.",
-    "reading": "“the cardinality of A” or “the size of A”.",
+    "definition": "Conta os elementos de um conjunto finito. Para conjuntos infinitos, a cardinalidade compara tamanhos: dois conjuntos têm a mesma cardinalidade quando seus elementos podem ser pareados um a um.",
+    "reading": "“a cardinalidade de A” ou “o tamanho de A”.",
     "examples": [
       {
         "tex": "|\\{a, b, c\\}| = 3",
-        "explanation": "The set has three members."
+        "explanation": "O conjunto tem três elementos."
       },
       {
         "tex": "|\\mathbb{N}| = |\\mathbb{Q}|",
-        "explanation": "Naturals and rationals pair off one-to-one."
+        "explanation": "Naturais e racionais se pareiam um a um."
       }
     ],
     "relatedSymbols": [
@@ -869,7 +870,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -877,22 +878,21 @@
     "id": "qed",
     "symbol": "∎",
     "latex": "\\blacksquare",
-    "name": "End of proof (QED)",
+    "name": "Fim da demonstração (QED)",
     "aliases": [
       "qed",
-      "end of proof",
-      "tombstone",
-      "halmos",
-      "black square",
+      "fim da demonstração",
+      "fim da prova",
+      "quadrado preto",
       "quod erat demonstrandum"
     ],
     "category": "logic-sets",
-    "definition": "Marks the end of a proof. Placed after the final line, it tells the reader the argument is complete; QED abbreviates the Latin “quod erat demonstrandum”.",
-    "reading": "“Q E D” or “which was to be shown”.",
+    "definition": "Marca o fim de uma demonstração. Colocado após a última linha, indica ao leitor que o argumento está completo; QED abrevia o latim “quod erat demonstrandum”.",
+    "reading": "“Q E D” ou “como queríamos demonstrar”.",
     "examples": [
       {
-        "tex": "\\text{If }n\\text{ is even, }n = 2k.\\ \\blacksquare",
-        "explanation": "The proof ends with its concluding line marked."
+        "tex": "\\text{Se }n\\text{ é par, }n = 2k.\\ \\blacksquare",
+        "explanation": "A demonstração termina com sua linha final marcada."
       }
     ],
     "relatedSymbols": [
@@ -904,7 +904,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -912,21 +912,21 @@
     "id": "predicate-relation",
     "symbol": "P(x)",
     "latex": "P(x)",
-    "name": "Predicate",
+    "name": "Predicado",
     "aliases": [
-      "predicate",
-      "propositional function",
-      "open sentence",
-      "P of x",
-      "relation notation"
+      "predicado",
+      "função proposicional",
+      "sentença aberta",
+      "P de x",
+      "notação de relação"
     ],
     "category": "logic-sets",
-    "definition": "A statement with a free variable that becomes true or false once x is specified. Predicates are what quantifiers ∀ and ∃ range over.",
-    "reading": "“P of x”.",
+    "definition": "Uma proposição com uma variável livre que se torna verdadeira ou falsa quando x é especificado. É sobre predicados que os quantificadores ∀ e ∃ atuam.",
+    "reading": "“P de x”.",
     "examples": [
       {
         "tex": "P(x): x > 5",
-        "explanation": "P(7) is true; P(2) is false."
+        "explanation": "P(7) é verdadeira; P(2) é falsa."
       }
     ],
     "relatedSymbols": [
@@ -938,7 +938,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -946,31 +946,30 @@
     "id": "aleph-null",
     "symbol": "ℵ₀",
     "latex": "\\aleph_0",
-    "name": "Aleph-null",
+    "name": "Aleph-nulo",
     "aliases": [
-      "aleph null",
-      "aleph naught",
+      "aleph nulo",
       "aleph zero",
-      "countable infinity",
-      "denumerable",
-      "first transfinite cardinal"
+      "infinito enumerável",
+      "cardinal do enumerável",
+      "primeiro cardinal transfinito"
     ],
-    "pronunciation": "AH-lef null",
+    "pronunciation": "A-lef nulo",
     "category": "logic-sets",
-    "definition": "The smallest infinite cardinal number: the size of the set of natural numbers. A set has cardinality aleph-null exactly when its members can be arranged in an endless list.",
-    "reading": "“aleph-null”.",
+    "definition": "O menor número cardinal infinito: o tamanho do conjunto dos números naturais. Um conjunto tem cardinalidade aleph-nulo exatamente quando seus elementos podem ser dispostos em uma lista sem fim.",
+    "reading": "“aleph-nulo”.",
     "examples": [
       {
         "tex": "|\\mathbb{N}| = \\aleph_0",
-        "explanation": "The natural numbers have cardinality aleph-null."
+        "explanation": "Os números naturais têm cardinalidade aleph-nulo."
       },
       {
         "tex": "n \\leftrightarrow 2n",
-        "explanation": "Pairing each natural number with its double shows the even numbers are equally numerous."
+        "explanation": "Parear cada número natural com seu dobro mostra que os números pares são igualmente numerosos."
       }
     ],
     "commonMistakes": [
-      "Treating aleph-null as a very large number; infinite cardinal arithmetic differs, e.g. adding one changes nothing."
+      "Tratar aleph-nulo como um número muito grande; a aritmética cardinal infinita é diferente, por exemplo, somar um não muda nada."
     ],
     "relatedSymbols": [
       "cardinality",
@@ -982,7 +981,7 @@
       {
         "label": "Encyclopaedia Britannica, aleph-null",
         "url": "https://www.britannica.com/science/aleph-null",
-        "license": "© Encyclopaedia Britannica; consulted as reference, original wording, no text reused"
+        "license": "© Encyclopaedia Britannica; consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -990,26 +989,26 @@
     "id": "indexed-union",
     "symbol": "⋃ ⋂",
     "latex": "\\bigcup, \\bigcap",
-    "name": "Indexed union and intersection",
+    "name": "União e interseção indexadas",
     "aliases": [
-      "indexed union",
-      "indexed intersection",
-      "big cup",
-      "big cap",
-      "union over i",
-      "arbitrary union"
+      "união indexada",
+      "interseção indexada",
+      "união geral",
+      "interseção geral",
+      "união sobre i",
+      "união arbitrária"
     ],
     "category": "logic-sets",
-    "definition": "Unions and intersections over a whole family of sets at once. The big cup collects members appearing in at least one set; the big cap keeps only members appearing in every set.",
-    "reading": "“the union over i of A sub i”.",
+    "definition": "Uniões e interseções sobre toda uma família de conjuntos de uma só vez. A união geral reúne os elementos que aparecem em pelo menos um conjunto; a interseção geral mantém apenas os elementos que aparecem em todos os conjuntos.",
+    "reading": "“a união sobre i de A índice i”.",
     "examples": [
       {
         "tex": "\\bigcup_{i=1}^{2} A_i = \\{1, 2, 3\\}",
-        "explanation": "With A_1 = {1, 2} and A_2 = {2, 3}: everything appearing anywhere."
+        "explanation": "Com A_1 = {1, 2} e A_2 = {2, 3}: tudo que aparece em algum conjunto."
       },
       {
         "tex": "\\bigcap_{i=1}^{2} A_i = \\{2\\}",
-        "explanation": "With the same sets: only what appears everywhere."
+        "explanation": "Com os mesmos conjuntos: apenas o que aparece em todos."
       }
     ],
     "relatedSymbols": [
@@ -1022,7 +1021,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -1030,27 +1029,27 @@
     "id": "cartesian-product",
     "symbol": "A × B",
     "latex": "A \\times B",
-    "name": "Cartesian product",
+    "name": "Produto cartesiano",
     "aliases": [
-      "cartesian product",
-      "cross product sets",
-      "ordered pairs",
-      "A cross B",
-      "product set"
+      "produto cartesiano",
+      "produto de conjuntos",
+      "pares ordenados",
+      "A vezes B",
+      "conjunto produto"
     ],
     "category": "logic-sets",
-    "definition": "The set of all ordered pairs (a, b) with a from A and b from B. Order matters: (1, 2) differs from (2, 1). For finite sets the sizes multiply.",
-    "reading": "“A cross B”.",
+    "definition": "O conjunto de todos os pares ordenados (a, b) com a em A e b em B. A ordem importa: (1, 2) é diferente de (2, 1). Para conjuntos finitos, os tamanhos se multiplicam.",
+    "reading": "“A vezes B”.",
     "examples": [
       {
         "tex": "\\{1, 2\\} \\times \\{x, y\\} = \\{(1, x), (1, y), (2, x), (2, y)\\}",
-        "explanation": "Two choices times two choices give four ordered pairs."
+        "explanation": "Duas escolhas vezes duas escolhas dão quatro pares ordenados."
       }
     ],
     "contexts": [
       {
-        "context": "Coordinate geometry",
-        "meaning": "The plane is R × R: ordered pairs of real numbers."
+        "context": "Geometria analítica",
+        "meaning": "O plano é R × R: pares ordenados de números reais."
       }
     ],
     "relatedSymbols": [
@@ -1063,7 +1062,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -1071,21 +1070,20 @@
     "id": "symmetric-difference",
     "symbol": "A △ B",
     "latex": "A \\triangle B",
-    "name": "Symmetric difference",
+    "name": "Diferença simétrica",
     "aliases": [
-      "symmetric difference",
-      "delta sets",
-      "xor sets",
-      "exclusive or sets",
-      "disjunctive union"
+      "diferença simétrica",
+      "delta de conjuntos",
+      "ou exclusivo de conjuntos",
+      "união disjunta"
     ],
     "category": "logic-sets",
-    "definition": "Keeps the members belonging to exactly one of the two sets: (A ∖ B) ∪ (B ∖ A). Members in both, or in neither, are excluded.",
-    "reading": "“A symmetric difference B”.",
+    "definition": "Mantém os elementos que pertencem a exatamente um dos dois conjuntos: (A ∖ B) ∪ (B ∖ A). Elementos em ambos, ou em nenhum, são excluídos.",
+    "reading": "“A diferença simétrica B”.",
     "examples": [
       {
         "tex": "\\{1, 2, 3\\} \\triangle \\{2, 3, 4\\} = \\{1, 4\\}",
-        "explanation": "1 is only on the left, 4 only on the right; 2 and 3 are shared and dropped."
+        "explanation": "1 está apenas à esquerda, 4 apenas à direita; 2 e 3 são compartilhados e descartados."
       }
     ],
     "relatedSymbols": [
@@ -1098,7 +1096,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -1106,23 +1104,24 @@
     "id": "mathematical-induction",
     "symbol": "P(1), P(k) ⇒ P(k+1)",
     "latex": "P(1), P(k) \\Rightarrow P(k+1)",
-    "name": "Mathematical induction",
+    "name": "Indução matemática",
     "aliases": [
-      "induction",
-      "proof by induction",
-      "base case",
-      "inductive step",
-      "induction hypothesis",
-      "strong induction",
-      "well ordering"
+      "indução",
+      "demonstração por indução",
+      "prova por indução",
+      "caso base",
+      "passo indutivo",
+      "hipótese de indução",
+      "indução forte",
+      "boa ordenação"
     ],
     "category": "logic-sets",
-    "definition": "Proves a claim for all natural numbers in two steps: verify it for the first case, then show that truth for k implies truth for k+1. Like toppling dominoes, the base case falls and each step knocks the next.",
-    "reading": "“proof by induction on n”.",
+    "definition": "Demonstra uma afirmação para todos os números naturais em duas etapas: verifica o primeiro caso e mostra que a verdade para k implica a verdade para k+1. Como dominós enfileirados, o caso base cai e cada passo derruba o seguinte.",
+    "reading": "“demonstração por indução sobre n”.",
     "examples": [
       {
         "tex": "1 + 2 + \\cdots + n = \\frac{n(n+1)}{2}",
-        "explanation": "Base n = 1 holds (1 = 1); assuming it for k, adding k+1 to both sides yields the k+1 formula."
+        "explanation": "A base n = 1 vale (1 = 1); supondo para k, somar k+1 a ambos os lados produz a fórmula para k+1."
       }
     ],
     "relatedSymbols": [
@@ -1135,7 +1134,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -1143,25 +1142,25 @@
     "id": "converse-contrapositive",
     "symbol": "Q ⇒ P",
     "latex": "Q \\Rightarrow P",
-    "name": "Converse and contrapositive",
+    "name": "Recíproca e contrapositiva",
     "aliases": [
-      "converse",
-      "contrapositive",
-      "inverse statement",
-      "negation converse",
-      "proof by contrapositive"
+      "recíproca",
+      "contrapositiva",
+      "inversa da recíproca",
+      "negação da recíproca",
+      "prova por contrapositiva"
     ],
     "category": "logic-sets",
-    "definition": "From 'if P then Q' come two variants: the converse 'if Q then P', which need not hold, and the contrapositive 'if not Q then not P', which is always equivalent. To prove P ⇒ Q indirectly, prove its contrapositive instead.",
-    "reading": "“the contrapositive”.",
+    "definition": "De 'se P então Q' surgem duas variantes: a recíproca 'se Q então P', que não precisa valer, e a contrapositiva 'se não Q então não P', que é sempre equivalente. Para provar P ⇒ Q de forma indireta, prova-se a contrapositiva.",
+    "reading": "“a contrapositiva”.",
     "examples": [
       {
-        "tex": "x^2 \\text{ even } \\Rightarrow x \\text{ even}",
-        "explanation": "Proved via the contrapositive: odd x gives odd x², so an even square forces an even root."
+        "tex": "x^2 \\text{ par } \\Rightarrow x \\text{ par}",
+        "explanation": "Provado pela contrapositiva: x ímpar gera x² ímpar, logo um quadrado par força uma raiz par."
       }
     ],
     "commonMistakes": [
-      "Treating the converse as equivalent; affirming the consequent is the classic fallacy."
+      "Tratar a recíproca como equivalente; afirmar o consequente é a falácia clássica."
     ],
     "relatedSymbols": [
       "implies",
@@ -1173,7 +1172,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -1181,23 +1180,23 @@
     "id": "tautology-contradiction",
     "symbol": "⊤ ⊥",
     "latex": "\\top, \\bot",
-    "name": "Tautology and contradiction",
+    "name": "Tautologia e contradição",
     "aliases": [
-      "tautology",
-      "contradiction",
-      "top bottom logic",
-      "always true",
-      "always false",
-      "logical truth",
-      "inconsistency"
+      "tautologia",
+      "contradição",
+      "lógica top bottom",
+      "sempre verdadeiro",
+      "sempre falso",
+      "verdade lógica",
+      "inconsistência"
     ],
     "category": "logic-sets",
-    "definition": "A tautology is true under every assignment (e.g. P ∨ ¬P); a contradiction is true under none (e.g. P ∧ ¬P). Proof by contradiction assumes the negation and derives a contradiction.",
-    "reading": "“top” and “bottom”.",
+    "definition": "Uma tautologia é verdadeira em toda atribuição (por exemplo, P ∨ ¬P); uma contradição não é verdadeira em nenhuma (por exemplo, P ∧ ¬P). A prova por contradição assume a negação e deriva uma contradição.",
+    "reading": "“top” e “bottom”.",
     "examples": [
       {
         "tex": "P \\lor \\neg P",
-        "explanation": "Excluded middle: P holds or it does not, with no third option."
+        "explanation": "Terceiro excluído: P vale ou não vale, sem terceira opção."
       }
     ],
     "relatedSymbols": [
@@ -1210,7 +1209,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -1218,25 +1217,25 @@
     "id": "wlog",
     "symbol": "WLOG",
     "latex": "\\text{WLOG}",
-    "name": "Without loss of generality (WLOG)",
+    "name": "Sem perda de generalidade (WLOG)",
     "aliases": [
       "WLOG",
-      "without loss of generality",
-      "assume wlog",
-      "by symmetry",
-      "up to renaming"
+      "sem perda de generalidade",
+      "assumir sem perda de generalidade",
+      "por simetria",
+      "a menos de renomeação"
     ],
     "category": "logic-sets",
-    "definition": "Signals a symmetry argument: the proof fixes one of several interchangeable cases (e.g. a ≤ b) because the others follow identically. It claims no generality is lost, which must actually be true.",
-    "reading": "“without loss of generality”.",
+    "definition": "Sinaliza um argumento de simetria: a prova fixa um entre vários casos intercambiáveis (por exemplo, a ≤ b) porque os demais seguem de forma idêntica. Afirma que nenhuma generalidade se perde, o que precisa ser realmente verdade.",
+    "reading": "“sem perda de generalidade”.",
     "examples": [
       {
-        "tex": "\\text{Assume } a \\le b \\text{ WLOG}",
-        "explanation": "When a and b play symmetric roles, proving it under a ≤ b covers everything."
+        "tex": "\\text{Suponha } a \\le b \\text{ WLOG}",
+        "explanation": "Quando a e b têm papéis simétricos, provar sob a ≤ b cobre todos os casos."
       }
     ],
     "commonMistakes": [
-      "Invoking WLOG where cases genuinely differ; the symmetry must be real."
+      "Invocar WLOG quando os casos realmente diferem; a simetria precisa ser real."
     ],
     "relatedSymbols": [
       "qed",
@@ -1248,7 +1247,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -1256,21 +1255,21 @@
     "id": "proof-by-contradiction",
     "symbol": "¬P ⊢ ⊥",
     "latex": "\\neg P \\vdash \\bot",
-    "name": "Proof by contradiction",
+    "name": "Prova por contradição",
     "aliases": [
-      "proof by contradiction",
-      "reductio ad absurdum",
-      "assume contrary",
-      "contradiction proof",
-      "indirect proof"
+      "prova por contradição",
+      "redução ao absurdo",
+      "assumir o contrário",
+      "prova por absurdo",
+      "prova indireta"
     ],
     "category": "logic-sets",
-    "definition": "Proves P by assuming ¬P and deriving an impossibility (⊥). The assumption collapses, leaving P standing. Euclid's proof of infinitely many primes is the classic exhibit.",
-    "reading": "“proof by contradiction”.",
+    "definition": "Prova P assumindo ¬P e derivando uma impossibilidade (⊥). A suposição desmorona, deixando P de pé. A prova de Euclides de que há infinitos primos é o exemplo clássico.",
+    "reading": "“prova por contradição”.",
     "examples": [
       {
         "tex": "\\sqrt{2} \\notin \\mathbb{Q}",
-        "explanation": "Assuming √2 = p/q in lowest terms forces both even, contradicting lowest terms."
+        "explanation": "Assumir √2 = p/q na forma irredutível força ambos a serem pares, contradizendo a forma irredutível."
       }
     ],
     "relatedSymbols": [
@@ -1284,7 +1283,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   }

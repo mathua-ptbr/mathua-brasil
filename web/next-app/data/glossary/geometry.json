@@ -3,19 +3,19 @@
     "id": "angle",
     "symbol": "∠",
     "latex": "\\angle",
-    "name": "Angle",
+    "name": "Ângulo",
     "aliases": [
-      "angle",
-      "angle ABC",
-      "vertex angle"
+      "ângulo",
+      "ângulo ABC",
+      "ângulo no vértice"
     ],
     "category": "geometry-trig",
-    "definition": "Denotes the angle at a vertex, named by three points with the vertex in the middle: ∠ABC has its vertex at B.",
-    "reading": "“angle A B C”.",
+    "definition": "Indica o ângulo em um vértice, nomeado por três pontos com o vértice no meio: ∠ABC tem vértice em B.",
+    "reading": "“ângulo A B C”.",
     "examples": [
       {
         "tex": "\\angle ABC = 90^\\circ",
-        "explanation": "The angle at B is a right angle."
+        "explanation": "O ângulo em B é um ângulo reto."
       }
     ],
     "relatedSymbols": [
@@ -28,12 +28,12 @@
       {
         "label": "OpenStax Algebra and Trigonometry 2e",
         "url": "https://openstax.org/details/books/algebra-and-trigonometry-2e",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       },
       {
         "label": "Unicode Mathematical Operators code chart",
         "url": "https://www.unicode.org/charts/PDF/U2200.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       }
     ]
   },
@@ -41,19 +41,19 @@
     "id": "degree",
     "symbol": "°",
     "latex": "^\\circ",
-    "name": "Degree",
+    "name": "Grau",
     "aliases": [
-      "degree",
-      "degrees",
-      "degree symbol"
+      "grau",
+      "graus",
+      "símbolo de grau"
     ],
     "category": "geometry-trig",
-    "definition": "Measures angles with 360 degrees in a full turn. A right angle is 90°.",
-    "reading": "“degrees”.",
+    "definition": "Mede ângulos com 360 graus em uma volta completa. Um ângulo reto mede 90°.",
+    "reading": "“graus”.",
     "examples": [
       {
-        "tex": "180^\\circ = \\pi \\text{ radians}",
-        "explanation": "A half turn in both units."
+        "tex": "180^\\circ = \\pi \\text{ radianos}",
+        "explanation": "Meia volta nas duas unidades."
       }
     ],
     "relatedSymbols": [
@@ -65,7 +65,7 @@
       {
         "label": "OpenStax Algebra and Trigonometry 2e",
         "url": "https://openstax.org/details/books/algebra-and-trigonometry-2e",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -73,22 +73,22 @@
     "id": "radian",
     "symbol": "rad",
     "latex": "\\text{rad}",
-    "name": "Radian",
+    "name": "Radiano",
     "aliases": [
-      "radian",
+      "radiano",
       "rad",
-      "natural angle unit"
+      "unidade natural de ângulo"
     ],
     "category": "geometry-trig",
     "relatedCategories": [
       "calculus"
     ],
-    "definition": "Measures angles by arc length on the unit circle: a full turn is 2π radians. Calculus uses radians because derivative formulas for sine and cosine hold only in radians.",
-    "reading": "“radians” (often left unsaid).",
+    "definition": "Mede ângulos pelo comprimento do arco no círculo trigonométrico: uma volta completa é 2π radianos. O cálculo usa radianos porque as fórmulas de derivada do seno e do cosseno só valem em radianos.",
+    "reading": "“radianos” (muitas vezes omitido).",
     "examples": [
       {
         "tex": "\\pi \\text{ rad} = 180^\\circ",
-        "explanation": "Half a turn in radians and degrees."
+        "explanation": "Meia volta em radianos e graus."
       }
     ],
     "relatedSymbols": [
@@ -100,7 +100,7 @@
       {
         "label": "OpenStax Algebra and Trigonometry 2e",
         "url": "https://openstax.org/details/books/algebra-and-trigonometry-2e",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -108,18 +108,18 @@
     "id": "triangle",
     "symbol": "△",
     "latex": "\\triangle",
-    "name": "Triangle",
+    "name": "Triângulo",
     "aliases": [
-      "triangle",
-      "delta triangle"
+      "triângulo",
+      "delta triângulo"
     ],
     "category": "geometry-trig",
-    "definition": "Names a triangle by its three vertices. △ABC is the triangle with corners A, B and C.",
-    "reading": "“triangle A B C”.",
+    "definition": "Nomeia um triângulo por seus três vértices. △ABC é o triângulo com vértices A, B e C.",
+    "reading": "“triângulo A B C”.",
     "examples": [
       {
         "tex": "\\triangle ABC \\cong \\triangle DEF",
-        "explanation": "Two triangles with matching sides and angles."
+        "explanation": "Dois triângulos com lados e ângulos correspondentes."
       }
     ],
     "relatedSymbols": [
@@ -132,12 +132,12 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       },
       {
         "label": "Unicode Mathematical Operators code chart",
         "url": "https://www.unicode.org/charts/PDF/U2200.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       }
     ]
   },
@@ -145,19 +145,19 @@
     "id": "congruent",
     "symbol": "≅",
     "latex": "\\cong",
-    "name": "Congruent",
+    "name": "Congruente",
     "aliases": [
-      "congruent",
-      "congruence geometry",
-      "same shape size"
+      "congruente",
+      "congruência geometria",
+      "mesma forma e tamanho"
     ],
     "category": "geometry-trig",
-    "definition": "States that two figures have exactly the same shape and size: one can be moved onto the other. Differs from similarity, which allows different sizes.",
-    "reading": "“is congruent to”.",
+    "definition": "Afirma que duas figuras têm exatamente a mesma forma e o mesmo tamanho: uma pode ser sobreposta à outra. Diferente da semelhança, que permite tamanhos diferentes.",
+    "reading": "“é congruente a”.",
     "examples": [
       {
         "tex": "\\triangle ABC \\cong \\triangle DEF",
-        "explanation": "Matching sides and matching angles."
+        "explanation": "Lados correspondentes e ângulos correspondentes."
       }
     ],
     "relatedSymbols": [
@@ -169,12 +169,12 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       },
       {
         "label": "Unicode Mathematical Operators code chart",
         "url": "https://www.unicode.org/charts/PDF/U2200.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       }
     ]
   },
@@ -182,34 +182,34 @@
     "id": "similar",
     "symbol": "∼",
     "latex": "\\sim",
-    "name": "Similar (geometry)",
+    "name": "Semelhante (geometria)",
     "aliases": [
-      "similar",
-      "similarity",
-      "same shape",
-      "tilde similarity"
+      "semelhante",
+      "semelhança",
+      "mesma forma",
+      "til de semelhança"
     ],
     "category": "geometry-trig",
-    "definition": "States that two figures have the same shape but possibly different sizes: matching angles with proportional sides. The tilde has other uses (asymptotic, distributions) read from context.",
-    "reading": "“is similar to”.",
+    "definition": "Afirma que duas figuras têm a mesma forma, mas possivelmente tamanhos diferentes: ângulos correspondentes iguais com lados proporcionais. O til tem outros usos (assíntotas, distribuições) lidos pelo contexto.",
+    "reading": "“é semelhante a”.",
     "examples": [
       {
         "tex": "\\triangle ABC \\sim \\triangle DEF",
-        "explanation": "Same angles; one triangle is a scaled copy of the other."
+        "explanation": "Mesmos ângulos; um triângulo é uma cópia em escala do outro."
       }
     ],
     "contexts": [
       {
-        "context": "Geometry",
-        "meaning": "Same shape, possibly different size."
+        "context": "Geometria",
+        "meaning": "Mesma forma, possivelmente tamanho diferente."
       },
       {
-        "context": "Probability",
-        "meaning": "X ~ N(0,1) means X follows that distribution."
+        "context": "Probabilidade",
+        "meaning": "X ~ N(0,1) significa que X segue essa distribuição."
       },
       {
-        "context": "Asymptotics",
-        "meaning": "f ~ g means their ratio tends to 1."
+        "context": "Assíntotas",
+        "meaning": "f ~ g significa que a razão entre elas tende a 1."
       }
     ],
     "relatedSymbols": [
@@ -221,12 +221,12 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       },
       {
         "label": "Unicode Mathematical Operators code chart",
         "url": "https://www.unicode.org/charts/PDF/U2200.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       }
     ]
   },
@@ -234,19 +234,19 @@
     "id": "parallel",
     "symbol": "∥",
     "latex": "\\parallel",
-    "name": "Parallel",
+    "name": "Paralelo",
     "aliases": [
-      "parallel",
-      "parallel lines",
-      "double bar"
+      "paralelo",
+      "retas paralelas",
+      "barra dupla"
     ],
     "category": "geometry-trig",
-    "definition": "States that two lines never meet: they keep a constant distance and share a direction. Tick marks on diagrams show which lines are parallel.",
-    "reading": "“is parallel to”.",
+    "definition": "Afirma que duas retas nunca se encontram: mantêm distância constante e compartilham a mesma direção. Marcas nos diagramas mostram quais retas são paralelas.",
+    "reading": "“é paralelo a”.",
     "examples": [
       {
         "tex": "l \\parallel m",
-        "explanation": "Lines l and m never intersect."
+        "explanation": "As retas l e m nunca se intersectam."
       }
     ],
     "relatedSymbols": [
@@ -258,12 +258,12 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       },
       {
         "label": "Unicode Mathematical Operators code chart",
         "url": "https://www.unicode.org/charts/PDF/U2200.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       }
     ]
   },
@@ -274,18 +274,18 @@
     "name": "Perpendicular",
     "aliases": [
       "perpendicular",
-      "right angle lines",
-      "orthogonal",
+      "retas em ângulo reto",
+      "ortogonal",
       "perp",
-      "normal lines"
+      "retas normais"
     ],
     "category": "geometry-trig",
-    "definition": "States that two lines meet at a right angle. In vector work the same sign means orthogonal: the inner product is zero.",
-    "reading": "“is perpendicular to”.",
+    "definition": "Afirma que duas retas se encontram em um ângulo reto. Em vetores, o mesmo sinal significa ortogonal: o produto interno é zero.",
+    "reading": "“é perpendicular a”.",
     "examples": [
       {
         "tex": "l \\perp m",
-        "explanation": "Lines l and m meet at 90 degrees."
+        "explanation": "As retas l e m se encontram a 90 graus."
       }
     ],
     "relatedSymbols": [
@@ -297,12 +297,12 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       },
       {
         "label": "Unicode Mathematical Operators code chart",
         "url": "https://www.unicode.org/charts/PDF/U2200.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       }
     ]
   },
@@ -310,21 +310,21 @@
     "id": "line-segment-ray",
     "symbol": "AB̄ AB⃗",
     "latex": "\\overline{AB}, \\overrightarrow{AB}",
-    "name": "Segment, ray and line notation",
+    "name": "Notação de segmento, semirreta e reta",
     "aliases": [
-      "line segment",
-      "ray",
-      "line notation",
-      "overbar segment",
-      "arrow ray"
+      "segmento de reta",
+      "semirreta",
+      "notação de reta",
+      "segmento com barra",
+      "semirreta com seta"
     ],
     "category": "geometry-trig",
-    "definition": "A bar over two points names the segment joining them; an arrow names the ray starting at the first point through the second. A double-headed arrow names the whole line.",
-    "reading": "“segment A B” or “ray A B”.",
+    "definition": "Uma barra sobre dois pontos nomeia o segmento que os une; uma seta nomeia a semirreta que começa no primeiro ponto e passa pelo segundo. Uma seta de duas pontas nomeia a reta inteira.",
+    "reading": "“segmento A B” ou “semirreta A B”.",
     "examples": [
       {
         "tex": "\\overline{AB} = 5",
-        "explanation": "The segment from A to B is 5 units long."
+        "explanation": "O segmento de A até B tem 5 unidades de comprimento."
       }
     ],
     "relatedSymbols": [
@@ -336,7 +336,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -344,21 +344,21 @@
     "id": "arc-notation",
     "symbol": "arc AB",
     "latex": "\\overset{\\frown}{AB}",
-    "name": "Arc notation",
+    "name": "Notação de arco",
     "aliases": [
-      "arc",
-      "minor arc",
-      "major arc",
-      "arc AB",
-      "circle arc"
+      "arco",
+      "arco menor",
+      "arco maior",
+      "arco AB",
+      "arco de circunferência"
     ],
     "category": "geometry-trig",
-    "definition": "Names the arc of a circle between two points. The minor arc is the shorter way round; naming three points disambiguates the major arc.",
-    "reading": "“arc A B”.",
+    "definition": "Nomeia o arco de uma circunferência entre dois pontos. O arco menor é o caminho mais curto; nomear três pontos desfaz a ambiguidade do arco maior.",
+    "reading": "“arco A B”.",
     "examples": [
       {
         "tex": "m\\overset{\\frown}{AB} = 60^\\circ",
-        "explanation": "The arc from A to B subtends 60 degrees."
+        "explanation": "O arco de A até B subtende 60 graus."
       }
     ],
     "relatedSymbols": [
@@ -370,7 +370,7 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -378,19 +378,19 @@
     "id": "distance-formula",
     "symbol": "d = √((x₂−x₁)² + (y₂−y₁)²)",
     "latex": "d = \\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2}",
-    "name": "Distance formula",
+    "name": "Fórmula da distância",
     "aliases": [
-      "distance formula",
-      "euclidean distance",
-      "distance between points"
+      "fórmula da distância",
+      "distância euclidiana",
+      "distância entre pontos"
     ],
     "category": "geometry-trig",
-    "definition": "Gives the straight-line distance between two points from their coordinates. It applies Pythagoras to the horizontal and vertical separations.",
-    "reading": "“d equals root of (x-two minus x-one squared plus y-two minus y-one squared)”.",
+    "definition": "Dá a distância em linha reta entre dois pontos a partir de suas coordenadas. Aplica o teorema de Pitágoras às separações horizontal e vertical.",
+    "reading": "“d é igual à raiz de (x dois menos x um ao quadrado mais y dois menos y um ao quadrado)”.",
     "examples": [
       {
         "tex": "d = \\sqrt{(4-1)^2 + (6-2)^2} = 5",
-        "explanation": "Points (1,2) and (4,6) form a 3-4-5 triangle."
+        "explanation": "Os pontos (1,2) e (4,6) formam um triângulo 3-4-5."
       }
     ],
     "relatedSymbols": [
@@ -402,7 +402,7 @@
       {
         "label": "OpenStax Algebra and Trigonometry 2e",
         "url": "https://openstax.org/details/books/algebra-and-trigonometry-2e",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -410,20 +410,20 @@
     "id": "midpoint-formula",
     "symbol": "M = ((x₁+x₂)/2, (y₁+y₂)/2)",
     "latex": "M = \\left(\\frac{x_1+x_2}{2}, \\frac{y_1+y_2}{2}\\right)",
-    "name": "Midpoint formula",
+    "name": "Fórmula do ponto médio",
     "aliases": [
-      "midpoint",
-      "midpoint formula",
-      "bisect segment",
-      "average coordinates"
+      "ponto médio",
+      "fórmula do ponto médio",
+      "bissetriz do segmento",
+      "média das coordenadas"
     ],
     "category": "geometry-trig",
-    "definition": "Gives the point halfway between two points by averaging each coordinate separately.",
-    "reading": "“the midpoint averages the coordinates”.",
+    "definition": "Dá o ponto que fica exatamente no meio entre dois pontos, calculando a média de cada coordenada separadamente.",
+    "reading": "“o ponto médio calcula a média das coordenadas”.",
     "examples": [
       {
         "tex": "M = \\left(\\frac{0+4}{2}, \\frac{0+6}{2}\\right) = (2, 3)",
-        "explanation": "Halfway from (0,0) to (4,6)."
+        "explanation": "Metade do caminho de (0,0) até (4,6)."
       }
     ],
     "relatedSymbols": [
@@ -435,7 +435,7 @@
       {
         "label": "OpenStax Algebra and Trigonometry 2e",
         "url": "https://openstax.org/details/books/algebra-and-trigonometry-2e",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -443,25 +443,25 @@
     "id": "slope",
     "symbol": "m",
     "latex": "m",
-    "name": "Slope",
+    "name": "Coeficiente angular",
     "aliases": [
-      "slope",
-      "gradient line",
-      "rise over run",
-      "m slope",
-      "rate of change line"
+      "coeficiente angular",
+      "inclinação da reta",
+      "variação vertical sobre horizontal",
+      "m coeficiente angular",
+      "taxa de variação da reta"
     ],
     "category": "geometry-trig",
     "relatedCategories": [
       "algebra",
       "calculus"
     ],
-    "definition": "Measures a line's steepness as rise over run: vertical change divided by horizontal change. Positive slopes climb; negative slopes fall; zero is flat; undefined means vertical.",
-    "reading": "“slope”.",
+    "definition": "Mede a inclinação de uma reta como a variação vertical dividida pela variação horizontal. Coeficientes positivos sobem; negativos descem; zero é horizontal; indefinido significa vertical.",
+    "reading": "“coeficiente angular”.",
     "examples": [
       {
         "tex": "m = \\frac{6 - 2}{4 - 1} = \\frac{4}{3}",
-        "explanation": "Up 4 for every 3 across."
+        "explanation": "Sobe 4 para cada 3 na horizontal."
       }
     ],
     "relatedSymbols": [
@@ -474,7 +474,7 @@
       {
         "label": "OpenStax Elementary Algebra 2e",
         "url": "https://openstax.org/details/books/elementary-algebra-2e",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -482,24 +482,24 @@
     "id": "pi-constant",
     "symbol": "π",
     "latex": "\\pi",
-    "name": "Pi (circle constant)",
+    "name": "Pi (constante do círculo)",
     "aliases": [
       "pi",
-      "circle constant",
-      "3.14159",
-      "circumference diameter"
+      "constante do círculo",
+      "3,14159",
+      "comprimento da circunferência pelo diâmetro"
     ],
     "category": "geometry-trig",
-    "definition": "The ratio of a circle's circumference to its diameter, about 3.14159. It is irrational: its decimals never repeat or terminate.",
-    "reading": "“pie”.",
+    "definition": "A razão entre o comprimento da circunferência e seu diâmetro, aproximadamente 3,14159. É irracional: seus decimais nunca se repetem nem terminam.",
+    "reading": "“pi”.",
     "examples": [
       {
         "tex": "C = 2\\pi r",
-        "explanation": "Circumference from radius r."
+        "explanation": "Comprimento da circunferência a partir do raio r."
       },
       {
         "tex": "A = \\pi r^2",
-        "explanation": "Area from radius r."
+        "explanation": "Área a partir do raio r."
       }
     ],
     "relatedSymbols": [
@@ -511,7 +511,7 @@
       {
         "label": "OpenStax Prealgebra 2e",
         "url": "https://openstax.org/details/books/prealgebra-2e",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -519,20 +519,20 @@
     "id": "sine",
     "symbol": "sin",
     "latex": "\\sin",
-    "name": "Sine",
+    "name": "Seno",
     "aliases": [
-      "sine",
+      "seno",
       "sin",
-      "opposite hypotenuse",
-      "sine wave"
+      "cateto oposto sobre hipotenusa",
+      "onda senoidal"
     ],
     "category": "geometry-trig",
-    "definition": "In a right triangle, the ratio of the side opposite an angle to the hypotenuse. Extended to all angles, it gives the y-coordinate on the unit circle.",
-    "reading": "“sine”.",
+    "definition": "Em um triângulo retângulo, a razão entre o cateto oposto a um ângulo e a hipotenusa. Estendido a todos os ângulos, dá a coordenada y no círculo trigonométrico.",
+    "reading": "“seno”.",
     "examples": [
       {
         "tex": "\\sin 30^\\circ = \\frac{1}{2}",
-        "explanation": "The opposite side is half the hypotenuse."
+        "explanation": "O cateto oposto é metade da hipotenusa."
       }
     ],
     "relatedSymbols": [
@@ -545,12 +545,12 @@
       {
         "label": "OpenStax Algebra and Trigonometry 2e",
         "url": "https://openstax.org/details/books/algebra-and-trigonometry-2e",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       },
       {
         "label": "NIST Digital Library of Mathematical Functions, ch. 4",
         "url": "https://dlmf.nist.gov/4",
-        "license": "NIST DLMF; see site for citing guidance; consulted, original wording"
+        "license": "NIST DLMF; ver orientações de citação no site; consultado, redação original"
       }
     ]
   },
@@ -558,19 +558,20 @@
     "id": "cosine",
     "symbol": "cos",
     "latex": "\\cos",
-    "name": "Cosine",
+    "name": "Cosseno",
     "aliases": [
-      "cosine",
+      "cosseno",
       "cos",
-      "adjacent hypotenuse"
+      "cateto adjacente hipotenusa",
+      "razão adjacente hipotenusa"
     ],
     "category": "geometry-trig",
-    "definition": "In a right triangle, the ratio of the side adjacent to an angle to the hypotenuse. On the unit circle it gives the x-coordinate.",
-    "reading": "“cosine”.",
+    "definition": "Em um triângulo retângulo, a razão entre o cateto adjacente a um ângulo e a hipotenusa. No círculo trigonométrico, fornece a coordenada x.",
+    "reading": "“cosseno”.",
     "examples": [
       {
         "tex": "\\cos 60^\\circ = \\frac{1}{2}",
-        "explanation": "The adjacent side is half the hypotenuse."
+        "explanation": "O cateto adjacente é metade da hipotenusa."
       }
     ],
     "relatedSymbols": [
@@ -583,12 +584,12 @@
       {
         "label": "OpenStax Algebra and Trigonometry 2e",
         "url": "https://openstax.org/details/books/algebra-and-trigonometry-2e",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       },
       {
         "label": "NIST Digital Library of Mathematical Functions, ch. 4",
         "url": "https://dlmf.nist.gov/4",
-        "license": "NIST DLMF; see site for citing guidance; consulted, original wording"
+        "license": "NIST DLMF; ver orientações de citação no site; consultado, redação original"
       }
     ]
   },
@@ -596,20 +597,20 @@
     "id": "tangent",
     "symbol": "tan",
     "latex": "\\tan",
-    "name": "Tangent",
+    "name": "Tangente",
     "aliases": [
-      "tangent",
+      "tangente",
       "tan",
-      "opposite adjacent",
-      "slope angle"
+      "cateto oposto cateto adjacente",
+      "inclinação do ângulo"
     ],
     "category": "geometry-trig",
-    "definition": "In a right triangle, the ratio of the opposite side to the adjacent side; equivalently sine over cosine. It equals the slope of a line at that angle.",
-    "reading": "“tangent”.",
+    "definition": "Em um triângulo retângulo, a razão entre o cateto oposto e o cateto adjacente; de forma equivalente, seno sobre cosseno. É igual ao coeficiente angular de uma reta nesse ângulo.",
+    "reading": "“tangente”.",
     "examples": [
       {
         "tex": "\\tan 45^\\circ = 1",
-        "explanation": "Opposite equals adjacent at 45 degrees."
+        "explanation": "O cateto oposto é igual ao cateto adjacente a 45 graus."
       }
     ],
     "relatedSymbols": [
@@ -622,12 +623,12 @@
       {
         "label": "OpenStax Algebra and Trigonometry 2e",
         "url": "https://openstax.org/details/books/algebra-and-trigonometry-2e",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       },
       {
         "label": "NIST Digital Library of Mathematical Functions, ch. 4",
         "url": "https://dlmf.nist.gov/4",
-        "license": "NIST DLMF; see site for citing guidance; consulted, original wording"
+        "license": "NIST DLMF; ver orientações de citação no site; consultado, redação original"
       }
     ]
   },
@@ -635,23 +636,23 @@
     "id": "reciprocal-trig",
     "symbol": "csc sec cot",
     "latex": "\\csc, \\sec, \\cot",
-    "name": "Reciprocal trigonometric functions",
+    "name": "Funções trigonométricas recíprocas",
     "aliases": [
-      "cosecant",
-      "secant",
-      "cotangent",
+      "cossecante",
+      "secante",
+      "cotangente",
       "csc",
       "sec",
       "cot",
-      "reciprocal trig"
+      "trigonométricas recíprocas"
     ],
     "category": "geometry-trig",
-    "definition": "The reciprocals of sine, cosine and tangent: cosecant is 1/sin, secant is 1/cos, cotangent is 1/tan. Secant here is a function, not a line cutting a curve.",
-    "reading": "“cosecant”, “secant”, “cotangent”.",
+    "definition": "As recíprocas do seno, do cosseno e da tangente: a cossecante é 1/sen, a secante é 1/cos e a cotangente é 1/tan. Aqui, secante é uma função, não uma reta que corta uma curva.",
+    "reading": "“cossecante”, “secante”, “cotangente”.",
     "examples": [
       {
         "tex": "\\sec x = \\frac{1}{\\cos x}",
-        "explanation": "Secant is the reciprocal of cosine."
+        "explanation": "A secante é a recíproca do cosseno."
       }
     ],
     "relatedSymbols": [
@@ -664,7 +665,7 @@
       {
         "label": "OpenStax Algebra and Trigonometry 2e",
         "url": "https://openstax.org/details/books/algebra-and-trigonometry-2e",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -672,26 +673,28 @@
     "id": "inverse-trig",
     "symbol": "arcsin",
     "latex": "\\arcsin",
-    "name": "Inverse trigonometric functions",
+    "name": "Funções trigonométricas inversas",
     "aliases": [
+      "arco-seno",
+      "arco-cosseno",
+      "arco-tangente",
       "arcsin",
       "arccos",
       "arctan",
-      "inverse sine",
-      "inverse trig",
-      "sin inverse"
+      "inversa do seno",
+      "trigonométricas inversas"
     ],
     "category": "geometry-trig",
-    "definition": "Reverse sine, cosine and tangent: arcsin(y) is the angle whose sine is y. Results are restricted to a principal range so each input gives one angle.",
-    "reading": "“ark sine” (never “one over sine”).",
+    "definition": "Revertem o seno, o cosseno e a tangente: arco-seno(y) é o ângulo cujo seno é y. Os resultados são restritos a um intervalo principal para que cada valor de entrada forneça um único ângulo.",
+    "reading": "“arco-seno” (nunca “um sobre seno”).",
     "examples": [
       {
         "tex": "\\arcsin\\left(\\frac{1}{2}\\right) = 30^\\circ",
-        "explanation": "The angle with sine one half."
+        "explanation": "O ângulo cujo seno é um meio."
       }
     ],
     "commonMistakes": [
-      "Reading sin⁻¹ as 1/sin; the −1 denotes inversion, not a reciprocal."
+      "Ler sen⁻¹ como 1/sen; o −1 indica inversão, não recíproco."
     ],
     "relatedSymbols": [
       "sine",
@@ -702,7 +705,7 @@
       {
         "label": "OpenStax Algebra and Trigonometry 2e",
         "url": "https://openstax.org/details/books/algebra-and-trigonometry-2e",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -710,24 +713,24 @@
     "id": "vector-arrow",
     "symbol": "v⃗",
     "latex": "\\vec{v}",
-    "name": "Vector notation",
+    "name": "Notação de vetor",
     "aliases": [
-      "vector",
-      "arrow vector",
+      "vetor",
+      "vetor com seta",
       "vec",
-      "bold vector",
-      "displacement vector"
+      "vetor em negrito",
+      "vetor deslocamento"
     ],
     "category": "geometry-trig",
     "relatedCategories": [
       "linear-discrete"
     ],
-    "definition": "An arrow over a letter (or bold type) marks a quantity with direction as well as size. Vectors add tip-to-tail and scale by stretching.",
-    "reading": "“vector v”.",
+    "definition": "Uma seta sobre uma letra (ou o tipo em negrito) indica uma grandeza com direção e sentido, além do módulo. Vetores se somam pela regra da ponta com a cauda e se multiplicam por escalar esticando ou encolhendo.",
+    "reading": "“vetor v”.",
     "examples": [
       {
         "tex": "\\vec{v} = (3, 4)",
-        "explanation": "Three units across, four up; length 5."
+        "explanation": "Três unidades na horizontal, quatro na vertical; comprimento 5."
       }
     ],
     "relatedSymbols": [
@@ -739,7 +742,7 @@
       {
         "label": "OpenStax Algebra and Trigonometry 2e",
         "url": "https://openstax.org/details/books/algebra-and-trigonometry-2e",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -747,19 +750,19 @@
     "id": "circle-equation",
     "symbol": "(x−h)² + (y−k)² = r²",
     "latex": "(x-h)^2 + (y-k)^2 = r^2",
-    "name": "Circle equation",
+    "name": "Equação da circunferência",
     "aliases": [
-      "circle equation",
-      "standard form circle",
-      "center radius form"
+      "equação da circunferência",
+      "forma reduzida da circunferência",
+      "forma centro-raio"
     ],
     "category": "geometry-trig",
-    "definition": "Describes a circle with center (h, k) and radius r: every point exactly r units from the center. It is the distance formula set equal to r.",
-    "reading": "“the circle centered at h k with radius r”.",
+    "definition": "Descreve uma circunferência de centro (h, k) e raio r: todos os pontos que estão exatamente r unidades do centro. É a fórmula da distância igualada a r.",
+    "reading": "“a circunferência de centro h k e raio r”.",
     "examples": [
       {
         "tex": "(x - 1)^2 + (y + 2)^2 = 9",
-        "explanation": "Center (1, −2), radius 3."
+        "explanation": "Centro (1, −2), raio 3."
       }
     ],
     "relatedSymbols": [
@@ -771,7 +774,7 @@
       {
         "label": "OpenStax Algebra and Trigonometry 2e",
         "url": "https://openstax.org/details/books/algebra-and-trigonometry-2e",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -779,21 +782,21 @@
     "id": "pythagorean-theorem",
     "symbol": "a² + b² = c²",
     "latex": "a^2 + b^2 = c^2",
-    "name": "Pythagorean theorem",
+    "name": "Teorema de Pitágoras",
     "aliases": [
-      "pythagoras",
-      "pythagorean theorem",
-      "a squared plus b squared",
-      "hypotenuse",
-      "3-4-5 triangle"
+      "pitágoras",
+      "teorema de pitágoras",
+      "a ao quadrado mais b ao quadrado",
+      "hipotenusa",
+      "triângulo 3-4-5"
     ],
     "category": "geometry-trig",
-    "definition": "In a right triangle, the squares on the two legs sum to the square on the hypotenuse: a² + b² = c², with c opposite the right angle. It is the distance formula with the root unsquared.",
-    "reading": "“a squared plus b squared equals c squared”.",
+    "definition": "Em um triângulo retângulo, a soma dos quadrados dos dois catetos é igual ao quadrado da hipotenusa: a² + b² = c², com c oposto ao ângulo reto. É a fórmula da distância sem extrair a raiz.",
+    "reading": "“a ao quadrado mais b ao quadrado é igual a c ao quadrado”.",
     "examples": [
       {
         "tex": "3^2 + 4^2 = 9 + 16 = 25 = 5^2",
-        "explanation": "Legs 3 and 4 give hypotenuse 5."
+        "explanation": "Catetos 3 e 4 dão hipotenusa 5."
       }
     ],
     "relatedSymbols": [
@@ -806,7 +809,7 @@
       {
         "label": "OpenStax Prealgebra 2e",
         "url": "https://openstax.org/details/books/prealgebra-2e",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -814,21 +817,21 @@
     "id": "law-of-sines",
     "symbol": "a/sin A = b/sin B",
     "latex": "\\frac{a}{\\sin A} = \\frac{b}{\\sin B}",
-    "name": "Law of sines",
+    "name": "Lei dos senos",
     "aliases": [
-      "law of sines",
-      "sine rule",
-      "ASA triangle",
-      "AAS triangle",
-      "ambiguous case"
+      "lei dos senos",
+      "regra dos senos",
+      "triângulo ALA",
+      "triângulo LAA",
+      "caso ambíguo"
     ],
     "category": "geometry-trig",
-    "definition": "In any triangle, each side over the sine of its opposite angle gives the same ratio (twice the circumradius). It solves triangles given two angles, or two sides with a non-included angle.",
-    "reading": "“a over sine A equals b over sine B”.",
+    "definition": "Em qualquer triângulo, cada lado dividido pelo seno do ângulo oposto fornece a mesma razão (o dobro do raio da circunferência circunscrita). Resolve triângulos dados dois ângulos, ou dois lados com um ângulo não compreendido entre eles.",
+    "reading": "“a sobre seno de A é igual a b sobre seno de B”.",
     "examples": [
       {
         "tex": "\\frac{5}{\\sin 30^\\circ} = \\frac{b}{\\sin 45^\\circ} \\Rightarrow b = 5\\sqrt{2}",
-        "explanation": "With A = 30°, a = 5 and B = 45°: b = 5·(√2/2)/(1/2) = 5√2, about 7.07."
+        "explanation": "Com A = 30°, a = 5 e B = 45°: b = 5·(√2/2)/(1/2) = 5√2, aproximadamente 7,07."
       }
     ],
     "relatedSymbols": [
@@ -841,7 +844,7 @@
       {
         "label": "OpenStax Algebra and Trigonometry 2e",
         "url": "https://openstax.org/details/books/algebra-and-trigonometry-2e",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -849,21 +852,21 @@
     "id": "law-of-cosines",
     "symbol": "c² = a² + b² − 2ab cos C",
     "latex": "c^2 = a^2 + b^2 - 2ab\\cos C",
-    "name": "Law of cosines",
+    "name": "Lei dos cossenos",
     "aliases": [
-      "law of cosines",
-      "cosine rule",
-      "SSS triangle",
-      "SAS triangle",
-      "generalized pythagoras"
+      "lei dos cossenos",
+      "regra dos cossenos",
+      "triângulo LLL",
+      "triângulo LAL",
+      "pitágoras generalizado"
     ],
     "category": "geometry-trig",
-    "definition": "Generalizes Pythagoras to any triangle: c² = a² + b² − 2ab·cos C. When C is a right angle the correction term vanishes and Pythagoras returns.",
-    "reading": "“c squared equals a squared plus b squared minus 2 a b cosine C”.",
+    "definition": "Generaliza Pitágoras para qualquer triângulo: c² = a² + b² − 2ab·cos C. Quando C é um ângulo reto, o termo de correção se anula e o teorema de Pitágoras reaparece.",
+    "reading": "“c ao quadrado é igual a a ao quadrado mais b ao quadrado menos 2 a b cosseno de C”.",
     "examples": [
       {
         "tex": "c^2 = 25 + 49 - 2(5)(7)\\left(\\frac{1}{2}\\right) = 39",
-        "explanation": "With a = 5, b = 7 and included angle 60°: c = √39, about 6.24."
+        "explanation": "Com a = 5, b = 7 e ângulo compreendido de 60°: c = √39, aproximadamente 6,24."
       }
     ],
     "relatedSymbols": [
@@ -876,7 +879,7 @@
       {
         "label": "OpenStax Algebra and Trigonometry 2e",
         "url": "https://openstax.org/details/books/algebra-and-trigonometry-2e",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -884,21 +887,21 @@
     "id": "parabola",
     "symbol": "y = ax² + bx + c",
     "latex": "y = ax^2 + bx + c",
-    "name": "Parabola",
+    "name": "Parábola",
     "aliases": [
-      "parabola",
-      "quadratic curve",
-      "focus directrix",
-      "vertex form",
-      "u-shaped curve"
+      "parábola",
+      "curva quadrática",
+      "foco diretriz",
+      "forma canônica",
+      "curva em forma de U"
     ],
     "category": "geometry-trig",
-    "definition": "The set of points equally distant from a focus point and a directrix line. Its standard equation y = ax² + bx + c opens upward for a > 0; every ray parallel to its axis reflects through the focus.",
-    "reading": "“parabola”.",
+    "definition": "O conjunto dos pontos que estão a mesma distância de um ponto chamado foco e de uma reta chamada diretriz. Sua equação padrão y = ax² + bx + c abre para cima quando a > 0; todo raio paralelo ao seu eixo se reflete passando pelo foco.",
+    "reading": "“parábola”.",
     "examples": [
       {
         "tex": "y = x^2",
-        "explanation": "Focus (0, 1/4), directrix y = −1/4: each point is equally distant from both."
+        "explanation": "Foco (0, 1/4), diretriz y = −1/4: cada ponto está a mesma distância de ambos."
       }
     ],
     "relatedSymbols": [
@@ -912,7 +915,7 @@
       {
         "label": "OpenStax Algebra and Trigonometry 2e",
         "url": "https://openstax.org/details/books/algebra-and-trigonometry-2e",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -920,21 +923,21 @@
     "id": "ellipse",
     "symbol": "x²/a² + y²/b² = 1",
     "latex": "\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1",
-    "name": "Ellipse",
+    "name": "Elipse",
     "aliases": [
-      "ellipse",
+      "elipse",
       "oval",
-      "foci ellipse",
-      "major minor axis",
-      "eccentricity"
+      "focos da elipse",
+      "eixo maior e menor",
+      "excentricidade"
     ],
     "category": "geometry-trig",
-    "definition": "The set of points whose distances to two foci sum to a constant 2a. A circle is the special case of coincident foci; the shape's elongation is its eccentricity, between 0 and 1.",
-    "reading": "“ellipse”.",
+    "definition": "O conjunto dos pontos cujas distâncias a dois focos somam uma constante 2a. A circunferência é o caso particular de focos coincidentes; o alongamento da forma é sua excentricidade, entre 0 e 1.",
+    "reading": "“elipse”.",
     "examples": [
       {
         "tex": "\\frac{x^2}{25} + \\frac{y^2}{9} = 1",
-        "explanation": "Semi-axes 5 and 3; c² = 25 − 9 gives foci at (±4, 0)."
+        "explanation": "Semieixos 5 e 3; c² = 25 − 9 dá focos em (±4, 0)."
       }
     ],
     "relatedSymbols": [
@@ -948,7 +951,7 @@
       {
         "label": "OpenStax Algebra and Trigonometry 2e",
         "url": "https://openstax.org/details/books/algebra-and-trigonometry-2e",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -956,21 +959,21 @@
     "id": "hyperbola",
     "symbol": "x²/a² − y²/b² = 1",
     "latex": "\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1",
-    "name": "Hyperbola",
+    "name": "Hipérbole",
     "aliases": [
-      "hyperbola",
-      "two branches",
-      "asymptotes",
-      "foci hyperbola",
-      "rectangular hyperbola"
+      "hipérbole",
+      "dois ramos",
+      "assíntotas",
+      "focos da hipérbole",
+      "hipérbole equilátera"
     ],
     "category": "geometry-trig",
-    "definition": "The set of points whose distances to two foci differ by a constant 2a, forming two branches. Far out, each branch approaches its asymptotes; the sign pattern in the equation decides the opening direction.",
-    "reading": "“hyperbola”.",
+    "definition": "O conjunto dos pontos cujas distâncias a dois focos diferem de uma constante 2a, formando dois ramos. Longe do centro, cada ramo se aproxima de suas assíntotas; o padrão de sinais na equação decide a direção de abertura.",
+    "reading": "“hipérbole”.",
     "examples": [
       {
         "tex": "\\frac{x^2}{9} - \\frac{y^2}{16} = 1",
-        "explanation": "Opens left-right with foci at (±5, 0) and asymptotes y = ±(4/3)x."
+        "explanation": "Abre para a esquerda e para a direita com focos em (±5, 0) e assíntotas y = ±(4/3)x."
       }
     ],
     "relatedSymbols": [
@@ -983,7 +986,7 @@
       {
         "label": "OpenStax Algebra and Trigonometry 2e",
         "url": "https://openstax.org/details/books/algebra-and-trigonometry-2e",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -991,24 +994,24 @@
     "id": "tangent-line",
     "symbol": "y − f(a) = f′(a)(x − a)",
     "latex": "y - f(a) = f'(a)(x - a)",
-    "name": "Tangent line",
+    "name": "Reta tangente",
     "aliases": [
-      "tangent line",
-      "tangent to a curve",
-      "linear approximation",
-      "touching line",
-      "point-slope tangent"
+      "reta tangente",
+      "tangente a uma curva",
+      "aproximação linear",
+      "reta que toca a curva",
+      "tangente ponto-inclinação"
     ],
     "category": "geometry-trig",
     "relatedCategories": [
       "calculus"
     ],
-    "definition": "The line through (a, f(a)) with the curve's slope f′(a): the best straight-line fit at that point. It touches the graph there and heads in its instantaneous direction.",
-    "reading": "“the tangent line at a”.",
+    "definition": "A reta que passa por (a, f(a)) com o coeficiente angular da curva f′(a): a melhor aproximação por reta naquele ponto. Ela toca o gráfico ali e segue na direção instantânea da curva.",
+    "reading": "“a reta tangente em a”.",
     "examples": [
       {
         "tex": "y - 1 = 2(x - 1)",
-        "explanation": "Tangent to y = x² at (1, 1): slope 2 gives y = 2x − 1."
+        "explanation": "Tangente a y = x² em (1, 1): coeficiente angular 2 dá y = 2x − 1."
       }
     ],
     "relatedSymbols": [
@@ -1021,7 +1024,7 @@
       {
         "label": "OpenStax Calculus Volume 1",
         "url": "https://openstax.org/details/books/calculus-volume-1",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -1029,25 +1032,25 @@
     "id": "hyperbolic-functions",
     "symbol": "sinh cosh tanh",
     "latex": "\\sinh, \\cosh, \\tanh",
-    "name": "Hyperbolic functions",
+    "name": "Funções hiperbólicas",
     "aliases": [
-      "hyperbolic sine",
-      "hyperbolic cosine",
+      "seno hiperbólico",
+      "cosseno hiperbólico",
       "sinh",
       "cosh",
       "tanh",
-      "hyperbola parametrization"
+      "parametrização da hipérbole"
     ],
     "category": "geometry-trig",
     "relatedCategories": [
       "calculus"
     ],
-    "definition": "Exponential twins of the circular functions: sinh x = (eˣ − e⁻ˣ)/2 and cosh x = (eˣ + e⁻ˣ)/2. They parametrize the hyperbola x² − y² = 1 as (cosh t, sinh t) and satisfy cosh² − sinh² = 1.",
-    "reading": "“sinch”, “cosh”, “tanch”.",
+    "definition": "Versões exponenciais das funções circulares: senh x = (eˣ − e⁻ˣ)/2 e cosh x = (eˣ + e⁻ˣ)/2. Elas parametrizam a hipérbole x² − y² = 1 como (cosh t, senh t) e satisfazem cosh² − senh² = 1.",
+    "reading": "“senh”, “cosh”, “tanh”.",
     "examples": [
       {
         "tex": "\\cosh^2 x - \\sinh^2 x = 1",
-        "explanation": "The fundamental identity, with a minus where cosine has a plus."
+        "explanation": "A identidade fundamental, com um menos onde o cosseno tem um mais."
       }
     ],
     "relatedSymbols": [
@@ -1061,12 +1064,12 @@
       {
         "label": "OpenStax Calculus Volume 1",
         "url": "https://openstax.org/details/books/calculus-volume-1",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       },
       {
         "label": "NIST Digital Library of Mathematical Functions, ch. 4",
         "url": "https://dlmf.nist.gov/4",
-        "license": "NIST DLMF; see site for citing guidance; consulted, original wording"
+        "license": "NIST DLMF; ver orientações de citação no site; consultado, redação original"
       }
     ]
   },
@@ -1074,21 +1077,21 @@
     "id": "trigonometric-identities",
     "symbol": "sin² + cos² = 1",
     "latex": "\\sin^2 + \\cos^2 = 1",
-    "name": "Trigonometric identities",
+    "name": "Identidades trigonométricas",
     "aliases": [
-      "trig identities",
-      "pythagorean identity",
-      "angle sum",
-      "double angle",
-      "sin squared plus cos squared"
+      "identidades trigonométricas",
+      "identidade fundamental",
+      "soma de arcos",
+      "arco duplo",
+      "seno ao quadrado mais cosseno ao quadrado"
     ],
     "category": "geometry-trig",
-    "definition": "Equations relating trig functions that hold for every angle: the Pythagorean identity sin² + cos² = 1, angle-sum formulas, and double-angle forms. They simplify expressions and solve equations.",
-    "reading": "“sine squared plus cosine squared equals one”.",
+    "definition": "Equações que relacionam funções trigonométricas e valem para todo ângulo: a identidade fundamental sen² + cos² = 1, as fórmulas de soma de arcos e as formas do arco duplo. Elas simplificam expressões e resolvem equações.",
+    "reading": "“seno ao quadrado mais cosseno ao quadrado é igual a um”.",
     "examples": [
       {
         "tex": "\\sin 2x = 2\\sin x\\cos x",
-        "explanation": "Double-angle: at x = 30°, both sides equal √3/2."
+        "explanation": "Arco duplo: em x = 30°, ambos os lados valem √3/2."
       }
     ],
     "relatedSymbols": [
@@ -1102,7 +1105,7 @@
       {
         "label": "OpenStax Algebra and Trigonometry 2e",
         "url": "https://openstax.org/details/books/algebra-and-trigonometry-2e",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   }

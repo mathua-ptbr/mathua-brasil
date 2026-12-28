@@ -3,21 +3,21 @@
     "id": "limit",
     "symbol": "lim",
     "latex": "\\lim",
-    "name": "Limit",
+    "name": "Limite",
     "aliases": [
-      "limit",
+      "limite",
       "lim",
-      "approaches",
-      "tends to",
-      "one-sided limit"
+      "tende a",
+      "aproxima-se de",
+      "limite lateral"
     ],
     "category": "calculus",
-    "definition": "Describes the value a function approaches as its input approaches some point. The function need not attain the limit there; behavior nearby is what counts.",
-    "reading": "“the limit as x approaches a of f of x”.",
+    "definition": "Descreve o valor do qual uma função se aproxima quando sua entrada se aproxima de um ponto. A função não precisa assumir o limite nesse ponto; o que importa é o comportamento nas proximidades.",
+    "reading": "“o limite quando x tende a a de f de x”.",
     "examples": [
       {
         "tex": "\\lim_{x \\to 2} x^2 = 4",
-        "explanation": "x² gets arbitrarily close to 4 near x = 2."
+        "explanation": "x² fica arbitrariamente próximo de 4 perto de x = 2."
       }
     ],
     "relatedSymbols": [
@@ -30,7 +30,7 @@
       {
         "label": "OpenStax Calculus Volume 1",
         "url": "https://openstax.org/details/books/calculus-volume-1",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -38,21 +38,21 @@
     "id": "derivative-lagrange",
     "symbol": "f′(x)",
     "latex": "f'(x)",
-    "name": "Derivative (Lagrange notation)",
+    "name": "Derivada (notação de Lagrange)",
     "aliases": [
-      "derivative",
-      "f prime",
-      "prime notation",
-      "rate of change",
-      "lagrange notation"
+      "derivada",
+      "f linha",
+      "notação linha",
+      "taxa de variação",
+      "notação de Lagrange"
     ],
     "category": "calculus",
-    "definition": "Gives the instantaneous rate of change of f at x: the slope of the tangent line. It is itself a function, the limit of average rates over shrinking intervals.",
-    "reading": "“f prime of x”.",
+    "definition": "Fornece a taxa de variação instantânea de f em x: o coeficiente angular da reta tangente. É ela própria uma função, o limite das taxas médias em intervalos que encolhem.",
+    "reading": "“f linha de x”.",
     "examples": [
       {
         "tex": "f(x) = x^2 \\Rightarrow f'(x) = 2x",
-        "explanation": "At x = 3 the graph climbs with slope 6."
+        "explanation": "Em x = 3 o gráfico sobe com coeficiente angular 6."
       }
     ],
     "relatedSymbols": [
@@ -65,7 +65,7 @@
       {
         "label": "OpenStax Calculus Volume 1",
         "url": "https://openstax.org/details/books/calculus-volume-1",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -73,21 +73,21 @@
     "id": "derivative-leibniz",
     "symbol": "dy/dx",
     "latex": "\\frac{dy}{dx}",
-    "name": "Derivative (Leibniz notation)",
+    "name": "Derivada (notação de Leibniz)",
     "aliases": [
       "dy dx",
-      "leibniz notation",
+      "notação de Leibniz",
       "d dx",
-      "differential quotient",
-      "derivative fraction"
+      "quociente diferencial",
+      "derivada como fração"
     ],
     "category": "calculus",
-    "definition": "Writes the derivative as a ratio of differentials: the change in y per change in x. It keeps the variable visible, which helps with the chain rule and related rates.",
-    "reading": "“d y by d x”.",
+    "definition": "Escreve a derivada como razão de diferenciais: a variação de y por variação de x. Mantém a variável visível, o que ajuda na regra da cadeia e em taxas relacionadas.",
+    "reading": "“d y sobre d x”.",
     "examples": [
       {
-        "tex": "\\frac{dy}{dx} = 2x \\quad \\text{for } y = x^2",
-        "explanation": "Same derivative as f′(x), with the variable shown."
+        "tex": "\\frac{dy}{dx} = 2x \\quad \\text{para } y = x^2",
+        "explanation": "Mesma derivada que f′(x), com a variável explícita."
       }
     ],
     "relatedSymbols": [
@@ -100,7 +100,7 @@
       {
         "label": "OpenStax Calculus Volume 1",
         "url": "https://openstax.org/details/books/calculus-volume-1",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -108,25 +108,25 @@
     "id": "partial-derivative",
     "symbol": "∂",
     "latex": "\\partial",
-    "name": "Partial derivative",
+    "name": "Derivada parcial",
     "aliases": [
-      "partial",
-      "partial derivative",
+      "parcial",
+      "derivada parcial",
       "del",
-      "curly d",
-      "partial differential"
+      "d curvo",
+      "diferencial parcial"
     ],
     "category": "calculus",
-    "definition": "Differentiates a function of several variables with respect to one of them, holding the others fixed. The rounded ∂ distinguishes it from the ordinary d.",
-    "reading": "“partial of f with respect to x”.",
+    "definition": "Deriva uma função de várias variáveis em relação a uma delas, mantendo as outras fixas. O ∂ arredondado a distingue do d comum.",
+    "reading": "“parcial de f em relação a x”.",
     "examples": [
       {
         "tex": "f(x, y) = x^2 y \\Rightarrow \\frac{\\partial f}{\\partial x} = 2xy",
-        "explanation": "Treat y as a constant and differentiate in x."
+        "explanation": "Trate y como constante e derive em x."
       }
     ],
     "commonMistakes": [
-      "Reading ∂ as a Greek delta; it is a distinct symbol for partial change."
+      "Ler ∂ como delta grego; é um símbolo distinto para variação parcial."
     ],
     "relatedSymbols": [
       "derivative-leibniz",
@@ -138,12 +138,12 @@
       {
         "label": "OpenStax Calculus Volume 3",
         "url": "https://openstax.org/details/books/calculus-volume-3",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       },
       {
         "label": "Unicode Mathematical Operators code chart",
         "url": "https://www.unicode.org/charts/PDF/U2200.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       }
     ]
   },
@@ -151,21 +151,21 @@
     "id": "differential",
     "symbol": "dx",
     "latex": "dx",
-    "name": "Differential",
+    "name": "Diferencial",
     "aliases": [
-      "differential",
+      "diferencial",
       "dx",
       "infinitesimal",
       "dy",
-      "total differential"
+      "diferencial total"
     ],
     "category": "calculus",
-    "definition": "Denotes an infinitesimal change in a variable. Differentials appear in integrals (dx marks the variable), in derivative ratios, and in linear approximations dy ≈ f′(x)dx.",
+    "definition": "Indica uma variação infinitesimal de uma variável. Os diferenciais aparecem em integrais (dx marca a variável), em razões de derivadas e em aproximações lineares dy ≈ f′(x)dx.",
     "reading": "“d x”.",
     "examples": [
       {
         "tex": "dy = 2x\\,dx",
-        "explanation": "For y = x², a small step dx changes y by about 2x·dx."
+        "explanation": "Para y = x², um pequeno passo dx altera y em cerca de 2x·dx."
       }
     ],
     "relatedSymbols": [
@@ -177,7 +177,7 @@
       {
         "label": "OpenStax Calculus Volume 1",
         "url": "https://openstax.org/details/books/calculus-volume-1",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -188,23 +188,24 @@
     "name": "Integral",
     "aliases": [
       "integral",
-      "antiderivative",
-      "indefinite integral",
-      "definite integral",
-      "area under curve",
-      "long s"
+      "antiderivada",
+      "primitiva",
+      "integral indefinida",
+      "integral definida",
+      "área sob a curva",
+      "s alongado"
     ],
     "category": "calculus",
-    "definition": "Accumulates a quantity: area under a curve, total from a rate, or an antiderivative. A definite integral carries limits and evaluates to a number; an indefinite one carries +C and gives a family of functions.",
-    "reading": "“the integral of f of x d x”.",
+    "definition": "Acumula uma quantidade: área sob uma curva, total a partir de uma taxa ou uma antiderivada. Uma integral definida tem limites e resulta em um número; uma indefinida traz +C e fornece uma família de funções.",
+    "reading": "“a integral de f de x d x”.",
     "examples": [
       {
         "tex": "\\int x^2\\,dx = \\frac{x^3}{3} + C",
-        "explanation": "Differentiating x³/3 returns x², so it is an antiderivative."
+        "explanation": "Derivar x³/3 retorna x², então ela é uma antiderivada."
       },
       {
         "tex": "\\int_0^1 x\\,dx = \\frac{1}{2}",
-        "explanation": "The triangular area under y = x from 0 to 1."
+        "explanation": "A área triangular sob y = x de 0 a 1."
       }
     ],
     "relatedSymbols": [
@@ -217,12 +218,12 @@
       {
         "label": "OpenStax Calculus Volume 1",
         "url": "https://openstax.org/details/books/calculus-volume-1",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       },
       {
         "label": "Unicode Mathematical Operators code chart",
         "url": "https://www.unicode.org/charts/PDF/U2200.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       }
     ]
   },
@@ -230,20 +231,20 @@
     "id": "double-integral",
     "symbol": "∬",
     "latex": "\\iint",
-    "name": "Double integral",
+    "name": "Integral dupla",
     "aliases": [
-      "double integral",
+      "integral dupla",
       "iint",
-      "surface integral flat",
-      "iterated integral"
+      "integral de superfície plana",
+      "integral iterada"
     ],
     "category": "calculus",
-    "definition": "Integrates a function of two variables over a region: volume under a surface, or mass from a density. It is usually evaluated as two nested single integrals.",
-    "reading": "“the double integral over R of f”.",
+    "definition": "Integra uma função de duas variáveis sobre uma região: volume sob uma superfície ou massa a partir de uma densidade. Costuma ser calculada como duas integrais simples encaixadas.",
+    "reading": "“a integral dupla sobre R de f”.",
     "examples": [
       {
         "tex": "\\iint_R 1\\,dA",
-        "explanation": "Integrating 1 over R gives the area of R."
+        "explanation": "Integrar 1 sobre R fornece a área de R."
       }
     ],
     "relatedSymbols": [
@@ -256,7 +257,7 @@
       {
         "label": "OpenStax Calculus Volume 3",
         "url": "https://openstax.org/details/books/calculus-volume-3",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -264,19 +265,19 @@
     "id": "triple-integral",
     "symbol": "∭",
     "latex": "\\iiint",
-    "name": "Triple integral",
+    "name": "Integral tripla",
     "aliases": [
-      "triple integral",
+      "integral tripla",
       "iiint",
-      "volume integral"
+      "integral de volume"
     ],
     "category": "calculus",
-    "definition": "Integrates a function of three variables over a solid: hypervolume, or mass from a 3D density. Evaluated as three nested single integrals.",
-    "reading": "“the triple integral over E of f”.",
+    "definition": "Integra uma função de três variáveis sobre um sólido: hipervolume ou massa a partir de uma densidade tridimensional. É calculada como três integrais simples encaixadas.",
+    "reading": "“a integral tripla sobre E de f”.",
     "examples": [
       {
         "tex": "\\iiint_E 1\\,dV",
-        "explanation": "Integrating 1 over E gives the volume of E."
+        "explanation": "Integrar 1 sobre E fornece o volume de E."
       }
     ],
     "relatedSymbols": [
@@ -288,7 +289,7 @@
       {
         "label": "OpenStax Calculus Volume 3",
         "url": "https://openstax.org/details/books/calculus-volume-3",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -296,21 +297,21 @@
     "id": "line-integral",
     "symbol": "∫_C",
     "latex": "\\int_C",
-    "name": "Line integral",
+    "name": "Integral de linha",
     "aliases": [
-      "line integral",
-      "path integral",
-      "curve integral",
-      "contour integral open",
-      "work integral"
+      "integral de linha",
+      "integral de caminho",
+      "integral de curva",
+      "integral de contorno aberto",
+      "integral de trabalho"
     ],
     "category": "calculus",
-    "definition": "Integrates along a curve C rather than an interval: work done by a force field, or total of a scalar field along a path.",
-    "reading": "“the integral over the curve C”.",
+    "definition": "Integra ao longo de uma curva C em vez de um intervalo: trabalho realizado por um campo de forças ou total de um campo escalar ao longo de um caminho.",
+    "reading": "“a integral sobre a curva C”.",
     "examples": [
       {
         "tex": "\\int_C \\mathbf{F} \\cdot d\\mathbf{r}",
-        "explanation": "Work of the force field F along path C."
+        "explanation": "Trabalho do campo de forças F ao longo do caminho C."
       }
     ],
     "relatedSymbols": [
@@ -323,7 +324,7 @@
       {
         "label": "OpenStax Calculus Volume 3",
         "url": "https://openstax.org/details/books/calculus-volume-3",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -331,21 +332,21 @@
     "id": "contour-integral",
     "symbol": "∮",
     "latex": "\\oint",
-    "name": "Contour (closed-loop) integral",
+    "name": "Integral de contorno (laço fechado)",
     "aliases": [
-      "contour integral",
+      "integral de contorno",
       "oint",
-      "closed loop integral",
-      "circulation",
-      "closed contour"
+      "integral de laço fechado",
+      "circulação",
+      "contorno fechado"
     ],
     "category": "calculus",
-    "definition": "A line integral around a closed loop, marked by the circle on the integral sign. It measures circulation of a field or, in complex analysis, picks up enclosed singularities.",
-    "reading": "“the integral around the closed curve”.",
+    "definition": "Uma integral de linha ao longo de um laço fechado, marcada pelo círculo no sinal de integral. Mede a circulação de um campo ou, em análise complexa, captura singularidades envolvidas.",
+    "reading": "“a integral ao longo da curva fechada”.",
     "examples": [
       {
         "tex": "\\oint_C \\mathbf{F} \\cdot d\\mathbf{r}",
-        "explanation": "Net circulation of F around the loop C."
+        "explanation": "Circulação líquida de F ao redor do laço C."
       }
     ],
     "relatedSymbols": [
@@ -357,12 +358,12 @@
       {
         "label": "OpenStax Calculus Volume 3",
         "url": "https://openstax.org/details/books/calculus-volume-3",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       },
       {
         "label": "Unicode Mathematical Operators code chart",
         "url": "https://www.unicode.org/charts/PDF/U2200.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       }
     ]
   },
@@ -370,24 +371,24 @@
     "id": "nabla-gradient",
     "symbol": "∇",
     "latex": "\\nabla",
-    "name": "Nabla (gradient)",
+    "name": "Nabla (gradiente)",
     "aliases": [
       "nabla",
-      "del operator",
-      "gradient",
+      "operador del",
+      "gradiente",
       "grad",
-      "upside down delta"
+      "delta invertido"
     ],
     "category": "calculus",
     "relatedCategories": [
       "linear-discrete"
     ],
-    "definition": "The vector differential operator (∂/∂x, ∂/∂y, ∂/∂z). Applied to a scalar field it gives the gradient: the direction and rate of steepest increase.",
-    "reading": "“del” or “the gradient of f”.",
+    "definition": "O operador diferencial vetorial (∂/∂x, ∂/∂y, ∂/∂z). Aplicado a um campo escalar, fornece o gradiente: a direção e a taxa de crescimento mais acentuado.",
+    "reading": "“del” ou “o gradiente de f”.",
     "examples": [
       {
         "tex": "\\nabla f = \\left(\\frac{\\partial f}{\\partial x}, \\frac{\\partial f}{\\partial y}\\right)",
-        "explanation": "Gradient of a two-variable function."
+        "explanation": "Gradiente de uma função de duas variáveis."
       }
     ],
     "relatedSymbols": [
@@ -400,12 +401,12 @@
       {
         "label": "OpenStax Calculus Volume 3",
         "url": "https://openstax.org/details/books/calculus-volume-3",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       },
       {
         "label": "Unicode Mathematical Operators code chart",
         "url": "https://www.unicode.org/charts/PDF/U2200.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       }
     ]
   },
@@ -413,21 +414,21 @@
     "id": "divergence",
     "symbol": "∇·F",
     "latex": "\\nabla \\cdot \\mathbf{F}",
-    "name": "Divergence",
+    "name": "Divergente",
     "aliases": [
-      "divergence",
+      "divergente",
       "div F",
-      "del dot",
-      "source density",
-      "flux density"
+      "del escalar",
+      "densidade de fonte",
+      "densidade de fluxo"
     ],
     "category": "calculus",
-    "definition": "Measures how much a vector field spreads out from each point: positive divergence marks a source, negative a sink. It is a scalar built from partial derivatives.",
-    "reading": "“the divergence of F”.",
+    "definition": "Mede o quanto um campo vetorial se espalha a partir de cada ponto: divergente positivo marca uma fonte, negativo um sumidouro. É um escalar construído a partir de derivadas parciais.",
+    "reading": "“o divergente de F”.",
     "examples": [
       {
         "tex": "\\nabla \\cdot (x, y) = 2",
-        "explanation": "The field flows outward everywhere at rate 2."
+        "explanation": "O campo flui para fora em todos os pontos à taxa 2."
       }
     ],
     "relatedSymbols": [
@@ -440,7 +441,7 @@
       {
         "label": "OpenStax Calculus Volume 3",
         "url": "https://openstax.org/details/books/calculus-volume-3",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -448,20 +449,20 @@
     "id": "curl",
     "symbol": "∇×F",
     "latex": "\\nabla \\times \\mathbf{F}",
-    "name": "Curl",
+    "name": "Rotacional",
     "aliases": [
-      "curl",
-      "rotation field",
-      "del cross",
-      "vorticity"
+      "rotacional",
+      "campo de rotação",
+      "del vetorial",
+      "vorticidade"
     ],
     "category": "calculus",
-    "definition": "Measures the rotation of a vector field at each point: the axis and strength a paddle wheel would spin. Zero curl means locally rotation-free.",
-    "reading": "“the curl of F”.",
+    "definition": "Mede a rotação de um campo vetorial em cada ponto: o eixo e a intensidade com que um cata-vento giraria. Rotacional nulo significa ausência local de rotação.",
+    "reading": "“o rotacional de F”.",
     "examples": [
       {
         "tex": "\\nabla \\times (-y, x) = 2\\mathbf{k}",
-        "explanation": "Uniform counterclockwise rotation about the z-axis."
+        "explanation": "Rotação uniforme no sentido anti-horário em torno do eixo z."
       }
     ],
     "relatedSymbols": [
@@ -474,7 +475,7 @@
       {
         "label": "OpenStax Calculus Volume 3",
         "url": "https://openstax.org/details/books/calculus-volume-3",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -482,21 +483,21 @@
     "id": "laplacian",
     "symbol": "∇²",
     "latex": "\\nabla^2",
-    "name": "Laplacian",
+    "name": "Laplaciano",
     "aliases": [
-      "laplacian",
-      "del squared",
-      "nabla squared",
-      "laplace operator",
-      "harmonic operator"
+      "laplaciano",
+      "del ao quadrado",
+      "nabla ao quadrado",
+      "operador de Laplace",
+      "operador harmônico"
     ],
     "category": "calculus",
-    "definition": "The divergence of the gradient: the sum of unmixed second partials. It measures how a value differs from its local average, and appears in heat, wave and potential equations.",
-    "reading": "“the Laplacian of f”.",
+    "definition": "O divergente do gradiente: a soma das derivadas parciais segundas não mistas. Mede o quanto um valor difere da média local e aparece nas equações do calor, da onda e de potencial.",
+    "reading": "“o laplaciano de f”.",
     "examples": [
       {
         "tex": "\\nabla^2 f = \\frac{\\partial^2 f}{\\partial x^2} + \\frac{\\partial^2 f}{\\partial y^2}",
-        "explanation": "Laplacian in two variables."
+        "explanation": "Laplaciano em duas variáveis."
       }
     ],
     "relatedSymbols": [
@@ -508,7 +509,7 @@
       {
         "label": "OpenStax Calculus Volume 3",
         "url": "https://openstax.org/details/books/calculus-volume-3",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -516,20 +517,20 @@
     "id": "epsilon-delta",
     "symbol": "ε–δ",
     "latex": "\\epsilon\\text{-}\\delta",
-    "name": "Epsilon-delta definition",
+    "name": "Definição épsilon-delta",
     "aliases": [
-      "epsilon delta",
-      "rigorous limit",
-      "for every epsilon",
-      "limit definition"
+      "épsilon delta",
+      "limite rigoroso",
+      "para todo épsilon",
+      "definição de limite"
     ],
     "category": "calculus",
-    "definition": "Makes “approaches” precise: lim(x→a) f(x) = L means every error tolerance ε around L can be met by keeping x within some distance δ of a.",
-    "reading": "“for every epsilon there exists a delta”.",
+    "definition": "Torna preciso o “aproxima-se”: lim(x→a) f(x) = L significa que toda tolerância de erro ε em torno de L pode ser atendida mantendo x a uma certa distância δ de a.",
+    "reading": "“para todo épsilon existe um delta”.",
     "examples": [
       {
         "tex": "\\forall \\epsilon > 0\\; \\exists \\delta > 0: |x - a| < \\delta \\Rightarrow |f(x) - L| < \\epsilon",
-        "explanation": "Closeness in output is guaranteed by closeness in input."
+        "explanation": "A proximidade na saída é garantida pela proximidade na entrada."
       }
     ],
     "relatedSymbols": [
@@ -543,7 +544,7 @@
       {
         "label": "OpenStax Calculus Volume 1",
         "url": "https://openstax.org/details/books/calculus-volume-1",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -551,28 +552,29 @@
     "id": "infinity",
     "symbol": "∞",
     "latex": "\\infty",
-    "name": "Infinity",
+    "name": "Infinito",
     "aliases": [
-      "infinity",
-      "infinite",
-      "lemniscate",
-      "endless"
+      "infinito",
+      "infinito",
+      "lemniscata",
+      "sem fim",
+      "ilimitado"
     ],
     "category": "calculus",
-    "definition": "Denotes unboundedness: growth beyond any bound, or a limit taken arbitrarily far out. It is not a number, so it follows special arithmetic rules.",
-    "reading": "“infinity”.",
+    "definition": "Indica ilimitação: crescimento além de qualquer limite, ou um limite tomado arbitrariamente longe. Não é um número, portanto segue regras aritméticas especiais.",
+    "reading": "“infinito”.",
     "examples": [
       {
         "tex": "\\lim_{x \\to \\infty} \\frac{1}{x} = 0",
-        "explanation": "One over x vanishes as x grows without bound."
+        "explanation": "Um sobre x tende a zero quando x cresce sem limite."
       },
       {
         "tex": "[0, \\infty)",
-        "explanation": "All nonnegative numbers; infinity takes a parenthesis."
+        "explanation": "Todos os números não negativos; o infinito recebe parêntese."
       }
     ],
     "commonMistakes": [
-      "Treating ∞ − ∞ as 0; it is indeterminate without further analysis."
+      "Tratar ∞ − ∞ como 0; é indeterminado sem análise adicional."
     ],
     "relatedSymbols": [
       "limit",
@@ -583,12 +585,12 @@
       {
         "label": "OpenStax Calculus Volume 1",
         "url": "https://openstax.org/details/books/calculus-volume-1",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       },
       {
         "label": "Unicode Mathematical Operators code chart",
         "url": "https://www.unicode.org/charts/PDF/U2200.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       }
     ]
   },
@@ -596,20 +598,20 @@
     "id": "supremum",
     "symbol": "sup",
     "latex": "\\sup",
-    "name": "Supremum",
+    "name": "Supremo",
     "aliases": [
-      "supremum",
+      "supremo",
       "sup",
-      "least upper bound",
-      "lub"
+      "menor cota superior",
+      "limite superior mínimo"
     ],
     "category": "calculus",
-    "definition": "The least upper bound of a set: no member exceeds it, and any smaller number is exceeded by some member. It need not belong to the set.",
-    "reading": "“the supremum of S”.",
+    "definition": "A menor cota superior de um conjunto: nenhum elemento o excede, e qualquer número menor é ultrapassado por algum elemento. Não precisa pertencer ao conjunto.",
+    "reading": "“o supremo de S”.",
     "examples": [
       {
         "tex": "\\sup (0, 1) = 1",
-        "explanation": "Nothing in the open interval reaches 1, yet nothing smaller bounds it."
+        "explanation": "Nada no intervalo aberto alcança 1, mas nenhum número menor o limita."
       }
     ],
     "relatedSymbols": [
@@ -622,7 +624,7 @@
       {
         "label": "OpenStax Calculus Volume 1",
         "url": "https://openstax.org/details/books/calculus-volume-1",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -630,20 +632,20 @@
     "id": "infimum",
     "symbol": "inf",
     "latex": "\\inf",
-    "name": "Infimum",
+    "name": "Ínfimo",
     "aliases": [
-      "infimum",
+      "ínfimo",
       "inf",
-      "greatest lower bound",
-      "glb"
+      "maior cota inferior",
+      "limite inferior máximo"
     ],
     "category": "calculus",
-    "definition": "The greatest lower bound of a set: no member goes below it, and any larger number is undercut by some member.",
-    "reading": "“the infimum of S”.",
+    "definition": "A maior cota inferior de um conjunto: nenhum elemento fica abaixo dele, e qualquer número maior é superado por algum elemento.",
+    "reading": "“o ínfimo de S”.",
     "examples": [
       {
         "tex": "\\inf (0, 1) = 0",
-        "explanation": "Zero bounds the interval below without belonging to it."
+        "explanation": "Zero limita o intervalo por baixo sem pertencer a ele."
       }
     ],
     "relatedSymbols": [
@@ -656,7 +658,7 @@
       {
         "label": "OpenStax Calculus Volume 1",
         "url": "https://openstax.org/details/books/calculus-volume-1",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -664,28 +666,28 @@
     "id": "euler-number",
     "symbol": "e",
     "latex": "e",
-    "name": "Euler's number",
+    "name": "Número de Euler",
     "aliases": [
-      "euler number",
-      "e constant",
-      "2.71828",
-      "natural base",
-      "exponential base"
+      "número de Euler",
+      "constante e",
+      "2,71828",
+      "base natural",
+      "base exponencial"
     ],
     "category": "calculus",
     "relatedCategories": [
       "advanced"
     ],
-    "definition": "The base of natural logarithms, about 2.71828. It arises from continuous growth and has the defining property that eˣ is its own derivative.",
+    "definition": "A base dos logaritmos naturais, aproximadamente 2,71828. Surge do crescimento contínuo e tem a propriedade definidora de que eˣ é sua própria derivada.",
     "reading": "“e”.",
     "examples": [
       {
         "tex": "e = \\lim_{n \\to \\infty} \\left(1 + \\frac{1}{n}\\right)^n",
-        "explanation": "The compound-interest limit defining e."
+        "explanation": "O limite de juros compostos que define e."
       },
       {
         "tex": "e^{i\\pi} + 1 = 0",
-        "explanation": "Euler's identity links e, i, pi, 1 and 0."
+        "explanation": "A identidade de Euler relaciona e, i, pi, 1 e 0."
       }
     ],
     "relatedSymbols": [
@@ -698,12 +700,12 @@
       {
         "label": "OpenStax Precalculus 2e",
         "url": "https://openstax.org/details/books/precalculus-2e",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       },
       {
         "label": "NIST Digital Library of Mathematical Functions, ch. 4",
         "url": "https://dlmf.nist.gov/4",
-        "license": "NIST DLMF; see site for citing guidance; consulted, original wording"
+        "license": "NIST DLMF; ver orientações de citação no site; consultado, redação original"
       }
     ]
   },
@@ -711,22 +713,22 @@
     "id": "riemann-sum",
     "symbol": "Σ f(xᵢ)Δx",
     "latex": "\\sum f(x_i)\\Delta x",
-    "name": "Riemann sum",
+    "name": "Soma de Riemann",
     "aliases": [
-      "riemann sum",
-      "left endpoint",
-      "right endpoint",
-      "midpoint rule",
-      "trapezoid rule",
-      "rectangle approximation"
+      "soma de Riemann",
+      "ponto à esquerda",
+      "ponto à direita",
+      "regra do ponto médio",
+      "regra do trapézio",
+      "aproximação por retângulos"
     ],
     "category": "calculus",
-    "definition": "Approximates an integral by rectangles: sample the function in each subinterval, multiply by the width, and add. Finer subdivisions give better approximations; the limit is the integral.",
-    "reading": "“the sum of f of x-i times delta x”.",
+    "definition": "Aproxima uma integral por retângulos: amostra a função em cada subintervalo, multiplica pela largura e soma. Subdivisões mais finas dão melhores aproximações; o limite é a integral.",
+    "reading": "“a soma de f de x-i vezes delta x”.",
     "examples": [
       {
         "tex": "\\sum_{i=1}^{n} f(x_i)\\,\\Delta x \\to \\int_a^b f(x)\\,dx",
-        "explanation": "As rectangles narrow, the sum tends to the integral."
+        "explanation": "À medida que os retângulos estreitam, a soma tende à integral."
       }
     ],
     "relatedSymbols": [
@@ -739,7 +741,7 @@
       {
         "label": "OpenStax Calculus Volume 1",
         "url": "https://openstax.org/details/books/calculus-volume-1",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -747,20 +749,20 @@
     "id": "continuity-note",
     "symbol": "continuous",
     "latex": "\\text{continuous}",
-    "name": "Continuity",
+    "name": "Continuidade",
     "aliases": [
-      "continuous",
-      "continuity",
-      "no jumps",
-      "draw without lifting"
+      "contínua",
+      "continuidade",
+      "sem saltos",
+      "desenhar sem levantar o lápis"
     ],
     "category": "calculus",
-    "definition": "A function is continuous at a point when its limit there equals its value: no jump, break or hole. Polynomials, exponentials, sines and cosines are continuous everywhere they are defined.",
-    "reading": "“f is continuous at a”.",
+    "definition": "Uma função é contínua em um ponto quando seu limite ali é igual ao seu valor: sem salto, quebra ou buraco. Polinômios, exponenciais, senos e cossenos são contínuos em todo o seu domínio.",
+    "reading": "“f é contínua em a”.",
     "examples": [
       {
         "tex": "\\lim_{x \\to a} f(x) = f(a)",
-        "explanation": "The three-part test: defined, limit exists, and they agree."
+        "explanation": "O teste de três partes: definida, limite existe, e eles coincidem."
       }
     ],
     "relatedSymbols": [
@@ -772,34 +774,34 @@
       {
         "label": "OpenStax Calculus Volume 1",
         "url": "https://openstax.org/details/books/calculus-volume-1",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ],
-    "notes": "Continuity has no single standard symbol; the entry covers the concept because limits and derivatives depend on it."
+    "notes": "A continuidade não tem um único símbolo padrão; o verbete cobre o conceito porque limites e derivadas dependem dela."
   },
   {
     "id": "lhopital-rule",
     "symbol": "lim f/g",
     "latex": "\\lim_{x \\to c} \\frac{f(x)}{g(x)}",
-    "name": "L'Hôpital's rule",
+    "name": "Regra de L'Hôpital",
     "aliases": [
       "lhopital",
-      "lhopital rule",
-      "0/0 limit",
-      "indeterminate form",
-      "hospital rule"
+      "regra de lhopital",
+      "limite 0/0",
+      "forma indeterminada",
+      "regra do hospital"
     ],
     "category": "calculus",
-    "definition": "For 0/0 or ∞/∞ limits with f and g differentiable near c (and g′ nonzero there), the limit of f/g equals the limit of f′/g′ when the latter exists. Confirm the indeterminate form first; the rule never applies otherwise.",
-    "reading": "“the limit of f over g”.",
+    "definition": "Para limites 0/0 ou ∞/∞ com f e g deriváveis perto de c (e g′ não nulo ali), o limite de f/g é igual ao limite de f′/g′ quando este existe. Confirme primeiro a forma indeterminada; a regra nunca se aplica caso contrário.",
+    "reading": "“o limite de f sobre g”.",
     "examples": [
       {
         "tex": "\\lim_{x \\to 0} \\frac{\\sin x}{x} = \\lim_{x \\to 0} \\cos x = 1",
-        "explanation": "Both top and bottom vanish at 0, so differentiate each: cosine at 0 is 1."
+        "explanation": "Numerador e denominador se anulam em 0, então derive cada um: cosseno em 0 é 1."
       }
     ],
     "commonMistakes": [
-      "Applying the rule to a limit that is not 0/0 or ∞/∞."
+      "Aplicar a regra a um limite que não é 0/0 nem ∞/∞."
     ],
     "relatedSymbols": [
       "limit",
@@ -811,7 +813,7 @@
       {
         "label": "OpenStax Calculus Volume 1",
         "url": "https://openstax.org/details/books/calculus-volume-1",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -819,20 +821,20 @@
     "id": "chain-rule",
     "symbol": "dy/dx = dy/du · du/dx",
     "latex": "\\frac{dy}{dx} = \\frac{dy}{du} \\cdot \\frac{du}{dx}",
-    "name": "Chain rule",
+    "name": "Regra da cadeia",
     "aliases": [
-      "chain rule",
-      "composite derivative",
-      "outside inside derivative",
+      "regra da cadeia",
+      "derivada de composta",
+      "derivada de fora e dentro",
       "dydu dudx"
     ],
     "category": "calculus",
-    "definition": "Differentiates a composition: differentiate the outer function evaluated at the inner value, then multiply by the inner function's derivative.",
-    "reading": "“d y by d x equals d y by d u times d u by d x”.",
+    "definition": "Deriva uma composição: derive a função externa avaliada no valor interno e multiplique pela derivada da função interna.",
+    "reading": "“d y por d x é igual a d y por d u vezes d u por d x”.",
     "examples": [
       {
         "tex": "\\frac{d}{dx}(3x+1)^2 = 2(3x+1) \\cdot 3",
-        "explanation": "Outer derivative 2(3x+1) times inner derivative 3."
+        "explanation": "Derivada externa 2(3x+1) vezes a derivada interna 3."
       }
     ],
     "relatedSymbols": [
@@ -845,7 +847,7 @@
       {
         "label": "OpenStax Calculus Volume 1",
         "url": "https://openstax.org/details/books/calculus-volume-1",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -853,21 +855,21 @@
     "id": "integration-by-parts",
     "symbol": "∫u dv",
     "latex": "\\int u\\,dv",
-    "name": "Integration by parts",
+    "name": "Integração por partes",
     "aliases": [
-      "integration by parts",
-      "u dv minus v du",
-      "product antiderivative",
+      "integração por partes",
+      "u dv menos v du",
+      "antiderivada de produto",
       "IBP",
-      "parts formula"
+      "fórmula das partes"
     ],
     "category": "calculus",
-    "definition": "Integrates products by shifting the derivative: ∫u dv = uv − ∫v du. Pick u to simplify under differentiation (logarithms, powers) and dv to integrate easily (exponentials, sines).",
-    "reading": "“the integral of u d v”.",
+    "definition": "Integra produtos deslocando a derivada: ∫u dv = uv − ∫v du. Escolha u para simplificar sob derivação (logaritmos, potências) e dv para integrar facilmente (exponenciais, senos).",
+    "reading": "“a integral de u d v”.",
     "examples": [
       {
         "tex": "\\int x e^x\\,dx = x e^x - e^x + C",
-        "explanation": "With u = x and dv = e^x dx: uv minus the integral of v du."
+        "explanation": "Com u = x e dv = e^x dx: uv menos a integral de v du."
       }
     ],
     "relatedSymbols": [
@@ -880,7 +882,7 @@
       {
         "label": "OpenStax Calculus Volume 2",
         "url": "https://openstax.org/details/books/calculus-volume-2",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -888,24 +890,24 @@
     "id": "taylor-series",
     "symbol": "Σ f⁽ⁿ⁾(a)/n! (x−a)ⁿ",
     "latex": "\\sum_{n=0}^{\\infty} \\frac{f^{(n)}(a)}{n!}(x-a)^n",
-    "name": "Taylor series",
+    "name": "Série de Taylor",
     "aliases": [
-      "taylor series",
-      "maclaurin series",
-      "power series expansion",
-      "polynomial approximation",
-      "taylor polynomial"
+      "série de Taylor",
+      "série de Maclaurin",
+      "expansão em série de potências",
+      "aproximação polinomial",
+      "polinômio de Taylor"
     ],
     "category": "calculus",
     "relatedCategories": [
       "algebra"
     ],
-    "definition": "Rebuilds a smooth function from its derivatives at one point: matching value, slope, curvature and beyond. Centered at zero it is called a Maclaurin series; stopping after finitely many terms gives polynomial approximations.",
-    "reading": "“the Taylor series of f at a”.",
+    "definition": "Reconstrói uma função suave a partir de suas derivadas em um ponto: igualando valor, inclinação, curvatura e além. Centrada em zero, é chamada série de Maclaurin; parar após finitos termos dá aproximações polinomiais.",
+    "reading": "“a série de Taylor de f em a”.",
     "examples": [
       {
         "tex": "e^x = \\sum_{n=0}^{\\infty} \\frac{x^n}{n!}",
-        "explanation": "Every derivative of eˣ at zero is 1, leaving the cleanest series of all."
+        "explanation": "Toda derivada de eˣ em zero é 1, resultando na série mais limpa de todas."
       }
     ],
     "relatedSymbols": [
@@ -919,7 +921,7 @@
       {
         "label": "OpenStax Calculus Volume 2",
         "url": "https://openstax.org/details/books/calculus-volume-2",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -927,21 +929,21 @@
     "id": "fundamental-theorem-calculus",
     "symbol": "∫ₐᵇ f = F(b) − F(a)",
     "latex": "\\int_a^b f = F(b) - F(a)",
-    "name": "Fundamental theorem of calculus",
+    "name": "Teorema fundamental do cálculo",
     "aliases": [
-      "fundamental theorem",
-      "FTC",
-      "antiderivative evaluation",
-      "differentiation integration inverse",
-      "net change theorem"
+      "teorema fundamental",
+      "TFC",
+      "avaliação de antiderivada",
+      "derivação e integração inversas",
+      "teorema da variação líquida"
     ],
     "category": "calculus",
-    "definition": "Links differentiation and integration in two parts: differentiating an accumulated area recovers the function, and a definite integral equals any antiderivative's net change. It turns area problems into antiderivative evaluations.",
-    "reading": "“the fundamental theorem of calculus”.",
+    "definition": "Liga derivação e integração em duas partes: derivar uma área acumulada recupera a função, e uma integral definida é igual à variação líquida de qualquer antiderivada. Transforma problemas de área em avaliações de antiderivadas.",
+    "reading": "“o teorema fundamental do cálculo”.",
     "examples": [
       {
         "tex": "\\int_0^1 2x\\,dx = 1^2 - 0^2 = 1",
-        "explanation": "An antiderivative is x²; evaluate at the endpoints and subtract."
+        "explanation": "Uma antiderivada é x²; avalie nos extremos e subtraia."
       }
     ],
     "relatedSymbols": [
@@ -953,7 +955,7 @@
       {
         "label": "OpenStax Calculus Volume 1",
         "url": "https://openstax.org/details/books/calculus-volume-1",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -961,21 +963,21 @@
     "id": "mean-value-theorem",
     "symbol": "f′(c)",
     "latex": "f'(c)",
-    "name": "Mean value theorem",
+    "name": "Teorema do valor médio",
     "aliases": [
-      "mean value theorem",
-      "MVT",
-      "rolle theorem",
-      "average slope attained",
-      "lagrange MVT"
+      "teorema do valor médio",
+      "TVM",
+      "teorema de Rolle",
+      "inclinação média atingida",
+      "TVM de Lagrange"
     ],
     "category": "calculus",
-    "definition": "On a smooth interval, the average slope is attained somewhere inside: some c has f′(c) = (f(b) − f(a))/(b − a). It needs continuity on the closed interval and differentiability inside; Rolle's theorem is the flat case.",
-    "reading": "“the mean value theorem”.",
+    "definition": "Em um intervalo suave, a inclinação média é atingida em algum ponto interno: existe c com f′(c) = (f(b) − f(a))/(b − a). Precisa de continuidade no intervalo fechado e derivabilidade no aberto; o teorema de Rolle é o caso plano.",
+    "reading": "“o teorema do valor médio”.",
     "examples": [
       {
         "tex": "f(x) = x^2,\\; [0, 2]:\\; 2c = 2",
-        "explanation": "Average slope 2 is attained at c = 1, inside the interval."
+        "explanation": "A inclinação média 2 é atingida em c = 1, dentro do intervalo."
       }
     ],
     "relatedSymbols": [
@@ -988,7 +990,7 @@
       {
         "label": "OpenStax Calculus Volume 1",
         "url": "https://openstax.org/details/books/calculus-volume-1",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -996,25 +998,25 @@
     "id": "improper-integral",
     "symbol": "∫₁^∞",
     "latex": "\\int_1^\\infty",
-    "name": "Improper integral",
+    "name": "Integral imprópria",
     "aliases": [
-      "improper integral",
-      "infinite limit integral",
-      "unbounded integrand",
-      "convergent integral",
-      "divergent integral"
+      "integral imprópria",
+      "integral com limite infinito",
+      "integrando ilimitado",
+      "integral convergente",
+      "integral divergente"
     ],
     "category": "calculus",
-    "definition": "An integral over an unbounded interval or of an unbounded function, defined as a limit of proper integrals. It converges when the limit exists finitely, infinite reach does not imply infinite area.",
-    "reading": "“the improper integral from 1 to infinity”.",
+    "definition": "Uma integral sobre um intervalo ilimitado ou de uma função ilimitada, definida como limite de integrais próprias. Converge quando o limite existe finitamente; alcance infinito não implica área infinita.",
+    "reading": "“a integral imprópria de 1 a infinito”.",
     "examples": [
       {
         "tex": "\\int_1^\\infty \\frac{dx}{x^2} = 1",
-        "explanation": "Truncating at b gives 1 − 1/b, which tends to 1: finite area under an endless tail."
+        "explanation": "Truncar em b dá 1 − 1/b, que tende a 1: área finita sob uma cauda sem fim."
       }
     ],
     "commonMistakes": [
-      "Assuming an infinite interval always gives infinity; convergence must be checked."
+      "Supor que um intervalo infinito sempre dá infinito; a convergência deve ser verificada."
     ],
     "relatedSymbols": [
       "integral",
@@ -1026,7 +1028,7 @@
       {
         "label": "OpenStax Calculus Volume 2",
         "url": "https://openstax.org/details/books/calculus-volume-2",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -1034,24 +1036,24 @@
     "id": "metric-space",
     "symbol": "d(x, y)",
     "latex": "d(x, y)",
-    "name": "Metric space",
+    "name": "Espaço métrico",
     "aliases": [
-      "metric space",
-      "distance function",
-      "metric",
-      "metrizable",
-      "triangle inequality"
+      "espaço métrico",
+      "função distância",
+      "métrica",
+      "metrizável",
+      "desigualdade triangular"
     ],
     "category": "calculus",
     "relatedCategories": [
       "advanced"
     ],
-    "definition": "A set equipped with a distance function d satisfying: distances are nonnegative, zero only for identical points, symmetric, and obey the triangle inequality d(x,z) ≤ d(x,y) + d(y,z). Metrics turn sets into geometric spaces where convergence makes sense.",
-    "reading": "“the metric space”.",
+    "definition": "Um conjunto equipado com uma função distância d satisfazendo: distâncias são não negativas, zero apenas para pontos idênticos, simétrica, e obedece à desigualdade triangular d(x,z) ≤ d(x,y) + d(y,z). Métricas transformam conjuntos em espaços geométricos onde a convergência faz sentido.",
+    "reading": "“o espaço métrico”.",
     "examples": [
       {
         "tex": "d(x, y) = |x - y|",
-        "explanation": "The usual distance on the real line; all four axioms are elementary absolute-value facts."
+        "explanation": "A distância usual na reta real; todos os quatro axiomas são fatos elementares de valor absoluto."
       }
     ],
     "relatedSymbols": [
@@ -1064,7 +1066,7 @@
       {
         "label": "UBC Real Analysis notes, metric completeness (Rechnitzer/Martens)",
         "url": "https://arechnitzer.gitlab.io/m319text/sec_metric_complete.html",
-        "license": "Author/university course notes; consulted as reference, original wording, no text reused"
+        "license": "Notas de aula de autor/universidade; consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -1072,24 +1074,24 @@
     "id": "cauchy-sequence",
     "symbol": "∀ε>0",
     "latex": "\\forall \\varepsilon > 0",
-    "name": "Cauchy sequence",
+    "name": "Sequência de Cauchy",
     "aliases": [
-      "cauchy sequence",
-      "fundamental sequence",
-      "complete metric space",
-      "cauchy criterion",
-      "terms get close"
+      "sequência de Cauchy",
+      "sequência fundamental",
+      "espaço métrico completo",
+      "critério de Cauchy",
+      "termos se aproximam"
     ],
     "category": "calculus",
     "relatedCategories": [
       "advanced"
     ],
-    "definition": "A sequence whose terms get arbitrarily close to each other: for every ε > 0, all sufficiently late terms lie within ε. Every convergent sequence is Cauchy; a space is complete when the converse holds and every Cauchy sequence has its limit inside.",
-    "reading": "“Cauchy sequence”.",
+    "definition": "Uma sequência cujos termos ficam arbitrariamente próximos entre si: para todo ε > 0, todos os termos suficientemente avançados ficam dentro de ε. Toda sequência convergente é de Cauchy; um espaço é completo quando a recíproca vale e toda sequência de Cauchy tem seu limite dentro dele.",
+    "reading": "“sequência de Cauchy”.",
     "examples": [
       {
-        "tex": "a_n = \\frac{1}{n} \\text{ in } (0, 1)",
-        "explanation": "Terms cluster together, but the limit 0 is missing from (0,1): Cauchy without converging there, so (0,1) is incomplete."
+        "tex": "a_n = \\frac{1}{n} \\text{ em } (0, 1)",
+        "explanation": "Os termos se agrupam, mas o limite 0 está ausente de (0,1): é de Cauchy sem convergir ali, logo (0,1) é incompleto."
       }
     ],
     "relatedSymbols": [
@@ -1102,7 +1104,7 @@
       {
         "label": "UBC Real Analysis notes, metric completeness (Rechnitzer/Martens)",
         "url": "https://arechnitzer.gitlab.io/m319text/sec_metric_complete.html",
-        "license": "Author/university course notes; consulted as reference, original wording, no text reused"
+        "license": "Notas de aula de autor/universidade; consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -1110,22 +1112,22 @@
     "id": "ordinary-differential-equation",
     "symbol": "y′ = f(x, y)",
     "latex": "y' = f(x, y)",
-    "name": "Ordinary differential equation",
+    "name": "Equação diferencial ordinária",
     "aliases": [
-      "ODE",
-      "ordinary differential equation",
-      "first order ODE",
-      "linear ODE",
-      "homogeneous ODE",
-      "order of equation"
+      "EDO",
+      "equação diferencial ordinária",
+      "EDO de primeira ordem",
+      "EDO linear",
+      "EDO homogênea",
+      "ordem da equação"
     ],
     "category": "calculus",
-    "definition": "An equation for an unknown function of one variable involving its derivatives. The order is the highest derivative present; linear means y and its derivatives appear only to the first power, unmultiplied together.",
-    "reading": "“an O D E”.",
+    "definition": "Uma equação para uma função incógnita de uma variável envolvendo suas derivadas. A ordem é a derivada de maior ordem presente; linear significa que y e suas derivadas aparecem apenas elevados à primeira potência, sem serem multiplicados entre si.",
+    "reading": "“uma E D O”.",
     "examples": [
       {
         "tex": "y' = ky,\\quad y = Ce^{kt}",
-        "explanation": "Differentiating Ce^{kt} gives kCe^{kt}: exponential growth (k > 0) or decay."
+        "explanation": "Derivar Ce^{kt} dá kCe^{kt}: crescimento exponencial (k > 0) ou decaimento."
       }
     ],
     "relatedSymbols": [
@@ -1138,7 +1140,7 @@
       {
         "label": "LibreTexts, Differential Equation Terminology (Huber, IVC)",
         "url": "https://math.libretexts.org/Courses/Irvine_Valley_College/Introduction_to_Differential_Equations_(IVC_Math_24)/01%3A_First_Order_Differential_Equations/1.02%3A_Basic_Terminology/1.2.02%3A_Differential_Equation_Terminology",
-        "license": "CC BY-NC-SA 4.0 (page footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé da página); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -1146,24 +1148,24 @@
     "id": "partial-differential-equation",
     "symbol": "∂u/∂t",
     "latex": "\\frac{\\partial u}{\\partial t}",
-    "name": "Partial differential equation",
+    "name": "Equação diferencial parcial",
     "aliases": [
-      "PDE",
-      "partial differential equation",
-      "heat equation",
-      "wave equation",
-      "laplace equation"
+      "EDP",
+      "equação diferencial parcial",
+      "equação do calor",
+      "equação da onda",
+      "equação de Laplace"
     ],
     "category": "calculus",
     "relatedCategories": [
       "advanced"
     ],
-    "definition": "An equation for an unknown function of several variables involving partial derivatives. The heat, wave, and Laplace equations are the canonical examples; boundary conditions pick the physical solution.",
-    "reading": "“a P D E”.",
+    "definition": "Uma equação para uma função incógnita de várias variáveis envolvendo derivadas parciais. As equações do calor, da onda e de Laplace são os exemplos canônicos; as condições de contorno determinam a solução física.",
+    "reading": "“uma E D P”.",
     "examples": [
       {
         "tex": "\\frac{\\partial u}{\\partial t} = \\alpha\\frac{\\partial^2 u}{\\partial x^2}",
-        "explanation": "The heat equation: temperature u spreads with diffusivity α."
+        "explanation": "A equação do calor: a temperatura u se difunde com difusividade α."
       }
     ],
     "relatedSymbols": [
@@ -1176,7 +1178,7 @@
       {
         "label": "LibreTexts, Differential Equation Terminology (Huber, IVC)",
         "url": "https://math.libretexts.org/Courses/Irvine_Valley_College/Introduction_to_Differential_Equations_(IVC_Math_24)/01%3A_First_Order_Differential_Equations/1.02%3A_Basic_Terminology/1.2.02%3A_Differential_Equation_Terminology",
-        "license": "CC BY-NC-SA 4.0 (page footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé da página); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -1184,22 +1186,22 @@
     "id": "initial-value-problem",
     "symbol": "y(x₀) = y₀",
     "latex": "y(x_0) = y_0",
-    "name": "Initial value problem",
+    "name": "Problema de valor inicial",
     "aliases": [
-      "initial value problem",
-      "IVP",
-      "initial condition",
-      "boundary condition",
-      "particular solution",
-      "uniqueness"
+      "problema de valor inicial",
+      "PVI",
+      "condição inicial",
+      "condição de contorno",
+      "solução particular",
+      "unicidade"
     ],
     "category": "calculus",
-    "definition": "A differential equation plus conditions fixing the solution's value (and derivatives, for higher order) at a point. An nth-order equation needs n conditions; with them, well-behaved problems have exactly one solution.",
-    "reading": "“the initial value problem”.",
+    "definition": "Uma equação diferencial mais condições que fixam o valor da solução (e de suas derivadas, para ordem superior) em um ponto. Uma equação de ordem n precisa de n condições; com elas, problemas bem comportados têm exatamente uma solução.",
+    "reading": "“o problema de valor inicial”.",
     "examples": [
       {
         "tex": "y' = y,\\; y(0) = 2 \\Rightarrow y = 2e^x",
-        "explanation": "General solution Ceˣ with C = 2 from y(0) = 2; check: (2eˣ)′ = 2eˣ."
+        "explanation": "Solução geral Ceˣ com C = 2 a partir de y(0) = 2; verificação: (2eˣ)′ = 2eˣ."
       }
     ],
     "relatedSymbols": [
@@ -1212,7 +1214,7 @@
       {
         "label": "LibreTexts, Differential Equation Terminology (Huber, IVC)",
         "url": "https://math.libretexts.org/Courses/Irvine_Valley_College/Introduction_to_Differential_Equations_(IVC_Math_24)/01%3A_First_Order_Differential_Equations/1.02%3A_Basic_Terminology/1.2.02%3A_Differential_Equation_Terminology",
-        "license": "CC BY-NC-SA 4.0 (page footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé da página); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -1220,25 +1222,25 @@
     "id": "equilibrium-stability",
     "symbol": "y′ = 0",
     "latex": "y' = 0",
-    "name": "Equilibrium and stability",
+    "name": "Equilíbrio e estabilidade",
     "aliases": [
-      "equilibrium",
-      "steady state",
-      "stable equilibrium",
-      "unstable equilibrium",
-      "fixed point dynamics",
-      "phase line"
+      "equilíbrio",
+      "estado estacionário",
+      "equilíbrio estável",
+      "equilíbrio instável",
+      "dinâmica de ponto fixo",
+      "reta de fase"
     ],
     "category": "calculus",
     "relatedCategories": [
       "advanced"
     ],
-    "definition": "Constant solutions where the rate vanishes (y′ = 0). An equilibrium is stable when nearby solutions approach it and unstable when they move away, read off from the sign of the rate around it.",
-    "reading": "“stable equilibrium”.",
+    "definition": "Soluções constantes em que a taxa se anula (y′ = 0). Um equilíbrio é estável quando soluções próximas se aproximam dele e instável quando se afastam, o que se lê pelo sinal da taxa em torno dele.",
+    "reading": "“equilíbrio estável”.",
     "examples": [
       {
         "tex": "y' = y(1 - y)",
-        "explanation": "Logistic growth: y = 1 attracts nearby solutions (stable); y = 0 repels them (unstable)."
+        "explanation": "Crescimento logístico: y = 1 atrai soluções próximas (estável); y = 0 as repele (instável)."
       }
     ],
     "relatedSymbols": [
@@ -1251,7 +1253,7 @@
       {
         "label": "LibreTexts, Differential Equation Terminology (Huber, IVC)",
         "url": "https://math.libretexts.org/Courses/Irvine_Valley_College/Introduction_to_Differential_Equations_(IVC_Math_24)/01%3A_First_Order_Differential_Equations/1.02%3A_Basic_Terminology/1.2.02%3A_Differential_Equation_Terminology",
-        "license": "CC BY-NC-SA 4.0 (page footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé da página); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -1259,23 +1261,23 @@
     "id": "lagrange-multipliers",
     "symbol": "∇f = λ∇g",
     "latex": "\\nabla f = \\lambda \\nabla g",
-    "name": "Lagrange multipliers",
+    "name": "Multiplicadores de Lagrange",
     "aliases": [
-      "lagrange multipliers",
-      "constrained optimization",
-      "lambda constraint",
-      "equality constraint"
+      "multiplicadores de Lagrange",
+      "otimização com restrições",
+      "restrição lambda",
+      "restrição de igualdade"
     ],
     "category": "calculus",
     "relatedCategories": [
       "advanced"
     ],
-    "definition": "Finds extrema of f subject to g = c: at the optimum the gradients align, ∇f = λ∇g, so level curves kiss the constraint. Solve this system jointly with the constraint itself.",
-    "reading": "“Lagrange multipliers”.",
+    "definition": "Encontra extremos de f sujeitos a g = c: no ótimo os gradientes se alinham, ∇f = λ∇g, de modo que as curvas de nível tangenciam a restrição. Resolve-se esse sistema junto com a própria restrição.",
+    "reading": "“multiplicadores de Lagrange”.",
     "examples": [
       {
         "tex": "\\max(x + y),\\; x^2 + y^2 = 1",
-        "explanation": "(1,1) = λ(2x,2y) gives x = y = 1/√2, value √2: the support line touches the circle."
+        "explanation": "(1,1) = λ(2x,2y) dá x = y = 1/√2, valor √2: a reta de suporte tangencia a circunferência."
       }
     ],
     "relatedSymbols": [
@@ -1288,7 +1290,7 @@
       {
         "label": "OpenStax Calculus Volume 3",
         "url": "https://openstax.org/details/books/calculus-volume-3",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -1296,25 +1298,25 @@
     "id": "convex-function",
     "symbol": "f″ ≥ 0",
     "latex": "f'' \\ge 0",
-    "name": "Convex function",
+    "name": "Função convexa",
     "aliases": [
-      "convex",
-      "convex function",
-      "concave up",
-      "convex set",
-      "jensen inequality",
-      "cup shaped"
+      "convexa",
+      "função convexa",
+      "concavidade para cima",
+      "conjunto convexo",
+      "desigualdade de Jensen",
+      "formato de taça"
     ],
     "category": "calculus",
     "relatedCategories": [
       "advanced"
     ],
-    "definition": "A function whose chord always lies above its graph (f″ ≥ 0 where twice differentiable): it cups upward, so any local minimum is global. Flipping the inequality gives concave.",
-    "reading": "“convex”.",
+    "definition": "Uma função cuja corda sempre fica acima de seu gráfico (f″ ≥ 0 onde é duas vezes diferenciável): ela tem concavidade para cima, de modo que qualquer mínimo local é global. Invertendo a desigualdade, obtém-se côncava.",
+    "reading": "“convexa”.",
     "examples": [
       {
         "tex": "f(x) = x^2",
-        "explanation": "Second derivative 2 > 0 everywhere: every tangent sits below the parabola."
+        "explanation": "Segunda derivada 2 > 0 em toda parte: toda reta tangente fica abaixo da parábola."
       }
     ],
     "relatedSymbols": [
@@ -1327,7 +1329,7 @@
       {
         "label": "OpenStax Calculus Volume 1",
         "url": "https://openstax.org/details/books/calculus-volume-1",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   }

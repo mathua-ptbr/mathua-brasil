@@ -25,23 +25,23 @@ function renderSearch(overrides: Partial<Parameters<typeof GlossarySearch>[0]> =
 describe('glossary search input modes', () => {
   it('shows the text box by default with a math toggle', () => {
     renderSearch()
-    expect(screen.getByRole('searchbox', { name: 'Search symbols, names or meanings' })).toBeVisible()
-    expect(screen.getByRole('button', { name: 'Text' })).toHaveAttribute('aria-pressed', 'true')
-    expect(screen.getByRole('button', { name: 'Math: f(x)' })).toHaveAttribute('aria-pressed', 'false')
+    expect(screen.getByRole('searchbox', { name: 'Buscar símbolos, nomes ou significados' })).toBeVisible()
+    expect(screen.getByRole('button', { name: 'Texto' })).toHaveAttribute('aria-pressed', 'true')
+    expect(screen.getByRole('button', { name: 'Fórmula: f(x)' })).toHaveAttribute('aria-pressed', 'false')
   })
 
   it('notifies when the math mode is chosen', () => {
     const props = renderSearch()
-    fireEvent.click(screen.getByRole('button', { name: 'Math: f(x)' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Fórmula: f(x)' }))
     expect(props.onModeChange).toHaveBeenCalledWith('math')
   })
 
   it('renders the math field instead of the text box in math mode', async () => {
     renderSearch({ mode: 'math' })
-    expect(screen.queryByRole('searchbox', { name: 'Search symbols, names or meanings' })).toBeNull()
+    expect(screen.queryByRole('searchbox', { name: 'Buscar símbolos, nomes ou significados' })).toBeNull()
     // Either the MathLive field (stubbed element) or its loading/fallback
     // plain input, both carry the same accessible name by contract.
-    const field = await screen.findByLabelText('Search by math notation')
+    const field = await screen.findByLabelText('Buscar por notação matemática')
     expect(field).toBeVisible()
   })
 })

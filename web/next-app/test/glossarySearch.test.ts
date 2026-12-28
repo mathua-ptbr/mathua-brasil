@@ -23,13 +23,14 @@ describe('glossary search', () => {
   })
 
   it('finds entries by alias and alternate spelling', () => {
-    expect(searchEntries(GLOSSARY_ENTRIES, 'for all').map(e => e.id)).toContain('forall')
-    expect(searchEntries(GLOSSARY_ENTRIES, 'n choose k').map(e => e.id)).toContain('binomial-coefficient')
+    expect(searchEntries(GLOSSARY_ENTRIES, 'para todo').map(e => e.id)).toContain('forall')
+    expect(searchEntries(GLOSSARY_ENTRIES, 'n escolhe k').map(e => e.id)).toContain('binomial-coefficient')
   })
 
   it('finds entries by term and definition words', () => {
-    expect(searchEntries(GLOSSARY_ENTRIES, 'eigenvalue').map(e => e.id)).toContain('eigenvalue')
-    expect(searchEntries(GLOSSARY_ENTRIES, 'standard deviation').map(e => e.id)).toContain('standard-deviation')
+    expect(searchEntries(GLOSSARY_ENTRIES, 'autovalor').map(e => e.id)).toContain('eigenvalue')
+    expect(searchEntries(GLOSSARY_ENTRIES, 'desvio padrão').map(e => e.id)).toContain('standard-deviation')
+    expect(searchEntries(GLOSSARY_ENTRIES, 'desvio padrao').map(e => e.id)).toContain('standard-deviation')
   })
 
   it('matches LaTeX commands without knowing the name', () => {
@@ -53,7 +54,7 @@ describe('glossary search', () => {
     const greek = filterEntries(GLOSSARY_ENTRIES, { query: '', category: 'greek' })
     expect(greek.length).toBeGreaterThanOrEqual(24)
     expect(greek.every(e => e.category === 'greek')).toBe(true)
-    const scoped = filterEntries(GLOSSARY_ENTRIES, { query: 'angle', category: 'greek' })
+    const scoped = filterEntries(GLOSSARY_ENTRIES, { query: 'angulo', category: 'greek' })
     expect(scoped.map(e => e.id)).toContain('theta')
     expect(scoped.every(e => e.category === 'greek')).toBe(true)
   })

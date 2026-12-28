@@ -9,10 +9,33 @@ export interface GlossaryFilter {
 // Fuse handles fuzzy name/alias/definition matching. Exact-symbol matching is
 // done separately below because case and Unicode identity matter there
 // (Sigma vs sigma mean different things) while text search stays forgiving.
+function normalizeText(s: string): string {
+  return s.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+}
+
+function normalizedField(obj: unknown, path: string | string[]): string | string[] {
+  const parts = Array.isArray(path) ? path : path.split('.')
+  let cur: unknown = obj
+  for (const p of parts) {
+    if (cur == null) return ''
+    if (Array.isArray(cur)) {
+      return cur.flatMap(item => {
+        const v = normalizedField(item, p)
+        return Array.isArray(v) ? v : v ? [v] : []
+      })
+    }
+    cur = (cur as Record<string, unknown>)[p]
+  }
+  if (typeof cur === 'string') return normalizeText(cur)
+  if (Array.isArray(cur)) return cur.map(v => (typeof v === 'string' ? normalizeText(v) : '')).filter(Boolean)
+  return ''
+}
+
 const fuseOptions: IFuseOptions<GlossaryEntry> = {
   includeScore: true,
   ignoreLocation: true,
   threshold: 0.35,
+  getFn: normalizedField,
   keys: [
     { name: 'name', weight: 3 },
     { name: 'aliases', weight: 3 },
@@ -23,20 +46,17 @@ const fuseOptions: IFuseOptions<GlossaryEntry> = {
   ],
 }
 
-function normalizeText(s: string): string {
-  return s.trim().toLowerCase()
-}
-
 /** Exact-symbol lookup: raw symbol, LaTeX command or alias equality. */
 export function exactSymbolMatches(entries: GlossaryEntry[], query: string): GlossaryEntry[] {
   const q = query.trim()
   if (!q) return []
   const qLower = q.toLowerCase()
+  const qNorm = normalizeText(q)
   return entries.filter(e =>
     e.symbol === q ||
     e.symbol.includes(q) ||
     (e.latex && (e.latex === q || e.latex.toLowerCase() === qLower)) ||
-    e.aliases.some(a => a.toLowerCase() === qLower),
+    e.aliases.some(a => normalizeText(a) === qNorm),
   )
 }
 

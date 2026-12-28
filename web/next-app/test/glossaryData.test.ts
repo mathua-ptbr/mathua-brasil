@@ -134,7 +134,7 @@ describe('glossary dataset integrity', () => {
     const offenders: string[] = []
     for (const e of GLOSSARY_ENTRIES) {
       if (!e.reading) continue
-      if (/^\s*read\b/i.test(e.reading)) offenders.push(e.id)
+      if (/^\s*(read|lê-se|le-se|leia)\b/i.test(e.reading)) offenders.push(e.id)
     }
     expect(offenders).toEqual([])
   })

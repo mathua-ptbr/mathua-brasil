@@ -3,24 +3,25 @@
     "id": "alpha",
     "symbol": "α Α",
     "latex": "\\alpha",
-    "name": "Alpha",
+    "name": "Alfa",
     "aliases": [
+      "alfa",
       "alpha",
-      "lowercase alpha",
-      "uppercase alpha"
+      "alfa minúsculo",
+      "alfa maiúsculo"
     ],
-    "pronunciation": "AL-fuh",
+    "pronunciation": "AL-fa",
     "category": "greek",
-    "definition": "The first letter of the Greek alphabet. In mathematics it commonly denotes an angle, a regression intercept, or a significance level in statistics, depending on context.",
-    "reading": "“alpha”.",
+    "definition": "A primeira letra do alfabeto grego. Em matemática, costuma denotar um ângulo, o intercepto de uma regressão ou o nível de significância em estatística, dependendo do contexto.",
+    "reading": "“alfa”.",
     "examples": [
       {
         "tex": "\\alpha = 30^\\circ",
-        "explanation": "Alpha names an angle of 30 degrees."
+        "explanation": "Alfa nomeia um ângulo de 30 graus."
       }
     ],
     "commonMistakes": [
-      "Assuming alpha always means the same thing; its meaning is set by context."
+      "Supor que alfa sempre significa a mesma coisa; seu significado é definido pelo contexto."
     ],
     "relatedSymbols": [
       "beta",
@@ -31,12 +32,12 @@
       {
         "label": "Unicode Greek and Coptic code chart",
         "url": "https://www.unicode.org/charts/PDF/U0370.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       },
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -47,17 +48,17 @@
     "name": "Beta",
     "aliases": [
       "beta",
-      "lowercase beta",
-      "uppercase beta"
+      "beta minúsculo",
+      "beta maiúsculo"
     ],
-    "pronunciation": "BAY-tuh",
+    "pronunciation": "BÊ-ta",
     "category": "greek",
-    "definition": "The second letter of the Greek alphabet. It commonly denotes a second angle, a regression coefficient in statistics, or a shape parameter of the beta distribution.",
+    "definition": "A segunda letra do alfabeto grego. Costuma denotar um segundo ângulo, um coeficiente de regressão em estatística ou um parâmetro de forma da distribuição beta.",
     "reading": "“beta”.",
     "examples": [
       {
         "tex": "y = \\beta_0 + \\beta_1 x",
-        "explanation": "Beta with subscripts names regression coefficients."
+        "explanation": "Beta com índices nomeia coeficientes de regressão."
       }
     ],
     "relatedSymbols": [
@@ -68,12 +69,12 @@
       {
         "label": "Unicode Greek and Coptic code chart",
         "url": "https://www.unicode.org/charts/PDF/U0370.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       },
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -81,26 +82,27 @@
     "id": "gamma-letter",
     "symbol": "γ Γ",
     "latex": "\\gamma",
-    "name": "Gamma",
+    "name": "Gama",
     "aliases": [
+      "gama",
       "gamma",
-      "lowercase gamma",
-      "uppercase gamma"
+      "gama minúsculo",
+      "gama maiúsculo"
     ],
-    "pronunciation": "GAM-uh",
+    "pronunciation": "GÂ-ma",
     "category": "greek",
-    "definition": "The third letter of the Greek alphabet. Lowercase gamma commonly denotes a curve parameter, a third angle, or the Euler-Mascheroni constant; uppercase Gamma denotes the gamma function.",
-    "reading": "“gamma”.",
+    "definition": "A terceira letra do alfabeto grego. O gama minúsculo costuma denotar um parâmetro de curva, um terceiro ângulo ou a constante de Euler-Mascheroni; o gama maiúsculo denota a função gama.",
+    "reading": "“gama”.",
     "examples": [
       {
         "tex": "\\gamma(t) = (\\cos t, \\sin t)",
-        "explanation": "Gamma names a parametrized curve in the plane."
+        "explanation": "Gama nomeia uma curva parametrizada no plano."
       }
     ],
     "contexts": [
       {
-        "context": "Analysis",
-        "meaning": "Uppercase Gamma is the gamma function, which extends the factorial."
+        "context": "Análise",
+        "meaning": "O gama maiúsculo é a função gama, que estende o fatorial."
       }
     ],
     "relatedSymbols": [
@@ -112,12 +114,12 @@
       {
         "label": "Unicode Greek and Coptic code chart",
         "url": "https://www.unicode.org/charts/PDF/U0370.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       },
       {
         "label": "NIST Digital Library of Mathematical Functions, ch. 5",
         "url": "https://dlmf.nist.gov/5",
-        "license": "NIST DLMF; see site for citing guidance; consulted, original wording"
+        "license": "NIST DLMF; ver orientações de citação no site; consultado, redação original"
       }
     ]
   },
@@ -128,28 +130,28 @@
     "name": "Delta",
     "aliases": [
       "delta",
-      "lowercase delta",
-      "uppercase delta",
-      "triangle"
+      "delta minúsculo",
+      "delta maiúsculo",
+      "triângulo"
     ],
-    "pronunciation": "DEL-tuh",
+    "pronunciation": "DÉL-ta",
     "category": "greek",
-    "definition": "The fourth letter of the Greek alphabet. Lowercase delta commonly denotes a small quantity; uppercase Delta denotes a change, a discriminant, or a triangle, depending on context.",
+    "definition": "A quarta letra do alfabeto grego. O delta minúsculo costuma denotar uma quantidade pequena; o delta maiúsculo denota uma variação, um discriminante ou um triângulo, dependendo do contexto.",
     "reading": "“delta”.",
     "examples": [
       {
-        "tex": "\\delta = 0.01",
-        "explanation": "Delta names a small positive quantity."
+        "tex": "\\delta = 0{,}01",
+        "explanation": "Delta nomeia uma quantidade positiva pequena."
       }
     ],
     "contexts": [
       {
-        "context": "Change",
-        "meaning": "Uppercase Delta denotes a difference, as in Delta x."
+        "context": "Variação",
+        "meaning": "O delta maiúsculo denota uma diferença, como em Delta x."
       },
       {
-        "context": "Geometry",
-        "meaning": "An uppercase Delta can label a triangle."
+        "context": "Geometria",
+        "meaning": "Um delta maiúsculo pode rotular um triângulo."
       }
     ],
     "relatedSymbols": [
@@ -161,12 +163,12 @@
       {
         "label": "Unicode Greek and Coptic code chart",
         "url": "https://www.unicode.org/charts/PDF/U0370.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       },
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -174,20 +176,21 @@
     "id": "epsilon",
     "symbol": "ε ϵ",
     "latex": "\\epsilon",
-    "name": "Epsilon",
+    "name": "Épsilon",
     "aliases": [
+      "épsilon",
       "epsilon",
       "varepsilon",
-      "lowercase epsilon"
+      "épsilon minúsculo"
     ],
-    "pronunciation": "EP-sih-lon",
+    "pronunciation": "ÉP-si-lon",
     "category": "greek",
-    "definition": "The fifth letter of the Greek alphabet, with the variant form ϵ. It most famously denotes an arbitrarily small positive quantity in limits and epsilon-delta arguments.",
-    "reading": "“epsilon”.",
+    "definition": "A quinta letra do alfabeto grego, com a forma variante ϵ. É mais famosa por denotar uma quantidade positiva arbitrariamente pequena em limites e argumentos épsilon-delta.",
+    "reading": "“épsilon”.",
     "examples": [
       {
         "tex": "\\forall \\epsilon > 0",
-        "explanation": "For every positive epsilon, however small."
+        "explanation": "Para todo épsilon positivo, por menor que seja."
       }
     ],
     "relatedSymbols": [
@@ -198,12 +201,12 @@
       {
         "label": "Unicode Greek and Coptic code chart",
         "url": "https://www.unicode.org/charts/PDF/U0370.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       },
       {
         "label": "OpenStax Calculus Volume 1",
         "url": "https://openstax.org/details/books/calculus-volume-1",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -214,17 +217,17 @@
     "name": "Zeta",
     "aliases": [
       "zeta",
-      "lowercase zeta",
-      "uppercase zeta"
+      "zeta minúsculo",
+      "zeta maiúsculo"
     ],
-    "pronunciation": "ZAY-tuh",
+    "pronunciation": "ZÊ-ta",
     "category": "greek",
-    "definition": "The sixth letter of the Greek alphabet. In mathematics it commonly denotes a complex variable or root, and names the Riemann zeta function.",
+    "definition": "A sexta letra do alfabeto grego. Em matemática, costuma denotar uma variável complexa ou uma raiz, e dá nome à função zeta de Riemann.",
     "reading": "“zeta”.",
     "examples": [
       {
         "tex": "\\zeta(2) = \\frac{\\pi^2}{6}",
-        "explanation": "Zeta of 2 equals pi squared over 6."
+        "explanation": "Zeta de 2 é igual a pi ao quadrado sobre 6."
       }
     ],
     "relatedSymbols": [
@@ -235,12 +238,12 @@
       {
         "label": "Unicode Greek and Coptic code chart",
         "url": "https://www.unicode.org/charts/PDF/U0370.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       },
       {
         "label": "NIST Digital Library of Mathematical Functions, ch. 25",
         "url": "https://dlmf.nist.gov/25",
-        "license": "NIST DLMF; see site for citing guidance; consulted, original wording"
+        "license": "NIST DLMF; ver orientações de citação no site; consultado, redação original"
       }
     ]
   },
@@ -251,17 +254,17 @@
     "name": "Eta",
     "aliases": [
       "eta",
-      "lowercase eta",
-      "uppercase eta"
+      "eta minúsculo",
+      "eta maiúsculo"
     ],
-    "pronunciation": "AY-tuh",
+    "pronunciation": "Ê-ta",
     "category": "greek",
-    "definition": "The seventh letter of the Greek alphabet. It commonly denotes an efficiency, the correlation ratio in statistics, or the Dedekind eta function in number theory.",
+    "definition": "A sétima letra do alfabeto grego. Costuma denotar uma eficiência, a razão de correlação em estatística ou a função eta de Dedekind em teoria dos números.",
     "reading": "“eta”.",
     "examples": [
       {
-        "tex": "\\eta = 0.85",
-        "explanation": "Eta names an efficiency of 85 percent."
+        "tex": "\\eta = 0{,}85",
+        "explanation": "Eta nomeia uma eficiência de 85 por cento."
       }
     ],
     "relatedSymbols": [
@@ -272,12 +275,12 @@
       {
         "label": "Unicode Greek and Coptic code chart",
         "url": "https://www.unicode.org/charts/PDF/U0370.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       },
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -285,21 +288,22 @@
     "id": "theta",
     "symbol": "θ ϑ Θ",
     "latex": "\\theta",
-    "name": "Theta",
+    "name": "Teta",
     "aliases": [
+      "teta",
       "theta",
       "vartheta",
-      "lowercase theta",
-      "uppercase theta"
+      "teta minúsculo",
+      "teta maiúsculo"
     ],
-    "pronunciation": "THAY-tuh",
+    "pronunciation": "TÊ-ta",
     "category": "greek",
-    "definition": "The eighth letter of the Greek alphabet, with the variant form ϑ. It most commonly denotes an angle, especially in trigonometry and polar coordinates.",
-    "reading": "“theta”.",
+    "definition": "A oitava letra do alfabeto grego, com a forma variante ϑ. É mais comumente usada para denotar um ângulo, especialmente em trigonometria e coordenadas polares.",
+    "reading": "“teta”.",
     "examples": [
       {
         "tex": "\\sin\\theta = \\frac{1}{2}",
-        "explanation": "Sine of the angle theta equals one half."
+        "explanation": "Seno do ângulo teta é igual a um meio."
       }
     ],
     "relatedSymbols": [
@@ -311,12 +315,12 @@
       {
         "label": "Unicode Greek and Coptic code chart",
         "url": "https://www.unicode.org/charts/PDF/U0370.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       },
       {
         "label": "OpenStax Algebra and Trigonometry 2e",
         "url": "https://openstax.org/details/books/algebra-and-trigonometry-2e",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -327,17 +331,17 @@
     "name": "Iota",
     "aliases": [
       "iota",
-      "lowercase iota",
-      "uppercase iota"
+      "iota minúsculo",
+      "iota maiúsculo"
     ],
-    "pronunciation": "eye-OH-tuh",
+    "pronunciation": "i-Ô-ta",
     "category": "greek",
-    "definition": "The ninth letter of the Greek alphabet. It commonly serves as a small index or a generic small quantity, and gives English the phrase “not one iota” for a tiny amount.",
+    "definition": "A nona letra do alfabeto grego. Costuma servir como um índice pequeno ou uma quantidade pequena genérica, e deu origem à expressão “nem um iota” para uma quantidade ínfima.",
     "reading": "“iota”.",
     "examples": [
       {
         "tex": "x_{\\iota}",
-        "explanation": "Iota used as an index on x."
+        "explanation": "Iota usado como índice em x."
       }
     ],
     "relatedSymbols": [
@@ -348,12 +352,12 @@
       {
         "label": "Unicode Greek and Coptic code chart",
         "url": "https://www.unicode.org/charts/PDF/U0370.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       },
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -361,21 +365,22 @@
     "id": "kappa",
     "symbol": "κ ϰ Κ",
     "latex": "\\kappa",
-    "name": "Kappa",
+    "name": "Capa",
     "aliases": [
+      "capa",
       "kappa",
       "varkappa",
-      "lowercase kappa",
-      "uppercase kappa"
+      "capa minúsculo",
+      "capa maiúsculo"
     ],
-    "pronunciation": "KAP-uh",
+    "pronunciation": "CÁ-pa",
     "category": "greek",
-    "definition": "The tenth letter of the Greek alphabet, with the variant form ϰ. It commonly denotes curvature of a curve or a condition number in numerical analysis.",
-    "reading": "“kappa”.",
+    "definition": "A décima letra do alfabeto grego, com a forma variante ϰ. Costuma denotar a curvatura de uma curva ou um número de condição em análise numérica.",
+    "reading": "“capa”.",
     "examples": [
       {
         "tex": "\\kappa = \\frac{1}{r}",
-        "explanation": "Curvature kappa of a circle of radius r."
+        "explanation": "Curvatura capa de um círculo de raio r."
       }
     ],
     "relatedSymbols": [
@@ -386,12 +391,12 @@
       {
         "label": "Unicode Greek and Coptic code chart",
         "url": "https://www.unicode.org/charts/PDF/U0370.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       },
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -402,17 +407,17 @@
     "name": "Lambda",
     "aliases": [
       "lambda",
-      "lowercase lambda",
-      "uppercase lambda"
+      "lambda minúsculo",
+      "lambda maiúsculo"
     ],
-    "pronunciation": "LAM-duh",
+    "pronunciation": "LÂM-da",
     "category": "greek",
-    "definition": "The eleventh letter of the Greek alphabet. Lowercase lambda commonly denotes an eigenvalue, a rate parameter, or a wavelength; uppercase Lambda denotes the von Mangoldt function in number theory.",
+    "definition": "A décima primeira letra do alfabeto grego. O lambda minúsculo costuma denotar um autovalor, um parâmetro de taxa ou um comprimento de onda; o lambda maiúsculo denota a função de von Mangoldt em teoria dos números.",
     "reading": "“lambda”.",
     "examples": [
       {
         "tex": "Av = \\lambda v",
-        "explanation": "Lambda is the eigenvalue belonging to the eigenvector v."
+        "explanation": "Lambda é o autovalor associado ao autovetor v."
       }
     ],
     "relatedSymbols": [
@@ -424,12 +429,12 @@
       {
         "label": "Unicode Greek and Coptic code chart",
         "url": "https://www.unicode.org/charts/PDF/U0370.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       },
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -437,21 +442,22 @@
     "id": "mu",
     "symbol": "μ Μ",
     "latex": "\\mu",
-    "name": "Mu",
+    "name": "Mi",
     "aliases": [
+      "mi",
       "mu",
-      "lowercase mu",
-      "uppercase mu",
+      "mi minúsculo",
+      "mi maiúsculo",
       "micro"
     ],
-    "pronunciation": "myoo",
+    "pronunciation": "mi",
     "category": "greek",
-    "definition": "The twelfth letter of the Greek alphabet. In mathematics it commonly denotes a population mean; in science it is the micro prefix and the coefficient of friction.",
-    "reading": "“myoo”.",
+    "definition": "A décima segunda letra do alfabeto grego. Em matemática, costuma denotar a média de uma população; em ciências, é o prefixo micro e o coeficiente de atrito.",
+    "reading": "“mi”.",
     "examples": [
       {
         "tex": "X \\sim N(\\mu, \\sigma^2)",
-        "explanation": "X follows a normal distribution with mean mu."
+        "explanation": "X segue uma distribuição normal com média mi."
       }
     ],
     "relatedSymbols": [
@@ -463,12 +469,12 @@
       {
         "label": "Unicode Greek and Coptic code chart",
         "url": "https://www.unicode.org/charts/PDF/U0370.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       },
       {
         "label": "OpenStax Introductory Statistics",
         "url": "https://openstax.org/details/books/introductory-statistics",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -476,24 +482,25 @@
     "id": "nu",
     "symbol": "ν Ν",
     "latex": "\\nu",
-    "name": "Nu",
+    "name": "Ni",
     "aliases": [
+      "ni",
       "nu",
-      "lowercase nu",
-      "uppercase nu"
+      "ni minúsculo",
+      "ni maiúsculo"
     ],
-    "pronunciation": "nyoo",
+    "pronunciation": "ni",
     "category": "greek",
-    "definition": "The thirteenth letter of the Greek alphabet. It commonly denotes frequency in physics or degrees of freedom in statistics.",
-    "reading": "“nu”.",
+    "definition": "A décima terceira letra do alfabeto grego. Costuma denotar frequência em física ou graus de liberdade em estatística.",
+    "reading": "“ni”.",
     "examples": [
       {
         "tex": "\\nu = 10",
-        "explanation": "Nu names 10 degrees of freedom."
+        "explanation": "Ni nomeia 10 graus de liberdade."
       }
     ],
     "commonMistakes": [
-      "Confusing lowercase nu with the Latin letter v."
+      "Confundir o ni minúsculo com a letra latina v."
     ],
     "relatedSymbols": [
       "mu",
@@ -503,12 +510,12 @@
       {
         "label": "Unicode Greek and Coptic code chart",
         "url": "https://www.unicode.org/charts/PDF/U0370.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       },
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -519,17 +526,17 @@
     "name": "Xi",
     "aliases": [
       "xi",
-      "lowercase xi",
-      "uppercase xi"
+      "xi minúsculo",
+      "xi maiúsculo"
     ],
-    "pronunciation": "ksai",
+    "pronunciation": "ksi",
     "category": "greek",
-    "definition": "The fourteenth letter of the Greek alphabet. It commonly denotes a generic variable, a random variable value, or the Riemann xi function.",
-    "reading": "“ksee”.",
+    "definition": "A décima quarta letra do alfabeto grego. Costuma denotar uma variável genérica, o valor de uma variável aleatória ou a função xi de Riemann.",
+    "reading": "“xi”.",
     "examples": [
       {
         "tex": "\\xi_1, \\xi_2, \\dots, \\xi_n",
-        "explanation": "Xi with subscripts lists n generic values."
+        "explanation": "Xi com índices lista n valores genéricos."
       }
     ],
     "relatedSymbols": [
@@ -540,12 +547,12 @@
       {
         "label": "Unicode Greek and Coptic code chart",
         "url": "https://www.unicode.org/charts/PDF/U0370.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       },
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -553,20 +560,21 @@
     "id": "omicron",
     "symbol": "ο Ο",
     "latex": "o",
-    "name": "Omicron",
+    "name": "Ômicron",
     "aliases": [
+      "ômicron",
       "omicron",
-      "lowercase omicron",
-      "uppercase omicron"
+      "ômicron minúsculo",
+      "ômicron maiúsculo"
     ],
-    "pronunciation": "OM-ih-kron",
+    "pronunciation": "Ô-mi-kron",
     "category": "greek",
-    "definition": "The fifteenth letter of the Greek alphabet. It looks identical to the Latin letter o, so it is rarely used as a mathematical symbol; big-O notation uses the Latin O instead.",
-    "reading": "“omicron”.",
+    "definition": "A décima quinta letra do alfabeto grego. É idêntica à letra latina o, por isso raramente é usada como símbolo matemático; a notação big-O usa o O latino.",
+    "reading": "“ômicron”.",
     "examples": [
       {
         "tex": "f(n) = O(n^2)",
-        "explanation": "Big-O uses the Latin O, not omicron, for growth rates."
+        "explanation": "A notação big-O usa o O latino, não o ômicron, para taxas de crescimento."
       }
     ],
     "relatedSymbols": [
@@ -578,12 +586,12 @@
       {
         "label": "Unicode Greek and Coptic code chart",
         "url": "https://www.unicode.org/charts/PDF/U0370.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       },
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -595,27 +603,27 @@
     "aliases": [
       "pi",
       "varpi",
-      "lowercase pi",
-      "uppercase pi"
+      "pi minúsculo",
+      "pi maiúsculo"
     ],
-    "pronunciation": "pye",
+    "pronunciation": "pi",
     "category": "greek",
-    "definition": "The sixteenth letter of the Greek alphabet, with the variant form ϖ. Lowercase pi most famously denotes the circle constant; uppercase Pi denotes a product. Each meaning has its own entry.",
-    "reading": "“pie”.",
+    "definition": "A décima sexta letra do alfabeto grego, com a forma variante ϖ. O pi minúsculo é mais famoso por denotar a constante do círculo; o Pi maiúsculo denota um produtório. Cada significado tem seu próprio verbete.",
+    "reading": "“pi”.",
     "examples": [
       {
-        "tex": "\\pi \\approx 3.14159",
-        "explanation": "Pi is approximately 3.14159."
+        "tex": "\\pi \\approx 3{,}14159",
+        "explanation": "Pi é aproximadamente 3,14159."
       }
     ],
     "contexts": [
       {
-        "context": "Geometry",
-        "meaning": "Lowercase pi is the ratio of a circle's circumference to its diameter."
+        "context": "Geometria",
+        "meaning": "O pi minúsculo é a razão entre o comprimento da circunferência e o diâmetro."
       },
       {
-        "context": "Algebra",
-        "meaning": "Uppercase Pi denotes a product of many factors."
+        "context": "Álgebra",
+        "meaning": "O Pi maiúsculo denota um produto de muitos fatores."
       }
     ],
     "relatedSymbols": [
@@ -627,12 +635,12 @@
       {
         "label": "Unicode Greek and Coptic code chart",
         "url": "https://www.unicode.org/charts/PDF/U0370.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       },
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -640,21 +648,22 @@
     "id": "rho",
     "symbol": "ρ ϱ Ρ",
     "latex": "\\rho",
-    "name": "Rho",
+    "name": "Rô",
     "aliases": [
       "rho",
+      "rô",
       "varrho",
-      "lowercase rho",
-      "uppercase rho"
+      "rô minúsculo",
+      "rô maiúsculo"
     ],
-    "pronunciation": "roh",
+    "pronunciation": "rô",
     "category": "greek",
-    "definition": "The seventeenth letter of the Greek alphabet, with the variant form ϱ. It commonly denotes density, a correlation coefficient, or a radial coordinate.",
-    "reading": "“roh”.",
+    "definition": "A décima sétima letra do alfabeto grego, com a forma variante ϱ. Costuma denotar densidade, coeficiente de correlação ou coordenada radial.",
+    "reading": "“rô”.",
     "examples": [
       {
         "tex": "\\rho = \\frac{m}{V}",
-        "explanation": "Rho names density: mass over volume."
+        "explanation": "Rô nomeia a densidade: massa dividida pelo volume."
       }
     ],
     "relatedSymbols": [
@@ -666,12 +675,12 @@
       {
         "label": "Unicode Greek and Coptic code chart",
         "url": "https://www.unicode.org/charts/PDF/U0370.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       },
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -683,28 +692,28 @@
     "aliases": [
       "sigma",
       "varsigma",
-      "lowercase sigma",
-      "final sigma",
-      "uppercase sigma"
+      "sigma minúsculo",
+      "sigma final",
+      "sigma maiúsculo"
     ],
-    "pronunciation": "SIG-muh",
+    "pronunciation": "SIG-ma",
     "category": "greek",
-    "definition": "The eighteenth letter of the Greek alphabet, with the word-final form ς. Lowercase sigma commonly denotes a standard deviation; uppercase Sigma denotes summation. Each use has its own entry.",
+    "definition": "A décima oitava letra do alfabeto grego, com a forma final de palavra ς. O sigma minúsculo costuma denotar desvio padrão; o Sigma maiúsculo denota somatório. Cada uso tem seu próprio verbete.",
     "reading": "“sigma”.",
     "examples": [
       {
         "tex": "\\sigma = 2",
-        "explanation": "Sigma names a standard deviation of 2."
+        "explanation": "Sigma nomeia um desvio padrão de 2."
       }
     ],
     "contexts": [
       {
-        "context": "Statistics",
-        "meaning": "Lowercase sigma is the population standard deviation."
+        "context": "Estatística",
+        "meaning": "O sigma minúsculo é o desvio padrão populacional."
       },
       {
-        "context": "Algebra",
-        "meaning": "Uppercase Sigma denotes a sum of many terms."
+        "context": "Álgebra",
+        "meaning": "O Sigma maiúsculo denota uma soma de muitos termos."
       }
     ],
     "relatedSymbols": [
@@ -716,12 +725,12 @@
       {
         "label": "Unicode Greek and Coptic code chart",
         "url": "https://www.unicode.org/charts/PDF/U0370.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       },
       {
         "label": "OpenStax Introductory Statistics",
         "url": "https://openstax.org/details/books/introductory-statistics",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -732,18 +741,18 @@
     "name": "Tau",
     "aliases": [
       "tau",
-      "lowercase tau",
-      "uppercase tau",
+      "tau minúsculo",
+      "tau maiúsculo",
       "2pi"
     ],
-    "pronunciation": "taw",
+    "pronunciation": "tau",
     "category": "greek",
-    "definition": "The nineteenth letter of the Greek alphabet. It commonly denotes a time constant or a shear stress. Some writers propose tau, equal to two pi, as the circle constant; mainstream mathematics uses pi.",
+    "definition": "A décima nona letra do alfabeto grego. Costuma denotar uma constante de tempo ou uma tensão de cisalhamento. Alguns autores propõem tau, igual a dois pi, como a constante do círculo; a matemática predominante usa pi.",
     "reading": "“tau”.",
     "examples": [
       {
         "tex": "\\tau = 2\\pi",
-        "explanation": "In the tau proposal, one full turn is tau radians (about 6.283)."
+        "explanation": "Na proposta de tau, uma volta completa é tau radianos (cerca de 6,283)."
       }
     ],
     "relatedSymbols": [
@@ -755,12 +764,12 @@
       {
         "label": "Unicode Greek and Coptic code chart",
         "url": "https://www.unicode.org/charts/PDF/U0370.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       },
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -771,21 +780,21 @@
     "name": "Upsilon",
     "aliases": [
       "upsilon",
-      "lowercase upsilon",
-      "uppercase upsilon"
+      "upsilon minúsculo",
+      "upsilon maiúsculo"
     ],
-    "pronunciation": "UP-sih-lon",
+    "pronunciation": "UP-si-lon",
     "category": "greek",
-    "definition": "The twentieth letter of the Greek alphabet. It is rarely used in mathematics; when it appears it is usually a generic variable. It is better known from physics, where it names a particle.",
+    "definition": "A vigésima letra do alfabeto grego. É raramente usada em matemática; quando aparece, costuma ser uma variável genérica. É mais conhecida na física, onde nomeia uma partícula.",
     "reading": "“upsilon”.",
     "examples": [
       {
         "tex": "\\upsilon \\in U",
-        "explanation": "Upsilon names an element of the set U."
+        "explanation": "Upsilon nomeia um elemento do conjunto U."
       }
     ],
     "commonMistakes": [
-      "Confusing lowercase upsilon with the Latin letter u or with nu."
+      "Confundir o upsilon minúsculo com a letra latina u ou com nu."
     ],
     "relatedSymbols": [
       "tau",
@@ -796,12 +805,12 @@
       {
         "label": "Unicode Greek and Coptic code chart",
         "url": "https://www.unicode.org/charts/PDF/U0370.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       },
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -809,22 +818,24 @@
     "id": "phi",
     "symbol": "φ ϕ Φ",
     "latex": "\\phi",
-    "name": "Phi",
+    "name": "Fi",
     "aliases": [
       "phi",
+      "fi",
       "varphi",
-      "lowercase phi",
-      "uppercase phi",
-      "golden ratio"
+      "fi minúsculo",
+      "fi maiúsculo",
+      "número de ouro",
+      "razão áurea"
     ],
-    "pronunciation": "fye",
+    "pronunciation": "fi",
     "category": "greek",
-    "definition": "The twenty-first letter of the Greek alphabet, with the variant form ϕ. It commonly denotes the golden ratio, an angle, or Euler's totient function.",
-    "reading": "“fee” or “fye”.",
+    "definition": "A vigésima primeira letra do alfabeto grego, com a forma variante ϕ. Costuma denotar o número de ouro, um ângulo ou a função totiente de Euler.",
+    "reading": "“fi”.",
     "examples": [
       {
         "tex": "\\varphi = \\frac{1 + \\sqrt{5}}{2}",
-        "explanation": "Phi names the golden ratio, about 1.618."
+        "explanation": "Fi nomeia o número de ouro, aproximadamente 1,618."
       }
     ],
     "relatedSymbols": [
@@ -836,12 +847,12 @@
       {
         "label": "Unicode Greek and Coptic code chart",
         "url": "https://www.unicode.org/charts/PDF/U0370.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       },
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -849,25 +860,26 @@
     "id": "chi",
     "symbol": "χ Χ",
     "latex": "\\chi",
-    "name": "Chi",
+    "name": "Qui",
     "aliases": [
       "chi",
-      "lowercase chi",
-      "uppercase chi",
-      "chi-squared"
+      "qui",
+      "qui minúsculo",
+      "qui maiúsculo",
+      "qui-quadrado"
     ],
-    "pronunciation": "kye",
+    "pronunciation": "qui",
     "category": "greek",
-    "definition": "The twenty-second letter of the Greek alphabet. It commonly denotes a character in algebra or names the chi-squared distribution in statistics.",
-    "reading": "“kye”.",
+    "definition": "A vigésima segunda letra do alfabeto grego. Costuma denotar um caractere na álgebra ou nomear a distribuição qui-quadrado na estatística.",
+    "reading": "“qui”.",
     "examples": [
       {
-        "tex": "\\chi^2 = 4.2",
-        "explanation": "A chi-squared test statistic equals 4.2."
+        "tex": "\\chi^2 = 4{,}2",
+        "explanation": "Uma estatística de teste qui-quadrado é igual a 4,2."
       }
     ],
     "commonMistakes": [
-      "Confusing lowercase chi with the Latin letter x."
+      "Confundir o qui minúsculo com a letra latina x."
     ],
     "relatedSymbols": [
       "phi",
@@ -878,12 +890,12 @@
       {
         "label": "Unicode Greek and Coptic code chart",
         "url": "https://www.unicode.org/charts/PDF/U0370.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       },
       {
         "label": "OpenStax Introductory Statistics",
         "url": "https://openstax.org/details/books/introductory-statistics",
-        "license": "CC BY-NC-SA 4.0 (openstax.org footer); consulted as reference, original wording, no text reused"
+        "license": "CC BY-NC-SA 4.0 (rodapé openstax.org); consultado como referência, redação original, sem reutilização de texto"
       }
     ]
   },
@@ -894,18 +906,18 @@
     "name": "Psi",
     "aliases": [
       "psi",
-      "lowercase psi",
-      "uppercase psi",
-      "wave function"
+      "psi minúsculo",
+      "psi maiúsculo",
+      "função de onda"
     ],
-    "pronunciation": "sye",
+    "pronunciation": "psi",
     "category": "greek",
-    "definition": "The twenty-third letter of the Greek alphabet. It commonly denotes a wave function in quantum mechanics or a generic function alongside phi.",
-    "reading": "“sigh”.",
+    "definition": "A vigésima terceira letra do alfabeto grego. Costuma denotar uma função de onda na mecânica quântica ou uma função genérica ao lado de fi.",
+    "reading": "“psi”.",
     "examples": [
       {
         "tex": "\\psi(x) = e^{-x^2}",
-        "explanation": "Psi names a function of x."
+        "explanation": "Psi nomeia uma função de x."
       }
     ],
     "relatedSymbols": [
@@ -917,12 +929,12 @@
       {
         "label": "Unicode Greek and Coptic code chart",
         "url": "https://www.unicode.org/charts/PDF/U0370.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       },
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -930,21 +942,22 @@
     "id": "omega",
     "symbol": "ω Ω",
     "latex": "\\omega",
-    "name": "Omega",
+    "name": "Ômega",
     "aliases": [
       "omega",
-      "lowercase omega",
-      "uppercase omega",
+      "ômega",
+      "ômega minúsculo",
+      "ômega maiúsculo",
       "ohm"
     ],
-    "pronunciation": "oh-MAY-guh",
+    "pronunciation": "ô-MÉ-ga",
     "category": "greek",
-    "definition": "The twenty-fourth and last letter of the Greek alphabet. Lowercase omega commonly denotes angular velocity or the first infinite ordinal; uppercase Omega denotes ohms or sample-space events in probability.",
-    "reading": "“omega”.",
+    "definition": "A vigésima quarta e última letra do alfabeto grego. O ômega minúsculo costuma denotar velocidade angular ou o primeiro ordinal infinito; o Ômega maiúsculo denota ohms ou eventos do espaço amostral em probabilidade.",
+    "reading": "“ômega”.",
     "examples": [
       {
         "tex": "\\omega = 2\\pi f",
-        "explanation": "Omega names angular velocity: two pi times frequency."
+        "explanation": "Ômega nomeia a velocidade angular: dois pi vezes a frequência."
       }
     ],
     "relatedSymbols": [
@@ -956,12 +969,12 @@
       {
         "label": "Unicode Greek and Coptic code chart",
         "url": "https://www.unicode.org/charts/PDF/U0370.pdf",
-        "license": "Unicode License Agreement; glyph identity"
+        "license": "Unicode License Agreement; identidade do glifo"
       },
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ]
   },
@@ -969,21 +982,21 @@
     "id": "wavelength-note",
     "symbol": "λ",
     "latex": "\\lambda",
-    "name": "Wavelength (lambda use)",
+    "name": "Comprimento de onda (uso de lambda)",
     "aliases": [
-      "wavelength",
-      "lambda wavelength"
+      "comprimento de onda",
+      "lambda comprimento de onda"
     ],
     "category": "greek",
     "relatedCategories": [
       "geometry-trig"
     ],
-    "definition": "In physics, lowercase lambda denotes wavelength: the distance a wave travels in one cycle. Wave speed equals frequency times wavelength.",
+    "definition": "Em física, o lambda minúsculo denota o comprimento de onda: a distância que uma onda percorre em um ciclo. A velocidade da onda é igual à frequência vezes o comprimento de onda.",
     "reading": "“lambda”.",
     "examples": [
       {
         "tex": "v = f\\lambda",
-        "explanation": "Wave speed v equals frequency f times wavelength lambda."
+        "explanation": "A velocidade da onda v é igual à frequência f vezes o comprimento de onda lambda."
       }
     ],
     "relatedSymbols": [
@@ -994,9 +1007,9 @@
       {
         "label": "Wikibooks Subject:Mathematics",
         "url": "https://en.wikibooks.org/wiki/Subject:Mathematics",
-        "license": "CC BY-SA (site footer); consulted, original wording"
+        "license": "CC BY-SA (rodapé do site); consultado, redação original"
       }
     ],
-    "notes": "Included because wavelength is the most common science use of lambda a mathematics learner meets."
+    "notes": "Incluído porque o comprimento de onda é o uso científico mais comum de lambda que um estudante de matemática encontra."
   }
 ]

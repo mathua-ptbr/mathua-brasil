@@ -70,7 +70,7 @@ const AREAS = [
 	{ label: 'Take the diagnostic', href: '/diagnose' },
 	{ label: 'Plan a goal', href: '/plan' },
 	{ label: 'Concept graph', href: '/graph' },
-	{ label: 'Glossary', href: '/glossary' },
+	{ label: 'Glossário', href: '/glossary' },
 ]
 
 type Status = 'loading' | 'on' | 'off'

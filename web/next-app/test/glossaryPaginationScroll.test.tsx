@@ -29,7 +29,7 @@ describe('glossary pagination scroll', () => {
     const scrollTo = vi.spyOn(window, 'scrollTo').mockImplementation(() => {})
     render(<GlossaryPage />)
 
-    fireEvent.click(await screen.findByRole('button', { name: 'Next page' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Próxima página' }))
 
     expect(push).toHaveBeenCalledWith('/glossary?page=2', { scroll: false })
     expect(scrollTo).toHaveBeenCalledWith({ top: 0, left: 0, behavior: 'auto' })

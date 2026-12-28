@@ -6,52 +6,52 @@ export interface GlossaryCategory {
   description: string
 }
 
-/** The nine spec categories (A-I). Order is presentation order. */
+/** As nove categorias da especificação (A-I), em ordem de apresentação. */
 export const GLOSSARY_CATEGORIES: GlossaryCategory[] = [
   {
     id: 'greek',
-    label: 'Greek letters',
-    description: 'The 24 Greek letters, their forms and common mathematical uses. Meanings vary by context.',
+    label: 'Letras gregas',
+    description: 'As 24 letras gregas, suas formas e usos matemáticos comuns. Os significados variam conforme o contexto.',
   },
   {
     id: 'arithmetic',
-    label: 'Arithmetic',
-    description: 'Elementary operations, comparison, fractions, powers, roots and basic notation.',
+    label: 'Aritmética',
+    description: 'Operações elementares, comparação, frações, potências, raízes e notação básica.',
   },
   {
     id: 'algebra',
-    label: 'Algebra and functions',
-    description: 'Variables, equations, functions, exponentials, logarithms, sums and sequences.',
+    label: 'Álgebra e funções',
+    description: 'Variáveis, equações, funções, exponenciais, logaritmos, somas e sequências.',
   },
   {
     id: 'logic-sets',
-    label: 'Sets, logic and proof',
-    description: 'Set notation, quantifiers, logical connectives and proof language.',
+    label: 'Conjuntos, lógica e demonstrações',
+    description: 'Notação de conjuntos, quantificadores, conectivos lógicos e linguagem de demonstração.',
   },
   {
     id: 'geometry-trig',
-    label: 'Geometry and trigonometry',
-    description: 'Angles, shapes, congruence, coordinates and trigonometric functions.',
+    label: 'Geometria e trigonometria',
+    description: 'Ângulos, figuras, congruência, coordenadas e funções trigonométricas.',
   },
   {
     id: 'calculus',
-    label: 'Calculus and analysis',
-    description: 'Limits, derivatives, integrals, series and epsilon-delta language.',
+    label: 'Cálculo e análise',
+    description: 'Limites, derivadas, integrais, séries e linguagem épsilon-delta.',
   },
   {
     id: 'linear-discrete',
-    label: 'Linear algebra and discrete math',
-    description: 'Vectors, matrices, eigenvalues, combinatorics, graphs and modular arithmetic.',
+    label: 'Álgebra linear e matemática discreta',
+    description: 'Vetores, matrizes, autovalores, combinatória, grafos e aritmética modular.',
   },
   {
     id: 'probability',
-    label: 'Probability and statistics',
-    description: 'Events, random variables, expectation, distributions and inference.',
+    label: 'Probabilidade e estatística',
+    description: 'Eventos, variáveis aleatórias, esperança, distribuições e inferência.',
   },
   {
     id: 'advanced',
-    label: 'Number theory and advanced math',
-    description: 'Number sets, complex numbers, abstract algebra, topology and transforms.',
+    label: 'Teoria dos números e matemática avançada',
+    description: 'Conjuntos numéricos, números complexos, álgebra abstrata, topologia e transformadas.',
   },
 ]
 
