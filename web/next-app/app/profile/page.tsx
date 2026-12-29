@@ -12,7 +12,7 @@ import ActivityHeatmap from '../../components/ActivityHeatmap'
 import StrugglesSection from '../../components/StrugglesSection'
 import ProfileSkeleton from '../../components/skeletons/ProfileSkeleton'
 import { AppSidebar, type AppSidebarProps } from '../../components/app-sidebar'
-import { ChevronsRight } from '../../components/icons'
+import { Menu } from '../../components/icons'
 import BottomTabs from '../../components/BottomTabs'
 import { SidebarInset, SidebarProvider, SidebarTrigger } from '../../components/ui/sidebar'
 import RecommendedTaskList from '../../components/RecommendedTaskList'
@@ -57,9 +57,8 @@ function ProfileShell({
               reason this opener was missed here. On mobile the nav slides in from the left, so
               right is also the honest direction for it to point. */}
           <div className="mb-2 flex justify-start md:hidden px-4 sm:px-6 pt-8">
-            <SidebarTrigger variant="ghost" className="flex-col gap-0.5">
-              <span aria-hidden="true" className="font-mono text-sm text-mathua-blue">λ</span>
-              <ChevronsRight size={10} className="text-mathua-muted" />
+            <SidebarTrigger variant="ghost">
+              <Menu size={18} />
             </SidebarTrigger>
           </div>
           {children}

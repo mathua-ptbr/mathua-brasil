@@ -5,6 +5,7 @@ import { Slot } from '@radix-ui/react-slot'
 import { cva, type VariantProps } from 'class-variance-authority'
 import { cn } from '@/lib/utils'
 import { Button } from '@/components/ui/button'
+import { Menu } from '@/components/icons'
 import { Separator } from '@/components/ui/separator'
 import { Sheet, SheetContent } from '@/components/ui/sheet'
 import { Skeleton } from '@/components/ui/skeleton'
@@ -268,9 +269,7 @@ const SidebarTrigger = React.forwardRef<
       aria-label="Toggle sidebar"
       {...props}
     >
-      {children ?? (
-        <span aria-hidden="true" className="flex size-4 shrink-0 items-center justify-center font-mono text-sm text-mathua-blue">λ</span>
-      )}
+      {children ?? <Menu size={18} />}
       <span className="sr-only">Toggle Sidebar</span>
     </Button>
   )

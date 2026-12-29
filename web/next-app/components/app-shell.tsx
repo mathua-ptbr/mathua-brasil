@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import { AppSidebar, type AppSidebarProps } from './app-sidebar'
-import { Bell, ChevronsRight } from './icons'
+import { Bell, Menu } from './icons'
 import BottomTabs from './BottomTabs'
 import { SidebarInset, SidebarProvider, SidebarTrigger } from './ui/sidebar'
 import { useAuthState } from '../hooks/useAuthState'
@@ -262,9 +262,8 @@ export default function AppShell({ children, ...overrides }: AppShellProps) {
         />
         <SidebarInset>
           <div className="mb-2 flex items-center justify-between md:hidden px-4 sm:px-6 pt-8">
-            <SidebarTrigger variant="ghost" className="flex-col gap-0.5">
-              <span aria-hidden="true" className="font-mono text-sm text-mathua-blue">λ</span>
-              <ChevronsRight size={10} className="text-mathua-muted" />
+            <SidebarTrigger variant="ghost">
+              <Menu size={18} />
             </SidebarTrigger>
             <Link
               href="/my-reports"

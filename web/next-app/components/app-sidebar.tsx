@@ -8,8 +8,8 @@ import {
   BookOpen,
   ChartNoAxesColumn,
   ChevronsLeft,
-  ChevronsRight,
   FileText,
+  Menu,
   House,
   Layers,
   LogOut,
@@ -157,17 +157,15 @@ export function AppSidebar({
             onClick={toggleSidebar}
             aria-label="Expandir barra lateral"
             title="Expandir barra lateral"
-            className="hidden size-11 shrink-0 flex-col items-center justify-center gap-0.5 font-mono text-sm text-mathua-blue hover:bg-sidebar-accent group-data-[collapsible=icon]:flex"
+            className="hidden size-11 shrink-0 items-center justify-center text-mathua-muted hover:bg-sidebar-accent hover:text-mathua-blue group-data-[collapsible=icon]:flex"
           >
-            <span aria-hidden="true">λ</span>
-            <ChevronsRight size={10} className="text-mathua-muted" />
+            <Menu size={18} />
           </button>
           <SidebarMenu className="min-w-0 flex-1 group-data-[collapsible=icon]:hidden">
             <SidebarMenuItem>
-              <SidebarMenuButton size="lg" asChild tooltip="Início do Mathua">
+              <SidebarMenuButton size="lg" asChild tooltip="Início do Mathua Brasil">
                 <Link href="/profile">
-                  <span className="flex size-6 shrink-0 items-center justify-center font-mono text-sm text-mathua-blue" aria-hidden="true">λ</span>
-                  <span className="font-mono text-sm text-mathua-blue group-data-[collapsible=icon]:hidden">Mathua</span>
+                  <span className="font-mono text-sm font-medium text-mathua-blue truncate group-data-[collapsible=icon]:hidden">Mathua Brasil (pt-BR)</span>
                 </Link>
               </SidebarMenuButton>
             </SidebarMenuItem>

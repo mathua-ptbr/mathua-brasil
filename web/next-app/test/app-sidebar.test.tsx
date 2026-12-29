@@ -167,8 +167,8 @@ describe('AppSidebar', () => {
     const chevron = toggle!.querySelector('svg')
     expect(chevron, 'the collapsed toggle needs a visible glyph, not only a title attribute').not.toBeNull()
 
-    // And the brand mark stays: dropping it would leave a rail with no identity at all.
-    expect(toggle!.textContent).toContain('λ')
+    // Standard menu icon replaces the legacy lambda brand glyph.
+    expect(toggle!.textContent).not.toContain('λ')
     // 44px, matching every other tap target in the app. It was size-11 already and stays so.
     expect(toggle!.className).toMatch(/size-11/)
   })
@@ -178,7 +178,7 @@ describe('AppSidebar', () => {
     const sidebar = screen.getByTestId('profile-sidebar')
     // Every text label next to an icon carries the collapse-hide class;
     // tooltips (not visible text) carry the label when collapsed.
-    const labels = ['Mathua', 'Aprender', 'Grafo', 'Domínios', 'Ranking', 'Histórico', 'Glossário', 'Notificações', 'Configurações', 'Sair']
+    const labels = ['Mathua Brasil (pt-BR)', 'Aprender', 'Grafo', 'Domínios', 'Ranking', 'Histórico', 'Glossário', 'Notificações', 'Configurações', 'Sair']
     for (const label of labels) {
       const el = screen.getByText(label, { exact: true })
       expect(sidebar.contains(el)).toBe(true)
