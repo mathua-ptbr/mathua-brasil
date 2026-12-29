@@ -159,10 +159,10 @@ function StartPanel({ onClose }: { onClose: () => void }) {
 export function HeroSection() {
   const [panelOpen, setPanelOpen] = useState(false)
   return (
-    <section className="group/hero relative isolate overflow-hidden border-b border-mathua-division lg:grid lg:grid-cols-2 lg:items-stretch lg:gap-10">
+    <section className="group/hero relative isolate overflow-hidden border-b border-mathua-division lg:grid lg:grid-cols-[minmax(0,1fr)_320px] lg:items-center lg:gap-10">
       <div
         aria-hidden="true"
-        className="hero-art-in absolute inset-x-0 bottom-0 top-4 overflow-hidden lg:relative lg:bottom-auto lg:top-auto lg:order-2 lg:mt-10 lg:min-h-[480px]"
+        className="hero-art-in absolute inset-x-0 bottom-0 top-4 overflow-hidden lg:relative lg:bottom-auto lg:top-auto lg:order-2 lg:my-8 lg:aspect-[4/5] lg:w-full"
       >
         <img
           src={LOGIN_HERO.file}
@@ -174,21 +174,15 @@ export function HeroSection() {
         />
         <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/65 to-black/55 lg:hidden" />
       </div>
-      <div className="relative max-w-[72ch] px-4 py-16 [text-shadow:0_1px_14px_rgba(0,0,0,0.45)] md:py-24 lg:order-1 lg:px-0 lg:[text-shadow:none]">
+      <div className="relative max-w-[64ch] px-4 py-12 [text-shadow:0_1px_14px_rgba(0,0,0,0.45)] md:py-16 lg:order-1 lg:px-0 lg:[text-shadow:none]">
         <div className="section-label">( 01 · Apresentação )</div>
         <h1
-          className="reveal mt-5 max-w-[18ch] text-balance font-serif text-[clamp(2.5rem,6vw,4.5rem)] font-normal leading-[1.05] sm:leading-[0.95] tracking-tight text-white lg:text-mathua-primary"
+          className="reveal mt-5 max-w-[34ch] text-balance font-serif text-[clamp(1.5rem,2.8vw,2.15rem)] font-normal leading-[1.3] tracking-tight text-white lg:text-mathua-primary"
           style={{ transitionDelay: '80ms' }}
         >
-          Não apenas termine a matemática. Entenda de verdade.
+          O Mathua se adapta ao que você já sabe na matemática, reforça o que ainda falta e garante que você
+          domine a base antes de avançar.
         </h1>
-        <p
-          className="reveal mt-6 max-w-[46ch] text-pretty text-base sm:text-[15px] leading-relaxed text-white/85 lg:text-mathua-secondary"
-          style={{ transitionDelay: '160ms' }}
-        >
-          O Mathua se adapta ao que você já sabe, reforça o que ainda falta e garante que você domine a base
-          antes de avançar.
-        </p>
         <div className="reveal mt-8 flex flex-col items-start gap-3 sm:flex-row sm:items-center" style={{ transitionDelay: '240ms' }}>
           <button
             type="button"

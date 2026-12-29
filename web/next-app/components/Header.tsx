@@ -218,14 +218,14 @@ export default function Header({ links }: HeaderProps) {
                 href={loggedIn ? '/profile' : '/'}
                 className="link-underline font-mono text-sm text-mathua-blue whitespace-nowrap"
               >
-                λ Mathua
+                Mathua Brasil (pt-BR)
               </Link>
               {/* The sign says where the app is, not what the learner is. It is small, next to
                   the wordmark on every page, and it will come down when it stops being true, 
                   rather than being a decoration nobody can date. */}
               <span
                 className="border border-mathua-border px-1.5 py-0.5 font-mono text-[9px] uppercase tracking-wider text-mathua-muted leading-none"
-                title="Mathua is in beta: the curriculum, the app and its fixes are still moving."
+                title="O Mathua Brasil está em fase de testes: o currículo e a plataforma ainda recebem ajustes."
               >
                 beta
               </span>

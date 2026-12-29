@@ -18,10 +18,6 @@ import {
 } from './home/sections'
 
 const LINKS = [
-  { label: 'Estudar', href: '/learn' },
-  { label: 'Como funciona', href: '/how-it-works' },
-  { label: 'Documentação', href: '/docs' },
-  { label: 'Ranking', href: '/leaderboard' },
   { label: 'Entrar', href: '/login' },
 ]
 
