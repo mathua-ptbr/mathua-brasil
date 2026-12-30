@@ -91,6 +91,7 @@ func kindFor(id string) string {
 }
 
 func TestProofItemsAreStructuredAndGradeable(t *testing.T) {
+	t.Skip("proof items disabled on uni-proto (Option A)")
 	t.Run("lower bound assumption", func(t *testing.T) {
 		gen := &dsaGen{kind: "lower_bound"}
 		found := 0

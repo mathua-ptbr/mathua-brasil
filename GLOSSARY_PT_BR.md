@@ -349,3 +349,421 @@
 | multivariate normal / Dirichlet / Wishart / copula / elliptical distribution | normal multivariada / distribuição de Dirichlet / distribuição de Wishart / cópula / distribuição elíptica |
 | coupon collector / birthday problem / occupancy / balls into bins / hashing collisions | colecionador de cupons / problema do aniversário / problemas de ocupação / bolas em caixas / colisões de hashing |
 | hazard rate / survival function / reliability function / MTBF / series and parallel | taxa de falha / função de sobrevivência / função de confiabilidade / tempo médio entre falhas / sistemas em série e em paralelo |
+## 19. Cálculo (`calc.*` — `calculus`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| limit / one-sided limit / squeeze theorem | limite / limite lateral / teorema do confronto (sanduíche) |
+| continuity / removable / jump discontinuity | continuidade / descontinuidade removível / de salto |
+| Intermediate Value Theorem (IVT) / Extreme Value Theorem (EVT) | Teorema do Valor Intermediário (TVI) / Teorema de Weierstrass |
+| derivative / tangent line / rate of change | derivada / reta tangente / taxa de variação |
+| product / quotient / chain rule / implicit differentiation | regra do produto / do quociente / da cadeia / derivação implícita |
+| related rates / linear approximation / differentials | taxas relacionadas / aproximação linear / diferenciais |
+| critical point / inflection point / concavity | ponto crítico / ponto de inflexão / concavidade |
+| Mean Value Theorem (MVT) / Rolle's theorem / L'Hôpital's rule | Teorema do Valor Médio (TVM) / Teorema de Rolle / regra de L'Hôpital |
+| antiderivative / Riemann sum / definite / improper integral | primitiva (antiderivada) / soma de Riemann / integral definida / imprópria |
+| Fundamental Theorem of Calculus (FTC) | Teorema Fundamental do Cálculo (TFC) |
+| integration by parts / u-substitution / partial fractions | integração por partes / substituição simples / frações parciais |
+| arc length / surface of revolution / washer / shell method | comprimento de arco / superfície de revolução / método dos anéis / cascas cilíndricas |
+| sequence / series / radius / interval of convergence | sequência / série / raio / intervalo de convergência |
+| ratio / root / integral / alternating series test | teste da razão / da raiz / da integral / das séries alternadas (Leibniz) |
+| Taylor / Maclaurin series / remainder | série de Taylor / de Maclaurin / resto de Taylor |
+| parametric curve / polar coordinates | curva paramétrica / coordenadas polares |
+| partial derivative / gradient / directional derivative | derivada parcial / gradiente / derivada direcional |
+| Jacobian / Hessian / Lagrange multipliers | jacobiano / hessiano / multiplicadores de Lagrange |
+| multiple / line / surface integral / flux | integral múltipla / de linha / de superfície / fluxo |
+| curl / divergence / Green's / Stokes' / Divergence theorem | rotacional / divergente / Teorema de Green / de Stokes / da Divergência (Gauss) |
+
+## 20. Equações Diferenciais (`ode.*` — `odes`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| ordinary / partial differential equation (ODE / PDE) | equação diferencial ordinária / parcial (EDO / EDP) |
+| initial value problem (IVP) / boundary value problem (BVP) | problema de valor inicial (PVI) / problema de contorno |
+| separable / exact / homogeneous / linear equation | equação separável / exata / homogênea / linear |
+| integrating factor / characteristic equation | fator integrante / equação característica |
+| Wronskian / linear independence / fundamental set of solutions | wronskiano / independência linear / conjunto fundamental de soluções |
+| undetermined coefficients / variation of parameters | coeficientes a determinar / variação dos parâmetros |
+| Cauchy-Euler equation / reduction of order | equação de Cauchy-Euler / redução de ordem |
+| Laplace transform / inverse Laplace / convolution / Heaviside step | transformada de Laplace / inversa de Laplace / convolução / função degrau de Heaviside |
+| Dirac delta / impulse response / transfer function | delta de Dirac / resposta ao impulso / função de transferência |
+| phase plane / equilibrium point / stability / saddle / node / spiral | plano de fase / ponto de equilíbrio / estabilidade / sela / nó / foco (espiral) |
+| Fourier series / heat / wave / Laplace equation / separation of variables | série de Fourier / equação do calor / da onda / de Laplace / separação de variáveis |
+| Sturm-Liouville problem / Bessel / Legendre functions | problema de Sturm-Liouville / funções de Bessel / de Legendre |
+
+## 21. Análise Real (`ra.*` — `realanalysis`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| supremum / infimum / least upper bound | supremo / ínfimo / menor cota superior |
+| Archimedean property / completeness axiom | propriedade arquimediana / axioma da completude |
+| Cauchy sequence / subsequence / Bolzano-Weierstrass | sequência de Cauchy / subsequência / teorema de Bolzano-Weierstrass |
+| limit superior / limit inferior (limsup / liminf) | limite superior / limite inferior |
+| open / closed / compact / connected set / Heine-Borel | conjunto aberto / fechado / compacto / conexo / teorema de Heine-Borel |
+| uniform continuity / Lipschitz continuous | continuidade uniforme / lipschitziana |
+| pointwise / uniform convergence / Weierstrass M-test | convergência pontual / uniforme / teste M de Weierstrass |
+| Riemann / Darboux / Lebesgue integrable | integrável à Riemann / à Darboux / à Lebesgue |
+| metric space / complete metric space / contraction mapping | espaço métrico / espaço métrico completo / contração |
+| Banach fixed-point theorem / Baire category | teorema do ponto fixo de Banach / categoria de Baire |
+| Arzelà-Ascoli / Stone-Weierstrass theorem | teorema de Arzelà-Ascoli / de Stone-Weierstrass |
+| measure / outer measure / measurable set / sigma-algebra | medida / medida exterior / conjunto mensurável / sigma-álgebra |
+| Monotone / Dominated Convergence Theorem / Fatou's lemma | Teorema da Convergência Monótona / Dominada / lema de Fatou |
+
+## 22. Álgebra Abstrata (`abstract.*` — `abstract`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| binary operation / identity / inverse / associative | operação binária / elemento neutro / inverso / associativa |
+| group / abelian group / cyclic group / generator | grupo / grupo abeliano / grupo cíclico / gerador |
+| subgroup / normal subgroup / coset / index | subgrupo / subgrupo normal / classe lateral / índice |
+| Lagrange's theorem / Sylow theorems | teorema de Lagrange / teoremas de Sylow |
+| symmetric / alternating / dihedral group | grupo simétrico / alternado / diedral |
+| homomorphism / isomorphism / automorphism / kernel | homomorfismo / isomorfismo / automorfismo / núcleo |
+| quotient group / First Isomorphism Theorem | grupo quociente / Primeiro Teorema do Isomorfismo |
+| group action / orbit / stabilizer / Burnside's lemma | ação de grupo / órbita / estabilizador / lema de Burnside |
+| ring / commutative ring / integral domain / field | anel / anel comutativo / domínio de integridade / corpo |
+| ideal / prime / maximal / principal ideal (PID / UFD / ED) | ideal / ideal primo / maximal / principal (DIP / DFU / DE) |
+| irreducible / Eisenstein's criterion / polynomial ring | irredutível / critério de Eisenstein / anel de polinômios |
+| field extension / splitting field / algebraic closure / Galois group | extensão de corpos / corpo de decomposição / fecho algébrico / grupo de Galois |
+| module / vector space over a field | módulo / espaço vetorial sobre um corpo |
+
+## 23. Teoria dos Números (`nt.*` — `numtheory`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| divisibility / greatest common divisor (GCD) / Bézout's identity | divisibilidade / máximo divisor comum (MDC) / identidade de Bézout |
+| Euclidean algorithm / linear Diophantine equation | algoritmo de Euclides / equação diofantina linear |
+| congruence / residue class / modular arithmetic | congruência / classe residual / aritmética modular |
+| Chinese Remainder Theorem (CRT) / Fermat's Little Theorem | Teorema Chinês dos Restos / Pequeno Teorema de Fermat |
+| Euler's totient function / Wilson's theorem | função totiente de Euler / teorema de Wilson |
+| primitive root / order modulo n / discrete logarithm | raiz primitiva / ordem módulo n / logaritmo discreto |
+| quadratic residue / Legendre / Jacobi symbol / quadratic reciprocity | resíduo quadrático / símbolo de Legendre / de Jacobi / reciprocidade quadrática |
+| arithmetic function / Möbius inversion / Dirichlet convolution | função aritmética / inversão de Möbius / convolução de Dirichlet |
+| continued fraction / Pell's equation / Pythagorean triple | fração continuada / equação de Pell / terno pitagórico |
+| Prime Number Theorem / Riemann zeta function / elliptic curve | Teorema dos Números Primos / função zeta de Riemann / curva elíptica |
+
+## 24. Topologia (`topo.*` — `topology`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| topological space / open / closed set / basis / subbasis | espaço topológico / conjunto aberto / fechado / base / sub-base |
+| interior / closure / boundary / limit point (accumulation) | interior / fecho / fronteira / ponto de acumulação |
+| subspace / product / quotient topology | topologia induzida (de subespaço) / produto / quociente |
+| continuous map / homeomorphism / topological invariant | aplicação contínua / homeomorfismo / invariante topológico |
+| Hausdorff space / separation axioms (T1, T2, normal, regular) | espaço de Hausdorff / axiomas de separação (T1, T2, normal, regular) |
+| compactness / sequential compactness / Tychonoff's theorem | compacidade / compacidade sequencial / teorema de Tychonoff |
+| connectedness / path-connectedness / connected component | conexidade / conexidade por caminhos / componente conexa |
+| homotopy / fundamental group / simply connected | homotopia / grupo fundamental / simplesmente conexo |
+| covering space / deck transformation / van Kampen's theorem | espaço de recobrimento / transformação de recobrimento / teorema de Seifert-van Kampen |
+| Euler characteristic / simplicial complex / homology / Brouwer fixed-point | característica de Euler / complexo simplicial / homologia / ponto fixo de Brouwer |
+
+## 25. Teoria dos Grafos (`graph.*` — `graphtheory`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| undirected / directed graph (digraph) / multigraph / simple graph | grafo não direcionado / direcionado (dígrafo) / multigrafo / grafo simples |
+| degree / in-degree / out-degree / handshake lemma | grau / grau de entrada / grau de saída / lema do aperto de mãos |
+| walk / trail / path / cycle / girth / diameter | passeio / trilha / caminho / ciclo / cintura / diâmetro |
+| connected component / strongly connected / bridge / articulation point | componente conexa / fortemente conexa / ponte / vértice de corte (articulação) |
+| tree / forest / spanning tree / minimum spanning tree (MST) | árvore / floresta / árvore geradora / árvore geradora mínima (AGM) |
+| bipartite / complete / regular / planar graph | grafo bipartido / completo / regular / planar |
+| Kuratowski's theorem / Euler's formula / dual graph | teorema de Kuratowski / fórmula de Euler / grafo dual |
+| matching / Hall's marriage theorem / vertex / edge cover | emparelhamento / teorema do casamento de Hall / cobertura por vértices / arestas |
+| independent set / clique / chromatic number / chromatic polynomial | conjunto independente / clique / número cromático / polinômio cromático |
+| network flow / max-flow min-cut theorem / Ford-Fulkerson | fluxo em redes / teorema do fluxo máximo-corte mínimo / Ford-Fulkerson |
+| adjacency / incidence / Laplacian matrix / algebraic connectivity | matriz de adjacência / incidência / laplaciana / conectividade algébrica |
+
+## 26. Análise Numérica (`numa.*` — `numerical`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| floating-point / rounding error / truncation error / machine epsilon | ponto flutuante / erro de arredondamento / erro de truncamento / épsilon de máquina |
+| conditioning / stability / backward stability / condition number | condicionamento / estabilidade / estabilidade reversa / número de condição |
+| bisection / Newton-Raphson / secant / fixed-point iteration | método da bissecção / Newton-Raphson / secante / iteração de ponto fixo |
+| order of convergence / superlinear / quadratic convergence | ordem de convergência / convergência superlinear / quadrática |
+| Lagrange / Newton / spline / Chebyshev interpolation | interpolação de Lagrange / de Newton / spline / de Chebyshev |
+| LU / Cholesky / QR factorization / partial pivoting | decomposição LU / de Cholesky / QR / pivoteamento parcial |
+| Jacobi / Gauss-Seidel / SOR / conjugate gradient | método de Jacobi / Gauss-Seidel / SOR / gradiente conjugado |
+| power iteration / QR algorithm / eigenvalues | método das potências / algoritmo QR / autovalores |
+| trapezoidal / Simpson's rule / Gaussian quadrature | regra do trapézio / de Simpson / quadratura gaussiana |
+| Euler's method / Runge-Kutta (RK4) / stiff equation / CFL condition | método de Euler / Runge-Kutta (RK4) / equação rígida / condição CFL |
+
+## 27. Otimização (`optim.*` — `optimization`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| objective function / decision variable / constraint / feasible region | função objetivo / variável de decisão / restrição / região viável |
+| convex set / convex function / epigraph / Jensen's inequality | conjunto convexo / função convexa / epígrafo / desigualdade de Jensen |
+| linear programming (LP) / simplex method / slack / surplus variable | programação linear (PL) / método simplex / variável de folga / de excesso |
+| primal / dual problem / weak / strong duality / complementary slackness | problema primal / dual / dualidade fraca / forte / folga complementar |
+| KKT conditions / Lagrange multiplier / Slater's condition | condições KKT / multiplicador de Lagrange / condição de Slater |
+| gradient descent / stochastic gradient descent (SGD) / momentum | descida do gradiente / gradiente descendente estocástico (SGD) / momento |
+| Newton's method / quasi-Newton / BFGS / line search / trust region | método de Newton / quase-Newton / BFGS / busca linear / região de confiança |
+| proximal operator / ADMM / projected gradient / subgradient | operador proximal / ADMM / gradiente projetado / subgradiente |
+| integer programming / branch and bound / cutting plane | programação inteira / branch and bound / plano de corte |
+
+## 28. Aprendizado de Máquina (`ml.*` — `machinelearning`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| supervised / unsupervised / reinforcement learning | aprendizado supervisionado / não supervisionado / por reforço |
+| training / validation / test set / cross-validation | conjunto de treino / validação / teste / validação cruzada |
+| bias-variance tradeoff / overfitting / underfitting / regularization (L1, L2) | dilema viés-variância / sobreajuste (overfitting) / subajuste (underfitting) / regularização (L1, L2) |
+| linear / logistic regression / ridge / lasso | regressão linear / logística / ridge / lasso |
+| loss function / cross-entropy / mean squared error (MSE) | função de perda / entropia cruzada / erro quadrático médio (EQM) |
+| gradient descent / backpropagation / learning rate / epoch / batch | descida do gradiente / retropropagação / taxa de aprendizado / época / lote (batch) |
+| support vector machine (SVM) / kernel trick / margin | máquina de vetores de suporte (SVM) / truque do kernel / margem |
+| decision tree / random forest / gradient boosting / Gini impurity | árvore de decisão / floresta aleatória / gradient boosting / impureza de Gini |
+| k-means clustering / principal component analysis (PCA) / EM algorithm | agrupamento k-médias / análise de componentes principais (PCA) / algoritmo EM |
+| precision / recall / F1 score / ROC curve / AUC / confusion matrix | precisão / revocação (recall) / escore F1 / curva ROC / AUC / matriz de confusão |
+| neural network / activation function / softmax / attention / transformer | rede neural / função de ativação / softmax / atenção / transformer |
+
+## 29. Estruturas de Dados e Algoritmos (`dsa.*` — `dsa`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| time / space complexity / Big-O / Big-Theta / Big-Omega | complexidade de tempo / espaço / notação Big-O / Big-Theta / Big-Omega |
+| amortized analysis / recurrence / master theorem | análise amortizada / recorrência / teorema mestre |
+| array / linked list / stack / queue / deque | vetor (array) / lista encadeada / pilha / fila / deque |
+| hash table / collision / chaining / open addressing / load factor | tabela hash / colisão / encadeamento / endereçamento aberto / fator de carga |
+| binary tree / binary search tree (BST) / AVL / red-black tree / B-tree | árvore binária / árvore binária de busca (ABB) / AVL / rubro-negra / árvore B |
+| heap / binary heap / priority queue / heapify | heap / heap binário / fila de prioridades / heapify |
+| trie / disjoint-set union (Union-Find) / path compression | trie / união e busca (Union-Find) / compressão de caminhos |
+| breadth-first search (BFS) / depth-first search (DFS) / topological sort | busca em largura (BFS) / busca em profundidade (DFS) / ordenação topológica |
+| Dijkstra / Bellman-Ford / Floyd-Warshall / Kruskal / Prim | algoritmo de Dijkstra / Bellman-Ford / Floyd-Warshall / Kruskal / Prim |
+| quicksort / mergesort / heapsort / counting sort / radix sort / stable sort | quicksort / mergesort / heapsort / counting sort / radix sort / ordenação estável |
+| dynamic programming / memoization / greedy / divide and conquer | programação dinâmica / memoização / algoritmo guloso / divisão e conquista |
+| segment tree / Fenwick tree (BIT) / string matching (KMP) | árvore de segmentos / árvore de Fenwick (BIT) / casamento de cadeias (KMP) |
+
+## 30. Lógica Matemática (`logic.*` — `logic`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| propositional / first-order (predicate) logic | lógica proposicional / de primeira ordem (de predicados) |
+| syntax / semantics / structure / interpretation / model | sintaxe / semântica / estrutura / interpretação / modelo |
+| satisfiable / valid / tautology / semantic entailment | satisfatível / válido / tautologia / consequência semântica |
+| deduction / natural deduction / sequent calculus / resolution | dedução / dedução natural / cálculo de sequentes / resolução |
+| soundness / completeness / compactness theorem / Löwenheim-Skolem | correção / completude / teorema da compacidade / Löwenheim-Skolem |
+| Peano arithmetic / Gödel's incompleteness theorems / Gödel numbering | aritmética de Peano / teoremas da incompletude de Gödel / numeração de Gödel |
+| recursive / decidable / recursively enumerable / Turing degree | recursivo / decidível / recursivamente enumerável / grau de Turing |
+| ZFC / axiom of choice / ordinal / cardinal / continuum hypothesis | ZFC / axioma da escolha / ordinal / cardinal / hipótese do contínuo |
+
+## 31. Teoria das Categorias (`cat.*` — `categorytheory`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| category / object / morphism / identity / composition | categoria / objeto / morfismo / identidade / composição |
+| monomorphism / epimorphism / isomorphism / endomorphism | monomorfismo / epimorfismo / isomorfismo / endomorfismo |
+| initial / terminal / zero object / product / coproduct | objeto inicial / terminal / nulo / produto / coproduto |
+| equalizer / coequalizer / pullback / pushout / limit / colimit | igualador / coigualador / pullback / pushout / limite / colimite |
+| functor / contravariant / covariant / faithful / full / essentially surjective | funtor / contravariante / covariante / fiel / pleno / essencialmente sobrejetor |
+| natural transformation / natural isomorphism / Yoneda lemma | transformação natural / isomorfismo natural / lema de Yoneda |
+| adjunction / left / right adjoint / unit / counit | adjunção / adjunto à esquerda / à direita / unidade / counidade |
+| monad / comonad / Kleisli category / abelian category / exact sequence | mônada / comônada / categoria de Kleisli / categoria abeliana / sequência exata |
+
+## 32. Geometria Algébrica (`ag.*` — `algebraicgeometry`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| affine / projective space / variety / algebraic set | espaço afim / projetivo / variedade / conjunto algébrico |
+| Zariski topology / coordinate ring / Hilbert's Nullstellensatz | topologia de Zariski / anel de coordenadas / Nullstellensatz de Hilbert |
+| irreducible / dimension / Krull dimension / Noetherian ring | irredutível / dimensão / dimensão de Krull / anel noetheriano |
+| rational map / birational equivalence / blow-up / resolution of singularities | aplicação racional / equivalência birracional / explosão (blow-up) / resolução de singularidades |
+| singular point / smooth / nonsingular / tangent space | ponto singular / liso (não singular) / espaço tangente |
+| sheaf / presheaf / stalk / ringed space / scheme / Spec | feixe / pré-feixe / talo / espaço anelado / esquema / Spec |
+| divisor / Picard group / Riemann-Roch theorem / Bézout's theorem | divisor / grupo de Picard / teorema de Riemann-Roch / teorema de Bézout |
+| elliptic curve / genus / intersection multiplicity | curva elíptica / gênero / multiplicidade de interseção |
+
+## 33. Análise Funcional (`fa.*` — `functionalanalysis`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| normed space / Banach space / Hilbert space / inner product | espaço normado / espaço de Banach / espaço de Hilbert / produto interno |
+| bounded linear operator / operator norm / dual space | operador linear limitado / norma de operador / espaço dual |
+| Hahn-Banach / Uniform Boundedness / Open Mapping / Closed Graph | teorema de Hahn-Banach / da Limitação Uniforme / da Aplicação Aberta / do Gráfico Fechado |
+| reflexive space / weak / weak-* convergence | espaço reflexivo / convergência fraca / fraca-* |
+| orthonormal basis / Parseval's identity / Riesz representation | base ortonormal / identidade de Parseval / teorema da representação de Riesz |
+| compact operator / Fredholm alternative / adjoint / self-adjoint | operador compacto / alternativa de Fredholm / adjunto / autoadjunto |
+| spectrum / point / continuous / residual spectrum / resolvent | espectro / espectro pontual / contínuo / residual / resolvente |
+| spectral theorem / distribution / Sobolev space | teorema espectral / distribuição / espaço de Sobolev |
+
+## 34. Geometria Diferencial (`diffgeo.*` — `differentialgeometry`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| smooth manifold / chart / atlas / tangent / cotangent bundle | variedade diferenciável / carta / atlas / fibrado tangente / cotangente |
+| vector field / Lie bracket / differential form / exterior derivative | campo vetorial / colchete de Lie / forma diferencial / derivada exterior |
+| pullback / pushforward / Stokes' theorem on manifolds / de Rham cohomology | pullback / pushforward / teorema de Stokes em variedades / cohomologia de de Rham |
+| curvature / torsion / Frenet-Serret frame / Gaussian / mean curvature | curvatura / torção / triedro de Frenet-Serret / curvatura gaussiana / média |
+| first / second fundamental form / Gauss-Bonnet theorem | primeira / segunda forma fundamental / teorema de Gauss-Bonnet |
+| Riemannian metric / Levi-Civita connection / covariant derivative | métrica riemanniana / conexão de Levi-Civita / derivada covariante |
+| geodesic / parallel transport / exponential map / Riemann curvature tensor | geodésica / transporte paralelo / aplicação exponencial / tensor de curvatura de Riemann |
+| vector bundle / connection / curvature / Chern class | fibrado vetorial / conexão / curvatura / classe de Chern |
+
+## 35. Mecânica Clássica (`mech.*` — `classicalmechanics`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| kinematics / velocity / acceleration / projectile / circular motion | cinemática / velocidade / aceleração / lançamento oblíquo / movimento circular |
+| Newton's laws / net force / friction / normal / tension | leis de Newton / força resultante / atrito / normal / tração |
+| work / kinetic / potential energy / conservation of energy | trabalho / energia cinética / potencial / conservação de energia |
+| linear / angular momentum / torque / moment of inertia / impulse | momento linear / angular / torque / momento de inércia / impulso |
+| rigid body / center of mass / rolling without slipping | corpo rígido / centro de massa / rolamento sem deslizamento |
+| simple harmonic oscillator / damping / resonance / coupled oscillators | oscilador harmônico simples / amortecimento / ressonância / osciladores acoplados |
+| central force / Kepler's laws / reduced mass / effective potential | força central / leis de Kepler / massa reduzida / potencial efetivo |
+| generalized coordinates / Lagrangian / Euler-Lagrange equations / action | coordenadas generalizadas / lagrangiana / equações de Euler-Lagrange / ação |
+| Hamiltonian / canonical equations / Poisson bracket / Noether's theorem | hamiltoniana / equações canônicas / colchete de Poisson / teorema de Noether |
+
+## 36. Eletromagnetismo (`em.*` — `electromagnetism`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| electric charge / Coulomb's law / electric field / flux / Gauss's law | carga elétrica / lei de Coulomb / campo elétrico / fluxo / lei de Gauss |
+| electric potential / equipotential / capacitance / dielectric | potencial elétrico / equipotencial / capacitância / dielétrico |
+| current / current density / resistance / Ohm's law / Kirchhoff's rules | corrente / densidade de corrente / resistência / lei de Ohm / leis de Kirchhoff |
+| magnetic field / Lorentz force / Biot-Savart / Ampère's law | campo magnético / força de Lorentz / lei de Biot-Savart / lei de Ampère |
+| electromagnetic induction / Faraday's law / Lenz's law / inductance | indução eletromagnética / lei de Faraday / lei de Lenz / indutância |
+| displacement current / Maxwell's equations / Poynting vector | corrente de deslocamento / equações de Maxwell / vetor de Poynting |
+| electromagnetic wave / wave equation / polarization / skin depth | onda eletromagnética / equação de onda / polarização / profundidade pelicular |
+| boundary conditions / method of images / multipole expansion | condições de contorno / método das imagens / expansão multipolar |
+
+## 37. Termodinâmica e Mecânica Estatística (`thermo.*` — `thermostatmech`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| temperature / ideal gas law / equation of state / thermal equilibrium | temperatura / lei dos gases ideais / equação de estado / equilíbrio térmico |
+| heat / work / internal energy / enthalpy / heat capacity | calor / trabalho / energia interna / entalpia / capacidade térmica |
+| First / Second / Third Law of Thermodynamics / Carnot cycle / efficiency | Primeira / Segunda / Terceira Lei da Termodinâmica / ciclo de Carnot / rendimento |
+| entropy / reversible / irreversible process / Clausius inequality | entropia / processo reversível / irreversível / desigualdade de Clausius |
+| Helmholtz / Gibbs free energy / chemical potential / Maxwell relations | energia livre de Helmholtz / de Gibbs / potencial químico / relações de Maxwell |
+| phase transition / Clausius-Clapeyron / critical point | transição de fase / equação de Clausius-Clapeyron / ponto crítico |
+| microstate / macrostate / multiplicity / Boltzmann entropy | microestado / macroestado / multiplicidade / entropia de Boltzmann |
+| microcanonical / canonical / grand canonical ensemble / partition function | ensemble microcanônico / canônico / grande canônico / função de partição |
+| equipartition theorem / Maxwell-Boltzmann / Fermi-Dirac / Bose-Einstein | teorema da equipartição / distribuição de Maxwell-Boltzmann / Fermi-Dirac / Bose-Einstein |
+
+## 38. Ondas, Óptica e Mecânica Quântica (`qm.*` — `quantummechanics`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| wave equation / wavelength / frequency / phase / group velocity | equação de onda / comprimento de onda / frequência / velocidade de fase / de grupo |
+| standing wave / normal mode / interference / diffraction / Snell's law | onda estacionária / modo normal / interferência / difração / lei de Snell |
+| wave-particle duality / de Broglie wavelength / photoelectric effect | dualidade onda-partícula / comprimento de onda de de Broglie / efeito fotoelétrico |
+| wave function / Born rule / probability density / normalization | função de onda / regra de Born / densidade de probabilidade / normalização |
+| Schrödinger equation (time-dependent / independent) / stationary state | equação de Schrödinger (dependente / independente do tempo) / estado estacionário |
+| particle in a box / potential well / harmonic oscillator / tunneling | partícula na caixa / poço de potencial / oscilador harmônico / tunelamento |
+| Hermitian operator / observable / eigenvalue / commutator / uncertainty principle | operador hermitiano / observável / autovalor / comutador / princípio da incerteza |
+| bra-ket notation / angular momentum / spin / Pauli matrices / perturbation theory | notação bra-ket / momento angular / spin / matrizes de Pauli / teoria de perturbação |
+
+## 39. Teoria dos Jogos e Desenho de Mecanismos (`games.*` — `gametheory`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| player / strategy / pure / mixed strategy / payoff / utility | jogador / estratégia / estratégia pura / mista / pagamento (payoff) / utilidade |
+| normal-form / extensive-form game / game tree / information set | jogo na forma normal (estratégica) / forma extensiva / árvore de jogo / conjunto de informação |
+| dominant strategy / iterated elimination / best response | estratégia dominante / eliminação iterada / melhor resposta |
+| Nash equilibrium / subgame perfect equilibrium / backward induction | equilíbrio de Nash / equilíbrio perfeito em subjogos / indução retroativa |
+| zero-sum game / minimax theorem / Prisoner's Dilemma | jogo de soma zero / teorema minimax / Dilema dos Prisioneiros |
+| Bayesian game / Bayesian Nash equilibrium / signaling game | jogo bayesiano / equilíbrio de Nash bayesiano / jogo de sinalização |
+| cooperative game / Shapley value / core / bargaining | jogo cooperativo / valor de Shapley / núcleo (core) / barganha |
+| mechanism design / incentive compatibility / revelation principle / VCG / auction | desenho de mecanismos / compatibilidade de incentivos / princípio da revelação / VCG / leilão |
+
+## 40. Teoria da Informação (`info.*` — `informationtheory`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| Shannon entropy / joint / conditional entropy / mutual information | entropia de Shannon / entropia conjunta / condicional / informação mútua |
+| relative entropy / Kullback-Leibler (KL) divergence | entropia relativa / divergência de Kullback-Leibler (KL) |
+| Jensen's / data processing / Fano's inequality | desigualdade de Jensen / de processamento de dados / de Fano |
+| asymptotic equipartition property (AEP) / typical set | propriedade de equipartição assintótica (AEP) / conjunto típico |
+| source coding / Kraft inequality / Huffman coding / prefix-free code | codificação de fonte / desigualdade de Kraft / código de Huffman / código de prefixo |
+| channel capacity / discrete memoryless channel (BSC, BEC) | capacidade de canal / canal discreto sem memória (BSC, BEC) |
+| noisy-channel coding theorem / differential entropy / Gaussian channel | teorema da codificação de canal com ruído / entropia diferencial / canal gaussiano |
+| error-correcting code / Hamming distance / parity-check / rate-distortion | código corretor de erros / distância de Hamming / verificação de paridade / taxa-distorção |
+
+## 41. Mecânica do Contínuo e dos Fluidos (`fluids.*` — `continuumfluids`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| stress tensor / strain tensor / Cauchy's theorem / Hooke's law | tensor de tensões / tensor de deformações / teorema de Cauchy / lei de Hooke |
+| Lagrangian / Eulerian description / material derivative | descrição lagrangiana / euleriana / derivada material |
+| continuity equation / incompressibility / streamline / vorticity / circulation | equação da continuidade / incompressibilidade / linha de corrente / vorticidade / circulação |
+| Bernoulli's equation / hydrostatics / Pascal's / Archimedes' principle | equação de Bernoulli / hidrostática / princípio de Pascal / de Arquimedes |
+| Navier-Stokes equations / viscosity / Newtonian fluid | equações de Navier-Stokes / viscosidade / fluido newtoniano |
+| Reynolds number / laminar / turbulent flow / boundary layer | número de Reynolds / escoamento laminar / turbulento / camada limite |
+| Couette / Poiseuille flow / potential flow / velocity potential / stream function | escoamento de Couette / de Poiseuille / escoamento potencial / potencial de velocidades / função corrente |
+
+## 42. Matemática Financeira (`finmath.*` — `financialmath`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| simple / compound interest / continuous compounding / discount factor | juros simples / compostos / capitalização contínua / fator de desconto |
+| present / future value / annuity / perpetuity / net present value (NPV) | valor presente / futuro / anuidade / perpetuidade / valor presente líquido (VPL) |
+| internal rate of return (IRR) / bond / yield to maturity / duration / convexity | taxa interna de retorno (TIR) / título / yield até o vencimento / duration / convexidade |
+| arbitrage / no-arbitrage pricing / risk-neutral measure / replicating portfolio | arbitragem / precificação sem arbitragem / medida neutra ao risco / carteira replicante |
+| binomial tree / Black-Scholes formula / Greeks (delta, gamma, vega, theta) | árvore binomial / fórmula de Black-Scholes / gregas (delta, gamma, vega, theta) |
+| European / American option / call / put / put-call parity | opção europeia / americana / opção de compra (call) / de venda (put) / paridade put-call |
+| Brownian motion / Itô's lemma / stochastic differential equation / geometric BM | movimento browniano / lema de Itô / equação diferencial estocástica / MB geométrico |
+| Markowitz portfolio / Sharpe ratio / CAPM / VaR | carteira de Markowitz / índice de Sharpe / CAPM / Valor em Risco (VaR) |
+
+## 43. Matemática Atuarial (`act.*` — `actuarialmath`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| survival function / force of mortality / hazard rate / life table | função de sobrevivência / força de mortalidade / taxa de risco / tábua de mortalidade |
+| curtate / complete future lifetime / expectation of life | tempo de vida futuro discreto / contínuo / esperança de vida |
+| life insurance / whole life / term / endowment insurance | seguro de vida / vida inteira / temporário / dotal |
+| life annuity / commutation functions / equivalence principle | renda vitalícia / funções de comutação / princípio da equivalência |
+| net / gross premium / benefit reserve / prospective / retrospective reserve | prêmio puro (líquido) / comercial (bruto) / reserva matemática / prospectiva / retrospectiva |
+| loss distribution / deductible / policy limit / coinsurance | distribuição de sinistros / franquia / limite de cobertura / cosseguro |
+| aggregate loss / collective risk model / ruin probability / Lundberg bound | perda agregada / modelo de risco coletivo / probabilidade de ruína / cota de Lundberg |
+| credibility theory / Bühlmann credibility | teoria da credibilidade / credibilidade de Bühlmann |
+
+## 44. Biologia Matemática (`bio.*` — `mathbiology`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| exponential / logistic growth / carrying capacity / Malthusian model | crescimento exponencial / logístico / capacidade de suporte / modelo malthusiano |
+| Leslie matrix / age-structured population / Allee effect | matriz de Leslie / população estruturada por idade / efeito Allee |
+| Lotka-Volterra / predator-prey / competition / mutualism | Lotka-Volterra / predador-presa / competição / mutualismo |
+| compartmental model / SIR / SIS / SEIR / basic reproduction number (R0) | modelo compartimental / SIR / SIS / SEIR / número básico de reprodução (R0) |
+| endemic / disease-free equilibrium / herd immunity threshold | equilíbrio endêmico / livre de doença / limiar de imunidade coletiva |
+| Michaelis-Menten kinetics / Hill equation / enzyme kinetics | cinética de Michaelis-Menten / equação de Hill / cinética enzimática |
+| reaction-diffusion / Turing instability / Fisher-KPP / pattern formation | reação-difusão / instabilidade de Turing / Fisher-KPP / formação de padrões |
+| Hardy-Weinberg equilibrium / genetic drift / Wright-Fisher / evolutionary game (ESS) | equilíbrio de Hardy-Weinberg / deriva genética / Wright-Fisher / estratégia evolutivamente estável (EEE) |
+
+## 45. Processamento de Sinais e Controle (`sigctrl.*` — `signalcontrol`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| continuous-time / discrete-time signal / sampling theorem / Nyquist / aliasing | sinal contínuo / discreto / teorema da amostragem / Nyquist / aliasing |
+| LTI system / impulse response / convolution / BIBO stability | sistema LIT / resposta ao impulso / convolução / estabilidade BIBO |
+| Fourier transform / DTFT / DFT / FFT / spectrum / bandwidth | transformada de Fourier / DTFT / DFT / FFT / espectro / largura de banda |
+| Laplace / z-transform / region of convergence (ROC) / pole / zero | transformada de Laplace / transformada Z / região de convergência / polo / zero |
+| FIR / IIR filter / low-pass / high-pass / band-pass / Butterworth | filtro FIR / IIR / passa-baixa / passa-alta / passa-faixa / Butterworth |
+| feedback / open-loop / closed-loop / transfer function / PID controller | realimentação / malha aberta / malha fechada / função de transferência / controlador PID |
+| Bode plot / Nyquist plot / root locus / gain / phase margin / Routh-Hurwitz | diagrama de Bode / de Nyquist / lugar das raízes / margem de ganho / de fase / Routh-Hurwitz |
+| state-space / controllability / observability / LQR / Kalman filter | espaço de estados / controlabilidade / observabilidade / LQR / filtro de Kalman |
+
+## 46. Pesquisa Operacional (`or.*` — `operationsresearch`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| linear / integer / mixed-integer programming (LP / IP / MILP) | programação linear / inteira / inteira mista (PL / PI / PLIM) |
+| network flow / shortest path / minimum cost flow / transportation / assignment | fluxo em redes / caminho mínimo / fluxo de custo mínimo / transporte / designação |
+| dynamic programming / Bellman equation / knapsack problem | programação dinâmica / equação de Bellman / problema da mochila |
+| Markov chain / transition matrix / stationary / absorbing state | cadeia de Markov / matriz de transição / distribuição estacionária / estado absorvente |
+| queueing theory / M/M/1 / M/M/c / Little's law / arrival / service rate | teoria das filas / M/M/1 / M/M/c / lei de Little / taxa de chegada / de atendimento |
+| inventory model / EOQ / newsvendor / safety stock / reorder point | modelo de estoque / lote econômico (LEC/EOQ) / jornaleiro / estoque de segurança / ponto de pedido |
+| PERT / CPM / critical path / slack time / Monte Carlo simulation | PERT / CPM / caminho crítico / folga / simulação de Monte Carlo |
+
+## 47. Física Matemática (`mathphys.*` — `mathematicalphysics`)
+
+| Inglês | Português (`pt-BR`) |
+| --- | --- |
+| curvilinear coordinates / scale factors / tensor / covariant / contravariant | coordenadas curvilíneas / fatores de escala / tensor / covariante / contravariante |
+| Dirac delta / Green's function / Sturm-Liouville / eigenfunction expansion | delta de Dirac / função de Green / Sturm-Liouville / expansão em autofunções |
+| Legendre / Hermite / Laguerre / Bessel / spherical harmonics | polinômios de Legendre / de Hermite / de Laguerre / funções de Bessel / harmônicos esféricos |
+| calculus of variations / Euler-Lagrange / functional derivative / Noether | cálculo variacional / equação de Euler-Lagrange / derivada funcional / Noether |
+| Lie group / Lie algebra / structure constants / representation | grupo de Lie / álgebra de Lie / constantes de estrutura / representação |
+| asymptotic expansion / steepest descent / WKB approximation / perturbation | expansão assintótica / descida mais íngreme / aproximação WKB / perturbação |
+| differential forms / Hodge star / instanton / Yang-Mills / Chern class | formas diferenciais / estrela de Hodge / instanton / Yang-Mills / classe de Chern |

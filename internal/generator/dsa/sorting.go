@@ -42,9 +42,6 @@ func lowerBoundProblem(kp int) generator.Problem {
 			fmt.Sprintf("Doubling from 1 reaches 2^%d = %d, which is the first power of two at least %d. Hence h = %d.", answer, 1<<answer, f, answer))
 
 	default:
-		if rand.Intn(5) < 3 {
-			return lowerBoundProofProblem()
-		}
 		switch rand.Intn(3) {
 		case 0:
 			n := pick(3, 8)

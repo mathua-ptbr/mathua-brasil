@@ -33,6 +33,35 @@ PKG_GLOSSARY_SECTIONS = {
     "combinatorics": [1, 2, 16, 18],
     "statistics": [1, 2, 17],
     "probability": [1, 2, 18],
+    "calculus": [1, 2, 13, 19],
+    "odes": [1, 2, 15, 19, 20],
+    "realanalysis": [1, 2, 19, 21],
+    "abstract": [1, 2, 22],
+    "numtheory": [1, 2, 16, 23],
+    "topology": [1, 2, 21, 24],
+    "graphtheory": [1, 2, 16, 25],
+    "numerical": [1, 2, 15, 19, 26],
+    "optimization": [1, 2, 15, 19, 27],
+    "machinelearning": [1, 2, 15, 17, 18, 28],
+    "dsa": [1, 2, 16, 25, 29],
+    "logic": [1, 2, 16, 30],
+    "categorytheory": [1, 2, 22, 31],
+    "algebraicgeometry": [1, 2, 22, 32],
+    "functionalanalysis": [1, 2, 15, 21, 33],
+    "differentialgeometry": [1, 2, 15, 19, 34],
+    "classicalmechanics": [1, 2, 19, 20, 35],
+    "electromagnetism": [1, 2, 19, 36],
+    "thermostatmech": [1, 2, 18, 19, 37],
+    "quantummechanics": [1, 2, 15, 19, 38],
+    "gametheory": [1, 2, 18, 39],
+    "informationtheory": [1, 2, 18, 40],
+    "continuumfluids": [1, 2, 19, 20, 41],
+    "financialmath": [1, 2, 18, 20, 42],
+    "actuarialmath": [1, 2, 17, 18, 43],
+    "mathbiology": [1, 2, 18, 20, 44],
+    "signalcontrol": [1, 2, 14, 19, 20, 45],
+    "operationsresearch": [1, 2, 18, 25, 27, 46],
+    "mathematicalphysics": [1, 2, 14, 19, 20, 47],
 }
 
 CONCEPT_ID_RE = re.compile(r'^[a-z0-9_]+\.[a-z0-9_.]+$')
@@ -405,7 +434,7 @@ def build_sys_prompt(pkg):
         "3. Preserve leading/trailing whitespace and newlines (\\n, \\t) EXACTLY as in the input string.\n"
         "4. Do NOT convert US decimal dots or thousands commas in numeric literals (like 3.14, 1,000) — the HTTP boundary formatter handles that automatically.\n"
         "5. Replace (yes/no) with (sim/não) and (true/false) with (verdadeiro/falso).\n"
-        "6. Do NOT invent emojis. Keep tone clear, concise, and natural for Brazilian Ensino Fundamental / Médio / ENEM students.\n"
+        "6. Do NOT invent emojis. Keep tone clear, concise, and natural for Brazilian Ensino Fundamental / Médio / ENEM / Superior students.\n"
         "7. For standalone math terms or word-problem nouns (e.g. 'apples', 'red', 'heads', 'tails'), translate naturally (e.g. 'maçãs', 'vermelho', 'cara', 'coroa').\n"
         "8. Follow the terminology glossary below strictly.\n\n"
         f"GLOSSARY EXCERPT ({pkg}):\n{gl}\n"

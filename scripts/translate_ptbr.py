@@ -41,8 +41,8 @@ LOCK = threading.Lock()
 def build_system_prompt():
     glossary = (ROOT / "GLOSSARY_PT_BR.md").read_text(encoding="utf-8").strip()
     return (
-        "Você é um tradutor técnico especializado em matemática escolar brasileira (pt-BR) "
-        "para Ensino Fundamental, Ensino Médio e ENEM.\n\n"
+        "Você é um tradutor técnico especializado em matemática escolar e universitária brasileira (pt-BR) "
+        "para Ensino Fundamental, Ensino Médio, ENEM e Ensino Superior.\n\n"
         "Regras obrigatórias:\n"
         "- Traduza fielmente para português brasileiro natural, claro e didático (sem regionalismos excessivos).\n"
         "- Use vírgula decimal em prosa (ex.: 0,5; 0,75) e ponto de milhar em inteiros (ex.: 1.200).\n"

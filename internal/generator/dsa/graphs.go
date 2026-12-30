@@ -205,7 +205,14 @@ func shortestPathProblem(kp int) generator.Problem {
 			fmt.Sprintf("Dijkstra settles the closest unsettled vertex, then relaxes its outgoing edges. Every edge has nonnegative weight, so a settled distance cannot later improve. The final distance vector is [%s].", nums(dist)))
 
 	case 2:
-		return dijkstraProofProblem()
+		wAC := pick(6, 10)
+		delta := pick(1, 3)
+		wAB := wAC + delta
+		neg := delta + pick(1, 4)
+		return numericProblem(
+			fmt.Sprintf("Consider a directed graph with source A and edges A->C (%d), A->B (%d), and B->C (%d). Because B->C is negative, Dijkstra settles C first with distance %d. What is the true shortest distance from A to C?", wAC, wAB, -neg, wAC),
+			num(wAB-neg),
+			fmt.Sprintf("Dijkstra requires nonnegative edge weights so that once a vertex is settled, its distance cannot decrease. Here A->C has cost %d, so C is settled before B (%d), missing the path A->B->C of cost %d + (%d) = %d.", wAC, wAB, wAB, -neg, wAB-neg))
 
 	default:
 		e := len(edges)

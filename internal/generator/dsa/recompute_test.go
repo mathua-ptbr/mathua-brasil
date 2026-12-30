@@ -934,6 +934,12 @@ func recomputeDSA(t *testing.T, id string, p generator.Problem) string {
 			}
 			return joinInts(dist)
 		}
+		if strings.Contains(q, "Because B->C is negative, Dijkstra settles C first") {
+			m := regexp.MustCompile(`A->C \((\d+)\), A->B \((\d+)\), and B->C \(-(\d+)\)`).FindStringSubmatch(q)
+			wAB, _ := strconv.Atoi(m[2])
+			neg, _ := strconv.Atoi(m[3])
+			return strconv.Itoa(wAB - neg)
+		}
 		if strings.Contains(q, "Dijkstra with a binary heap performs one extract-minimum per vertex") {
 			n := reInts(t, q, `V = (\d+) vertices`)[0]
 			return strconv.Itoa(n)

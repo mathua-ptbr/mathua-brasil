@@ -37,6 +37,28 @@ ACTIVE_COURSES = {
 
 ACTIVE_DESTINATIONS = {"linear-algebra", "probability-stats"}
 
+UNI_CONCEPT_DOMAINS = [
+    "abstract_algebra", "actuarial_math", "algebraic_geometry",
+    "calc1", "calc2", "calc3", "category_theory", "classical_mechanics",
+    "continuum_fluid_mechanics", "data_structures_algorithms",
+    "differential_equations", "differential_geometry", "electromagnetism",
+    "financial_math", "functional_analysis", "game_theory", "graph_theory",
+    "information_theory", "logic", "machine_learning", "math_biology",
+    "mathematical_physics", "number_theory", "numerical_analysis",
+    "operations_research", "optimization", "quantum_mechanics",
+    "real_analysis", "signal_control", "thermodynamics_statmech", "topology",
+]
+
+UNI_COURSES = {
+    "calc1", "calc2", "calc3", "discrete2", "nt", "diffeq", "abstract",
+    "abstract2", "topo", "ml", "graph", "numa", "ra", "optim", "dsa1",
+    "logic", "cat", "ag", "fa", "diffgeo", "mech", "em", "thermo", "qm",
+    "games", "infotheory", "fluids", "finmath", "actuarial", "mathbio",
+    "sigctrl", "or", "dsa2", "mathphys",
+}
+
+UNI_DESTINATIONS = {"math-for-ml", "calculus"}
+
 GRADE_PTBR = {
     "4th": "4º ano",
     "5th": "5º ano",
@@ -48,7 +70,9 @@ GRADE_PTBR = {
     "10th": "1º ano EM",
     "10th-11th": "1º–2º ano EM",
     "11th-12th": "2º–3º ano EM",
+    "12th-college": "3º ano EM / Superior",
     "college": "Superior",
+    "university": "Superior",
 }
 
 
@@ -154,10 +178,10 @@ def validate_name_desc(raw, expected_keys, rel_label):
     return (items if not errs else None), errs, warns
 
 
-def translate_concepts(args, api_key, sys_prompt, cache, lock):
+def translate_concepts(concept_domains, args, api_key, sys_prompt, cache, lock):
     tasks = []
     domains = {}
-    for d in ACTIVE_CONCEPT_DOMAINS:
+    for d in concept_domains:
         p = ROOT / "data" / "concepts" / f"{d}.json"
         rows = json.loads(p.read_text(encoding="utf-8"))
         domains[d] = (p, rows)
@@ -183,7 +207,7 @@ def translate_concepts(args, api_key, sys_prompt, cache, lock):
         )
         return d, res, st, warns
 
-    merged = {d: {} for d in ACTIVE_CONCEPT_DOMAINS}
+    merged = {d: {} for d in concept_domains}
     tot_in = tot_out = cached_n = warn_n = 0
     all_warns = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as ex:
@@ -197,7 +221,7 @@ def translate_concepts(args, api_key, sys_prompt, cache, lock):
                 warn_n += len(warns)
                 all_warns.extend(warns[:3])
 
-    for d in ACTIVE_CONCEPT_DOMAINS:
+    for d in concept_domains:
         p, rows = domains[d]
         out_rows = copy.deepcopy(rows)
         for r in out_rows:
@@ -252,6 +276,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default="deepseek-ai/DeepSeek-V4.1-Flash")
     ap.add_argument("--only", default="concepts,courses,destinations")
+    ap.add_argument("--scope", choices=["school", "university", "all"], default="school")
     ap.add_argument("--chunk-size", type=int, default=60)
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--force", action="store_true")
@@ -268,12 +293,25 @@ def main():
     lock = threading.Lock()
     t0 = time.monotonic()
 
+    if args.scope == "school":
+        concept_domains = ACTIVE_CONCEPT_DOMAINS
+        courses = ACTIVE_COURSES
+        destinations = ACTIVE_DESTINATIONS
+    elif args.scope == "university":
+        concept_domains = UNI_CONCEPT_DOMAINS
+        courses = UNI_COURSES
+        destinations = UNI_DESTINATIONS
+    else:
+        concept_domains = ACTIVE_CONCEPT_DOMAINS + UNI_CONCEPT_DOMAINS
+        courses = ACTIVE_COURSES | UNI_COURSES
+        destinations = ACTIVE_DESTINATIONS | UNI_DESTINATIONS
+
     if "concepts" in only:
-        translate_concepts(args, api_key, sys_prompt, cache, lock)
+        translate_concepts(concept_domains, args, api_key, sys_prompt, cache, lock)
     if "courses" in only:
-        translate_catalog_file("data/courses.json", ACTIVE_COURSES, True, args, api_key, sys_prompt, cache, lock)
+        translate_catalog_file("data/courses.json", courses, True, args, api_key, sys_prompt, cache, lock)
     if "destinations" in only:
-        translate_catalog_file("data/destinations.json", ACTIVE_DESTINATIONS, False, args, api_key, sys_prompt, cache, lock)
+        translate_catalog_file("data/destinations.json", destinations, False, args, api_key, sys_prompt, cache, lock)
     print(f"DONE in {time.monotonic() - t0:.1f}s")
 
 
