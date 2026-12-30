@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Whole-life insurance present value from geometric survival",
+    "section": "Whole-life insurance present value from geometric survival",
+    "subgoals": [
+      "Write $Z=v^{K_x+1}$ and condition on $K_x=k$ to form the whole-life sum",
+      "Evaluate $A_x=qv/(1-pv)$ for given $p$ and $i$",
+      "Check that $A_x\\to1$ as the interest rate approaches zero"
+    ]
+  },
+  {
+    "label": "Annuity-insurance identity for whole life",
+    "section": "Annuity-insurance identity for whole life",
+    "subgoals": [
+      "Derive $A_x=1-d\\ddot a_x$ from $1-v^{K_x+1}=d\\ddot a_{\\overline{K_x+1}|}$",
+      "Compute $\\ddot a_x=1/(1-pv)$ and the discount rate $d=i/(1+i)$",
+      "Use the identity to recover $A_x$ from an annuity-due value"
+    ]
+  },
+  {
+    "label": "Benefit scaling for a whole-life policy",
+    "section": "Benefit scaling for a whole-life policy",
+    "subgoals": [
+      "Scale a unit insurance value to a face amount $B$",
+      "Compute a single benefit premium for a specified policy face",
+      "Explain why the single premium is linear in the death benefit"
+    ]
+  }
+]

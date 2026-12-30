@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Policy evaluation and improvement definitions",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define stationary deterministic policy, policy evaluation linear system and action value Q",
+      "Write the matrix form V=(I-beta P)^-1 r and policy improvement rule",
+      "Count deterministic stationary policies as A^S"
+    ]
+  },
+  {
+    "label": "Policy improvement proof",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Show invertibility of I-beta P via spectral radius and Neumann series",
+      "Prove policy improvement increases value using monotonicity of policy backup",
+      "Explain finite termination because policies are finite and improvements strict"
+    ]
+  },
+  {
+    "label": "Policy iteration calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Solve one-state policy evaluation with self-loop probability and discount",
+      "Compute action advantages and select an improving action",
+      "Count deterministic stationary policies from state and action counts"
+    ]
+  }
+]

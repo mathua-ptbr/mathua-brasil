@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Material form of Cauchy momentum",
+    "section": "Material form of Cauchy momentum",
+    "subgoals": [
+      "Write the Cauchy momentum equation in material differential form",
+      "Solve the one-dimensional balance for acceleration from body force and pressure gradient",
+      "Explain how the stress divergence generalises pressure gradient to viscous and elastic stress"
+    ]
+  },
+  {
+    "label": "Control-volume momentum balance",
+    "section": "Control-volume momentum balance",
+    "subgoals": [
+      "Derive the integral momentum balance from the Reynolds transport theorem",
+      "Compute the force on a nozzle or bend from mass flow and velocity change",
+      "Apply Newton's third law to the force exerted on the boundary"
+    ]
+  },
+  {
+    "label": "Pressure-gradient acceleration in a conduit",
+    "section": "Pressure-gradient acceleration in a conduit",
+    "subgoals": [
+      "Compute acceleration from a pressure drop, density and conduit length",
+      "Identify the direction of pressure-gradient acceleration",
+      "Explain how wall shear modifies the balance in a real pipe"
+    ]
+  }
+]

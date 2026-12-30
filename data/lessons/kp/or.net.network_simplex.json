@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Spanning-tree bases and reduced costs",
+    "section": "Definition and notation",
+    "subgoals": [
+      "State the size of a spanning-tree basis and count nonbasic arcs at lower and upper bounds",
+      "Define node potentials and the reduced cost convention for basic and nonbasic arcs",
+      "Identify the conditions for an entering arc at each bound"
+    ]
+  },
+  {
+    "label": "Pivot derivation and ratio test",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Derive the objective change around a fundamental cycle as theta times the reduced cost",
+      "Apply the ratio test to find the leaving arc and preserve a spanning tree",
+      "Explain why reduced-cost signs certify optimality through LP duality"
+    ]
+  },
+  {
+    "label": "Basis bookkeeping and pivot example",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute nonbasic lower-bound arc counts for a given node and arc total",
+      "Calculate the objective change of a specified cycle pivot",
+      "Verify that the updated basis remains connected and acyclic"
+    ]
+  }
+]

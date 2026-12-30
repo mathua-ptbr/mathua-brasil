@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and bootstrap hypotheses",
+    "section": "Zero-coupon yield curve and bootstrapping: definition and assumptions",
+    "subgoals": [
+      "Define the zero-coupon spot rate and spot discount factor for each maturity t",
+      "State the no-arbitrage, default-free and annual-compounding assumptions of bootstrapping",
+      "Write the present-value equation linking coupon bond prices to spot discount factors"
+    ]
+  },
+  {
+    "label": "Bootstrapping derivation",
+    "section": "Zero-coupon yield curve and bootstrapping: derivation and core formulas",
+    "subgoals": [
+      "Subtract discounted earlier coupons from a par bond price to isolate the final discount factor",
+      "Solve the two-year par bond equation for the two-year spot rate in closed form",
+      "Convert a discount factor into an annual spot rate by taking the n-th root"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Zero-coupon yield curve and bootstrapping: worked example and boundary cases",
+    "subgoals": [
+      "Bootstrap a two-year spot rate from a one-year rate and a two-year par coupon",
+      "Check the flat-curve boundary where every spot rate equals the par coupon",
+      "Explain why a coupon bond yield is not equal to the spot rate at its maturity"
+    ]
+  }
+]

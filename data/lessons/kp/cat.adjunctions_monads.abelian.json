@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Additive functors and biproducts",
+    "section": "Additive functors and biproducts",
+    "subgoals": [
+      "State the definition and hypotheses in additive functors and biproducts",
+      "Compute the finite count or construction in additive functors and biproducts",
+      "Test a boundary case or counterexample for additive functors and biproducts"
+    ]
+  },
+  {
+    "label": "Kernels and rank-nullity",
+    "section": "Kernels and rank-nullity",
+    "subgoals": [
+      "State the definition and hypotheses in kernels and rank-nullity",
+      "Compute the finite count or construction in kernels and rank-nullity",
+      "Test a boundary case or counterexample for kernels and rank-nullity"
+    ]
+  },
+  {
+    "label": "Pullbacks in vector spaces",
+    "section": "Pullbacks in vector spaces",
+    "subgoals": [
+      "State the definition and hypotheses in pullbacks in vector spaces",
+      "Compute the finite count or construction in pullbacks in vector spaces",
+      "Test a boundary case or counterexample for pullbacks in vector spaces"
+    ]
+  }
+]

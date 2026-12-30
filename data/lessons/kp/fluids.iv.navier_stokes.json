@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Momentum equation for Newtonian flow",
+    "section": "Momentum equation for Newtonian flow",
+    "subgoals": [
+      "Write the incompressible Navier-Stokes momentum equation",
+      "Compute acceleration from pressure gradient and viscous curvature",
+      "Identify dynamic viscosity and density roles in inertial versus viscous terms"
+    ]
+  },
+  {
+    "label": "Dynamic and kinematic viscosity",
+    "section": "Dynamic and kinematic viscosity",
+    "subgoals": [
+      "Compute kinematic viscosity from dynamic viscosity and density",
+      "Convert between m\u00b2/s and mm\u00b2/s",
+      "Explain why air has larger kinematic viscosity than water while dynamic viscosity is smaller"
+    ]
+  },
+  {
+    "label": "Viscosity from shear stress and shear rate",
+    "section": "Viscosity from shear stress and shear rate",
+    "subgoals": [
+      "Compute dynamic viscosity from shear stress and shear rate",
+      "Convert dynamic viscosity to kinematic viscosity using density",
+      "State the Newtonian linearity assumption and its limits"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions of discrete dividend conventions",
+    "section": "Discrete dividends and early exercise: definition and assumptions",
+    "subgoals": [
+      "Define a known cash dividend amount and ex-dividend date and its present value",
+      "Write forward pricing and put-call parity with a discrete dividend term",
+      "State the no-tax, no-friction and known-dividend assumptions of the relations"
+    ]
+  },
+  {
+    "label": "Dividend-adjusted parity and early exercise",
+    "section": "Discrete dividends and early exercise: derivation and core formulas",
+    "subgoals": [
+      "Compare stock-plus-put and call-plus-bond portfolios when the stock pays a dividend before expiry",
+      "Derive the forward price reduction of the dividend present value and the parity adjustment",
+      "Explain the early-exercise trade-off for an American call just before an ex-dividend date"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Discrete dividends and early exercise: worked example and boundary cases",
+    "subgoals": [
+      "Compute a dividend-adjusted European call price from put-call parity",
+      "Compute a one-year forward price with a dividend paid at maturity",
+      "Check the zero-dividend boundary and construct an early-exercise call example with a large dividend"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Galton-Watson branching process",
+    "section": "Galton-Watson branching process",
+    "subgoals": [
+      "Define offspring distribution, generation count and mean R0 in a Galton-Watson process",
+      "Show E[Z_n]=R0^n",
+      "Explain why R0>1 still allows extinction by chance"
+    ]
+  },
+  {
+    "label": "Extinction probability and offspring distribution",
+    "section": "Extinction probability and offspring distribution",
+    "subgoals": [
+      "Derive the extinction fixed-point equation q=G(q)",
+      "Solve q=1/R0 for geometric offspring with mean R0>1",
+      "Distinguish the trivial root q=1 from the biological extinction probability"
+    ]
+  },
+  {
+    "label": "Geometric offspring calculations",
+    "section": "Geometric offspring calculations",
+    "subgoals": [
+      "Evaluate p_k for a geometric offspring distribution from R0 and k",
+      "Compute p0=1/(1+R0) and sum the geometric series",
+      "Convert between decimal R0 and a percentage representation"
+    ]
+  }
+]

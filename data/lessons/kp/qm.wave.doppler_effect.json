@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Acoustic Doppler shift with medium rest frame",
+    "section": "Acoustic Doppler shift with medium rest frame",
+    "subgoals": [
+      "Evaluate observed acoustic frequency f_o = f_s (v +/- v_o)/(v -/+ v_s) for approaching or receding motion",
+      "Solve for source or observer speed from measured frequency shift and sound speed",
+      "Compute the compressed or stretched acoustic wavelength emitted by a moving source"
+    ]
+  },
+  {
+    "label": "Relativistic longitudinal Doppler shift",
+    "section": "Relativistic longitudinal Doppler shift",
+    "subgoals": [
+      "Calculate relativistically shifted frequency f_o = f_s sqrt((1 - beta)/(1 + beta)) for recession or approach",
+      "Invert the relativistic Doppler formula to find beta = v/c from observed and emitted frequencies",
+      "Verify that relativistic redshift and blueshift depend only on relative speed"
+    ]
+  },
+  {
+    "label": "Transverse Doppler shift and cosmological redshift",
+    "section": "Transverse Doppler shift and cosmological redshift",
+    "subgoals": [
+      "Compute transverse Doppler frequency f_o = f_s sqrt(1 - beta^2) from relativistic time dilation",
+      "Calculate cosmological redshift z = (lambda_o - lambda_s)/lambda_s and relate z to recession beta",
+      "Compare first-order nonrelativistic approximations against exact relativistic shifts at moderate beta"
+    ]
+  }
+]

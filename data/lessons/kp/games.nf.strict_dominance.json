@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Strictly dominant strategies",
+    "section": "Strictly dominant strategies",
+    "subgoals": [
+      "Check strict dominance column by column",
+      "Find the threshold payoff for one strategy to dominate another",
+      "Explain why a strictly dominant strategy is a best response to every belief"
+    ]
+  },
+  {
+    "label": "Elimination of strictly dominated strategies",
+    "section": "Elimination of strictly dominated strategies",
+    "subgoals": [
+      "Delete strictly dominated rows and columns from a matrix",
+      "Count surviving profiles after elimination rounds",
+      "Use order independence of strict dominance deletion"
+    ]
+  },
+  {
+    "label": "Dominant-strategy equilibria and payoff gaps",
+    "section": "Dominant-strategy equilibria and payoff gaps",
+    "subgoals": [
+      "Compute payoffs of a dominating strategy from payoff gaps",
+      "Distinguish a dominant-strategy equilibrium from a Nash equilibrium",
+      "Verify that a dominant-strategy equilibrium is unique"
+    ]
+  }
+]

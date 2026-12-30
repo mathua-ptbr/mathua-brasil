@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Fano converse and rate upper bound",
+    "section": "Fano converse and rate upper bound",
+    "subgoals": [
+      "State the definition and hypotheses for Fano converse and rate upper bound",
+      "Work through the derivation or bound in Fano converse and rate upper bound",
+      "Apply Fano converse and rate upper bound to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Weak and strong converse statements",
+    "section": "Weak and strong converse statements",
+    "subgoals": [
+      "State the definition and hypotheses for Weak and strong converse statements",
+      "Work through the derivation or bound in Weak and strong converse statements",
+      "Apply Weak and strong converse statements to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Equivocation and error tradeoff",
+    "section": "Equivocation and error tradeoff",
+    "subgoals": [
+      "State the definition and hypotheses for Equivocation and error tradeoff",
+      "Work through the derivation or bound in Equivocation and error tradeoff",
+      "Apply Equivocation and error tradeoff to a concrete finite instance"
+    ]
+  }
+]

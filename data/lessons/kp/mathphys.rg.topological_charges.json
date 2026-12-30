@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Chern-Simons three-form and level quantization",
+    "section": "Chern-Simons three-form and level quantization",
+    "subgoals": [
+      "Verify the transgression identity d omega_CS(A) = Tr(F wedge F) and connect it to instanton number",
+      "Compute the Chern-Simons action shift 2pi k m under a degree-m large gauge transformation on S^3",
+      "Explain why path-integral gauge invariance quantizes the non-abelian Chern-Simons level k to integers"
+    ]
+  },
+  {
+    "label": "Dirac quantization and the first Chern number",
+    "section": "Dirac quantization and the first Chern number",
+    "subgoals": [
+      "Apply the Dirac quantization condition e g_m = 2pi n to compute allowed magnetic monopole charges",
+      "Compute the first Chern number c_1 = (1/2pi) int_{S^2} F from magnetic flux through a closed sphere",
+      "Verify that the Dirac string carries zero observable Aharonov-Bohm phase when e g_m in 2pi Z"
+    ]
+  },
+  {
+    "label": "t Hooft-Polyakov monopoles and the Bogomolny-Prasad-Sommerfield bound",
+    "section": "t Hooft-Polyakov monopoles and the Bogomolny-Prasad-Sommerfield bound",
+    "subgoals": [
+      "Compute the BPS monopole mass lower bound M_BPS = 4pi v |m| / g from Higgs VEV v, coupling g and charge m",
+      "Identify the homotopy group pi_2(G/H) classifying smooth monopoles after symmetry breaking G -> H",
+      "Verify saturation of the BPS bound by the first-order Bogomolny equation B_i = +/- D_i Phi"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Absence of local symplectic invariants",
+    "section": "Absence of local symplectic invariants",
+    "subgoals": [
+      "Contrast local symplectic equivalence with Riemannian curvature obstructions",
+      "Verify whether a non-canonical two-form admits local Darboux coordinates by testing closedness and nondegeneracy",
+      "Identify global symplectic invariants that survive local Darboux flattening"
+    ]
+  },
+  {
+    "label": "Moser's homotopy trick and time-dependent flows",
+    "section": "Moser's homotopy trick and time-dependent flows",
+    "subgoals": [
+      "Form the linear homotopy between two co-incident symplectic forms on a neighborhood",
+      "Apply Cartan's magic formula to derive the Moser equation for the isotopy vector field",
+      "Check the nondegeneracy radius required for the homotopy flow to remain defined"
+    ]
+  },
+  {
+    "label": "Constructing local canonical charts",
+    "section": "Constructing local canonical charts",
+    "subgoals": [
+      "Solve for an explicit Darboux coordinate transformation from a scaled two-form",
+      "Compute the Jacobian determinant matching a non-canonical symplectic density",
+      "Evaluate canonical coordinates and transformed tangent vectors at a target phase-space point"
+    ]
+  }
+]

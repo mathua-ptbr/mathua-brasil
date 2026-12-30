@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Legendre transform from Lagrangian to Hamiltonian",
+    "section": "Legendre transform from Lagrangian to Hamiltonian",
+    "subgoals": [
+      "Invert p_j = partial L / partial q_j-dot to eliminate all velocities from H = sum p_j q_j-dot - L",
+      "Evaluate H(q, p) numerically in Cartesian, polar or coupled coordinates",
+      "Distinguish Hamiltonian H(q, p) from total energy E when constraints are time-dependent"
+    ]
+  },
+  {
+    "label": "Hamilton's equations and phase-space portraits",
+    "section": "Hamilton's equations and phase-space portraits",
+    "subgoals": [
+      "Compute phase-space flow rates q-dot = partial H/partial p and p-dot = -partial H/partial q",
+      "Calculate the enclosed phase-space ellipse area A = 2 pi E / omega for a harmonic oscillator",
+      "Locate fixed points of Hamiltonian flow where both partial H/partial p and partial H/partial q vanish"
+    ]
+  },
+  {
+    "label": "Poisson brackets and Liouville's volume theorem",
+    "section": "Poisson brackets and Liouville's volume theorem",
+    "subgoals": [
+      "Evaluate the canonical Poisson bracket {f, g} for polynomial or angular-momentum observables",
+      "Test whether an observable is conserved by checking {f, H} = 0",
+      "Verify zero phase-space divergence for conservative Hamiltonian flow versus contraction under damping"
+    ]
+  }
+]

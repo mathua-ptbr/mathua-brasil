@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Air-standard Otto cycle thermal efficiency",
+    "section": "Air-standard Otto cycle thermal efficiency",
+    "subgoals": [
+      "Compute Otto cycle efficiency eta_Otto = 1 - r^(1 - gamma) from compression ratio r",
+      "Track temperatures across the two isentropic and two isochoric legs",
+      "Calculate net work output from heat addition Q_in and Otto efficiency"
+    ]
+  },
+  {
+    "label": "Brayton cycle efficiency from pressure ratio",
+    "section": "Brayton cycle efficiency from pressure ratio",
+    "subgoals": [
+      "Compute Brayton efficiency eta_Brayton = 1 - r_p^((1 - gamma)/gamma) from pressure ratio r_p",
+      "Analyze gas-turbine cycles built from two isentropic and two isobaric processes",
+      "Compare compressor work and turbine work using the back-work ratio"
+    ]
+  },
+  {
+    "label": "Diesel cycle cutoff ratio and work output",
+    "section": "Diesel cycle cutoff ratio and work output",
+    "subgoals": [
+      "Evaluate Diesel cycle efficiency in terms of compression ratio r and cutoff ratio r_c",
+      "Distinguish constant-pressure combustion in the Diesel cycle from constant-volume Otto combustion",
+      "Compare Otto and Diesel efficiencies at identical compression ratios"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Free vector spaces and forgetful functor",
+    "section": "Free vector spaces and forgetful functor",
+    "subgoals": [
+      "State the definition and hypotheses in free vector spaces and forgetful functor",
+      "Compute the finite count or construction in free vector spaces and forgetful functor",
+      "Test a boundary case or counterexample for free vector spaces and forgetful functor"
+    ]
+  },
+  {
+    "label": "Linear maps from a free vector space",
+    "section": "Linear maps from a free vector space",
+    "subgoals": [
+      "State the definition and hypotheses in linear maps from a free vector space",
+      "Compute the finite count or construction in linear maps from a free vector space",
+      "Test a boundary case or counterexample for linear maps from a free vector space"
+    ]
+  },
+  {
+    "label": "Nonzero elements and the unit",
+    "section": "Nonzero elements and the unit",
+    "subgoals": [
+      "State the definition and hypotheses in nonzero elements and the unit",
+      "Compute the finite count or construction in nonzero elements and the unit",
+      "Test a boundary case or counterexample for nonzero elements and the unit"
+    ]
+  }
+]

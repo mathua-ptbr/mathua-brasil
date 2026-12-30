@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Expected revenue with uniform values",
+    "section": "Expected revenue with uniform values",
+    "subgoals": [
+      "Compute expected revenue under uniform independent values",
+      "Compare first-price and second-price expected revenue",
+      "Analyze how bidder count affects seller revenue"
+    ]
+  },
+  {
+    "label": "Bidder expected utility and payments",
+    "section": "Bidder expected utility and payments",
+    "subgoals": [
+      "Compute expected bidder utility from win probability and payment",
+      "Use the envelope condition linking utility and allocation",
+      "Explain why payment rules differ while expected revenue agrees"
+    ]
+  },
+  {
+    "label": "Reserve prices and seller revenue",
+    "section": "Reserve prices and seller revenue",
+    "subgoals": [
+      "Compute the price paid under a reserve in a second-price auction",
+      "Determine whether a sale occurs given reserve and bids",
+      "Evaluate how reserve prices change seller revenue"
+    ]
+  }
+]

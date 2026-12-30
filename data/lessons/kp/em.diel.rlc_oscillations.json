@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Undamped LC natural angular frequency and period",
+    "section": "Undamped LC natural angular frequency and period",
+    "subgoals": [
+      "Compute natural angular frequency omega_0 = 1/sqrt(L C) and linear frequency f_0",
+      "Relate peak capacitor energy to peak inductor current in an ideal LC oscillator",
+      "Check SI units verifying that sqrt(L C) has dimension of time"
+    ]
+  },
+  {
+    "label": "Critical resistance and damping ratio in series RLC",
+    "section": "Critical resistance and damping ratio in series RLC",
+    "subgoals": [
+      "Calculate critical resistance R_c = 2 sqrt(L/C) and damping rate gamma = R/(2L)",
+      "Classify a series RLC circuit as underdamped, critically damped or overdamped",
+      "Compute the quality factor Q = omega_0 / (2 gamma)"
+    ]
+  },
+  {
+    "label": "Underdamped RLC oscillation frequency",
+    "section": "Underdamped RLC oscillation frequency",
+    "subgoals": [
+      "Evaluate damped angular frequency omega_d = sqrt(omega_0^2 - gamma^2)",
+      "Describe the exponentially decaying sinusoidal envelope of underdamped charge",
+      "Verify that omega_d approaches omega_0 as resistance approaches zero"
+    ]
+  }
+]

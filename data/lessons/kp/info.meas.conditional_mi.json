@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Conditional mutual information definition",
+    "section": "Conditional mutual information definition",
+    "subgoals": [
+      "State the definition and hypotheses for Conditional mutual information definition",
+      "Work through the derivation or bound in Conditional mutual information definition",
+      "Apply Conditional mutual information definition to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Symmetry and entropy expansion",
+    "section": "Symmetry and entropy expansion",
+    "subgoals": [
+      "State the definition and hypotheses for Symmetry and entropy expansion",
+      "Work through the derivation or bound in Symmetry and entropy expansion",
+      "Apply Symmetry and entropy expansion to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Chain rules and Markov consequences",
+    "section": "Chain rules and Markov consequences",
+    "subgoals": [
+      "State the definition and hypotheses for Chain rules and Markov consequences",
+      "Work through the derivation or bound in Chain rules and Markov consequences",
+      "Apply Chain rules and Markov consequences to a concrete finite instance"
+    ]
+  }
+]

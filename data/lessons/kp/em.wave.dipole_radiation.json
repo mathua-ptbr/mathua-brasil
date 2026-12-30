@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Oscillating electric dipole radiated power and fourth-power frequency law",
+    "section": "Oscillating electric dipole radiated power and fourth-power frequency law",
+    "subgoals": [
+      "Compute average radiated power <P> = mu_0 p_0^2 omega^4 / (12 pi c)",
+      "Apply fourth-power frequency scaling to compare radiation across wavelengths",
+      "Verify SI watt dimensions from dipole moment, frequency and vacuum constants"
+    ]
+  },
+  {
+    "label": "Angular radiation pattern and radiation resistance of a short dipole",
+    "section": "Angular radiation pattern and radiation resistance of a short dipole",
+    "subgoals": [
+      "Evaluate the sin^2(theta) directional intensity distribution of dipole radiation",
+      "Compute short-dipole radiation resistance R_rad = 80 pi^2 (d / lambda)^2",
+      "Calculate radiated power (1/2) I_0^2 R_rad from peak antenna current"
+    ]
+  },
+  {
+    "label": "Larmor power radiated by a non-relativistic accelerating charge",
+    "section": "Larmor power radiated by a non-relativistic accelerating charge",
+    "subgoals": [
+      "Compute instantaneous Larmor power P = mu_0 q^2 a^2 / (6 pi c)",
+      "Determine how radiated power scales with charge and acceleration magnitude",
+      "Identify the non-relativistic validity regime v << c versus relativistic beaming"
+    ]
+  }
+]

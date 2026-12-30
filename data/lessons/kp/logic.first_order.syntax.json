@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Signatures, terms and atomic formulas",
+    "section": "Signatures, terms and atomic formulas",
+    "subgoals": [
+      "Classify symbols of a first-order signature into constants, function symbols and relation symbols with exact arities",
+      "Construct well-formed terms and count term-tree nodes from function arities and variable or constant leaves",
+      "Distinguish valid atomic formulas from ill-formed applications of relations inside terms"
+    ]
+  },
+  {
+    "label": "Inductive formulas, parse trees and unique readability",
+    "section": "Inductive formulas, parse trees and unique readability",
+    "subgoals": [
+      "Compute node, leaf and depth counts of a first-order formula parse tree from its connective and quantifier counts",
+      "Trace the parenthesis-balance invariant used to establish unique readability of binary formulas",
+      "Recover the unique main connective or quantifier and immediate subformulas of a fully parenthesized formula"
+    ]
+  },
+  {
+    "label": "Free variables, bound occurrences and capture-avoiding substitution",
+    "section": "Free variables, bound occurrences and capture-avoiding substitution",
+    "subgoals": [
+      "Determine the set of free variables and count free versus bound occurrences in a quantified formula",
+      "Test whether a term is free for a variable in a formula to detect quantifier capture",
+      "Perform alpha-renaming of bound variables prior to substitution"
+    ]
+  }
+]

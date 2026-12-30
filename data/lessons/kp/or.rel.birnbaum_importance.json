@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Birnbaum importance definitions and formulas",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define Birnbaum importance as partial derivative and pivotal probability difference",
+      "Write series and parallel importance product formulas",
+      "Write the 2-out-of-3 voting reliability and importance derivative"
+    ]
+  },
+  {
+    "label": "Multilinear reliability derivation",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Prove R is affine in each component reliability under independence",
+      "Derive importance as R(p_i=1)-R(p_i=0) and pivot probability",
+      "Explain fault-tree OR and AND gate probability calculations and dependence caveats"
+    ]
+  },
+  {
+    "label": "Birnbaum importance calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute series-system importance from other component reliabilities",
+      "Compute parallel-system importance from other failure probabilities",
+      "Evaluate voting-system importance at a given component reliability"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and cost-of-carry assumptions",
+    "section": "Forwards, futures and cost of carry: definition and assumptions",
+    "subgoals": [
+      "Define the forward price and distinguish it from the futures price with daily settlement",
+      "Write the continuous-dividend and discrete-cost cost-of-carry formulas with their sign conventions",
+      "State the frictionless-market, known-rate, known-income and no-default assumptions"
+    ]
+  },
+  {
+    "label": "Replication derivation and mispricing",
+    "section": "Forwards, futures and cost of carry: derivation and core formulas",
+    "subgoals": [
+      "Derive the forward price by buying spot and financing the position net of income received",
+      "Construct cash-and-carry and reverse cash-and-carry trades when the market forward price differs from fair value",
+      "Check the zero-maturity, zero-yield and yield-equal-rate boundary cases"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Forwards, futures and cost of carry: worked example and boundary cases",
+    "subgoals": [
+      "Compute a one-year forward price with a continuous dividend yield",
+      "Compute signed mispricing between an observed futures price and the fair forward price",
+      "Show that a dividend yield above the interest rate pushes the forward price below spot"
+    ]
+  }
+]

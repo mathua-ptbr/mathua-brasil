@@ -1,0 +1,29 @@
+[
+  {
+    "label": "May random matrix model of food webs",
+    "section": "May random matrix model of food webs",
+    "subgoals": [
+      "Describe the random Jacobian J=-I+A with connectance C and interaction strength sigma",
+      "Explain why stability requires eigenvalues of A inside the unit disk",
+      "State why the spectral radius scales as sigma sqrt(S C)"
+    ]
+  },
+  {
+    "label": "Stability bound and critical interaction strength",
+    "section": "Stability bound and critical interaction strength",
+    "subgoals": [
+      "State May's stability inequality sigma sqrt(S C)<1",
+      "Solve for the critical interaction strength sigma_c=1/sqrt(S C)",
+      "Interpret a complexity parameter above one as an instability warning"
+    ]
+  },
+  {
+    "label": "Species richness and connectance trade-off",
+    "section": "Species richness and connectance trade-off",
+    "subgoals": [
+      "Compute maximum species richness S_c=1/(sigma^2 C)",
+      "Explain how richness and connectance trade off against interaction strength",
+      "Name biological mechanisms that allow complex webs to remain stable despite the bound"
+    ]
+  }
+]

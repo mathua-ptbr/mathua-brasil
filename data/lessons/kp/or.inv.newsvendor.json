@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Newsvendor costs and critical fractile",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define underage cost, overage cost, price, cost and salvage value",
+      "Write expected newsvendor profit and the critical fractile",
+      "State the continuous quantile and discrete smallest-Q optimality conditions"
+    ]
+  },
+  {
+    "label": "Marginal analysis derivation",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Derive the expected marginal profit of ordering one additional unit",
+      "Show the optimality threshold from cumulative demand probabilities",
+      "Derive expected leftover units for discrete uniform demand"
+    ]
+  },
+  {
+    "label": "Newsvendor quantity and overage calculation",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute the critical fractile from price, cost and salvage",
+      "Find the optimal order quantity for discrete uniform demand by rounding the fractile quantity upward",
+      "Calculate expected overage cost for a given order quantity and uniform demand range"
+    ]
+  }
+]

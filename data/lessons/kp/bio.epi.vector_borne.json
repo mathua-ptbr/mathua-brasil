@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Ross-Macdonald transmission equations",
+    "section": "Ross-Macdonald transmission equations",
+    "subgoals": [
+      "Write the host and vector infection rates in terms of m, a, b, c, mu and tau",
+      "Explain the factor exp(-mu tau) for surviving extrinsic incubation",
+      "Linearize the host-vector system near zero infection"
+    ]
+  },
+  {
+    "label": "Vectorial capacity and R0",
+    "section": "Vectorial capacity and R0",
+    "subgoals": [
+      "Derive the next-generation matrix and R0=sqrt(m a^2 b c exp(-mu tau)/(r mu))",
+      "Define vectorial capacity C=m a^2 b c exp(-mu tau)/mu",
+      "Explain why R0 involves a square root and vectorial capacity appears squared in R0"
+    ]
+  },
+  {
+    "label": "Critical vector density and control",
+    "section": "Critical vector density and control",
+    "subgoals": [
+      "Compute critical vector ratio m_c for R0=1",
+      "Identify which parameters enter R0 squared and which enter linearly",
+      "Explain why increasing vector mortality reduces R0 through two mechanisms"
+    ]
+  }
+]

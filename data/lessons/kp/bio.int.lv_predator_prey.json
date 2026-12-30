@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Lotka-Volterra predator-prey equations",
+    "section": "Lotka-Volterra predator-prey equations",
+    "subgoals": [
+      "Write the two Lotka-Volterra equations and identify the bilinear interaction term",
+      "Solve dN/dt=0 and dP/dt=0 for the interior equilibrium N*=m/c and P*=r/a",
+      "Explain why the coordinate axes are invariant"
+    ]
+  },
+  {
+    "label": "Equilibria and the conserved quantity",
+    "section": "Equilibria and the conserved quantity",
+    "subgoals": [
+      "Show dH/dt=0 for the Lotka-Volterra conserved quantity",
+      "Explain why bounded level curves imply periodic orbits",
+      "Locate the minimum of H at the equilibrium"
+    ]
+  },
+  {
+    "label": "Small-amplitude oscillation period",
+    "section": "Small-amplitude oscillation period",
+    "subgoals": [
+      "Linearize the Lotka-Volterra equations at the interior equilibrium",
+      "Derive eigenvalues plus or minus i sqrt(rm)",
+      "Compute the small-amplitude period from r and m"
+    ]
+  }
+]

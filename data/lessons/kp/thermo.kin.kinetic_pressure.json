@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Momentum transfer and kinetic pressure",
+    "section": "Momentum transfer and kinetic pressure",
+    "subgoals": [
+      "Compute gas pressure from P = (1/3) (N/V) m <v^2> = (1/3) rho v_rms^2",
+      "Relate wall force to elastic momentum impulse 2 m v_x per molecular impact",
+      "Connect pressure to translational kinetic energy density via P = (2/3) u_tr"
+    ]
+  },
+  {
+    "label": "Average translational kinetic energy and temperature",
+    "section": "Average translational kinetic energy and temperature",
+    "subgoals": [
+      "Compute mean molecular translational energy <K> = (3/2) k_B T",
+      "Evaluate total translational internal energy U = (3/2) n R T for an ideal gas",
+      "Recognize that <K> depends only on T and not on molecular mass"
+    ]
+  },
+  {
+    "label": "Root-mean-square speed and effusion scaling",
+    "section": "Root-mean-square speed and effusion scaling",
+    "subgoals": [
+      "Calculate v_rms = sqrt(3 k_B T / m) = sqrt(3 R T / M)",
+      "Compare rms speeds of different gases at the same temperature using Graham's scaling",
+      "Check SI unit conversion of molar mass M into kg/mol"
+    ]
+  }
+]

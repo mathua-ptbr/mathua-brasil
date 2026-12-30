@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Term insurance as a discounted death benefit",
+    "section": "Term insurance as a discounted death benefit",
+    "subgoals": [
+      "Condition on $K_x=k$ for $k<n$ to build the term insurance sum",
+      "Evaluate the constant-survival term formula for specified $n,p,i$",
+      "Explain how the term value changes with $n$ and with the interest rate"
+    ]
+  },
+  {
+    "label": "Pure endowment present value",
+    "section": "Pure endowment present value",
+    "subgoals": [
+      "Write the pure endowment as $v^n{}_n p_x$ and evaluate it",
+      "Compare $v^n$ with $v^n{}_n p_x$ to see the survival discount",
+      "Identify the pure endowment as a survival-contingent zero-coupon payment"
+    ]
+  },
+  {
+    "label": "Endowment insurance combining term and pure endowment",
+    "section": "Endowment insurance combining term and pure endowment",
+    "subgoals": [
+      "Add disjoint term and pure endowment values to obtain endowment insurance",
+      "Verify that endowment insurance lies between term insurance and one",
+      "Explain why overlapping death and maturity benefits break additivity"
+    ]
+  }
+]

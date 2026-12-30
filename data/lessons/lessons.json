@@ -12058,5 +12058,4085 @@
   {
     "concept_id": "frac.mixed.word_compare",
     "source": "authored/frac.mixed.word_compare.md"
+  },
+  {
+    "concept_id": "dsa.arrays.invariant",
+    "source": "authored/dsa.arrays.invariant.md"
+  },
+  {
+    "concept_id": "dsa.foundations.cost",
+    "source": "authored/dsa.foundations.cost.md"
+  },
+  {
+    "concept_id": "dsa.foundations.recurrences",
+    "source": "authored/dsa.foundations.recurrences.md"
+  },
+  {
+    "concept_id": "dsa.graphs.mst",
+    "source": "authored/dsa.graphs.mst.md"
+  },
+  {
+    "concept_id": "dsa.graphs.shortest",
+    "source": "authored/dsa.graphs.shortest.md"
+  },
+  {
+    "concept_id": "dsa.graphs.traversal",
+    "source": "authored/dsa.graphs.traversal.md"
+  },
+  {
+    "concept_id": "dsa.hashing",
+    "source": "authored/dsa.hashing.md"
+  },
+  {
+    "concept_id": "dsa.search.binary",
+    "source": "authored/dsa.search.binary.md"
+  },
+  {
+    "concept_id": "dsa.sets.unionfind",
+    "source": "authored/dsa.sets.unionfind.md"
+  },
+  {
+    "concept_id": "dsa.sorting.heap",
+    "source": "authored/dsa.sorting.heap.md"
+  },
+  {
+    "concept_id": "dsa.sorting.lower_bound",
+    "source": "authored/dsa.sorting.lower_bound.md"
+  },
+  {
+    "concept_id": "dsa.sorting.merge",
+    "source": "authored/dsa.sorting.merge.md"
+  },
+  {
+    "concept_id": "dsa.sorting.quick",
+    "source": "authored/dsa.sorting.quick.md"
+  },
+  {
+    "concept_id": "dsa.trees.balanced",
+    "source": "authored/dsa.trees.balanced.md"
+  },
+  {
+    "concept_id": "dsa.trees.bst",
+    "source": "authored/dsa.trees.bst.md"
+  },
+  {
+    "concept_id": "logic.first_order.syntax",
+    "source": "authored/logic.first_order.syntax.md"
+  },
+  {
+    "concept_id": "logic.first_order.structures",
+    "source": "authored/logic.first_order.structures.md"
+  },
+  {
+    "concept_id": "logic.first_order.assignments",
+    "source": "authored/logic.first_order.assignments.md"
+  },
+  {
+    "concept_id": "logic.first_order.satisfaction",
+    "source": "authored/logic.first_order.satisfaction.md"
+  },
+  {
+    "concept_id": "logic.first_order.consequence",
+    "source": "authored/logic.first_order.consequence.md"
+  },
+  {
+    "concept_id": "logic.first_order.soundness",
+    "source": "authored/logic.first_order.soundness.md"
+  },
+  {
+    "concept_id": "logic.first_order.completeness",
+    "source": "authored/logic.first_order.completeness.md"
+  },
+  {
+    "concept_id": "logic.first_order.compactness",
+    "source": "authored/logic.first_order.compactness.md"
+  },
+  {
+    "concept_id": "logic.first_order.lowenheim",
+    "source": "authored/logic.first_order.lowenheim.md"
+  },
+  {
+    "concept_id": "logic.first_order.ultraproduct",
+    "source": "authored/logic.first_order.ultraproduct.md"
+  },
+  {
+    "concept_id": "logic.model_theory.elem_equivalence",
+    "source": "authored/logic.model_theory.elem_equivalence.md"
+  },
+  {
+    "concept_id": "logic.model_theory.embeddings",
+    "source": "authored/logic.model_theory.embeddings.md"
+  },
+  {
+    "concept_id": "logic.model_theory.quantifier_elim",
+    "source": "authored/logic.model_theory.quantifier_elim.md"
+  },
+  {
+    "concept_id": "logic.model_theory.back_and_forth",
+    "source": "authored/logic.model_theory.back_and_forth.md"
+  },
+  {
+    "concept_id": "logic.model_theory.categoricity",
+    "source": "authored/logic.model_theory.categoricity.md"
+  },
+  {
+    "concept_id": "logic.model_theory.types",
+    "source": "authored/logic.model_theory.types.md"
+  },
+  {
+    "concept_id": "logic.model_theory.saturated",
+    "source": "authored/logic.model_theory.saturated.md"
+  },
+  {
+    "concept_id": "logic.model_theory.ominality",
+    "source": "authored/logic.model_theory.ominality.md"
+  },
+  {
+    "concept_id": "logic.model_theory.definable_sets",
+    "source": "authored/logic.model_theory.definable_sets.md"
+  },
+  {
+    "concept_id": "logic.model_theory.decidable_theory",
+    "source": "authored/logic.model_theory.decidable_theory.md"
+  },
+  {
+    "concept_id": "logic.proof_theory.natural_deduction",
+    "source": "authored/logic.proof_theory.natural_deduction.md"
+  },
+  {
+    "concept_id": "logic.proof_theory.sequent_calculus",
+    "source": "authored/logic.proof_theory.sequent_calculus.md"
+  },
+  {
+    "concept_id": "logic.proof_theory.cut_elimination",
+    "source": "authored/logic.proof_theory.cut_elimination.md"
+  },
+  {
+    "concept_id": "logic.proof_theory.peano_axioms",
+    "source": "authored/logic.proof_theory.peano_axioms.md"
+  },
+  {
+    "concept_id": "logic.proof_theory.representability",
+    "source": "authored/logic.proof_theory.representability.md"
+  },
+  {
+    "concept_id": "logic.proof_theory.godel_numbering",
+    "source": "authored/logic.proof_theory.godel_numbering.md"
+  },
+  {
+    "concept_id": "logic.proof_theory.first_incompleteness",
+    "source": "authored/logic.proof_theory.first_incompleteness.md"
+  },
+  {
+    "concept_id": "logic.proof_theory.second_incompleteness",
+    "source": "authored/logic.proof_theory.second_incompleteness.md"
+  },
+  {
+    "concept_id": "logic.proof_theory.tarski_undefinability",
+    "source": "authored/logic.proof_theory.tarski_undefinability.md"
+  },
+  {
+    "concept_id": "logic.proof_theory.lob_theorem",
+    "source": "authored/logic.proof_theory.lob_theorem.md"
+  },
+  {
+    "concept_id": "logic.set_theory.zfc_axioms",
+    "source": "authored/logic.set_theory.zfc_axioms.md"
+  },
+  {
+    "concept_id": "logic.set_theory.ordinals",
+    "source": "authored/logic.set_theory.ordinals.md"
+  },
+  {
+    "concept_id": "logic.set_theory.transfinite_induction",
+    "source": "authored/logic.set_theory.transfinite_induction.md"
+  },
+  {
+    "concept_id": "logic.set_theory.cardinals",
+    "source": "authored/logic.set_theory.cardinals.md"
+  },
+  {
+    "concept_id": "logic.set_theory.cofinality",
+    "source": "authored/logic.set_theory.cofinality.md"
+  },
+  {
+    "concept_id": "logic.set_theory.axiom_of_choice",
+    "source": "authored/logic.set_theory.axiom_of_choice.md"
+  },
+  {
+    "concept_id": "logic.set_theory.continuum_hypothesis",
+    "source": "authored/logic.set_theory.continuum_hypothesis.md"
+  },
+  {
+    "concept_id": "logic.set_theory.constructible",
+    "source": "authored/logic.set_theory.constructible.md"
+  },
+  {
+    "concept_id": "logic.set_theory.forcing",
+    "source": "authored/logic.set_theory.forcing.md"
+  },
+  {
+    "concept_id": "logic.set_theory.independence_ch",
+    "source": "authored/logic.set_theory.independence_ch.md"
+  },
+  {
+    "concept_id": "logic.computability_types.recursive_functions",
+    "source": "authored/logic.computability_types.recursive_functions.md"
+  },
+  {
+    "concept_id": "logic.computability_types.turing_machines",
+    "source": "authored/logic.computability_types.turing_machines.md"
+  },
+  {
+    "concept_id": "logic.computability_types.halting_problem",
+    "source": "authored/logic.computability_types.halting_problem.md"
+  },
+  {
+    "concept_id": "logic.computability_types.rice_theorem",
+    "source": "authored/logic.computability_types.rice_theorem.md"
+  },
+  {
+    "concept_id": "logic.computability_types.turing_degrees",
+    "source": "authored/logic.computability_types.turing_degrees.md"
+  },
+  {
+    "concept_id": "logic.computability_types.arithmetical_hierarchy",
+    "source": "authored/logic.computability_types.arithmetical_hierarchy.md"
+  },
+  {
+    "concept_id": "logic.computability_types.lambda_untyped",
+    "source": "authored/logic.computability_types.lambda_untyped.md"
+  },
+  {
+    "concept_id": "logic.computability_types.lambda_typed",
+    "source": "authored/logic.computability_types.lambda_typed.md"
+  },
+  {
+    "concept_id": "logic.computability_types.curry_howard",
+    "source": "authored/logic.computability_types.curry_howard.md"
+  },
+  {
+    "concept_id": "logic.computability_types.dependent_types",
+    "source": "authored/logic.computability_types.dependent_types.md"
+  },
+  {
+    "concept_id": "cat.basics.category",
+    "source": "authored/cat.basics.category.md"
+  },
+  {
+    "concept_id": "cat.basics.morphisms",
+    "source": "authored/cat.basics.morphisms.md"
+  },
+  {
+    "concept_id": "cat.basics.isomorphisms",
+    "source": "authored/cat.basics.isomorphisms.md"
+  },
+  {
+    "concept_id": "cat.basics.opposite",
+    "source": "authored/cat.basics.opposite.md"
+  },
+  {
+    "concept_id": "cat.basics.subcategory",
+    "source": "authored/cat.basics.subcategory.md"
+  },
+  {
+    "concept_id": "cat.basics.concrete",
+    "source": "authored/cat.basics.concrete.md"
+  },
+  {
+    "concept_id": "cat.basics.slice",
+    "source": "authored/cat.basics.slice.md"
+  },
+  {
+    "concept_id": "cat.basics.universal",
+    "source": "authored/cat.basics.universal.md"
+  },
+  {
+    "concept_id": "cat.basics.thin",
+    "source": "authored/cat.basics.thin.md"
+  },
+  {
+    "concept_id": "cat.basics.groupoid",
+    "source": "authored/cat.basics.groupoid.md"
+  },
+  {
+    "concept_id": "cat.functors.functor",
+    "source": "authored/cat.functors.functor.md"
+  },
+  {
+    "concept_id": "cat.functors.contravariant",
+    "source": "authored/cat.functors.contravariant.md"
+  },
+  {
+    "concept_id": "cat.functors.faithful",
+    "source": "authored/cat.functors.faithful.md"
+  },
+  {
+    "concept_id": "cat.functors.full",
+    "source": "authored/cat.functors.full.md"
+  },
+  {
+    "concept_id": "cat.functors.essentially_surjective",
+    "source": "authored/cat.functors.essentially_surjective.md"
+  },
+  {
+    "concept_id": "cat.functors.natural_transformation",
+    "source": "authored/cat.functors.natural_transformation.md"
+  },
+  {
+    "concept_id": "cat.functors.natural_iso",
+    "source": "authored/cat.functors.natural_iso.md"
+  },
+  {
+    "concept_id": "cat.functors.functor_category",
+    "source": "authored/cat.functors.functor_category.md"
+  },
+  {
+    "concept_id": "cat.functors.equivalence",
+    "source": "authored/cat.functors.equivalence.md"
+  },
+  {
+    "concept_id": "cat.functors.skeleton",
+    "source": "authored/cat.functors.skeleton.md"
+  },
+  {
+    "concept_id": "cat.yoneda.hom_functor",
+    "source": "authored/cat.yoneda.hom_functor.md"
+  },
+  {
+    "concept_id": "cat.yoneda.representable",
+    "source": "authored/cat.yoneda.representable.md"
+  },
+  {
+    "concept_id": "cat.yoneda.universal_element",
+    "source": "authored/cat.yoneda.universal_element.md"
+  },
+  {
+    "concept_id": "cat.yoneda.yoneda_lemma",
+    "source": "authored/cat.yoneda.yoneda_lemma.md"
+  },
+  {
+    "concept_id": "cat.yoneda.yoneda_embedding",
+    "source": "authored/cat.yoneda.yoneda_embedding.md"
+  },
+  {
+    "concept_id": "cat.yoneda.presheaf",
+    "source": "authored/cat.yoneda.presheaf.md"
+  },
+  {
+    "concept_id": "cat.yoneda.presheaf_category",
+    "source": "authored/cat.yoneda.presheaf_category.md"
+  },
+  {
+    "concept_id": "cat.yoneda.fully_faithful",
+    "source": "authored/cat.yoneda.fully_faithful.md"
+  },
+  {
+    "concept_id": "cat.yoneda.cayley",
+    "source": "authored/cat.yoneda.cayley.md"
+  },
+  {
+    "concept_id": "cat.yoneda.dedekind",
+    "source": "authored/cat.yoneda.dedekind.md"
+  },
+  {
+    "concept_id": "cat.limits.initial_terminal",
+    "source": "authored/cat.limits.initial_terminal.md"
+  },
+  {
+    "concept_id": "cat.limits.product",
+    "source": "authored/cat.limits.product.md"
+  },
+  {
+    "concept_id": "cat.limits.coproduct",
+    "source": "authored/cat.limits.coproduct.md"
+  },
+  {
+    "concept_id": "cat.limits.equalizer",
+    "source": "authored/cat.limits.equalizer.md"
+  },
+  {
+    "concept_id": "cat.limits.coequalizer",
+    "source": "authored/cat.limits.coequalizer.md"
+  },
+  {
+    "concept_id": "cat.limits.pullback",
+    "source": "authored/cat.limits.pullback.md"
+  },
+  {
+    "concept_id": "cat.limits.pushout",
+    "source": "authored/cat.limits.pushout.md"
+  },
+  {
+    "concept_id": "cat.limits.cone",
+    "source": "authored/cat.limits.cone.md"
+  },
+  {
+    "concept_id": "cat.limits.colimit",
+    "source": "authored/cat.limits.colimit.md"
+  },
+  {
+    "concept_id": "cat.limits.preserves_limits",
+    "source": "authored/cat.limits.preserves_limits.md"
+  },
+  {
+    "concept_id": "cat.adjunctions_monads.adjunction",
+    "source": "authored/cat.adjunctions_monads.adjunction.md"
+  },
+  {
+    "concept_id": "cat.adjunctions_monads.unit_counit",
+    "source": "authored/cat.adjunctions_monads.unit_counit.md"
+  },
+  {
+    "concept_id": "cat.adjunctions_monads.hom_set",
+    "source": "authored/cat.adjunctions_monads.hom_set.md"
+  },
+  {
+    "concept_id": "cat.adjunctions_monads.free_forgetful",
+    "source": "authored/cat.adjunctions_monads.free_forgetful.md"
+  },
+  {
+    "concept_id": "cat.adjunctions_monads.rapl_lacc",
+    "source": "authored/cat.adjunctions_monads.rapl_lacc.md"
+  },
+  {
+    "concept_id": "cat.adjunctions_monads.kan_extension",
+    "source": "authored/cat.adjunctions_monads.kan_extension.md"
+  },
+  {
+    "concept_id": "cat.adjunctions_monads.monad",
+    "source": "authored/cat.adjunctions_monads.monad.md"
+  },
+  {
+    "concept_id": "cat.adjunctions_monads.kleisli",
+    "source": "authored/cat.adjunctions_monads.kleisli.md"
+  },
+  {
+    "concept_id": "cat.adjunctions_monads.eilenberg_moore",
+    "source": "authored/cat.adjunctions_monads.eilenberg_moore.md"
+  },
+  {
+    "concept_id": "cat.adjunctions_monads.abelian",
+    "source": "authored/cat.adjunctions_monads.abelian.md"
+  },
+  {
+    "concept_id": "ag.affine.variety",
+    "source": "authored/ag.affine.variety.md"
+  },
+  {
+    "concept_id": "ag.affine.zariski",
+    "source": "authored/ag.affine.zariski.md"
+  },
+  {
+    "concept_id": "ag.affine.coordinate_ring",
+    "source": "authored/ag.affine.coordinate_ring.md"
+  },
+  {
+    "concept_id": "ag.affine.nullstellensatz",
+    "source": "authored/ag.affine.nullstellensatz.md"
+  },
+  {
+    "concept_id": "ag.affine.irreducible",
+    "source": "authored/ag.affine.irreducible.md"
+  },
+  {
+    "concept_id": "ag.affine.morphisms",
+    "source": "authored/ag.affine.morphisms.md"
+  },
+  {
+    "concept_id": "ag.affine.hypersurface",
+    "source": "authored/ag.affine.hypersurface.md"
+  },
+  {
+    "concept_id": "ag.affine.linear_variety",
+    "source": "authored/ag.affine.linear_variety.md"
+  },
+  {
+    "concept_id": "ag.affine.vanishing_ideal",
+    "source": "authored/ag.affine.vanishing_ideal.md"
+  },
+  {
+    "concept_id": "ag.affine.groebner_geometry",
+    "source": "authored/ag.affine.groebner_geometry.md"
+  },
+  {
+    "concept_id": "ag.projective.space",
+    "source": "authored/ag.projective.space.md"
+  },
+  {
+    "concept_id": "ag.projective.charts",
+    "source": "authored/ag.projective.charts.md"
+  },
+  {
+    "concept_id": "ag.projective.projective_subspaces",
+    "source": "authored/ag.projective.projective_subspaces.md"
+  },
+  {
+    "concept_id": "ag.projective.homogeneous_ideal",
+    "source": "authored/ag.projective.homogeneous_ideal.md"
+  },
+  {
+    "concept_id": "ag.projective.projective_variety",
+    "source": "authored/ag.projective.projective_variety.md"
+  },
+  {
+    "concept_id": "ag.projective.homogenization",
+    "source": "authored/ag.projective.homogenization.md"
+  },
+  {
+    "concept_id": "ag.projective.bezout",
+    "source": "authored/ag.projective.bezout.md"
+  },
+  {
+    "concept_id": "ag.projective.segre",
+    "source": "authored/ag.projective.segre.md"
+  },
+  {
+    "concept_id": "ag.projective.veronese",
+    "source": "authored/ag.projective.veronese.md"
+  },
+  {
+    "concept_id": "ag.projective.quadrics",
+    "source": "authored/ag.projective.quadrics.md"
+  },
+  {
+    "concept_id": "ag.local_geometry.function_field",
+    "source": "authored/ag.local_geometry.function_field.md"
+  },
+  {
+    "concept_id": "ag.local_geometry.rational_map",
+    "source": "authored/ag.local_geometry.rational_map.md"
+  },
+  {
+    "concept_id": "ag.local_geometry.blowup",
+    "source": "authored/ag.local_geometry.blowup.md"
+  },
+  {
+    "concept_id": "ag.local_geometry.dimension",
+    "source": "authored/ag.local_geometry.dimension.md"
+  },
+  {
+    "concept_id": "ag.local_geometry.tangent_space",
+    "source": "authored/ag.local_geometry.tangent_space.md"
+  },
+  {
+    "concept_id": "ag.local_geometry.smooth",
+    "source": "authored/ag.local_geometry.smooth.md"
+  },
+  {
+    "concept_id": "ag.local_geometry.local_ring",
+    "source": "authored/ag.local_geometry.local_ring.md"
+  },
+  {
+    "concept_id": "ag.local_geometry.multiplicity",
+    "source": "authored/ag.local_geometry.multiplicity.md"
+  },
+  {
+    "concept_id": "ag.local_geometry.normalization",
+    "source": "authored/ag.local_geometry.normalization.md"
+  },
+  {
+    "concept_id": "ag.local_geometry.singular_locus",
+    "source": "authored/ag.local_geometry.singular_locus.md"
+  },
+  {
+    "concept_id": "ag.curves.curve",
+    "source": "authored/ag.curves.curve.md"
+  },
+  {
+    "concept_id": "ag.curves.valuations",
+    "source": "authored/ag.curves.valuations.md"
+  },
+  {
+    "concept_id": "ag.curves.weil_divisor",
+    "source": "authored/ag.curves.weil_divisor.md"
+  },
+  {
+    "concept_id": "ag.curves.cartier_divisor",
+    "source": "authored/ag.curves.cartier_divisor.md"
+  },
+  {
+    "concept_id": "ag.curves.linear_equivalence",
+    "source": "authored/ag.curves.linear_equivalence.md"
+  },
+  {
+    "concept_id": "ag.curves.genus",
+    "source": "authored/ag.curves.genus.md"
+  },
+  {
+    "concept_id": "ag.curves.riemann_roch",
+    "source": "authored/ag.curves.riemann_roch.md"
+  },
+  {
+    "concept_id": "ag.curves.elliptic",
+    "source": "authored/ag.curves.elliptic.md"
+  },
+  {
+    "concept_id": "ag.curves.differentials",
+    "source": "authored/ag.curves.differentials.md"
+  },
+  {
+    "concept_id": "ag.curves.singular_curve",
+    "source": "authored/ag.curves.singular_curve.md"
+  },
+  {
+    "concept_id": "ag.sheaves_schemes.presheaf",
+    "source": "authored/ag.sheaves_schemes.presheaf.md"
+  },
+  {
+    "concept_id": "ag.sheaves_schemes.sheaf",
+    "source": "authored/ag.sheaves_schemes.sheaf.md"
+  },
+  {
+    "concept_id": "ag.sheaves_schemes.stalks",
+    "source": "authored/ag.sheaves_schemes.stalks.md"
+  },
+  {
+    "concept_id": "ag.sheaves_schemes.sheafification",
+    "source": "authored/ag.sheaves_schemes.sheafification.md"
+  },
+  {
+    "concept_id": "ag.sheaves_schemes.ringed_space",
+    "source": "authored/ag.sheaves_schemes.ringed_space.md"
+  },
+  {
+    "concept_id": "ag.sheaves_schemes.spec",
+    "source": "authored/ag.sheaves_schemes.spec.md"
+  },
+  {
+    "concept_id": "ag.sheaves_schemes.scheme",
+    "source": "authored/ag.sheaves_schemes.scheme.md"
+  },
+  {
+    "concept_id": "ag.sheaves_schemes.fiber_product",
+    "source": "authored/ag.sheaves_schemes.fiber_product.md"
+  },
+  {
+    "concept_id": "ag.sheaves_schemes.coherent_sheaves",
+    "source": "authored/ag.sheaves_schemes.coherent_sheaves.md"
+  },
+  {
+    "concept_id": "ag.sheaves_schemes.sheaf_cohomology",
+    "source": "authored/ag.sheaves_schemes.sheaf_cohomology.md"
+  },
+  {
+    "concept_id": "fa.topological_vs.locally_convex",
+    "source": "authored/fa.topological_vs.locally_convex.md"
+  },
+  {
+    "concept_id": "fa.topological_vs.seminorms",
+    "source": "authored/fa.topological_vs.seminorms.md"
+  },
+  {
+    "concept_id": "fa.topological_vs.frechet",
+    "source": "authored/fa.topological_vs.frechet.md"
+  },
+  {
+    "concept_id": "fa.topological_vs.dual_pairs",
+    "source": "authored/fa.topological_vs.dual_pairs.md"
+  },
+  {
+    "concept_id": "fa.topological_vs.weak_topology",
+    "source": "authored/fa.topological_vs.weak_topology.md"
+  },
+  {
+    "concept_id": "fa.topological_vs.weak_star_topology",
+    "source": "authored/fa.topological_vs.weak_star_topology.md"
+  },
+  {
+    "concept_id": "fa.topological_vs.alaoglu",
+    "source": "authored/fa.topological_vs.alaoglu.md"
+  },
+  {
+    "concept_id": "fa.topological_vs.krein_milman",
+    "source": "authored/fa.topological_vs.krein_milman.md"
+  },
+  {
+    "concept_id": "fa.topological_vs.extreme_points",
+    "source": "authored/fa.topological_vs.extreme_points.md"
+  },
+  {
+    "concept_id": "fa.topological_vs.reflexive",
+    "source": "authored/fa.topological_vs.reflexive.md"
+  },
+  {
+    "concept_id": "fa.banach_algebras.banach_algebra",
+    "source": "authored/fa.banach_algebras.banach_algebra.md"
+  },
+  {
+    "concept_id": "fa.banach_algebras.units_group",
+    "source": "authored/fa.banach_algebras.units_group.md"
+  },
+  {
+    "concept_id": "fa.banach_algebras.spectrum",
+    "source": "authored/fa.banach_algebras.spectrum.md"
+  },
+  {
+    "concept_id": "fa.banach_algebras.resolvent",
+    "source": "authored/fa.banach_algebras.resolvent.md"
+  },
+  {
+    "concept_id": "fa.banach_algebras.spectral_radius",
+    "source": "authored/fa.banach_algebras.spectral_radius.md"
+  },
+  {
+    "concept_id": "fa.banach_algebras.gelfand_transform",
+    "source": "authored/fa.banach_algebras.gelfand_transform.md"
+  },
+  {
+    "concept_id": "fa.banach_algebras.characters",
+    "source": "authored/fa.banach_algebras.characters.md"
+  },
+  {
+    "concept_id": "fa.banach_algebras.functional_calculus",
+    "source": "authored/fa.banach_algebras.functional_calculus.md"
+  },
+  {
+    "concept_id": "fa.banach_algebras.cstar_algebra",
+    "source": "authored/fa.banach_algebras.cstar_algebra.md"
+  },
+  {
+    "concept_id": "fa.banach_algebras.gelfand_naimark",
+    "source": "authored/fa.banach_algebras.gelfand_naimark.md"
+  },
+  {
+    "concept_id": "fa.compact_fredholm.compact_operators",
+    "source": "authored/fa.compact_fredholm.compact_operators.md"
+  },
+  {
+    "concept_id": "fa.compact_fredholm.finite_rank",
+    "source": "authored/fa.compact_fredholm.finite_rank.md"
+  },
+  {
+    "concept_id": "fa.compact_fredholm.riesz_schauder",
+    "source": "authored/fa.compact_fredholm.riesz_schauder.md"
+  },
+  {
+    "concept_id": "fa.compact_fredholm.essential_spectrum",
+    "source": "authored/fa.compact_fredholm.essential_spectrum.md"
+  },
+  {
+    "concept_id": "fa.compact_fredholm.fredholm_operators",
+    "source": "authored/fa.compact_fredholm.fredholm_operators.md"
+  },
+  {
+    "concept_id": "fa.compact_fredholm.fredholm_index",
+    "source": "authored/fa.compact_fredholm.fredholm_index.md"
+  },
+  {
+    "concept_id": "fa.compact_fredholm.hilbert_schmidt",
+    "source": "authored/fa.compact_fredholm.hilbert_schmidt.md"
+  },
+  {
+    "concept_id": "fa.compact_fredholm.trace_class",
+    "source": "authored/fa.compact_fredholm.trace_class.md"
+  },
+  {
+    "concept_id": "fa.compact_fredholm.schatten_classes",
+    "source": "authored/fa.compact_fredholm.schatten_classes.md"
+  },
+  {
+    "concept_id": "fa.compact_fredholm.compact_svd",
+    "source": "authored/fa.compact_fredholm.compact_svd.md"
+  },
+  {
+    "concept_id": "fa.spectral_theory.adjoint_operator",
+    "source": "authored/fa.spectral_theory.adjoint_operator.md"
+  },
+  {
+    "concept_id": "fa.spectral_theory.self_adjoint",
+    "source": "authored/fa.spectral_theory.self_adjoint.md"
+  },
+  {
+    "concept_id": "fa.spectral_theory.normal_operators",
+    "source": "authored/fa.spectral_theory.normal_operators.md"
+  },
+  {
+    "concept_id": "fa.spectral_theory.unitary_operators",
+    "source": "authored/fa.spectral_theory.unitary_operators.md"
+  },
+  {
+    "concept_id": "fa.spectral_theory.symmetric_domain",
+    "source": "authored/fa.spectral_theory.symmetric_domain.md"
+  },
+  {
+    "concept_id": "fa.spectral_theory.spectral_self_adjoint",
+    "source": "authored/fa.spectral_theory.spectral_self_adjoint.md"
+  },
+  {
+    "concept_id": "fa.spectral_theory.spectral_normal",
+    "source": "authored/fa.spectral_theory.spectral_normal.md"
+  },
+  {
+    "concept_id": "fa.spectral_theory.projection_valued",
+    "source": "authored/fa.spectral_theory.projection_valued.md"
+  },
+  {
+    "concept_id": "fa.spectral_theory.unbounded_operators",
+    "source": "authored/fa.spectral_theory.unbounded_operators.md"
+  },
+  {
+    "concept_id": "fa.spectral_theory.stone_theorem",
+    "source": "authored/fa.spectral_theory.stone_theorem.md"
+  },
+  {
+    "concept_id": "fa.distributions_sobolev.test_functions",
+    "source": "authored/fa.distributions_sobolev.test_functions.md"
+  },
+  {
+    "concept_id": "fa.distributions_sobolev.distributions",
+    "source": "authored/fa.distributions_sobolev.distributions.md"
+  },
+  {
+    "concept_id": "fa.distributions_sobolev.distributional_derivative",
+    "source": "authored/fa.distributions_sobolev.distributional_derivative.md"
+  },
+  {
+    "concept_id": "fa.distributions_sobolev.tempered_distributions",
+    "source": "authored/fa.distributions_sobolev.tempered_distributions.md"
+  },
+  {
+    "concept_id": "fa.distributions_sobolev.fourier_tempered",
+    "source": "authored/fa.distributions_sobolev.fourier_tempered.md"
+  },
+  {
+    "concept_id": "fa.distributions_sobolev.sobolev_spaces",
+    "source": "authored/fa.distributions_sobolev.sobolev_spaces.md"
+  },
+  {
+    "concept_id": "fa.distributions_sobolev.sobolev_embedding",
+    "source": "authored/fa.distributions_sobolev.sobolev_embedding.md"
+  },
+  {
+    "concept_id": "fa.distributions_sobolev.rellich_kondrachov",
+    "source": "authored/fa.distributions_sobolev.rellich_kondrachov.md"
+  },
+  {
+    "concept_id": "fa.distributions_sobolev.lax_milgram",
+    "source": "authored/fa.distributions_sobolev.lax_milgram.md"
+  },
+  {
+    "concept_id": "fa.distributions_sobolev.semigroups_hille_yosida",
+    "source": "authored/fa.distributions_sobolev.semigroups_hille_yosida.md"
+  },
+  {
+    "concept_id": "diffgeo.manifolds.smooth_atlas",
+    "source": "authored/diffgeo.manifolds.smooth_atlas.md"
+  },
+  {
+    "concept_id": "diffgeo.manifolds.smooth_maps",
+    "source": "authored/diffgeo.manifolds.smooth_maps.md"
+  },
+  {
+    "concept_id": "diffgeo.manifolds.tangent_map",
+    "source": "authored/diffgeo.manifolds.tangent_map.md"
+  },
+  {
+    "concept_id": "diffgeo.manifolds.immersions_submersions",
+    "source": "authored/diffgeo.manifolds.immersions_submersions.md"
+  },
+  {
+    "concept_id": "diffgeo.manifolds.submanifolds",
+    "source": "authored/diffgeo.manifolds.submanifolds.md"
+  },
+  {
+    "concept_id": "diffgeo.manifolds.partitions_unity",
+    "source": "authored/diffgeo.manifolds.partitions_unity.md"
+  },
+  {
+    "concept_id": "diffgeo.manifolds.cotangent_bundle",
+    "source": "authored/diffgeo.manifolds.cotangent_bundle.md"
+  },
+  {
+    "concept_id": "diffgeo.manifolds.tensor_forms",
+    "source": "authored/diffgeo.manifolds.tensor_forms.md"
+  },
+  {
+    "concept_id": "diffgeo.manifolds.lie_derivative",
+    "source": "authored/diffgeo.manifolds.lie_derivative.md"
+  },
+  {
+    "concept_id": "diffgeo.manifolds.frobenius",
+    "source": "authored/diffgeo.manifolds.frobenius.md"
+  },
+  {
+    "concept_id": "diffgeo.riemannian.metric",
+    "source": "authored/diffgeo.riemannian.metric.md"
+  },
+  {
+    "concept_id": "diffgeo.riemannian.musical_iso",
+    "source": "authored/diffgeo.riemannian.musical_iso.md"
+  },
+  {
+    "concept_id": "diffgeo.riemannian.length_distance",
+    "source": "authored/diffgeo.riemannian.length_distance.md"
+  },
+  {
+    "concept_id": "diffgeo.riemannian.levi_civita",
+    "source": "authored/diffgeo.riemannian.levi_civita.md"
+  },
+  {
+    "concept_id": "diffgeo.riemannian.parallel_transport",
+    "source": "authored/diffgeo.riemannian.parallel_transport.md"
+  },
+  {
+    "concept_id": "diffgeo.riemannian.geodesics",
+    "source": "authored/diffgeo.riemannian.geodesics.md"
+  },
+  {
+    "concept_id": "diffgeo.riemannian.exponential_map",
+    "source": "authored/diffgeo.riemannian.exponential_map.md"
+  },
+  {
+    "concept_id": "diffgeo.riemannian.normal_coordinates",
+    "source": "authored/diffgeo.riemannian.normal_coordinates.md"
+  },
+  {
+    "concept_id": "diffgeo.riemannian.completeness",
+    "source": "authored/diffgeo.riemannian.completeness.md"
+  },
+  {
+    "concept_id": "diffgeo.riemannian.hopf_rinow",
+    "source": "authored/diffgeo.riemannian.hopf_rinow.md"
+  },
+  {
+    "concept_id": "diffgeo.curvature.tensor",
+    "source": "authored/diffgeo.curvature.tensor.md"
+  },
+  {
+    "concept_id": "diffgeo.curvature.sectional",
+    "source": "authored/diffgeo.curvature.sectional.md"
+  },
+  {
+    "concept_id": "diffgeo.curvature.ricci",
+    "source": "authored/diffgeo.curvature.ricci.md"
+  },
+  {
+    "concept_id": "diffgeo.curvature.scalar",
+    "source": "authored/diffgeo.curvature.scalar.md"
+  },
+  {
+    "concept_id": "diffgeo.curvature.bianchi",
+    "source": "authored/diffgeo.curvature.bianchi.md"
+  },
+  {
+    "concept_id": "diffgeo.curvature.jacobi",
+    "source": "authored/diffgeo.curvature.jacobi.md"
+  },
+  {
+    "concept_id": "diffgeo.curvature.second_fundamental",
+    "source": "authored/diffgeo.curvature.second_fundamental.md"
+  },
+  {
+    "concept_id": "diffgeo.curvature.minimal",
+    "source": "authored/diffgeo.curvature.minimal.md"
+  },
+  {
+    "concept_id": "diffgeo.curvature.gauss_bonnet",
+    "source": "authored/diffgeo.curvature.gauss_bonnet.md"
+  },
+  {
+    "concept_id": "diffgeo.curvature.comparison",
+    "source": "authored/diffgeo.curvature.comparison.md"
+  },
+  {
+    "concept_id": "diffgeo.bundles.vector_bundles",
+    "source": "authored/diffgeo.bundles.vector_bundles.md"
+  },
+  {
+    "concept_id": "diffgeo.bundles.sections_frames",
+    "source": "authored/diffgeo.bundles.sections_frames.md"
+  },
+  {
+    "concept_id": "diffgeo.bundles.principal",
+    "source": "authored/diffgeo.bundles.principal.md"
+  },
+  {
+    "concept_id": "diffgeo.bundles.associated",
+    "source": "authored/diffgeo.bundles.associated.md"
+  },
+  {
+    "concept_id": "diffgeo.bundles.connection",
+    "source": "authored/diffgeo.bundles.connection.md"
+  },
+  {
+    "concept_id": "diffgeo.bundles.curvature_form",
+    "source": "authored/diffgeo.bundles.curvature_form.md"
+  },
+  {
+    "concept_id": "diffgeo.bundles.holonomy",
+    "source": "authored/diffgeo.bundles.holonomy.md"
+  },
+  {
+    "concept_id": "diffgeo.bundles.characteristic_classes",
+    "source": "authored/diffgeo.bundles.characteristic_classes.md"
+  },
+  {
+    "concept_id": "diffgeo.bundles.chern_classes",
+    "source": "authored/diffgeo.bundles.chern_classes.md"
+  },
+  {
+    "concept_id": "diffgeo.bundles.euler_class",
+    "source": "authored/diffgeo.bundles.euler_class.md"
+  },
+  {
+    "concept_id": "diffgeo.lie.matrix_groups",
+    "source": "authored/diffgeo.lie.matrix_groups.md"
+  },
+  {
+    "concept_id": "diffgeo.lie.groups",
+    "source": "authored/diffgeo.lie.groups.md"
+  },
+  {
+    "concept_id": "diffgeo.lie.exponential_group",
+    "source": "authored/diffgeo.lie.exponential_group.md"
+  },
+  {
+    "concept_id": "diffgeo.lie.homomorphisms",
+    "source": "authored/diffgeo.lie.homomorphisms.md"
+  },
+  {
+    "concept_id": "diffgeo.lie.lies_theorems",
+    "source": "authored/diffgeo.lie.lies_theorems.md"
+  },
+  {
+    "concept_id": "diffgeo.lie.algebras",
+    "source": "authored/diffgeo.lie.algebras.md"
+  },
+  {
+    "concept_id": "diffgeo.lie.bch",
+    "source": "authored/diffgeo.lie.bch.md"
+  },
+  {
+    "concept_id": "diffgeo.lie.adjoint",
+    "source": "authored/diffgeo.lie.adjoint.md"
+  },
+  {
+    "concept_id": "diffgeo.lie.killing_form",
+    "source": "authored/diffgeo.lie.killing_form.md"
+  },
+  {
+    "concept_id": "diffgeo.lie.root_systems",
+    "source": "authored/diffgeo.lie.root_systems.md"
+  },
+  {
+    "concept_id": "mech.kin.position_velocity",
+    "source": "authored/mech.kin.position_velocity.md"
+  },
+  {
+    "concept_id": "mech.kin.acceleration_1d",
+    "source": "authored/mech.kin.acceleration_1d.md"
+  },
+  {
+    "concept_id": "mech.kin.projectile_motion",
+    "source": "authored/mech.kin.projectile_motion.md"
+  },
+  {
+    "concept_id": "mech.kin.circular_motion",
+    "source": "authored/mech.kin.circular_motion.md"
+  },
+  {
+    "concept_id": "mech.kin.polar_velocity",
+    "source": "authored/mech.kin.polar_velocity.md"
+  },
+  {
+    "concept_id": "mech.kin.polar_acceleration",
+    "source": "authored/mech.kin.polar_acceleration.md"
+  },
+  {
+    "concept_id": "mech.kin.relative_velocity",
+    "source": "authored/mech.kin.relative_velocity.md"
+  },
+  {
+    "concept_id": "mech.kin.intrinsic_coords",
+    "source": "authored/mech.kin.intrinsic_coords.md"
+  },
+  {
+    "concept_id": "mech.kin.dimensional_analysis",
+    "source": "authored/mech.kin.dimensional_analysis.md"
+  },
+  {
+    "concept_id": "mech.kin.kinematic_constraints",
+    "source": "authored/mech.kin.kinematic_constraints.md"
+  },
+  {
+    "concept_id": "mech.newt.first_law",
+    "source": "authored/mech.newt.first_law.md"
+  },
+  {
+    "concept_id": "mech.newt.second_law",
+    "source": "authored/mech.newt.second_law.md"
+  },
+  {
+    "concept_id": "mech.newt.third_law",
+    "source": "authored/mech.newt.third_law.md"
+  },
+  {
+    "concept_id": "mech.newt.free_body",
+    "source": "authored/mech.newt.free_body.md"
+  },
+  {
+    "concept_id": "mech.newt.static_kinetic_friction",
+    "source": "authored/mech.newt.static_kinetic_friction.md"
+  },
+  {
+    "concept_id": "mech.newt.fluid_drag",
+    "source": "authored/mech.newt.fluid_drag.md"
+  },
+  {
+    "concept_id": "mech.newt.constrained_pulleys",
+    "source": "authored/mech.newt.constrained_pulleys.md"
+  },
+  {
+    "concept_id": "mech.newt.center_of_mass",
+    "source": "authored/mech.newt.center_of_mass.md"
+  },
+  {
+    "concept_id": "mech.newt.particle_systems",
+    "source": "authored/mech.newt.particle_systems.md"
+  },
+  {
+    "concept_id": "mech.newt.equilibrium_statics",
+    "source": "authored/mech.newt.equilibrium_statics.md"
+  },
+  {
+    "concept_id": "mech.cons.work_energy",
+    "source": "authored/mech.cons.work_energy.md"
+  },
+  {
+    "concept_id": "mech.cons.power_efficiency",
+    "source": "authored/mech.cons.power_efficiency.md"
+  },
+  {
+    "concept_id": "mech.cons.conservative_forces",
+    "source": "authored/mech.cons.conservative_forces.md"
+  },
+  {
+    "concept_id": "mech.cons.energy_conservation",
+    "source": "authored/mech.cons.energy_conservation.md"
+  },
+  {
+    "concept_id": "mech.cons.stability_equilibria",
+    "source": "authored/mech.cons.stability_equilibria.md"
+  },
+  {
+    "concept_id": "mech.cons.linear_momentum",
+    "source": "authored/mech.cons.linear_momentum.md"
+  },
+  {
+    "concept_id": "mech.cons.elastic_collisions",
+    "source": "authored/mech.cons.elastic_collisions.md"
+  },
+  {
+    "concept_id": "mech.cons.inelastic_collisions",
+    "source": "authored/mech.cons.inelastic_collisions.md"
+  },
+  {
+    "concept_id": "mech.cons.cm_frame_collisions",
+    "source": "authored/mech.cons.cm_frame_collisions.md"
+  },
+  {
+    "concept_id": "mech.cons.rocket_equation",
+    "source": "authored/mech.cons.rocket_equation.md"
+  },
+  {
+    "concept_id": "mech.rot.torque_angmom",
+    "source": "authored/mech.rot.torque_angmom.md"
+  },
+  {
+    "concept_id": "mech.rot.moment_of_inertia",
+    "source": "authored/mech.rot.moment_of_inertia.md"
+  },
+  {
+    "concept_id": "mech.rot.rolling_motion",
+    "source": "authored/mech.rot.rolling_motion.md"
+  },
+  {
+    "concept_id": "mech.rot.inertia_tensor",
+    "source": "authored/mech.rot.inertia_tensor.md"
+  },
+  {
+    "concept_id": "mech.rot.euler_equations",
+    "source": "authored/mech.rot.euler_equations.md"
+  },
+  {
+    "concept_id": "mech.rot.noninertial_frames",
+    "source": "authored/mech.rot.noninertial_frames.md"
+  },
+  {
+    "concept_id": "mech.rot.coriolis_effects",
+    "source": "authored/mech.rot.coriolis_effects.md"
+  },
+  {
+    "concept_id": "mech.rot.newton_gravitation",
+    "source": "authored/mech.rot.newton_gravitation.md"
+  },
+  {
+    "concept_id": "mech.rot.central_force",
+    "source": "authored/mech.rot.central_force.md"
+  },
+  {
+    "concept_id": "mech.rot.kepler_orbits",
+    "source": "authored/mech.rot.kepler_orbits.md"
+  },
+  {
+    "concept_id": "mech.osc.simple_harmonic",
+    "source": "authored/mech.osc.simple_harmonic.md"
+  },
+  {
+    "concept_id": "mech.osc.damped_oscillator",
+    "source": "authored/mech.osc.damped_oscillator.md"
+  },
+  {
+    "concept_id": "mech.osc.driven_resonance",
+    "source": "authored/mech.osc.driven_resonance.md"
+  },
+  {
+    "concept_id": "mech.osc.coupled_normal_modes",
+    "source": "authored/mech.osc.coupled_normal_modes.md"
+  },
+  {
+    "concept_id": "mech.osc.generalized_coords",
+    "source": "authored/mech.osc.generalized_coords.md"
+  },
+  {
+    "concept_id": "mech.osc.lagrangian_mechanics",
+    "source": "authored/mech.osc.lagrangian_mechanics.md"
+  },
+  {
+    "concept_id": "mech.osc.symmetries_cyclic",
+    "source": "authored/mech.osc.symmetries_cyclic.md"
+  },
+  {
+    "concept_id": "mech.osc.hamiltonian_phase_space",
+    "source": "authored/mech.osc.hamiltonian_phase_space.md"
+  },
+  {
+    "concept_id": "mech.osc.lorentz_kinematics",
+    "source": "authored/mech.osc.lorentz_kinematics.md"
+  },
+  {
+    "concept_id": "mech.osc.four_momentum",
+    "source": "authored/mech.osc.four_momentum.md"
+  },
+  {
+    "concept_id": "em.estat.coulomb_law",
+    "source": "authored/em.estat.coulomb_law.md"
+  },
+  {
+    "concept_id": "em.estat.electric_field",
+    "source": "authored/em.estat.electric_field.md"
+  },
+  {
+    "concept_id": "em.estat.gauss_law",
+    "source": "authored/em.estat.gauss_law.md"
+  },
+  {
+    "concept_id": "em.estat.electric_potential",
+    "source": "authored/em.estat.electric_potential.md"
+  },
+  {
+    "concept_id": "em.estat.poisson_laplace",
+    "source": "authored/em.estat.poisson_laplace.md"
+  },
+  {
+    "concept_id": "em.estat.energy_electrostatic",
+    "source": "authored/em.estat.energy_electrostatic.md"
+  },
+  {
+    "concept_id": "em.estat.conductors_shielding",
+    "source": "authored/em.estat.conductors_shielding.md"
+  },
+  {
+    "concept_id": "em.estat.uniqueness_boundary",
+    "source": "authored/em.estat.uniqueness_boundary.md"
+  },
+  {
+    "concept_id": "em.estat.method_of_images",
+    "source": "authored/em.estat.method_of_images.md"
+  },
+  {
+    "concept_id": "em.estat.multipole_expansion",
+    "source": "authored/em.estat.multipole_expansion.md"
+  },
+  {
+    "concept_id": "em.diel.capacitance",
+    "source": "authored/em.diel.capacitance.md"
+  },
+  {
+    "concept_id": "em.diel.polarization_bound",
+    "source": "authored/em.diel.polarization_bound.md"
+  },
+  {
+    "concept_id": "em.diel.displacement_field",
+    "source": "authored/em.diel.displacement_field.md"
+  },
+  {
+    "concept_id": "em.diel.boundary_conditions",
+    "source": "authored/em.diel.boundary_conditions.md"
+  },
+  {
+    "concept_id": "em.diel.current_continuity",
+    "source": "authored/em.diel.current_continuity.md"
+  },
+  {
+    "concept_id": "em.diel.ohms_law_resistance",
+    "source": "authored/em.diel.ohms_law_resistance.md"
+  },
+  {
+    "concept_id": "em.diel.kirchhoff_laws",
+    "source": "authored/em.diel.kirchhoff_laws.md"
+  },
+  {
+    "concept_id": "em.diel.rc_transients",
+    "source": "authored/em.diel.rc_transients.md"
+  },
+  {
+    "concept_id": "em.diel.rlc_oscillations",
+    "source": "authored/em.diel.rlc_oscillations.md"
+  },
+  {
+    "concept_id": "em.diel.ac_impedance",
+    "source": "authored/em.diel.ac_impedance.md"
+  },
+  {
+    "concept_id": "em.mag.lorentz_force",
+    "source": "authored/em.mag.lorentz_force.md"
+  },
+  {
+    "concept_id": "em.mag.force_on_currents",
+    "source": "authored/em.mag.force_on_currents.md"
+  },
+  {
+    "concept_id": "em.mag.biot_savart",
+    "source": "authored/em.mag.biot_savart.md"
+  },
+  {
+    "concept_id": "em.mag.ampere_law",
+    "source": "authored/em.mag.ampere_law.md"
+  },
+  {
+    "concept_id": "em.mag.vector_potential",
+    "source": "authored/em.mag.vector_potential.md"
+  },
+  {
+    "concept_id": "em.mag.magnetic_dipoles",
+    "source": "authored/em.mag.magnetic_dipoles.md"
+  },
+  {
+    "concept_id": "em.mag.magnetization_bound",
+    "source": "authored/em.mag.magnetization_bound.md"
+  },
+  {
+    "concept_id": "em.mag.auxiliary_field_h",
+    "source": "authored/em.mag.auxiliary_field_h.md"
+  },
+  {
+    "concept_id": "em.mag.magnetic_boundary",
+    "source": "authored/em.mag.magnetic_boundary.md"
+  },
+  {
+    "concept_id": "em.mag.ferromagnetism",
+    "source": "authored/em.mag.ferromagnetism.md"
+  },
+  {
+    "concept_id": "em.edyn.faraday_law",
+    "source": "authored/em.edyn.faraday_law.md"
+  },
+  {
+    "concept_id": "em.edyn.lenz_motional",
+    "source": "authored/em.edyn.lenz_motional.md"
+  },
+  {
+    "concept_id": "em.edyn.self_inductance",
+    "source": "authored/em.edyn.self_inductance.md"
+  },
+  {
+    "concept_id": "em.edyn.mutual_inductance",
+    "source": "authored/em.edyn.mutual_inductance.md"
+  },
+  {
+    "concept_id": "em.edyn.displacement_current",
+    "source": "authored/em.edyn.displacement_current.md"
+  },
+  {
+    "concept_id": "em.edyn.maxwell_differential",
+    "source": "authored/em.edyn.maxwell_differential.md"
+  },
+  {
+    "concept_id": "em.edyn.maxwell_integral",
+    "source": "authored/em.edyn.maxwell_integral.md"
+  },
+  {
+    "concept_id": "em.edyn.poynting_theorem",
+    "source": "authored/em.edyn.poynting_theorem.md"
+  },
+  {
+    "concept_id": "em.edyn.em_momentum",
+    "source": "authored/em.edyn.em_momentum.md"
+  },
+  {
+    "concept_id": "em.edyn.gauge_potentials",
+    "source": "authored/em.edyn.gauge_potentials.md"
+  },
+  {
+    "concept_id": "em.wave.wave_equation",
+    "source": "authored/em.wave.wave_equation.md"
+  },
+  {
+    "concept_id": "em.wave.plane_polarization",
+    "source": "authored/em.wave.plane_polarization.md"
+  },
+  {
+    "concept_id": "em.wave.fresnel_reflection",
+    "source": "authored/em.wave.fresnel_reflection.md"
+  },
+  {
+    "concept_id": "em.wave.conductors_skin",
+    "source": "authored/em.wave.conductors_skin.md"
+  },
+  {
+    "concept_id": "em.wave.waveguides",
+    "source": "authored/em.wave.waveguides.md"
+  },
+  {
+    "concept_id": "em.wave.resonant_cavities",
+    "source": "authored/em.wave.resonant_cavities.md"
+  },
+  {
+    "concept_id": "em.wave.retarded_potentials",
+    "source": "authored/em.wave.retarded_potentials.md"
+  },
+  {
+    "concept_id": "em.wave.dipole_radiation",
+    "source": "authored/em.wave.dipole_radiation.md"
+  },
+  {
+    "concept_id": "em.wave.field_tensor",
+    "source": "authored/em.wave.field_tensor.md"
+  },
+  {
+    "concept_id": "em.wave.covariant_maxwell",
+    "source": "authored/em.wave.covariant_maxwell.md"
+  },
+  {
+    "concept_id": "thermo.laws.zeroth_temperature",
+    "source": "authored/thermo.laws.zeroth_temperature.md"
+  },
+  {
+    "concept_id": "thermo.laws.ideal_gas",
+    "source": "authored/thermo.laws.ideal_gas.md"
+  },
+  {
+    "concept_id": "thermo.laws.van_der_waals",
+    "source": "authored/thermo.laws.van_der_waals.md"
+  },
+  {
+    "concept_id": "thermo.laws.quasistatic_work",
+    "source": "authored/thermo.laws.quasistatic_work.md"
+  },
+  {
+    "concept_id": "thermo.laws.heat_first_law",
+    "source": "authored/thermo.laws.heat_first_law.md"
+  },
+  {
+    "concept_id": "thermo.laws.heat_capacities",
+    "source": "authored/thermo.laws.heat_capacities.md"
+  },
+  {
+    "concept_id": "thermo.laws.isothermal_process",
+    "source": "authored/thermo.laws.isothermal_process.md"
+  },
+  {
+    "concept_id": "thermo.laws.adiabatic_process",
+    "source": "authored/thermo.laws.adiabatic_process.md"
+  },
+  {
+    "concept_id": "thermo.laws.enthalpy_throttling",
+    "source": "authored/thermo.laws.enthalpy_throttling.md"
+  },
+  {
+    "concept_id": "thermo.laws.heat_transfer_modes",
+    "source": "authored/thermo.laws.heat_transfer_modes.md"
+  },
+  {
+    "concept_id": "thermo.ent.second_law",
+    "source": "authored/thermo.ent.second_law.md"
+  },
+  {
+    "concept_id": "thermo.ent.carnot_cycle",
+    "source": "authored/thermo.ent.carnot_cycle.md"
+  },
+  {
+    "concept_id": "thermo.ent.refrigerators_pumps",
+    "source": "authored/thermo.ent.refrigerators_pumps.md"
+  },
+  {
+    "concept_id": "thermo.ent.clausius_theorem",
+    "source": "authored/thermo.ent.clausius_theorem.md"
+  },
+  {
+    "concept_id": "thermo.ent.entropy_changes",
+    "source": "authored/thermo.ent.entropy_changes.md"
+  },
+  {
+    "concept_id": "thermo.ent.irreversibility_exergy",
+    "source": "authored/thermo.ent.irreversibility_exergy.md"
+  },
+  {
+    "concept_id": "thermo.ent.fundamental_relation",
+    "source": "authored/thermo.ent.fundamental_relation.md"
+  },
+  {
+    "concept_id": "thermo.ent.third_law",
+    "source": "authored/thermo.ent.third_law.md"
+  },
+  {
+    "concept_id": "thermo.ent.engine_cycles",
+    "source": "authored/thermo.ent.engine_cycles.md"
+  },
+  {
+    "concept_id": "thermo.ent.entropy_maximum",
+    "source": "authored/thermo.ent.entropy_maximum.md"
+  },
+  {
+    "concept_id": "thermo.pot.helmholtz",
+    "source": "authored/thermo.pot.helmholtz.md"
+  },
+  {
+    "concept_id": "thermo.pot.gibbs",
+    "source": "authored/thermo.pot.gibbs.md"
+  },
+  {
+    "concept_id": "thermo.pot.maxwell_relations",
+    "source": "authored/thermo.pot.maxwell_relations.md"
+  },
+  {
+    "concept_id": "thermo.pot.thermodynamic_identities",
+    "source": "authored/thermo.pot.thermodynamic_identities.md"
+  },
+  {
+    "concept_id": "thermo.pot.chemical_potential",
+    "source": "authored/thermo.pot.chemical_potential.md"
+  },
+  {
+    "concept_id": "thermo.pot.gibbs_duhem",
+    "source": "authored/thermo.pot.gibbs_duhem.md"
+  },
+  {
+    "concept_id": "thermo.pot.phase_coexistence",
+    "source": "authored/thermo.pot.phase_coexistence.md"
+  },
+  {
+    "concept_id": "thermo.pot.clausius_clapeyron",
+    "source": "authored/thermo.pot.clausius_clapeyron.md"
+  },
+  {
+    "concept_id": "thermo.pot.critical_points",
+    "source": "authored/thermo.pot.critical_points.md"
+  },
+  {
+    "concept_id": "thermo.pot.chemical_equilibrium",
+    "source": "authored/thermo.pot.chemical_equilibrium.md"
+  },
+  {
+    "concept_id": "thermo.kin.kinetic_pressure",
+    "source": "authored/thermo.kin.kinetic_pressure.md"
+  },
+  {
+    "concept_id": "thermo.kin.maxwell_boltzmann",
+    "source": "authored/thermo.kin.maxwell_boltzmann.md"
+  },
+  {
+    "concept_id": "thermo.kin.mean_free_path",
+    "source": "authored/thermo.kin.mean_free_path.md"
+  },
+  {
+    "concept_id": "thermo.kin.microstates_boltzmann",
+    "source": "authored/thermo.kin.microstates_boltzmann.md"
+  },
+  {
+    "concept_id": "thermo.kin.microcanonical",
+    "source": "authored/thermo.kin.microcanonical.md"
+  },
+  {
+    "concept_id": "thermo.kin.canonical_boltzmann",
+    "source": "authored/thermo.kin.canonical_boltzmann.md"
+  },
+  {
+    "concept_id": "thermo.kin.partition_function",
+    "source": "authored/thermo.kin.partition_function.md"
+  },
+  {
+    "concept_id": "thermo.kin.energy_fluctuations",
+    "source": "authored/thermo.kin.energy_fluctuations.md"
+  },
+  {
+    "concept_id": "thermo.kin.grand_canonical",
+    "source": "authored/thermo.kin.grand_canonical.md"
+  },
+  {
+    "concept_id": "thermo.kin.sackur_tetrode",
+    "source": "authored/thermo.kin.sackur_tetrode.md"
+  },
+  {
+    "concept_id": "thermo.qstat.equipartition",
+    "source": "authored/thermo.qstat.equipartition.md"
+  },
+  {
+    "concept_id": "thermo.qstat.density_of_states",
+    "source": "authored/thermo.qstat.density_of_states.md"
+  },
+  {
+    "concept_id": "thermo.qstat.quantum_occupations",
+    "source": "authored/thermo.qstat.quantum_occupations.md"
+  },
+  {
+    "concept_id": "thermo.qstat.fermi_dirac",
+    "source": "authored/thermo.qstat.fermi_dirac.md"
+  },
+  {
+    "concept_id": "thermo.qstat.degenerate_fermi_gas",
+    "source": "authored/thermo.qstat.degenerate_fermi_gas.md"
+  },
+  {
+    "concept_id": "thermo.qstat.bose_einstein",
+    "source": "authored/thermo.qstat.bose_einstein.md"
+  },
+  {
+    "concept_id": "thermo.qstat.bec",
+    "source": "authored/thermo.qstat.bec.md"
+  },
+  {
+    "concept_id": "thermo.qstat.planck_blackbody",
+    "source": "authored/thermo.qstat.planck_blackbody.md"
+  },
+  {
+    "concept_id": "thermo.qstat.debye_solids",
+    "source": "authored/thermo.qstat.debye_solids.md"
+  },
+  {
+    "concept_id": "thermo.qstat.ising_mean_field",
+    "source": "authored/thermo.qstat.ising_mean_field.md"
+  },
+  {
+    "concept_id": "qm.wave.traveling_waves",
+    "source": "authored/qm.wave.traveling_waves.md"
+  },
+  {
+    "concept_id": "qm.wave.standing_waves",
+    "source": "authored/qm.wave.standing_waves.md"
+  },
+  {
+    "concept_id": "qm.wave.superposition_beats",
+    "source": "authored/qm.wave.superposition_beats.md"
+  },
+  {
+    "concept_id": "qm.wave.doppler_effect",
+    "source": "authored/qm.wave.doppler_effect.md"
+  },
+  {
+    "concept_id": "qm.wave.phase_group_velocity",
+    "source": "authored/qm.wave.phase_group_velocity.md"
+  },
+  {
+    "concept_id": "qm.wave.geometric_optics",
+    "source": "authored/qm.wave.geometric_optics.md"
+  },
+  {
+    "concept_id": "qm.wave.double_slit",
+    "source": "authored/qm.wave.double_slit.md"
+  },
+  {
+    "concept_id": "qm.wave.thin_films",
+    "source": "authored/qm.wave.thin_films.md"
+  },
+  {
+    "concept_id": "qm.wave.fraunhofer_diffraction",
+    "source": "authored/qm.wave.fraunhofer_diffraction.md"
+  },
+  {
+    "concept_id": "qm.wave.rayleigh_resolution",
+    "source": "authored/qm.wave.rayleigh_resolution.md"
+  },
+  {
+    "concept_id": "qm.found.photoelectric",
+    "source": "authored/qm.found.photoelectric.md"
+  },
+  {
+    "concept_id": "qm.found.compton_scattering",
+    "source": "authored/qm.found.compton_scattering.md"
+  },
+  {
+    "concept_id": "qm.found.de_broglie",
+    "source": "authored/qm.found.de_broglie.md"
+  },
+  {
+    "concept_id": "qm.found.wave_packets",
+    "source": "authored/qm.found.wave_packets.md"
+  },
+  {
+    "concept_id": "qm.found.heisenberg_uncertainty",
+    "source": "authored/qm.found.heisenberg_uncertainty.md"
+  },
+  {
+    "concept_id": "qm.found.born_rule",
+    "source": "authored/qm.found.born_rule.md"
+  },
+  {
+    "concept_id": "qm.found.tdse",
+    "source": "authored/qm.found.tdse.md"
+  },
+  {
+    "concept_id": "qm.found.tise_stationary",
+    "source": "authored/qm.found.tise_stationary.md"
+  },
+  {
+    "concept_id": "qm.found.probability_current",
+    "source": "authored/qm.found.probability_current.md"
+  },
+  {
+    "concept_id": "qm.found.ehrenfest",
+    "source": "authored/qm.found.ehrenfest.md"
+  },
+  {
+    "concept_id": "qm.oned.infinite_well",
+    "source": "authored/qm.oned.infinite_well.md"
+  },
+  {
+    "concept_id": "qm.oned.finite_well",
+    "source": "authored/qm.oned.finite_well.md"
+  },
+  {
+    "concept_id": "qm.oned.step_potential",
+    "source": "authored/qm.oned.step_potential.md"
+  },
+  {
+    "concept_id": "qm.oned.tunneling",
+    "source": "authored/qm.oned.tunneling.md"
+  },
+  {
+    "concept_id": "qm.oned.delta_potential",
+    "source": "authored/qm.oned.delta_potential.md"
+  },
+  {
+    "concept_id": "qm.oned.qho_analytic",
+    "source": "authored/qm.oned.qho_analytic.md"
+  },
+  {
+    "concept_id": "qm.oned.qho_ladder",
+    "source": "authored/qm.oned.qho_ladder.md"
+  },
+  {
+    "concept_id": "qm.oned.coherent_states",
+    "source": "authored/qm.oned.coherent_states.md"
+  },
+  {
+    "concept_id": "qm.oned.scattering_matrix",
+    "source": "authored/qm.oned.scattering_matrix.md"
+  },
+  {
+    "concept_id": "qm.oned.double_well",
+    "source": "authored/qm.oned.double_well.md"
+  },
+  {
+    "concept_id": "qm.form.dirac_braket",
+    "source": "authored/qm.form.dirac_braket.md"
+  },
+  {
+    "concept_id": "qm.form.hermitian_observables",
+    "source": "authored/qm.form.hermitian_observables.md"
+  },
+  {
+    "concept_id": "qm.form.commutators_uncertainty",
+    "source": "authored/qm.form.commutators_uncertainty.md"
+  },
+  {
+    "concept_id": "qm.form.time_evolution",
+    "source": "authored/qm.form.time_evolution.md"
+  },
+  {
+    "concept_id": "qm.form.orbital_angmom",
+    "source": "authored/qm.form.orbital_angmom.md"
+  },
+  {
+    "concept_id": "qm.form.spherical_harmonics",
+    "source": "authored/qm.form.spherical_harmonics.md"
+  },
+  {
+    "concept_id": "qm.form.central_potentials",
+    "source": "authored/qm.form.central_potentials.md"
+  },
+  {
+    "concept_id": "qm.form.hydrogen_spectrum",
+    "source": "authored/qm.form.hydrogen_spectrum.md"
+  },
+  {
+    "concept_id": "qm.form.hydrogen_wavefunctions",
+    "source": "authored/qm.form.hydrogen_wavefunctions.md"
+  },
+  {
+    "concept_id": "qm.form.landau_levels",
+    "source": "authored/qm.form.landau_levels.md"
+  },
+  {
+    "concept_id": "qm.spin.spin_pauli",
+    "source": "authored/qm.spin.spin_pauli.md"
+  },
+  {
+    "concept_id": "qm.spin.stern_gerlach",
+    "source": "authored/qm.spin.stern_gerlach.md"
+  },
+  {
+    "concept_id": "qm.spin.addition_angmom",
+    "source": "authored/qm.spin.addition_angmom.md"
+  },
+  {
+    "concept_id": "qm.spin.identical_particles",
+    "source": "authored/qm.spin.identical_particles.md"
+  },
+  {
+    "concept_id": "qm.spin.perturbation_nondeg",
+    "source": "authored/qm.spin.perturbation_nondeg.md"
+  },
+  {
+    "concept_id": "qm.spin.perturbation_deg",
+    "source": "authored/qm.spin.perturbation_deg.md"
+  },
+  {
+    "concept_id": "qm.spin.variational_principle",
+    "source": "authored/qm.spin.variational_principle.md"
+  },
+  {
+    "concept_id": "qm.spin.wkb_approximation",
+    "source": "authored/qm.spin.wkb_approximation.md"
+  },
+  {
+    "concept_id": "qm.spin.fermi_golden_rule",
+    "source": "authored/qm.spin.fermi_golden_rule.md"
+  },
+  {
+    "concept_id": "qm.spin.entanglement_bell",
+    "source": "authored/qm.spin.entanglement_bell.md"
+  },
+  {
+    "concept_id": "games.nf.strategic_form",
+    "source": "authored/games.nf.strategic_form.md"
+  },
+  {
+    "concept_id": "games.nf.strict_dominance",
+    "source": "authored/games.nf.strict_dominance.md"
+  },
+  {
+    "concept_id": "games.nf.weak_dominance",
+    "source": "authored/games.nf.weak_dominance.md"
+  },
+  {
+    "concept_id": "games.nf.best_response",
+    "source": "authored/games.nf.best_response.md"
+  },
+  {
+    "concept_id": "games.nf.pure_nash",
+    "source": "authored/games.nf.pure_nash.md"
+  },
+  {
+    "concept_id": "games.nf.mixed_strategies",
+    "source": "authored/games.nf.mixed_strategies.md"
+  },
+  {
+    "concept_id": "games.nf.indifference_support",
+    "source": "authored/games.nf.indifference_support.md"
+  },
+  {
+    "concept_id": "games.nf.nash_existence",
+    "source": "authored/games.nf.nash_existence.md"
+  },
+  {
+    "concept_id": "games.nf.correlated_equilibrium",
+    "source": "authored/games.nf.correlated_equilibrium.md"
+  },
+  {
+    "concept_id": "games.nf.potential_congestion",
+    "source": "authored/games.nf.potential_congestion.md"
+  },
+  {
+    "concept_id": "games.ef.game_trees",
+    "source": "authored/games.ef.game_trees.md"
+  },
+  {
+    "concept_id": "games.ef.backward_induction",
+    "source": "authored/games.ef.backward_induction.md"
+  },
+  {
+    "concept_id": "games.ef.subgame_perfect",
+    "source": "authored/games.ef.subgame_perfect.md"
+  },
+  {
+    "concept_id": "games.ef.credible_threats",
+    "source": "authored/games.ef.credible_threats.md"
+  },
+  {
+    "concept_id": "games.ef.finitely_repeated",
+    "source": "authored/games.ef.finitely_repeated.md"
+  },
+  {
+    "concept_id": "games.ef.infinitely_repeated",
+    "source": "authored/games.ef.infinitely_repeated.md"
+  },
+  {
+    "concept_id": "games.ef.grim_trigger",
+    "source": "authored/games.ef.grim_trigger.md"
+  },
+  {
+    "concept_id": "games.ef.folk_theorem",
+    "source": "authored/games.ef.folk_theorem.md"
+  },
+  {
+    "concept_id": "games.ef.rubinstein_bargaining",
+    "source": "authored/games.ef.rubinstein_bargaining.md"
+  },
+  {
+    "concept_id": "games.ef.behavioral_kuhn",
+    "source": "authored/games.ef.behavioral_kuhn.md"
+  },
+  {
+    "concept_id": "games.inc.bayesian_games",
+    "source": "authored/games.inc.bayesian_games.md"
+  },
+  {
+    "concept_id": "games.inc.bayes_nash",
+    "source": "authored/games.inc.bayes_nash.md"
+  },
+  {
+    "concept_id": "games.inc.signaling_games",
+    "source": "authored/games.inc.signaling_games.md"
+  },
+  {
+    "concept_id": "games.inc.perfect_bayesian",
+    "source": "authored/games.inc.perfect_bayesian.md"
+  },
+  {
+    "concept_id": "games.inc.separating_pooling",
+    "source": "authored/games.inc.separating_pooling.md"
+  },
+  {
+    "concept_id": "games.inc.cheap_talk",
+    "source": "authored/games.inc.cheap_talk.md"
+  },
+  {
+    "concept_id": "games.inc.screening_selection",
+    "source": "authored/games.inc.screening_selection.md"
+  },
+  {
+    "concept_id": "games.inc.moral_hazard",
+    "source": "authored/games.inc.moral_hazard.md"
+  },
+  {
+    "concept_id": "games.inc.global_games",
+    "source": "authored/games.inc.global_games.md"
+  },
+  {
+    "concept_id": "games.inc.reputation_incomplete",
+    "source": "authored/games.inc.reputation_incomplete.md"
+  },
+  {
+    "concept_id": "games.coop.tu_games",
+    "source": "authored/games.coop.tu_games.md"
+  },
+  {
+    "concept_id": "games.coop.core_imputations",
+    "source": "authored/games.coop.core_imputations.md"
+  },
+  {
+    "concept_id": "games.coop.bondareva_shapley",
+    "source": "authored/games.coop.bondareva_shapley.md"
+  },
+  {
+    "concept_id": "games.coop.shapley_value",
+    "source": "authored/games.coop.shapley_value.md"
+  },
+  {
+    "concept_id": "games.coop.banzhaf_index",
+    "source": "authored/games.coop.banzhaf_index.md"
+  },
+  {
+    "concept_id": "games.coop.nucleolus",
+    "source": "authored/games.coop.nucleolus.md"
+  },
+  {
+    "concept_id": "games.coop.convex_games",
+    "source": "authored/games.coop.convex_games.md"
+  },
+  {
+    "concept_id": "games.coop.stable_matching",
+    "source": "authored/games.coop.stable_matching.md"
+  },
+  {
+    "concept_id": "games.coop.top_trading_cycles",
+    "source": "authored/games.coop.top_trading_cycles.md"
+  },
+  {
+    "concept_id": "games.coop.coalition_formation",
+    "source": "authored/games.coop.coalition_formation.md"
+  },
+  {
+    "concept_id": "games.mech.social_choice",
+    "source": "authored/games.mech.social_choice.md"
+  },
+  {
+    "concept_id": "games.mech.arrow_impossibility",
+    "source": "authored/games.mech.arrow_impossibility.md"
+  },
+  {
+    "concept_id": "games.mech.gibbard_satterthwaite",
+    "source": "authored/games.mech.gibbard_satterthwaite.md"
+  },
+  {
+    "concept_id": "games.mech.revelation_principle",
+    "source": "authored/games.mech.revelation_principle.md"
+  },
+  {
+    "concept_id": "games.mech.vickrey_second_price",
+    "source": "authored/games.mech.vickrey_second_price.md"
+  },
+  {
+    "concept_id": "games.mech.first_price_dutch",
+    "source": "authored/games.mech.first_price_dutch.md"
+  },
+  {
+    "concept_id": "games.mech.revenue_equivalence",
+    "source": "authored/games.mech.revenue_equivalence.md"
+  },
+  {
+    "concept_id": "games.mech.myerson_optimal",
+    "source": "authored/games.mech.myerson_optimal.md"
+  },
+  {
+    "concept_id": "games.mech.vcg_mechanisms",
+    "source": "authored/games.mech.vcg_mechanisms.md"
+  },
+  {
+    "concept_id": "games.mech.budget_balance_ms",
+    "source": "authored/games.mech.budget_balance_ms.md"
+  },
+  {
+    "concept_id": "info.meas.joint_conditional",
+    "source": "authored/info.meas.joint_conditional.md"
+  },
+  {
+    "concept_id": "info.meas.chain_rules",
+    "source": "authored/info.meas.chain_rules.md"
+  },
+  {
+    "concept_id": "info.meas.mutual_information",
+    "source": "authored/info.meas.mutual_information.md"
+  },
+  {
+    "concept_id": "info.meas.conditional_mi",
+    "source": "authored/info.meas.conditional_mi.md"
+  },
+  {
+    "concept_id": "info.meas.kl_gibbs",
+    "source": "authored/info.meas.kl_gibbs.md"
+  },
+  {
+    "concept_id": "info.meas.jensen_logsum",
+    "source": "authored/info.meas.jensen_logsum.md"
+  },
+  {
+    "concept_id": "info.meas.conditioning_reduces",
+    "source": "authored/info.meas.conditioning_reduces.md"
+  },
+  {
+    "concept_id": "info.meas.data_processing",
+    "source": "authored/info.meas.data_processing.md"
+  },
+  {
+    "concept_id": "info.meas.fano_inequality",
+    "source": "authored/info.meas.fano_inequality.md"
+  },
+  {
+    "concept_id": "info.meas.entropy_rate",
+    "source": "authored/info.meas.entropy_rate.md"
+  },
+  {
+    "concept_id": "info.src.aep",
+    "source": "authored/info.src.aep.md"
+  },
+  {
+    "concept_id": "info.src.typical_sets",
+    "source": "authored/info.src.typical_sets.md"
+  },
+  {
+    "concept_id": "info.src.prefix_codes",
+    "source": "authored/info.src.prefix_codes.md"
+  },
+  {
+    "concept_id": "info.src.kraft_mcmillan",
+    "source": "authored/info.src.kraft_mcmillan.md"
+  },
+  {
+    "concept_id": "info.src.shannon_source",
+    "source": "authored/info.src.shannon_source.md"
+  },
+  {
+    "concept_id": "info.src.huffman_optimality",
+    "source": "authored/info.src.huffman_optimality.md"
+  },
+  {
+    "concept_id": "info.src.shannon_fano_elias",
+    "source": "authored/info.src.shannon_fano_elias.md"
+  },
+  {
+    "concept_id": "info.src.lempel_ziv",
+    "source": "authored/info.src.lempel_ziv.md"
+  },
+  {
+    "concept_id": "info.src.universal_redundancy",
+    "source": "authored/info.src.universal_redundancy.md"
+  },
+  {
+    "concept_id": "info.src.shannon_source_markov",
+    "source": "authored/info.src.shannon_source_markov.md"
+  },
+  {
+    "concept_id": "info.chan.dmc",
+    "source": "authored/info.chan.dmc.md"
+  },
+  {
+    "concept_id": "info.chan.bsc_bec",
+    "source": "authored/info.chan.bsc_bec.md"
+  },
+  {
+    "concept_id": "info.chan.capacity_def",
+    "source": "authored/info.chan.capacity_def.md"
+  },
+  {
+    "concept_id": "info.chan.symmetric_channels",
+    "source": "authored/info.chan.symmetric_channels.md"
+  },
+  {
+    "concept_id": "info.chan.joint_typicality",
+    "source": "authored/info.chan.joint_typicality.md"
+  },
+  {
+    "concept_id": "info.chan.coding_achievability",
+    "source": "authored/info.chan.coding_achievability.md"
+  },
+  {
+    "concept_id": "info.chan.coding_converse",
+    "source": "authored/info.chan.coding_converse.md"
+  },
+  {
+    "concept_id": "info.chan.feedback_capacity",
+    "source": "authored/info.chan.feedback_capacity.md"
+  },
+  {
+    "concept_id": "info.chan.source_channel_sep",
+    "source": "authored/info.chan.source_channel_sep.md"
+  },
+  {
+    "concept_id": "info.chan.error_exponents",
+    "source": "authored/info.chan.error_exponents.md"
+  },
+  {
+    "concept_id": "info.cont.differential_entropy",
+    "source": "authored/info.cont.differential_entropy.md"
+  },
+  {
+    "concept_id": "info.cont.gaussian_max_ent",
+    "source": "authored/info.cont.gaussian_max_ent.md"
+  },
+  {
+    "concept_id": "info.cont.quantization_ent",
+    "source": "authored/info.cont.quantization_ent.md"
+  },
+  {
+    "concept_id": "info.cont.awgn_channel",
+    "source": "authored/info.cont.awgn_channel.md"
+  },
+  {
+    "concept_id": "info.cont.shannon_hartley",
+    "source": "authored/info.cont.shannon_hartley.md"
+  },
+  {
+    "concept_id": "info.cont.power_bandwidth",
+    "source": "authored/info.cont.power_bandwidth.md"
+  },
+  {
+    "concept_id": "info.cont.parallel_gaussian",
+    "source": "authored/info.cont.parallel_gaussian.md"
+  },
+  {
+    "concept_id": "info.cont.colored_gaussian",
+    "source": "authored/info.cont.colored_gaussian.md"
+  },
+  {
+    "concept_id": "info.cont.mimo_capacity",
+    "source": "authored/info.cont.mimo_capacity.md"
+  },
+  {
+    "concept_id": "info.cont.epi",
+    "source": "authored/info.cont.epi.md"
+  },
+  {
+    "concept_id": "info.adv.rate_distortion",
+    "source": "authored/info.adv.rate_distortion.md"
+  },
+  {
+    "concept_id": "info.adv.rd_binary_gaussian",
+    "source": "authored/info.adv.rd_binary_gaussian.md"
+  },
+  {
+    "concept_id": "info.adv.blahut_arimoto",
+    "source": "authored/info.adv.blahut_arimoto.md"
+  },
+  {
+    "concept_id": "info.adv.fisher_debruijn",
+    "source": "authored/info.adv.fisher_debruijn.md"
+  },
+  {
+    "concept_id": "info.adv.max_entropy_dist",
+    "source": "authored/info.adv.max_entropy_dist.md"
+  },
+  {
+    "concept_id": "info.adv.method_of_types",
+    "source": "authored/info.adv.method_of_types.md"
+  },
+  {
+    "concept_id": "info.adv.sanov_theorem",
+    "source": "authored/info.adv.sanov_theorem.md"
+  },
+  {
+    "concept_id": "info.adv.mac_capacity",
+    "source": "authored/info.adv.mac_capacity.md"
+  },
+  {
+    "concept_id": "info.adv.slepian_wolf",
+    "source": "authored/info.adv.slepian_wolf.md"
+  },
+  {
+    "concept_id": "info.adv.broadcast_degraded",
+    "source": "authored/info.adv.broadcast_degraded.md"
+  },
+  {
+    "concept_id": "fluids.kin.continuum_hypothesis",
+    "source": "authored/fluids.kin.continuum_hypothesis.md"
+  },
+  {
+    "concept_id": "fluids.kin.lagrangian_eulerian",
+    "source": "authored/fluids.kin.lagrangian_eulerian.md"
+  },
+  {
+    "concept_id": "fluids.kin.material_derivative",
+    "source": "authored/fluids.kin.material_derivative.md"
+  },
+  {
+    "concept_id": "fluids.kin.streamlines_pathlines",
+    "source": "authored/fluids.kin.streamlines_pathlines.md"
+  },
+  {
+    "concept_id": "fluids.kin.deformation_gradient",
+    "source": "authored/fluids.kin.deformation_gradient.md"
+  },
+  {
+    "concept_id": "fluids.kin.strain_tensors",
+    "source": "authored/fluids.kin.strain_tensors.md"
+  },
+  {
+    "concept_id": "fluids.kin.rate_of_strain",
+    "source": "authored/fluids.kin.rate_of_strain.md"
+  },
+  {
+    "concept_id": "fluids.kin.vorticity",
+    "source": "authored/fluids.kin.vorticity.md"
+  },
+  {
+    "concept_id": "fluids.kin.circulation",
+    "source": "authored/fluids.kin.circulation.md"
+  },
+  {
+    "concept_id": "fluids.kin.stream_function",
+    "source": "authored/fluids.kin.stream_function.md"
+  },
+  {
+    "concept_id": "fluids.cons.reynolds_transport",
+    "source": "authored/fluids.cons.reynolds_transport.md"
+  },
+  {
+    "concept_id": "fluids.cons.mass_continuity",
+    "source": "authored/fluids.cons.mass_continuity.md"
+  },
+  {
+    "concept_id": "fluids.cons.cauchy_stress",
+    "source": "authored/fluids.cons.cauchy_stress.md"
+  },
+  {
+    "concept_id": "fluids.cons.cauchy_momentum",
+    "source": "authored/fluids.cons.cauchy_momentum.md"
+  },
+  {
+    "concept_id": "fluids.cons.angular_symmetry",
+    "source": "authored/fluids.cons.angular_symmetry.md"
+  },
+  {
+    "concept_id": "fluids.cons.principal_stresses",
+    "source": "authored/fluids.cons.principal_stresses.md"
+  },
+  {
+    "concept_id": "fluids.cons.hydrostatics",
+    "source": "authored/fluids.cons.hydrostatics.md"
+  },
+  {
+    "concept_id": "fluids.cons.energy_balance",
+    "source": "authored/fluids.cons.energy_balance.md"
+  },
+  {
+    "concept_id": "fluids.cons.constitutive_objectivity",
+    "source": "authored/fluids.cons.constitutive_objectivity.md"
+  },
+  {
+    "concept_id": "fluids.cons.surface_tension",
+    "source": "authored/fluids.cons.surface_tension.md"
+  },
+  {
+    "concept_id": "fluids.elas.hookes_law",
+    "source": "authored/fluids.elas.hookes_law.md"
+  },
+  {
+    "concept_id": "fluids.elas.lame_moduli",
+    "source": "authored/fluids.elas.lame_moduli.md"
+  },
+  {
+    "concept_id": "fluids.elas.navier_cauchy",
+    "source": "authored/fluids.elas.navier_cauchy.md"
+  },
+  {
+    "concept_id": "fluids.elas.compatibility",
+    "source": "authored/fluids.elas.compatibility.md"
+  },
+  {
+    "concept_id": "fluids.elas.airy_stress",
+    "source": "authored/fluids.elas.airy_stress.md"
+  },
+  {
+    "concept_id": "fluids.elas.euler_bernoulli_beam",
+    "source": "authored/fluids.elas.euler_bernoulli_beam.md"
+  },
+  {
+    "concept_id": "fluids.elas.saint_venant_torsion",
+    "source": "authored/fluids.elas.saint_venant_torsion.md"
+  },
+  {
+    "concept_id": "fluids.elas.strain_energy",
+    "source": "authored/fluids.elas.strain_energy.md"
+  },
+  {
+    "concept_id": "fluids.elas.elastic_waves",
+    "source": "authored/fluids.elas.elastic_waves.md"
+  },
+  {
+    "concept_id": "fluids.elas.buckling_euler",
+    "source": "authored/fluids.elas.buckling_euler.md"
+  },
+  {
+    "concept_id": "fluids.iv.euler_equations",
+    "source": "authored/fluids.iv.euler_equations.md"
+  },
+  {
+    "concept_id": "fluids.iv.bernoulli",
+    "source": "authored/fluids.iv.bernoulli.md"
+  },
+  {
+    "concept_id": "fluids.iv.kelvin_circulation",
+    "source": "authored/fluids.iv.kelvin_circulation.md"
+  },
+  {
+    "concept_id": "fluids.iv.potential_flow",
+    "source": "authored/fluids.iv.potential_flow.md"
+  },
+  {
+    "concept_id": "fluids.iv.complex_potential",
+    "source": "authored/fluids.iv.complex_potential.md"
+  },
+  {
+    "concept_id": "fluids.iv.kutta_joukowski",
+    "source": "authored/fluids.iv.kutta_joukowski.md"
+  },
+  {
+    "concept_id": "fluids.iv.navier_stokes",
+    "source": "authored/fluids.iv.navier_stokes.md"
+  },
+  {
+    "concept_id": "fluids.iv.couette_poiseuille",
+    "source": "authored/fluids.iv.couette_poiseuille.md"
+  },
+  {
+    "concept_id": "fluids.iv.vorticity_transport",
+    "source": "authored/fluids.iv.vorticity_transport.md"
+  },
+  {
+    "concept_id": "fluids.iv.stokes_creeping",
+    "source": "authored/fluids.iv.stokes_creeping.md"
+  },
+  {
+    "concept_id": "fluids.bt.buckingham_pi",
+    "source": "authored/fluids.bt.buckingham_pi.md"
+  },
+  {
+    "concept_id": "fluids.bt.reynolds_mach_froude",
+    "source": "authored/fluids.bt.reynolds_mach_froude.md"
+  },
+  {
+    "concept_id": "fluids.bt.prandtl_boundary_layer",
+    "source": "authored/fluids.bt.prandtl_boundary_layer.md"
+  },
+  {
+    "concept_id": "fluids.bt.blasius_solution",
+    "source": "authored/fluids.bt.blasius_solution.md"
+  },
+  {
+    "concept_id": "fluids.bt.separation_drag",
+    "source": "authored/fluids.bt.separation_drag.md"
+  },
+  {
+    "concept_id": "fluids.bt.hydrodynamic_stability",
+    "source": "authored/fluids.bt.hydrodynamic_stability.md"
+  },
+  {
+    "concept_id": "fluids.bt.compressible_isentropic",
+    "source": "authored/fluids.bt.compressible_isentropic.md"
+  },
+  {
+    "concept_id": "fluids.bt.normal_shocks",
+    "source": "authored/fluids.bt.normal_shocks.md"
+  },
+  {
+    "concept_id": "fluids.bt.reynolds_averaging",
+    "source": "authored/fluids.bt.reynolds_averaging.md"
+  },
+  {
+    "concept_id": "fluids.bt.kolmogorov_cascade",
+    "source": "authored/fluids.bt.kolmogorov_cascade.md"
+  },
+  {
+    "concept_id": "finmath.fi.compounding",
+    "source": "authored/finmath.fi.compounding.md"
+  },
+  {
+    "concept_id": "finmath.fi.pv_cashflows",
+    "source": "authored/finmath.fi.pv_cashflows.md"
+  },
+  {
+    "concept_id": "finmath.fi.bond_pricing",
+    "source": "authored/finmath.fi.bond_pricing.md"
+  },
+  {
+    "concept_id": "finmath.fi.ytm",
+    "source": "authored/finmath.fi.ytm.md"
+  },
+  {
+    "concept_id": "finmath.fi.duration",
+    "source": "authored/finmath.fi.duration.md"
+  },
+  {
+    "concept_id": "finmath.fi.convexity_immunization",
+    "source": "authored/finmath.fi.convexity_immunization.md"
+  },
+  {
+    "concept_id": "finmath.fi.spot_rates",
+    "source": "authored/finmath.fi.spot_rates.md"
+  },
+  {
+    "concept_id": "finmath.fi.forward_rates",
+    "source": "authored/finmath.fi.forward_rates.md"
+  },
+  {
+    "concept_id": "finmath.fi.interest_rate_swaps",
+    "source": "authored/finmath.fi.interest_rate_swaps.md"
+  },
+  {
+    "concept_id": "finmath.fi.fra_futures",
+    "source": "authored/finmath.fi.fra_futures.md"
+  },
+  {
+    "concept_id": "finmath.port.return_risk",
+    "source": "authored/finmath.port.return_risk.md"
+  },
+  {
+    "concept_id": "finmath.port.mean_variance",
+    "source": "authored/finmath.port.mean_variance.md"
+  },
+  {
+    "concept_id": "finmath.port.efficient_frontier",
+    "source": "authored/finmath.port.efficient_frontier.md"
+  },
+  {
+    "concept_id": "finmath.port.capm",
+    "source": "authored/finmath.port.capm.md"
+  },
+  {
+    "concept_id": "finmath.port.sharpe_sortino",
+    "source": "authored/finmath.port.sharpe_sortino.md"
+  },
+  {
+    "concept_id": "finmath.port.apt_factors",
+    "source": "authored/finmath.port.apt_factors.md"
+  },
+  {
+    "concept_id": "finmath.port.utility_risk_aversion",
+    "source": "authored/finmath.port.utility_risk_aversion.md"
+  },
+  {
+    "concept_id": "finmath.port.certainty_equivalent",
+    "source": "authored/finmath.port.certainty_equivalent.md"
+  },
+  {
+    "concept_id": "finmath.port.kelly_criterion",
+    "source": "authored/finmath.port.kelly_criterion.md"
+  },
+  {
+    "concept_id": "finmath.port.risk_parity",
+    "source": "authored/finmath.port.risk_parity.md"
+  },
+  {
+    "concept_id": "finmath.disc.forwards_futures",
+    "source": "authored/finmath.disc.forwards_futures.md"
+  },
+  {
+    "concept_id": "finmath.disc.options_payoffs",
+    "source": "authored/finmath.disc.options_payoffs.md"
+  },
+  {
+    "concept_id": "finmath.disc.put_call_parity",
+    "source": "authored/finmath.disc.put_call_parity.md"
+  },
+  {
+    "concept_id": "finmath.disc.one_step_binomial",
+    "source": "authored/finmath.disc.one_step_binomial.md"
+  },
+  {
+    "concept_id": "finmath.disc.risk_neutral",
+    "source": "authored/finmath.disc.risk_neutral.md"
+  },
+  {
+    "concept_id": "finmath.disc.multi_step_binomial",
+    "source": "authored/finmath.disc.multi_step_binomial.md"
+  },
+  {
+    "concept_id": "finmath.disc.ftap_first",
+    "source": "authored/finmath.disc.ftap_first.md"
+  },
+  {
+    "concept_id": "finmath.disc.ftap_second",
+    "source": "authored/finmath.disc.ftap_second.md"
+  },
+  {
+    "concept_id": "finmath.disc.american_options",
+    "source": "authored/finmath.disc.american_options.md"
+  },
+  {
+    "concept_id": "finmath.disc.discrete_dividends",
+    "source": "authored/finmath.disc.discrete_dividends.md"
+  },
+  {
+    "concept_id": "finmath.bs.gbm",
+    "source": "authored/finmath.bs.gbm.md"
+  },
+  {
+    "concept_id": "finmath.bs.pde_derivation",
+    "source": "authored/finmath.bs.pde_derivation.md"
+  },
+  {
+    "concept_id": "finmath.bs.closed_form",
+    "source": "authored/finmath.bs.closed_form.md"
+  },
+  {
+    "concept_id": "finmath.bs.girsanov_numeraire",
+    "source": "authored/finmath.bs.girsanov_numeraire.md"
+  },
+  {
+    "concept_id": "finmath.bs.delta_gamma",
+    "source": "authored/finmath.bs.delta_gamma.md"
+  },
+  {
+    "concept_id": "finmath.bs.vega_theta_rho",
+    "source": "authored/finmath.bs.vega_theta_rho.md"
+  },
+  {
+    "concept_id": "finmath.bs.delta_gamma_hedging",
+    "source": "authored/finmath.bs.delta_gamma_hedging.md"
+  },
+  {
+    "concept_id": "finmath.bs.implied_volatility",
+    "source": "authored/finmath.bs.implied_volatility.md"
+  },
+  {
+    "concept_id": "finmath.bs.feynman_kac",
+    "source": "authored/finmath.bs.feynman_kac.md"
+  },
+  {
+    "concept_id": "finmath.bs.merton_dividends",
+    "source": "authored/finmath.bs.merton_dividends.md"
+  },
+  {
+    "concept_id": "finmath.rr.vasicek_cir",
+    "source": "authored/finmath.rr.vasicek_cir.md"
+  },
+  {
+    "concept_id": "finmath.rr.hull_white",
+    "source": "authored/finmath.rr.hull_white.md"
+  },
+  {
+    "concept_id": "finmath.rr.hjm_framework",
+    "source": "authored/finmath.rr.hjm_framework.md"
+  },
+  {
+    "concept_id": "finmath.rr.exotics_barrier",
+    "source": "authored/finmath.rr.exotics_barrier.md"
+  },
+  {
+    "concept_id": "finmath.rr.asian_options",
+    "source": "authored/finmath.rr.asian_options.md"
+  },
+  {
+    "concept_id": "finmath.rr.local_vol_dupire",
+    "source": "authored/finmath.rr.local_vol_dupire.md"
+  },
+  {
+    "concept_id": "finmath.rr.stochastic_vol_heston",
+    "source": "authored/finmath.rr.stochastic_vol_heston.md"
+  },
+  {
+    "concept_id": "finmath.rr.credit_merton",
+    "source": "authored/finmath.rr.credit_merton.md"
+  },
+  {
+    "concept_id": "finmath.rr.credit_intensity",
+    "source": "authored/finmath.rr.credit_intensity.md"
+  },
+  {
+    "concept_id": "finmath.rr.monte_carlo_pricing",
+    "source": "authored/finmath.rr.monte_carlo_pricing.md"
+  },
+  {
+    "concept_id": "act.surv.future_lifetime",
+    "source": "authored/act.surv.future_lifetime.md"
+  },
+  {
+    "concept_id": "act.surv.force_mortality",
+    "source": "authored/act.surv.force_mortality.md"
+  },
+  {
+    "concept_id": "act.surv.curtate_lifetime",
+    "source": "authored/act.surv.curtate_lifetime.md"
+  },
+  {
+    "concept_id": "act.surv.life_tables",
+    "source": "authored/act.surv.life_tables.md"
+  },
+  {
+    "concept_id": "act.surv.fractional_udd",
+    "source": "authored/act.surv.fractional_udd.md"
+  },
+  {
+    "concept_id": "act.surv.constant_force",
+    "source": "authored/act.surv.constant_force.md"
+  },
+  {
+    "concept_id": "act.surv.gompertz_makeham",
+    "source": "authored/act.surv.gompertz_makeham.md"
+  },
+  {
+    "concept_id": "act.surv.select_ultimate",
+    "source": "authored/act.surv.select_ultimate.md"
+  },
+  {
+    "concept_id": "act.surv.central_death_rate",
+    "source": "authored/act.surv.central_death_rate.md"
+  },
+  {
+    "concept_id": "act.surv.de_moivre_weibull",
+    "source": "authored/act.surv.de_moivre_weibull.md"
+  },
+  {
+    "concept_id": "act.lc.whole_life_ins",
+    "source": "authored/act.lc.whole_life_ins.md"
+  },
+  {
+    "concept_id": "act.lc.term_endowment",
+    "source": "authored/act.lc.term_endowment.md"
+  },
+  {
+    "concept_id": "act.lc.ins_variance",
+    "source": "authored/act.lc.ins_variance.md"
+  },
+  {
+    "concept_id": "act.lc.life_annuities_due",
+    "source": "authored/act.lc.life_annuities_due.md"
+  },
+  {
+    "concept_id": "act.lc.annuity_insurance_rel",
+    "source": "authored/act.lc.annuity_insurance_rel.md"
+  },
+  {
+    "concept_id": "act.lc.mthly_payments",
+    "source": "authored/act.lc.mthly_payments.md"
+  },
+  {
+    "concept_id": "act.lc.varying_benefits",
+    "source": "authored/act.lc.varying_benefits.md"
+  },
+  {
+    "concept_id": "act.lc.joint_life",
+    "source": "authored/act.lc.joint_life.md"
+  },
+  {
+    "concept_id": "act.lc.reversionary_contingent",
+    "source": "authored/act.lc.reversionary_contingent.md"
+  },
+  {
+    "concept_id": "act.lc.multiple_decrement",
+    "source": "authored/act.lc.multiple_decrement.md"
+  },
+  {
+    "concept_id": "act.pr.equivalence_principle",
+    "source": "authored/act.pr.equivalence_principle.md"
+  },
+  {
+    "concept_id": "act.pr.loss_at_issue",
+    "source": "authored/act.pr.loss_at_issue.md"
+  },
+  {
+    "concept_id": "act.pr.gross_premiums",
+    "source": "authored/act.pr.gross_premiums.md"
+  },
+  {
+    "concept_id": "act.pr.prospective_reserves",
+    "source": "authored/act.pr.prospective_reserves.md"
+  },
+  {
+    "concept_id": "act.pr.retrospective_reserves",
+    "source": "authored/act.pr.retrospective_reserves.md"
+  },
+  {
+    "concept_id": "act.pr.recursion_reserves",
+    "source": "authored/act.pr.recursion_reserves.md"
+  },
+  {
+    "concept_id": "act.pr.thiele_de",
+    "source": "authored/act.pr.thiele_de.md"
+  },
+  {
+    "concept_id": "act.pr.hattendorff",
+    "source": "authored/act.pr.hattendorff.md"
+  },
+  {
+    "concept_id": "act.pr.markov_multistate",
+    "source": "authored/act.pr.markov_multistate.md"
+  },
+  {
+    "concept_id": "act.pr.profit_testing",
+    "source": "authored/act.pr.profit_testing.md"
+  },
+  {
+    "concept_id": "act.loss.frequency_severity",
+    "source": "authored/act.loss.frequency_severity.md"
+  },
+  {
+    "concept_id": "act.loss.individual_risk",
+    "source": "authored/act.loss.individual_risk.md"
+  },
+  {
+    "concept_id": "act.loss.collective_risk",
+    "source": "authored/act.loss.collective_risk.md"
+  },
+  {
+    "concept_id": "act.loss.compound_poisson",
+    "source": "authored/act.loss.compound_poisson.md"
+  },
+  {
+    "concept_id": "act.loss.compound_negbin",
+    "source": "authored/act.loss.compound_negbin.md"
+  },
+  {
+    "concept_id": "act.loss.panjer_recursion",
+    "source": "authored/act.loss.panjer_recursion.md"
+  },
+  {
+    "concept_id": "act.loss.deductibles",
+    "source": "authored/act.loss.deductibles.md"
+  },
+  {
+    "concept_id": "act.loss.policy_limits",
+    "source": "authored/act.loss.policy_limits.md"
+  },
+  {
+    "concept_id": "act.loss.reinsurance_xl",
+    "source": "authored/act.loss.reinsurance_xl.md"
+  },
+  {
+    "concept_id": "act.loss.stop_loss",
+    "source": "authored/act.loss.stop_loss.md"
+  },
+  {
+    "concept_id": "act.cr.limited_fluctuation",
+    "source": "authored/act.cr.limited_fluctuation.md"
+  },
+  {
+    "concept_id": "act.cr.bayesian_credibility",
+    "source": "authored/act.cr.bayesian_credibility.md"
+  },
+  {
+    "concept_id": "act.cr.buhlmann",
+    "source": "authored/act.cr.buhlmann.md"
+  },
+  {
+    "concept_id": "act.cr.buhlmann_straub",
+    "source": "authored/act.cr.buhlmann_straub.md"
+  },
+  {
+    "concept_id": "act.cr.cramer_lundberg",
+    "source": "authored/act.cr.cramer_lundberg.md"
+  },
+  {
+    "concept_id": "act.cr.adjustment_coeff",
+    "source": "authored/act.cr.adjustment_coeff.md"
+  },
+  {
+    "concept_id": "act.cr.lundberg_ruin",
+    "source": "authored/act.cr.lundberg_ruin.md"
+  },
+  {
+    "concept_id": "act.cr.var",
+    "source": "authored/act.cr.var.md"
+  },
+  {
+    "concept_id": "act.cr.tvar_es",
+    "source": "authored/act.cr.tvar_es.md"
+  },
+  {
+    "concept_id": "act.cr.coherent_risk",
+    "source": "authored/act.cr.coherent_risk.md"
+  },
+  {
+    "concept_id": "bio.pop.malthusian",
+    "source": "authored/bio.pop.malthusian.md"
+  },
+  {
+    "concept_id": "bio.pop.logistic",
+    "source": "authored/bio.pop.logistic.md"
+  },
+  {
+    "concept_id": "bio.pop.allee_effect",
+    "source": "authored/bio.pop.allee_effect.md"
+  },
+  {
+    "concept_id": "bio.pop.harvesting_bifurc",
+    "source": "authored/bio.pop.harvesting_bifurc.md"
+  },
+  {
+    "concept_id": "bio.pop.spruce_budworm",
+    "source": "authored/bio.pop.spruce_budworm.md"
+  },
+  {
+    "concept_id": "bio.pop.discrete_maps",
+    "source": "authored/bio.pop.discrete_maps.md"
+  },
+  {
+    "concept_id": "bio.pop.logistic_chaos",
+    "source": "authored/bio.pop.logistic_chaos.md"
+  },
+  {
+    "concept_id": "bio.pop.cobweb_stability",
+    "source": "authored/bio.pop.cobweb_stability.md"
+  },
+  {
+    "concept_id": "bio.pop.leslie_matrices",
+    "source": "authored/bio.pop.leslie_matrices.md"
+  },
+  {
+    "concept_id": "bio.pop.perron_frobenius_bio",
+    "source": "authored/bio.pop.perron_frobenius_bio.md"
+  },
+  {
+    "concept_id": "bio.int.lv_predator_prey",
+    "source": "authored/bio.int.lv_predator_prey.md"
+  },
+  {
+    "concept_id": "bio.int.lv_competition",
+    "source": "authored/bio.int.lv_competition.md"
+  },
+  {
+    "concept_id": "bio.int.holling_responses",
+    "source": "authored/bio.int.holling_responses.md"
+  },
+  {
+    "concept_id": "bio.int.rosenzweig_macarthur",
+    "source": "authored/bio.int.rosenzweig_macarthur.md"
+  },
+  {
+    "concept_id": "bio.int.mutualism",
+    "source": "authored/bio.int.mutualism.md"
+  },
+  {
+    "concept_id": "bio.int.chemostat",
+    "source": "authored/bio.int.chemostat.md"
+  },
+  {
+    "concept_id": "bio.int.levins_metapop",
+    "source": "authored/bio.int.levins_metapop.md"
+  },
+  {
+    "concept_id": "bio.int.habitat_destruction",
+    "source": "authored/bio.int.habitat_destruction.md"
+  },
+  {
+    "concept_id": "bio.int.community_matrix",
+    "source": "authored/bio.int.community_matrix.md"
+  },
+  {
+    "concept_id": "bio.int.may_complexity",
+    "source": "authored/bio.int.may_complexity.md"
+  },
+  {
+    "concept_id": "bio.epi.sir_model",
+    "source": "authored/bio.epi.sir_model.md"
+  },
+  {
+    "concept_id": "bio.epi.r0_threshold",
+    "source": "authored/bio.epi.r0_threshold.md"
+  },
+  {
+    "concept_id": "bio.epi.final_size",
+    "source": "authored/bio.epi.final_size.md"
+  },
+  {
+    "concept_id": "bio.epi.herd_immunity",
+    "source": "authored/bio.epi.herd_immunity.md"
+  },
+  {
+    "concept_id": "bio.epi.sis_endemic",
+    "source": "authored/bio.epi.sis_endemic.md"
+  },
+  {
+    "concept_id": "bio.epi.seir_latency",
+    "source": "authored/bio.epi.seir_latency.md"
+  },
+  {
+    "concept_id": "bio.epi.vital_dynamics",
+    "source": "authored/bio.epi.vital_dynamics.md"
+  },
+  {
+    "concept_id": "bio.epi.next_generation",
+    "source": "authored/bio.epi.next_generation.md"
+  },
+  {
+    "concept_id": "bio.epi.vector_borne",
+    "source": "authored/bio.epi.vector_borne.md"
+  },
+  {
+    "concept_id": "bio.epi.stochastic_outbreaks",
+    "source": "authored/bio.epi.stochastic_outbreaks.md"
+  },
+  {
+    "concept_id": "bio.bn.mass_action",
+    "source": "authored/bio.bn.mass_action.md"
+  },
+  {
+    "concept_id": "bio.bn.michaelis_menten",
+    "source": "authored/bio.bn.michaelis_menten.md"
+  },
+  {
+    "concept_id": "bio.bn.enzyme_inhibition",
+    "source": "authored/bio.bn.enzyme_inhibition.md"
+  },
+  {
+    "concept_id": "bio.bn.hill_cooperativity",
+    "source": "authored/bio.bn.hill_cooperativity.md"
+  },
+  {
+    "concept_id": "bio.bn.gene_toggle",
+    "source": "authored/bio.bn.gene_toggle.md"
+  },
+  {
+    "concept_id": "bio.bn.repressilator",
+    "source": "authored/bio.bn.repressilator.md"
+  },
+  {
+    "concept_id": "bio.bn.nernst_goldman",
+    "source": "authored/bio.bn.nernst_goldman.md"
+  },
+  {
+    "concept_id": "bio.bn.hodgkin_huxley",
+    "source": "authored/bio.bn.hodgkin_huxley.md"
+  },
+  {
+    "concept_id": "bio.bn.fitzhugh_nagumo",
+    "source": "authored/bio.bn.fitzhugh_nagumo.md"
+  },
+  {
+    "concept_id": "bio.bn.integrate_fire",
+    "source": "authored/bio.bn.integrate_fire.md"
+  },
+  {
+    "concept_id": "bio.se.fisher_kpp",
+    "source": "authored/bio.se.fisher_kpp.md"
+  },
+  {
+    "concept_id": "bio.se.chemotaxis",
+    "source": "authored/bio.se.chemotaxis.md"
+  },
+  {
+    "concept_id": "bio.se.turing_instability",
+    "source": "authored/bio.se.turing_instability.md"
+  },
+  {
+    "concept_id": "bio.se.hardy_weinberg",
+    "source": "authored/bio.se.hardy_weinberg.md"
+  },
+  {
+    "concept_id": "bio.se.natural_selection",
+    "source": "authored/bio.se.natural_selection.md"
+  },
+  {
+    "concept_id": "bio.se.mutation_selection",
+    "source": "authored/bio.se.mutation_selection.md"
+  },
+  {
+    "concept_id": "bio.se.wright_fisher",
+    "source": "authored/bio.se.wright_fisher.md"
+  },
+  {
+    "concept_id": "bio.se.coalescent",
+    "source": "authored/bio.se.coalescent.md"
+  },
+  {
+    "concept_id": "bio.se.replicator_dynamics",
+    "source": "authored/bio.se.replicator_dynamics.md"
+  },
+  {
+    "concept_id": "bio.se.ess",
+    "source": "authored/bio.se.ess.md"
+  },
+  {
+    "concept_id": "sigctrl.lti.signals_energy",
+    "source": "authored/sigctrl.lti.signals_energy.md"
+  },
+  {
+    "concept_id": "sigctrl.lti.impulse_step",
+    "source": "authored/sigctrl.lti.impulse_step.md"
+  },
+  {
+    "concept_id": "sigctrl.lti.system_properties",
+    "source": "authored/sigctrl.lti.system_properties.md"
+  },
+  {
+    "concept_id": "sigctrl.lti.discrete_convolution",
+    "source": "authored/sigctrl.lti.discrete_convolution.md"
+  },
+  {
+    "concept_id": "sigctrl.lti.continuous_convolution",
+    "source": "authored/sigctrl.lti.continuous_convolution.md"
+  },
+  {
+    "concept_id": "sigctrl.lti.causality",
+    "source": "authored/sigctrl.lti.causality.md"
+  },
+  {
+    "concept_id": "sigctrl.lti.bibo_stability",
+    "source": "authored/sigctrl.lti.bibo_stability.md"
+  },
+  {
+    "concept_id": "sigctrl.lti.diff_equations",
+    "source": "authored/sigctrl.lti.diff_equations.md"
+  },
+  {
+    "concept_id": "sigctrl.lti.eigenfunctions",
+    "source": "authored/sigctrl.lti.eigenfunctions.md"
+  },
+  {
+    "concept_id": "sigctrl.lti.block_interconnect",
+    "source": "authored/sigctrl.lti.block_interconnect.md"
+  },
+  {
+    "concept_id": "sigctrl.tr.ctft",
+    "source": "authored/sigctrl.tr.ctft.md"
+  },
+  {
+    "concept_id": "sigctrl.tr.dtft",
+    "source": "authored/sigctrl.tr.dtft.md"
+  },
+  {
+    "concept_id": "sigctrl.tr.dft",
+    "source": "authored/sigctrl.tr.dft.md"
+  },
+  {
+    "concept_id": "sigctrl.tr.fft",
+    "source": "authored/sigctrl.tr.fft.md"
+  },
+  {
+    "concept_id": "sigctrl.tr.parseval_energy",
+    "source": "authored/sigctrl.tr.parseval_energy.md"
+  },
+  {
+    "concept_id": "sigctrl.tr.laplace_roc",
+    "source": "authored/sigctrl.tr.laplace_roc.md"
+  },
+  {
+    "concept_id": "sigctrl.tr.z_transform",
+    "source": "authored/sigctrl.tr.z_transform.md"
+  },
+  {
+    "concept_id": "sigctrl.tr.inverse_z",
+    "source": "authored/sigctrl.tr.inverse_z.md"
+  },
+  {
+    "concept_id": "sigctrl.tr.poles_zeros",
+    "source": "authored/sigctrl.tr.poles_zeros.md"
+  },
+  {
+    "concept_id": "sigctrl.tr.allpass_minphase",
+    "source": "authored/sigctrl.tr.allpass_minphase.md"
+  },
+  {
+    "concept_id": "sigctrl.sf.nyquist_shannon",
+    "source": "authored/sigctrl.sf.nyquist_shannon.md"
+  },
+  {
+    "concept_id": "sigctrl.sf.aliasing",
+    "source": "authored/sigctrl.sf.aliasing.md"
+  },
+  {
+    "concept_id": "sigctrl.sf.windowing_leakage",
+    "source": "authored/sigctrl.sf.windowing_leakage.md"
+  },
+  {
+    "concept_id": "sigctrl.sf.fir_design",
+    "source": "authored/sigctrl.sf.fir_design.md"
+  },
+  {
+    "concept_id": "sigctrl.sf.iir_design",
+    "source": "authored/sigctrl.sf.iir_design.md"
+  },
+  {
+    "concept_id": "sigctrl.sf.psd_wiener_khinchin",
+    "source": "authored/sigctrl.sf.psd_wiener_khinchin.md"
+  },
+  {
+    "concept_id": "sigctrl.sf.wiener_filter",
+    "source": "authored/sigctrl.sf.wiener_filter.md"
+  },
+  {
+    "concept_id": "sigctrl.sf.stft_spectrogram",
+    "source": "authored/sigctrl.sf.stft_spectrogram.md"
+  },
+  {
+    "concept_id": "sigctrl.sf.wavelets",
+    "source": "authored/sigctrl.sf.wavelets.md"
+  },
+  {
+    "concept_id": "sigctrl.sf.multirate",
+    "source": "authored/sigctrl.sf.multirate.md"
+  },
+  {
+    "concept_id": "sigctrl.cc.feedback_sensitivity",
+    "source": "authored/sigctrl.cc.feedback_sensitivity.md"
+  },
+  {
+    "concept_id": "sigctrl.cc.steady_state_error",
+    "source": "authored/sigctrl.cc.steady_state_error.md"
+  },
+  {
+    "concept_id": "sigctrl.cc.routh_hurwitz",
+    "source": "authored/sigctrl.cc.routh_hurwitz.md"
+  },
+  {
+    "concept_id": "sigctrl.cc.root_locus",
+    "source": "authored/sigctrl.cc.root_locus.md"
+  },
+  {
+    "concept_id": "sigctrl.cc.bode_plots",
+    "source": "authored/sigctrl.cc.bode_plots.md"
+  },
+  {
+    "concept_id": "sigctrl.cc.nyquist_stability",
+    "source": "authored/sigctrl.cc.nyquist_stability.md"
+  },
+  {
+    "concept_id": "sigctrl.cc.gain_phase_margins",
+    "source": "authored/sigctrl.cc.gain_phase_margins.md"
+  },
+  {
+    "concept_id": "sigctrl.cc.lead_lag",
+    "source": "authored/sigctrl.cc.lead_lag.md"
+  },
+  {
+    "concept_id": "sigctrl.cc.pid_control",
+    "source": "authored/sigctrl.cc.pid_control.md"
+  },
+  {
+    "concept_id": "sigctrl.cc.delay_nonmin",
+    "source": "authored/sigctrl.cc.delay_nonmin.md"
+  },
+  {
+    "concept_id": "sigctrl.ss.realizations",
+    "source": "authored/sigctrl.ss.realizations.md"
+  },
+  {
+    "concept_id": "sigctrl.ss.similarity_canonical",
+    "source": "authored/sigctrl.ss.similarity_canonical.md"
+  },
+  {
+    "concept_id": "sigctrl.ss.controllability",
+    "source": "authored/sigctrl.ss.controllability.md"
+  },
+  {
+    "concept_id": "sigctrl.ss.observability",
+    "source": "authored/sigctrl.ss.observability.md"
+  },
+  {
+    "concept_id": "sigctrl.ss.kalman_decomp",
+    "source": "authored/sigctrl.ss.kalman_decomp.md"
+  },
+  {
+    "concept_id": "sigctrl.ss.pole_placement",
+    "source": "authored/sigctrl.ss.pole_placement.md"
+  },
+  {
+    "concept_id": "sigctrl.ss.luenberger_observer",
+    "source": "authored/sigctrl.ss.luenberger_observer.md"
+  },
+  {
+    "concept_id": "sigctrl.ss.separation_principle",
+    "source": "authored/sigctrl.ss.separation_principle.md"
+  },
+  {
+    "concept_id": "sigctrl.ss.lyapunov_control",
+    "source": "authored/sigctrl.ss.lyapunov_control.md"
+  },
+  {
+    "concept_id": "sigctrl.ss.kalman_hinf",
+    "source": "authored/sigctrl.ss.kalman_hinf.md"
+  },
+  {
+    "concept_id": "or.net.min_cost_flow",
+    "source": "authored/or.net.min_cost_flow.md"
+  },
+  {
+    "concept_id": "or.net.network_simplex",
+    "source": "authored/or.net.network_simplex.md"
+  },
+  {
+    "concept_id": "or.net.transportation_assign",
+    "source": "authored/or.net.transportation_assign.md"
+  },
+  {
+    "concept_id": "or.net.multicommodity",
+    "source": "authored/or.net.multicommodity.md"
+  },
+  {
+    "concept_id": "or.net.cpm_scheduling",
+    "source": "authored/or.net.cpm_scheduling.md"
+  },
+  {
+    "concept_id": "or.net.pert_uncertainty",
+    "source": "authored/or.net.pert_uncertainty.md"
+  },
+  {
+    "concept_id": "or.net.time_cost_crashing",
+    "source": "authored/or.net.time_cost_crashing.md"
+  },
+  {
+    "concept_id": "or.net.facility_location",
+    "source": "authored/or.net.facility_location.md"
+  },
+  {
+    "concept_id": "or.net.tsp_vrp",
+    "source": "authored/or.net.tsp_vrp.md"
+  },
+  {
+    "concept_id": "or.net.steiner_network_design",
+    "source": "authored/or.net.steiner_network_design.md"
+  },
+  {
+    "concept_id": "or.inv.eoq",
+    "source": "authored/or.inv.eoq.md"
+  },
+  {
+    "concept_id": "or.inv.eoq_discounts",
+    "source": "authored/or.inv.eoq_discounts.md"
+  },
+  {
+    "concept_id": "or.inv.wagner_whitin",
+    "source": "authored/or.inv.wagner_whitin.md"
+  },
+  {
+    "concept_id": "or.inv.newsvendor",
+    "source": "authored/or.inv.newsvendor.md"
+  },
+  {
+    "concept_id": "or.inv.base_stock",
+    "source": "authored/or.inv.base_stock.md"
+  },
+  {
+    "concept_id": "or.inv.s_s_policy",
+    "source": "authored/or.inv.s_s_policy.md"
+  },
+  {
+    "concept_id": "or.inv.qr_safety_stock",
+    "source": "authored/or.inv.qr_safety_stock.md"
+  },
+  {
+    "concept_id": "or.inv.risk_pooling",
+    "source": "authored/or.inv.risk_pooling.md"
+  },
+  {
+    "concept_id": "or.inv.multi_echelon",
+    "source": "authored/or.inv.multi_echelon.md"
+  },
+  {
+    "concept_id": "or.inv.bullwhip",
+    "source": "authored/or.inv.bullwhip.md"
+  },
+  {
+    "concept_id": "or.q.kendall_little",
+    "source": "authored/or.q.kendall_little.md"
+  },
+  {
+    "concept_id": "or.q.mm1",
+    "source": "authored/or.q.mm1.md"
+  },
+  {
+    "concept_id": "or.q.mmc",
+    "source": "authored/or.q.mmc.md"
+  },
+  {
+    "concept_id": "or.q.finite_erlang_b",
+    "source": "authored/or.q.finite_erlang_b.md"
+  },
+  {
+    "concept_id": "or.q.mg1_pk",
+    "source": "authored/or.q.mg1_pk.md"
+  },
+  {
+    "concept_id": "or.q.priority_queues",
+    "source": "authored/or.q.priority_queues.md"
+  },
+  {
+    "concept_id": "or.q.burke_tandem",
+    "source": "authored/or.q.burke_tandem.md"
+  },
+  {
+    "concept_id": "or.q.jackson_open",
+    "source": "authored/or.q.jackson_open.md"
+  },
+  {
+    "concept_id": "or.q.closed_gordon_newell",
+    "source": "authored/or.q.closed_gordon_newell.md"
+  },
+  {
+    "concept_id": "or.q.kingman_heavy_traffic",
+    "source": "authored/or.q.kingman_heavy_traffic.md"
+  },
+  {
+    "concept_id": "or.mdp.finite_dp",
+    "source": "authored/or.mdp.finite_dp.md"
+  },
+  {
+    "concept_id": "or.mdp.discounted_mdp",
+    "source": "authored/or.mdp.discounted_mdp.md"
+  },
+  {
+    "concept_id": "or.mdp.value_iteration",
+    "source": "authored/or.mdp.value_iteration.md"
+  },
+  {
+    "concept_id": "or.mdp.policy_iteration",
+    "source": "authored/or.mdp.policy_iteration.md"
+  },
+  {
+    "concept_id": "or.mdp.lp_mdp",
+    "source": "authored/or.mdp.lp_mdp.md"
+  },
+  {
+    "concept_id": "or.mdp.average_reward",
+    "source": "authored/or.mdp.average_reward.md"
+  },
+  {
+    "concept_id": "or.mdp.optimal_stopping",
+    "source": "authored/or.mdp.optimal_stopping.md"
+  },
+  {
+    "concept_id": "or.mdp.multi_armed_bandits",
+    "source": "authored/or.mdp.multi_armed_bandits.md"
+  },
+  {
+    "concept_id": "or.mdp.gittins_ucb",
+    "source": "authored/or.mdp.gittins_ucb.md"
+  },
+  {
+    "concept_id": "or.mdp.approximate_dp",
+    "source": "authored/or.mdp.approximate_dp.md"
+  },
+  {
+    "concept_id": "or.rel.coherent_systems",
+    "source": "authored/or.rel.coherent_systems.md"
+  },
+  {
+    "concept_id": "or.rel.k_out_of_n",
+    "source": "authored/or.rel.k_out_of_n.md"
+  },
+  {
+    "concept_id": "or.rel.birnbaum_importance",
+    "source": "authored/or.rel.birnbaum_importance.md"
+  },
+  {
+    "concept_id": "or.rel.renewal_reward",
+    "source": "authored/or.rel.renewal_reward.md"
+  },
+  {
+    "concept_id": "or.rel.block_maintenance",
+    "source": "authored/or.rel.block_maintenance.md"
+  },
+  {
+    "concept_id": "or.rel.des_architecture",
+    "source": "authored/or.rel.des_architecture.md"
+  },
+  {
+    "concept_id": "or.rel.inverse_transform",
+    "source": "authored/or.rel.inverse_transform.md"
+  },
+  {
+    "concept_id": "or.rel.crn_antithetic",
+    "source": "authored/or.rel.crn_antithetic.md"
+  },
+  {
+    "concept_id": "or.rel.control_stratified",
+    "source": "authored/or.rel.control_stratified.md"
+  },
+  {
+    "concept_id": "or.rel.steady_state_sim",
+    "source": "authored/or.rel.steady_state_sim.md"
+  },
+  {
+    "concept_id": "dsa.ds.amortized_aggregate",
+    "source": "authored/dsa.ds.amortized_aggregate.md"
+  },
+  {
+    "concept_id": "dsa.ds.potential_method",
+    "source": "authored/dsa.ds.potential_method.md"
+  },
+  {
+    "concept_id": "dsa.ds.dynamic_arrays",
+    "source": "authored/dsa.ds.dynamic_arrays.md"
+  },
+  {
+    "concept_id": "dsa.ds.deque_circular",
+    "source": "authored/dsa.ds.deque_circular.md"
+  },
+  {
+    "concept_id": "dsa.ds.skip_lists",
+    "source": "authored/dsa.ds.skip_lists.md"
+  },
+  {
+    "concept_id": "dsa.ds.treaps",
+    "source": "authored/dsa.ds.treaps.md"
+  },
+  {
+    "concept_id": "dsa.ds.avl_rotations",
+    "source": "authored/dsa.ds.avl_rotations.md"
+  },
+  {
+    "concept_id": "dsa.ds.red_black_trees",
+    "source": "authored/dsa.ds.red_black_trees.md"
+  },
+  {
+    "concept_id": "dsa.ds.order_statistic_trees",
+    "source": "authored/dsa.ds.order_statistic_trees.md"
+  },
+  {
+    "concept_id": "dsa.ds.interval_trees",
+    "source": "authored/dsa.ds.interval_trees.md"
+  },
+  {
+    "concept_id": "dsa.ds.b_trees",
+    "source": "authored/dsa.ds.b_trees.md"
+  },
+  {
+    "concept_id": "dsa.ds.b_plus_trees",
+    "source": "authored/dsa.ds.b_plus_trees.md"
+  },
+  {
+    "concept_id": "dsa.ds.splay_trees",
+    "source": "authored/dsa.ds.splay_trees.md"
+  },
+  {
+    "concept_id": "dsa.ds.d_ary_heaps",
+    "source": "authored/dsa.ds.d_ary_heaps.md"
+  },
+  {
+    "concept_id": "dsa.ds.binomial_heaps",
+    "source": "authored/dsa.ds.binomial_heaps.md"
+  },
+  {
+    "concept_id": "dsa.ds.fibonacci_heaps",
+    "source": "authored/dsa.ds.fibonacci_heaps.md"
+  },
+  {
+    "concept_id": "dsa.ds.pairing_heaps",
+    "source": "authored/dsa.ds.pairing_heaps.md"
+  },
+  {
+    "concept_id": "dsa.ds.dsu_ackermann",
+    "source": "authored/dsa.ds.dsu_ackermann.md"
+  },
+  {
+    "concept_id": "dsa.ds.dsu_rollback",
+    "source": "authored/dsa.ds.dsu_rollback.md"
+  },
+  {
+    "concept_id": "dsa.ds.link_cut_trees",
+    "source": "authored/dsa.ds.link_cut_trees.md"
+  },
+  {
+    "concept_id": "dsa.hp.universal_hashing",
+    "source": "authored/dsa.hp.universal_hashing.md"
+  },
+  {
+    "concept_id": "dsa.hp.k_independent",
+    "source": "authored/dsa.hp.k_independent.md"
+  },
+  {
+    "concept_id": "dsa.hp.perfect_hashing",
+    "source": "authored/dsa.hp.perfect_hashing.md"
+  },
+  {
+    "concept_id": "dsa.hp.open_addressing",
+    "source": "authored/dsa.hp.open_addressing.md"
+  },
+  {
+    "concept_id": "dsa.hp.robin_hood",
+    "source": "authored/dsa.hp.robin_hood.md"
+  },
+  {
+    "concept_id": "dsa.hp.cuckoo_hashing",
+    "source": "authored/dsa.hp.cuckoo_hashing.md"
+  },
+  {
+    "concept_id": "dsa.hp.consistent_hashing",
+    "source": "authored/dsa.hp.consistent_hashing.md"
+  },
+  {
+    "concept_id": "dsa.hp.bloom_filters",
+    "source": "authored/dsa.hp.bloom_filters.md"
+  },
+  {
+    "concept_id": "dsa.hp.counting_cuckoo_filter",
+    "source": "authored/dsa.hp.counting_cuckoo_filter.md"
+  },
+  {
+    "concept_id": "dsa.hp.count_min_sketch",
+    "source": "authored/dsa.hp.count_min_sketch.md"
+  },
+  {
+    "concept_id": "dsa.hp.count_sketch",
+    "source": "authored/dsa.hp.count_sketch.md"
+  },
+  {
+    "concept_id": "dsa.hp.flajolet_martin",
+    "source": "authored/dsa.hp.flajolet_martin.md"
+  },
+  {
+    "concept_id": "dsa.hp.hyperloglog",
+    "source": "authored/dsa.hp.hyperloglog.md"
+  },
+  {
+    "concept_id": "dsa.hp.minhash",
+    "source": "authored/dsa.hp.minhash.md"
+  },
+  {
+    "concept_id": "dsa.hp.lsh",
+    "source": "authored/dsa.hp.lsh.md"
+  },
+  {
+    "concept_id": "dsa.rs.prefix_sums",
+    "source": "authored/dsa.rs.prefix_sums.md"
+  },
+  {
+    "concept_id": "dsa.rs.fenwick_bit",
+    "source": "authored/dsa.rs.fenwick_bit.md"
+  },
+  {
+    "concept_id": "dsa.rs.fenwick_2d",
+    "source": "authored/dsa.rs.fenwick_2d.md"
+  },
+  {
+    "concept_id": "dsa.rs.segment_tree",
+    "source": "authored/dsa.rs.segment_tree.md"
+  },
+  {
+    "concept_id": "dsa.rs.lazy_propagation",
+    "source": "authored/dsa.rs.lazy_propagation.md"
+  },
+  {
+    "concept_id": "dsa.rs.segment_beats",
+    "source": "authored/dsa.rs.segment_beats.md"
+  },
+  {
+    "concept_id": "dsa.rs.sparse_table",
+    "source": "authored/dsa.rs.sparse_table.md"
+  },
+  {
+    "concept_id": "dsa.rs.cartesian_rmq",
+    "source": "authored/dsa.rs.cartesian_rmq.md"
+  },
+  {
+    "concept_id": "dsa.rs.sqrt_decomp",
+    "source": "authored/dsa.rs.sqrt_decomp.md"
+  },
+  {
+    "concept_id": "dsa.rs.persistent_segtree",
+    "source": "authored/dsa.rs.persistent_segtree.md"
+  },
+  {
+    "concept_id": "dsa.rs.wavelet_trees",
+    "source": "authored/dsa.rs.wavelet_trees.md"
+  },
+  {
+    "concept_id": "dsa.rs.kd_trees",
+    "source": "authored/dsa.rs.kd_trees.md"
+  },
+  {
+    "concept_id": "dsa.rs.quadtrees_octrees",
+    "source": "authored/dsa.rs.quadtrees_octrees.md"
+  },
+  {
+    "concept_id": "dsa.rs.range_trees",
+    "source": "authored/dsa.rs.range_trees.md"
+  },
+  {
+    "concept_id": "dsa.rs.r_trees",
+    "source": "authored/dsa.rs.r_trees.md"
+  },
+  {
+    "concept_id": "dsa.rs.euler_tour_trees",
+    "source": "authored/dsa.rs.euler_tour_trees.md"
+  },
+  {
+    "concept_id": "dsa.rs.binary_lifting",
+    "source": "authored/dsa.rs.binary_lifting.md"
+  },
+  {
+    "concept_id": "dsa.str.tries",
+    "source": "authored/dsa.str.tries.md"
+  },
+  {
+    "concept_id": "dsa.str.kmp_prefix",
+    "source": "authored/dsa.str.kmp_prefix.md"
+  },
+  {
+    "concept_id": "dsa.str.z_algorithm",
+    "source": "authored/dsa.str.z_algorithm.md"
+  },
+  {
+    "concept_id": "dsa.str.rabin_karp",
+    "source": "authored/dsa.str.rabin_karp.md"
+  },
+  {
+    "concept_id": "dsa.str.boyer_moore",
+    "source": "authored/dsa.str.boyer_moore.md"
+  },
+  {
+    "concept_id": "dsa.str.aho_corasick",
+    "source": "authored/dsa.str.aho_corasick.md"
+  },
+  {
+    "concept_id": "dsa.str.manacher",
+    "source": "authored/dsa.str.manacher.md"
+  },
+  {
+    "concept_id": "dsa.str.suffix_array",
+    "source": "authored/dsa.str.suffix_array.md"
+  },
+  {
+    "concept_id": "dsa.str.sa_is",
+    "source": "authored/dsa.str.sa_is.md"
+  },
+  {
+    "concept_id": "dsa.str.lcp_kasai",
+    "source": "authored/dsa.str.lcp_kasai.md"
+  },
+  {
+    "concept_id": "dsa.str.suffix_trees",
+    "source": "authored/dsa.str.suffix_trees.md"
+  },
+  {
+    "concept_id": "dsa.str.suffix_automaton",
+    "source": "authored/dsa.str.suffix_automaton.md"
+  },
+  {
+    "concept_id": "dsa.str.bwt",
+    "source": "authored/dsa.str.bwt.md"
+  },
+  {
+    "concept_id": "dsa.str.fm_index",
+    "source": "authored/dsa.str.fm_index.md"
+  },
+  {
+    "concept_id": "dsa.str.edit_distance_dp",
+    "source": "authored/dsa.str.edit_distance_dp.md"
+  },
+  {
+    "concept_id": "dsa.str.lyndon_duval",
+    "source": "authored/dsa.str.lyndon_duval.md"
+  },
+  {
+    "concept_id": "dsa.str.bitap_approx",
+    "source": "authored/dsa.str.bitap_approx.md"
+  },
+  {
+    "concept_id": "dsa.gf.bellman_ford",
+    "source": "authored/dsa.gf.bellman_ford.md"
+  },
+  {
+    "concept_id": "dsa.gf.floyd_warshall",
+    "source": "authored/dsa.gf.floyd_warshall.md"
+  },
+  {
+    "concept_id": "dsa.gf.johnson_apsp",
+    "source": "authored/dsa.gf.johnson_apsp.md"
+  },
+  {
+    "concept_id": "dsa.gf.topo_dag_dp",
+    "source": "authored/dsa.gf.topo_dag_dp.md"
+  },
+  {
+    "concept_id": "dsa.gf.tarjan_scc",
+    "source": "authored/dsa.gf.tarjan_scc.md"
+  },
+  {
+    "concept_id": "dsa.gf.bridges_articulation",
+    "source": "authored/dsa.gf.bridges_articulation.md"
+  },
+  {
+    "concept_id": "dsa.gf.two_sat",
+    "source": "authored/dsa.gf.two_sat.md"
+  },
+  {
+    "concept_id": "dsa.gf.mst_boruvka",
+    "source": "authored/dsa.gf.mst_boruvka.md"
+  },
+  {
+    "concept_id": "dsa.gf.ford_fulkerson",
+    "source": "authored/dsa.gf.ford_fulkerson.md"
+  },
+  {
+    "concept_id": "dsa.gf.edmonds_karp",
+    "source": "authored/dsa.gf.edmonds_karp.md"
+  },
+  {
+    "concept_id": "dsa.gf.dinic_flow",
+    "source": "authored/dsa.gf.dinic_flow.md"
+  },
+  {
+    "concept_id": "dsa.gf.push_relabel",
+    "source": "authored/dsa.gf.push_relabel.md"
+  },
+  {
+    "concept_id": "dsa.gf.min_cost_max_flow",
+    "source": "authored/dsa.gf.min_cost_max_flow.md"
+  },
+  {
+    "concept_id": "dsa.gf.hopcroft_karp",
+    "source": "authored/dsa.gf.hopcroft_karp.md"
+  },
+  {
+    "concept_id": "dsa.gf.hungarian_matching",
+    "source": "authored/dsa.gf.hungarian_matching.md"
+  },
+  {
+    "concept_id": "dsa.gf.blossom_edmonds",
+    "source": "authored/dsa.gf.blossom_edmonds.md"
+  },
+  {
+    "concept_id": "dsa.gf.eulerian_hierholzer",
+    "source": "authored/dsa.gf.eulerian_hierholzer.md"
+  },
+  {
+    "concept_id": "dsa.gf.spfa_dial",
+    "source": "authored/dsa.gf.spfa_dial.md"
+  },
+  {
+    "concept_id": "dsa.ga.orientation_predicates",
+    "source": "authored/dsa.ga.orientation_predicates.md"
+  },
+  {
+    "concept_id": "dsa.ga.convex_hull",
+    "source": "authored/dsa.ga.convex_hull.md"
+  },
+  {
+    "concept_id": "dsa.ga.rotating_calipers",
+    "source": "authored/dsa.ga.rotating_calipers.md"
+  },
+  {
+    "concept_id": "dsa.ga.sweep_line",
+    "source": "authored/dsa.ga.sweep_line.md"
+  },
+  {
+    "concept_id": "dsa.ga.closest_pair",
+    "source": "authored/dsa.ga.closest_pair.md"
+  },
+  {
+    "concept_id": "dsa.ga.point_in_polygon",
+    "source": "authored/dsa.ga.point_in_polygon.md"
+  },
+  {
+    "concept_id": "dsa.ga.half_plane_inter",
+    "source": "authored/dsa.ga.half_plane_inter.md"
+  },
+  {
+    "concept_id": "dsa.ga.voronoi_delaunay",
+    "source": "authored/dsa.ga.voronoi_delaunay.md"
+  },
+  {
+    "concept_id": "dsa.ga.fft_poly_mult",
+    "source": "authored/dsa.ga.fft_poly_mult.md"
+  },
+  {
+    "concept_id": "dsa.ga.randomized_algs",
+    "source": "authored/dsa.ga.randomized_algs.md"
+  },
+  {
+    "concept_id": "dsa.ga.karger_min_cut",
+    "source": "authored/dsa.ga.karger_min_cut.md"
+  },
+  {
+    "concept_id": "dsa.ga.approx_vertex_cover",
+    "source": "authored/dsa.ga.approx_vertex_cover.md"
+  },
+  {
+    "concept_id": "dsa.ga.greedy_set_cover",
+    "source": "authored/dsa.ga.greedy_set_cover.md"
+  },
+  {
+    "concept_id": "dsa.ga.online_competitive",
+    "source": "authored/dsa.ga.online_competitive.md"
+  },
+  {
+    "concept_id": "dsa.ga.streaming_reservoir",
+    "source": "authored/dsa.ga.streaming_reservoir.md"
+  },
+  {
+    "concept_id": "dsa.ga.cache_oblivious",
+    "source": "authored/dsa.ga.cache_oblivious.md"
+  },
+  {
+    "concept_id": "dsa.ga.parallel_work_span",
+    "source": "authored/dsa.ga.parallel_work_span.md"
+  },
+  {
+    "concept_id": "dsa.ga.bitmask_meet_middle",
+    "source": "authored/dsa.ga.bitmask_meet_middle.md"
+  },
+  {
+    "concept_id": "mathphys.symp.symplectic_manifolds",
+    "source": "authored/mathphys.symp.symplectic_manifolds.md"
+  },
+  {
+    "concept_id": "mathphys.symp.darboux_theorem",
+    "source": "authored/mathphys.symp.darboux_theorem.md"
+  },
+  {
+    "concept_id": "mathphys.symp.hamiltonian_vf",
+    "source": "authored/mathphys.symp.hamiltonian_vf.md"
+  },
+  {
+    "concept_id": "mathphys.symp.poisson_brackets",
+    "source": "authored/mathphys.symp.poisson_brackets.md"
+  },
+  {
+    "concept_id": "mathphys.symp.canonical_transforms",
+    "source": "authored/mathphys.symp.canonical_transforms.md"
+  },
+  {
+    "concept_id": "mathphys.symp.lagrangian_submanifolds",
+    "source": "authored/mathphys.symp.lagrangian_submanifolds.md"
+  },
+  {
+    "concept_id": "mathphys.symp.liouville_integrability",
+    "source": "authored/mathphys.symp.liouville_integrability.md"
+  },
+  {
+    "concept_id": "mathphys.symp.action_angle",
+    "source": "authored/mathphys.symp.action_angle.md"
+  },
+  {
+    "concept_id": "mathphys.symp.momentum_maps",
+    "source": "authored/mathphys.symp.momentum_maps.md"
+  },
+  {
+    "concept_id": "mathphys.symp.marsden_weinstein",
+    "source": "authored/mathphys.symp.marsden_weinstein.md"
+  },
+  {
+    "concept_id": "mathphys.qs.hilbert_axioms",
+    "source": "authored/mathphys.qs.hilbert_axioms.md"
+  },
+  {
+    "concept_id": "mathphys.qs.stone_unitary",
+    "source": "authored/mathphys.qs.stone_unitary.md"
+  },
+  {
+    "concept_id": "mathphys.qs.deficiency_indices",
+    "source": "authored/mathphys.qs.deficiency_indices.md"
+  },
+  {
+    "concept_id": "mathphys.qs.kato_rellich",
+    "source": "authored/mathphys.qs.kato_rellich.md"
+  },
+  {
+    "concept_id": "mathphys.qs.schrodinger_spectrum",
+    "source": "authored/mathphys.qs.schrodinger_spectrum.md"
+  },
+  {
+    "concept_id": "mathphys.qs.minmax_courant",
+    "source": "authored/mathphys.qs.minmax_courant.md"
+  },
+  {
+    "concept_id": "mathphys.qs.quadratic_forms",
+    "source": "authored/mathphys.qs.quadratic_forms.md"
+  },
+  {
+    "concept_id": "mathphys.qs.moller_scattering",
+    "source": "authored/mathphys.qs.moller_scattering.md"
+  },
+  {
+    "concept_id": "mathphys.qs.wiener_feynman_kac",
+    "source": "authored/mathphys.qs.wiener_feynman_kac.md"
+  },
+  {
+    "concept_id": "mathphys.qs.path_integrals",
+    "source": "authored/mathphys.qs.path_integrals.md"
+  },
+  {
+    "concept_id": "mathphys.sym.wigner_theorem",
+    "source": "authored/mathphys.sym.wigner_theorem.md"
+  },
+  {
+    "concept_id": "mathphys.sym.projective_reps",
+    "source": "authored/mathphys.sym.projective_reps.md"
+  },
+  {
+    "concept_id": "mathphys.sym.su2_so3_spinors",
+    "source": "authored/mathphys.sym.su2_so3_spinors.md"
+  },
+  {
+    "concept_id": "mathphys.sym.wigner_eckart",
+    "source": "authored/mathphys.sym.wigner_eckart.md"
+  },
+  {
+    "concept_id": "mathphys.sym.lorentz_group",
+    "source": "authored/mathphys.sym.lorentz_group.md"
+  },
+  {
+    "concept_id": "mathphys.sym.poincare_algebra",
+    "source": "authored/mathphys.sym.poincare_algebra.md"
+  },
+  {
+    "concept_id": "mathphys.sym.wigner_classification",
+    "source": "authored/mathphys.sym.wigner_classification.md"
+  },
+  {
+    "concept_id": "mathphys.sym.clifford_algebras",
+    "source": "authored/mathphys.sym.clifford_algebras.md"
+  },
+  {
+    "concept_id": "mathphys.sym.dirac_equation",
+    "source": "authored/mathphys.sym.dirac_equation.md"
+  },
+  {
+    "concept_id": "mathphys.sym.cpt_discrete",
+    "source": "authored/mathphys.sym.cpt_discrete.md"
+  },
+  {
+    "concept_id": "mathphys.sm.lattice_gibbs",
+    "source": "authored/mathphys.sm.lattice_gibbs.md"
+  },
+  {
+    "concept_id": "mathphys.sm.dlr_equations",
+    "source": "authored/mathphys.sm.dlr_equations.md"
+  },
+  {
+    "concept_id": "mathphys.sm.thermodynamic_limit",
+    "source": "authored/mathphys.sm.thermodynamic_limit.md"
+  },
+  {
+    "concept_id": "mathphys.sm.transfer_matrix",
+    "source": "authored/mathphys.sm.transfer_matrix.md"
+  },
+  {
+    "concept_id": "mathphys.sm.peierls_argument",
+    "source": "authored/mathphys.sm.peierls_argument.md"
+  },
+  {
+    "concept_id": "mathphys.sm.high_temp_cluster",
+    "source": "authored/mathphys.sm.high_temp_cluster.md"
+  },
+  {
+    "concept_id": "mathphys.sm.griffiths_fkg",
+    "source": "authored/mathphys.sm.griffiths_fkg.md"
+  },
+  {
+    "concept_id": "mathphys.sm.lee_yang",
+    "source": "authored/mathphys.sm.lee_yang.md"
+  },
+  {
+    "concept_id": "mathphys.sm.block_spin_rg",
+    "source": "authored/mathphys.sm.block_spin_rg.md"
+  },
+  {
+    "concept_id": "mathphys.sm.rg_universality",
+    "source": "authored/mathphys.sm.rg_universality.md"
+  },
+  {
+    "concept_id": "mathphys.rg.lorentzian_causal",
+    "source": "authored/mathphys.rg.lorentzian_causal.md"
+  },
+  {
+    "concept_id": "mathphys.rg.timelike_geodesics",
+    "source": "authored/mathphys.rg.timelike_geodesics.md"
+  },
+  {
+    "concept_id": "mathphys.rg.einstein_equations",
+    "source": "authored/mathphys.rg.einstein_equations.md"
+  },
+  {
+    "concept_id": "mathphys.rg.schwarzschild",
+    "source": "authored/mathphys.rg.schwarzschild.md"
+  },
+  {
+    "concept_id": "mathphys.rg.kerr_black_holes",
+    "source": "authored/mathphys.rg.kerr_black_holes.md"
+  },
+  {
+    "concept_id": "mathphys.rg.energy_singularities",
+    "source": "authored/mathphys.rg.energy_singularities.md"
+  },
+  {
+    "concept_id": "mathphys.rg.gauge_bundles",
+    "source": "authored/mathphys.rg.gauge_bundles.md"
+  },
+  {
+    "concept_id": "mathphys.rg.yang_mills",
+    "source": "authored/mathphys.rg.yang_mills.md"
+  },
+  {
+    "concept_id": "mathphys.rg.instantons_selfdual",
+    "source": "authored/mathphys.rg.instantons_selfdual.md"
+  },
+  {
+    "concept_id": "mathphys.rg.topological_charges",
+    "source": "authored/mathphys.rg.topological_charges.md"
   }
 ]

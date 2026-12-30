@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Swap cash flows and valuation assumptions",
+    "section": "Interest rate swaps and par swap rates: definition and assumptions",
+    "subgoals": [
+      "Define the fixed leg and floating leg of a plain vanilla interest rate swap on notional N",
+      "Write the value to the fixed-rate payer as floating leg minus fixed leg using discount factors",
+      "State the single-curve, no-default and no-embedded-option assumptions"
+    ]
+  },
+  {
+    "label": "Par swap rate derivation",
+    "section": "Interest rate swaps and par swap rates: derivation and core formulas",
+    "subgoals": [
+      "Explain why the floating-rate coupon stream has value N minus N times the final discount factor",
+      "Set the fixed-rate payer value to zero and solve for the par swap rate",
+      "Check that a one-period swap par rate reduces to the corresponding spot or forward rate"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Interest rate swaps and par swap rates: worked example and boundary cases",
+    "subgoals": [
+      "Compute two-year discount factors from spot rates and obtain the par swap rate",
+      "Value an off-market swap at inception from its fixed rate and discount factors",
+      "Check the flat-curve boundary where the par swap rate equals the common spot rate"
+    ]
+  }
+]

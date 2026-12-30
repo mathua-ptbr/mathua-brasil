@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Mutual inductance and induced secondary EMF",
+    "section": "Mutual inductance and induced secondary EMF",
+    "subgoals": [
+      "Compute mutual inductance M = k sqrt(L_1 L_2) from self-inductances and coupling coefficient",
+      "Evaluate induced secondary EMF E_2 = -M dI_1/dt for a ramping primary current",
+      "Apply Neumann reciprocity M_12 = M_21 and energy-positivity bound k <= 1"
+    ]
+  },
+  {
+    "label": "Ideal transformer voltage and current ratios",
+    "section": "Ideal transformer voltage and current ratios",
+    "subgoals": [
+      "Calculate secondary voltage V_2 = (N_2/N_1) V_1 for step-up and step-down transformers",
+      "Compute primary and secondary currents using ideal power conservation V_1 I_1 = V_2 I_2",
+      "Explain why transformers require time-varying AC and cannot transform steady DC"
+    ]
+  },
+  {
+    "label": "Impedance reflection across an ideal transformer",
+    "section": "Impedance reflection across an ideal transformer",
+    "subgoals": [
+      "Compute reflected primary input impedance Z_in = (N_1/N_2)^2 Z_L",
+      "Select a turns ratio to match a load impedance to a source impedance",
+      "Verify reflected impedance directly from primary voltage-to-current ratio"
+    ]
+  }
+]

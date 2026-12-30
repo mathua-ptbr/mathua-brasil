@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Phase margin from crossover frequency",
+    "section": "Phase margin from crossover frequency",
+    "subgoals": [
+      "Evaluate 90 minus arctangent(omega_c/a) for an integrator-plus-pole loop",
+      "Identify the 45 degree phase margin when crossover equals the pole",
+      "Explain how crossover frequency relative to plant poles changes phase margin"
+    ]
+  },
+  {
+    "label": "Gain margin from phase crossover magnitude",
+    "section": "Gain margin from phase crossover magnitude",
+    "subgoals": [
+      "Compute minus 20 log10 of a linear magnitude at phase crossover",
+      "Convert a 25 percent magnitude to positive decibels of gain margin",
+      "Recognize zero dB gain margin at magnitude one"
+    ]
+  },
+  {
+    "label": "Delay margin and phase robustness",
+    "section": "Delay margin and phase robustness",
+    "subgoals": [
+      "Convert phase margin from degrees to radians",
+      "Divide phase margin in radians by gain crossover frequency",
+      "Explain why higher crossover shortens allowable delay"
+    ]
+  }
+]

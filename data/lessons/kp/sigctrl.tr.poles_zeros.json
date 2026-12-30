@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Geometric distance to real poles and zeros",
+    "section": "Geometric distance to real poles and zeros",
+    "subgoals": [
+      "Compute a first-order low-pass magnitude from pole distance",
+      "Compare DC and corner-frequency gain of a real pole",
+      "State the pole location corresponding to a given corner frequency"
+    ]
+  },
+  {
+    "label": "Lead network magnitude from zero and pole distances",
+    "section": "Lead network magnitude from zero and pole distances",
+    "subgoals": [
+      "Calculate numerator and denominator distances at a test frequency",
+      "Combine zero and pole distances with the gain K",
+      "Describe high-frequency gain limit of a lead network"
+    ]
+  },
+  {
+    "label": "Discrete-time magnitude on the unit circle",
+    "section": "Discrete-time magnitude on the unit circle",
+    "subgoals": [
+      "Evaluate 1/(1-r e^{-j Omega}) at Omega equal to pi",
+      "Compute the distance from the unit circle point -1 to a real pole r",
+      "Compare magnitudes at DC and Nyquist for a stable real pole"
+    ]
+  }
+]

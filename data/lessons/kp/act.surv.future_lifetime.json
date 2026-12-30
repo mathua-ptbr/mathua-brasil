@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Survival function and t-year survival probability",
+    "section": "Survival function and t-year survival probability",
+    "subgoals": [
+      "Express ${}_t p_x$ as the ratio $S(x+t)/S(x)$ with $S(x)>0$",
+      "Compute a De Moivre conditional survival probability from age and limiting age",
+      "Distinguish unconditional $S(x+t)$ from conditional survival"
+    ]
+  },
+  {
+    "label": "Deferred survival and failure probability",
+    "section": "Deferred survival and failure probability",
+    "subgoals": [
+      "Derive ${}_{t|u}q_x$ as a difference of conditional survival probabilities",
+      "Evaluate a deferred failure probability under a power survival law",
+      "Check that the deferred, early and surviving events sum to one"
+    ]
+  },
+  {
+    "label": "Complete life expectancy and survival moments",
+    "section": "Complete life expectancy and survival moments",
+    "subgoals": [
+      "Integrate ${}_t p_x$ to compute $e_x$ for a power survival law",
+      "Relate the power exponent to the location of mortality near the limiting age",
+      "Recover the De Moivre mean at exponent one"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "O-minimal axiom and one-dimensional definable sets",
+    "section": "O-minimal axiom and one-dimensional definable sets",
+    "subgoals": [
+      "Compute the number of open intervals, isolated points and boundary points of a 1D semi-algebraic definable set",
+      "Prove why an infinite discrete set such as Z cannot be definable in an o-minimal structure",
+      "Identify which expansions of (R, <) preserve or destroy o-minimality"
+    ]
+  },
+  {
+    "label": "Monotonicity theorem and cell decomposition in M^n",
+    "section": "Monotonicity theorem and cell decomposition in M^n",
+    "subgoals": [
+      "Count the 0-cells and 1-cells partitioning R induced by distinct roots of a definable polynomial or piecewise function",
+      "Determine cell counts across dimensions in a product or cylindrical cell decomposition of M^n",
+      "Apply the Monotonicity Theorem to bound the number of monotonic pieces of a definable real function"
+    ]
+  },
+  {
+    "label": "Euler characteristic, uniform finiteness and Wilkie's theorem",
+    "section": "Euler characteristic, uniform finiteness and Wilkie's theorem",
+    "subgoals": [
+      "Compute the o-minimal Euler characteristic sum (-1)^d c_d from cell counts across dimensions",
+      "Verify invariance of the Euler characteristic under finite cell refinement and definable bijections",
+      "Apply uniform finiteness to bound connected components in a definable family"
+    ]
+  }
+]

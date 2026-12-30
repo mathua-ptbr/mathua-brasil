@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Fermi-Dirac occupation probability around mu",
+    "section": "Fermi-Dirac occupation probability around mu",
+    "subgoals": [
+      "Evaluate f(E) = 1 / (exp((E - mu)/(k_B T)) + 1) at arbitrary energy and temperature",
+      "Verify f(mu) = 1/2 exactly at every positive temperature T > 0",
+      "Solve for energy E - mu given a target occupation probability f(E)"
+    ]
+  },
+  {
+    "label": "Zero-temperature Fermi wavevector and Fermi energy",
+    "section": "Zero-temperature Fermi wavevector and Fermi energy",
+    "subgoals": [
+      "Compute k_F = (3 pi^2 n)^(1/3) and E_F = (hbar^2 / (2m)) (3 pi^2 n)^(2/3) for spin-1/2 fermions",
+      "Scale Fermi energy E_F proportional to n^(2/3) / m across density or mass changes",
+      "Interpret E_F as the sharp step-function cutoff of occupied orbitals at T = 0"
+    ]
+  },
+  {
+    "label": "Fermi temperature and particle-hole symmetry",
+    "section": "Fermi temperature and particle-hole symmetry",
+    "subgoals": [
+      "Calculate Fermi temperature T_F = E_F / k_B to judge quantum degeneracy (T << T_F)",
+      "Apply particle-hole symmetry f(mu + delta) + f(mu - delta) = 1",
+      "Estimate the thermal smearing width of order k_B T around the Fermi surface"
+    ]
+  }
+]

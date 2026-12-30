@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Rational differentials, orders and canonical divisors",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Write a rational differential locally as f(t) dt",
+      "Define order and divisor of a differential",
+      "Define holomorphic differentials as those with nonnegative orders everywhere"
+    ]
+  },
+  {
+    "label": "Canonical degree, holomorphic dimension and residue theorem",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Prove canonical divisor degree equals 2g minus 2",
+      "Identify holomorphic differential space with H^0 of canonical sheaf of dimension g",
+      "Express Riemann-Roch using canonical divisor"
+    ]
+  },
+  {
+    "label": "dt on P1 pole order and nonholomorphic polynomial differential",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Compute the divisor of dt on P^1 as minus two times infinity",
+      "Invert the local coordinate at infinity to verify the pole order",
+      "Show t dt has a pole of order three at infinity"
+    ]
+  }
+]

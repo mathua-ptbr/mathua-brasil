@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Oracle machines and Turing reducibility",
+    "section": "Oracle machines and Turing reducibility",
+    "subgoals": [
+      "Test A less than or equal to T B by constructing an oracle machine that decides A with oracle B",
+      "Prove reflexivity and transitivity of Turing reducibility by composing oracle machines",
+      "Distinguish Turing reducibility from many-one reducibility using a complement-of-halting example"
+    ]
+  },
+  {
+    "label": "The Turing jump and Post's problem",
+    "section": "The Turing jump and Post's problem",
+    "subgoals": [
+      "Define the Turing jump A' and prove A <_T A' by the relativized diagonal argument",
+      "Verify that A' is r.e. in A and that the jump is monotone on degrees",
+      "State the Friedberg-Muchnik solution to Post's problem with incomparable r.e. degrees"
+    ]
+  },
+  {
+    "label": "Relative computability and the arithmetical hierarchy",
+    "section": "Relative computability and the arithmetical hierarchy",
+    "subgoals": [
+      "Relate Delta_{n+1} sets to Turing reducibility to the n-th jump and Sigma_{n+1} to r.e. in the n-th jump",
+      "Count subsets and tuples in finite models of degrees and reductions",
+      "Explain why the jump is strictly increasing and not injective on degrees"
+    ]
+  }
+]

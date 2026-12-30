@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Retrospective reserve from past premiums and benefits",
+    "section": "Retrospective reserve from past premiums and benefits",
+    "subgoals": [
+      "Form the retrospective numerator $P\\ddot a_{x:\\overline{t}|}-B A^1_{x:\\overline{t}|}$",
+      "Divide by the pure endowment factor ${}_tE_x$ to get the reserve",
+      "Compute a retrospective reserve from past premium and benefit values"
+    ]
+  },
+  {
+    "label": "t-year pure endowment factor",
+    "section": "t-year pure endowment factor",
+    "subgoals": [
+      "Write ${}_tE_x=v^t{}_t p_x$ and evaluate it under constant survival",
+      "Explain the discounting and survival roles of the two factors",
+      "Check that ${}_tE_x$ lies between zero and one"
+    ]
+  },
+  {
+    "label": "Accumulated premiums per survivor",
+    "section": "Accumulated premiums per survivor",
+    "subgoals": [
+      "Accumulate past premiums by $(1+i)^t$ and divide by survival probability",
+      "Compute accumulated premiums per survivor for given $P,i,t,{}_t p_x$",
+      "Describe how subtracting accumulated benefits yields the retrospective reserve"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Separation of variables and stationary states",
+    "section": "Separation of variables and stationary states",
+    "subgoals": [
+      "Reconstruct stationary wavefunction Psi(x,t) = psi(x) e^(-i E t / hbar) from spatial eigenfunction and energy E",
+      "Verify that energy expectation value and variance satisfy <H> = E and sigma_E = 0 in a stationary state",
+      "Extract potential V(x) or eigenvalue E by applying -hbar^2/(2m) d^2/dx^2 to a given spatial eigenfunction"
+    ]
+  },
+  {
+    "label": "Curvature, turning points and nodes",
+    "section": "Curvature, turning points and nodes",
+    "subgoals": [
+      "Compute local wavenumber k = sqrt(2m(E - V))/hbar in allowed regions and decay constant kappa = sqrt(2m(V - E))/hbar in forbidden regions",
+      "Locate classical turning points where E = V(x) and inflection points where psi''(x) = 0",
+      "Order 1D bound eigenstates by counting interior zeros (nodes)"
+    ]
+  },
+  {
+    "label": "Boundary matching and discrete energy spectra",
+    "section": "Boundary matching and discrete energy spectra",
+    "subgoals": [
+      "Apply continuity of psi and psi' across finite potential steps to match piecewise solutions",
+      "Use the lower bound E > V_min to reject unphysical trial eigenvalues immediately",
+      "Distinguish discrete bound-state energies (E < V(infinity)) from continuous scattering states (E > V(infinity))"
+    ]
+  }
+]

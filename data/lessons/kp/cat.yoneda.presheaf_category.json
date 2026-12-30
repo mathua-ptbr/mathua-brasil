@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Objects of a presheaf category",
+    "section": "Objects of a presheaf category",
+    "subgoals": [
+      "State the definition and hypotheses in objects of a presheaf category",
+      "Compute the finite count or construction in objects of a presheaf category",
+      "Test a boundary case or counterexample for objects of a presheaf category"
+    ]
+  },
+  {
+    "label": "Morphisms of presheaves",
+    "section": "Morphisms of presheaves",
+    "subgoals": [
+      "State the definition and hypotheses in morphisms of presheaves",
+      "Compute the finite count or construction in morphisms of presheaves",
+      "Test a boundary case or counterexample for morphisms of presheaves"
+    ]
+  },
+  {
+    "label": "Isomorphisms of presheaves",
+    "section": "Isomorphisms of presheaves",
+    "subgoals": [
+      "State the definition and hypotheses in isomorphisms of presheaves",
+      "Compute the finite count or construction in isomorphisms of presheaves",
+      "Test a boundary case or counterexample for isomorphisms of presheaves"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Realized loss at issue for a death at year n",
+    "section": "Realized loss at issue for a death at year n",
+    "subgoals": [
+      "Condition on death at year $n$ to write $L_0(n)=Bv^n-P(1-v^n)/d$",
+      "Evaluate a realized loss at issue for given $B,P,i,n$",
+      "Check the sign of the realized loss when $n$ is large"
+    ]
+  },
+  {
+    "label": "Expected loss at issue and premium adequacy",
+    "section": "Expected loss at issue and premium adequacy",
+    "subgoals": [
+      "Derive $\\mathrm{E}[L_0]=B A_x-P\\ddot a_x$ from the affine form",
+      "Compute expected loss when the premium differs from the net premium",
+      "Explain what zero expected loss under equivalence implies"
+    ]
+  },
+  {
+    "label": "Variance of loss at issue for whole life",
+    "section": "Variance of loss at issue for whole life",
+    "subgoals": [
+      "Write $L_0=(B+P/d)Z-P/d$ in terms of discounted death benefits",
+      "Compute $\\operatorname{Var}(L_0)=(B+P/d)^2\\operatorname{Var}(Z)$",
+      "Identify why term insurance does not use the whole-life affine formula"
+    ]
+  }
+]

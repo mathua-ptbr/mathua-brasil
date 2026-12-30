@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Assignment maps and term denotation",
+    "section": "Assignment maps and term denotation",
+    "subgoals": [
+      "Evaluate compound first-order terms recursively in a finite arithmetic or modular structure under a given assignment",
+      "Count restricted variable assignments for a formula with k free variables over a finite domain of size d",
+      "Distinguish constant interpretations fixed by a structure from variable values supplied by an assignment"
+    ]
+  },
+  {
+    "label": "Single-variable updates and quantifier semantics",
+    "section": "Single-variable updates and quantifier semantics",
+    "subgoals": [
+      "Compute the output of sequential assignment updates s[x -> a][y -> b] for both distinct and colliding variables",
+      "Count how many assignments agree with a fixed assignment outside a specified subset of variables",
+      "Explain how shadowing occurs when an inner quantifier rebinds a variable name"
+    ]
+  },
+  {
+    "label": "Coincidence on free variables and term substitution",
+    "section": "Coincidence on free variables and term substitution",
+    "subgoals": [
+      "Verify the Term Substitution Lemma by comparing direct syntactic substitution against assignment update",
+      "Count equivalence classes of assignments that agree on the free variables of a given term or formula",
+      "Apply the Coincidence Lemma to ignore irrelevant variable coordinates during evaluation"
+    ]
+  }
+]

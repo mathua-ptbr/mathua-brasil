@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Configurations, transitions and computation",
+    "section": "Configurations, transitions and computation",
+    "subgoals": [
+      "Count configurations and transition table choices for a finite Turing machine specification",
+      "Trace one transition step from a configuration using the transition function delta",
+      "Distinguish halting, accepting and looping behavior on a given input"
+    ]
+  },
+  {
+    "label": "Universal machines and simulation",
+    "section": "Universal machines and simulation",
+    "subgoals": [
+      "Encode a Turing machine transition table and input as a finite word for a universal machine",
+      "Explain step-by-step how a universal machine decodes the table and updates the simulated configuration",
+      "Count nodes of a nondeterministic computation tree from branching and depth"
+    ]
+  },
+  {
+    "label": "Decidable and recursively enumerable languages",
+    "section": "Decidable and recursively enumerable languages",
+    "subgoals": [
+      "Distinguish a decider from a recognizer and prove that L is decidable iff both L and its complement are r.e.",
+      "Use parallel simulation to decide a language from enumerators of it and its complement",
+      "Prove that the halting set is r.e. but not decidable and its complement is not r.e."
+    ]
+  }
+]

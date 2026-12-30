@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Observability matrix rank test",
+    "section": "Observability matrix rank test",
+    "subgoals": [
+      "Compute determinant of [C; CA] for a diagonal pair",
+      "Evaluate the triangular observability determinant formula",
+      "Interpret full rank as unique reconstruction of initial state"
+    ]
+  },
+  {
+    "label": "Observability Gramian and duality",
+    "section": "Observability Gramian and duality",
+    "subgoals": [
+      "Integrate scalar observability Gramian c^2/(2a)",
+      "Map observability to controllability of (A^T, C^T)",
+      "State the Lyapunov equation for the observability Gramian"
+    ]
+  },
+  {
+    "label": "Unobservable modes and hidden states",
+    "section": "Unobservable modes and hidden states",
+    "subgoals": [
+      "Identify a hidden mode when C v equals zero",
+      "Compute unobservable dimension n minus observability rank",
+      "Explain why unobservable modes do not affect the transfer function"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Maximum phase lead and center frequency",
+    "section": "Maximum phase lead and center frequency",
+    "subgoals": [
+      "Compute arcsin((p-z)/(p+z)) in degrees for a lead network",
+      "Find the center frequency sqrt(zp)",
+      "Explain the 90 degree upper limit of a single lead section"
+    ]
+  },
+  {
+    "label": "Lead compensation in the loop",
+    "section": "Lead compensation in the loop",
+    "subgoals": [
+      "Describe how lead shifts crossover and raises phase margin",
+      "State the low- and high-frequency gain limits of a lead network",
+      "Identify high-frequency noise amplification as a lead tradeoff"
+    ]
+  },
+  {
+    "label": "Lag compensator low-frequency gain",
+    "section": "Lag compensator low-frequency gain",
+    "subgoals": [
+      "Evaluate 20 log10(z/p) for a lag network with p less than z",
+      "Locate the pole closer to the origin than the zero",
+      "Explain why lag phase penalty belongs below crossover"
+    ]
+  }
+]

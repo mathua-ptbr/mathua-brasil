@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Expected aggregate claims from frequency and severity",
+    "section": "Expected aggregate claims from frequency and severity",
+    "subgoals": [
+      "Compute expected aggregate loss $n\\lambda\\theta$ for Poisson frequency and exponential severity",
+      "Scale expected loss with portfolio size $n$ and mean severity $\\theta$",
+      "Explain why independence lets expectations multiply"
+    ]
+  },
+  {
+    "label": "Variance of aggregate claims for Poisson frequency",
+    "section": "Variance of aggregate claims for Poisson frequency",
+    "subgoals": [
+      "Apply the law of total variance to obtain $2n\\lambda\\theta^2$",
+      "Separate fixed-count severity variance from frequency variance",
+      "Identify when infinite second moments invalidate the variance formula"
+    ]
+  },
+  {
+    "label": "Expected aggregate excess over a deductible",
+    "section": "Expected aggregate excess over a deductible",
+    "subgoals": [
+      "Derive $\\mathrm{E}[(X-d)_+]=\\theta e^{-d/\\theta}$ for exponential severity",
+      "Compute expected aggregate payment with a deductible",
+      "Compare the deductible reduction with the naive $\\theta-d$ calculation"
+    ]
+  }
+]

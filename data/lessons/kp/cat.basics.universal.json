@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Universal property of products",
+    "section": "Universal property of products",
+    "subgoals": [
+      "Define the objects and morphisms involved in universal property of products",
+      "Apply the stated property in universal property of products to a finite configuration",
+      "Check a boundary case or counterexample for universal property of products"
+    ]
+  },
+  {
+    "label": "Universal property of coproducts",
+    "section": "Universal property of coproducts",
+    "subgoals": [
+      "Define the objects and morphisms involved in universal property of coproducts",
+      "Apply the stated property in universal property of coproducts to a finite configuration",
+      "Check a boundary case or counterexample for universal property of coproducts"
+    ]
+  },
+  {
+    "label": "Cones and maps into products",
+    "section": "Cones and maps into products",
+    "subgoals": [
+      "Define the objects and morphisms involved in cones and maps into products",
+      "Apply the stated property in cones and maps into products to a finite configuration",
+      "Check a boundary case or counterexample for cones and maps into products"
+    ]
+  }
+]

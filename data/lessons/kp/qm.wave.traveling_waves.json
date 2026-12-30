@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Harmonic wave parameters and phase speed",
+    "section": "Harmonic wave parameters and phase speed",
+    "subgoals": [
+      "Extract amplitude, wavenumber, angular frequency and propagation direction from y(x,t) = A cos(kx - wt + phi)",
+      "Compute phase speed, frequency and wavelength from v = w/k = f*lambda",
+      "Determine phase difference between two points separated in space or time"
+    ]
+  },
+  {
+    "label": "Wave speed from medium stiffness and inertia",
+    "section": "Wave speed from medium stiffness and inertia",
+    "subgoals": [
+      "Calculate string wave speed from tension T and linear mass density mu via v = sqrt(T/mu)",
+      "Determine how tension or density changes scale the wave speed and wavelength",
+      "Check dimensional consistency of wave speed expressions across elastic media"
+    ]
+  },
+  {
+    "label": "Energy transport and wave power",
+    "section": "Energy transport and wave power",
+    "subgoals": [
+      "Compute time-averaged wave power P = (1/2) mu v w^2 A^2 on a taut string",
+      "Evaluate peak transverse velocity w*A and transverse acceleration w^2*A of a string element",
+      "Predict power scaling when amplitude, frequency or wave speed changes"
+    ]
+  }
+]

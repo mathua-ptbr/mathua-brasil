@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Consistency of Gibbs specifications and the DLR condition",
+    "section": "Consistency of Gibbs specifications and the DLR condition",
+    "subgoals": [
+      "Compute single-site conditional probabilities and expectations gamma_{0}(sigma_0 | eta) = tanh(beta J sum eta_y)",
+      "Verify the specification consistency identity gamma_Lambda gamma_Delta = gamma_Lambda for nested boxes",
+      "Check the DLR equilibrium identity <sigma_0> = <tanh(beta J sum sigma_y)> on concrete states"
+    ]
+  },
+  {
+    "label": "Existence by compactness and convex structure of G(gamma)",
+    "section": "Existence by compactness and convex structure of G(gamma)",
+    "subgoals": [
+      "Use compactness of S^(Z^d) and quasilocality to extract infinite-volume DLR limit points",
+      "Distinguish extremal pure phases from non-extremal convex mixtures using long-range correlations",
+      "Identify why non-compact spin spaces in d <= 2 can lack tight subsequences and fail DLR existence"
+    ]
+  },
+  {
+    "label": "Phase coexistence as non-uniqueness of DLR states",
+    "section": "Phase coexistence as non-uniqueness of DLR states",
+    "subgoals": [
+      "Compute magnetization and connected correlation of a convex combination alpha mu^+ + (1 - alpha) mu^-",
+      "Characterize first-order phase transitions by non-uniqueness |G(gamma)| > 1 under boundary variation",
+      "Count extremal Gibbs states at low temperature for Ising and q-state Potts models"
+    ]
+  }
+]

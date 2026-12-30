@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Entropy pressure and volume derivatives via Maxwell relations",
+    "section": "Entropy pressure and volume derivatives via Maxwell relations",
+    "subgoals": [
+      "Derive all four Maxwell relations from mixed second partials of U, H, F and G",
+      "Replace unmeasurable entropy derivatives (dS/dV)_T and (dS/dP)_T with P-V-T slopes",
+      "Verify sign and dimensional consistency of each Maxwell identity"
+    ]
+  },
+  {
+    "label": "Internal energy volume derivative and thermodynamic equation of state",
+    "section": "Internal energy volume derivative and thermodynamic equation of state",
+    "subgoals": [
+      "Apply (dU/dV)_T = T(dP/dT)_V - P to compute internal pressure of any fluid",
+      "Prove (dU/dV)_T = 0 for an ideal gas and (dU/dV)_T = a n^2 / V^2 for a van der Waals gas",
+      "Evaluate (dH/dP)_T = V - T(dV/dT)_P using the Gibbs Maxwell relation"
+    ]
+  },
+  {
+    "label": "Isothermal entropy change of real and ideal gases",
+    "section": "Isothermal entropy change of real and ideal gases",
+    "subgoals": [
+      "Integrate (dS/dV)_T = (dP/dT)_V to find isothermal entropy changes from equations of state",
+      "Evaluate Delta S_T = -alpha V Delta P for a compressed solid or liquid",
+      "Compute isothermal heat transfer Q_rev = T Delta S_T from measured thermal expansivity"
+    ]
+  }
+]

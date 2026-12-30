@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Secular matrix diagonalization in a degenerate subspace",
+    "section": "Secular matrix diagonalization in a degenerate subspace",
+    "subgoals": [
+      "Compute first-order energy shifts and level splittings by diagonalizing a 2x2 or 3x3 Hermitian secular matrix W",
+      "Use commuting symmetry operators [A, H_0] = [A, H'] = 0 to identify zero off-diagonal entries of W",
+      "Construct the normalized good zeroth-order eigenstates from eigenvectors of W"
+    ]
+  },
+  {
+    "label": "Hydrogen fine structure (relativistic and spin-orbit)",
+    "section": "Hydrogen fine structure (relativistic and spin-orbit)",
+    "subgoals": [
+      "Evaluate hydrogen fine-structure energy shifts E_fs(n, j) = (E_n^2 / (2 m_e c^2))(3 - 4n / (j + 1/2))",
+      "Compute the fine-structure splitting between j = l + 1/2 and j = l - 1/2 doublets in hydrogen-like ions",
+      "Verify that fine-structure shifts scale as Z^4 alpha^2 relative to ground-state Bohr energies"
+    ]
+  },
+  {
+    "label": "Linear Stark effect and weak-field Zeeman splitting",
+    "section": "Linear Stark effect and weak-field Zeeman splitting",
+    "subgoals": [
+      "Compute the linear Stark splitting +/- 3 e a_0 E_field of the hydrogen n = 2 manifold",
+      "Evaluate the Lande g-factor g_J = 1 + [j(j+1) + s(s+1) - l(l+1)] / (2 j(j+1)) for arbitrary (l, s, j)",
+      "Calculate weak-field Zeeman energy shifts delta E_Z = g_J mu_B B m_j and number of split sublevels 2j + 1"
+    ]
+  }
+]

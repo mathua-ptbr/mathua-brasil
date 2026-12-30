@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Enclosed current and Amperian line integral",
+    "section": "Enclosed current and Amperian line integral",
+    "subgoals": [
+      "Sum signed currents piercing an Amperian loop using the right-hand traversal rule",
+      "Compute magnetic circulation mu_0 I_enc independent of external currents",
+      "Identify symmetries that allow pulling B out of the closed line integral"
+    ]
+  },
+  {
+    "label": "Magnetic field inside a uniform current-carrying wire",
+    "section": "Magnetic field inside a uniform current-carrying wire",
+    "subgoals": [
+      "Calculate enclosed current I(r^2/R^2) inside a cylindrical conductor",
+      "Evaluate linear interior field growth B(r) = mu_0 I r / (2 pi R^2)",
+      "Verify continuous matching between interior and exterior magnetic fields at r = R"
+    ]
+  },
+  {
+    "label": "Magnetic field inside an ideal solenoid and toroid",
+    "section": "Magnetic field inside an ideal solenoid and toroid",
+    "subgoals": [
+      "Compute uniform solenoid field B = mu_0 n I from turn density n = N/L",
+      "Evaluate radially varying toroidal field B(r) = mu_0 N I / (2 pi r)",
+      "Check field reduction to half strength at the open ends of a long solenoid"
+    ]
+  }
+]

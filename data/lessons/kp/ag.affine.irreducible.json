@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Irreducibility and prime vanishing ideals",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define irreducible closed set through proper closed unions",
+      "Prove equivalence of irreducible X, prime I(X) and domain k[X]",
+      "Test irreducibility from a quotient ring calculation"
+    ]
+  },
+  {
+    "label": "Noetherian decomposition into components",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Use Noetherianity to terminate a descending chain of closed subsets",
+      "Identify irreducible components with minimal prime ideals",
+      "State uniqueness of components up to order"
+    ]
+  },
+  {
+    "label": "Reducible line pair and connected counterexample",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Factor x^2 minus 1 over a field of characteristic not two",
+      "Decompose the coordinate ring into k times k",
+      "Verify V(xy) is connected while its two axis components are disjoint in ideal terms"
+    ]
+  }
+]

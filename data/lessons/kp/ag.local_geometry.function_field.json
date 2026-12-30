@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Function field and transcendence degree",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define k(X) as the fraction field of the coordinate ring",
+      "Define transcendence degree of a field extension",
+      "State birational invariance of the function field"
+    ]
+  },
+  {
+    "label": "Dimension equals transcendence degree theorem",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Apply Noether normalization to prove dimension equals trdeg",
+      "Explain going-up and going-down for integral extensions",
+      "Show finite extensions of k(t) describe curves"
+    ]
+  },
+  {
+    "label": "Parabola field computation and cusp birationality",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Compute the function field of the parabola as k(x)",
+      "Verify that k(x) contains rational functions not in k[x]",
+      "Compare the cusp function field with k[t] and note non-isomorphism"
+    ]
+  }
+]

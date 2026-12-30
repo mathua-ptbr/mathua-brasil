@@ -1,0 +1,29 @@
+[
+  {
+    "label": "The Yoneda embedding and representable presheaves",
+    "section": "The Yoneda embedding and representable presheaves",
+    "subgoals": [
+      "State the definition and hypotheses in the yoneda embedding and representable presheaves",
+      "Compute the finite count or construction in the yoneda embedding and representable presheaves",
+      "Test a boundary case or counterexample for the yoneda embedding and representable presheaves"
+    ]
+  },
+  {
+    "label": "Fully faithful embedding and natural transformations",
+    "section": "Fully faithful embedding and natural transformations",
+    "subgoals": [
+      "State the definition and hypotheses in fully faithful embedding and natural transformations",
+      "Compute the finite count or construction in fully faithful embedding and natural transformations",
+      "Test a boundary case or counterexample for fully faithful embedding and natural transformations"
+    ]
+  },
+  {
+    "label": "Representable presheaves up to isomorphism",
+    "section": "Representable presheaves up to isomorphism",
+    "subgoals": [
+      "State the definition and hypotheses in representable presheaves up to isomorphism",
+      "Compute the finite count or construction in representable presheaves up to isomorphism",
+      "Test a boundary case or counterexample for representable presheaves up to isomorphism"
+    ]
+  }
+]

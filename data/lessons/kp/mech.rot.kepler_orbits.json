@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Kepler's three laws and orbital periods",
+    "section": "Kepler's three laws and orbital periods",
+    "subgoals": [
+      "Scale orbital periods using Kepler's third law T_2 / T_1 = (a_2 / a_1)^(3/2)",
+      "Compute semi-major axis a = (r_p + r_a)/2 and eccentricity (r_a - r_p)/(r_a + r_p)",
+      "Apply r_p v_p = r_a v_a from Kepler's second law to relate apsidal speeds"
+    ]
+  },
+  {
+    "label": "Vis-viva equation and orbital energy",
+    "section": "Vis-viva equation and orbital energy",
+    "subgoals": [
+      "Compute orbital speed v = sqrt(mu_G (2/r - 1/a)) at any radius on an elliptical or circular orbit",
+      "Calculate specific orbital energy E/m = -mu_G/(2a) and classify bound versus unbound orbits",
+      "Verify the virial relation K = -E and U = 2E for circular orbits"
+    ]
+  },
+  {
+    "label": "Apsidal speeds and Hohmann orbital transfers",
+    "section": "Apsidal speeds and Hohmann orbital transfers",
+    "subgoals": [
+      "Compute transfer semi-major axis a_t = (r_1 + r_2)/2 and transfer half-period for a Hohmann orbit",
+      "Calculate the delta-v burn needed to enter or circularize a Hohmann transfer ellipse",
+      "Predict speed ratio v_p / v_a = (1 + e)/(1 - e) from orbital eccentricity"
+    ]
+  }
+]

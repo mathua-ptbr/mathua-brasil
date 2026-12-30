@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Singular value decomposition of compact operators",
+    "section": "Singular value decomposition of compact operators",
+    "subgoals": [
+      "State the SVD series for a compact operator",
+      "Build f_n from Te_n and s_n from T*T",
+      "Prove orthonormality of the right and left singular vectors"
+    ]
+  },
+  {
+    "label": "Eigenvalues of T*T and singular values",
+    "section": "Eigenvalues of T*T and singular values",
+    "subgoals": [
+      "Compute singular values from eigenvalues of T*T",
+      "Express operator, Hilbert-Schmidt and nuclear norms in singular values",
+      "Use the minimax characterization of singular values"
+    ]
+  },
+  {
+    "label": "Diagonal and finite-dimensional examples",
+    "section": "Diagonal and finite-dimensional examples",
+    "subgoals": [
+      "Compute singular values of a diagonal operator",
+      "Count rank and zero singular values from a diagonal matrix",
+      "Explain why the SVD series fails to converge in norm for the identity"
+    ]
+  }
+]

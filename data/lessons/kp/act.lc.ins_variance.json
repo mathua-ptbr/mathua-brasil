@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Second moment of whole-life insurance present value",
+    "section": "Second moment of whole-life insurance present value",
+    "subgoals": [
+      "Apply the rule of moments to get $qv^2/(1-pv^2)$ for whole life",
+      "Evaluate the second moment for given $p$ and $i$",
+      "Explain why only the discount factor is squared"
+    ]
+  },
+  {
+    "label": "Variance of whole-life insurance present value",
+    "section": "Variance of whole-life insurance present value",
+    "subgoals": [
+      "Compute the variance as second moment minus mean squared",
+      "Check that the variance is nonnegative",
+      "Express the second moment as insurance at interest $i^{(2)}=(1+i)^2-1$"
+    ]
+  },
+  {
+    "label": "Variance of term insurance with benefit scaling",
+    "section": "Variance of term insurance with benefit scaling",
+    "subgoals": [
+      "Derive first and second moments for term insurance",
+      "Scale a unit variance by $B^2$ for a face amount $B$",
+      "Identify the error of squaring mortality probabilities in the second moment"
+    ]
+  }
+]

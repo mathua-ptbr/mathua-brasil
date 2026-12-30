@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition of relative entropy",
+    "section": "Definition of relative entropy",
+    "subgoals": [
+      "State the definition and hypotheses for Definition of relative entropy",
+      "Work through the derivation or bound in Definition of relative entropy",
+      "Apply Definition of relative entropy to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Gibbs' inequality and strict positivity",
+    "section": "Gibbs' inequality and strict positivity",
+    "subgoals": [
+      "State the definition and hypotheses for Gibbs' inequality and strict positivity",
+      "Work through the derivation or bound in Gibbs' inequality and strict positivity",
+      "Apply Gibbs' inequality and strict positivity to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Chain rule and information projections",
+    "section": "Chain rule and information projections",
+    "subgoals": [
+      "State the definition and hypotheses for Chain rule and information projections",
+      "Work through the derivation or bound in Chain rule and information projections",
+      "Apply Chain rule and information projections to a concrete finite instance"
+    ]
+  }
+]

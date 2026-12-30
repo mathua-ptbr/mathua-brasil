@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Construction of the 2x2 transfer matrix",
+    "section": "Construction of the 2x2 transfer matrix",
+    "subgoals": [
+      "Construct the 2x2 transfer matrix T from coupling J, magnetic field h and inverse temperature beta",
+      "Compute finite-ring partition functions Z_N^per = lambda_+^N + lambda_-^N from trace powers",
+      "Contrast periodic ring partition functions with open-chain free-boundary partition functions"
+    ]
+  },
+  {
+    "label": "Exact eigenvalues and analyticity of the free energy",
+    "section": "Exact eigenvalues and analyticity of the free energy",
+    "subgoals": [
+      "Compute exact transfer-matrix eigenvalues lambda_+/- at zero and nonzero magnetic field",
+      "Apply Perron-Frobenius positivity to prove strict gap lambda_+ > |lambda_-| and analyticity of psi(beta, h)",
+      "Compute exact zero-field free energy and internal energy per spin in the thermodynamic limit"
+    ]
+  },
+  {
+    "label": "Spin correlations and exponential correlation length",
+    "section": "Spin correlations and exponential correlation length",
+    "subgoals": [
+      "Compute infinite-chain two-point correlations <sigma_0 sigma_r> = (lambda_- / lambda_+)^r = tanh(beta J)^r",
+      "Compute the correlation length xi = 1 / ln(lambda_+ / |lambda_-|) and its low-temperature divergence",
+      "Explain why finite-range 1D models have no T > 0 phase transition whereas long-range 1/r^alpha models do"
+    ]
+  }
+]

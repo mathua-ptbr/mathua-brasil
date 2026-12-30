@@ -1,0 +1,29 @@
+[
+  {
+    "label": "The consistency statement and derivability conditions",
+    "section": "The consistency statement and derivability conditions",
+    "subgoals": [
+      "Form Con(T) as the negation of Prov_T of the code of 0=1",
+      "Verify the three Hilbert-Bernays derivability conditions for a standard proof predicate",
+      "Show by a counterexample that replacing the standard predicate by an arbitrary formula changes which consistency statement is provable"
+    ]
+  },
+  {
+    "label": "The formalized first incompleteness argument",
+    "section": "The formalized first incompleteness argument",
+    "subgoals": [
+      "Derive the formal implication T proves Con(T) implies G from the fixed point equivalence",
+      "Push the sentence G implies Prov_T(0=1) through the provability conditions",
+      "Conclude T does not prove Con(T) by modus ponens with the first incompleteness theorem"
+    ]
+  },
+  {
+    "label": "Iterated consistency and the limits of self-verification",
+    "section": "Iterated consistency and the limits of self-verification",
+    "subgoals": [
+      "Show T plus Con(T) is consistent when T is consistent and cannot prove its own consistency",
+      "Describe finite and transfinite iterations of the consistency operator on a recursively axiomatized theory",
+      "Compare internal consistency proofs with Gentzen's ordinal analysis up to epsilon-zero"
+    ]
+  }
+]

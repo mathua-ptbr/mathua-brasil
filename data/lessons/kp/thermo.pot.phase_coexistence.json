@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Gibbs phase rule degrees of freedom",
+    "section": "Gibbs phase rule degrees of freedom",
+    "subgoals": [
+      "Apply the Gibbs phase rule F = C - P + 2 for non-reacting multi-phase systems",
+      "Identify invariant triple points (F = 0), univariant coexistence curves (F = 1) and single-phase regions (F = 2)",
+      "Account for independent chemical reactions R via F = C - R - P + 2"
+    ]
+  },
+  {
+    "label": "Chemical potential equality across coexisting phases",
+    "section": "Chemical potential equality across coexisting phases",
+    "subgoals": [
+      "Enforce T^alpha = T^beta, P^alpha = P^beta and mu_i^alpha = mu_i^beta at phase equilibrium",
+      "Determine which phase is stable at a given (T, P) by choosing the lowest molar Gibbs energy",
+      "Calculate equilibrium transition temperature where two molar Gibbs curves intersect"
+    ]
+  },
+  {
+    "label": "Lever rule for two-phase mixtures",
+    "section": "Lever rule for two-phase mixtures",
+    "subgoals": [
+      "Compute liquid and vapor fractions f_L and f_V from total molar volume v = f_L v_L + f_V v_V",
+      "Apply the lever rule f_V = (v - v_L) / (v_V - v_L) inside a two-phase coexistence dome",
+      "Calculate total extensive enthalpy or entropy of a wet vapor mixture from phase fractions"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Maximum entropy principle and moment constraints",
+    "section": "Maximum entropy principle and moment constraints",
+    "subgoals": [
+      "State the definition and hypotheses for Maximum entropy principle and moment constraints",
+      "Work through the derivation or bound in Maximum entropy principle and moment constraints",
+      "Apply Maximum entropy principle and moment constraints to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Discrete distributions: uniform and geometric",
+    "section": "Discrete distributions: uniform and geometric",
+    "subgoals": [
+      "State the definition and hypotheses for Discrete distributions: uniform and geometric",
+      "Work through the derivation or bound in Discrete distributions: uniform and geometric",
+      "Apply Discrete distributions: uniform and geometric to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Continuous distributions: uniform, exponential and Gaussian",
+    "section": "Continuous distributions: uniform, exponential and Gaussian",
+    "subgoals": [
+      "State the definition and hypotheses for Continuous distributions: uniform, exponential and Gaussian",
+      "Work through the derivation or bound in Continuous distributions: uniform, exponential and Gaussian",
+      "Apply Continuous distributions: uniform, exponential and Gaussian to a concrete finite instance"
+    ]
+  }
+]

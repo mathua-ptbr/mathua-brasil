@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Pushouts as gluings",
+    "section": "Pushouts as gluings",
+    "subgoals": [
+      "State the definition and hypotheses in pushouts as gluings",
+      "Compute the finite count or construction in pushouts as gluings",
+      "Test a boundary case or counterexample for pushouts as gluings"
+    ]
+  },
+  {
+    "label": "Pushouts in thin categories",
+    "section": "Pushouts in thin categories",
+    "subgoals": [
+      "State the definition and hypotheses in pushouts in thin categories",
+      "Compute the finite count or construction in pushouts in thin categories",
+      "Test a boundary case or counterexample for pushouts in thin categories"
+    ]
+  },
+  {
+    "label": "Pushouts of surjections and injections",
+    "section": "Pushouts of surjections and injections",
+    "subgoals": [
+      "State the definition and hypotheses in pushouts of surjections and injections",
+      "Compute the finite count or construction in pushouts of surjections and injections",
+      "Test a boundary case or counterexample for pushouts of surjections and injections"
+    ]
+  }
+]

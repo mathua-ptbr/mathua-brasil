@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Stalk as colimit over neighborhoods and germs",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define the stalk as a filtered colimit of sections over neighborhoods",
+      "Identify germs as equivalence classes modulo shrinking",
+      "Describe the structure sheaf stalk at a closed point as a local ring"
+    ]
+  },
+  {
+    "label": "Stalkwise detection of sheaf equality and exactness",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Prove a sheaf vanishes iff all stalks vanish",
+      "Verify exactness of filtered colimits on abelian group stalks",
+      "Use vanishing germs to show a section is locally zero and hence zero"
+    ]
+  },
+  {
+    "label": "Local ring germ computation and nonfield counterexample",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Compute the stalk k[x] localized at x",
+      "Decide whether given rational functions define units at zero",
+      "Show x has no inverse in the local ring"
+    ]
+  }
+]

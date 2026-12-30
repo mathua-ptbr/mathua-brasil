@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Welfare-maximizing allocation",
+    "section": "Welfare-maximizing allocation",
+    "subgoals": [
+      "Compute total welfare of candidate assignments",
+      "Select the welfare-maximizing assignment in a two-by-two market",
+      "Explain how VCG generalizes second-price allocation"
+    ]
+  },
+  {
+    "label": "VCG payments as externalities",
+    "section": "VCG payments as externalities",
+    "subgoals": [
+      "Compute a VCG payment as an externality on others",
+      "Evaluate payment when the winner does not harm others",
+      "Explain why VCG payments encourage truthful reporting"
+    ]
+  },
+  {
+    "label": "Pivotal agents in public projects",
+    "section": "Pivotal agents in public projects",
+    "subgoals": [
+      "Identify a pivotal agent in a public-project decision",
+      "Compute a pivotal VCG payment C minus others' value",
+      "Check individual rationality for the pivotal agent"
+    ]
+  }
+]

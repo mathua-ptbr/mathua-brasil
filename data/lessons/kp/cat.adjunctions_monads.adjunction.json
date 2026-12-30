@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hom-set characterization of adjunctions",
+    "section": "Definition and hom-set characterization of adjunctions",
+    "subgoals": [
+      "State the definition and hypotheses in definition and hom-set characterization of adjunctions",
+      "Compute the finite count or construction in definition and hom-set characterization of adjunctions",
+      "Test a boundary case or counterexample for definition and hom-set characterization of adjunctions"
+    ]
+  },
+  {
+    "label": "Product-exponential adjunction in sets",
+    "section": "Product-exponential adjunction in sets",
+    "subgoals": [
+      "State the definition and hypotheses in product-exponential adjunction in sets",
+      "Compute the finite count or construction in product-exponential adjunction in sets",
+      "Test a boundary case or counterexample for product-exponential adjunction in sets"
+    ]
+  },
+  {
+    "label": "Adjunctions between discrete categories",
+    "section": "Adjunctions between discrete categories",
+    "subgoals": [
+      "State the definition and hypotheses in adjunctions between discrete categories",
+      "Compute the finite count or construction in adjunctions between discrete categories",
+      "Test a boundary case or counterexample for adjunctions between discrete categories"
+    ]
+  }
+]

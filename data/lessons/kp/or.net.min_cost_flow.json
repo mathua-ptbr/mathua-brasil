@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Flow definitions and total unimodularity",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Write the node-arc incidence matrix and flow conservation constraints for a directed network",
+      "State the conditions on supplies and capacities that make the LP relaxation integral",
+      "Identify the objective, bounds and sign convention for supplies and demands"
+    ]
+  },
+  {
+    "label": "Integrality proof and optimality conditions",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Prove total unimodularity of the node-arc incidence matrix by induction on submatrices",
+      "Derive integral basic feasible solutions from Cramer's rule and integer right-hand sides",
+      "Explain why negative residual cycles characterize nonoptimal flows and how potentials certify optimality"
+    ]
+  },
+  {
+    "label": "Cycle canceling and parallel-arc example",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Construct the residual network with forward and backward residual capacities",
+      "Compute the minimum cost of sending flow across two parallel arcs by filling cheaper capacity first",
+      "Check capacity bounds and flow conservation on the resulting routing"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions of the GBM process",
+    "section": "Geometric Brownian motion and lognormal returns: definition and assumptions",
+    "subgoals": [
+      "Write the geometric Brownian motion SDE and identify the arithmetic drift and volatility parameters",
+      "State the constant-parameter, continuous-trading and Brownian-motion assumptions",
+      "Write the lognormal solution and its normal log-return distribution"
+    ]
+  },
+  {
+    "label": "Ito derivation and moments",
+    "section": "Geometric Brownian motion and lognormal returns: derivation and core formulas",
+    "subgoals": [
+      "Apply Ito's formula to the logarithm of the price to derive the log-return dynamics",
+      "Integrate the log-return SDE and exponentiate to obtain the closed-form price",
+      "Derive the expected price and median price using the normal moment-generating function"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Geometric Brownian motion and lognormal returns: worked example and boundary cases",
+    "subgoals": [
+      "Compute expected price, median price and expected log return for given drift and volatility",
+      "Compare expected log price with log expected price using Jensen's inequality",
+      "Check the zero-volatility boundary where the process becomes deterministic exponential growth"
+    ]
+  }
+]

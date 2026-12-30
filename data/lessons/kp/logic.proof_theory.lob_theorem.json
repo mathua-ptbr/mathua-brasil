@@ -1,0 +1,29 @@
+[
+  {
+    "label": "The modal logic GL and the transparent core",
+    "section": "The modal logic GL and the transparent core",
+    "subgoals": [
+      "List the GL axioms including the Lob axiom Box(Box p implies p) implies Box p and necessitation",
+      "Test a finite transitive irreflexive Kripke frame for validity of the Lob axiom",
+      "Identify which modal formulas correspond to the derivability conditions of a provability predicate"
+    ]
+  },
+  {
+    "label": "Fixed points and the proof of Löb's theorem",
+    "section": "Fixed points and the proof of Löb's theorem",
+    "subgoals": [
+      "Construct the fixed point L satisfying T proves L iff Prov(code L) implies phi",
+      "Derive Prov(code L) implies Prov(code phi) from the derivability conditions and the reflection assumption",
+      "Conclude T proves phi and formalize the modal Lob axiom in arithmetic"
+    ]
+  },
+  {
+    "label": "Reflection principles and iterated consistency",
+    "section": "Reflection principles and iterated consistency",
+    "subgoals": [
+      "Recover the second incompleteness theorem by setting phi equal to 0=1 in Lob's theorem",
+      "Show that a consistent recursively axiomatized theory cannot prove the full local reflection schema for its own provability predicate",
+      "Explain the strict hierarchy of iterated consistency and reflection principles"
+    ]
+  }
+]

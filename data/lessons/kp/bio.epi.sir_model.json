@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Kermack-McKendrick SIR equations",
+    "section": "Kermack-McKendrick SIR equations",
+    "subgoals": [
+      "Write the three SIR balance equations and verify conservation of N",
+      "Interpret beta S I / N as the incidence rate",
+      "Explain why R is determined by S and I"
+    ]
+  },
+  {
+    "label": "Incidence, recovery and infected balance",
+    "section": "Incidence, recovery and infected balance",
+    "subgoals": [
+      "Compute incidence and recovery from beta, gamma, S, I and N",
+      "Sign dI/dt from the infected balance",
+      "Explain why an epidemic cannot start without initial infected individuals"
+    ]
+  },
+  {
+    "label": "Epidemic peak and threshold susceptibility",
+    "section": "Epidemic peak and threshold susceptibility",
+    "subgoals": [
+      "Set dI/dt=0 to obtain the susceptible fraction at the epidemic peak",
+      "Relate the peak condition to R0=beta/gamma",
+      "Explain why susceptibles remain at the end of an outbreak"
+    ]
+  }
+]

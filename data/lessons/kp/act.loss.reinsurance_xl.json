@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Quota-share reinsurer expected loss",
+    "section": "Quota-share reinsurer expected loss",
+    "subgoals": [
+      "Compute reinsurer expected loss $q\\mathrm{E}[S]$ under quota share",
+      "Find the retained share $(1-q)\\mathrm{E}[S]$",
+      "Explain how quota share scales expected loss and variance"
+    ]
+  },
+  {
+    "label": "Excess-of-loss layer expected recovery",
+    "section": "Excess-of-loss layer expected recovery",
+    "subgoals": [
+      "Write per-loss XL payment as $(X-a)_+-(X-a-L)_+$",
+      "Evaluate expected recovery $\\theta(e^{-a/\\theta}-e^{-(a+L)/\\theta})$",
+      "Multiply by expected claim count for aggregate recovery"
+    ]
+  },
+  {
+    "label": "Quota share ceded on an excess-of-loss layer",
+    "section": "Quota share ceded on an excess-of-loss layer",
+    "subgoals": [
+      "Scale an XL layer expectation by quota-share fraction $q$",
+      "Compute quota-share reinsurer expected payment on a layer",
+      "Identify when order of quota share and XL contracts matters"
+    ]
+  }
+]

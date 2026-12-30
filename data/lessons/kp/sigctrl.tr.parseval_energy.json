@@ -1,0 +1,29 @@
+[
+  {
+    "label": "DFT energy identity",
+    "section": "DFT energy identity",
+    "subgoals": [
+      "Apply 1/N normalization to sum squared DFT magnitudes",
+      "Compute time energy from a specified set of active bins",
+      "Compare energy before and after changing bin magnitude"
+    ]
+  },
+  {
+    "label": "Plancherel for continuous-time signals",
+    "section": "Plancherel for continuous-time signals",
+    "subgoals": [
+      "Integrate the squared two-sided exponential to find energy",
+      "Connect time-domain energy to frequency-domain energy",
+      "State the convergence condition for both energy integrals"
+    ]
+  },
+  {
+    "label": "Power of orthogonal sinusoids",
+    "section": "Power of orthogonal sinusoids",
+    "subgoals": [
+      "Use orthogonality of cosine and sine to average cross terms to zero",
+      "Compute periodic average power from quadrature amplitudes",
+      "Relate mean square power to squared amplitude over two"
+    ]
+  }
+]

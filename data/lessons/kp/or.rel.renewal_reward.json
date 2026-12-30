@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Renewal-reward and age-replacement definitions",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define iid cycle lengths and rewards and the long-run reward rate formula",
+      "Write deterministic renewal count floor(t/L) and cumulative reward",
+      "Define age replacement, survival probability q^T and expected cycle cost and length"
+    ]
+  },
+  {
+    "label": "Law-of-large-numbers derivation",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Prove the renewal-reward ratio using the strong law of large numbers",
+      "Derive age-replacement expected cycle length as a truncated geometric sum",
+      "Explain why long-run rate is ratio of expectations rather than expectation of ratios"
+    ]
+  },
+  {
+    "label": "Renewal and replacement calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute long-run average reward from reward per cycle and mean length",
+      "Calculate age-replacement expected cost, cycle length and cost rate",
+      "Compute cumulative renewal reward by a deterministic time horizon"
+    ]
+  }
+]

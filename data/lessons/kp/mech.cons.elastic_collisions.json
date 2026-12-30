@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Relative-velocity reversal in 1D elastic impacts",
+    "section": "Relative-velocity reversal in 1D elastic impacts",
+    "subgoals": [
+      "Apply v_{1i} + v_{1f} = v_{2i} + v_{2f} alongside momentum conservation to find final speeds",
+      "Verify both momentum conservation and kinetic energy conservation on candidate outgoing velocities",
+      "Use relative velocity reversal to check whether a collision is elastic or inelastic"
+    ]
+  },
+  {
+    "label": "Closed-form 1D final velocities and mass limits",
+    "section": "Closed-form 1D final velocities and mass limits",
+    "subgoals": [
+      "Compute v_{1f} and v_{2f} from the closed-form 1D elastic mass-ratio formulas",
+      "Calculate the fractional kinetic energy transferred to a stationary target of mass m_2",
+      "Predict bounce-back versus follow-through direction from the sign of m_1 minus m_2"
+    ]
+  },
+  {
+    "label": "Two-dimensional glancing elastic collisions",
+    "section": "Two-dimensional glancing elastic collisions",
+    "subgoals": [
+      "Use v_{1i}^2 = v_{1f}^2 + v_{2f}^2 for equal-mass 2D elastic collisions with a stationary target",
+      "Determine the outgoing speed of one sphere given the incident speed and the other outgoing speed",
+      "Verify the 90-degree orthogonality of outgoing velocities for equal-mass glancing collisions"
+    ]
+  }
+]

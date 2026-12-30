@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Internal energy balance with heat and work",
+    "section": "Internal energy balance with heat and work",
+    "subgoals": [
+      "Write the local energy balance including stress work, heat flux and body heating",
+      "Compute viscous dissipation in simple shear as mu gamma-dot squared",
+      "Explain that dissipation converts mechanical energy irreversibly to internal energy"
+    ]
+  },
+  {
+    "label": "Hydraulic power and pump efficiency",
+    "section": "Hydraulic power and pump efficiency",
+    "subgoals": [
+      "Compute hydraulic power from density, flow rate and head",
+      "Divide by pump efficiency to obtain shaft power input",
+      "Relate efficiency loss to irreversible dissipation in the pump"
+    ]
+  },
+  {
+    "label": "Viscous dissipation in pipe flow",
+    "section": "Viscous dissipation in pipe flow",
+    "subgoals": [
+      "Derive pipe dissipation per unit length as flow rate times pressure gradient",
+      "Combine Hagen-Poiseuille flow rate with pressure gradient squared",
+      "Explain why dissipation scales as R^4 G^2 / mu in laminar pipe flow"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Bound surface current density from magnetization",
+    "section": "Bound surface current density from magnetization",
+    "subgoals": [
+      "Compute bound surface current density K_b = M x n-hat with correct right-hand orientation",
+      "Model a uniformly magnetized long cylinder as an equivalent surface-current solenoid",
+      "Verify that K_b and M share SI units of A/m"
+    ]
+  },
+  {
+    "label": "Bound volume current density from the curl of magnetization",
+    "section": "Bound volume current density from the curl of magnetization",
+    "subgoals": [
+      "Compute bound volume current density J_b = curl M in Cartesian or cylindrical coordinates",
+      "Verify that uniform magnetization produces zero volume bound current",
+      "Confirm net zero bound current by checking cancellation of bulk and surface currents"
+    ]
+  },
+  {
+    "label": "Total magnetic dipole moment of a uniformly magnetized cylinder",
+    "section": "Total magnetic dipole moment of a uniformly magnetized cylinder",
+    "subgoals": [
+      "Calculate total magnetic moment m = M times volume for a uniformly magnetized body",
+      "Relate interior magnetic field B = mu_0 M of a long magnetized rod to its surface current",
+      "Identify when finite-length demagnetizing effects invalidate the infinite-rod limit"
+    ]
+  }
+]

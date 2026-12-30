@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Delay phase lag",
+    "section": "Delay phase lag",
+    "subgoals": [
+      "Compute minus 360 f Td degrees for a pure delay",
+      "Convert milliseconds to seconds consistently",
+      "Explain why delay phase grows unboundedly with frequency"
+    ]
+  },
+  {
+    "label": "Phase margin loss and delay margin",
+    "section": "Phase margin loss and delay margin",
+    "subgoals": [
+      "Subtract delay phase lag from an undelayed phase margin",
+      "Relate delay margin to phase margin in radians over crossover frequency",
+      "Interpret a negative remaining phase margin as instability risk"
+    ]
+  },
+  {
+    "label": "Right-half-plane zero phase lag",
+    "section": "Right-half-plane zero phase lag",
+    "subgoals": [
+      "Evaluate minus arctangent(omega/z) for a right-half-plane zero",
+      "Compare magnitude and phase of right- and left-half-plane zeros",
+      "Connect a right-half-plane zero to inverse response and bandwidth limits"
+    ]
+  }
+]

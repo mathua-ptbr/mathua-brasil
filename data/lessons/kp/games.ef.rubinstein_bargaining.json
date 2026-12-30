@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Equilibrium division with equal discount factors",
+    "section": "Equilibrium division with equal discount factors",
+    "subgoals": [
+      "Compute the Rubinstein proposer share from a discount factor",
+      "Check responder indifference between accepting and rejecting",
+      "Compare payoffs for different discount factors and pie sizes"
+    ]
+  },
+  {
+    "label": "Delayed agreements and discounting",
+    "section": "Delayed agreements and discounting",
+    "subgoals": [
+      "Discount a delayed bargaining agreement",
+      "Explain why equilibrium agreement is immediate",
+      "Compute present values for multi-period delays"
+    ]
+  },
+  {
+    "label": "Breakdown risk as discounting",
+    "section": "Breakdown risk as discounting",
+    "subgoals": [
+      "Represent breakdown risk as an effective discount factor",
+      "Compute expected present value under geometric survival",
+      "Relate bargaining impatience to offer acceptance thresholds"
+    ]
+  }
+]

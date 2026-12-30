@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Assembly energy of discrete point charges",
+    "section": "Assembly energy of discrete point charges",
+    "subgoals": [
+      "Sum interaction energies over all unordered charge pairs without double counting",
+      "Account for charge signs to determine whether assembly energy is positive or negative",
+      "Verify SI joule dimensions from k_e q_i q_j / r_ij"
+    ]
+  },
+  {
+    "label": "Electrostatic field energy density in vacuum",
+    "section": "Electrostatic field energy density in vacuum",
+    "subgoals": [
+      "Compute electric field energy density u_E = (1/2) epsilon_0 E^2",
+      "Predict quadratic scaling of energy density with electric field magnitude",
+      "Check SI units of J/m^3 from epsilon_0 and (V/m)^2"
+    ]
+  },
+  {
+    "label": "Total field energy in a uniform-field region or charged shell",
+    "section": "Total field energy in a uniform-field region or charged shell",
+    "subgoals": [
+      "Integrate uniform field energy density over a specified volume",
+      "Evaluate the electrostatic self-energy k_e Q^2 / (2R) of a conducting spherical shell",
+      "Explain why total field energy is not linear in superposed electric fields"
+    ]
+  }
+]

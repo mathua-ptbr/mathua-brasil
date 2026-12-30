@@ -1,0 +1,29 @@
+[
+  {
+    "label": "kappa-categoricity and the Los-Vaught completeness test",
+    "section": "kappa-categoricity and the Los-Vaught completeness test",
+    "subgoals": [
+      "Apply the Los-Vaught test to prove completeness of an infinite-model theory from categoricity in one cardinal",
+      "Check why admitting finite models invalidates the Los-Vaught completeness conclusion",
+      "Classify canonical theories into the four combinations of countable and uncountable categoricity"
+    ]
+  },
+  {
+    "label": "Countable categoricity and Ryll-Nardzewski's theorem",
+    "section": "Countable categoricity and Ryll-Nardzewski's theorem",
+    "subgoals": [
+      "Count complete n-types of pure equality (Bell numbers) or DLO (ordered Bell numbers) to verify finiteness",
+      "Compute vector-space sizes and orbit counts over a finite field F_q to explain countable categoricity",
+      "Relate finite type spaces S_n(T) to finite automorphism orbits in countable models"
+    ]
+  },
+  {
+    "label": "Uncountable categoricity and Morley's theorem",
+    "section": "Uncountable categoricity and Morley's theorem",
+    "subgoals": [
+      "Count non-isomorphic countable models of ACF_0 or (Z, S) up to a bounded dimension or component count",
+      "Apply Morley's Categoricity Theorem to transfer categoricity across all uncountable cardinals",
+      "Explain why transcendence degree or component cardinality determines isomorphism type in uncountable models"
+    ]
+  }
+]

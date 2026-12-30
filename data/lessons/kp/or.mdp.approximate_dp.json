@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Curse of dimensionality and approximation definitions",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Count states as m^k for k variables with m levels each",
+      "Write linear value approximation and count monomial basis functions C(n+d,d)",
+      "Define Monte Carlo standard error from sample standard deviation and sample count"
+    ]
+  },
+  {
+    "label": "Approximation error and sampling derivation",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Derive exponential state growth from independent coordinate choices",
+      "Derive monomial count C(n+d,d) by stars and bars with a slack variable",
+      "Explain discount amplification of approximation error and square-root sample error reduction"
+    ]
+  },
+  {
+    "label": "Approximation and sampling calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute full state-space size from variables and levels",
+      "Count polynomial basis functions for given variable and degree parameters",
+      "Calculate Monte Carlo standard error from sample standard deviation and sample count"
+    ]
+  }
+]

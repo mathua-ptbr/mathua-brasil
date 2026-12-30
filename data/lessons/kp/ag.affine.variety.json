@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Affine algebraic sets and basic identities",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define V(S) as the common zero set of a family of polynomials",
+      "Verify the identities for unions and intersections of vanishing sets",
+      "Identify the maximal ideal of a point in affine space"
+    ]
+  },
+  {
+    "label": "Zariski closed sets and finite generation",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Check the three axioms of the Zariski topology from ideal operations",
+      "Use finite generation to cut out a set by finitely many polynomials",
+      "Relate closed points to evaluation kernels"
+    ]
+  },
+  {
+    "label": "Finite-field example and union failure",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Count points of V(xy-1) over F_5 by inverting units",
+      "Test whether an infinite union of points is Zariski closed",
+      "Contrast vanishing sets of (x^2) and (x) to see the radical issue"
+    ]
+  }
+]

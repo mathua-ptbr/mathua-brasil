@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Radix, deaths and one-year mortality probability",
+    "section": "Radix, deaths and one-year mortality probability",
+    "subgoals": [
+      "Compute $q_x=d_x/l_x$ and $l_{x+1}=l_x-d_x$ from a radix",
+      "Show that changing the radix leaves all probabilities invariant",
+      "Distinguish $d_x$ counts from $q_x$ probabilities"
+    ]
+  },
+  {
+    "label": "Deferred deaths and temporary survivorship",
+    "section": "Deferred deaths and temporary survivorship",
+    "subgoals": [
+      "Form multi-year survival $l_{x+t}/l_x$ from table counts",
+      "Compute a deferred probability $(l_{x+t}-l_{x+t+u})/l_x$",
+      "Relate expected deaths in an age band to a difference of $l$ entries"
+    ]
+  },
+  {
+    "label": "Central death rate from life table exposure",
+    "section": "Central death rate from life table exposure",
+    "subgoals": [
+      "Derive the UDD exposure $L_x=l_x-d_x/2$ and central rate $m_x=d_x/L_x$",
+      "Convert between $m_x$ and $q_x$ using $q=2m/(2+m)$",
+      "Identify when UDD exposure misstates the central rate"
+    ]
+  }
+]

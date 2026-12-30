@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Carnot efficiency from reservoir temperatures",
+    "section": "Carnot efficiency from reservoir temperatures",
+    "subgoals": [
+      "Compute the maximum reversible efficiency eta_C = 1 - T_C / T_H using Kelvin temperatures",
+      "Determine the required hot or cold reservoir temperature for a target Carnot efficiency",
+      "Compare real engine efficiency against the Carnot ceiling to test feasibility"
+    ]
+  },
+  {
+    "label": "Reversible heat ratio and work output",
+    "section": "Reversible heat ratio and work output",
+    "subgoals": [
+      "Apply the Carnot equality Q_C / Q_H = T_C / T_H for reversible cycles",
+      "Calculate maximum work output W_max = Q_H (1 - T_C / T_H) and minimum rejected heat",
+      "Track heat and work across the two isothermal and two adiabatic Carnot legs"
+    ]
+  },
+  {
+    "label": "Composite and cascaded Carnot engines",
+    "section": "Composite and cascaded Carnot engines",
+    "subgoals": [
+      "Combine two Carnot engines in series operating through an intermediate reservoir T_M",
+      "Show that overall efficiency eta_tot = 1 - (1 - eta_1)(1 - eta_2) depends only on T_H and T_C",
+      "Find the intermediate temperature T_M that gives equal efficiencies or equal works"
+    ]
+  }
+]

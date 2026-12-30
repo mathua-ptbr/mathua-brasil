@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Algebraic axioms and the Leibniz rule",
+    "section": "Algebraic axioms and the Leibniz rule",
+    "subgoals": [
+      "Evaluate canonical Poisson brackets of polynomial observables in phase space",
+      "Apply skew-symmetry and the Leibniz rule to expand composite brackets",
+      "Represent a Poisson bracket by its antisymmetric bivector matrix"
+    ]
+  },
+  {
+    "label": "Symplectic Poisson bracket and Lie algebra homomorphism",
+    "section": "Symplectic Poisson bracket and Lie algebra homomorphism",
+    "subgoals": [
+      "Compute the Lie bracket of two Hamiltonian vector fields from their Poisson bracket",
+      "Derive the time evolution rate of an observable using df/dt = {f, H}",
+      "Check the Jacobi identity from closedness of the symplectic two-form"
+    ]
+  },
+  {
+    "label": "Degenerate Poisson manifolds and Casimir functions",
+    "section": "Degenerate Poisson manifolds and Casimir functions",
+    "subgoals": [
+      "Compute Lie-Poisson brackets on the dual of a three-dimensional Lie algebra",
+      "Verify that a Casimir function Poisson-commutes with every linear coordinate",
+      "Determine the rank of a Poisson bivector and the dimension of its symplectic leaves"
+    ]
+  }
+]

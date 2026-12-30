@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Mean aggregate loss for homogeneous individual risks",
+    "section": "Mean aggregate loss for homogeneous individual risks",
+    "subgoals": [
+      "Write $S=c\\sum I_i$ and compute $\\mathrm{E}[S]=ncq$",
+      "Compute expected loss for a homogeneous fixed portfolio",
+      "Contrast the fixed portfolio size with a Poisson collective model"
+    ]
+  },
+  {
+    "label": "Variance of homogeneous individual risk aggregate",
+    "section": "Variance of homogeneous individual risk aggregate",
+    "subgoals": [
+      "Derive $\\operatorname{Var}(S)=nq(1-q)c^2$ from Bernoulli indicators",
+      "Compute variance and standard deviation for a homogeneous portfolio",
+      "Explain why independence is needed for variance additivity"
+    ]
+  },
+  {
+    "label": "Expected loss for two heterogeneous risk classes",
+    "section": "Expected loss for two heterogeneous risk classes",
+    "subgoals": [
+      "Add expected losses across heterogeneous risk classes",
+      "Compute expected aggregate loss from two class descriptions",
+      "Identify the limitation of mean-only formulas when classes are correlated"
+    ]
+  }
+]

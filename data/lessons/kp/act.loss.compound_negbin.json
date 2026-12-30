@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Variance of Poisson-gamma mixed frequency",
+    "section": "Variance of Poisson-gamma mixed frequency",
+    "subgoals": [
+      "Derive frequency mean $\\alpha\\theta$ and variance $\\alpha\\theta(1+\\theta)$ from Poisson-gamma mixing",
+      "Compute frequency mean and variance for given $\\alpha$ and $\\theta$",
+      "Contrast negative binomial overdispersion with Poisson"
+    ]
+  },
+  {
+    "label": "Aggregate variance under compound negative binomial frequency",
+    "section": "Aggregate variance under compound negative binomial frequency",
+    "subgoals": [
+      "Apply the law of total variance to aggregate loss $S$",
+      "Compute $\\operatorname{Var}(S)=\\alpha\\theta\\sigma^2+\\alpha\\theta(1+\\theta)\\mu^2$",
+      "Identify the extra variance term from random frequency"
+    ]
+  },
+  {
+    "label": "Zero-claim probability under Poisson-gamma mixing",
+    "section": "Zero-claim probability under Poisson-gamma mixing",
+    "subgoals": [
+      "Integrate the Poisson zero probability over Gamma mixing",
+      "Compute $\\Pr(N=0)=(1+\\theta)^{-\\alpha}$",
+      "Compare with the Poisson zero probability at the same mean"
+    ]
+  }
+]

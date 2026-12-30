@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Sheaf locality and gluing axioms",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "State the locality and gluing axioms for a sheaf",
+      "Check that the empty open set has a unique section",
+      "Distinguish a sheaf from its underlying presheaf"
+    ]
+  },
+  {
+    "label": "Disjoint union decomposition and stalkwise isomorphism test",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Prove sections on a disjoint union form a product",
+      "Show a morphism is an isomorphism iff all induced stalk maps are isomorphisms",
+      "Explain local lifting for sheaf surjectivity"
+    ]
+  },
+  {
+    "label": "Discrete sheaf sections and bounded function counterexample",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Count global sections of a sheaf on a two-point discrete space",
+      "Test bounded continuous functions over covering intervals",
+      "Identify why the glued function lies outside the bounded-function presheaf"
+    ]
+  }
+]

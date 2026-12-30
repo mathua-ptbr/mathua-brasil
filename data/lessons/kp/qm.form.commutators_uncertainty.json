@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Commutator algebra and canonical identities",
+    "section": "Commutator algebra and canonical identities",
+    "subgoals": [
+      "Expand commutators [A, BC] and [AB, C] using antisymmetry and the Leibniz product rule",
+      "Evaluate canonical commutators [x^n, p] = i hbar n x^(n-1) and [x, p^n] = i hbar n p^(n-1)",
+      "Compute matrix commutators [A, B] = AB - BA for 2x2 and 3x3 Hermitian observables"
+    ]
+  },
+  {
+    "label": "Compatible observables and complete sets (CSCO)",
+    "section": "Compatible observables and complete sets (CSCO)",
+    "subgoals": [
+      "Test whether two operators share a complete simultaneous eigenbasis by evaluating [A, B]",
+      "Check whether an observable is conserved in time by evaluating its commutator [A, H] with the Hamiltonian",
+      "Identify independent mutually commuting observables forming a CSCO for a given quantum system"
+    ]
+  },
+  {
+    "label": "Robertson generalized uncertainty inequality",
+    "section": "Robertson generalized uncertainty inequality",
+    "subgoals": [
+      "Evaluate the state-dependent Robertson lower bound (1/2)|<[A, B]>| for arbitrary Hermitian pairs",
+      "Compare the Robertson bound against actual sigma_A * sigma_B computed on a concrete state",
+      "Include the covariance term (1/2)|<{delta A, delta B}>| in the tighter Schrodinger uncertainty relation"
+    ]
+  }
+]

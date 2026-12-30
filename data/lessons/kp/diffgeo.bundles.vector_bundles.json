@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Vector bundles using local trivializations, transition cocycles and rank",
+      "Identify the ambient space, dimension and edge conditions in local trivializations, transition cocycles and rank",
+      "Distinguish the intrinsic notion in Vector bundles from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Vector bundles with every hypothesis on local trivializations, transition cocycles and rank",
+      "Reconstruct the proof step for local trivializations, transition cocycles and rank in Vector bundles",
+      "Locate where each hypothesis on local trivializations, transition cocycles and rank is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Vector bundles step by step",
+      "Test a limiting case or counterexample for local trivializations, transition cocycles and rank",
+      "Correct the misconception about local trivializations, transition cocycles and rank with explicit conditions"
+    ]
+  }
+]

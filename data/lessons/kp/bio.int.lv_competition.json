@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Lotka-Volterra competition equations",
+    "section": "Lotka-Volterra competition equations",
+    "subgoals": [
+      "Write the two competition equations and their per-capita rates",
+      "Draw the isoclines for species 1 and species 2",
+      "Determine the sign of each growth rate in each region of the phase plane"
+    ]
+  },
+  {
+    "label": "Nullclines and coexistence criteria",
+    "section": "Nullclines and coexistence criteria",
+    "subgoals": [
+      "Solve the isocline pair for coexistence N1* and N2*",
+      "Translate the coexistence inequalities into biological competition language",
+      "Recognize the degenerate case alpha12 alpha21 = 1"
+    ]
+  },
+  {
+    "label": "Competitive exclusion and invasion fitness",
+    "section": "Competitive exclusion and invasion fitness",
+    "subgoals": [
+      "Compute invasion growth rate of a rare species at a resident carrying capacity",
+      "Decide exclusion direction from the two invasion inequalities",
+      "Explain why carrying capacity alone does not determine the winner"
+    ]
+  }
+]

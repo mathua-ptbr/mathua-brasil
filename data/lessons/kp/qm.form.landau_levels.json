@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Minimal coupling and Landau gauge mapping to QHO",
+    "section": "Minimal coupling and Landau gauge mapping to QHO",
+    "subgoals": [
+      "Compute guiding-center coordinate x_0 = hbar k_y / (q B) and cyclotron frequency omega_c = |q| B / m",
+      "Verify that kinetic momentum commutator [pi_x, pi_y] = i hbar q B is nonzero and gauge-invariant",
+      "Determine how magnetic field strength B or effective mass m^* scales the cyclotron energy hbar omega_c"
+    ]
+  },
+  {
+    "label": "Landau level energies and magnetic length",
+    "section": "Landau level energies and magnetic length",
+    "subgoals": [
+      "Calculate 2D Landau energies E_n = (n + 1/2) hbar omega_c and 3D energies with longitudinal kinetic energy",
+      "Compute magnetic length l_B = sqrt(hbar / (|q| B)) and cyclotron orbit radius r_n = l_B sqrt(2n + 1)",
+      "Compute cyclotron resonance absorption frequency f_c = |q| B / (2 pi m) for transitions delta n = 1"
+    ]
+  },
+  {
+    "label": "Flux quantum and macroscopic Landau degeneracy",
+    "section": "Flux quantum and macroscopic Landau degeneracy",
+    "subgoals": [
+      "Calculate single-level degeneracy g = B A / Phi_0 and areal density n_2D = |q| B / h = 1 / (2 pi l_B^2)",
+      "Compute Landau filling factor nu = N_e / g = n_e h / (e B) for a 2D electron gas",
+      "Verify that total states per unit energy g / (A hbar omega_c) reproduces the zero-field 2D density of states m / (2 pi hbar^2)"
+    ]
+  }
+]

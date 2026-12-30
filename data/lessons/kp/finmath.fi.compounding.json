@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and conventions",
+    "section": "Discrete and continuous compounding: definition and assumptions",
+    "subgoals": [
+      "State the distinction between nominal annual rate, periodic rate and effective annual rate for a given frequency m",
+      "Identify the domain r > -m and verify that principal P is positive before compounding",
+      "Write the future value and effective annual rate formulas with the compounding frequency explicit"
+    ]
+  },
+  {
+    "label": "Derivation and continuous limit",
+    "section": "Discrete and continuous compounding: derivation and core formulas",
+    "subgoals": [
+      "Derive the discrete future value by multiplying the principal by one plus the periodic rate mt times",
+      "Take the limit of (1 + r/m)^(mt) as m grows without bound to obtain continuous compounding",
+      "Compare effective annual rates across frequencies at a fixed nominal rate"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Discrete and continuous compounding: worked example and boundary cases",
+    "subgoals": [
+      "Compute a semiannual future value and effective annual rate from given principal, nominal rate and horizon",
+      "Check the t = 0 boundary and monotonicity as compounding frequency increases",
+      "Contrast discrete and continuous future values for the same nominal rate and horizon"
+    ]
+  }
+]

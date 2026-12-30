@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Fredholm alternative and spectrum of compact operators",
+    "section": "Fredholm alternative and spectrum of compact operators",
+    "subgoals": [
+      "State the Fredholm alternative for I-K with K compact",
+      "Prove finite multiplicity of nonzero eigenvalues using compactness",
+      "Compute kernel and cokernel dimensions for I-K"
+    ]
+  },
+  {
+    "label": "Resolvent gaps and isolated eigenvalues",
+    "section": "Resolvent gaps and isolated eigenvalues",
+    "subgoals": [
+      "Locate the nearest nonzero eigenvalue to 1/d for diag(1/n)",
+      "Compute the resolvent gap reciprocal d(d+1)",
+      "Explain why zero is the only accumulation point"
+    ]
+  },
+  {
+    "label": "Multiplicity sums and eigenvalue counting",
+    "section": "Multiplicity sums and eigenvalue counting",
+    "subgoals": [
+      "Count multiplicities of eigenvalues above a threshold",
+      "Sum an arithmetic series of multiplicities",
+      "Check consistency of the counting with compactness"
+    ]
+  }
+]

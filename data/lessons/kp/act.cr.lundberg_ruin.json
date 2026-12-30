@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Lundberg inequality upper bound",
+    "section": "Lundberg inequality upper bound",
+    "subgoals": [
+      "Compute Lundberg's bound $e^{-Ru}$ from $R$ and $u$",
+      "Explain why $e^{-R U(\\tau)}\\ge1$ at ruin yields the upper bound",
+      "Contrast the bound with an exact probability"
+    ]
+  },
+  {
+    "label": "Exact ruin probability for exponential claims",
+    "section": "Exact ruin probability for exponential claims",
+    "subgoals": [
+      "Evaluate $\\psi(u)=\\frac{1}{1+\\theta}e^{-Ru}$ for exponential claims",
+      "Compute $R=\\theta/((1+\\theta)\\mu)$ and substitute into $\\psi(u)$",
+      "Check $\\psi(0)=1/(1+\\theta)$ under positive loading"
+    ]
+  },
+  {
+    "label": "Initial surplus for a target ruin probability",
+    "section": "Initial surplus for a target ruin probability",
+    "subgoals": [
+      "Invert the exact ruin probability to solve for initial capital",
+      "Compute $u=\\frac{(1+\\theta)\\mu}{\\theta}\\ln\\frac{1}{(1+\\theta)\\eta}$",
+      "Identify the domain restriction $\\eta<1/(1+\\theta)$"
+    ]
+  }
+]

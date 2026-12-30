@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Competitive inhibition",
+    "section": "Competitive inhibition",
+    "subgoals": [
+      "Derive competitive velocity with apparent Km=Km(1+I/Ki)",
+      "Show Vmax is unchanged at saturating substrate",
+      "Explain why a higher substrate concentration relieves competitive inhibition"
+    ]
+  },
+  {
+    "label": "Noncompetitive inhibition",
+    "section": "Noncompetitive inhibition",
+    "subgoals": [
+      "Derive pure noncompetitive velocity with Vmax reduced by 1+I/Ki",
+      "Show Km is unchanged by noncompetitive inhibition",
+      "Explain why raising substrate does not restore Vmax"
+    ]
+  },
+  {
+    "label": "Apparent kinetic constants",
+    "section": "Apparent kinetic constants",
+    "subgoals": [
+      "Write K_m^app and V_max^app for competitive and noncompetitive inhibition",
+      "Distinguish mechanisms from whether high substrate restores Vmax",
+      "Identify mixed inhibition as unequal binding constants for E and ES"
+    ]
+  }
+]

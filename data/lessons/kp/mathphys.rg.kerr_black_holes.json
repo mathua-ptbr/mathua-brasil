@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Boyer-Lindquist metric and inner/outer horizons",
+    "section": "Boyer-Lindquist metric and inner/outer horizons",
+    "subgoals": [
+      "Compute outer and inner Kerr horizon radii r_+/- = M +/- sqrt(M^2 - a^2) and verify r_+ + r_- = 2M",
+      "Check the sub-extremal, extremal (|a| = M) and naked-singularity (|a| > M) regimes",
+      "Compute the Kerr horizon area A_H = 8pi M r_+ and irreducible mass M_irr = sqrt(M r_+ / 2)"
+    ]
+  },
+  {
+    "label": "Ergosphere, static limit and frame dragging",
+    "section": "Ergosphere, static limit and frame dragging",
+    "subgoals": [
+      "Compute the static limit r_erg(theta) = M + sqrt(M^2 - a^2 cos^2 theta) and equatorial ergosphere width",
+      "Compute the ZAMO frame-dragging rate omega = -g_{t phi} / g_{phi phi} and horizon velocity Omega_H = a / (2M r_+)",
+      "Distinguish the static limit g_{tt} = 0 from the event horizon Delta = 0"
+    ]
+  },
+  {
+    "label": "Penrose process and irreducible mass bound",
+    "section": "Penrose process and irreducible mass bound",
+    "subgoals": [
+      "Apply the Penrose energy-extraction inequality delta M >= Omega_H delta J to negative-energy orbits",
+      "Compute maximum extractable rotational energy M - M_irr for sub-extremal and extremal Kerr black holes",
+      "Verify that the horizon Killing vector chi = partial_t + Omega_H partial_phi is null on r = r_+"
+    ]
+  }
+]

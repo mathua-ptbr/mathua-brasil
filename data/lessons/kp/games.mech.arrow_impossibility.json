@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Independence of irrelevant alternatives",
+    "section": "Independence of irrelevant alternatives",
+    "subgoals": [
+      "Count ordered or unordered pairs relevant to IIA",
+      "State the independence of irrelevant alternatives axiom",
+      "Explain how a third alternative can violate IIA"
+    ]
+  },
+  {
+    "label": "Rankings and positional restrictions",
+    "section": "Rankings and positional restrictions",
+    "subgoals": [
+      "Count strict rankings of alternatives",
+      "Count rankings with one alternative fixed at a given rank",
+      "Use permutation counts to describe social welfare function inputs"
+    ]
+  },
+  {
+    "label": "Dictatorships and unrestricted domain",
+    "section": "Dictatorships and unrestricted domain",
+    "subgoals": [
+      "Define a dictatorial social welfare function",
+      "Count possible dictatorships among n voters",
+      "State Arrow's theorem with its hypotheses"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Exact rectangular barrier transmission (E < V_0)",
+    "section": "Exact rectangular barrier transmission ($E < V_0$)",
+    "subgoals": [
+      "Compute decay parameter kappa = sqrt(2m(V_0 - E))/hbar and dimensionless barrier opacity kappa * a",
+      "Evaluate exact tunneling probability T = [1 + (V_0^2 / (4 E (V_0 - E))) sinh^2(kappa a)]^-1",
+      "Compute barrier transmission at the exact threshold energy E = V_0 using T = [1 + m V_0 a^2 / (2 hbar^2)]^-1"
+    ]
+  },
+  {
+    "label": "Thick-barrier exponential tunneling approximation",
+    "section": "Thick-barrier exponential tunneling approximation",
+    "subgoals": [
+      "Evaluate thick-barrier tunneling T = [16 E(V_0 - E)/V_0^2] exp(-2 kappa a) for kappa*a >> 1",
+      "Compute the tunneling current ratio when barrier thickness a or particle mass m changes",
+      "Compare exact hyperbolic-sine transmission against the exponential thick-barrier approximation"
+    ]
+  },
+  {
+    "label": "Above-barrier transmission resonances (E > V_0)",
+    "section": "Above-barrier transmission resonances ($E > V_0$)",
+    "subgoals": [
+      "Compute above-barrier transmission T = [1 + (V_0^2 / (4 E (E - V_0))) sin^2(k_2 a)]^-1",
+      "Find resonant energies E_n = V_0 + n^2 pi^2 hbar^2 / (2 m a^2) where T = 1",
+      "Calculate minimum above-barrier transmission at half-integer wavelengths k_2 a = (n + 1/2) pi"
+    ]
+  }
+]

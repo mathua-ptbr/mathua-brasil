@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Fano's inequality and error probability",
+    "section": "Fano's inequality and error probability",
+    "subgoals": [
+      "State the definition and hypotheses for Fano's inequality and error probability",
+      "Work through the derivation or bound in Fano's inequality and error probability",
+      "Apply Fano's inequality and error probability to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Converse bound on decoding error",
+    "section": "Converse bound on decoding error",
+    "subgoals": [
+      "State the definition and hypotheses for Converse bound on decoding error",
+      "Work through the derivation or bound in Converse bound on decoding error",
+      "Apply Converse bound on decoding error to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Binary case and tightness",
+    "section": "Binary case and tightness",
+    "subgoals": [
+      "State the definition and hypotheses for Binary case and tightness",
+      "Work through the derivation or bound in Binary case and tightness",
+      "Apply Binary case and tightness to a concrete finite instance"
+    ]
+  }
+]

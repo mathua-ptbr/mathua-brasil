@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Open unit ball around the identity",
+    "section": "Open unit ball around the identity",
+    "subgoals": [
+      "Prove that the ball ||1-u|| < 1 lies in the units group",
+      "Bound the inverse norm by a geometric series",
+      "Show that the units group is open using a perturbation argument"
+    ]
+  },
+  {
+    "label": "Group operation and triangular inverses",
+    "section": "Group operation and triangular inverses",
+    "subgoals": [
+      "Prove (uv)^(-1)=v^(-1)u^(-1)",
+      "Invert an upper triangular 2 by 2 matrix explicitly",
+      "Check invertibility of triangular matrices by their diagonal entries"
+    ]
+  },
+  {
+    "label": "Components and finite-dimensional dimensions",
+    "section": "Components and finite-dimensional dimensions",
+    "subgoals": [
+      "Compute the dimension of GL_n(R) and direct products",
+      "Distinguish connected components using the determinant sign",
+      "Give an invertible sequence converging to a singular matrix"
+    ]
+  }
+]

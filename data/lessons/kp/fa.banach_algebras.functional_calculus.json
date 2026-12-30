@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Holomorphic functional calculus via the resolvent",
+    "section": "Holomorphic functional calculus via the resolvent",
+    "subgoals": [
+      "Define the Cauchy integral formula for f(a) using resolvents",
+      "Prove independence of the contour from the resolvent identity",
+      "Verify that the calculus is an algebra homomorphism"
+    ]
+  },
+  {
+    "label": "Jordan blocks and derivatives",
+    "section": "Jordan blocks and derivatives",
+    "subgoals": [
+      "Compute f(J) for a 2 by 2 Jordan block",
+      "Derive the derivative formula from the nilpotent Taylor expansion",
+      "Evaluate z^k on a Jordan block and determine the off-diagonal entry"
+    ]
+  },
+  {
+    "label": "Rational functions and resolvent evaluation",
+    "section": "Rational functions and resolvent evaluation",
+    "subgoals": [
+      "Evaluate a rational function 1/(z-c) on a diagonal spectrum",
+      "Relate the resolvent to the rational function calculus",
+      "Decide when 1/z is admissible for a given spectrum"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Combined spectrum is a union",
+    "section": "Combined spectrum is a union",
+    "subgoals": [
+      "Write the block upper triangular form in coordinates x and e",
+      "Compute combined eigenvalue sum from controller and observer poles",
+      "Explain why characteristic polynomial factors into controller and observer parts"
+    ]
+  },
+  {
+    "label": "Minimum decay margin",
+    "section": "Minimum decay margin",
+    "subgoals": [
+      "Take minimum decay rate among controller and observer poles",
+      "Explain why observer poles are often placed faster than controller poles",
+      "Relate decay margin to asymptotic settling rate"
+    ]
+  },
+  {
+    "label": "Characteristic polynomial constant term",
+    "section": "Characteristic polynomial constant term",
+    "subgoals": [
+      "Expand (s+p1)(s+p2)(s+q1)(s+q2) for combined closed loop",
+      "Compute constant term as product of pole magnitudes",
+      "Recognize a zero constant term as a pole at the origin"
+    ]
+  }
+]

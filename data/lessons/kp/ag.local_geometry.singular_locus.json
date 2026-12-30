@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Jacobian matrix, minors and singular locus definition",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Write the Jacobian matrix and its codimension-sized minors",
+      "Define the singular locus as V of ideal plus Jacobian minors",
+      "Reduce the hypersurface criterion to vanishing gradient"
+    ]
+  },
+  {
+    "label": "Closed proper singular locus and component decomposition",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Prove the singular locus is minimized by the Jacobian ideal",
+      "Explain why the smooth locus is nonempty and dense",
+      "Account for intersections of irreducible components in the singular locus"
+    ]
+  },
+  {
+    "label": "Cusp isolated singularity and ruled surface singular line",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Compute the singular locus of the cusp as the origin",
+      "Intersect Jacobian ideal with the curve equation to remove thickening",
+      "Find the singular line of x^2 minus y^2 z in A^3"
+    ]
+  }
+]

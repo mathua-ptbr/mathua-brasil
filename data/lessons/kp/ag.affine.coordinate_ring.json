@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Coordinate ring construction and reducedness",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define k[X] as a quotient by the vanishing ideal",
+      "Prove that I(X) is radical from pointwise vanishing",
+      "Relate closed points to maximal ideals of k[X]"
+    ]
+  },
+  {
+    "label": "Finite generation and contravariant equivalence",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Show finite generation by the coordinate images",
+      "Construct the ring map induced by a polynomial morphism",
+      "Invert the construction to recover a morphism from an algebra map"
+    ]
+  },
+  {
+    "label": "Quotient presentations and nilpotent failure",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Simplify k[x,y] divided by y minus x^2 to k[x]",
+      "Count standard monomials in k[x,y] divided by x^2 and y^3",
+      "Test reducedness of the quotient by x^2 and correct it with the radical"
+    ]
+  }
+]

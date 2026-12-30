@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Parallel-plate capacitance and stored charge",
+    "section": "Parallel-plate capacitance and stored charge",
+    "subgoals": [
+      "Calculate parallel-plate capacitance from area, plate separation and dielectric constant",
+      "Compute stored charge Q = C delta-V on capacitor plates",
+      "Analyze how plate separation and dielectric insertion alter capacitance"
+    ]
+  },
+  {
+    "label": "Equivalent capacitance in series and parallel networks",
+    "section": "Equivalent capacitance in series and parallel networks",
+    "subgoals": [
+      "Combine parallel capacitors by direct summation and series capacitors by reciprocal summation",
+      "Reduce mixed series-parallel capacitor networks step by step",
+      "Determine voltage division across series capacitors carrying equal charge"
+    ]
+  },
+  {
+    "label": "Stored electrostatic energy in a capacitor",
+    "section": "Stored electrostatic energy in a capacitor",
+    "subgoals": [
+      "Compute electrostatic energy stored in a capacitor using (1/2)CV^2 or Q^2/(2C)",
+      "Distinguish constant-voltage from constant-charge energy changes during dielectric insertion",
+      "Verify SI joule dimensions from farads and volts squared"
+    ]
+  }
+]

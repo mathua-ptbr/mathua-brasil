@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Smooth atlases and transition maps using transition maps and the cocycle identity",
+      "Identify the ambient space, dimension and edge conditions in transition maps and the cocycle identity",
+      "Distinguish the intrinsic notion in Smooth atlases and transition maps from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Smooth atlases and transition maps with every hypothesis on transition maps and the cocycle identity",
+      "Reconstruct the proof step for transition maps and the cocycle identity in Smooth atlases and transition maps",
+      "Locate where each hypothesis on transition maps and the cocycle identity is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Smooth atlases and transition maps step by step",
+      "Test a limiting case or counterexample for transition maps and the cocycle identity",
+      "Correct the misconception about transition maps and the cocycle identity with explicit conditions"
+    ]
+  }
+]

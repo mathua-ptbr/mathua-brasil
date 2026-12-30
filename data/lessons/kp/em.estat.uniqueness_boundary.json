@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Mean-value property of harmonic potentials",
+    "section": "Mean-value property of harmonic potentials",
+    "subgoals": [
+      "Evaluate the center potential of a charge-free sphere or circle from its boundary average",
+      "Identify why strict local maxima or minima cannot occur inside a harmonic region",
+      "Verify harmonic boundary averages on symmetric discrete or polynomial potentials"
+    ]
+  },
+  {
+    "label": "Dirichlet potential inside a conducting cavity with fixed boundary",
+    "section": "Dirichlet potential inside a conducting cavity with fixed boundary",
+    "subgoals": [
+      "Match a trial harmonic solution to Dirichlet potentials on concentric boundaries",
+      "Invoke the first uniqueness theorem to conclude the matched potential is exact",
+      "Deduce constant potential inside an empty closed conducting cavity"
+    ]
+  },
+  {
+    "label": "Neumann flux consistency and scaling with total conductor charge",
+    "section": "Neumann flux consistency and scaling with total conductor charge",
+    "subgoals": [
+      "Relate the closed-surface integral of normal potential derivative to enclosed charge",
+      "Verify uniqueness of the electric field when total conductor charges are fixed",
+      "Explain why Neumann boundary conditions fix potential only up to an additive constant"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Final-size equation for SIR",
+    "section": "Final-size equation for SIR",
+    "subgoals": [
+      "Integrate dI/dS to obtain the final-size relation s_inf=s0 exp(-R0 z)",
+      "Write the final-size equation z=s0(1-exp(-R0 z))",
+      "Explain why z>0 only when R0 s0>1"
+    ]
+  },
+  {
+    "label": "Peak prevalence integral",
+    "section": "Peak prevalence integral",
+    "subgoals": [
+      "Integrate dI/dS to express i(s) in terms of s0, s and R0",
+      "Set di/ds=0 to find s_peak=1/R0",
+      "Evaluate i_peak=s0-1/R0-(1/R0)ln(R0 s0)"
+    ]
+  },
+  {
+    "label": "Initial susceptible fraction and attack rate",
+    "section": "Initial susceptible fraction and attack rate",
+    "subgoals": [
+      "Solve or approximate the positive root of z=s0(1-exp(-R0 z))",
+      "Check the outbreak condition R0 s0>1",
+      "Distinguish whole-population attack rate from within-susceptible attack rate"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Work by constant and angled forces",
+    "section": "Work by constant and angled forces",
+    "subgoals": [
+      "Evaluate W = F Delta r cos theta with signed dot product for constant forces",
+      "Identify zero-work forces perpendicular to displacement such as normal and centripetal forces",
+      "Sum individual works from multiple forces acting over a common displacement"
+    ]
+  },
+  {
+    "label": "Work done by variable forces and springs",
+    "section": "Work done by variable forces and springs",
+    "subgoals": [
+      "Integrate a position-dependent force F(x) to compute mechanical work over an interval",
+      "Compute spring work W_s = -1/2 k (x_2^2 - x_1^2) for stretching or compressing a Hookean spring",
+      "Distinguish work done by a spring from work done by an external agent stretching the spring"
+    ]
+  },
+  {
+    "label": "Work-energy theorem for net speed change",
+    "section": "Work-energy theorem for net speed change",
+    "subgoals": [
+      "Apply W_net = Delta K to find final speed from initial speed, mass and net work",
+      "Solve for stopping distance or unknown resistive force using kinetic energy change",
+      "Verify dimensional consistency between joules, newton-meters and kg m^2/s^2"
+    ]
+  }
+]

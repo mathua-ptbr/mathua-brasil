@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Ground-state mean energy and degeneracy pressure",
+    "section": "Ground-state mean energy and degeneracy pressure",
+    "subgoals": [
+      "Compute zero-temperature total energy U_0 = (3/5) N E_F for a 3D non-relativistic Fermi gas",
+      "Calculate degeneracy pressure P_0 = (2/5) n E_F from P = (2/3)(U/V)",
+      "Scale degeneracy pressure P_0 proportional to n^(5/3) / m"
+    ]
+  },
+  {
+    "label": "Fermi gas bulk modulus and compressibility",
+    "section": "Fermi gas bulk modulus and compressibility",
+    "subgoals": [
+      "Derive bulk modulus B_0 = -V (dP_0/dV) = (5/3) P_0 = (2/3) n E_F",
+      "Explain why Pauli degeneracy pressure supports white dwarfs and metals against collapse",
+      "Contrast non-relativistic scaling P proportional to n^(5/3) with relativistic P proportional to n^(4/3)"
+    ]
+  },
+  {
+    "label": "Sommerfeld low-temperature electronic heat capacity",
+    "section": "Sommerfeld low-temperature electronic heat capacity",
+    "subgoals": [
+      "Apply the Sommerfeld expansion C_V = (pi^2 / 2) N k_B (T / T_F) for T << T_F",
+      "Explain why electronic heat capacity is linear in T and far smaller than classical (3/2) N k_B",
+      "Evaluate the low-temperature chemical potential shift mu(T) = E_F [1 - (pi^2/12)(T/T_F)^2]"
+    ]
+  }
+]

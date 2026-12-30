@@ -1,0 +1,29 @@
+[
+  {
+    "label": "TSP and VRP model definitions",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Write degree constraints and subtour elimination inequalities for symmetric TSP",
+      "Define VRP routes, customer demands and vehicle capacity constraints",
+      "State symmetry conventions for counting tours and subsets"
+    ]
+  },
+  {
+    "label": "Subtour counting and capacity bounds",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Derive the count of distinct nontrivial subtour inequalities as 2^(n-1)-n-1",
+      "Prove the demand-based minimum vehicle lower bound by ceiling total demand over capacity",
+      "Explain why degree constraints alone allow disconnected cycle covers"
+    ]
+  },
+  {
+    "label": "Routing counts and capacity example",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute the number of subtour inequalities for a small symmetric TSP",
+      "Count candidate customer subsets for a single vehicle route",
+      "Calculate the minimum vehicle count from customer demands and capacity"
+    ]
+  }
+]

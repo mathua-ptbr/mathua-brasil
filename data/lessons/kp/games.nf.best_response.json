@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Best responses to a pure opponent action",
+    "section": "Best responses to a pure opponent action",
+    "subgoals": [
+      "Find a best response to a pure opponent action",
+      "Identify payoff value and response set when there are ties",
+      "Locate best responses by scanning a column or row of a matrix"
+    ]
+  },
+  {
+    "label": "Best responses to a mixed opponent strategy",
+    "section": "Best responses to a mixed opponent strategy",
+    "subgoals": [
+      "Compute expected payoff of an action against a mixed opponent",
+      "Compare two actions by their expected payoffs",
+      "Recognize that payoffs against unused columns do not affect the comparison"
+    ]
+  },
+  {
+    "label": "Indifference thresholds between responses",
+    "section": "Indifference thresholds between responses",
+    "subgoals": [
+      "Solve linear expected-payoff equations for a mixing threshold",
+      "Interpret the threshold as a boundary between best responses",
+      "Check the direction of the inequality once the threshold is found"
+    ]
+  }
+]

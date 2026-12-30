@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Genetic toggle switch equations",
+    "section": "Genetic toggle switch equations",
+    "subgoals": [
+      "Write the two-gene toggle ODEs and nullclines",
+      "Show the symmetric fixed point obeys x(1+x^n)=A with A=alpha/(delta K)",
+      "Explain why the production function decreases with the opposite repressor"
+    ]
+  },
+  {
+    "label": "Symmetric steady states and stability",
+    "section": "Symmetric steady states and stability",
+    "subgoals": [
+      "Form the toggle Jacobian and find eigenvalues -delta \u00b1 f'(m*)",
+      "Derive |f'(m*)|/delta=n x^n/(1+x^n)",
+      "State the condition for instability of the symmetric steady state"
+    ]
+  },
+  {
+    "label": "Bistability threshold",
+    "section": "Bistability threshold",
+    "subgoals": [
+      "Derive x*=(1/(n-1))^(1/n) at the stability threshold",
+      "Compute A_c and alpha_c=A_c delta K",
+      "Explain the appearance of two asymmetric stable states above threshold"
+    ]
+  }
+]

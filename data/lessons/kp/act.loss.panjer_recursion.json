@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Panjer recursion with Poisson frequency and two-point severity",
+    "section": "Panjer recursion with Poisson frequency and two-point severity",
+    "subgoals": [
+      "Identify $(a,b)$ parameters for Poisson, negative binomial and binomial frequencies",
+      "Set $P(S=0)=p_0$ and compute $P(S=1)$ from the recursion",
+      "Evaluate $P(S=2)$ for a two-point severity with a $(a,b,0)$ frequency"
+    ]
+  },
+  {
+    "label": "Panjer recursion with negative binomial frequency",
+    "section": "Panjer recursion with negative binomial frequency",
+    "subgoals": [
+      "Apply the $y^{j/k}$ weighting in the Panjer sum for $k=2$",
+      "Distinguish $f_1$ and $f_2$ contributions to $P(S=2)$",
+      "Check probabilities sum to at most one for small $k$"
+    ]
+  },
+  {
+    "label": "Panjer recursion with binomial frequency",
+    "section": "Panjer recursion with binomial frequency",
+    "subgoals": [
+      "Detect frequency distributions outside the $(a,b,0)$ class",
+      "Modify the recursion when severity has mass at zero",
+      "Compute $P(S=2)$ under three frequency families and compare"
+    ]
+  }
+]

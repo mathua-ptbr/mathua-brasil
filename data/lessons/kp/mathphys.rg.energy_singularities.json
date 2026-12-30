@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Geodesic congruences and the Raychaudhuri equation",
+    "section": "Geodesic congruences and the Raychaudhuri equation",
+    "subgoals": [
+      "Decompose the velocity gradient B_{mu nu} into expansion theta, shear sigma_{mu nu} and vorticity omega_{mu nu}",
+      "Evaluate d theta / d tau from the 4D timelike (1/3) and null (1/2) Raychaudhuri equations",
+      "Contrast the focusing role of shear against the defocusing centrifugal effect of vorticity"
+    ]
+  },
+  {
+    "label": "Energy conditions and gravitational focusing",
+    "section": "Energy conditions and gravitational focusing",
+    "subgoals": [
+      "Test NEC, WEC, SEC and DEC inequalities on perfect fluids with given (rho, p) or equation of state w",
+      "Translate SEC and NEC into the timelike and null Ricci convergence conditions via Einstein's equations",
+      "Identify dark energy (w < -1/3) and cosmological constant as SEC-violating yet WEC-satisfying sources"
+    ]
+  },
+  {
+    "label": "Caustic blow-up time and the Penrose-Hawking theorems",
+    "section": "Caustic blow-up time and the Penrose-Hawking theorems",
+    "subgoals": [
+      "Compute the upper bound tau_* <= 3 / |theta_0| (timelike) or lambda_* <= 2 / |theta_0| (null) on caustic formation",
+      "Explain why trapped surfaces combined with NEC force null geodesic incompleteness in Penrose's theorem",
+      "Distinguish geodesic incompleteness from curvature blow-up in singularity theorems"
+    ]
+  }
+]

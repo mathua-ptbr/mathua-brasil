@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Efficiency and individual rationality",
+    "section": "Efficiency and individual rationality",
+    "subgoals": [
+      "State the efficiency and individual rationality conditions for imputations",
+      "Compute the maximum payoff to one player given others' lower bounds",
+      "Check whether a payoff vector is an imputation"
+    ]
+  },
+  {
+    "label": "Coalition core constraints",
+    "section": "Coalition core constraints",
+    "subgoals": [
+      "Write core constraints for two-player coalitions",
+      "Compute the minimum payoff satisfying individual rationality and core constraints",
+      "Determine whether a proposed allocation is blocked by a coalition"
+    ]
+  },
+  {
+    "label": "Core nonemptiness in a symmetric game",
+    "section": "Core nonemptiness in a symmetric game",
+    "subgoals": [
+      "Derive the minimum grand value supporting an equal split in the core",
+      "Check blockability of an imputation by pair coalitions",
+      "Solve symmetric core existence conditions"
+    ]
+  }
+]

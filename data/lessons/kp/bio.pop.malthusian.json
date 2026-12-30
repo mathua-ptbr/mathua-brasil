@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Continuous exponential law and doubling time",
+    "section": "Continuous exponential law and doubling time",
+    "subgoals": [
+      "Write N(t)=N0 exp(rt) from the rate equation and identify the sign of r",
+      "Solve exp(r t_d)=2 for the doubling time and show N0 cancels",
+      "Compute N(t) from N0, r and t with correct units"
+    ]
+  },
+  {
+    "label": "Discrete geometric growth",
+    "section": "Discrete geometric growth",
+    "subgoals": [
+      "Iterate N_{t+1} = lambda N_t to obtain N_t = N0 lambda^t",
+      "Relate the finite factor lambda to the continuous rate through r=ln lambda",
+      "Distinguish geometric growth from constant absolute increments"
+    ]
+  },
+  {
+    "label": "Net growth rate and half-life",
+    "section": "Net growth rate and half-life",
+    "subgoals": [
+      "Compute half-life from a negative per-capita rate",
+      "Convert between percentage growth per unit time and the decimal rate r",
+      "Check that doubling time is halved when r is doubled"
+    ]
+  }
+]

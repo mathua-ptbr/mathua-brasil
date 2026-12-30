@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Objects of a slice category",
+    "section": "Objects of a slice category",
+    "subgoals": [
+      "Define the objects and morphisms involved in objects of a slice category",
+      "Apply the stated property in objects of a slice category to a finite configuration",
+      "Check a boundary case or counterexample for objects of a slice category"
+    ]
+  },
+  {
+    "label": "Coslice categories and reversed arrows",
+    "section": "Coslice categories and reversed arrows",
+    "subgoals": [
+      "Define the objects and morphisms involved in coslice categories and reversed arrows",
+      "Apply the stated property in coslice categories and reversed arrows to a finite configuration",
+      "Check a boundary case or counterexample for coslice categories and reversed arrows"
+    ]
+  },
+  {
+    "label": "Slice morphisms in a finite category",
+    "section": "Slice morphisms in a finite category",
+    "subgoals": [
+      "Define the objects and morphisms involved in slice morphisms in a finite category",
+      "Apply the stated property in slice morphisms in a finite category to a finite configuration",
+      "Check a boundary case or counterexample for slice morphisms in a finite category"
+    ]
+  }
+]

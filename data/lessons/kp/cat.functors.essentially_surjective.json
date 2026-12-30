@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Essential surjectivity up to isomorphism",
+    "section": "Essential surjectivity up to isomorphism",
+    "subgoals": [
+      "State the definition and hypotheses in essential surjectivity up to isomorphism",
+      "Compute the finite count or construction in essential surjectivity up to isomorphism",
+      "Test a boundary case or counterexample for essential surjectivity up to isomorphism"
+    ]
+  },
+  {
+    "label": "Equivalences of discrete categories",
+    "section": "Equivalences of discrete categories",
+    "subgoals": [
+      "State the definition and hypotheses in equivalences of discrete categories",
+      "Compute the finite count or construction in equivalences of discrete categories",
+      "Test a boundary case or counterexample for equivalences of discrete categories"
+    ]
+  },
+  {
+    "label": "Essentially surjective functors into groupoids",
+    "section": "Essentially surjective functors into groupoids",
+    "subgoals": [
+      "State the definition and hypotheses in essentially surjective functors into groupoids",
+      "Compute the finite count or construction in essentially surjective functors into groupoids",
+      "Test a boundary case or counterexample for essentially surjective functors into groupoids"
+    ]
+  }
+]

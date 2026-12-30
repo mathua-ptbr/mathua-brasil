@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Spectrum, resolvent and compactness",
+    "section": "Spectrum, resolvent and compactness",
+    "subgoals": [
+      "Define the spectrum as the complement of the invertible group",
+      "Prove that the spectrum lies in the disk of radius ||a||",
+      "Explain why the spectrum is nonempty over C"
+    ]
+  },
+  {
+    "label": "Spectral mapping theorem",
+    "section": "Spectral mapping theorem",
+    "subgoals": [
+      "Prove sigma(p(a))=p(sigma(a)) for polynomials",
+      "Use a factorization to reduce invertibility of p(a)-mu 1 to linear factors",
+      "Apply spectral mapping to compute the spectrum of a square"
+    ]
+  },
+  {
+    "label": "Examples: diagonal, triangular and nilpotent spectra",
+    "section": "Examples: diagonal, triangular and nilpotent spectra",
+    "subgoals": [
+      "Compute spectra of diagonal and triangular matrices",
+      "Prove that a nilpotent element has spectrum {0}",
+      "Count distinct spectral values from diagonal entries"
+    ]
+  }
+]

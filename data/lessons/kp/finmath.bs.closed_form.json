@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions of d1, d2 and the formula",
+    "section": "Black-Scholes closed-form pricing formula: definition and assumptions",
+    "subgoals": [
+      "Write d1 and d2 in terms of stock price, strike, rate, volatility and maturity",
+      "Write the Black-Scholes call and put formulas using the standard normal CDF",
+      "State the geometric Brownian motion, European exercise, no-dividend and frictionless assumptions"
+    ]
+  },
+  {
+    "label": "Risk-neutral and PDE derivation",
+    "section": "Black-Scholes closed-form pricing formula: derivation and core formulas",
+    "subgoals": [
+      "Express the call as a discounted risk-neutral expectation of the positive part payoff",
+      "Integrate the lognormal payoff to obtain N(d1) and N(d2) terms in the call formula",
+      "Derive the put formula from call-put parity or by direct integration"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Black-Scholes closed-form pricing formula: worked example and boundary cases",
+    "subgoals": [
+      "Compute d1, d2, call price and put price for an at-the-money one-year option",
+      "Verify put-call parity using the computed call and put prices",
+      "Check the zero-volatility, zero-maturity and extreme moneyness limits"
+    ]
+  }
+]

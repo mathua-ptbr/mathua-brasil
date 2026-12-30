@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Cross-product torque and lever arm",
+    "section": "Cross-product torque and lever arm",
+    "subgoals": [
+      "Compute planar torque tau_z = x F_y - y F_x or r F sin phi with right-hand sign",
+      "Identify zero torque when the line of action of a force passes through the pivot",
+      "Calculate required force magnitude from a target torque and perpendicular lever arm"
+    ]
+  },
+  {
+    "label": "Particle angular momentum and impact parameter",
+    "section": "Particle angular momentum and impact parameter",
+    "subgoals": [
+      "Evaluate L_z = m(x v_y - y v_x) for a particle in Cartesian coordinates",
+      "Compute angular momentum magnitude L = m b v from mass, speed and impact parameter b",
+      "Relate polar angular momentum m r^2 theta-dot to areal sweep rate"
+    ]
+  },
+  {
+    "label": "Rotational second law and angular momentum conservation",
+    "section": "Rotational second law and angular momentum conservation",
+    "subgoals": [
+      "Apply tau = dL/dt to compute angular momentum change over a time interval",
+      "Use conservation of L = m r v_perp for a particle pulled inward on a frictionless table",
+      "Predict kinetic energy increase when radial tension shortens the orbit radius at fixed L"
+    ]
+  }
+]

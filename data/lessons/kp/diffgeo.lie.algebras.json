@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Lie algebras and Lie bracket using the alternating bracket, Jacobi identity and classical matrix examples",
+      "Identify the ambient space, dimension and edge conditions in the alternating bracket, Jacobi identity and classical matrix examples",
+      "Distinguish the intrinsic notion in Lie algebras and Lie bracket from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Lie algebras and Lie bracket with every hypothesis on the alternating bracket, Jacobi identity and classical matrix examples",
+      "Reconstruct the proof step for the alternating bracket, Jacobi identity and classical matrix examples in Lie algebras and Lie bracket",
+      "Locate where each hypothesis on the alternating bracket, Jacobi identity and classical matrix examples is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Lie algebras and Lie bracket step by step",
+      "Test a limiting case or counterexample for the alternating bracket, Jacobi identity and classical matrix examples",
+      "Correct the misconception about the alternating bracket, Jacobi identity and classical matrix examples with explicit conditions"
+    ]
+  }
+]

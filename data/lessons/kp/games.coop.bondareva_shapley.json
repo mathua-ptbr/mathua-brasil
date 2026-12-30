@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Balanced collections and weighted sums",
+    "section": "Balanced collections and weighted sums",
+    "subgoals": [
+      "Verify balance weights for a collection of coalitions",
+      "Compute the weighted value sum for a balanced collection",
+      "State the Bondareva-Shapley inequality direction"
+    ]
+  },
+  {
+    "label": "Core surplus and the balanced inequality",
+    "section": "Core surplus and the balanced inequality",
+    "subgoals": [
+      "Compute the slack in a balanced inequality",
+      "Relate nonnegative surplus to core existence",
+      "Apply the pair-weighting formula for three players"
+    ]
+  },
+  {
+    "label": "Shortfall and minimum grand value",
+    "section": "Shortfall and minimum grand value",
+    "subgoals": [
+      "Compute the minimum increase in grand value needed for balance",
+      "Interpret a positive shortfall as a core obstruction",
+      "Evaluate the balanced inequality at boundary values"
+    ]
+  }
+]

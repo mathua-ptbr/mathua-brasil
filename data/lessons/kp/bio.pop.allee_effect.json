@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Strong Allee growth model",
+    "section": "Strong Allee growth model",
+    "subgoals": [
+      "Write the strong Allee growth model and list its three equilibria",
+      "Determine the sign of dN/dt on each interval between equilibria",
+      "Explain why A is an unstable separatrix"
+    ]
+  },
+  {
+    "label": "Extinction threshold and basins of attraction",
+    "section": "Extinction threshold and basins of attraction",
+    "subgoals": [
+      "Linearize the strong Allee equation at 0, A and K",
+      "Classify each equilibrium as stable or unstable",
+      "Use the sign chart to identify extinction and persistence basins"
+    ]
+  },
+  {
+    "label": "Maximum growth density and weak Allee effect",
+    "section": "Maximum growth density and weak Allee effect",
+    "subgoals": [
+      "Differentiate total growth to find the density of maximal recruitment",
+      "Distinguish strong from weak Allee effects by the sign near zero",
+      "Compare the low-density per-capita growth with the logistic case"
+    ]
+  }
+]

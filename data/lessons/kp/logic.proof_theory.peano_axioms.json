@@ -1,0 +1,29 @@
+[
+  {
+    "label": "The axioms and the induction schema",
+    "section": "The axioms and the induction schema",
+    "subgoals": [
+      "Write the successor, addition and multiplication axioms of first-order PA in the language with 0, S, + and times",
+      "Instantiate the induction schema for a chosen formula with and without parameters",
+      "Verify numeral equalities such as m+n and m*n by applying the recursion axioms step by step"
+    ]
+  },
+  {
+    "label": "Standard and nonstandard models",
+    "section": "Standard and nonstandard models",
+    "subgoals": [
+      "Construct a nonstandard model of PA using compactness with a fresh element above every numeral",
+      "Distinguish first-order induction over definable sets from second-order induction over all subsets",
+      "Explain why the order type of a nonstandard model is N followed by copies of Z and why full induction blocks them"
+    ]
+  },
+  {
+    "label": "Recursive arithmetic and finite verification",
+    "section": "Recursive arithmetic and finite verification",
+    "subgoals": [
+      "Evaluate finite sums or products using the recursive definitions of addition and multiplication",
+      "Count the induction instances in a finite PA fragment from predicate and formula parameters",
+      "Connect primitive recursive definitions to representability inside first-order arithmetic"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "de Broglie wavelength and momentum",
+    "section": "de Broglie wavelength and momentum",
+    "subgoals": [
+      "Compute de Broglie wavelength lambda = h/p = h/(mv) and wavenumber k = p/hbar for massive particles",
+      "Compare de Broglie wavelengths of different particles sharing equal kinetic energy or equal speed",
+      "Compute particle kinetic energy and momentum from a measured matter-wave wavelength"
+    ]
+  },
+  {
+    "label": "Accelerating voltage and electron wavelength",
+    "section": "Accelerating voltage and electron wavelength",
+    "subgoals": [
+      "Calculate electron de Broglie wavelength lambda = h/sqrt(2 m_e e V) from accelerating potential V",
+      "Determine required accelerating voltage to achieve a target electron-microscope resolution wavelength",
+      "Check nonrelativistic validity by comparing eV against electron rest energy 511 keV"
+    ]
+  },
+  {
+    "label": "Bragg crystal diffraction of matter waves",
+    "section": "Bragg crystal diffraction of matter waves",
+    "subgoals": [
+      "Apply Bragg's law 2 d sin(theta) = n lambda to electron or neutron crystal diffraction peaks",
+      "Compute crystal plane spacing d or grazing angle theta from accelerating voltage and diffraction order",
+      "Determine the highest diffraction order observable for a given interplanar spacing and particle wavelength"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Holonomic constraints and degree-of-freedom counting",
+    "section": "Holonomic constraints and degree-of-freedom counting",
+    "subgoals": [
+      "Calculate degrees of freedom n = dN minus m for particles with independent holonomic constraints",
+      "Identify redundant distance constraints in rigid multi-particle assemblies",
+      "Distinguish holonomic, scleronomic, rheonomic and nonholonomic constraints"
+    ]
+  },
+  {
+    "label": "Differentiating constraints for velocity and acceleration links",
+    "section": "Differentiating constraints for velocity and acceleration links",
+    "subgoals": [
+      "Write the linear length constraint for an inextensible rope over fixed and movable pulleys",
+      "Differentiate a rope constraint once and twice to relate block velocities and accelerations",
+      "Track positive coordinate directions consistently so relative acceleration signs are exact"
+    ]
+  },
+  {
+    "label": "Rolling and velocity-level constraints",
+    "section": "Rolling and velocity-level constraints",
+    "subgoals": [
+      "Apply the no-slip rolling condition v = R omega and a = R alpha to coupled translational-rotational systems",
+      "Determine when a velocity constraint integrates into a holonomic position relation",
+      "Compute constrained speed of one endpoint of a rigid rod sliding along orthogonal walls"
+    ]
+  }
+]

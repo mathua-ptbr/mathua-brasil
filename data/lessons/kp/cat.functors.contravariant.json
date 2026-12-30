@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Contravariant functors reverse composition",
+    "section": "Contravariant functors reverse composition",
+    "subgoals": [
+      "State the definition and hypotheses in contravariant functors reverse composition",
+      "Compute the finite count or construction in contravariant functors reverse composition",
+      "Test a boundary case or counterexample for contravariant functors reverse composition"
+    ]
+  },
+  {
+    "label": "Contravariant functors on discrete categories",
+    "section": "Contravariant functors on discrete categories",
+    "subgoals": [
+      "State the definition and hypotheses in contravariant functors on discrete categories",
+      "Compute the finite count or construction in contravariant functors on discrete categories",
+      "Test a boundary case or counterexample for contravariant functors on discrete categories"
+    ]
+  },
+  {
+    "label": "Contravariant functors between cyclic monoids",
+    "section": "Contravariant functors between cyclic monoids",
+    "subgoals": [
+      "State the definition and hypotheses in contravariant functors between cyclic monoids",
+      "Compute the finite count or construction in contravariant functors between cyclic monoids",
+      "Test a boundary case or counterexample for contravariant functors between cyclic monoids"
+    ]
+  }
+]

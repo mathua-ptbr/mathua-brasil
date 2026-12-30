@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Gibbs free energy G = H - TS",
+    "section": "Gibbs free energy G = H - TS",
+    "subgoals": [
+      "Compute Gibbs free energy G = H - TS = U + PV - TS",
+      "Identify G(T, P, N) as the double Legendre transform of U with natural variables T and P",
+      "Evaluate Delta G = Delta H - T Delta S at constant temperature and pressure"
+    ]
+  },
+  {
+    "label": "Spontaneity criterion at constant T and P",
+    "section": "Spontaneity criterion at constant T and P",
+    "subgoals": [
+      "Determine reaction or phase-change spontaneity from the sign of Delta G",
+      "Find the crossover equilibrium temperature T_eq = Delta H / Delta S",
+      "Classify the four sign combinations of Delta H and Delta S across temperature"
+    ]
+  },
+  {
+    "label": "Non-expansion work and pressure dependence of G",
+    "section": "Non-expansion work and pressure dependence of G",
+    "subgoals": [
+      "Apply W_other,max = -Delta G to electrochemical cells and biological reactions",
+      "Extract S = -(dG/dT)_{P,N} and V = (dG/dP)_{T,N} from dG = -S dT + V dP + mu dN",
+      "Compute isothermal pressure shifts Delta G = nRT ln(P_2/P_1) for ideal gases and V Delta P for liquids"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Kelvin circulation conservation under area change",
+    "section": "Kelvin circulation conservation under area change",
+    "subgoals": [
+      "State Kelvin's circulation theorem and its barotropic inviscid assumptions",
+      "Apply constant circulation omega times area to compute new vorticity",
+      "Explain why contraction amplifies vorticity magnitude"
+    ]
+  },
+  {
+    "label": "Helmholtz vortex tube stretching",
+    "section": "Helmholtz vortex tube stretching",
+    "subgoals": [
+      "State Helmholtz vortex line and vortex tube theorems",
+      "Compute vorticity amplification from axial vortex stretching",
+      "Combine volume conservation with circulation conservation for a stretching tube"
+    ]
+  },
+  {
+    "label": "Baroclinic generation of circulation",
+    "section": "Baroclinic generation of circulation",
+    "subgoals": [
+      "Derive the baroclinic source term in Kelvin's theorem",
+      "Compute circulation generation from misaligned density and pressure gradients",
+      "Explain why barotropic flow has zero baroclinic vorticity production"
+    ]
+  }
+]

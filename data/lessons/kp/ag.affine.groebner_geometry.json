@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Monomial orders, initial ideals and normal forms",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Fix a monomial order and compute leading monomials",
+      "Define the initial ideal and standard monomials",
+      "Reduce a polynomial by a list of generators"
+    ]
+  },
+  {
+    "label": "Groebner basis theorem and standard monomial basis",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Relate ideal membership to vanishing normal form",
+      "Prove standard monomials form a basis of the quotient",
+      "Use Buchberger's S-polynomial criterion"
+    ]
+  },
+  {
+    "label": "Complete intersection count and non-basis failure",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Verify a Groebner basis for (x^2 minus y, y^2) and count standard monomials",
+      "Reduce x^2 y to zero in that basis",
+      "Show (x^2 minus y, xy) is not a Groebner basis in lex order"
+    ]
+  }
+]

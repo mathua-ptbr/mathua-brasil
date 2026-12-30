@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Two-state tunneling Hamiltonian and level splitting",
+    "section": "Two-state tunneling Hamiltonian and level splitting",
+    "subgoals": [
+      "Compute symmetric ground energy E_+ = E_0 - Delta/2 and antisymmetric excited energy E_- = E_0 + Delta/2",
+      "Determine tunnel splitting Delta from the off-diagonal coupling matrix element -Delta/2",
+      "Explain why the nodeless symmetric state |+> always lies lower in energy than |->"
+    ]
+  },
+  {
+    "label": "Coherent left-right tunneling oscillations",
+    "section": "Coherent left-right tunneling oscillations",
+    "subgoals": [
+      "Evaluate left-well probability P_L(t) = cos^2(Delta t / (2 hbar)) and right-well probability P_R(t) = sin^2(Delta t / (2 hbar))",
+      "Compute left-to-right flip time t_flip = pi hbar / Delta and full revival period T_tun = 2 pi hbar / Delta",
+      "Calculate radiative transition frequency f = Delta / h between the split doublet levels"
+    ]
+  },
+  {
+    "label": "Asymmetric double wells and detuned mixing",
+    "section": "Asymmetric double wells and detuned mixing",
+    "subgoals": [
+      "Compute avoided-crossing energy splitting sqrt(delta^2 + Delta^2) for a biased double well",
+      "Calculate maximum tunneling transfer probability P_R,max = Delta^2 / (delta^2 + Delta^2) under detuning delta",
+      "Analyze suppression of tunneling when energy bias |delta| greatly exceeds tunnel coupling Delta"
+    ]
+  }
+]

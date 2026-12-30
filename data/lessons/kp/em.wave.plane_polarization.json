@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Transverse wave phase, wavenumber and propagation direction",
+    "section": "Transverse wave phase, wavenumber and propagation direction",
+    "subgoals": [
+      "Identify propagation direction and phase speed from the phase k dot r - omega t",
+      "Determine magnetic field vector B = (1/c)(k-hat x E) for a transverse plane wave",
+      "Verify orthogonality of E, B and wavevector k from Maxwell's equations"
+    ]
+  },
+  {
+    "label": "Malus's law for linearly polarized transmission",
+    "section": "Malus's law for linearly polarized transmission",
+    "subgoals": [
+      "Compute transmitted intensity I = I_0 cos^2(theta) through an ideal linear polarizer",
+      "Apply the factor of 1/2 for unpolarized light entering an initial polarizer",
+      "Track intensity through a multi-polarizer stack using sequential relative angles"
+    ]
+  },
+  {
+    "label": "Superposition of orthogonal linear modes into elliptical or circular polarization",
+    "section": "Superposition of orthogonal linear modes into elliptical or circular polarization",
+    "subgoals": [
+      "Classify polarization as linear, circular or elliptical from amplitudes and phase lag delta",
+      "Compute total intensity of superposed orthogonal polarization components",
+      "Distinguish circular polarization intensity E_0^2 / Z_0 from single linear component intensity"
+    ]
+  }
+]

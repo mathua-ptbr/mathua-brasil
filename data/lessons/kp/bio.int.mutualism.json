@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Facultative mutualism equations",
+    "section": "Facultative mutualism equations",
+    "subgoals": [
+      "Write the facultative mutualism equations and per-capita growth rates",
+      "Show that each species persists alone when its partner is zero",
+      "Sketch the upward-sloping zero-growth isoclines"
+    ]
+  },
+  {
+    "label": "Coexistence and runaway conditions",
+    "section": "Coexistence and runaway conditions",
+    "subgoals": [
+      "Solve the mutualism isoclines for coexistence N1* and N2*",
+      "Derive the runaway threshold beta12 beta21=1",
+      "Explain why nonlinear saturation is needed beyond the threshold"
+    ]
+  },
+  {
+    "label": "Obligate mutualism and Allee thresholds",
+    "section": "Obligate mutualism and Allee thresholds",
+    "subgoals": [
+      "Write an obligate mutualism model with negative single-species growth",
+      "Find the partner density threshold a1/beta12 needed for positive growth",
+      "Explain why obligate mutualisms can have a joint Allee threshold"
+    ]
+  }
+]

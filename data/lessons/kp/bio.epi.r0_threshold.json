@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Basic reproduction number R0",
+    "section": "Basic reproduction number R0",
+    "subgoals": [
+      "Define R0 as expected secondary cases from one case in a fully susceptible population",
+      "Compute R0=beta/gamma from rates with units cancelled",
+      "Distinguish R0 from the effective reproduction number R_t"
+    ]
+  },
+  {
+    "label": "Early exponential growth rate",
+    "section": "Early exponential growth rate",
+    "subgoals": [
+      "Derive r=beta-gamma from the linearized infected equation",
+      "Relate r=gamma(R0-1) to the threshold R0=1",
+      "Estimate R0 from observed exponential growth rate and recovery rate"
+    ]
+  },
+  {
+    "label": "Critical susceptible fraction",
+    "section": "Critical susceptible fraction",
+    "subgoals": [
+      "Compute the critical susceptible fraction s_c=1/R0=gamma/beta",
+      "Use R0 s_c=1 to predict whether cases grow or decline",
+      "Connect s_c to the herd immunity threshold 1-1/R0"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Fermat's principle and Snell's law",
+    "section": "Fermat's principle and Snell's law",
+    "subgoals": [
+      "Calculate refracted angle or refractive index using Snell's law n_1 sin(theta_1) = n_2 sin(theta_2)",
+      "Compute critical angle theta_c = arcsin(n_2/n_1) for total internal reflection at a high-to-low index boundary",
+      "Evaluate optical path length OPL = n * d across layered dielectric slabs"
+    ]
+  },
+  {
+    "label": "Paraxial thin-lens and mirror equations",
+    "section": "Paraxial thin-lens and mirror equations",
+    "subgoals": [
+      "Solve 1/s_o + 1/s_i = 1/f for image distance, object distance or focal length with Gaussian signs",
+      "Apply the lensmaker's equation 1/f = (n - 1)(1/R_1 - 1/R_2) to symmetric and plano-convex lenses",
+      "Compute mirror focal length f = R/2 and classify images as real or virtual"
+    ]
+  },
+  {
+    "label": "Lateral magnification and optical power",
+    "section": "Lateral magnification and optical power",
+    "subgoals": [
+      "Compute transverse magnification m = -s_i / s_o and final image height from object and image distances",
+      "Determine equivalent focal length and dioptric power P = 1/f_1 + 1/f_2 of two thin lenses in contact",
+      "Locate the final image produced by a two-lens compound optical system sequentially"
+    ]
+  }
+]

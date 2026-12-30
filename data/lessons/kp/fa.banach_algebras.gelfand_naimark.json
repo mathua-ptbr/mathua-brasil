@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Commutative Gelfand-Naimark theorem",
+    "section": "Commutative Gelfand-Naimark theorem",
+    "subgoals": [
+      "State the commutative Gelfand-Naimark theorem with all hypotheses",
+      "Show that the Gelfand transform preserves the involution",
+      "Identify the character space of C(X) as X"
+    ]
+  },
+  {
+    "label": "Norm from character values and spectral radius",
+    "section": "Norm from character values and spectral radius",
+    "subgoals": [
+      "Prove the norm formula from character values in a commutative C-star algebra",
+      "Check the norm of a coordinate element in C^n",
+      "Distinguish this isometry from the contractive general Banach-algebra Gelfand transform"
+    ]
+  },
+  {
+    "label": "Maximal ideals and finite-dimensional quotients",
+    "section": "Maximal ideals and finite-dimensional quotients",
+    "subgoals": [
+      "Compute codimension and dimension of evaluation maximal ideals in C^n",
+      "Describe the noncommutative faithful Hilbert-space representation statement",
+      "Explain why M_2(C) is not isomorphic to any C(X)"
+    ]
+  }
+]

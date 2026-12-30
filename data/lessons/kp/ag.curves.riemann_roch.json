@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Riemann-Roch spaces and index of speciality",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define L(D) and l(D) for a divisor D on a smooth curve",
+      "Define canonical divisor and index of speciality",
+      "State Riemann-Roch with its exact hypotheses"
+    ]
+  },
+  {
+    "label": "Proof from Euler characteristic and Serre duality",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Express Euler characteristic of O(D) as d plus one minus g",
+      "Use Serre duality to identify h1 with l(K minus D)",
+      "Derive l(D) equals d minus g plus one for large degree"
+    ]
+  },
+  {
+    "label": "P1 sections dimension and genus two small divisor check",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Compute l(3 times infinity) on P^1 as four",
+      "Describe the basis of cubic functions",
+      "Check the genus two divisor D=0 against Riemann-Roch with l(K)=2"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Vorticity stretching by velocity gradients",
+    "section": "Vorticity stretching by velocity gradients",
+    "subgoals": [
+      "Write the incompressible vorticity transport equation with stretching and diffusion",
+      "Compute the vortex stretching term for axial vorticity and axial strain",
+      "Explain why stretching amplifies vorticity in three dimensions but not in pure 2D"
+    ]
+  },
+  {
+    "label": "Viscous diffusion of a vorticity mode",
+    "section": "Viscous diffusion of a vorticity mode",
+    "subgoals": [
+      "Solve the vorticity diffusion equation for a Fourier mode",
+      "Compute the remaining fraction of a diffusing vorticity mode",
+      "Explain why viscosity damps high-wavenumber structures faster"
+    ]
+  },
+  {
+    "label": "Viscous vorticity diffusion time",
+    "section": "Viscous vorticity diffusion time",
+    "subgoals": [
+      "Estimate viscous vorticity diffusion time as L\u00b2/nu",
+      "Use consistent units when length is in millimetres and viscosity in mm\u00b2/s",
+      "Compare diffusion times across fluids with different kinematic viscosity"
+    ]
+  }
+]

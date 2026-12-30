@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions of implied volatility and smile",
+    "section": "Implied volatility and the volatility smile: definition and assumptions",
+    "subgoals": [
+      "Define implied volatility as the Black-Scholes volatility matching an observed option price",
+      "State the no-arbitrage price bounds that guarantee existence and uniqueness of implied volatility",
+      "Define volatility skew and butterfly in terms of wing and at-the-money implied volatilities"
+    ]
+  },
+  {
+    "label": "Monotonicity and Newton derivation",
+    "section": "Implied volatility and the volatility smile: derivation and core formulas",
+    "subgoals": [
+      "Show that Black-Scholes call price is strictly increasing in volatility with vega positive",
+      "Derive the zero-volatility and infinite-volatility price limits and the intermediate-value argument",
+      "Derive the Newton update for implied volatility from a first-order Taylor expansion"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Implied volatility and the volatility smile: worked example and boundary cases",
+    "subgoals": [
+      "Perform one Newton step on implied volatility and convert the decimal update to percentage points",
+      "Compute volatility skew and butterfly from put, at-the-money and call implied volatilities",
+      "Construct a price below the no-arbitrage lower bound and show no implied volatility exists"
+    ]
+  }
+]

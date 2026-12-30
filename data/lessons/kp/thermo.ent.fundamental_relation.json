@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Differential energy change from T dS - P dV",
+    "section": "Differential energy change from T dS - P dV",
+    "subgoals": [
+      "Compute infinitesimal internal energy change dU = T dS - P dV from state variations",
+      "Recognize that dU = T dS - P dV holds between nearby equilibrium states even for irreversible paths",
+      "Track opposite signs of thermal contribution (+T dS) and mechanical expansion (-P dV)"
+    ]
+  },
+  {
+    "label": "Partial derivatives for temperature and pressure",
+    "section": "Partial derivatives for temperature and pressure",
+    "subgoals": [
+      "Identify T = (dU/dS)_V and P = -(dU/dV)_S from U(S, V)",
+      "Invert to the entropy representation 1/T = (dS/dU)_V and P/T = (dS/dV)_U",
+      "Extract equations of state directly from a given fundamental relation U(S, V) or S(U, V)"
+    ]
+  },
+  {
+    "label": "Combining first and second laws for open systems",
+    "section": "Combining first and second laws for open systems",
+    "subgoals": [
+      "Include chemical work mu dN in the open-system identity dU = T dS - P dV + mu dN",
+      "Identify mu = (dU/dN)_{S,V} and -mu/T = (dS/dN)_{U,V}",
+      "Verify dimensional consistency across all three energy terms T dS, P dV and mu dN"
+    ]
+  }
+]

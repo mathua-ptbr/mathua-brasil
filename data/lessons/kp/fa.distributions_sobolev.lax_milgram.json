@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Coercive bilinear forms and the theorem",
+    "section": "Coercive bilinear forms and the theorem",
+    "subgoals": [
+      "State the boundedness and coercivity hypotheses for Lax-Milgram",
+      "Prove uniqueness and the stability estimate from coercivity",
+      "Outline the Riesz representation proof of existence"
+    ]
+  },
+  {
+    "label": "Energy identity and the symmetric variational case",
+    "section": "Energy identity and the symmetric variational case",
+    "subgoals": [
+      "Derive the energy identity B(u,u)=f(u)",
+      "Minimize the symmetric energy functional and prove coercivity implies uniqueness",
+      "Compute the energy B(u,u) for a scalar coercive form"
+    ]
+  },
+  {
+    "label": "Finite-dimensional diagonal systems",
+    "section": "Finite-dimensional diagonal systems",
+    "subgoals": [
+      "Solve the Lax-Milgram equation for a diagonal positive definite matrix",
+      "Check coercivity and boundedness constants from eigenvalues",
+      "Contrast a symmetric form with a nonsymmetric coercive form"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Closed operators and graph norms",
+    "section": "Closed operators and graph norms",
+    "subgoals": [
+      "Define closed operators by closedness of the graph",
+      "Compute graph norms from Pythagorean norm components",
+      "Show that bounded everywhere-defined operators are closed"
+    ]
+  },
+  {
+    "label": "Multiplication operators and unboundedness",
+    "section": "Multiplication operators and unboundedness",
+    "subgoals": [
+      "Describe domains of multiplication operators on L2",
+      "Compute the norm of multiplication by a linear function",
+      "Identify when a multiplication operator is self-adjoint"
+    ]
+  },
+  {
+    "label": "Adjoints, deficiency indices and extensions",
+    "section": "Adjoints, deficiency indices and extensions",
+    "subgoals": [
+      "Define the adjoint of a densely defined operator",
+      "Relate symmetry to T subset T*",
+      "Compute deficiency sums for direct sums of differential operators"
+    ]
+  }
+]

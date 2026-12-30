@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Crawford-Sobel partitions and cut points",
+    "section": "Crawford-Sobel partitions and cut points",
+    "subgoals": [
+      "Count contiguous partitions of a finite state space",
+      "Interpret Crawford-Sobel message intervals as partitions",
+      "Relate number of messages to number of cut points"
+    ]
+  },
+  {
+    "label": "Babbling and uninformative equilibria",
+    "section": "Babbling and uninformative equilibria",
+    "subgoals": [
+      "Compute receiver payoff in a babbling equilibrium",
+      "Explain why babbling is always an equilibrium",
+      "Identify when cheap talk conveys no information"
+    ]
+  },
+  {
+    "label": "Value of information over babbling",
+    "section": "Value of information over babbling",
+    "subgoals": [
+      "Compute the value of full information relative to babbling",
+      "Evaluate average payoff with equally likely states",
+      "Bound the welfare gain from cheap-talk communication"
+    ]
+  }
+]

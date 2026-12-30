@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Universal Clifford algebra Cl(p, q) and dimension 2^n",
+    "section": "Universal Clifford algebra Cl(p, q) and dimension 2^n",
+    "subgoals": [
+      "Compute the total dimension 2^d and grade-k binomial counts C(d, k) of a Clifford algebra",
+      "Verify the defining anticommutation relation {gamma^mu, gamma^nu} = 2 eta^{mu nu} I",
+      "Compute the chirality element gamma_5 and verify its anticommutation with gamma^mu in even dimensions"
+    ]
+  },
+  {
+    "label": "Complex Clifford algebras and spinor dimension 2^(floor(d/2))",
+    "section": "Complex Clifford algebras and spinor dimension 2^(floor(d/2))",
+    "subgoals": [
+      "Determine the irreducible Dirac spinor dimension 2^(floor(d/2)) in even and odd spacetime dimensions",
+      "Explain why odd dimensions admit two inequivalent irreducible representations of Cl(d)",
+      "Construct the Lorentz spinor generators S^{mu nu} = (i/4)[gamma^mu, gamma^nu] inside the Clifford algebra"
+    ]
+  },
+  {
+    "label": "Gamma-matrix traces, contractions and Lorentz generators",
+    "section": "Gamma-matrix traces, contractions and Lorentz generators",
+    "subgoals": [
+      "Evaluate traces of two and four Feynman-slashed four-vectors Tr(a_slash b_slash) and Tr(a_slash b_slash c_slash d_slash)",
+      "Apply gamma-matrix contraction identities gamma_mu gamma^mu = d I and gamma_mu gamma^alpha gamma^mu = (2 - d) gamma^alpha",
+      "Identify why traces of odd gamma products vanish in even dimensions but can be nonzero in odd dimensions"
+    ]
+  }
+]

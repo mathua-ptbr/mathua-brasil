@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions of delta and gamma",
+    "section": "Option delta and gamma: definition and assumptions",
+    "subgoals": [
+      "Define delta and gamma as first and second partial derivatives of option value with respect to stock price",
+      "Write the Black-Scholes call and put delta formulas using N(d1)",
+      "Write the gamma formula using the standard normal density and state the European no-dividend assumptions"
+    ]
+  },
+  {
+    "label": "Differentiation derivation",
+    "section": "Option delta and gamma: derivation and core formulas",
+    "subgoals": [
+      "Differentiate the call formula with respect to S using the relation between d1 and d2 derivatives",
+      "Use the identity S phi(d1) equals K e^{-rT} phi(d2) to cancel the terms that yield N(d1)",
+      "Derive gamma by differentiating delta and show it is identical for calls and puts"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Option delta and gamma: worked example and boundary cases",
+    "subgoals": [
+      "Compute call and put delta and gamma for an at-the-money one-year option",
+      "Verify the call-minus-put delta relation and interpret gamma as change in delta",
+      "Check deep in-the-money, deep out-of-the-money and near-expiry gamma limits"
+    ]
+  }
+]

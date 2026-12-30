@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Angular kinematics and linear-angular links",
+    "section": "Angular kinematics and linear-angular links",
+    "subgoals": [
+      "Convert between angular speed, linear rim speed, period and frequency",
+      "Compute angular displacement and final angular velocity under constant angular acceleration",
+      "Translate angular velocity and acceleration into arc length and tangential acceleration"
+    ]
+  },
+  {
+    "label": "Centripetal acceleration in uniform circular motion",
+    "section": "Centripetal acceleration in uniform circular motion",
+    "subgoals": [
+      "Calculate centripetal acceleration from linear speed and radius or angular speed and radius",
+      "Predict how centripetal acceleration scales when speed or radius changes",
+      "Identify the inward radial direction of centripetal acceleration along the circle"
+    ]
+  },
+  {
+    "label": "Nonuniform circular motion and total acceleration",
+    "section": "Nonuniform circular motion and total acceleration",
+    "subgoals": [
+      "Compute orthogonal tangential and centripetal acceleration components for varying angular speed",
+      "Combine tangential and centripetal components via the Pythagorean relation for total acceleration",
+      "Determine the instant when centripetal acceleration equals a given multiple of tangential acceleration"
+    ]
+  }
+]

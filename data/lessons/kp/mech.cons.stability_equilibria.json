@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Locating equilibria from force zeros",
+    "section": "Locating equilibria from force zeros",
+    "subgoals": [
+      "Solve U'(x) = 0 to identify all equilibrium coordinates of a 1D potential",
+      "Compute the potential barrier height Delta U between a stable minimum and adjacent maximum",
+      "Determine the minimum launch speed from a well bottom required to clear a potential barrier"
+    ]
+  },
+  {
+    "label": "Second-derivative stability test and escape barriers",
+    "section": "Second-derivative stability test and escape barriers",
+    "subgoals": [
+      "Evaluate U''(x_0) to classify an equilibrium as stable, unstable or degenerate",
+      "Compute the effective stiffness k_eff = U''(x_0) in N/m at a local potential minimum",
+      "Analyze higher-order stability when U''(x_0) = 0 such as cubic inflection versus quartic well"
+    ]
+  },
+  {
+    "label": "Small-oscillation angular frequency near a minimum",
+    "section": "Small-oscillation angular frequency near a minimum",
+    "subgoals": [
+      "Calculate small-oscillation angular frequency omega = sqrt(U''(x_0)/m) around a stable equilibrium",
+      "Determine small-oscillation period T = 2 pi / omega from potential curvature and mass",
+      "State the small-amplitude validity condition for neglecting cubic and higher potential terms"
+    ]
+  }
+]

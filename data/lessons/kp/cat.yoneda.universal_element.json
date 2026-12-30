@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Universal elements of representable functors",
+    "section": "Universal elements of representable functors",
+    "subgoals": [
+      "State the definition and hypotheses in universal elements of representable functors",
+      "Compute the finite count or construction in universal elements of representable functors",
+      "Test a boundary case or counterexample for universal elements of representable functors"
+    ]
+  },
+  {
+    "label": "Universal elements as isomorphisms",
+    "section": "Universal elements as isomorphisms",
+    "subgoals": [
+      "State the definition and hypotheses in universal elements as isomorphisms",
+      "Compute the finite count or construction in universal elements as isomorphisms",
+      "Test a boundary case or counterexample for universal elements as isomorphisms"
+    ]
+  },
+  {
+    "label": "Universal elements in groupoids",
+    "section": "Universal elements in groupoids",
+    "subgoals": [
+      "State the definition and hypotheses in universal elements in groupoids",
+      "Compute the finite count or construction in universal elements in groupoids",
+      "Test a boundary case or counterexample for universal elements in groupoids"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Curtate lifetime probability mass function",
+    "section": "Curtate lifetime probability mass function",
+    "subgoals": [
+      "Derive $\\Pr(K_x=k)={}_k p_x q_{x+k}$ from completed-year survival",
+      "Compute a geometric curtate mass $p^k(1-p)$ for specified $p$ and $k$",
+      "Verify that the geometric masses sum to one"
+    ]
+  },
+  {
+    "label": "Temporary curtate life expectancy as a survival sum",
+    "section": "Temporary curtate life expectancy as a survival sum",
+    "subgoals": [
+      "Use $e_x=\\sum_{k\\ge1}{}_k p_x$ and evaluate the geometric mean",
+      "Truncate the survival sum to obtain $e_{x:\\overline{n}|}$",
+      "Contrast curtate and complete expectations"
+    ]
+  },
+  {
+    "label": "Variance of the curtate lifetime",
+    "section": "Variance of the curtate lifetime",
+    "subgoals": [
+      "Derive the geometric second moment and subtract the mean squared",
+      "Compute $\\mathrm{Var}(K)=p/(1-p)^2$ and explain its growth near $p=1$",
+      "Identify a nonconstant-mortality case where geometric formulas fail"
+    ]
+  }
+]

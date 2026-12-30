@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Building the Lagrangian in generalized coordinates",
+    "section": "Building the Lagrangian in generalized coordinates",
+    "subgoals": [
+      "Evaluate L = T - U numerically at a given state (q, q-dot) in Cartesian or polar coordinates",
+      "Express L for constrained systems such as Atwood machines, beads on wires or pendulums",
+      "Distinguish Lagrangian L = T - U from total mechanical energy E = T + U"
+    ]
+  },
+  {
+    "label": "Canonical momenta and Euler-Lagrange equations of motion",
+    "section": "Canonical momenta and Euler-Lagrange equations of motion",
+    "subgoals": [
+      "Compute canonical momentum p_j = partial L / partial q_j-dot for linear and angular coordinates",
+      "Compute generalized force partial L / partial q_j and solve the Euler-Lagrange equation for q-double-dot",
+      "Verify that polar Euler-Lagrange equations recover a_r = r-double-dot - r theta-dot^2 automatically"
+    ]
+  },
+  {
+    "label": "Coupled constrained systems without reaction forces",
+    "section": "Coupled constrained systems without reaction forces",
+    "subgoals": [
+      "Derive acceleration of a block sliding on a movable wedge or a pendulum on a cart via L",
+      "Use gauge invariance (adding dF/dt to L) to verify equivalence of two Lagrangians",
+      "Check units of every term in L (joules) and p_j (kg m/s or kg m^2/s)"
+    ]
+  }
+]

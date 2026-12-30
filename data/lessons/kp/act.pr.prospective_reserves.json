@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Prospective net premium reserve with given premium",
+    "section": "Prospective net premium reserve with given premium",
+    "subgoals": [
+      "Write ${}_tV=B A_{x+t}-P\\ddot a_{x+t}$ for a whole-life policy",
+      "Compute the prospective reserve at a stated duration from future factors",
+      "Explain how the reserve is conditional on survival to $t$"
+    ]
+  },
+  {
+    "label": "Prospective reserve for term insurance",
+    "section": "Prospective reserve for term insurance",
+    "subgoals": [
+      "Shorten term insurance and annuity factors to $n-t$ at duration $t$",
+      "Evaluate a term reserve using remaining-term factors",
+      "Identify the error of using original-term factors"
+    ]
+  },
+  {
+    "label": "Prospective reserve from issue equivalence",
+    "section": "Prospective reserve from issue equivalence",
+    "subgoals": [
+      "Derive the net premium from issue equivalence and substitute into ${}_tV$",
+      "Compute a reserve without a separately given premium",
+      "Explain how valuation assumptions affect the reserve while $P$ stays fixed"
+    ]
+  }
+]

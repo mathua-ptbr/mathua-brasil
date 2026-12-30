@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Closed-loop gain from forward and feedback paths",
+    "section": "Closed-loop gain from forward and feedback paths",
+    "subgoals": [
+      "Evaluate T = G/(1+GH) for given forward and feedback gains",
+      "Explain the large-loop-gain limit T approaching 1/H",
+      "Check the sign convention in the negative-feedback denominator"
+    ]
+  },
+  {
+    "label": "Sensitivity and disturbance rejection",
+    "section": "Sensitivity and disturbance rejection",
+    "subgoals": [
+      "Compute S = 1/(1+GH) from loop gain",
+      "Apply the disturbance transfer P D/(1+PC)",
+      "Relate large loop gain to reduced disturbance pass-through"
+    ]
+  },
+  {
+    "label": "Waterbed tradeoff and robustness",
+    "section": "Waterbed tradeoff and robustness",
+    "subgoals": [
+      "State the identity S + HT = 1",
+      "Explain why sensitivity cannot be arbitrarily small at all frequencies",
+      "Connect loop crossover to robustness constraints"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Preservation of products",
+    "section": "Preservation of products",
+    "subgoals": [
+      "State the definition and hypotheses in preservation of products",
+      "Compute the finite count or construction in preservation of products",
+      "Test a boundary case or counterexample for preservation of products"
+    ]
+  },
+  {
+    "label": "Preservation of powers",
+    "section": "Preservation of powers",
+    "subgoals": [
+      "State the definition and hypotheses in preservation of powers",
+      "Compute the finite count or construction in preservation of powers",
+      "Test a boundary case or counterexample for preservation of powers"
+    ]
+  },
+  {
+    "label": "Preservation of pullbacks",
+    "section": "Preservation of pullbacks",
+    "subgoals": [
+      "State the definition and hypotheses in preservation of pullbacks",
+      "Compute the finite count or construction in preservation of pullbacks",
+      "Test a boundary case or counterexample for preservation of pullbacks"
+    ]
+  }
+]

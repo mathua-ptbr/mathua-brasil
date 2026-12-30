@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Electromagnetic momentum density and radiation flux",
+    "section": "Electromagnetic momentum density and radiation flux",
+    "subgoals": [
+      "Compute electromagnetic momentum density g = S/c^2 = epsilon_0 (E x B)",
+      "Verify SI units connecting W/m^2 and (m/s)^2 to N s/m^3",
+      "Explain why field momentum is required to preserve Newton's third law in electrodynamics"
+    ]
+  },
+  {
+    "label": "Radiation pressure on absorbing and reflecting surfaces",
+    "section": "Radiation pressure on absorbing and reflecting surfaces",
+    "subgoals": [
+      "Calculate normal radiation pressure I/c for absorption and 2I/c for reflection",
+      "Compute total radiation force F = (1 + R)(P_beam / c) for partial reflectance R",
+      "Account for the cos^2(theta) scaling at oblique incidence on a mirror"
+    ]
+  },
+  {
+    "label": "Normal electromagnetic stress tensor pressure on a surface",
+    "section": "Normal electromagnetic stress tensor pressure on a surface",
+    "subgoals": [
+      "Evaluate electrostatic outward surface tension (1/2) epsilon_0 E^2 from T_zz",
+      "Compute magnetic pressure B^2 / (2 mu_0) pushing perpendicular to magnetic field lines",
+      "Apply the Maxwell stress tensor integral to find net electromagnetic force on a volume"
+    ]
+  }
+]

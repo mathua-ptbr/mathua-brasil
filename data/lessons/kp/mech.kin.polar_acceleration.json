@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Radial acceleration and centripetal coupling",
+    "section": "Radial acceleration and centripetal coupling",
+    "subgoals": [
+      "Compute radial acceleration a_r = r-double-dot minus r theta-dot squared with correct sign",
+      "Distinguish radial coordinate acceleration r-double-dot from total radial acceleration a_r",
+      "Interpret negative radial acceleration when centripetal coupling dominates outward radial acceleration"
+    ]
+  },
+  {
+    "label": "Transverse acceleration and the Coriolis term",
+    "section": "Transverse acceleration and the Coriolis term",
+    "subgoals": [
+      "Calculate transverse acceleration a_theta = r theta-double-dot plus 2 r-dot theta-dot",
+      "Identify both physical contributions to the factor of 2 in the 2 r-dot theta-dot term",
+      "Relate zero transverse acceleration to constancy of r squared theta-dot"
+    ]
+  },
+  {
+    "label": "Cylindrical acceleration magnitude and special motions",
+    "section": "Cylindrical acceleration magnitude and special motions",
+    "subgoals": [
+      "Combine radial, transverse and axial components to find total acceleration magnitude",
+      "Evaluate cylindrical acceleration at a specific time from functions r(t), theta(t) and z(t)",
+      "Reduce cylindrical acceleration to circular and purely radial limiting cases"
+    ]
+  }
+]

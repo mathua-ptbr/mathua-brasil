@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Lebesgue-Sobolev embedding and the conjugate exponent",
+    "section": "Lebesgue-Sobolev embedding and the conjugate exponent",
+    "subgoals": [
+      "State the Sobolev embedding W^{k,p} into L^{p*} with its exponent condition",
+      "Compute the Sobolev conjugate p* for explicit n, k and p",
+      "Outline the Gagliardo-Nirenberg-Sobolev estimate"
+    ]
+  },
+  {
+    "label": "Morrey embedding for supercritical p",
+    "section": "Morrey embedding for supercritical p",
+    "subgoals": [
+      "State the Morrey embedding for p>n and its Holder exponent",
+      "Compute the Holder exponent 1-n/p",
+      "Explain why continuity can fail for p<=n"
+    ]
+  },
+  {
+    "label": "Critical exponent and borderline integrability",
+    "section": "Critical exponent and borderline integrability",
+    "subgoals": [
+      "Identify the critical threshold p=n/k",
+      "Describe scaling invariance of the Sobolev inequality",
+      "Give a singular function in H1 that is unbounded"
+    ]
+  }
+]

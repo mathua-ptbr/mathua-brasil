@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Vacuum wave speed, frequency and wavelength",
+    "section": "Vacuum wave speed, frequency and wavelength",
+    "subgoals": [
+      "Compute vacuum speed c = 1/sqrt(mu_0 epsilon_0) and verify its units",
+      "Convert between frequency f, angular frequency omega, wavelength lambda and wavenumber k",
+      "Identify why vacuum electromagnetic waves are nondispersive across all frequencies"
+    ]
+  },
+  {
+    "label": "Wave speed and refractive index in non-magnetic media",
+    "section": "Wave speed and refractive index in non-magnetic media",
+    "subgoals": [
+      "Calculate refractive index n = sqrt(kappa mu_r) and phase speed v = c / n",
+      "Determine compressed wavelength lambda_med = lambda_0 / n at fixed frequency",
+      "Explain why static dielectric constants can differ from optical refractive indices"
+    ]
+  },
+  {
+    "label": "Transverse electric-to-magnetic field amplitude ratio",
+    "section": "Transverse electric-to-magnetic field amplitude ratio",
+    "subgoals": [
+      "Compute peak magnetic field B_0 = E_0 / c in vacuum or n E_0 / c in a dielectric",
+      "Verify mutual orthogonality and right-handed orientation of E, B and k-hat",
+      "Check SI units verifying that (V/m)/(m/s) equals teslas"
+    ]
+  }
+]

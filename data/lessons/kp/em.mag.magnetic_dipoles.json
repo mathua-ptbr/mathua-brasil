@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Magnetic dipole moment of planar coils and rotating charges",
+    "section": "Magnetic dipole moment of planar coils and rotating charges",
+    "subgoals": [
+      "Compute magnetic dipole moment m = N I A for a multi-turn planar coil",
+      "Relate the magnetic moment of an orbiting charge to its angular momentum",
+      "Verify why the magnetic monopole term vanishes identically for any closed loop"
+    ]
+  },
+  {
+    "label": "On-axis and equatorial far magnetic fields of a dipole",
+    "section": "On-axis and equatorial far magnetic fields of a dipole",
+    "subgoals": [
+      "Evaluate axial dipole field (mu_0 / 4 pi)(2 m / r^3) and equatorial field (mu_0 / 4 pi)(m / r^3)",
+      "Determine field direction parallel to m on axis and antiparallel on the equator",
+      "Identify the far-field regime r >> R where dipole terms dominate"
+    ]
+  },
+  {
+    "label": "Magnetic dipole potential energy and spin-flip work",
+    "section": "Magnetic dipole potential energy and spin-flip work",
+    "subgoals": [
+      "Compute orientational energy U = -m B cos(theta) in a uniform magnetic field",
+      "Calculate external work required to rotate or flip a magnetic dipole between angles",
+      "Verify SI unit equivalence between A m^2 and J/T"
+    ]
+  }
+]

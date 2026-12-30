@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Leaky integrate-and-fire equation",
+    "section": "Leaky integrate-and-fire equation",
+    "subgoals": [
+      "Write tau dV/dt = -V + R I for the leaky integrator",
+      "Solve V(t)=V_in(1-exp(-t/tau)) for constant drive from rest",
+      "State the condition V_in>V_th required to reach threshold"
+    ]
+  },
+  {
+    "label": "Membrane charging and threshold crossing",
+    "section": "Membrane charging and threshold crossing",
+    "subgoals": [
+      "Solve V(t)=V_th for the threshold crossing time T=tau ln(Vin/(Vin-Vth))",
+      "Explain why T diverges as Vin approaches Vth",
+      "Compute subthreshold voltage after elapsed time t"
+    ]
+  },
+  {
+    "label": "Firing rate and refractory period",
+    "section": "Firing rate and refractory period",
+    "subgoals": [
+      "Convert interspike interval to firing rate with and without refractory period",
+      "Show the maximum rate is 1/t_ref when t_ref>0",
+      "Compute firing rate in Hz from millisecond times"
+    ]
+  }
+]

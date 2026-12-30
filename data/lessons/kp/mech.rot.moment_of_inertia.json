@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Discrete assemblies and standard solid shapes",
+    "section": "Discrete assemblies and standard solid shapes",
+    "subgoals": [
+      "Sum m_i r_i^2 for a discrete assembly of point masses about a specified axis",
+      "Evaluate standard moments of inertia for hoops, disks, spheres and uniform rods",
+      "Compute rotational kinetic energy 1/2 I omega^2 and angular momentum I omega"
+    ]
+  },
+  {
+    "label": "Parallel-axis theorem (Steiner's theorem)",
+    "section": "Parallel-axis theorem (Steiner's theorem)",
+    "subgoals": [
+      "Apply I = I_cm + M d^2 to find moment of inertia about an offset parallel axis",
+      "Shift between two non-CM parallel axes by passing through I_cm first",
+      "Compute moment of inertia of a composite rigid body with attached point masses"
+    ]
+  },
+  {
+    "label": "Perpendicular-axis theorem for planar laminas",
+    "section": "Perpendicular-axis theorem for planar laminas",
+    "subgoals": [
+      "Apply I_z = I_x + I_y to compute the in-plane diameter moment of a thin disk or ring",
+      "Compute out-of-plane moment of a flat rectangular plate from its orthogonal axis moments",
+      "Check the zero-thickness validity requirement of the perpendicular-axis theorem"
+    ]
+  }
+]

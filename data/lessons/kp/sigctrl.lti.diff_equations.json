@@ -1,0 +1,29 @@
+[
+  {
+    "label": "First-order step response",
+    "section": "First-order step response",
+    "subgoals": [
+      "Iterate a first-order recurrence with rest to find an early sample",
+      "Apply the geometric step formula b(1-a^{N+1})/(1-a)",
+      "Identify the steady-state limit for stable feedback coefficient"
+    ]
+  },
+  {
+    "label": "Homogeneous decay",
+    "section": "Homogeneous decay",
+    "subgoals": [
+      "Compute a homogeneous response from initial value and power of a",
+      "Determine growth, decay or alternation from the sign and size of a",
+      "Test invariance of a constant solution when a equals one"
+    ]
+  },
+  {
+    "label": "Second-order impulse response",
+    "section": "Second-order impulse response",
+    "subgoals": [
+      "Unroll a second-order recurrence for its first four impulse samples",
+      "Use the formula a^3+2ab for the third post-impulse sample",
+      "Interpret stability through the characteristic roots"
+    ]
+  }
+]

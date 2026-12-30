@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Objects of a functor category",
+    "section": "Objects of a functor category",
+    "subgoals": [
+      "State the definition and hypotheses in objects of a functor category",
+      "Compute the finite count or construction in objects of a functor category",
+      "Test a boundary case or counterexample for objects of a functor category"
+    ]
+  },
+  {
+    "label": "Natural transformations as morphisms",
+    "section": "Natural transformations as morphisms",
+    "subgoals": [
+      "State the definition and hypotheses in natural transformations as morphisms",
+      "Compute the finite count or construction in natural transformations as morphisms",
+      "Test a boundary case or counterexample for natural transformations as morphisms"
+    ]
+  },
+  {
+    "label": "Isomorphisms in a functor category",
+    "section": "Isomorphisms in a functor category",
+    "subgoals": [
+      "State the definition and hypotheses in isomorphisms in a functor category",
+      "Compute the finite count or construction in isomorphisms in a functor category",
+      "Test a boundary case or counterexample for isomorphisms in a functor category"
+    ]
+  }
+]

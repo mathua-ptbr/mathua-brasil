@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Free-current Ampere law for the auxiliary field H",
+    "section": "Free-current Ampere law for the auxiliary field H",
+    "subgoals": [
+      "Apply Ampere's law for H using only enclosed free current",
+      "Compute H inside an ideal solenoid or toroid independent of core permeability",
+      "Verify SI units of A/m for H"
+    ]
+  },
+  {
+    "label": "Magnetic field B and relative permeability in linear media",
+    "section": "Magnetic field B and relative permeability in linear media",
+    "subgoals": [
+      "Convert between magnetic susceptibility chi_m, relative permeability mu_r and absolute permeability mu",
+      "Compute B = mu_0 mu_r H inside a linear isotropic magnetic core",
+      "Distinguish diamagnetic (mu_r < 1), paramagnetic (mu_r > 1) and ferromagnetic (mu_r >> 1) responses"
+    ]
+  },
+  {
+    "label": "Induced magnetization from magnetic susceptibility",
+    "section": "Induced magnetization from magnetic susceptibility",
+    "subgoals": [
+      "Evaluate induced magnetization M = chi_m H = (mu_r - 1) H",
+      "Decompose total B into its free-field mu_0 H and material mu_0 M parts",
+      "Explain why div H = -div M makes H nonzero inside finite permanent magnets"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Poisson-gamma posterior mean",
+    "section": "Poisson-gamma posterior mean",
+    "subgoals": [
+      "Multiply Gamma prior and Poisson likelihood to get Gamma($\\alpha+X,\\beta+E$)",
+      "Compute posterior mean $(\\alpha+X)/(\\beta+E)$ for given sufficient statistics",
+      "Rewrite posterior mean as credibility weight on observed frequency"
+    ]
+  },
+  {
+    "label": "Posterior standard deviation of claim frequency",
+    "section": "Posterior standard deviation of claim frequency",
+    "subgoals": [
+      "Derive posterior variance and standard deviation for Gamma($\\alpha',\\beta'$)",
+      "Compute $\\sqrt{\\alpha+X}/(\\beta+E)$",
+      "Explain how exposure $E$ increases posterior precision"
+    ]
+  },
+  {
+    "label": "Binomial-beta posterior mean",
+    "section": "Binomial-beta posterior mean",
+    "subgoals": [
+      "Update Beta($a,b$) with $X$ claims in $n$ trials to Beta($a+X,b+n-X$)",
+      "Compute binomial-beta posterior mean",
+      "Identify the sufficient statistics for conjugate binomial updating"
+    ]
+  }
+]

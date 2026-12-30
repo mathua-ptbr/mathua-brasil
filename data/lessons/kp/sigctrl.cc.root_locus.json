@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Centroid of asymptotes",
+    "section": "Centroid of asymptotes",
+    "subgoals": [
+      "Apply (sum poles minus sum zeros)/(n-m) to real pole-zero data",
+      "Include a real zero contribution with the correct sign",
+      "Interpret how moving a zero shifts the centroid"
+    ]
+  },
+  {
+    "label": "Asymptote angles and branch count",
+    "section": "Asymptote angles and branch count",
+    "subgoals": [
+      "Compute the number n-m of asymptotes",
+      "Evaluate (2k+1)180/q for a specified branch index",
+      "Describe evenly spaced asymptote rays around the centroid"
+    ]
+  },
+  {
+    "label": "Magnitude condition on the real axis",
+    "section": "Magnitude condition on the real axis",
+    "subgoals": [
+      "Evaluate K as product of distances from real test point to poles",
+      "Check the angle condition parity on the real axis",
+      "Identify when a real test point belongs to the root locus"
+    ]
+  }
+]

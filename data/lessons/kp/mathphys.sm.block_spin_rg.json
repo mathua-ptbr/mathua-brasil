@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Decimation and block-spin coarse graining",
+    "section": "Decimation and block-spin coarse graining",
+    "subgoals": [
+      "Count the number of spins per block b^d and remaining block spins N / b^d after coarse graining",
+      "Verify partition-function preservation Z_N(K) = e^(N' g(K)) Z_{N'}(K') under normalized block kernels",
+      "Distinguish decimation from majority-rule block-spin transformations"
+    ]
+  },
+  {
+    "label": "Exact 1D decimation recursion and free-energy scaling",
+    "section": "Exact 1D decimation recursion and free-energy scaling",
+    "subgoals": [
+      "Compute iterated 1D decimation couplings tanh(K') = (tanh K)^b and additive constant g_2(K)",
+      "Verify the RG free-energy scaling identity psi(K) = b^(-d) g(K) + b^(-d) psi(R_b(K))",
+      "Solve for fixed points K* = R_b(K*) of exact and approximate real-space RG maps"
+    ]
+  },
+  {
+    "label": "Scaling of correlation length and proliferation of couplings",
+    "section": "Scaling of correlation length and proliferation of couplings",
+    "subgoals": [
+      "Compute the rescaled correlation length xi(R_b(K)) = xi(K) / b after iterated RG steps",
+      "Classify RG fixed points into trivial (xi = 0) and critical (xi = infinity) regimes",
+      "Explain why analytic local RG maps still generate non-analytic critical free energies upon iteration"
+    ]
+  }
+]

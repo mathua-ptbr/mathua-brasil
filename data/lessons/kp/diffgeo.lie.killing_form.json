@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Killing form and semisimple Lie algebras using the trace form of the adjoint representation and Cartan's criterion",
+      "Identify the ambient space, dimension and edge conditions in the trace form of the adjoint representation and Cartan's criterion",
+      "Distinguish the intrinsic notion in Killing form and semisimple Lie algebras from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Killing form and semisimple Lie algebras with every hypothesis on the trace form of the adjoint representation and Cartan's criterion",
+      "Reconstruct the proof step for the trace form of the adjoint representation and Cartan's criterion in Killing form and semisimple Lie algebras",
+      "Locate where each hypothesis on the trace form of the adjoint representation and Cartan's criterion is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Killing form and semisimple Lie algebras step by step",
+      "Test a limiting case or counterexample for the trace form of the adjoint representation and Cartan's criterion",
+      "Correct the misconception about the trace form of the adjoint representation and Cartan's criterion with explicit conditions"
+    ]
+  }
+]

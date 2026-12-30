@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Rate-distortion function definition",
+    "section": "Rate-distortion function definition",
+    "subgoals": [
+      "State the definition and hypotheses for Rate-distortion function definition",
+      "Work through the derivation or bound in Rate-distortion function definition",
+      "Apply Rate-distortion function definition to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Binary source under Hamming distortion",
+    "section": "Binary source under Hamming distortion",
+    "subgoals": [
+      "State the definition and hypotheses for Binary source under Hamming distortion",
+      "Work through the derivation or bound in Binary source under Hamming distortion",
+      "Apply Binary source under Hamming distortion to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Gaussian source under squared-error distortion",
+    "section": "Gaussian source under squared-error distortion",
+    "subgoals": [
+      "State the definition and hypotheses for Gaussian source under squared-error distortion",
+      "Work through the derivation or bound in Gaussian source under squared-error distortion",
+      "Apply Gaussian source under squared-error distortion to a concrete finite instance"
+    ]
+  }
+]

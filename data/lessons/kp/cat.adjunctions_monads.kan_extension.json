@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Left Kan extension as colimit",
+    "section": "Left Kan extension as colimit",
+    "subgoals": [
+      "State the definition and hypotheses in left kan extension as colimit",
+      "Compute the finite count or construction in left kan extension as colimit",
+      "Test a boundary case or counterexample for left kan extension as colimit"
+    ]
+  },
+  {
+    "label": "Right Kan extension as limit",
+    "section": "Right Kan extension as limit",
+    "subgoals": [
+      "State the definition and hypotheses in right kan extension as limit",
+      "Compute the finite count or construction in right kan extension as limit",
+      "Test a boundary case or counterexample for right kan extension as limit"
+    ]
+  },
+  {
+    "label": "Kan extensions and natural transformations",
+    "section": "Kan extensions and natural transformations",
+    "subgoals": [
+      "State the definition and hypotheses in kan extensions and natural transformations",
+      "Compute the finite count or construction in kan extensions and natural transformations",
+      "Test a boundary case or counterexample for kan extensions and natural transformations"
+    ]
+  }
+]

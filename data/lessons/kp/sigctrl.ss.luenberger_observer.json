@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Error dynamics and scalar observer gain",
+    "section": "Error dynamics and scalar observer gain",
+    "subgoals": [
+      "Derive e dot = (A - L C)e by subtracting observer and plant equations",
+      "Solve l=(p-a)/c for a desired scalar error pole",
+      "Explain why too large a gain amplifies measurement noise"
+    ]
+  },
+  {
+    "label": "Estimation error decay",
+    "section": "Estimation error decay",
+    "subgoals": [
+      "Evaluate exponential error decay e0 exp(-lambda t)",
+      "Relate decay rate to convergence time constant",
+      "Compare observer speed with initial error magnitude"
+    ]
+  },
+  {
+    "label": "Companion observer gain matching",
+    "section": "Companion observer gain matching",
+    "subgoals": [
+      "Compute error characteristic polynomial for A - L C",
+      "Match l1 to p1+p2-a1",
+      "Solve l2 from constant term with cross term l1 a1"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Pure strategies versus behavior strategies",
+    "section": "Pure strategies versus behavior strategies",
+    "subgoals": [
+      "Count pure strategies from information sets and actions",
+      "Define a behavioral strategy as a collection of local randomizations",
+      "Explain the independence of local behavioral choices"
+    ]
+  },
+  {
+    "label": "Path probabilities under behavioral play",
+    "section": "Path probabilities under behavioral play",
+    "subgoals": [
+      "Compute path probabilities as products of behavioral probabilities",
+      "Convert path probabilities to expected counts in trials",
+      "Verify that path probabilities lie between zero and one"
+    ]
+  },
+  {
+    "label": "Expected payoff of a behavior strategy",
+    "section": "Expected payoff of a behavior strategy",
+    "subgoals": [
+      "Evaluate expected payoff under a two-stage behavioral strategy",
+      "Compute continuation values recursively from terminal payoffs",
+      "Distinguish behavioral randomization from randomizing over complete plans"
+    ]
+  }
+]

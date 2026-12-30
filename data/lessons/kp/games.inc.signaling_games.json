@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Mimicry cost and separation condition",
+    "section": "Mimicry cost and separation condition",
+    "subgoals": [
+      "Compute the low type's net gain from mimicking a separating signal",
+      "State the incentive condition that makes separation possible",
+      "Explain the role of single crossing in signaling"
+    ]
+  },
+  {
+    "label": "Separating payoffs net of education cost",
+    "section": "Separating payoffs net of education cost",
+    "subgoals": [
+      "Compute a high type's payoff under separation",
+      "Verify that education costs reduce net separating payoff",
+      "Compare separating and pooling payoffs for each type"
+    ]
+  },
+  {
+    "label": "Minimum education for credible separation",
+    "section": "Minimum education for credible separation",
+    "subgoals": [
+      "Solve for the minimum integer education level deterring mimicry",
+      "Apply the ceiling rule when the ratio is not an integer",
+      "Check the high type's participation at the separating education level"
+    ]
+  }
+]

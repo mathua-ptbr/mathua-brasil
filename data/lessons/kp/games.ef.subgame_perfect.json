@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Subgames and proper subgames",
+    "section": "Subgames and proper subgames",
+    "subgoals": [
+      "Identify proper subgames in a game tree",
+      "Count proper subgames in a regular tree",
+      "Explain why a non-singleton information set cannot root a subgame"
+    ]
+  },
+  {
+    "label": "Subgame-perfect equilibrium via backward induction",
+    "section": "Subgame-perfect equilibrium via backward induction",
+    "subgoals": [
+      "Compute subgame-perfect payoffs by evaluating every subgame",
+      "Distinguish equilibrium on the path from equilibrium in every subgame",
+      "Solve a two-branch tree with maximizing and minimizing nodes"
+    ]
+  },
+  {
+    "label": "Entry games and off-path rationality",
+    "section": "Entry games and off-path rationality",
+    "subgoals": [
+      "Check credibility of an incumbent's fight threat",
+      "Compute the entrant's subgame-perfect payoff",
+      "Explain why off-path actions constrain equilibrium selection"
+    ]
+  }
+]

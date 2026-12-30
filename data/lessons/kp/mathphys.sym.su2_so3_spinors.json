@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Adjoint action on traceless Hermitian matrices",
+    "section": "Adjoint action on traceless Hermitian matrices",
+    "subgoals": [
+      "Compute the SO(3) rotation matrix Phi(U) induced by SU(2) conjugation on x dot sigma",
+      "Verify that ker(Phi) = {I, -I} and relate rotation angle theta to the SU(2) half-angle theta/2",
+      "Compute the trace of an SU(2) rotation matrix 2 cos(theta/2) and match it to SO(3) trace 1 + 2 cos(theta)"
+    ]
+  },
+  {
+    "label": "Irreducible representations of SU(2) and Casimir eigenvalues",
+    "section": "Irreducible representations of SU(2) and Casimir eigenvalues",
+    "subgoals": [
+      "Compute the dimension 2j + 1 and Casimir eigenvalue j(j+1) for integer and half-integer spin j",
+      "Decompose tensor products D^(j1) tensor D^(j2) via the Clebsch-Gordan series and verify dimension totals",
+      "Evaluate J_3 ladder operator matrix elements sqrt(j(j+1) - m(m +/- 1))"
+    ]
+  },
+  {
+    "label": "Single-valued tensor versus double-valued spinor representations",
+    "section": "Single-valued tensor versus double-valued spinor representations",
+    "subgoals": [
+      "Determine the phase (-1)^(2j) picked up by a spin-j state under a 2pi rotation",
+      "Distinguish integer-spin SO(3) representations from projective half-integer SU(2) spinor representations",
+      "Explain why pi_1(SO(3)) = Z_2 forbids any continuous global section from SO(3) to SU(2)"
+    ]
+  }
+]

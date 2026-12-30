@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Hilbert-Schmidt norm and trace",
+    "section": "Hilbert-Schmidt norm and trace",
+    "subgoals": [
+      "Define the Hilbert-Schmidt norm using an orthonormal basis",
+      "Prove basis independence by summing matrix entries",
+      "Identify the squared Hilbert-Schmidt norm with tr(T*T)"
+    ]
+  },
+  {
+    "label": "Ideal property and operator norm bound",
+    "section": "Ideal property and operator norm bound",
+    "subgoals": [
+      "Prove ||T|| <= ||T||_HS",
+      "Show ||ST||_HS <= ||S|| ||T||_HS",
+      "Evaluate an ideal bound from explicit norms"
+    ]
+  },
+  {
+    "label": "Diagonal examples and compactness",
+    "section": "Diagonal examples and compactness",
+    "subgoals": [
+      "Characterize Hilbert-Schmidt diagonal operators",
+      "Compute squared Hilbert-Schmidt norms of matrices",
+      "Give a compact operator that is not Hilbert-Schmidt"
+    ]
+  }
+]

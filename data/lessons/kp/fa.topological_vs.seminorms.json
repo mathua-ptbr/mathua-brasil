@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Seminorm axioms and kernels",
+    "section": "Seminorm axioms and kernels",
+    "subgoals": [
+      "Verify homogeneity and subadditivity of an explicit seminorm",
+      "Identify the kernel subspace of a seminorm",
+      "Construct the quotient norm when the kernel is closed"
+    ]
+  },
+  {
+    "label": "Minkowski gauges of balanced absorbing sets",
+    "section": "Minkowski gauges of balanced absorbing sets",
+    "subgoals": [
+      "Derive a seminorm from an absorbing balanced convex set",
+      "Prove homogeneity and subadditivity of the Minkowski gauge",
+      "Test why balancedness and convexity are each necessary"
+    ]
+  },
+  {
+    "label": "Weighted box and l1 gauges",
+    "section": "Weighted box and l1 gauges",
+    "subgoals": [
+      "Evaluate weighted box and weighted l1 gauges at scaled points",
+      "Compare gauges with their defining unit sets",
+      "Detect a homogeneous function that is not subadditive"
+    ]
+  }
+]

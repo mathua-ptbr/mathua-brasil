@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Translation invariance and scaling",
+    "section": "Translation invariance and scaling",
+    "subgoals": [
+      "Apply translation invariance and positive homogeneity to compute $\\rho(aX+c)$",
+      "Interpret deterministic shifts and scaling in capital terms",
+      "Check affine behavior for $a=1$ and $a=0$"
+    ]
+  },
+  {
+    "label": "Subadditivity and diversification benefit",
+    "section": "Subadditivity and diversification benefit",
+    "subgoals": [
+      "Compute the diversification benefit $\\rho(X)+\\rho(Y)-\\rho(X+Y)$",
+      "Verify subadditivity and interpret positive benefit",
+      "Use independence of two default risks to show VaR can fail subadditivity"
+    ]
+  },
+  {
+    "label": "Convex combinations of coherent risk measures",
+    "section": "Convex combinations of coherent risk measures",
+    "subgoals": [
+      "Compute a convex combination $w\\rho_1+(1-w)\\rho_2$",
+      "Verify that the weights are nonnegative and sum to one",
+      "Explain why convex combinations preserve all four coherence axioms"
+    ]
+  }
+]

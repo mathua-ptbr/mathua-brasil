@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions of utility and risk aversion",
+    "section": "Expected utility and risk aversion: definition and assumptions",
+    "subgoals": [
+      "Define expected utility for a discrete random wealth and state the concavity condition for risk aversion",
+      "Define Arrow-Pratt absolute and relative risk aversion coefficients and their CRRA forms",
+      "State the positive-wealth domain and von Neumann-Morgenstern assumptions"
+    ]
+  },
+  {
+    "label": "Taylor derivation and CRRA differentiation",
+    "section": "Expected utility and risk aversion: derivation and core formulas",
+    "subgoals": [
+      "Expand expected utility for a small zero-mean gamble to derive the second-order risk premium",
+      "Differentiate CRRA utility to obtain absolute risk aversion gamma over wealth",
+      "Show why relative risk aversion is invariant to proportional scaling of wealth and gamble size"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Expected utility and risk aversion: worked example and boundary cases",
+    "subgoals": [
+      "Compute expected log utility, certainty equivalent and risk premium for a two-outcome gamble",
+      "Compute absolute risk aversion and a small-gamble risk premium for CRRA utility",
+      "Show the quadratic scaling of premium when gamble standard deviation doubles"
+    ]
+  }
+]

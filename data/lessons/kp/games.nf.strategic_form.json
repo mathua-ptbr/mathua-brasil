@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Payoff matrices and strategy profiles",
+    "section": "Payoff matrices and strategy profiles",
+    "subgoals": [
+      "Count pure strategy profiles from the sizes of strategy sets",
+      "Read both players' payoffs from a cell of a bimatrix game",
+      "Translate a verbal strategic situation into a payoff matrix"
+    ]
+  },
+  {
+    "label": "Zero-sum payoff matrices and security levels",
+    "section": "Zero-sum payoff matrices and security levels",
+    "subgoals": [
+      "Compute maximin and minimax values of a two-by-two payoff matrix",
+      "Interpret row minima and column maxima as security levels",
+      "Recognize when a zero-sum game has a pure saddle point"
+    ]
+  },
+  {
+    "label": "Payoff transformations and strategic equivalence",
+    "section": "Payoff transformations and strategic equivalence",
+    "subgoals": [
+      "Apply a positive affine payoff transformation to a given payoff",
+      "Explain why positive affine transformations preserve pure best responses",
+      "Distinguish affine transformations from arbitrary monotone transformations"
+    ]
+  }
+]

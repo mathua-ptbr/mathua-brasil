@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and second-order sensitivity",
+    "section": "Bond convexity and immunization: definition and assumptions",
+    "subgoals": [
+      "Define annual convexity as the present-value-weighted sum of t(t+1) divided by (1+y)^2",
+      "Write the duration-plus-convexity Taylor approximation for a relative price change",
+      "State the parallel-shift, flat-curve and fixed-cash-flow assumptions of immunization"
+    ]
+  },
+  {
+    "label": "Convexity and immunization derivation",
+    "section": "Bond convexity and immunization: derivation and core formulas",
+    "subgoals": [
+      "Differentiate the bond price twice with respect to yield to obtain the convexity integral sum",
+      "Solve the two-bond duration constraint for the portfolio weight w1",
+      "Explain why positive convexity makes the duration-only approximation lie below the true price curve"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Bond convexity and immunization: worked example and boundary cases",
+    "subgoals": [
+      "Compute convexity for a three-year coupon bond and apply the second-order price-change estimate",
+      "Compute an immunization weight when the liability duration lies between two bond durations",
+      "Check the boundary cases where liability duration equals one of the bond durations"
+    ]
+  }
+]

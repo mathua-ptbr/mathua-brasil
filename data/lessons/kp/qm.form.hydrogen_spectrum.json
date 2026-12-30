@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Bohr radius and Coulomb energy eigenvalues",
+    "section": "Bohr radius and Coulomb energy eigenvalues",
+    "subgoals": [
+      "Compute bound-state energies E_n = -13.6 eV * Z^2 / n^2 and ionization energies for H, He+ and Li2+",
+      "Adjust Rydberg energy scale using reduced mass mu for positronium, muonic hydrogen and deuterium",
+      "Use the virial theorem <T> = -E_n and <V> = 2 E_n to split Coulomb energies into kinetic and potential parts"
+    ]
+  },
+  {
+    "label": "Rydberg transitions and spectral series",
+    "section": "Rydberg transitions and spectral series",
+    "subgoals": [
+      "Compute photon transition energy delta E = 13.6 Z^2 (1/n_f^2 - 1/n_i^2) eV and emitted wavelength lambda = hc / delta E",
+      "Identify Lyman (n_f = 1), Balmer (n_f = 2) and Paschen (n_f = 3) series limits and longest-wavelength lines",
+      "Count the total number of distinct emission lines n(n - 1)/2 cascading down from an excited level n"
+    ]
+  },
+  {
+    "label": "Quantum numbers and accidental n^2 degeneracy",
+    "section": "Quantum numbers and accidental $n^2$ degeneracy",
+    "subgoals": [
+      "Verify valid quantum-number triples (n, l, m) obeying n >= 1, 0 <= l <= n - 1 and |m| <= l",
+      "Compute orbital degeneracy n^2 and spin-included shell capacity 2 n^2 for principal level n",
+      "Contrast Coulomb accidental l-degeneracy with general central potentials where E depends on both n and l"
+    ]
+  }
+]

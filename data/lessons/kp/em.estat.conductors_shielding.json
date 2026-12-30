@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Surface electric field just outside a conductor",
+    "section": "Surface electric field just outside a conductor",
+    "subgoals": [
+      "Compute the normal electric field just outside a conductor from E = sigma / epsilon_0",
+      "Explain why a conductor surface field is twice that of an isolated insulating sheet",
+      "Verify that tangential field components vanish on a static conductor boundary"
+    ]
+  },
+  {
+    "label": "Induced charges on cavity and outer surfaces of a conducting shell",
+    "section": "Induced charges on cavity and outer surfaces of a conducting shell",
+    "subgoals": [
+      "Apply Gauss's law inside a conducting wall to find induced cavity charge q_inner = -q_cav",
+      "Use charge conservation to determine the outer surface charge q_outer = Q_shell + q_cav",
+      "Explain why an empty conducting cavity shields its interior from external static fields"
+    ]
+  },
+  {
+    "label": "Charge sharing between connected conducting spheres",
+    "section": "Charge sharing between connected conducting spheres",
+    "subgoals": [
+      "Equate potentials of two widely separated connected conducting spheres",
+      "Partition total charge proportionally to sphere radii",
+      "Compare surface charge density and field strength between spheres of different radii"
+    ]
+  }
+]

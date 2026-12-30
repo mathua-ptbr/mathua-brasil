@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Holonomy of connections using holonomy groups around loops, curvature and flat connections",
+      "Identify the ambient space, dimension and edge conditions in holonomy groups around loops, curvature and flat connections",
+      "Distinguish the intrinsic notion in Holonomy of connections from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Holonomy of connections with every hypothesis on holonomy groups around loops, curvature and flat connections",
+      "Reconstruct the proof step for holonomy groups around loops, curvature and flat connections in Holonomy of connections",
+      "Locate where each hypothesis on holonomy groups around loops, curvature and flat connections is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Holonomy of connections step by step",
+      "Test a limiting case or counterexample for holonomy groups around loops, curvature and flat connections",
+      "Correct the misconception about holonomy groups around loops, curvature and flat connections with explicit conditions"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Reversionary annuity-due present value",
+    "section": "Reversionary annuity-due present value",
+    "subgoals": [
+      "Derive $\\ddot a_{y|\\bar x}=\\ddot a_y-\\ddot a_{xy}$ from disjoint annuity cash flows",
+      "Evaluate a reversionary annuity-due for given survival probabilities and interest",
+      "Identify the beneficiary survival probability in the annuity symbols"
+    ]
+  },
+  {
+    "label": "Contingent insurance while y survives",
+    "section": "Contingent insurance while y survives",
+    "subgoals": [
+      "Sum death-year paths to derive $q_xp_yv/(1-p_xp_yv)$",
+      "Compute a contingent insurance value for specified $p_x,p_y,i$",
+      "Explain why the extra $p_y$ factor enforces survival of the beneficiary"
+    ]
+  },
+  {
+    "label": "Contingent event probability before discounting",
+    "section": "Contingent event probability before discounting",
+    "subgoals": [
+      "Drop discounting to get the contingent event probability $q_xp_y/(1-p_xp_y)$",
+      "Compare the discounted value with the undiscounted probability",
+      "Interpret ties and the end-of-year survival requirement"
+    ]
+  }
+]

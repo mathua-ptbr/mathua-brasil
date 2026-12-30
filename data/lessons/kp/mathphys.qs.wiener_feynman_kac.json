@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Wiener measure and the free heat kernel",
+    "section": "Wiener measure and the free heat kernel",
+    "subgoals": [
+      "Evaluate the free heat kernel p_beta(x, y) and Brownian quadratic variation E[|B_t - x|^2] = d t",
+      "Compute finite-dimensional transition densities along discrete time slices",
+      "Explain why differentiable paths carry zero Wiener measure"
+    ]
+  },
+  {
+    "label": "Feynman-Kac path integral representation",
+    "section": "Feynman-Kac path integral representation",
+    "subgoals": [
+      "Compute the Feynman-Kac expectation for constant, linear and quadratic potentials using Gaussian moments",
+      "Evaluate the variance of integrated Brownian motion int_0^beta B_s ds = beta^3 / 3",
+      "Identify why potentials growing like -x^4 cause divergence of the Feynman-Kac functional"
+    ]
+  },
+  {
+    "label": "Positivity improving, ground-state energy and diamagnetic bounds",
+    "section": "Positivity improving, ground-state energy and diamagnetic bounds",
+    "subgoals": [
+      "Extract the ground-state energy E_0 from the large-beta decay rate of <psi, e^(-beta H) psi>",
+      "Deduce nondegeneracy and strict positivity of the ground state from positivity of the Feynman-Kac kernel",
+      "Compare upper and lower potential bounds inside the path expectation"
+    ]
+  }
+]

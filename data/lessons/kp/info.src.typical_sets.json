@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Typical set definition and probability bounds",
+    "section": "Typical set definition and probability bounds",
+    "subgoals": [
+      "State the definition and hypotheses for Typical set definition and probability bounds",
+      "Work through the derivation or bound in Typical set definition and probability bounds",
+      "Apply Typical set definition and probability bounds to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Size and volume bounds",
+    "section": "Size and volume bounds",
+    "subgoals": [
+      "State the definition and hypotheses for Size and volume bounds",
+      "Work through the derivation or bound in Size and volume bounds",
+      "Apply Size and volume bounds to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Union bound and applications",
+    "section": "Union bound and applications",
+    "subgoals": [
+      "State the definition and hypotheses for Union bound and applications",
+      "Work through the derivation or bound in Union bound and applications",
+      "Apply Union bound and applications to a concrete finite instance"
+    ]
+  }
+]

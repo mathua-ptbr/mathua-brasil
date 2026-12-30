@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Two-step transition probability in a multi-state model",
+    "section": "Two-step transition probability in a multi-state model",
+    "subgoals": [
+      "Compute a two-step transition probability as an entry of $P^2$",
+      "Evaluate active-to-disabled over two years for given one-year transitions",
+      "Explain why $P^n$ includes intermediate states"
+    ]
+  },
+  {
+    "label": "Expected duration until leaving a state",
+    "section": "Expected duration until leaving a state",
+    "subgoals": [
+      "Set up the geometric series $(I-Q)^{-1}$ for expected occupancy",
+      "Compute expected duration $1/(1-p_{dd})$ for a constant stay probability",
+      "Identify when infinite expected duration occurs"
+    ]
+  },
+  {
+    "label": "Multi-state disability benefit present value",
+    "section": "Multi-state disability benefit present value",
+    "subgoals": [
+      "Value a one-year transition benefit as $Bv p_{ij}$",
+      "Compute a disability benefit present value from $B,p_{ad},i$",
+      "Explain how multi-year benefits sum state probabilities across durations"
+    ]
+  }
+]

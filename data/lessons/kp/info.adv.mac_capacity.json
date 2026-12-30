@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Gaussian multiple-access channel model",
+    "section": "Gaussian multiple-access channel model",
+    "subgoals": [
+      "State the definition and hypotheses for Gaussian multiple-access channel model",
+      "Work through the derivation or bound in Gaussian multiple-access channel model",
+      "Apply Gaussian multiple-access channel model to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Capacity region and corner points",
+    "section": "Capacity region and corner points",
+    "subgoals": [
+      "State the definition and hypotheses for Capacity region and corner points",
+      "Work through the derivation or bound in Capacity region and corner points",
+      "Apply Capacity region and corner points to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Achievability: successive cancellation and time sharing",
+    "section": "Achievability: successive cancellation and time sharing",
+    "subgoals": [
+      "State the definition and hypotheses for Achievability: successive cancellation and time sharing",
+      "Work through the derivation or bound in Achievability: successive cancellation and time sharing",
+      "Apply Achievability: successive cancellation and time sharing to a concrete finite instance"
+    ]
+  }
+]

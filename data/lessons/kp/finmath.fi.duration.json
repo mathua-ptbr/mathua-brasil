@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and cash-flow weights",
+    "section": "Macaulay and modified duration: definition and assumptions",
+    "subgoals": [
+      "Define Macaulay duration as the present-value-weighted average time of bond cash flows",
+      "Define modified duration as Macaulay duration divided by one plus the annual yield",
+      "State the parallel-shift and fixed-cash-flow assumptions behind duration sensitivity"
+    ]
+  },
+  {
+    "label": "Derivative derivation of price sensitivity",
+    "section": "Macaulay and modified duration: derivation and core formulas",
+    "subgoals": [
+      "Differentiate the bond price with respect to yield to obtain dP/dy = -D_mod P",
+      "Convert the derivative into the first-order percentage price-change approximation",
+      "Show that present-value weights are positive and sum to one so Macaulay duration is a weighted mean"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Macaulay and modified duration: worked example and boundary cases",
+    "subgoals": [
+      "Compute Macaulay and modified duration for a three-year coupon bond from discounted cash flows",
+      "Check the zero-coupon duration and zero-yield boundary where the two durations coincide",
+      "Quantify the error of the duration approximation for a large yield increase"
+    ]
+  }
+]

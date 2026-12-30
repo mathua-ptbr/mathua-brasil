@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Expected aggregate loss for a sum of compound Poisson models",
+    "section": "Expected aggregate loss for a sum of compound Poisson models",
+    "subgoals": [
+      "Add rates and expected losses across independent compound Poisson components",
+      "Construct the mixed severity distribution with rate weights",
+      "Compute combined expected aggregate loss for two exponential components"
+    ]
+  },
+  {
+    "label": "Variance of a sum of compound Poisson models",
+    "section": "Variance of a sum of compound Poisson models",
+    "subgoals": [
+      "Compute combined variance as the sum of $\\lambda_j m_{2,j}$",
+      "Evaluate $2\\lambda\\theta^2$ for exponential severities",
+      "Explain why means and variances add for independent components"
+    ]
+  },
+  {
+    "label": "Thinned compound Poisson severity rate and aggregate mean",
+    "section": "Thinned compound Poisson severity rate and aggregate mean",
+    "subgoals": [
+      "Apply Poisson thinning to obtain component rate $\\lambda p$",
+      "Compute expected aggregate loss of type A claims",
+      "Identify when severity-dependent classification breaks thinning"
+    ]
+  }
+]

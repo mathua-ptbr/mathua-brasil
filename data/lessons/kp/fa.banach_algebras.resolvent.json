@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Resolvent set and the resolvent identity",
+    "section": "Resolvent set and the resolvent identity",
+    "subgoals": [
+      "Define the resolvent set and the resolvent function",
+      "Prove the resolvent identity from telescoping inverses",
+      "Relate the distance to the spectrum to the resolvent domain"
+    ]
+  },
+  {
+    "label": "Resolvent norm bounds away from the spectrum",
+    "section": "Resolvent norm bounds away from the spectrum",
+    "subgoals": [
+      "Derive the Neumann bound for ||(lambda-a)^(-1)|| outside ||a||",
+      "Apply the bound to compute r/(M-r)",
+      "Explain why the strict inequality M > r is needed"
+    ]
+  },
+  {
+    "label": "Finite-dimensional resolvent determinants",
+    "section": "Finite-dimensional resolvent determinants",
+    "subgoals": [
+      "Compute a 2 by 2 triangular resolvent determinant",
+      "Write the resolvent entries in terms of diagonal eigenvalues",
+      "Locate the poles of the resolvent from the spectrum"
+    ]
+  }
+]

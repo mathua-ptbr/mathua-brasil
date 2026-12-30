@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Symmetric operators and boundary terms",
+    "section": "Symmetric operators and boundary terms",
+    "subgoals": [
+      "Define symmetry by the inner product identity on the domain",
+      "Compute the integration-by-parts boundary term for a derivative operator",
+      "Identify a domain on which the derivative is symmetric"
+    ]
+  },
+  {
+    "label": "Deficiency indices and the domain quotient",
+    "section": "Deficiency indices and the domain quotient",
+    "subgoals": [
+      "Define the deficiency indices of a closed symmetric operator",
+      "Relate the domain quotient dimension to m+n",
+      "Decide when a symmetric operator has a self-adjoint extension"
+    ]
+  },
+  {
+    "label": "Self-adjoint extensions and unitary parameters",
+    "section": "Self-adjoint extensions and unitary parameters",
+    "subgoals": [
+      "Parametrize self-adjoint extensions by unitary maps",
+      "Compute the dimension of the extension parameter space",
+      "Explain how boundary conditions realize the unitary parameter"
+    ]
+  }
+]

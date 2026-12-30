@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Ray space and transition-probability symmetries",
+    "section": "Ray space and transition-probability symmetries",
+    "subgoals": [
+      "Compute ray transition probabilities P([phi], [psi]) = |<phi, psi>|^2 / (||phi||^2 ||psi||^2)",
+      "Verify invariance of transition probabilities under local phase changes and ray symmetries",
+      "Explain why physical quantum symmetries act directly on projective Hilbert space P(H)"
+    ]
+  },
+  {
+    "label": "Unitary versus antiunitary realizations",
+    "section": "Unitary versus antiunitary realizations",
+    "subgoals": [
+      "Evaluate inner products and superpositions under an antiunitary operator U = V K",
+      "Determine whether a symmetry group connected to the identity must act unitarily",
+      "Explain why time reversal requires an antiunitary lift to preserve positivity of the Hamiltonian"
+    ]
+  },
+  {
+    "label": "Phase ambiguity and Bargmann invariants",
+    "section": "Phase ambiguity and Bargmann invariants",
+    "subgoals": [
+      "Compute the three-ray Bargmann invariant <psi_1, psi_2><psi_2, psi_3><psi_3, psi_1>",
+      "Use conjugation of the Bargmann invariant to distinguish antiunitary from unitary lifts",
+      "Prove that two unitary representatives of the same ray symmetry differ by a constant global phase"
+    ]
+  }
+]

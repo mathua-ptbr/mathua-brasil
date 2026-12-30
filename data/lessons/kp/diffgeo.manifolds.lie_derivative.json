@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Lie derivative and flows using flows, brackets and Cartan's magic formula",
+      "Identify the ambient space, dimension and edge conditions in flows, brackets and Cartan's magic formula",
+      "Distinguish the intrinsic notion in Lie derivative and flows from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Lie derivative and flows with every hypothesis on flows, brackets and Cartan's magic formula",
+      "Reconstruct the proof step for flows, brackets and Cartan's magic formula in Lie derivative and flows",
+      "Locate where each hypothesis on flows, brackets and Cartan's magic formula is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Lie derivative and flows step by step",
+      "Test a limiting case or counterexample for flows, brackets and Cartan's magic formula",
+      "Correct the misconception about flows, brackets and Cartan's magic formula with explicit conditions"
+    ]
+  }
+]

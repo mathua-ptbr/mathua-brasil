@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Levins metapopulation equation",
+    "section": "Levins metapopulation equation",
+    "subgoals": [
+      "Write the Levins colonization and extinction terms and their meaning",
+      "Find the equilibria p=0 and p=1-e/c",
+      "Linearize at p=0 to state the persistence condition c>e"
+    ]
+  },
+  {
+    "label": "Equilibrium patch occupancy",
+    "section": "Equilibrium patch occupancy",
+    "subgoals": [
+      "Compute equilibrium occupancy p*=1-e/c and empty fraction e/c",
+      "Verify stability using the derivative of the Levins vector field",
+      "Explain why c<=e leads to regional extinction"
+    ]
+  },
+  {
+    "label": "Persistence threshold and turnover",
+    "section": "Persistence threshold and turnover",
+    "subgoals": [
+      "Identify the transcritical bifurcation at c=e",
+      "Compute the net Levins rate at a given occupancy p",
+      "Relate patch lifetime 1/e and colonization rate to turnover"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions of local volatility and Dupire inputs",
+    "section": "Local volatility and Dupire's equation: definition and assumptions",
+    "subgoals": [
+      "Define local volatility as the deterministic diffusion coefficient sigma_loc(S,t) in the risk-neutral stock SDE",
+      "State the Dupire call-price PDE and its simplified zero-rate zero-dividend form",
+      "State the Breeden-Litzenberger density relation and the smooth positive-convexity call-surface assumptions"
+    ]
+  },
+  {
+    "label": "Dupire and density derivation",
+    "section": "Local volatility and Dupire's equation: derivation and core formulas",
+    "subgoals": [
+      "Derive Breeden-Litzenberger by differentiating the risk-neutral call price twice with respect to strike",
+      "Integrate the forward Kolmogorov equation against the call payoff to derive Dupire's equation",
+      "Differentiate total implied variance w(k) for a quadratic smile to obtain its slope"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Local volatility and Dupire's equation: worked example and boundary cases",
+    "subgoals": [
+      "Compute local volatility from the simplified Dupire formula using call time and strike derivatives",
+      "Compute a risk-neutral density from strike convexity and the discount factor",
+      "Show that negative strike convexity generates negative density and invalid local variance"
+    ]
+  }
+]

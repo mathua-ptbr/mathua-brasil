@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Symmetric well parity and evanescent tails",
+    "section": "Symmetric well parity and evanescent tails",
+    "subgoals": [
+      "Compute evanescent decay constant kappa = sqrt(-2mE)/hbar and 1/e penetration depth 1/kappa outside a finite well",
+      "Use parity symmetry V(-x) = V(x) to assign alternating even and odd wavefunctions to bound states",
+      "Verify that every finite-well energy lies strictly below the corresponding infinite-well level"
+    ]
+  },
+  {
+    "label": "Transcendental quantization conditions",
+    "section": "Transcendental quantization conditions",
+    "subgoals": [
+      "Evaluate dimensionless well parameter z_0 = a sqrt(2 m V_0) / hbar from half-width a and depth V_0",
+      "Compute bound-state energy E = -V_0 (1 - z^2 / z_0^2) and kappa*a = sqrt(z_0^2 - z^2) from a root z",
+      "Check even tan(z) = kappa*a / z and odd -cot(z) = kappa*a / z matching conditions numerically"
+    ]
+  },
+  {
+    "label": "Bound-state counting and threshold depths",
+    "section": "Bound-state counting and threshold depths",
+    "subgoals": [
+      "Determine total number of bound states N = ceil(2 z_0 / pi) from well strength parameter z_0",
+      "Compute the minimum well depth V_0 required to bind a target number of even and odd states",
+      "Separate the bound-state count into even-parity and odd-parity eigenstates"
+    ]
+  }
+]

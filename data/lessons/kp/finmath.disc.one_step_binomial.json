@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and no-arbitrage bounds",
+    "section": "One-step binomial replication and no-arbitrage: definition and assumptions",
+    "subgoals": [
+      "Define the one-step stock states, bond gross return and the condition d < 1+r < u",
+      "Write the risk-neutral up probability in terms of u, d and r",
+      "State the complete-market, frictionless and no-dividend assumptions of the model"
+    ]
+  },
+  {
+    "label": "Replication equations and pricing formula",
+    "section": "One-step binomial replication and no-arbitrage: derivation and core formulas",
+    "subgoals": [
+      "Solve the two state equations for the replicating delta and bond position",
+      "Show that the cost of the replicating portfolio equals the risk-neutral discounted expectation",
+      "Explain why deviations between option price and replication cost create arbitrage"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "One-step binomial replication and no-arbitrage: worked example and boundary cases",
+    "subgoals": [
+      "Compute risk-neutral probability, call payoffs and call price for a one-step tree",
+      "Compute replicating delta and bond position and verify they reproduce the option price",
+      "Construct a parameter set violating the no-arbitrage bounds and interpret the invalid probability"
+    ]
+  }
+]

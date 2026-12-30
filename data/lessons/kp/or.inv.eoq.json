@@ -1,0 +1,29 @@
+[
+  {
+    "label": "EOQ variables and cost function",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define annual demand, ordering cost, holding cost and order quantity with compatible units",
+      "Write total annual ordering plus holding cost as a function of Q",
+      "Identify the zero-lead-time and instantaneous-replenishment assumptions"
+    ]
+  },
+  {
+    "label": "Square-root law derivation",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Differentiate total cost and set the marginal cost to zero",
+      "Use the second derivative to prove the stationary point is a minimum",
+      "Show that ordering and holding costs are equal at the EOQ and derive the total cost formula"
+    ]
+  },
+  {
+    "label": "EOQ numeric application",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute the economic order quantity from demand, setup cost and holding cost",
+      "Evaluate minimum annual cost and order frequency at the EOQ",
+      "Check that holding cost is annual per-unit cost before substituting"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Photon energy and frequency-wavelength conversion",
+    "section": "Photon energy and frequency-wavelength conversion",
+    "subgoals": [
+      "Compute single-photon energy E = hf = hc/lambda in joules and electronvolts",
+      "Calculate photon arrival rate (photons per second) from optical beam power and wavelength",
+      "Convert freely between optical frequency, vacuum wavelength and photon energy"
+    ]
+  },
+  {
+    "label": "Work function and threshold frequency",
+    "section": "Work function and threshold frequency",
+    "subgoals": [
+      "Compute cutoff wavelength lambda_0 = hc/phi and threshold frequency f_0 = phi/h for a metal",
+      "Test whether a given incident wavelength ejects photoelectrons from a specified work function",
+      "Determine a metal's work function from two stopping-potential measurements at different wavelengths"
+    ]
+  },
+  {
+    "label": "Stopping potential and maximum kinetic energy",
+    "section": "Stopping potential and maximum kinetic energy",
+    "subgoals": [
+      "Calculate maximum photoelectron kinetic energy K_max = hf - phi and stopping potential V_0 = K_max / e",
+      "Compute maximum photoelectron exit speed from nonrelativistic K_max = (1/2) m_e v_max^2",
+      "Predict how photocurrent and stopping potential respond separately to changes in intensity versus frequency"
+    ]
+  }
+]

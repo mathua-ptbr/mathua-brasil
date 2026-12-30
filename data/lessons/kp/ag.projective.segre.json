@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Segre map and rank-one product coordinates",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define the Segre map on representatives of two projective points",
+      "Check scaling well-definedness of products z_ij",
+      "Identify the target projective dimension"
+    ]
+  },
+  {
+    "label": "Closed embedding and minor equations",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Prove injectivity by recovering x and y from a rank-one matrix",
+      "Show vanishing of all 2x2 minors cut out the image",
+      "Compute the dimension of the Segre variety"
+    ]
+  },
+  {
+    "label": "Segre quadric over F_2 and rank-two counterexample",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Verify the rank-one equation for P^1 times P^1 inside P^3",
+      "Count its points over F_2 and compare with 3 times 3",
+      "Exhibit a rank-two matrix point outside the image"
+    ]
+  }
+]

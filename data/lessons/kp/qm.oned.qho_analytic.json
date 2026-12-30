@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Characteristic length scale and dimensionless TISE",
+    "section": "Characteristic length scale and dimensionless TISE",
+    "subgoals": [
+      "Compute oscillator length x_0 = sqrt(hbar / (m omega)) from particle mass and angular frequency",
+      "Verify dimensional units of x_0, dimensionless coordinate xi = x / x_0 and energy E / (hbar omega)",
+      "Compute ground-state probability density ratio |psi_0(x)|^2 / |psi_0(0)|^2 = exp(-(x/x_0)^2)"
+    ]
+  },
+  {
+    "label": "Hermite polynomials, nodes and parity",
+    "section": "Hermite polynomials, nodes and parity",
+    "subgoals": [
+      "Locate the exact real nodes of H_1(xi), H_2(xi) and H_3(xi) and convert them to physical coordinates x",
+      "Assign parity (-1)^n and interior node count n to harmonic oscillator eigenstates",
+      "Evaluate normalized ground and low-lying wavefunctions at specified positions"
+    ]
+  },
+  {
+    "label": "Equally spaced spectrum and turning points",
+    "section": "Equally spaced spectrum and turning points",
+    "subgoals": [
+      "Calculate energy eigenvalues E_n = (n + 1/2) hbar omega and transition energies (n_i - n_f) hbar omega",
+      "Compute classical turning points x_tp = x_0 sqrt(2n + 1) and position spread sigma_x = x_0 sqrt(n + 1/2)",
+      "Compute ground-state and excited-state potential and kinetic expectation values via the virial theorem"
+    ]
+  }
+]

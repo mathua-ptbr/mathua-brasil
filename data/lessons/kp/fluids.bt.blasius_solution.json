@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Blasius similarity variable",
+    "section": "Blasius similarity variable",
+    "subgoals": [
+      "Compute the Blasius similarity variable from U, x, y and nu",
+      "Explain why profiles at different x collapse when plotted against eta",
+      "Check that eta is dimensionless"
+    ]
+  },
+  {
+    "label": "Wall shear stress from the Blasius solution",
+    "section": "Wall shear stress from the Blasius solution",
+    "subgoals": [
+      "Compute Blasius wall shear stress from density, speed and Re_x",
+      "Relate the constant 0.332 to f double prime at the wall",
+      "Explain why wall shear stress decreases downstream on a flat plate"
+    ]
+  },
+  {
+    "label": "Laminar flat-plate drag",
+    "section": "Laminar flat-plate drag",
+    "subgoals": [
+      "Compute laminar flat-plate drag per unit width from Blasius result",
+      "Relate average drag coefficient to local skin-friction coefficient",
+      "State the laminar-from-leading-edge assumption and transition limitation"
+    ]
+  }
+]

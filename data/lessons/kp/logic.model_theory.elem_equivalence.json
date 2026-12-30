@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Complete theories and elementary equivalence",
+    "section": "Complete theories and elementary equivalence",
+    "subgoals": [
+      "Verify that elementary equivalence partitions structures by their complete first-order theories",
+      "Check whether a specific first-order sentence distinguishes two given relational or ordered structures",
+      "Contrast isomorphism with elementary equivalence on infinite structures of different cardinalities"
+    ]
+  },
+  {
+    "label": "Finite structures: isomorphism equals elementary equivalence",
+    "section": "Finite structures: isomorphism equals elementary equivalence",
+    "subgoals": [
+      "Count the atomic conjuncts needed in the complete character sentence of a finite relational structure",
+      "Explain why finite structures that are elementarily equivalent must be isomorphic",
+      "Count non-isomorphic structures versus labeled structures on a small finite universe"
+    ]
+  },
+  {
+    "label": "Quantifier rank and Ehrenfeucht-Fraisse equivalence",
+    "section": "Quantifier rank and Ehrenfeucht-Fraisse equivalence",
+    "subgoals": [
+      "Compute the exact quantifier rank of a compound first-order formula from its syntax tree",
+      "Apply the 2^k - 1 threshold to decide whether two finite linear orders are k-elementarily equivalent",
+      "Relate agreement on rank-k sentences to winning strategies in k-round Ehrenfeucht-Fraisse games"
+    ]
+  }
+]

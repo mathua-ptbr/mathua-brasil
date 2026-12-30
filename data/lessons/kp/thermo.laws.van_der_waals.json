@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Excluded volume and attractive pressure corrections",
+    "section": "Excluded volume and attractive pressure corrections",
+    "subgoals": [
+      "Interpret the parameter b as molar excluded volume from short-range repulsion",
+      "Interpret the parameter a as long-range attractive cohesion reducing wall pressure",
+      "Evaluate van der Waals pressure directly from n, V, T, a and b"
+    ]
+  },
+  {
+    "label": "Compressibility factor and deviation from ideality",
+    "section": "Compressibility factor and deviation from ideality",
+    "subgoals": [
+      "Compute the compressibility factor Z = Pv/(RT) for a real gas",
+      "Determine whether attractive forces (Z < 1) or repulsive forces (Z > 1) dominate",
+      "Compare van der Waals pressure with ideal gas pressure at the same state"
+    ]
+  },
+  {
+    "label": "Second virial coefficient and Boyle temperature",
+    "section": "Second virial coefficient and Boyle temperature",
+    "subgoals": [
+      "Expand the van der Waals equation in powers of 1/v to extract B_2(T) = b - a/(RT)",
+      "Calculate the Boyle temperature T_B = a/(Rb) where leading non-ideal effects cancel",
+      "Predict the sign of B_2(T) above and below T_B"
+    ]
+  }
+]

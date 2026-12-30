@@ -238,12 +238,37 @@ func extractSection(body, heading string) (string, bool) {
 			}
 			continue
 		}
+		if start == 0 && name == want && level > startLevel {
+			start = i
+			startLevel = level
+			continue
+		}
 		if level <= startLevel && name != want {
 			return strings.Join(lines[start:i], "\n"), true
 		}
 	}
 	if start < 0 {
 		return "", false
+	}
+	if start == 0 {
+		for i := 1; i < len(lines); i++ {
+			t := strings.TrimSpace(lines[i])
+			if t == "" || t[0] != '#' {
+				continue
+			}
+			level := 0
+			for level < len(t) && t[level] == '#' {
+				level++
+			}
+			if level != startLevel+1 {
+				continue
+			}
+			name := strings.ToLower(normSectionKey(strings.TrimSpace(t[level:])))
+			if name == "learning objectives" || name == "objetivos de aprendizagem" {
+				continue
+			}
+			return strings.Join(lines[start:i], "\n"), true
+		}
 	}
 	return strings.Join(lines[start:], "\n"), true
 }

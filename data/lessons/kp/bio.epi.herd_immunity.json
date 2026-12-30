@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Herd immunity threshold",
+    "section": "Herd immunity threshold",
+    "subgoals": [
+      "Derive the herd immunity threshold p_c=1-1/R0 from R0(1-p)<1",
+      "Interpret the threshold as one minus the critical susceptible fraction",
+      "Compute the threshold for a given R0"
+    ]
+  },
+  {
+    "label": "Vaccination coverage and efficacy",
+    "section": "Vaccination coverage and efficacy",
+    "subgoals": [
+      "Compute required coverage p_c=(1-1/R0)/e for imperfect efficacy",
+      "Recognize when required coverage exceeds 100 percent",
+      "Explain why efficacy enters the denominator"
+    ]
+  },
+  {
+    "label": "Effective reproduction number after vaccination",
+    "section": "Effective reproduction number after vaccination",
+    "subgoals": [
+      "Evaluate R_e=R0(1-ep) for given R0, coverage and efficacy",
+      "Decide whether the population is above or below herd immunity from R_e",
+      "Identify the combinations of coverage and efficacy that achieve R_e<1"
+    ]
+  }
+]

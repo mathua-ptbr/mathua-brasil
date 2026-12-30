@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Survival to a fractional age under UDD",
+    "section": "Survival to a fractional age under UDD",
+    "subgoals": [
+      "Write $l_{x+s}=l_x-s d_x$ and derive ${}_s p_x=1-s q_x$",
+      "Evaluate a fractional survival probability at $s=0.25,0.5,0.75$",
+      "Use the linear interpolation endpoints to check the formula"
+    ]
+  },
+  {
+    "label": "Fractional deaths within a policy year",
+    "section": "Fractional deaths within a policy year",
+    "subgoals": [
+      "Compute an unconditional fractional death probability $(t-s)q_x$",
+      "Condition the interval probability on survival to $x+s$",
+      "Show that the fractional death probabilities over a partition sum to $q_x$"
+    ]
+  },
+  {
+    "label": "Force of mortality under UDD",
+    "section": "Force of mortality under UDD",
+    "subgoals": [
+      "Differentiate ${}_s p_x$ to obtain $\\mu_{x+s}=q_x/(1-s q_x)$",
+      "Evaluate the UDD force at a fractional age",
+      "Explain why UDD produces an increasing force inside the year"
+    ]
+  }
+]

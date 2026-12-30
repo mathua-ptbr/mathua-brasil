@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Quasi-coherent and coherent sheaves on affine schemes",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define quasi-coherent and coherent O_X-modules locally",
+      "Relate modules over A to sheaves on Spec A",
+      "Identify line bundles and ideal sheaves as coherent examples"
+    ]
+  },
+  {
+    "label": "Equivalence with modules and cohomology of line bundles",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Prove the affine module-sheaf equivalence preserves kernels and cokernels",
+      "Compute global sections of O(n) on P^1",
+      "Use additivity on direct sums of coherent sheaves"
+    ]
+  },
+  {
+    "label": "Direct sum twist count and skyscraper non-free example",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Compute h^0 of O(2) direct sum O(-1) as three",
+      "Show the skyscraper sheaf at the origin is coherent",
+      "Explain why the skyscraper sheaf is not locally free at the origin"
+    ]
+  }
+]

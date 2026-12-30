@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Pole-zero cancellation and minimal order",
+    "section": "Pole-zero cancellation and minimal order",
+    "subgoals": [
+      "Cancel common repeated factors and count remaining denominator degree",
+      "State that minimal order equals McMillan degree of transfer function",
+      "Distinguish cancelled factors from uncancelled poles"
+    ]
+  },
+  {
+    "label": "Kalman decomposition blocks",
+    "section": "Kalman decomposition blocks",
+    "subgoals": [
+      "Name the four controllability-observability subspaces",
+      "Compute unobservable subspace dimension n minus rank of O",
+      "Explain why only controllable and observable blocks appear in the transfer function"
+    ]
+  },
+  {
+    "label": "Diagonal modes and hidden states",
+    "section": "Diagonal modes and hidden states",
+    "subgoals": [
+      "Count modes with both b_i and c_i nonzero in diagonal realization",
+      "Identify a hidden mode when either coupling entry is zero",
+      "Relate nonzero residue b_i c_i to visible transfer-function pole"
+    ]
+  }
+]

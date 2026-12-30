@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Linear drag, relaxation time and exponential approach",
+    "section": "Linear drag, relaxation time and exponential approach",
+    "subgoals": [
+      "Compute linear terminal velocity v_t = mg/b and relaxation time tau = m/b",
+      "Evaluate velocity v(t) = v_t(1 minus exp(-t/tau)) or exponential horizontal decay",
+      "Calculate the finite stopping distance x_max = m v_0 / b under linear fluid drag"
+    ]
+  },
+  {
+    "label": "Quadratic drag and terminal velocity",
+    "section": "Quadratic drag and terminal velocity",
+    "subgoals": [
+      "Calculate quadratic terminal velocity v_t = sqrt(mg/c) from mass, g and drag parameter c",
+      "Determine how terminal velocity scales with mass or cross-sectional area",
+      "Compute the drag coefficient c from a measured terminal speed and weight"
+    ]
+  },
+  {
+    "label": "Instantaneous acceleration and Reynolds-number regime choice",
+    "section": "Instantaneous acceleration and Reynolds-number regime choice",
+    "subgoals": [
+      "Evaluate instantaneous downward acceleration a = g(1 - v/v_t) or g(1 - (v/v_t)^2)",
+      "Compute upward deceleration under combined gravity and fluid drag with correct signs",
+      "Check dimensional consistency of linear coefficient b (kg/s) and quadratic coefficient c (kg/m)"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Block replacement and inspection definitions",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define block interval T, preventive cost cp, failure cost cf and expected failures per block",
+      "Write long-run block replacement cost rate and finite-horizon inspection count floor(H/T)",
+      "State renewal and constant-hazard assumptions for block cost formulas"
+    ]
+  },
+  {
+    "label": "Cost-rate derivation and horizon counting",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Derive block cost rate as expected block cost over block length from renewal-reward",
+      "Show the constant failure-rate form cp/T + cf lambda and its monotone behavior",
+      "Derive floor(H/T) scheduled inspection count by counting positive multiples of T up to H"
+    ]
+  },
+  {
+    "label": "Maintenance cost calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute long-run average block replacement cost per period",
+      "Calculate total inspection cost over a finite horizon using floor counts",
+      "Calculate total preventive replacement cost over a finite horizon"
+    ]
+  }
+]

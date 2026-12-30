@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Block entropy and rate of Markov sources",
+    "section": "Block entropy and rate of Markov sources",
+    "subgoals": [
+      "State the definition and hypotheses for Block entropy and rate of Markov sources",
+      "Work through the derivation or bound in Block entropy and rate of Markov sources",
+      "Apply Block entropy and rate of Markov sources to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Typical blocks and achievability",
+    "section": "Typical blocks and achievability",
+    "subgoals": [
+      "State the definition and hypotheses for Typical blocks and achievability",
+      "Work through the derivation or bound in Typical blocks and achievability",
+      "Apply Typical blocks and achievability to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Conditional entropy from transition tables",
+    "section": "Conditional entropy from transition tables",
+    "subgoals": [
+      "State the definition and hypotheses for Conditional entropy from transition tables",
+      "Work through the derivation or bound in Conditional entropy from transition tables",
+      "Apply Conditional entropy from transition tables to a concrete finite instance"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Thin categories as preorders",
+    "section": "Thin categories as preorders",
+    "subgoals": [
+      "Define the objects and morphisms involved in thin categories as preorders",
+      "Apply the stated property in thin categories as preorders to a finite configuration",
+      "Check a boundary case or counterexample for thin categories as preorders"
+    ]
+  },
+  {
+    "label": "Functors between thin categories",
+    "section": "Functors between thin categories",
+    "subgoals": [
+      "Define the objects and morphisms involved in functors between thin categories",
+      "Apply the stated property in functors between thin categories to a finite configuration",
+      "Check a boundary case or counterexample for functors between thin categories"
+    ]
+  },
+  {
+    "label": "Monoids as one-object categories",
+    "section": "Monoids as one-object categories",
+    "subgoals": [
+      "Define the objects and morphisms involved in monoids as one-object categories",
+      "Apply the stated property in monoids as one-object categories to a finite configuration",
+      "Check a boundary case or counterexample for monoids as one-object categories"
+    ]
+  }
+]

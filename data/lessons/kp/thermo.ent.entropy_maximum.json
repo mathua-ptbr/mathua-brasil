@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Thermal equilibrium from maximum total entropy",
+    "section": "Thermal equilibrium from maximum total entropy",
+    "subgoals": [
+      "Maximize S_tot = S_1(U_1) + S_2(U_tot - U_1) over internal energy partition U_1",
+      "Derive equality of temperatures 1/T_1 = 1/T_2 as the stationary condition",
+      "Predict equilibrium energy split between two isolated subsystems"
+    ]
+  },
+  {
+    "label": "Mechanical equilibrium from entropy maximization",
+    "section": "Mechanical equilibrium from entropy maximization",
+    "subgoals": [
+      "Maximize S_tot over movable piston volume V_1 subject to V_1 + V_2 = V_tot",
+      "Derive pressure equality P_1 = P_2 together with thermal equilibrium T_1 = T_2",
+      "Solve for the equilibrium partition volume of two ideal gases sharing a diathermal piston"
+    ]
+  },
+  {
+    "label": "Concavity of entropy and stability bounds",
+    "section": "Concavity of entropy and stability bounds",
+    "subgoals": [
+      "Check the second-derivative condition d^2 S / dU^2 <= 0 for thermodynamic stability",
+      "Show that stability implies positive heat capacity C_V >= 0 and positive kappa_T >= 0",
+      "Relate maximum entropy at fixed U to minimum internal energy at fixed S"
+    ]
+  }
+]

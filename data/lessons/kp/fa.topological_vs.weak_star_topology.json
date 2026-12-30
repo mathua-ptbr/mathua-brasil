@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Evaluation functionals and the weak-star topology",
+    "section": "Evaluation functionals and the weak-star topology",
+    "subgoals": [
+      "Describe weak-star neighborhoods using finitely many evaluations",
+      "Prove that weak-star convergence is pointwise convergence on X",
+      "Compare weak-star and weak topologies using the canonical embedding"
+    ]
+  },
+  {
+    "label": "Weak-star seminorms and bounded sets",
+    "section": "Weak-star seminorms and bounded sets",
+    "subgoals": [
+      "Use uniform boundedness to turn weak-star boundedness into norm boundedness",
+      "Give a weak-star convergent sequence that fails norm convergence",
+      "Evaluate weak-star seminorms from a finite list of vectors"
+    ]
+  },
+  {
+    "label": "Extreme points of dual unit balls",
+    "section": "Extreme points of dual unit balls",
+    "subgoals": [
+      "Count extreme points of a finite-dimensional L-infinity unit ball",
+      "Check the sign-vector extreme point condition coordinate by coordinate",
+      "Explain why scalar rescaling preserves the extreme point count"
+    ]
+  }
+]

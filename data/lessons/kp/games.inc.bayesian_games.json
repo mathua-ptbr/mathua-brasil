@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Types, priors and expected payoffs",
+    "section": "Types, priors and expected payoffs",
+    "subgoals": [
+      "Compute expected payoff of an action under a type prior",
+      "Distinguish prior, type and action in a Bayesian game",
+      "Evaluate conditional expectations from a binary type distribution"
+    ]
+  },
+  {
+    "label": "Pure strategies of type-contingent plans",
+    "section": "Pure strategies of type-contingent plans",
+    "subgoals": [
+      "Count pure strategies of a type-contingent plan",
+      "Compute pure profile counts in a Bayesian game",
+      "Explain why strategies are functions from types to actions"
+    ]
+  },
+  {
+    "label": "Ex ante and interim expected payoffs",
+    "section": "Ex ante and interim expected payoffs",
+    "subgoals": [
+      "Distinguish interim payoffs from ex ante expected payoff",
+      "Average type-contingent payoffs over a prior",
+      "Use the arithmetic progression formula for equally spaced type payoffs"
+    ]
+  }
+]

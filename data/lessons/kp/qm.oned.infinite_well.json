@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Quantized energies and transition spectra",
+    "section": "Quantized energies and transition spectra",
+    "subgoals": [
+      "Compute infinite-well energy levels E_n = n^2 E_1 = n^2 pi^2 hbar^2 / (2 m L^2) for arbitrary n >= 1",
+      "Calculate photon transition energy delta E = (n_i^2 - n_f^2) E_1 and emitted wavelength",
+      "Predict how changing well width L or particle mass m scales the energy ladder"
+    ]
+  },
+  {
+    "label": "Normalized eigenfunctions, nodes and parity",
+    "section": "Normalized eigenfunctions, nodes and parity",
+    "subgoals": [
+      "Locate all n - 1 interior nodes and n antinodes of psi_n(x) = sqrt(2/L) sin(n pi x / L)",
+      "Classify eigenstates as even or odd parity about the well midpoint x = L/2",
+      "Verify orthonormality and expand a simple piecewise state in the well eigenbasis"
+    ]
+  },
+  {
+    "label": "Expectation values and interval probabilities",
+    "section": "Expectation values and interval probabilities",
+    "subgoals": [
+      "Evaluate interval probability P(a <= x <= b) = (2/L) integral of sin^2(n pi x / L) dx",
+      "Compute <x>, <x^2>, <p^2> and the uncertainty product sigma_x * sigma_p for state n",
+      "Compare quantum probability density against the classical uniform limit 1/L as n grows large"
+    ]
+  }
+]

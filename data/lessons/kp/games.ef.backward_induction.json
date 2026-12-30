@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Backward induction at terminal decision nodes",
+    "section": "Backward induction at terminal decision nodes",
+    "subgoals": [
+      "Select the maximizing continuation at a last-stage node",
+      "Replace a terminal decision node by its value",
+      "Explain why a last mover never chooses a lower payoff voluntarily"
+    ]
+  },
+  {
+    "label": "Rollback across stages",
+    "section": "Rollback across stages",
+    "subgoals": [
+      "Solve a two-stage game by backward induction",
+      "Distinguish maximizing and minimizing nodes in zero-sum play",
+      "Compute the resulting equilibrium path and payoff"
+    ]
+  },
+  {
+    "label": "Take-away games and winning positions",
+    "section": "Take-away games and winning positions",
+    "subgoals": [
+      "Characterize losing positions in a subtraction game",
+      "Apply backward induction to compute a winning first move",
+      "Verify a winning move by checking the opponent's replies"
+    ]
+  }
+]

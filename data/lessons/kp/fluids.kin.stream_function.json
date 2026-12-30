@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Stream function and velocity components",
+    "section": "Stream function and velocity components",
+    "subgoals": [
+      "Differentiate a stream function to recover u and v",
+      "Evaluate velocity components at a point from psi",
+      "Verify that level curves of psi are streamlines"
+    ]
+  },
+  {
+    "label": "Flow rate between streamlines",
+    "section": "Flow rate between streamlines",
+    "subgoals": [
+      "Compute volume flow rate per unit depth from stream-function differences",
+      "Evaluate psi at two streamlines and take the flux magnitude",
+      "Interpret the sign of a stream-function difference"
+    ]
+  },
+  {
+    "label": "Stream function in polar coordinates",
+    "section": "Stream function in polar coordinates",
+    "subgoals": [
+      "Convert a polar stream function to radial and tangential velocities",
+      "Evaluate radial velocity for a uniform stream plus point source",
+      "Explain why a source stream function contains a multivalued angle term"
+    ]
+  }
+]

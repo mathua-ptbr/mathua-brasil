@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Facility opening and assignment variables",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define binary opening variables, assignment fractions, fixed costs and transport costs",
+      "Write uncapacitated and capacitated location objectives with linking constraints",
+      "State the capacity feasibility condition and identical-facility lower bound"
+    ]
+  },
+  {
+    "label": "Location relaxations and lower bounds",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Derive the minimum number of identical capacitated facilities by rounding demand over capacity upward",
+      "Explain why uncapacitated facility location is NP-hard and where the LP relaxation is weak",
+      "Prove that an optimal solution never opens an unused facility"
+    ]
+  },
+  {
+    "label": "Facility cost comparisons",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute total cost of a fixed open set from fixed and per-unit transport costs",
+      "Calculate the minimum fixed cost of identical capacitated facilities",
+      "Compare two candidate sites by total fixed plus transport cost"
+    ]
+  }
+]

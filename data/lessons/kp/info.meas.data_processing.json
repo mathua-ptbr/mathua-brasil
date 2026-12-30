@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Markov chains and the data-processing inequality",
+    "section": "Markov chains and the data-processing inequality",
+    "subgoals": [
+      "State the definition and hypotheses for Markov chains and the data-processing inequality",
+      "Work through the derivation or bound in Markov chains and the data-processing inequality",
+      "Apply Markov chains and the data-processing inequality to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Contraction of relative entropy and mutual information",
+    "section": "Contraction of relative entropy and mutual information",
+    "subgoals": [
+      "State the definition and hypotheses for Contraction of relative entropy and mutual information",
+      "Work through the derivation or bound in Contraction of relative entropy and mutual information",
+      "Apply Contraction of relative entropy and mutual information to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Cascaded channels and equality conditions",
+    "section": "Cascaded channels and equality conditions",
+    "subgoals": [
+      "State the definition and hypotheses for Cascaded channels and equality conditions",
+      "Work through the derivation or bound in Cascaded channels and equality conditions",
+      "Apply Cascaded channels and equality conditions to a concrete finite instance"
+    ]
+  }
+]

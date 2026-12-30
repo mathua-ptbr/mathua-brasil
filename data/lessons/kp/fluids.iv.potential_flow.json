@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Velocity potential and Laplace equation",
+    "section": "Velocity potential and Laplace equation",
+    "subgoals": [
+      "Define velocity potential and derive Laplace's equation from incompressibility",
+      "Compute velocity components from a planar harmonic potential",
+      "Verify irrotationality and harmonicity of a potential field"
+    ]
+  },
+  {
+    "label": "Superposition of uniform flow and a point source",
+    "section": "Superposition of uniform flow and a point source",
+    "subgoals": [
+      "Write velocity potentials for uniform flow and a point source",
+      "Superpose potentials and evaluate a velocity component at a point",
+      "Explain the physical meaning of source strength m"
+    ]
+  },
+  {
+    "label": "Flow past a circular cylinder",
+    "section": "Flow past a circular cylinder",
+    "subgoals": [
+      "Use radial and tangential components for potential flow past a cylinder",
+      "Check the no-penetration condition at the cylinder surface",
+      "Explain why ideal potential flow predicts zero drag"
+    ]
+  }
+]

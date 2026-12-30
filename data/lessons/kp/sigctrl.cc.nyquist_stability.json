@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Encirclement count and closed-loop pole count",
+    "section": "Encirclement count and closed-loop pole count",
+    "subgoals": [
+      "State Z = P + N with clockwise encirclement convention",
+      "Solve N = Z - P for a desired closed-loop pole count",
+      "Identify that N = 0 suffices when the open loop is stable"
+    ]
+  },
+  {
+    "label": "Open-loop right-half-plane poles",
+    "section": "Open-loop right-half-plane poles",
+    "subgoals": [
+      "Apply P unstable open-loop poles to require negative N",
+      "Find critical gain for K/(s-p) via root crossing or encirclements",
+      "Count net direction of encirclements needed to stabilize"
+    ]
+  },
+  {
+    "label": "Critical gain and graphical interpretation",
+    "section": "Critical gain and graphical interpretation",
+    "subgoals": [
+      "Explain gain scaling of a Nyquist plot about the origin",
+      "Locate the gain at which the locus crosses minus one",
+      "Describe indentation of imaginary-axis poles on the contour"
+    ]
+  }
+]

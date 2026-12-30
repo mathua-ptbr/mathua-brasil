@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Exponential autocorrelation and PSD",
+    "section": "Exponential autocorrelation and PSD",
+    "subgoals": [
+      "Transform Ae^{-a|tau|} to its Lorentzian PSD",
+      "Evaluate the PSD at zero frequency from amplitude and decay rate",
+      "Check that integrated PSD equals R(0)"
+    ]
+  },
+  {
+    "label": "Flat PSD and band-limited power",
+    "section": "Flat PSD and band-limited power",
+    "subgoals": [
+      "Integrate a constant two-sided PSD over a symmetric band",
+      "Compute N0 times bandwidth for a two-sided white noise model",
+      "Explain why ideal white noise requires finite bandwidth for finite power"
+    ]
+  },
+  {
+    "label": "Random-phase sinusoid autocorrelation",
+    "section": "Random-phase sinusoid autocorrelation",
+    "subgoals": [
+      "Evaluate the autocorrelation of a uniform-phase sinusoid",
+      "Compute mean-square power as amplitude squared over two",
+      "Add independent sinusoid powers at distinct frequencies"
+    ]
+  }
+]

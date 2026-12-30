@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Frobenius theorem and distributions using involutive distributions and integral leaves",
+      "Identify the ambient space, dimension and edge conditions in involutive distributions and integral leaves",
+      "Distinguish the intrinsic notion in Frobenius theorem and distributions from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Frobenius theorem and distributions with every hypothesis on involutive distributions and integral leaves",
+      "Reconstruct the proof step for involutive distributions and integral leaves in Frobenius theorem and distributions",
+      "Locate where each hypothesis on involutive distributions and integral leaves is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Frobenius theorem and distributions step by step",
+      "Test a limiting case or counterexample for involutive distributions and integral leaves",
+      "Correct the misconception about involutive distributions and integral leaves with explicit conditions"
+    ]
+  }
+]

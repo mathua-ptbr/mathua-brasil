@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Macroscopic Gauss flux for free charge and magnetic flux closure",
+    "section": "Macroscopic Gauss flux for free charge and magnetic flux closure",
+    "subgoals": [
+      "Evaluate closed-surface electric displacement flux from enclosed free charge Q_f,enc",
+      "Enforce zero closed-surface magnetic flux for B across arbitrary media",
+      "Distinguish free-charge flux laws from microscopic total-charge laws"
+    ]
+  },
+  {
+    "label": "Faraday circulation around a loop enclosing time-varying flux",
+    "section": "Faraday circulation around a loop enclosing time-varying flux",
+    "subgoals": [
+      "Compute electric field loop circulation from -dPhi_B/dt inside permeable cores",
+      "Verify that Faraday's law retains identical form in vacuum and material media",
+      "Apply integral loop rules across sharp interfaces where derivatives fail"
+    ]
+  },
+  {
+    "label": "Macroscopic Ampere-Maxwell circulation in a dielectric medium",
+    "section": "Macroscopic Ampere-Maxwell circulation in a dielectric medium",
+    "subgoals": [
+      "Combine free conduction current and dielectric displacement flux rate dPhi_D/dt",
+      "Compute auxiliary field H from total enclosed free and displacement currents",
+      "Account for the polarization current dP/dt absorbed inside dD/dt"
+    ]
+  }
+]

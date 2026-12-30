@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Magnetic force magnitude and right-hand rule",
+    "section": "Magnetic force magnitude and right-hand rule",
+    "subgoals": [
+      "Compute magnetic force magnitude F = |q| v B sin(theta) from charge, speed and field",
+      "Determine force direction with the right-hand rule accounting for charge sign",
+      "Explain why a static magnetic field does zero mechanical work on a moving charge"
+    ]
+  },
+  {
+    "label": "Cyclotron radius and angular frequency",
+    "section": "Cyclotron radius and angular frequency",
+    "subgoals": [
+      "Calculate cyclotron orbit radius r = m v / (|q| B) for perpendicular injection",
+      "Compute cyclotron angular frequency omega_c = |q| B / m and orbital period",
+      "Decompose oblique velocity into circular cyclotron motion and parallel helical drift"
+    ]
+  },
+  {
+    "label": "Crossed electric and magnetic velocity selector",
+    "section": "Crossed electric and magnetic velocity selector",
+    "subgoals": [
+      "Equate electric and magnetic forces to find selected speed v = E / B",
+      "Compute net Lorentz force components in superposed electric and magnetic fields",
+      "Verify SI unit cancellation connecting V/m, T and m/s"
+    ]
+  }
+]

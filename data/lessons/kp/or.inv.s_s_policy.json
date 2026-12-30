@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Reorder point and order-up-to definitions",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define inventory position, reorder point s, order-up-to level S and order quantity rule",
+      "Write the reorder point as lead-time demand plus safety stock",
+      "State the fixed-order-cost assumption that distinguishes s,S from base-stock"
+    ]
+  },
+  {
+    "label": "Fixed-charge tradeoff derivation",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Explain why fixed ordering cost widens the gap S-s",
+      "Write annual ordering cost as KD/Q and relate order frequency to lot size",
+      "Derive the lead-time demand component of the reorder point"
+    ]
+  },
+  {
+    "label": "s,S policy numerical decisions",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Calculate order quantity when inventory position is below s",
+      "Compute reorder point from demand rate, lead time and safety stock",
+      "Calculate annual ordering cost from fixed order cost, demand and order size"
+    ]
+  }
+]

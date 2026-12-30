@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and discount factors",
+    "section": "Present value and annuities: definition and assumptions",
+    "subgoals": [
+      "Define the discount factor and the present value of dated cash flows for a given rate r > -1",
+      "Distinguish an ordinary annuity from an annuity due at the time-zero boundary",
+      "State the zero-rate and infinite-horizon boundary conditions for annuity present value"
+    ]
+  },
+  {
+    "label": "Annuity derivation and NPV rule",
+    "section": "Present value and annuities: derivation and core formulas",
+    "subgoals": [
+      "Sum the finite geometric series for an ordinary annuity to derive C(1 - (1+r)^-n)/r",
+      "Derive the net present value criterion by comparing discounted inflows with the initial outlay",
+      "Explain why the sign of NPV determines acceptance at opportunity cost r"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Present value and annuities: worked example and boundary cases",
+    "subgoals": [
+      "Discount two dated cash flows at a given rate and subtract the initial outlay to obtain NPV",
+      "Evaluate an annuity present value and check the r = 0 and n to infinity limits",
+      "Identify a positive undiscounted surplus case whose NPV is negative"
+    ]
+  }
+]

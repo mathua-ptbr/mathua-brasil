@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Characteristic function values",
+    "section": "Characteristic function values",
+    "subgoals": [
+      "Evaluate a characteristic function on a coalition",
+      "Count members and pairs in a coalition",
+      "Interpret synergy terms in a TU characteristic function"
+    ]
+  },
+  {
+    "label": "Cost games and coalition cost savings",
+    "section": "Cost games and coalition cost savings",
+    "subgoals": [
+      "Compute cost savings from forming a coalition",
+      "Distinguish fixed costs from marginal costs in a cost game",
+      "Explain why cooperation saves the duplicated fixed cost"
+    ]
+  },
+  {
+    "label": "Coalitions and the power set",
+    "section": "Coalitions and the power set",
+    "subgoals": [
+      "Count coalitions containing a specified group of players",
+      "Use the power set to enumerate feasible coalitions",
+      "Relate coalition counts to the number of cooperative agreements"
+    ]
+  }
+]

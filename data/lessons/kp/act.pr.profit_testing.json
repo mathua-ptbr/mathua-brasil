@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Annual profit from reserve roll-forward",
+    "section": "Annual profit from reserve roll-forward",
+    "subgoals": [
+      "Set up the one-year profit equation with reserve roll-forward",
+      "Compute annual profit from $V_0,G,E,i,q,B,V_1$",
+      "Explain why the ending reserve is an expected outflow for survivors"
+    ]
+  },
+  {
+    "label": "Present value of profit signature",
+    "section": "Present value of profit signature",
+    "subgoals": [
+      "Discount a sequence of projected profits by $v^t$",
+      "Compute the present value of a three-year profit signature",
+      "Interpret the sign of the present value for project profitability"
+    ]
+  },
+  {
+    "label": "Asset share roll-forward per surviving policy",
+    "section": "Asset share roll-forward per surviving policy",
+    "subgoals": [
+      "Roll forward an asset share per surviving policy",
+      "Compute $AS_1$ from starting share, premium, expense, interest and claims",
+      "Identify the error of omitting the survival denominator"
+    ]
+  }
+]

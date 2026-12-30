@@ -50,6 +50,8 @@ type Problem struct {
 	Difficulty *float64
 	// KPOrdinal records the 1-indexed knowledge point ordinal the problem was generated for.
 	KPOrdinal int
+	// GradingType overrides the concept's grading_type for this item when non-empty.
+	GradingType string
 	// ScaffoldSteps holds intermediate subgoals for active cognitive step-down when missed.
 	ScaffoldSteps []ScaffoldStep
 }

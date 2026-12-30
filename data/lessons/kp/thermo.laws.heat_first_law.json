@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Energy balance in thermodynamic processes",
+    "section": "Energy balance in thermodynamic processes",
+    "subgoals": [
+      "Apply Delta U = Q - W consistently with heat-in and work-by-system sign conventions",
+      "Solve for internal energy change, heat absorbed or work performed from two known transfers",
+      "Identify adiabatic (Q = 0), isochoric (W = 0) and isothermal ideal-gas (Delta U = 0) balances"
+    ]
+  },
+  {
+    "label": "Path independence of internal energy",
+    "section": "Path independence of internal energy",
+    "subgoals": [
+      "Use the state-function property of U to equate Q - W across distinct paths sharing endpoints",
+      "Compute heat transfer along an alternate path given work along both paths and heat along one",
+      "Distinguish exact differentials (dU) from inexact process transfers (delta Q, delta W)"
+    ]
+  },
+  {
+    "label": "Closed-cycle energy conservation",
+    "section": "Closed-cycle energy conservation",
+    "subgoals": [
+      "Set total Delta U = 0 around any closed thermodynamic cycle",
+      "Compute net heat absorbed over a multi-step cycle from individual work legs",
+      "Determine missing heat or internal energy leg values in cyclic processes"
+    ]
+  }
+]

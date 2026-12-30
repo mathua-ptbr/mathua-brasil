@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Jointly typical pairs",
+    "section": "Jointly typical pairs",
+    "subgoals": [
+      "State the definition and hypotheses for Jointly typical pairs",
+      "Work through the derivation or bound in Jointly typical pairs",
+      "Apply Jointly typical pairs to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Size of the jointly typical set",
+    "section": "Size of the jointly typical set",
+    "subgoals": [
+      "State the definition and hypotheses for Size of the jointly typical set",
+      "Work through the derivation or bound in Size of the jointly typical set",
+      "Apply Size of the jointly typical set to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "The packing lemma and its consequences",
+    "section": "The packing lemma and its consequences",
+    "subgoals": [
+      "State the definition and hypotheses for The packing lemma and its consequences",
+      "Work through the derivation or bound in The packing lemma and its consequences",
+      "Apply The packing lemma and its consequences to a concrete finite instance"
+    ]
+  }
+]

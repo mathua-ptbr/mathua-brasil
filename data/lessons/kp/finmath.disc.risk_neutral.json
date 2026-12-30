@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions of risk-neutral measure",
+    "section": "Risk-neutral probability and martingale pricing: definition and assumptions",
+    "subgoals": [
+      "Define a risk-neutral measure by the discounted-price martingale condition",
+      "Write the risk-neutral pricing formula for a general claim and for a digital up-state claim",
+      "State the equivalence to physical probability, positivity and no-arbitrage assumptions"
+    ]
+  },
+  {
+    "label": "Martingale pricing derivation",
+    "section": "Risk-neutral probability and martingale pricing: derivation and core formulas",
+    "subgoals": [
+      "Solve the one-step stock martingale equation for the risk-neutral up probability",
+      "Show that the replicated claim price equals the discounted risk-neutral expectation",
+      "Derive the risk-neutral price of a digital claim from its state-contingent payoff"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Risk-neutral probability and martingale pricing: worked example and boundary cases",
+    "subgoals": [
+      "Compute the risk-neutral probability and discounted stock expectation for a two-state model",
+      "Price a call and a digital claim using the risk-neutral measure",
+      "Contrast physical and risk-neutral expected stock prices for the same states"
+    ]
+  }
+]

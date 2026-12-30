@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions of delta-gamma hedge",
+    "section": "Dynamic delta and delta-gamma hedging: definition and assumptions",
+    "subgoals": [
+      "Write the second-order Taylor expansion of portfolio value change using delta and gamma",
+      "Set up the two linear hedge equations for option contracts and underlying shares",
+      "State the continuous-trading, frictionless and constant-volatility assumptions of the hedge"
+    ]
+  },
+  {
+    "label": "Linear system solution and residual risks",
+    "section": "Dynamic delta and delta-gamma hedging: derivation and core formulas",
+    "subgoals": [
+      "Solve the gamma-neutrality equation for the number of hedge option contracts",
+      "Substitute the option position into the delta equation to find the required share trade",
+      "Explain why higher-order Greeks, vega and theta remain after a delta-gamma hedge"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Dynamic delta and delta-gamma hedging: worked example and boundary cases",
+    "subgoals": [
+      "Compute the gamma-neutral option contracts and the completed delta hedge for a portfolio",
+      "Check the singular case where the hedge option has zero gamma",
+      "Show how matching delta and gamma still leaves volatility exposure when vegas differ"
+    ]
+  }
+]

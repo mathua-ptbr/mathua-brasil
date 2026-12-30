@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Kirchhoff's junction rule for branch currents",
+    "section": "Kirchhoff's junction rule for branch currents",
+    "subgoals": [
+      "Sum signed currents entering and leaving a circuit node using conservation of charge",
+      "Solve for an unknown branch current and interpret a negative value as reversed flow",
+      "Determine how many independent junction equations exist in a multi-node circuit"
+    ]
+  },
+  {
+    "label": "Single-loop circuit current and terminal voltage",
+    "section": "Single-loop circuit current and terminal voltage",
+    "subgoals": [
+      "Apply consistent sign conventions for batteries and resistors around a closed loop",
+      "Compute circuit current and battery terminal voltage V_term = E - I r",
+      "Check open-circuit and short-circuit limits of a real voltage source"
+    ]
+  },
+  {
+    "label": "Two-loop DC network current analysis",
+    "section": "Two-loop DC network current analysis",
+    "subgoals": [
+      "Formulate independent junction and loop equations for a two-loop circuit",
+      "Solve the resulting linear system for shared-branch and outer-branch currents",
+      "Verify power conservation between voltage sources and resistive loads"
+    ]
+  }
+]

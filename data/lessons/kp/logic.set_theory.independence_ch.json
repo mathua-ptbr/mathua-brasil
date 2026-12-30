@@ -1,0 +1,29 @@
+[
+  {
+    "label": "The two consistency directions",
+    "section": "The two consistency directions",
+    "subgoals": [
+      "Obtain a model of ZFC + CH from any model of ZF by passing to the constructible universe L",
+      "Obtain a model of ZFC + not CH by forcing over a countable transitive model with Cohen forcing",
+      "Explain why the two constructions together establish independence rather than proving either sentence"
+    ]
+  },
+  {
+    "label": "Why CH is not settled by ZFC axioms",
+    "section": "Why CH is not settled by ZFC axioms",
+    "subgoals": [
+      "Describe how forcing changes the number of reals without changing the ordinals",
+      "Identify the hypotheses on kappa that make Add(omega,kappa) set the continuum to kappa",
+      "List further independent statements beyond CH and explain the role of forcing axioms and large cardinals"
+    ]
+  },
+  {
+    "label": "Chain conditions and preservation of cardinals",
+    "section": "Chain conditions and preservation of cardinals",
+    "subgoals": [
+      "Prove that the Cohen poset satisfies the countable chain condition by a delta-system argument",
+      "Count nice names for reals to bound the continuum from above by kappa to the aleph-zero",
+      "Check that ccc forcing preserves all cardinals and cofinalities in the extension"
+    ]
+  }
+]

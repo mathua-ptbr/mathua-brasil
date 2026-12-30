@@ -1,0 +1,29 @@
+[
+  {
+    "label": "M/G/1 parameters and Pollaczek-Khinchine formula",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define mean and second moment of service time and stability condition rho<1",
+      "Write Wq=lambda E[S^2]/(2(1-rho)) and its mean-variance form",
+      "Express waiting time in terms of squared coefficient of variation C_s^2"
+    ]
+  },
+  {
+    "label": "Residual-time derivation and variability",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Decompose queue wait into residual service time and work of waiting customers",
+      "Derive the mean residual service time E[S^2]/(2E[S]) for a renewal process",
+      "Show that larger service variance increases waiting time at fixed mean service"
+    ]
+  },
+  {
+    "label": "M/G/1 waiting-time calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Convert arrival rate units to match service time units before computing rho",
+      "Compute E[S^2] from mean and variance and evaluate Wq",
+      "Use C_s^2 form to compute waiting time for deterministic or exponential service"
+    ]
+  }
+]

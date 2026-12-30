@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Virtual valuations for uniform types",
+    "section": "Virtual valuations for uniform types",
+    "subgoals": [
+      "Compute a virtual valuation for a uniform value distribution",
+      "Interpret the sign of a virtual valuation",
+      "Derive the virtual valuation formula from distribution and density"
+    ]
+  },
+  {
+    "label": "Myerson optimal reserve price",
+    "section": "Myerson optimal reserve price",
+    "subgoals": [
+      "Compute the Myerson optimal reserve for uniform values",
+      "Explain why the reserve is where virtual valuation equals zero",
+      "State the role of regularity in the optimal reserve"
+    ]
+  },
+  {
+    "label": "Virtual valuation at values above reserve",
+    "section": "Virtual valuation at values above reserve",
+    "subgoals": [
+      "Evaluate virtual valuation above the optimal reserve",
+      "Relate virtual valuation to distance above reserve",
+      "Use virtual surplus to characterize optimal allocation"
+    ]
+  }
+]

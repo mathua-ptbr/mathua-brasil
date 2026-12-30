@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Bandit regret and KL definitions",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define arm means, cumulative regret, suboptimality gaps and pull counts",
+      "Write the regret decomposition in terms of gaps and expected pulls",
+      "Write Bernoulli KL divergence and its role in the Lai-Robbins lower bound"
+    ]
+  },
+  {
+    "label": "KL lower-bound and UCB reasoning",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Derive the regret identity by linearity of expectation over pulls",
+      "Explain the hypothesis-testing change-of-measure intuition for logarithmic pulls",
+      "Describe how UCB bonus balances empirical mean and exploration"
+    ]
+  },
+  {
+    "label": "Bandit numerical calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute Bernoulli KL divergence in nats from two success probabilities",
+      "Compute cumulative regret from horizon, pull counts and per-pull gaps",
+      "Evaluate a UCB exploration bonus from horizon and pull count"
+    ]
+  }
+]

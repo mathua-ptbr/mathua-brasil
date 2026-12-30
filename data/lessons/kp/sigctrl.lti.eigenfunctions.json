@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Continuous-time eigenfunction response",
+    "section": "Continuous-time eigenfunction response",
+    "subgoals": [
+      "Derive H(j omega) by substituting an exponential into convolution",
+      "Compute magnitude of a first-order frequency response at a frequency",
+      "Interpret the complex eigenvalue as gain and phase"
+    ]
+  },
+  {
+    "label": "DC and frequency response",
+    "section": "DC and frequency response",
+    "subgoals": [
+      "Evaluate the zero-frequency eigenvalue as the integral of the impulse response",
+      "Scale a constant input level by the DC gain",
+      "Recognize divergence when the impulse response has no finite area"
+    ]
+  },
+  {
+    "label": "Discrete-time eigenfunctions",
+    "section": "Discrete-time eigenfunctions",
+    "subgoals": [
+      "Evaluate H(e^{j Omega}) for a causal geometric impulse response",
+      "Use periodicity of the discrete exponential in Omega",
+      "Compute magnitude at the quadrature frequency pi/2"
+    ]
+  }
+]

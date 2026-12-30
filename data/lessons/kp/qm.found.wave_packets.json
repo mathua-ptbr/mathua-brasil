@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Fourier duality and initial packet widths",
+    "section": "Fourier duality and initial packet widths",
+    "subgoals": [
+      "Compute wavenumber spread sigma_k = 1/(2 sigma_0) and momentum spread sigma_p = hbar/(2 sigma_0) for a Gaussian packet",
+      "Verify the minimum uncertainty product sigma_x(0) * sigma_p = hbar/2 for an unchirped Gaussian state",
+      "Determine initial position width required to confine momentum spread within a target tolerance"
+    ]
+  },
+  {
+    "label": "Free-particle wave packet spreading",
+    "section": "Free-particle wave packet spreading",
+    "subgoals": [
+      "Evaluate spatial width sigma_x(t) = sigma_0 sqrt(1 + (t/tau)^2) at time t from spreading time tau",
+      "Solve for the time required for a Gaussian packet width to increase by a given factor",
+      "Compute packet center displacement x_c(t) = (hbar k_0 / m) t alongside ballistic long-time spreading rate"
+    ]
+  },
+  {
+    "label": "Spreading timescale across mass regimes",
+    "section": "Spreading timescale across mass regimes",
+    "subgoals": [
+      "Calculate characteristic spreading time tau = 2 m sigma_0^2 / hbar for electrons, atoms or macroscopic masses",
+      "Predict scaling of tau when particle mass m or initial localization width sigma_0 is varied",
+      "Compare quantum spreading speed sigma_p / m against mean group velocity p_0 / m"
+    ]
+  }
+]

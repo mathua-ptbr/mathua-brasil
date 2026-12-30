@@ -1,0 +1,29 @@
+[
+  {
+    "label": "De Moivre survival to age x plus t",
+    "section": "De Moivre survival to age x plus t",
+    "subgoals": [
+      "Derive De Moivre survival $1-y/\\omega$ and density $1/\\omega$",
+      "Compute conditional survival $(\\omega-x-t)/(\\omega-x)$ within the support",
+      "Evaluate De Moivre force $1/(\\omega-y)$ at a given age"
+    ]
+  },
+  {
+    "label": "De Moivre force and expected lifetime",
+    "section": "De Moivre force and expected lifetime",
+    "subgoals": [
+      "Differentiate the Weibull survival to obtain hazard $\\frac{k}{\\lambda}(t/\\lambda)^{k-1}$",
+      "Evaluate Weibull survival and hazard at specified $t,\\lambda,k$",
+      "Identify the exponential special case $k=1$"
+    ]
+  },
+  {
+    "label": "Weibull survival model",
+    "section": "Weibull survival model",
+    "subgoals": [
+      "Compare De Moivre bounded support with Weibull unbounded support",
+      "Check the De Moivre negative-probability boundary beyond $\\omega$",
+      "Explain how Weibull shape $k<1$ produces decreasing mortality"
+    ]
+  }
+]

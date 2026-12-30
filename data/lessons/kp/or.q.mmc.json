@@ -1,0 +1,29 @@
+[
+  {
+    "label": "M/M/c utilization and balance equations",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define offered load a, per-server utilization rho and stability condition a<c",
+      "Write birth and death rates for c servers and the piecewise stationary probabilities",
+      "Write the P0 normalization and Erlang C waiting probability"
+    ]
+  },
+  {
+    "label": "Erlang C derivation",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Sum the geometric tail above c states to obtain the waiting probability",
+      "Use PASTA to interpret stationarity as arrival waiting probability",
+      "Derive queue length and waiting time from Erlang C and Little's law"
+    ]
+  },
+  {
+    "label": "Multi-server queue calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute per-server utilization for an M/M/c instance",
+      "Compute P0 from offered load, server count and utilization",
+      "Calculate Erlang C and expected queue length from the system parameters"
+    ]
+  }
+]

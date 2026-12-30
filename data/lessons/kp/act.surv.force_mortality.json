@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Force of mortality from the survival function",
+    "section": "Force of mortality from the survival function",
+    "subgoals": [
+      "Differentiate $-\\ln S(y)$ to obtain the force for a power survival law",
+      "Evaluate $\\alpha/(\\omega-y)$ at a specified age",
+      "Explain the limiting-age blow-up of the force"
+    ]
+  },
+  {
+    "label": "Integrating the hazard to recover survival",
+    "section": "Integrating the hazard to recover survival",
+    "subgoals": [
+      "Integrate a linear hazard $a+by$ over an age interval",
+      "Exponentiate minus cumulative hazard to recover interval survival",
+      "Check dimensional consistency of hazard times years"
+    ]
+  },
+  {
+    "label": "Relating constant force to annual survival",
+    "section": "Relating constant force to annual survival",
+    "subgoals": [
+      "Invert $p=e^{-\\mu t}$ to obtain $\\mu=-\\ln(p)/t$",
+      "Compare $\\mu$ with the annual probability $q$ at moderate mortality",
+      "Explain when a single constant force is and is not valid"
+    ]
+  }
+]

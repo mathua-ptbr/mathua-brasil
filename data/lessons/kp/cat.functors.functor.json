@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Functoriality and discrete categories",
+    "section": "Functoriality and discrete categories",
+    "subgoals": [
+      "State the definition and hypotheses in functoriality and discrete categories",
+      "Compute the finite count or construction in functoriality and discrete categories",
+      "Test a boundary case or counterexample for functoriality and discrete categories"
+    ]
+  },
+  {
+    "label": "Functors between thin categories",
+    "section": "Functors between thin categories",
+    "subgoals": [
+      "State the definition and hypotheses in functors between thin categories",
+      "Compute the finite count or construction in functors between thin categories",
+      "Test a boundary case or counterexample for functors between thin categories"
+    ]
+  },
+  {
+    "label": "Functors between one-object categories",
+    "section": "Functors between one-object categories",
+    "subgoals": [
+      "State the definition and hypotheses in functors between one-object categories",
+      "Compute the finite count or construction in functors between one-object categories",
+      "Test a boundary case or counterexample for functors between one-object categories"
+    ]
+  }
+]

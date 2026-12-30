@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Euler extensivity relation for internal energy and Gibbs energy",
+    "section": "Euler extensivity relation for internal energy and Gibbs energy",
+    "subgoals": [
+      "Apply Euler's homogeneous function theorem to derive U = TS - PV + sum mu_i N_i",
+      "Deduce G = sum mu_i N_i and identify mu = G/N for a pure single-component substance",
+      "Use extensivity to write molar energy u = Ts - Pv + mu"
+    ]
+  },
+  {
+    "label": "Gibbs-Duhem differential constraint at constant T and P",
+    "section": "Gibbs-Duhem differential constraint at constant T and P",
+    "subgoals": [
+      "Write the full Gibbs-Duhem equation S dT - V dP + sum N_i d mu_i = 0",
+      "Explain why intensive variables (T, P, mu_1, ..., mu_c) cannot all vary independently",
+      "Reduce Gibbs-Duhem to sum x_i d mu_i = 0 at constant T and P"
+    ]
+  },
+  {
+    "label": "Coupled chemical potential shifts in binary mixtures",
+    "section": "Coupled chemical potential shifts in binary mixtures",
+    "subgoals": [
+      "Compute d mu_2 = -(x_1 / x_2) d mu_1 for a binary solution at constant T and P",
+      "Evaluate d mu = -s dT + v dP for a pure substance from Gibbs-Duhem",
+      "Check consistency of empirical activity or chemical potential curves in mixtures"
+    ]
+  }
+]

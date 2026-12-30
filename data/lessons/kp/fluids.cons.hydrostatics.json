@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Hydrostatic pressure with depth",
+    "section": "Hydrostatic pressure with depth",
+    "subgoals": [
+      "Compute absolute hydrostatic pressure at a given depth below a free surface",
+      "Use dp/dz = -rho g to relate pressure change to elevation change",
+      "Explain why static pressure in a connected fluid depends on depth not vessel shape"
+    ]
+  },
+  {
+    "label": "Buoyant force and displaced volume",
+    "section": "Buoyant force and displaced volume",
+    "subgoals": [
+      "Compute buoyant force from fluid density and displaced volume",
+      "Determine displaced volume for a partially submerged rectangular body",
+      "State the line of action and direction of the buoyant force"
+    ]
+  },
+  {
+    "label": "Floating equilibrium and submerged depth",
+    "section": "Floating equilibrium and submerged depth",
+    "subgoals": [
+      "Solve floating equilibrium for submerged depth of a vertical prism",
+      "Relate submerged fraction to body-to-fluid density ratio",
+      "Distinguish static flotation equilibrium from rotational stability"
+    ]
+  }
+]

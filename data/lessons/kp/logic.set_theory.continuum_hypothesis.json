@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Cardinal arithmetic around the continuum",
+    "section": "Cardinal arithmetic around the continuum",
+    "subgoals": [
+      "State CH as 2 to the aleph-zero equals aleph-one and state GCH for all alephs",
+      "Compute cardinal exponentiation under GCH for infinite cardinals kappa at most lambda",
+      "Derive CH at the bottom of the GCH formula and contrast it with finite power sets"
+    ]
+  },
+  {
+    "label": "Finite analogues and the count of uncountable sizes",
+    "section": "Finite analogues and the count of uncountable sizes",
+    "subgoals": [
+      "Count subsets and tuples of a finite set to model continuum-sized operations",
+      "Evaluate cardinal expressions such as aleph-zero to a finite power in ZFC",
+      "Explain why the existence of an uncountable cardinal below the continuum cannot be decided by finite counting"
+    ]
+  },
+  {
+    "label": "The aleph hierarchy and beth numbers",
+    "section": "The aleph hierarchy and beth numbers",
+    "subgoals": [
+      "Define aleph-alpha and beth-alpha by transfinite recursion and evaluate their first few values",
+      "State the relation between CH, GCH and the equality beth-one = aleph-one",
+      "Prove that iterated power sets form a strict increasing sequence of cardinals"
+    ]
+  }
+]

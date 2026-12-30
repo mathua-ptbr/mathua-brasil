@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Snell's law and critical angle for total internal reflection",
+    "section": "Snell's law and critical angle for total internal reflection",
+    "subgoals": [
+      "Calculate refracted angle using Snell's law n_1 sin(theta_1) = n_2 sin(theta_2)",
+      "Compute critical angle theta_c = arcsin(n_2 / n_1) for dense-to-rare interfaces",
+      "Determine when total internal reflection occurs from incident angle and indices"
+    ]
+  },
+  {
+    "label": "Normal-incidence Fresnel reflectance and transmittance",
+    "section": "Normal-incidence Fresnel reflectance and transmittance",
+    "subgoals": [
+      "Evaluate normal-incidence power reflectance R = ((n_1 - n_2)/(n_1 + n_2))^2",
+      "Compute power transmittance T = 1 - R = 4 n_1 n_2 / (n_1 + n_2)^2",
+      "Identify the pi phase shift upon external reflection when n_2 > n_1"
+    ]
+  },
+  {
+    "label": "Brewster's polarizing angle for zero p-wave reflection",
+    "section": "Brewster's polarizing angle for zero p-wave reflection",
+    "subgoals": [
+      "Compute Brewster's angle theta_B = arctan(n_2 / n_1) for non-magnetic dielectrics",
+      "Verify that reflected and refracted rays are orthogonal at Brewster's angle",
+      "Explain why reflected light at theta_B is purely s-polarized"
+    ]
+  }
+]

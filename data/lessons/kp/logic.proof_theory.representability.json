@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Primitive recursive functions and bounded search",
+    "section": "Primitive recursive functions and bounded search",
+    "subgoals": [
+      "Build addition, multiplication and truncated subtraction from the initial functions by primitive recursion",
+      "Decide whether a predicate is primitive recursive using closure under bounded quantification and minimization",
+      "Evaluate a primitive recursive function or nested loop count from its recursive equations"
+    ]
+  },
+  {
+    "label": "Arithmetization and the beta-function",
+    "section": "Arithmetization and the $\\beta$-function",
+    "subgoals": [
+      "Use the Chinese remainder theorem to choose moduli for encoding a finite sequence by the beta-function",
+      "Verify beta(a,b,i) recovers the chosen sequence entries and explain why the moduli must be pairwise coprime",
+      "Compute beta-decoding values and explain how bounded existential formulas express computation histories"
+    ]
+  },
+  {
+    "label": "Representability formulas and numeral correctness",
+    "section": "Representability formulas and numeral correctness",
+    "subgoals": [
+      "Write a Sigma-1 formula representing a recursive function via the Kleene T-predicate",
+      "Verify that the defining equivalence holds for every standard numeral tuple in Robinson arithmetic Q",
+      "Distinguish strong representability of a relation from representability of a function and prove the failure case"
+    ]
+  }
+]

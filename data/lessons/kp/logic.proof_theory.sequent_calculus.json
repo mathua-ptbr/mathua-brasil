@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Sequents, structural rules and initial axioms",
+    "section": "Sequents, structural rules and initial axioms",
+    "subgoals": [
+      "Read a sequent as a multiset of left assumptions and right conclusions and identify its initial axioms",
+      "Apply weakening, contraction, exchange and cut to a given sequent derivation",
+      "Determine which side of the turnstile each formula occurrence occupies in a rule instance"
+    ]
+  },
+  {
+    "label": "Left and right introduction rules",
+    "section": "Left and right introduction rules",
+    "subgoals": [
+      "Apply the matching left and right introduction rules for conjunction, disjunction, implication and negation",
+      "Verify the eigenvariable side condition for universal right and existential left rules",
+      "Recognize the principal formula of an inference and its context on both sides"
+    ]
+  },
+  {
+    "label": "Proof trees, heights and cut-free derivations",
+    "section": "Proof trees, heights and cut-free derivations",
+    "subgoals": [
+      "Count leaves, internal nodes and sequents of a complete binary proof tree from its height",
+      "Identify the subformula property that holds for a cut-free derivation",
+      "Test whether a given derivation uses cut and how the cut formula would be eliminated"
+    ]
+  }
+]

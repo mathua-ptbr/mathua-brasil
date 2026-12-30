@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Compactly supported smooth functions and supports",
+    "section": "Compactly supported smooth functions and supports",
+    "subgoals": [
+      "Define C_c^infty and the support as the closure of the nonzero set",
+      "Construct a standard bump function supported in a ball",
+      "Compute the length of a compact support interval"
+    ]
+  },
+  {
+    "label": "Mollifiers and scaling",
+    "section": "Mollifiers and scaling",
+    "subgoals": [
+      "Define mollifier scaling and prove integral normalization",
+      "Compute rescaled support volume and rescaled peak height",
+      "Explain why derivatives of test functions remain test functions"
+    ]
+  },
+  {
+    "label": "Localization and density properties",
+    "section": "Localization and density properties",
+    "subgoals": [
+      "Integrate by parts with a test function without boundary terms",
+      "Use bump functions to localize an integral",
+      "Explain density of test functions in Lp and Sobolev spaces"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions of the HJM framework",
+    "section": "Heath-Jarrow-Morton forward-rate framework: definition and assumptions",
+    "subgoals": [
+      "Write the HJM forward-rate SDE with initial forward curve and volatility function",
+      "State the no-arbitrage drift condition relating drift to the volatility integral",
+      "Define zero-coupon bond price and its volatility from the forward curve and volatility"
+    ]
+  },
+  {
+    "label": "No-arbitrage drift derivation",
+    "section": "Heath-Jarrow-Morton forward-rate framework: derivation and core formulas",
+    "subgoals": [
+      "Express the bond price dynamics in terms of the integrated forward-rate volatility",
+      "Match Ito differentials of the bond price and forward curve to derive the HJM drift condition",
+      "Explain why an independent choice of drift creates an arbitrage portfolio across maturities"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Heath-Jarrow-Morton forward-rate framework: worked example and boundary cases",
+    "subgoals": [
+      "Compute the HJM drift and bond volatility for constant forward-rate volatility",
+      "Compute the drift for linear volatility sigma(t,T) = a(T-t) at a given horizon",
+      "Check the zero-volatility deterministic limit and the short-maturity vanishing of the drift"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Transitivity of thermal equilibrium",
+    "section": "Transitivity of thermal equilibrium",
+    "subgoals": [
+      "Distinguish adiabatic walls from diathermal walls in composite thermal systems",
+      "Apply transitivity of thermal equilibrium to define empirical isotherms",
+      "Interpolate empirical temperature from a linear thermometric property between fixed points"
+    ]
+  },
+  {
+    "label": "Absolute Kelvin and empirical temperature scales",
+    "section": "Absolute Kelvin and empirical temperature scales",
+    "subgoals": [
+      "Convert temperatures accurately between Celsius, Kelvin and Fahrenheit scales",
+      "Distinguish absolute temperature values from temperature intervals across scales",
+      "Calibrate an arbitrary linear thermometer against ice and steam reference points"
+    ]
+  },
+  {
+    "label": "Constant-volume gas thermometry",
+    "section": "Constant-volume gas thermometry",
+    "subgoals": [
+      "Express ideal-gas temperature using pressure ratios relative to the water triple point",
+      "Take the zero-pressure extrapolation limit to eliminate gas-dependent deviations",
+      "Check dimensional consistency and positivity of absolute Kelvin readings"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Joint entropy of a random pair",
+    "section": "Joint entropy of a random pair",
+    "subgoals": [
+      "State the definition and hypotheses for Joint entropy of a random pair",
+      "Work through the derivation or bound in Joint entropy of a random pair",
+      "Apply Joint entropy of a random pair to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Conditional entropy and the chain identity",
+    "section": "Conditional entropy and the chain identity",
+    "subgoals": [
+      "State the definition and hypotheses for Conditional entropy and the chain identity",
+      "Work through the derivation or bound in Conditional entropy and the chain identity",
+      "Apply Conditional entropy and the chain identity to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Joint tables and worked computations",
+    "section": "Joint tables and worked computations",
+    "subgoals": [
+      "State the definition and hypotheses for Joint tables and worked computations",
+      "Work through the derivation or bound in Joint tables and worked computations",
+      "Apply Joint tables and worked computations to a concrete finite instance"
+    ]
+  }
+]

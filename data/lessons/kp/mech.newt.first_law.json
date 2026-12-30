@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Inertial frames and force-free motion",
+    "section": "Inertial frames and force-free motion",
+    "subgoals": [
+      "Determine whether a reference frame is inertial from the trajectory of a force-free particle",
+      "Predict the future position of a force-free particle from its initial position and constant velocity",
+      "Verify Galilean invariance of constant-velocity motion between two inertial frames"
+    ]
+  },
+  {
+    "label": "Translational equilibrium and balancing forces",
+    "section": "Translational equilibrium and balancing forces",
+    "subgoals": [
+      "Resolve concurrent forces into Cartesian components and solve sum F_x = 0 and sum F_y = 0",
+      "Find the magnitude and components of a single equilibrant force that balances two or three given forces",
+      "Compute steady-cruise thrust or cable tension when external resistive forces are specified"
+    ]
+  },
+  {
+    "label": "Distinguishing zero net force from zero motion",
+    "section": "Distinguishing zero net force from zero motion",
+    "subgoals": [
+      "Identify zero net force for objects moving at constant nonzero velocity",
+      "Calculate the force needed to maintain constant velocity against steady resistance",
+      "Contrast static equilibrium at rest with dynamic equilibrium in uniform rectilinear motion"
+    ]
+  }
+]

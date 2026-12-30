@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Rectangular cavity resonant mode frequencies",
+    "section": "Rectangular cavity resonant mode frequencies",
+    "subgoals": [
+      "Evaluate cavity mode frequency f_mnp = (v/2) sqrt((m/a)^2 + (n/b)^2 + (p/d)^2)",
+      "Identify valid index combinations for TE and TM resonant modes",
+      "Determine the lowest fundamental resonant mode from cavity side lengths"
+    ]
+  },
+  {
+    "label": "Quality factor, stored energy and power dissipation",
+    "section": "Quality factor, stored energy and power dissipation",
+    "subgoals": [
+      "Compute quality factor Q = omega_0 U / P_loss from stored energy and wall loss power",
+      "Solve for wall power dissipation given resonant frequency, energy and Q",
+      "Relate cavity Q geometrically to volume divided by skin depth times wall area"
+    ]
+  },
+  {
+    "label": "Resonance bandwidth and energy decay time",
+    "section": "Resonance bandwidth and energy decay time",
+    "subgoals": [
+      "Compute FWHM resonance bandwidth delta-f = f_0 / Q for a high-Q cavity",
+      "Evaluate exponential energy ring-down time tau_E = Q / omega_0",
+      "Distinguish energy decay time tau_E from field-amplitude decay time 2 tau_E"
+    ]
+  }
+]

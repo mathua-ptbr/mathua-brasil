@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Minimum sampling rate",
+    "section": "Minimum sampling rate",
+    "subgoals": [
+      "Double a stated highest frequency to obtain the Nyquist rate",
+      "Distinguish Nyquist rate from Nyquist frequency",
+      "Test a sampling rate against the strict bandlimit inequality"
+    ]
+  },
+  {
+    "label": "Sample count over an interval",
+    "section": "Sample count over an interval",
+    "subgoals": [
+      "Multiply Nyquist rate by duration with kHz and ms units",
+      "Scale sample count when duration or bandwidth doubles",
+      "Convert milliseconds to seconds consistently in the rate calculation"
+    ]
+  },
+  {
+    "label": "Oversampling ratio and guard band",
+    "section": "Oversampling ratio and guard band",
+    "subgoals": [
+      "Compute fs divided by twice the maximum signal frequency",
+      "Subtract transition guard band from Nyquist frequency",
+      "Explain why oversampling relaxes analog filter requirements"
+    ]
+  }
+]

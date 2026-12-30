@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Local length definition and tangent behavior",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define I_P(C,D) as the dimension of the local quotient ring",
+      "Compute the curve multiplicity from the lowest Taylor term",
+      "Classify transverse intersection by distinct tangent lines"
+    ]
+  },
+  {
+    "label": "Additivity and Bezout sum theorem",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Prove intersection multiplicity is positive and finite without common components",
+      "Show additivity over a union of curves",
+      "Connect the sum of local multiplicities to the degree product"
+    ]
+  },
+  {
+    "label": "Tangent parabola Multiplicity two and common component",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Compute the local quotient for y minus x^2 and y as dimension two",
+      "Compare with the transverse line x=0 giving dimension one",
+      "Show a shared component makes the intersection length infinite"
+    ]
+  }
+]

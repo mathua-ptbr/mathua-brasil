@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Variational proper time and the geodesic equation",
+    "section": "Variational proper time and the geodesic equation",
+    "subgoals": [
+      "Compute elapsed proper time tau = int sqrt(-g_{mu nu} dx^mu dx^nu) along timelike worldlines",
+      "Compute Christoffel symbols and verify the affinely parameterized geodesic equation",
+      "Verify constancy of g(u, u) along affinely parameterized geodesics"
+    ]
+  },
+  {
+    "label": "Killing vector fields and conserved geodesic momenta",
+    "section": "Killing vector fields and conserved geodesic momenta",
+    "subgoals": [
+      "Identify Killing vector fields from cyclic coordinates and verify Killing's equation",
+      "Compute conserved geodesic energy E = -K_t dot u and angular momentum L = K_phi dot u",
+      "Solve for radial turning points using conserved Killing quantities and g(u, u) = -1"
+    ]
+  },
+  {
+    "label": "Geodesic deviation and physical tidal acceleration",
+    "section": "Geodesic deviation and physical tidal acceleration",
+    "subgoals": [
+      "Compute radial and transverse tidal accelerations from the geodesic deviation equation D^2 xi / d tau^2 = -R(u, xi)u",
+      "Distinguish removable Christoffel symbols from invariant Riemann tidal curvature",
+      "Contrast local proper-time maximization with conjugate-point failure along global geodesics"
+    ]
+  }
+]

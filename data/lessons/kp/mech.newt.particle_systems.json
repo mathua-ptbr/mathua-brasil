@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Center-of-mass equation of motion",
+    "section": "Center-of-mass equation of motion",
+    "subgoals": [
+      "Compute center-of-mass acceleration A_cm = F_ext / M from external forces on multiple particles",
+      "Verify that pairwise internal spring or contact forces cancel out of the system acceleration equation",
+      "Calculate the net external force acting on an accelerating multi-block or Atwood system from A_cm"
+    ]
+  },
+  {
+    "label": "Fragmentation and midpoint trajectory tracking",
+    "section": "Fragmentation and midpoint trajectory tracking",
+    "subgoals": [
+      "Predict the landing position of a projectile fragment from the unexploded center-of-mass range",
+      "Compute the final position of one particle in an isolated pair given the other particle's motion",
+      "Check equal flight-time assumptions before applying landing-point center-of-mass balance"
+    ]
+  },
+  {
+    "label": "Koenig's kinetic energy decomposition",
+    "section": "Koenig's kinetic energy decomposition",
+    "subgoals": [
+      "Split total kinetic energy into center-of-mass translational energy K_cm and relative energy K_rel",
+      "Compute relative kinetic energy of a two-body system using reduced mass and relative speed",
+      "Contrast invariance of K_cm under internal forces with changes in K_rel during explosions or collisions"
+    ]
+  }
+]

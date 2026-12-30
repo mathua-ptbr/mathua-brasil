@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Multiplicity of two-state and lattice systems",
+    "section": "Multiplicity of two-state and lattice systems",
+    "subgoals": [
+      "Count microstates Omega(N, k) = C(N, k) for N distinguishable two-state spins or sites",
+      "Identify the most probable macrostate k = N/2 and total microstates 2^N",
+      "Multiply multiplicities Omega_tot = Omega_A Omega_B for composite independent systems"
+    ]
+  },
+  {
+    "label": "Boltzmann entropy S = k_B ln Omega",
+    "section": "Boltzmann entropy S = k_B ln Omega",
+    "subgoals": [
+      "Compute statistical entropy S = k_B ln Omega from microstate multiplicity",
+      "Show that multiplying multiplicities makes S additive for independent subsystems",
+      "Recover molar residual entropy S = n R ln g for g-state units"
+    ]
+  },
+  {
+    "label": "Einstein solid multiplicity and Stirling scaling",
+    "section": "Einstein solid multiplicity and Stirling scaling",
+    "subgoals": [
+      "Evaluate Einstein solid multiplicity Omega(N, q) = C(q + N - 1, q) for q energy quanta",
+      "Apply Stirling's approximation ln(N!) approx N ln N - N for large particle counts",
+      "Compute fractional width of the equilibrium peak scaling as 1/sqrt(N)"
+    ]
+  }
+]

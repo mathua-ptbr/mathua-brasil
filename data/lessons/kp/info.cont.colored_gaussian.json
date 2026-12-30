@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Colored noise as parallel subchannels",
+    "section": "Colored noise as parallel subchannels",
+    "subgoals": [
+      "State the definition and hypotheses for Colored noise as parallel subchannels",
+      "Work through the derivation or bound in Colored noise as parallel subchannels",
+      "Apply Colored noise as parallel subchannels to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Spectral water-filling",
+    "section": "Spectral water-filling",
+    "subgoals": [
+      "State the definition and hypotheses for Spectral water-filling",
+      "Work through the derivation or bound in Spectral water-filling",
+      "Apply Spectral water-filling to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "White versus colored noise examples",
+    "section": "White versus colored noise examples",
+    "subgoals": [
+      "State the definition and hypotheses for White versus colored noise examples",
+      "Work through the derivation or bound in White versus colored noise examples",
+      "Apply White versus colored noise examples to a concrete finite instance"
+    ]
+  }
+]

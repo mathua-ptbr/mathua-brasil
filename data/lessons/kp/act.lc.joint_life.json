@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Joint-life survival probability over t years",
+    "section": "Joint-life survival probability over t years",
+    "subgoals": [
+      "Use independence to write ${}_t p_{xy}={}_t p_x{}_t p_y$",
+      "Evaluate $(p_1p_2)^t$ for a stated pair of survival probabilities",
+      "Explain how dependence breaks the product formula"
+    ]
+  },
+  {
+    "label": "Joint-life annuity-due present value",
+    "section": "Joint-life annuity-due present value",
+    "subgoals": [
+      "Sum $(p_1p_2 v)^k$ to obtain the joint-life annuity-due",
+      "Compare a joint-life annuity-due with single-life annuity values",
+      "Check the geometric convergence condition $p_1p_2v<1$"
+    ]
+  },
+  {
+    "label": "Last-survivor insurance present value",
+    "section": "Last-survivor insurance present value",
+    "subgoals": [
+      "Compute first-death insurance from joint survival probabilities",
+      "Use $A_{\\overline{xy}}=A_x+A_y-A_{xy}^{\\text{first}}$ for last-survivor insurance",
+      "Verify that the second-death value is discounted more heavily than a single-life value"
+    ]
+  }
+]

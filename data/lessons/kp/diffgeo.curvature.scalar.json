@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Scalar curvature using the trace of Ricci and its relation to sectional curvature",
+      "Identify the ambient space, dimension and edge conditions in the trace of Ricci and its relation to sectional curvature",
+      "Distinguish the intrinsic notion in Scalar curvature from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Scalar curvature with every hypothesis on the trace of Ricci and its relation to sectional curvature",
+      "Reconstruct the proof step for the trace of Ricci and its relation to sectional curvature in Scalar curvature",
+      "Locate where each hypothesis on the trace of Ricci and its relation to sectional curvature is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Scalar curvature step by step",
+      "Test a limiting case or counterexample for the trace of Ricci and its relation to sectional curvature",
+      "Correct the misconception about the trace of Ricci and its relation to sectional curvature with explicit conditions"
+    ]
+  }
+]

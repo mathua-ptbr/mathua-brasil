@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions of call and put payoffs",
+    "section": "Call and put option payoffs: definition and assumptions",
+    "subgoals": [
+      "Define European call and put payoffs at expiry using positive-part notation and state the strike domain",
+      "Distinguish option payoff from option profit after subtracting or adding premium",
+      "Identify the expiry boundary S_T = K where both call and put payoffs vanish"
+    ]
+  },
+  {
+    "label": "Piecewise-linear combination derivation",
+    "section": "Call and put option payoffs: derivation and core formulas",
+    "subgoals": [
+      "Show that a call payoff is zero below the strike and linear above it with a kink at the strike",
+      "Add a long call and long put at the same strike to derive the straddle payoff as absolute distance",
+      "Explain how short positions reverse payoff signs and create unbounded call loss"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Call and put option payoffs: worked example and boundary cases",
+    "subgoals": [
+      "Compute call, put and straddle payoffs at an expiry price above the strike",
+      "Subtract the call premium to obtain profit and distinguish it from payoff",
+      "Check expiry prices at the strike and below the strike for payoff nonnegativity"
+    ]
+  }
+]

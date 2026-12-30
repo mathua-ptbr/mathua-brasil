@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and parity hypotheses",
+    "section": "Put-call parity and no-arbitrage bounds: definition and assumptions",
+    "subgoals": [
+      "Write put-call parity with annual and continuous discount factors for European options",
+      "State the same-strike, same-expiry, European-exercise and no-dividend hypotheses",
+      "Write the call and put no-arbitrage lower bounds using the discounted strike"
+    ]
+  },
+  {
+    "label": "Replication proof and bounds",
+    "section": "Put-call parity and no-arbitrage bounds: derivation and core formulas",
+    "subgoals": [
+      "Compare the terminal payoffs of a call-plus-bond portfolio and a put-plus-stock portfolio",
+      "Apply the law of one price to derive the parity equality from identical terminal payoffs",
+      "Derive the call lower bound by comparing the call with a financed stock position"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Put-call parity and no-arbitrage bounds: worked example and boundary cases",
+    "subgoals": [
+      "Solve parity for the put price given a call price, stock price, strike and rate",
+      "Check the call lower bound against the observed call price",
+      "Explain why a dividend requires an additional present-value term in parity"
+    ]
+  }
+]

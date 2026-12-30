@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Gauss-Bonnet theorem using total curvature, geodesic curvature and Euler characteristic",
+      "Identify the ambient space, dimension and edge conditions in total curvature, geodesic curvature and Euler characteristic",
+      "Distinguish the intrinsic notion in Gauss-Bonnet theorem from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Gauss-Bonnet theorem with every hypothesis on total curvature, geodesic curvature and Euler characteristic",
+      "Reconstruct the proof step for total curvature, geodesic curvature and Euler characteristic in Gauss-Bonnet theorem",
+      "Locate where each hypothesis on total curvature, geodesic curvature and Euler characteristic is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Gauss-Bonnet theorem step by step",
+      "Test a limiting case or counterexample for total curvature, geodesic curvature and Euler characteristic",
+      "Correct the misconception about total curvature, geodesic curvature and Euler characteristic with explicit conditions"
+    ]
+  }
+]

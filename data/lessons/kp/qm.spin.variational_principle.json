@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Variational upper bound on ground-state energy",
+    "section": "Variational upper bound on ground-state energy",
+    "subgoals": [
+      "Compute Rayleigh quotient E[psi] = <psi|H|psi> / <psi|psi> for a normalized or unnormalized trial state",
+      "Verify that variational energy error scales quadratically O(epsilon^2) for an O(epsilon) wavefunction error",
+      "Test whether a trial function satisfies required boundary and continuity domain conditions"
+    ]
+  },
+  {
+    "label": "Parametric optimization of trial wavefunctions",
+    "section": "Parametric optimization of trial wavefunctions",
+    "subgoals": [
+      "Minimize parametric expectation energy E(alpha) = A alpha^p + B alpha^(-q) by solving dE/d alpha = 0",
+      "Evaluate optimal variational energy E(alpha^*) for anharmonic, linear, delta and helium-atom potentials",
+      "Check that scale-optimized trial states automatically satisfy the quantum virial theorem 2<T> = k<V>"
+    ]
+  },
+  {
+    "label": "Excited-state bounds and subspace Rayleigh-Ritz matrices",
+    "section": "Excited-state bounds and subspace Rayleigh-Ritz matrices",
+    "subgoals": [
+      "Use parity orthogonality <psi|E_0> = 0 to construct a valid variational upper bound on the first excited energy E_1",
+      "Compute 2x2 Rayleigh-Ritz eigenvalues from matrix elements H_ij and overlap matrix S_ij",
+      "Verify monotonic tightening of variational bounds when expanding the trial basis"
+    ]
+  }
+]

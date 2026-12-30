@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Full credibility exposure standard",
+    "section": "Full credibility exposure standard",
+    "subgoals": [
+      "Derive $n_F=(z/k)^2\\mathrm{cv}^2$ from the normal tolerance condition",
+      "Compute full credibility exposure for given $\\mathrm{cv},k,z$",
+      "Choose the correct two-sided normal quantile for a confidence level"
+    ]
+  },
+  {
+    "label": "Square-root partial credibility factor",
+    "section": "Square-root partial credibility factor",
+    "subgoals": [
+      "Compute partial credibility $Z=\\sqrt{n/n_F}$ for $n<n_F$",
+      "Explain why the square root appears in partial credibility",
+      "Check that $Z$ lies between zero and one"
+    ]
+  },
+  {
+    "label": "Credibility-weighted claim estimate",
+    "section": "Credibility-weighted claim estimate",
+    "subgoals": [
+      "Form the credibility-weighted estimate $Z\\bar X+(1-Z)\\mu_0$",
+      "Compute a weighted estimate from $Z$, observed mean and prior mean",
+      "Explain how increasing $n$ shifts weight from prior to experience"
+    ]
+  }
+]

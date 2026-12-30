@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Streamlines of a steady planar flow",
+    "section": "Streamlines of a steady planar flow",
+    "subgoals": [
+      "Solve dy/dx = v/u for a streamline in a planar velocity field",
+      "Evaluate a streamline height at a given downstream position",
+      "Explain why streamlines can change shape in unsteady flow"
+    ]
+  },
+  {
+    "label": "Pathlines in unsteady flow",
+    "section": "Pathlines in unsteady flow",
+    "subgoals": [
+      "Integrate velocity components along a pathline in unsteady flow",
+      "Distinguish a pathline from an instantaneous streamline",
+      "Compute the position or distance of a particle at a specified time"
+    ]
+  },
+  {
+    "label": "Streaklines and release time",
+    "section": "Streaklines and release time",
+    "subgoals": [
+      "Locate a tracer parcel released at a given time in steady flow",
+      "Compute streakline extent from release time and observation time",
+      "Explain why a streakline is the locus of continuously released particles"
+    ]
+  }
+]

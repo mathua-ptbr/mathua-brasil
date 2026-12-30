@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Coordinate ring construction and reducedness",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define the vanishing ideal I(A) and the zero set V(J)",
+      "Verify the two Galois inequalities for V and I",
+      "State the ideal-variety bijection over an algebraically closed field"
+    ]
+  },
+  {
+    "label": "Contraction between vanishing sets and radical ideals",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Show I(V(J)) equals the radical of J using the Nullstellensatz",
+      "Match prime ideals with irreducible algebraic sets",
+      "Translate finite unions into ideal intersections"
+    ]
+  },
+  {
+    "label": "Point set computation and radical counterexample",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Compute the vanishing ideal of two points in A^1",
+      "Identify the maximal ideal of the origin in C[x,y]",
+      "Compare ideals (x) and (x^2) to see why radicals are required"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Causal exponentials and evaluation inside the ROC",
+    "section": "Causal exponentials and evaluation inside the ROC",
+    "subgoals": [
+      "Derive A/(s+a) and its right half-plane region of convergence",
+      "Evaluate a causal transform at a real point inside the ROC",
+      "Recognize that evaluating outside the ROC is invalid"
+    ]
+  },
+  {
+    "label": "Two-sided signals and strip of convergence",
+    "section": "Two-sided signals and strip of convergence",
+    "subgoals": [
+      "Find left and right half-plane boundaries from two exponential tails",
+      "Compute the width of the convergence strip",
+      "Determine when a two-sided exponential has no common region"
+    ]
+  },
+  {
+    "label": "Multiplication by t and repeated poles",
+    "section": "Multiplication by t and repeated poles",
+    "subgoals": [
+      "Apply the derivative-in-s rule to produce A/(s+a)^2",
+      "Evaluate a repeated-pole transform at a point in the ROC",
+      "Relate multiplication by t to pole order increase"
+    ]
+  }
+]

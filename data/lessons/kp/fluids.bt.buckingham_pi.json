@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Buckingham-Pi construction and drag coefficient",
+    "section": "Buckingham-Pi construction and drag coefficient",
+    "subgoals": [
+      "State the Buckingham Pi theorem and count dimensionless groups",
+      "Derive and evaluate the drag coefficient from force, density, speed and diameter",
+      "Verify dimensional homogeneity by cancelling mass, length and time units"
+    ]
+  },
+  {
+    "label": "Strouhal number for vortex shedding",
+    "section": "Strouhal number for vortex shedding",
+    "subgoals": [
+      "Define and compute the Strouhal number from frequency, length and speed",
+      "Use dimensional homogeneity to confirm St is dimensionless",
+      "Explain why a nearly constant St connects model and full-scale shedding"
+    ]
+  },
+  {
+    "label": "Euler number and dynamic pressure scaling",
+    "section": "Euler number and dynamic pressure scaling",
+    "subgoals": [
+      "Compute the Euler number from pressure difference, density and speed",
+      "Explain the relation between Euler number and dynamic pressure",
+      "Note the factor-of-two convention difference between Euler number definitions"
+    ]
+  }
+]

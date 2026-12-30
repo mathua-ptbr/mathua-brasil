@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Linear systems and affine subspace dimension",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Write a linear system as an affine algebraic set",
+      "Define direction space, rank and codimension",
+      "Distinguish consistency from inconsistency of Ax=b"
+    ]
+  },
+  {
+    "label": "Rank-nullity proof and finite-field count",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Prove solution set equals x_0 plus kernel of A",
+      "Derive dimension n minus rank via rank-nullity",
+      "Count points over F_q as q raised to dimension"
+    ]
+  },
+  {
+    "label": "Finite-field solution count and dependent equations",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Solve a two-equation system over F_3 and list its points",
+      "Show an inconsistent pair has empty zero set",
+      "Recompute dimension for dependent equations using rank"
+    ]
+  }
+]

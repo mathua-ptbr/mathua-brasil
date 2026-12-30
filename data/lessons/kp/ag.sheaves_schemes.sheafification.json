@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Universal property and plus construction",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "State the left adjoint universal property of sheafification",
+      "Describe the plus construction using locally represented germ families",
+      "Identify when a presheaf is already a sheaf"
+    ]
+  },
+  {
+    "label": "Stalk preservation and exactness of sheafification",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Prove sheafification preserves stalks",
+      "Show presheaves with isomorphic stalks have isomorphic sheafifications",
+      "Check exactness on finite limits and colimits"
+    ]
+  },
+  {
+    "label": "Constant presheaf sheafification and global section change",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Compute the sheafification of a constant presheaf on two discrete points",
+      "Compare global section counts before and after sheafification",
+      "Explain why stalks remain unchanged although sections can be added"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Relativistic momentum, total energy and kinetic energy",
+    "section": "Relativistic momentum, total energy and kinetic energy",
+    "subgoals": [
+      "Compute total energy gamma m c^2, kinetic energy (gamma - 1)m c^2 and momentum pc = beta E",
+      "Apply the dispersion relation E^2 = (pc)^2 + (m c^2)^2 to find energy, momentum or rest mass",
+      "Calculate speed beta = pc / E from relativistic momentum and energy"
+    ]
+  },
+  {
+    "label": "Invariant mass of multi-particle systems",
+    "section": "Invariant mass of multi-particle systems",
+    "subgoals": [
+      "Compute invariant mass sqrt(E_tot^2 - (P_tot c)^2)/c^2 for two-particle or photon pairs",
+      "Contrast non-additive invariant mass against the naive sum of constituent rest masses",
+      "Verify that total four-momentum norm squared stays equal before and after an isolated reaction"
+    ]
+  },
+  {
+    "label": "Relativistic decay kinematics and reaction thresholds",
+    "section": "Relativistic decay kinematics and reaction thresholds",
+    "subgoals": [
+      "Calculate daughter energies E_1 = (M^2 + m_1^2 - m_2^2)c^2/(2M) in a two-body rest-frame decay",
+      "Compute threshold laboratory energy for producing heavy particles in a fixed-target collision",
+      "Check low-speed Newtonian limits and massless photon limits E = pc"
+    ]
+  }
+]

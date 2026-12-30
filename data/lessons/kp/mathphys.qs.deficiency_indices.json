@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Adjoint domains and the Cayley transform",
+    "section": "Adjoint domains and the Cayley transform",
+    "subgoals": [
+      "Compute the adjoint domain D(T*) and boundary form of a symmetric differential operator",
+      "Relate closedness of Ran(T - zI) to the lower norm bound ||(T - zI)psi|| >= |Im z| ||psi||",
+      "Construct the Cayley transform isometry V = (T - iI)(T + iI)^(-1)"
+    ]
+  },
+  {
+    "label": "Deficiency indices and von Neumann's criterion",
+    "section": "Deficiency indices and von Neumann's criterion",
+    "subgoals": [
+      "Solve T* phi = +/- i phi in L^2 to compute the deficiency indices (n_+, n_-)",
+      "Classify a symmetric operator as essentially self-adjoint, extendable or non-extendable from (n_+, n_-)",
+      "Use the first von Neumann decomposition to compute codimensions inside D(T*)"
+    ]
+  },
+  {
+    "label": "Parameterizing self-adjoint extensions by U(n)",
+    "section": "Parameterizing self-adjoint extensions by U(n)",
+    "subgoals": [
+      "Compute the real dimension n^2 of the unitary family U(n) of self-adjoint extensions",
+      "Match unitary maps U: K_+ -> K_- to explicit boundary conditions on intervals and half-lines",
+      "Verify why unequal deficiency indices on (0, infinity) obstruct unitary momentum translations"
+    ]
+  }
+]

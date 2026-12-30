@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Closed network states and MVA definitions",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define fixed population N, service demands, visit ratios and throughput",
+      "Write the Gordon-Newell product form over population-conserving states",
+      "Write the MVA response, throughput and queue-length recursion"
+    ]
+  },
+  {
+    "label": "Arrival theorem and bottleneck derivation",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Derive R_i(n)=s_i(1+Q_i(n-1)) from the arrival theorem and Little's law",
+      "Derive system throughput X(n)=n/sum R_i(n)",
+      "Explain why asymptotic throughput is bounded by reciprocal of the largest service time"
+    ]
+  },
+  {
+    "label": "Mean-value analysis calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Iterate two-node MVA for a small customer population",
+      "Compute final throughput and node queue length from the recursion",
+      "Calculate bottleneck throughput bound from three service times"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Two-mass symmetric coupled oscillator",
+    "section": "Two-mass symmetric coupled oscillator",
+    "subgoals": [
+      "Compute symmetric omega_1 = sqrt(k/m) and antisymmetric omega_2 = sqrt((k + 2k_c)/m) frequencies",
+      "Construct the 2 by 2 stiffness matrix K and solve det(K - omega^2 M) = 0",
+      "Identify the eigenvector displacement ratios (1, 1) and (1, -1) for symmetric coupling"
+    ]
+  },
+  {
+    "label": "Normal coordinates, superposition and beat frequency",
+    "section": "Normal coordinates, superposition and beat frequency",
+    "subgoals": [
+      "Compute the beat frequency |omega_2 - omega_1| and full energy transfer time pi/|omega_2 - omega_1|",
+      "Decompose arbitrary initial displacements into normal-mode amplitudes q_1 and q_2",
+      "Verify orthogonality of normal-mode eigenvectors under the mass matrix M"
+    ]
+  },
+  {
+    "label": "Free molecular modes and zero-frequency translation",
+    "section": "Free molecular modes and zero-frequency translation",
+    "subgoals": [
+      "Compute vibrational frequency sqrt(k/mu) for a free two-mass oscillator with reduced mass mu",
+      "Identify the zero-frequency rigid-body translation mode when external wall springs are absent",
+      "Compute the stretch mode frequency of a symmetric linear triatomic molecule"
+    ]
+  }
+]

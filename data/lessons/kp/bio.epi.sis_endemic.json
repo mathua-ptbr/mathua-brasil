@@ -1,0 +1,29 @@
+[
+  {
+    "label": "SIS model with no immunity",
+    "section": "SIS model with no immunity",
+    "subgoals": [
+      "Write dI/dt=beta I(1-I/N)-gamma I for the SIS model",
+      "Check the sign of dI/dt at I=0 and I=N",
+      "Explain why no permanent immune class exists"
+    ]
+  },
+  {
+    "label": "Endemic equilibrium",
+    "section": "Endemic equilibrium",
+    "subgoals": [
+      "Solve dI/dt=0 for the endemic prevalence 1-gamma/beta",
+      "Compute endemic infected count N(1-gamma/beta)",
+      "Classify stability of the disease-free and endemic equilibria"
+    ]
+  },
+  {
+    "label": "Net growth away from equilibrium",
+    "section": "Net growth away from equilibrium",
+    "subgoals": [
+      "Evaluate dI/dt at a given prevalence I in the SIS model",
+      "Compute the per-capita growth rate beta(1-I/N)-gamma",
+      "Find the local decay rate around the endemic equilibrium"
+    ]
+  }
+]

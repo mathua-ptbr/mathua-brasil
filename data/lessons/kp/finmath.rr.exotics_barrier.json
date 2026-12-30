@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions of barrier and lookback payoffs",
+    "section": "Barrier and lookback path-dependent options: definition and assumptions",
+    "subgoals": [
+      "Define knock-in and knock-out barrier conditions and distinguish down/up and call/put barrier options",
+      "Define floating-strike lookback call and put payoffs using the running minimum and maximum",
+      "State the continuous-monitoring, driftless or constant-parameter assumptions for reflection formulas"
+    ]
+  },
+  {
+    "label": "Reflection principle and boundary-value derivation",
+    "section": "Barrier and lookback path-dependent options: derivation and core formulas",
+    "subgoals": [
+      "Use the reflection principle for driftless Brownian motion to derive the upper-barrier hit probability",
+      "Set up the absorbing-boundary PDE for a down-and-out call with zero value at the barrier",
+      "Explain how lookback payoffs add the running extremum as an extra state variable in pricing"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Barrier and lookback path-dependent options: worked example and boundary cases",
+    "subgoals": [
+      "Compute an upper-barrier hit probability from spot, barrier, volatility and maturity",
+      "Compute a lookback call payoff from terminal price and running minimum",
+      "Contrast a down-and-out payoff with a vanilla payoff when the path touches the barrier"
+    ]
+  }
+]

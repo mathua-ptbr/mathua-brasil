@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Rosenzweig-MacArthur equations and interior equilibrium",
+    "section": "Rosenzweig-MacArthur equations and interior equilibrium",
+    "subgoals": [
+      "Solve predator zero growth to obtain N*=m/[a(e-mh)]",
+      "Compute P*=er N*(1-N*/K)/m",
+      "State the positivity condition e>mh and the feasibility condition N*<K"
+    ]
+  },
+  {
+    "label": "Stability and the Hopf bifurcation",
+    "section": "Stability and the Hopf bifurcation",
+    "subgoals": [
+      "Linearize the Rosenzweig-MacArthur model at its interior equilibrium",
+      "Derive the Hopf threshold K_H=2N*+1/(ah) from the trace condition",
+      "Explain the change in stability as K crosses K_H"
+    ]
+  },
+  {
+    "label": "Paradox of enrichment",
+    "section": "Paradox of enrichment",
+    "subgoals": [
+      "Compute the critical carrying capacity K_H=2N*+1/(a h)",
+      "Explain why enrichment destabilizes the equilibrium",
+      "Discuss why limit-cycle troughs raise extinction risk in real populations"
+    ]
+  }
+]

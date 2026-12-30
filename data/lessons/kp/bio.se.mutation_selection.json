@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Haploid mutation-selection balance",
+    "section": "Haploid mutation-selection balance",
+    "subgoals": [
+      "Balance mutation input mu against selection loss s q to obtain q*=mu/s",
+      "Explain why larger selection coefficient lowers equilibrium mutant frequency",
+      "State the weak-mutation approximation mu << s"
+    ]
+  },
+  {
+    "label": "Diploid partial dominance and mutation load",
+    "section": "Diploid partial dominance and mutation load",
+    "subgoals": [
+      "Apply q*=mu/(h s) for a partially dominant deleterious allele",
+      "Contrast partial dominance with the recessive square-root balance sqrt(mu/s)",
+      "Explain why dominance changes the equilibrium mutation load"
+    ]
+  },
+  {
+    "label": "Eigen error threshold for quasispecies",
+    "section": "Eigen error threshold for quasispecies",
+    "subgoals": [
+      "Derive the error threshold condition sigma(1-u)^L=1",
+      "Solve for u_c=ln(sigma)/L in the small-u approximation",
+      "Explain why longer genomes have smaller per-site error thresholds"
+    ]
+  }
+]

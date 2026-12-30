@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Haar approximation coefficients",
+    "section": "Haar approximation coefficients",
+    "subgoals": [
+      "Compute (a+b)/sqrt(2) from a two-sample input pair",
+      "Interpret approximation as local averaging at scale two",
+      "Evaluate approximation coefficients when both samples are equal"
+    ]
+  },
+  {
+    "label": "Haar detail coefficients",
+    "section": "Haar detail coefficients",
+    "subgoals": [
+      "Compute (a-b)/sqrt(2) from a two-sample input pair",
+      "Identify zero detail for a locally constant pair",
+      "Interpret large detail magnitude as a local jump"
+    ]
+  },
+  {
+    "label": "Detail subband energy conservation",
+    "section": "Detail subband energy conservation",
+    "subgoals": [
+      "Compute squared sum of level-one detail coefficients",
+      "Verify total energy split between approximation and detail",
+      "Explain why orthonormal normalization is required for energy equality"
+    ]
+  }
+]

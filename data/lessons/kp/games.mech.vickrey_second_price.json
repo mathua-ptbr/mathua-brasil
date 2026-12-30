@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Winner determination and second-price payment",
+    "section": "Winner determination and second-price payment",
+    "subgoals": [
+      "Determine the winner and payment in a second-price auction",
+      "Compute the winner's surplus from top two bids",
+      "Explain why the highest bid does not set the price"
+    ]
+  },
+  {
+    "label": "Truthful bidding and bidder surplus",
+    "section": "Truthful bidding and bidder surplus",
+    "subgoals": [
+      "Compute truthful bidder surplus against a rival bid",
+      "Explain why truthful bidding is weakly dominant",
+      "Analyze winning and losing cases separately"
+    ]
+  },
+  {
+    "label": "Ascending English auction mechanics",
+    "section": "Ascending English auction mechanics",
+    "subgoals": [
+      "Compute the next bid in an ascending auction",
+      "Determine when a bidder drops out given value and increment",
+      "Explain strategic equivalence between English and Vickrey auctions"
+    ]
+  }
+]

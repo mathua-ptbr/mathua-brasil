@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Subcategories and closure under composition",
+    "section": "Subcategories and closure under composition",
+    "subgoals": [
+      "Define the objects and morphisms involved in subcategories and closure under composition",
+      "Apply the stated property in subcategories and closure under composition to a finite configuration",
+      "Check a boundary case or counterexample for subcategories and closure under composition"
+    ]
+  },
+  {
+    "label": "Full subcategories on subsets of objects",
+    "section": "Full subcategories on subsets of objects",
+    "subgoals": [
+      "Define the objects and morphisms involved in full subcategories on subsets of objects",
+      "Apply the stated property in full subcategories on subsets of objects to a finite configuration",
+      "Check a boundary case or counterexample for full subcategories on subsets of objects"
+    ]
+  },
+  {
+    "label": "Counting morphisms in full subcategories",
+    "section": "Counting morphisms in full subcategories",
+    "subgoals": [
+      "Define the objects and morphisms involved in counting morphisms in full subcategories",
+      "Apply the stated property in counting morphisms in full subcategories to a finite configuration",
+      "Check a boundary case or counterexample for counting morphisms in full subcategories"
+    ]
+  }
+]

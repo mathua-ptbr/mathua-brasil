@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Incentive compatibility and minimum bonus",
+    "section": "Incentive compatibility and minimum bonus",
+    "subgoals": [
+      "Derive the minimum success bonus inducing high effort",
+      "Check incentive compatibility for hidden effort",
+      "Interpret the roles of probability difference and cost difference"
+    ]
+  },
+  {
+    "label": "Principal's expected profit",
+    "section": "Principal's expected profit",
+    "subgoals": [
+      "Compute principal expected profit under a success-contingent bonus",
+      "Apply the probability weighting to net surplus on success",
+      "Connect contract terms to expected profit and participation"
+    ]
+  },
+  {
+    "label": "Agent rent and limited liability",
+    "section": "Agent rent and limited liability",
+    "subgoals": [
+      "Compute the agent's expected utility under a bonus contract",
+      "Explain information rent under limited liability",
+      "Contrast success-contingent bonuses with fixed wages"
+    ]
+  }
+]

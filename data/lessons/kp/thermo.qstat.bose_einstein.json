@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Bose-Einstein occupation and chemical potential bound",
+    "section": "Bose-Einstein occupation and chemical potential bound",
+    "subgoals": [
+      "Evaluate n_BE(E) = 1 / (exp((E - mu)/(k_B T)) - 1) with strict bound mu < E_0",
+      "Compute fugacity z = exp(beta mu) in (0, 1] for non-negative ground energy E_0 = 0",
+      "Solve for chemical potential mu from a given ground-state occupancy N_0 = z / (1 - z)"
+    ]
+  },
+  {
+    "label": "Low-energy enhancement and thermal phonon-like modes",
+    "section": "Low-energy enhancement and thermal phonon-like modes",
+    "subgoals": [
+      "Apply the high-temperature or low-energy limit n_BE approx k_B T / (E - mu)",
+      "Compute occupation numbers for massless zero-chemical-potential modes (mu = 0)",
+      "Compare bosonic bunching against classical Maxwell-Boltzmann occupancy"
+    ]
+  },
+  {
+    "label": "Quantum degeneracy threshold n lambda_T^3",
+    "section": "Quantum degeneracy threshold n lambda_T^3",
+    "subgoals": [
+      "Evaluate the dimensionless phase-space density n lambda_T^3 for an ideal Bose gas",
+      "Relate n lambda_T^3 = g_{3/2}(z) to the Bose-Einstein integral and Riemann zeta(3/2) approx 2.612",
+      "Determine whether a Bose gas is classical (n lambda_T^3 << 1) or degenerate (n lambda_T^3 >= 2.612)"
+    ]
+  }
+]

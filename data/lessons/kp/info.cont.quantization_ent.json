@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Uniform quantization and the differential entropy limit",
+    "section": "Uniform quantization and the differential entropy limit",
+    "subgoals": [
+      "State the definition and hypotheses for Uniform quantization and the differential entropy limit",
+      "Work through the derivation or bound in Uniform quantization and the differential entropy limit",
+      "Apply Uniform quantization and the differential entropy limit to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Quantizer error and step size",
+    "section": "Quantizer error and step size",
+    "subgoals": [
+      "State the definition and hypotheses for Quantizer error and step size",
+      "Work through the derivation or bound in Quantizer error and step size",
+      "Apply Quantizer error and step size to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Rate and resolution of scalar quantizers",
+    "section": "Rate and resolution of scalar quantizers",
+    "subgoals": [
+      "State the definition and hypotheses for Rate and resolution of scalar quantizers",
+      "Work through the derivation or bound in Rate and resolution of scalar quantizers",
+      "Apply Rate and resolution of scalar quantizers to a concrete finite instance"
+    ]
+  }
+]

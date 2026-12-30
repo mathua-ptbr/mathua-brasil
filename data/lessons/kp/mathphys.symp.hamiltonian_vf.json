@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Musical duality and Hamilton's equations",
+    "section": "Musical duality and Hamilton's equations",
+    "subgoals": [
+      "Compute the Hamiltonian vector field components from a given Hamiltonian in Darboux coordinates",
+      "Verify Hamilton's equations from the intrinsic contraction identity iota_{X_H} omega = dH",
+      "Track sign conventions between iota_{X_H} omega = dH and iota_{X_H} omega = -dH"
+    ]
+  },
+  {
+    "label": "Energy conservation and preservation of the symplectic form",
+    "section": "Energy conservation and preservation of the symplectic form",
+    "subgoals": [
+      "Verify directional constancy dH(X_H) = 0 from skew-symmetry of omega",
+      "Apply Cartan's magic formula to prove that a Hamiltonian flow preserves omega",
+      "Distinguish locally Hamiltonian vector fields from globally Hamiltonian ones using first cohomology"
+    ]
+  },
+  {
+    "label": "Liouville's theorem on phase-space volume",
+    "section": "Liouville's theorem on phase-space volume",
+    "subgoals": [
+      "Compute the divergence of a phase-space vector field to test volume preservation",
+      "Track the phase-space volume of an evolving region under Hamiltonian and dissipative perturbations",
+      "Contrast volume preservation with symplecticity in phase spaces of dimension four or higher"
+    ]
+  }
+]

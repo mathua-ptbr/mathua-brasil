@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Bilinear pairings and weak topology",
+    "section": "Bilinear pairings and weak topology",
+    "subgoals": [
+      "Check nondegeneracy of a bilinear pairing on both sides",
+      "Describe a basic neighborhood in the weak topology sigma(X,Y)",
+      "Compare the pairing on R^n with the l^p-l^q pairing"
+    ]
+  },
+  {
+    "label": "Polar sets and the bipolar theorem",
+    "section": "Polar sets and the bipolar theorem",
+    "subgoals": [
+      "Define the polar of a set in the paired space",
+      "Prove both inclusions of the bipolar theorem",
+      "Check why closure and the origin are needed in the bipolar statement"
+    ]
+  },
+  {
+    "label": "Holder conjugation and pairing bounds",
+    "section": "Holder conjugation and pairing bounds",
+    "subgoals": [
+      "Compute a dot-product pairing in R^3",
+      "Compute the support function of a box",
+      "Relate the Holder conjugate exponent to the dual pairing"
+    ]
+  }
+]

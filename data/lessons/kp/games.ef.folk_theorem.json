@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Feasible payoffs and convex combinations",
+    "section": "Feasible payoffs and convex combinations",
+    "subgoals": [
+      "Compute convex combinations of stage payoffs",
+      "Describe feasible payoff sets as convex hulls",
+      "Explain how time sharing implements intermediate payoffs"
+    ]
+  },
+  {
+    "label": "Long-run average payoffs and cycles",
+    "section": "Long-run average payoffs and cycles",
+    "subgoals": [
+      "Compute long-run average payoff of a payoff cycle",
+      "Relate time averages to convex hull payoffs",
+      "Identify the patience requirement in the folk theorem"
+    ]
+  },
+  {
+    "label": "Individual rationality and minmax values",
+    "section": "Individual rationality and minmax values",
+    "subgoals": [
+      "Compute the minmax value of a stage game",
+      "Explain individual rationality in repeated games",
+      "Compare maximin guarantees with feasible payoff averages"
+    ]
+  }
+]

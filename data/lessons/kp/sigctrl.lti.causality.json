@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Impulse-response support test",
+    "section": "Impulse-response support test",
+    "subgoals": [
+      "State the necessary and sufficient support condition for LTI causality",
+      "Identify a noncausal impulse response from its negative-time support",
+      "Connect the support condition to the lower integration limit"
+    ]
+  },
+  {
+    "label": "Delayed inputs and outputs",
+    "section": "Delayed inputs and outputs",
+    "subgoals": [
+      "Compute a delayed exponential response using elapsed time T minus delay",
+      "Evaluate a delayed discrete impulse response from h[N-n0]",
+      "Explain why a causal output vanishes before the input delay"
+    ]
+  },
+  {
+    "label": "Finite windows and causal sums",
+    "section": "Finite windows and causal sums",
+    "subgoals": [
+      "Count active taps in a causal FIR window at a given sample",
+      "Evaluate a constant-amplitude step response before and after saturation",
+      "Relate finite support to finite memory in the convolution sum"
+    ]
+  }
+]

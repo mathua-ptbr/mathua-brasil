@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Projection-valued measures and additivity",
+    "section": "Projection-valued measures and additivity",
+    "subgoals": [
+      "Define a projection-valued measure with orthogonal projections and strong additivity",
+      "Prove disjoint projections are orthogonal",
+      "Compute the rank of a union of disjoint spectral projections"
+    ]
+  },
+  {
+    "label": "Complement and orthogonal decomposition",
+    "section": "Complement and orthogonal decomposition",
+    "subgoals": [
+      "Use E(X minus B)=I-E(B) to compute complement ranks",
+      "Explain why spectral projections of distinct eigenvalues are orthogonal",
+      "Connect the complement projection with the identity decomposition"
+    ]
+  },
+  {
+    "label": "Inclusion-exclusion for ranks and intersections",
+    "section": "Inclusion-exclusion for ranks and intersections",
+    "subgoals": [
+      "Prove the inclusion-exclusion rank formula for overlapping Borel sets",
+      "Check the constraints c<=min(a,b) and a+b-c<=n",
+      "Construct a counterexample to an arbitrary projection assignment"
+    ]
+  }
+]

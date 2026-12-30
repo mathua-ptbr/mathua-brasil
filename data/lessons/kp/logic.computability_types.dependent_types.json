@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Dependent products, dependent sums and identity types",
+    "section": "Dependent products, dependent sums and identity types",
+    "subgoals": [
+      "Apply the Pi introduction and elimination rules when the codomain type depends on the input",
+      "Construct dependent pairs and projections for a Sigma-type over a base type",
+      "Use the J eliminator and transport along an identity proof a =_A b"
+    ]
+  },
+  {
+    "label": "Inductive families, natural numbers and vectors",
+    "section": "Inductive families, natural numbers and vectors",
+    "subgoals": [
+      "Count elements of Vec(A,n) and prove Vec(A,1) is isomorphic to A",
+      "Apply the dependent induction principle for natural numbers to a predicate P(n)",
+      "Check that length-indexed vector constructors preserve the length index under conversion"
+    ]
+  },
+  {
+    "label": "Universes, identity types and proof assistants",
+    "section": "Universes, identity types and proof assistants",
+    "subgoals": [
+      "Explain why a hierarchy of universes Type_i prevents Girard's paradox",
+      "State the univalence axiom and distinguish propositional equality from definitional equality",
+      "Describe how a proof assistant kernel checks termination and conversion for dependent terms"
+    ]
+  }
+]

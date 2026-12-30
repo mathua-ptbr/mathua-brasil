@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Canonical partition function Z and Helmholtz free energy",
+    "section": "Canonical partition function Z and Helmholtz free energy",
+    "subgoals": [
+      "Evaluate Z = sum g_i exp(-beta E_i) for discrete quantum systems and oscillators",
+      "Compute Helmholtz free energy F = -k_B T ln Z from the partition function",
+      "Observe how shifting all energies by constant E_0 shifts F by E_0 without altering probabilities"
+    ]
+  },
+  {
+    "label": "Mean energy and entropy from ln Z derivatives",
+    "section": "Mean energy and entropy from ln Z derivatives",
+    "subgoals": [
+      "Compute internal energy U = -d(ln Z)/d(beta) = k_B T^2 (d ln Z / dT)_V",
+      "Extract entropy S = -(dF/dT)_V = k_B ln Z + U/T and pressure P = k_B T (d ln Z / dV)_T",
+      "Evaluate closed-form U for a quantum harmonic oscillator Z = 1 / (2 sinh(beta hbar omega / 2))"
+    ]
+  },
+  {
+    "label": "Factorization of Z for independent subsystems",
+    "section": "Factorization of Z for independent subsystems",
+    "subgoals": [
+      "Factor Z_tot = Z_1 Z_2 ... Z_N for N distinguishable non-interacting particles",
+      "Include the 1/N! Gibbs factor for N indistinguishable particles in dilute classical states",
+      "Deduce additivity of F, U and S directly from ln(Z_A Z_B) = ln Z_A + ln Z_B"
+    ]
+  }
+]

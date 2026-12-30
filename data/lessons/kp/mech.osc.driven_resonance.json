@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Steady-state amplitude and phase lag",
+    "section": "Steady-state amplitude and phase lag",
+    "subgoals": [
+      "Compute steady-state amplitude A(omega) from F_0, m, omega_0, gamma and drive frequency omega",
+      "Determine phase lag delta at low-frequency, resonant (pi/2) and high-frequency limits",
+      "Evaluate steady-state amplitude at omega = omega_0 using A(omega_0) = F_0/(b omega_0) = Q F_0/k"
+    ]
+  },
+  {
+    "label": "Amplitude resonance versus velocity resonance",
+    "section": "Amplitude resonance versus velocity resonance",
+    "subgoals": [
+      "Calculate the displacement resonance frequency omega_res = sqrt(omega_0^2 - 2 gamma^2)",
+      "Distinguish displacement resonance omega_res from velocity and power resonance at omega_0",
+      "Determine the damping threshold gamma >= omega_0/sqrt(2) where no amplitude peak exists"
+    ]
+  },
+  {
+    "label": "Power absorption and resonance bandwidth",
+    "section": "Power absorption and resonance bandwidth",
+    "subgoals": [
+      "Calculate peak absorbed power <P>_max = F_0^2 / (2b) at drive frequency omega = omega_0",
+      "Compute resonance FWHM power bandwidth Delta omega = 2 gamma = omega_0 / Q",
+      "Evaluate average dissipated power <P> = 1/2 b omega^2 A(omega)^2 at an off-resonance drive"
+    ]
+  }
+]

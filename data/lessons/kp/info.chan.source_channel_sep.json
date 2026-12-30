@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Separate source and channel coding",
+    "section": "Separate source and channel coding",
+    "subgoals": [
+      "State the definition and hypotheses for Separate source and channel coding",
+      "Work through the derivation or bound in Separate source and channel coding",
+      "Apply Separate source and channel coding to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Rate matching and the separation theorem",
+    "section": "Rate matching and the separation theorem",
+    "subgoals": [
+      "State the definition and hypotheses for Rate matching and the separation theorem",
+      "Work through the derivation or bound in Rate matching and the separation theorem",
+      "Apply Rate matching and the separation theorem to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Blocklength accounting and practical caveats",
+    "section": "Blocklength accounting and practical caveats",
+    "subgoals": [
+      "State the definition and hypotheses for Blocklength accounting and practical caveats",
+      "Work through the derivation or bound in Blocklength accounting and practical caveats",
+      "Apply Blocklength accounting and practical caveats to a concrete finite instance"
+    ]
+  }
+]

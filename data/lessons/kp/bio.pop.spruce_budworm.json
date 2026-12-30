@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Spruce budworm model with avian predation",
+    "section": "Spruce budworm model with avian predation",
+    "subgoals": [
+      "Write total growth as logistic recruitment minus saturating bird predation",
+      "Compute the predation fraction N^2/(B^2+N^2) at a given density",
+      "Explain the biological meaning of the half-saturation density B"
+    ]
+  },
+  {
+    "label": "Bistability and hysteresis loops",
+    "section": "Bistability and hysteresis loops",
+    "subgoals": [
+      "Sketch the three equilibria when g(N) has two stable roots and one unstable root",
+      "Describe the two saddle-node folds that bound the hysteresis loop",
+      "Explain why the outbreak branch persists after the original trigger is reversed"
+    ]
+  },
+  {
+    "label": "Outbreak threshold and relaxation to refuge",
+    "section": "Outbreak threshold and relaxation to refuge",
+    "subgoals": [
+      "Locate the unstable threshold root and interpret its basin boundary",
+      "Estimate local relaxation rate from the derivative at a stable equilibrium",
+      "Relate proximity to a fold to slowing recovery"
+    ]
+  }
+]

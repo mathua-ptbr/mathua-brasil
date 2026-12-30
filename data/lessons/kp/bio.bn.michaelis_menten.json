@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Michaelis-Menten mechanism and QSSA",
+    "section": "Michaelis-Menten mechanism and QSSA",
+    "subgoals": [
+      "Write the mass-action ODE for [ES] and impose d[ES]/dt=0",
+      "Solve for [ES] and identify Km=(k_{-1}+k_2)/k_1 and Vmax=k_2 E_T",
+      "State the excess-substrate condition for the QSSA to hold"
+    ]
+  },
+  {
+    "label": "Velocity law and substrate saturation",
+    "section": "Velocity law and substrate saturation",
+    "subgoals": [
+      "Evaluate v=Vmax S/(Km+S) and the half-saturation point S=Km",
+      "Identify first-order and zero-order regimes at low and high substrate",
+      "Interpret Vmax/Km as low-substrate catalytic efficiency"
+    ]
+  },
+  {
+    "label": "Inverting the velocity law for Km",
+    "section": "Inverting the velocity law for Km",
+    "subgoals": [
+      "Rearrange v=Vmax S/(Km+S) to express Km from Vmax, v and S",
+      "Use f=v/Vmax to find S=Km f/(1-f)",
+      "Recognize non-identifiability when v equals Vmax"
+    ]
+  }
+]

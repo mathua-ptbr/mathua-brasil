@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Cubic stability condition and critical gain",
+    "section": "Cubic stability condition and critical gain",
+    "subgoals": [
+      "Apply a2 a1 greater than a0 to a monic cubic",
+      "Solve for critical constant gain K equal to A B",
+      "Distinguish marginal stability at equality from strict Hurwitz stability"
+    ]
+  },
+  {
+    "label": "First-column Routh array construction",
+    "section": "First-column Routh array construction",
+    "subgoals": [
+      "Compute the first entry b1 of the third Routh row",
+      "Determine the sign of b1 and its stability implication",
+      "Describe epsilon handling for a zero pivot"
+    ]
+  },
+  {
+    "label": "Gain margin for a third-order loop",
+    "section": "Gain margin for a third-order loop",
+    "subgoals": [
+      "Write the characteristic polynomial for K over s(s+a)(s+b)",
+      "Derive K_max equal to a b(a+b)",
+      "Check stability over the open interval zero to K_max"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Equal-and-opposite contact forces in coupled blocks",
+    "section": "Equal-and-opposite contact forces in coupled blocks",
+    "subgoals": [
+      "Calculate the shared acceleration of two or three contacting blocks pushed across a frictionless surface",
+      "Compute the internal contact force between adjacent blocks using the downstream mass",
+      "Compare contact force magnitudes when the external push is applied from opposite ends"
+    ]
+  },
+  {
+    "label": "Recoil accelerations and mass-ratio scaling",
+    "section": "Recoil accelerations and mass-ratio scaling",
+    "subgoals": [
+      "Use equal mutual force magnitude to compute the acceleration ratio of two interacting bodies",
+      "Find the unknown mass or acceleration of a recoiling object given its partner's motion",
+      "Compute mutual interaction force from one body's mass and observed recoil acceleration"
+    ]
+  },
+  {
+    "label": "Distinguishing third-law pairs from equilibrium forces",
+    "section": "Distinguishing third-law pairs from equilibrium forces",
+    "subgoals": [
+      "Compute the force exerted by a block on a supporting table or accelerating elevator floor",
+      "Distinguish equilibrium force balance on one body from action-reaction pairs across two bodies",
+      "Track normal force transfer through stacked blocks under vertical acceleration"
+    ]
+  }
+]

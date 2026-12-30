@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Dual-lattice contours and energy cost",
+    "section": "Dual-lattice contours and energy cost",
+    "subgoals": [
+      "Compute the Peierls contour length |gamma| and energy penalty 2J|gamma| of a flipped spin cluster on Z^2",
+      "Verify that every Peierls contour on Z^2 has even length >= 4",
+      "Contrast perimeter scaling Delta E = 2J|gamma| in d >= 2 with constant kink energy 4J in d = 1"
+    ]
+  },
+  {
+    "label": "Spin-flip bijection and the Peierls probability bound",
+    "section": "Spin-flip bijection and the Peierls probability bound",
+    "subgoals": [
+      "Apply the interior spin-flip bijection to prove mu_Lambda^+(gamma) <= e^(-2 beta J |gamma|)",
+      "Count non-backtracking closed dual walks enclosing the origin to bound N(l) <= (l/2) 3^(l-1)",
+      "Compute the rigorous upper bound on mu^+(sigma_0 = -1) from the geometric contour series"
+    ]
+  },
+  {
+    "label": "Energy-entropy balance and proof of spontaneous magnetization",
+    "section": "Energy-entropy balance and proof of spontaneous magnetization",
+    "subgoals": [
+      "Compute the Peierls convergence parameter x = 3 e^(-2 beta J) and ordering threshold",
+      "Deduce a rigorous positive lower bound on magnetization <sigma_0>^+ = 1 - 2 mu^+(sigma_0 = -1)",
+      "Distinguish the Peierls sufficient threshold beta_0 from the exact Onsager critical point beta_c"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Attraction force between a point charge and a grounded plane",
+    "section": "Attraction force between a point charge and a grounded plane",
+    "subgoals": [
+      "Place an opposite image charge at -d to enforce V = 0 on a grounded plane",
+      "Compute the attractive force magnitude F = k_e q^2 / (4 d^2)",
+      "Distinguish the conductor-plane interaction energy from a two-real-charge pair"
+    ]
+  },
+  {
+    "label": "Induced surface charge density on a grounded conducting plane",
+    "section": "Induced surface charge density on a grounded conducting plane",
+    "subgoals": [
+      "Evaluate induced surface charge density sigma(r) = -q d / (2 pi (r^2 + d^2)^(3/2))",
+      "Identify peak induced density directly beneath the charge at r = 0",
+      "Verify that the integral of sigma over the infinite plane equals -q"
+    ]
+  },
+  {
+    "label": "Image charge and position for a grounded conducting sphere",
+    "section": "Image charge and position for a grounded conducting sphere",
+    "subgoals": [
+      "Compute image charge q' = -q R / a and radial position b = R^2 / a",
+      "Verify that the image charge lies strictly inside the non-physical region r < R",
+      "Calculate the attractive force on the external charge using separation a - b"
+    ]
+  }
+]

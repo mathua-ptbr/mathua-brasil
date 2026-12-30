@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Holling Type I linear response",
+    "section": "Holling Type I linear response",
+    "subgoals": [
+      "Evaluate Type I consumption aR from attack rate and prey density",
+      "Sketch the straight-line response through the origin",
+      "State when a linear response is a reasonable local approximation"
+    ]
+  },
+  {
+    "label": "Holling Type II saturating response",
+    "section": "Holling Type II saturating response",
+    "subgoals": [
+      "Derive Type II feeding rate from search and handling times",
+      "Compute the asymptotic ceiling 1/h and half-saturation density 1/(ah)",
+      "Explain why saturation weakens predation at high prey density"
+    ]
+  },
+  {
+    "label": "Holling Type III sigmoidal response",
+    "section": "Holling Type III sigmoidal response",
+    "subgoals": [
+      "Evaluate Type III feeding rate aR^2/(1+ahR^2)",
+      "Find the half-saturation density 1/sqrt(ah)",
+      "Explain why a sigmoidal response can stabilize low prey densities"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Lie group homomorphisms and Lie functor using the Lie functor, differentials and integration from simply connected groups",
+      "Identify the ambient space, dimension and edge conditions in the Lie functor, differentials and integration from simply connected groups",
+      "Distinguish the intrinsic notion in Lie group homomorphisms and Lie functor from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Lie group homomorphisms and Lie functor with every hypothesis on the Lie functor, differentials and integration from simply connected groups",
+      "Reconstruct the proof step for the Lie functor, differentials and integration from simply connected groups in Lie group homomorphisms and Lie functor",
+      "Locate where each hypothesis on the Lie functor, differentials and integration from simply connected groups is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Lie group homomorphisms and Lie functor step by step",
+      "Test a limiting case or counterexample for the Lie functor, differentials and integration from simply connected groups",
+      "Correct the misconception about the Lie functor, differentials and integration from simply connected groups with explicit conditions"
+    ]
+  }
+]

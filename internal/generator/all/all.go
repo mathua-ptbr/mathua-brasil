@@ -16,26 +16,45 @@ package all
 import (
 	"github.com/chuma-beep/mathua/internal/generator"
 	"github.com/chuma-beep/mathua/internal/generator/abstract"
+	"github.com/chuma-beep/mathua/internal/generator/actuarialmath"
 	"github.com/chuma-beep/mathua/internal/generator/algebra"
+	"github.com/chuma-beep/mathua/internal/generator/algebraicgeometry"
 	"github.com/chuma-beep/mathua/internal/generator/arithmetic"
 	"github.com/chuma-beep/mathua/internal/generator/calculus"
+	"github.com/chuma-beep/mathua/internal/generator/categorytheory"
+	"github.com/chuma-beep/mathua/internal/generator/classicalmechanics"
 	"github.com/chuma-beep/mathua/internal/generator/combinatorics"
 	"github.com/chuma-beep/mathua/internal/generator/complex"
+	"github.com/chuma-beep/mathua/internal/generator/continuumfluids"
+	"github.com/chuma-beep/mathua/internal/generator/differentialgeometry"
 	"github.com/chuma-beep/mathua/internal/generator/discrete"
+	"github.com/chuma-beep/mathua/internal/generator/dsa"
+	"github.com/chuma-beep/mathua/internal/generator/electromagnetism"
+	"github.com/chuma-beep/mathua/internal/generator/financialmath"
 	"github.com/chuma-beep/mathua/internal/generator/fractions"
+	"github.com/chuma-beep/mathua/internal/generator/functionalanalysis"
+	"github.com/chuma-beep/mathua/internal/generator/gametheory"
 	"github.com/chuma-beep/mathua/internal/generator/geometry"
 	"github.com/chuma-beep/mathua/internal/generator/graphtheory"
+	"github.com/chuma-beep/mathua/internal/generator/informationtheory"
 	"github.com/chuma-beep/mathua/internal/generator/linalg"
+	"github.com/chuma-beep/mathua/internal/generator/logic"
 	"github.com/chuma-beep/mathua/internal/generator/machinelearning"
+	"github.com/chuma-beep/mathua/internal/generator/mathbiology"
+	"github.com/chuma-beep/mathua/internal/generator/mathematicalphysics"
 	"github.com/chuma-beep/mathua/internal/generator/numerical"
 	"github.com/chuma-beep/mathua/internal/generator/numtheory"
 	"github.com/chuma-beep/mathua/internal/generator/odes"
+	"github.com/chuma-beep/mathua/internal/generator/operationsresearch"
 	"github.com/chuma-beep/mathua/internal/generator/optimization"
 	"github.com/chuma-beep/mathua/internal/generator/prealgebra"
 	"github.com/chuma-beep/mathua/internal/generator/precalculus"
 	"github.com/chuma-beep/mathua/internal/generator/probability"
+	"github.com/chuma-beep/mathua/internal/generator/quantummechanics"
 	"github.com/chuma-beep/mathua/internal/generator/realanalysis"
+	"github.com/chuma-beep/mathua/internal/generator/signalcontrol"
 	"github.com/chuma-beep/mathua/internal/generator/statistics"
+	"github.com/chuma-beep/mathua/internal/generator/thermostatmech"
 	"github.com/chuma-beep/mathua/internal/generator/topology"
 	"github.com/chuma-beep/mathua/internal/generator/trigonometry"
 )
@@ -58,15 +77,34 @@ func Register(reg *generator.Registry) {
 	linalg.Register(reg)
 	machinelearning.Register(reg)
 	discrete.Register(reg)
+	dsa.Register(reg)
 	calculus.Register(reg)
 	odes.Register(reg)
 	abstract.Register(reg)
 	topology.Register(reg)
 	optimization.Register(reg)
+	logic.Register(reg)
+	categorytheory.Register(reg)
+	algebraicgeometry.Register(reg)
+	functionalanalysis.Register(reg)
+	differentialgeometry.Register(reg)
 	graphtheory.Register(reg)
 	combinatorics.Register(reg)
 	probability.Register(reg)
 	numerical.Register(reg)
+	classicalmechanics.Register(reg)
+	electromagnetism.Register(reg)
+	thermostatmech.Register(reg)
+	quantummechanics.Register(reg)
+	gametheory.Register(reg)
+	informationtheory.Register(reg)
+	continuumfluids.Register(reg)
+	financialmath.Register(reg)
+	actuarialmath.Register(reg)
+	mathbiology.Register(reg)
+	signalcontrol.Register(reg)
+	operationsresearch.Register(reg)
+	mathematicalphysics.Register(reg)
 	realanalysis.Register(reg)
 }
 

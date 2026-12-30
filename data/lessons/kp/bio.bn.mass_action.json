@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Law of mass action for elementary reactions",
+    "section": "Law of mass action for elementary reactions",
+    "subgoals": [
+      "Write the mass-action rate k[A][B] and the corresponding ODEs",
+      "State how stoichiometric coefficients set signs and multipliers",
+      "Determine units of k from reaction order"
+    ]
+  },
+  {
+    "label": "Reversible first-order equilibrium",
+    "section": "Reversible first-order equilibrium",
+    "subgoals": [
+      "Derive [B]=k1 A0/(k1+k2) from the equilibrium ratio and conservation",
+      "Solve for the relaxation rate k1+k2",
+      "Find the equilibrium ratio k1/k2 from detailed balance"
+    ]
+  },
+  {
+    "label": "Second-order decay kinetics",
+    "section": "Second-order decay kinetics",
+    "subgoals": [
+      "Integrate dA/dt=-kA^2 to obtain A(t)=A0/(1+kA0t)",
+      "Show the half-life is 1/(k A0) and depends on concentration",
+      "Remember the stoichiometric factor when two A molecules react"
+    ]
+  }
+]

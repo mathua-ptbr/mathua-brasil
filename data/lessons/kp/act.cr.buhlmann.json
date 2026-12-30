@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Buhlmann credibility factor",
+    "section": "Buhlmann credibility factor",
+    "subgoals": [
+      "Compute $Z=n/(n+k)$ and interpret the weight on observed experience",
+      "Compare credibility factors for different $n$ and $k$",
+      "Check that $Z$ lies between zero and one for positive parameters"
+    ]
+  },
+  {
+    "label": "Buhlmann credibility premium",
+    "section": "Buhlmann credibility premium",
+    "subgoals": [
+      "Form the credibility premium $Z\\bar X+(1-Z)\\mu$",
+      "Compute a premium from $n,k,$ observed mean and collective mean",
+      "Explain how the estimate moves between collective and observed means"
+    ]
+  },
+  {
+    "label": "Structural parameters EPV and VHM",
+    "section": "Structural parameters EPV and VHM",
+    "subgoals": [
+      "Compute $k=\\mathrm{EPV}/\\mathrm{VHM}$ from structural variance components",
+      "Relate large EPV or small VHM to slow credibility emergence",
+      "Identify the boundary case $\\mathrm{VHM}=0$"
+    ]
+  }
+]

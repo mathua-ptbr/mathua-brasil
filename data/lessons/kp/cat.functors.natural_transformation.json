@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Components and naturality squares",
+    "section": "Components and naturality squares",
+    "subgoals": [
+      "State the definition and hypotheses in components and naturality squares",
+      "Compute the finite count or construction in components and naturality squares",
+      "Test a boundary case or counterexample for components and naturality squares"
+    ]
+  },
+  {
+    "label": "Natural transformations from constant functors",
+    "section": "Natural transformations from constant functors",
+    "subgoals": [
+      "State the definition and hypotheses in natural transformations from constant functors",
+      "Compute the finite count or construction in natural transformations from constant functors",
+      "Test a boundary case or counterexample for natural transformations from constant functors"
+    ]
+  },
+  {
+    "label": "Natural transformations on discrete categories with chain targets",
+    "section": "Natural transformations on discrete categories with chain targets",
+    "subgoals": [
+      "State the definition and hypotheses in natural transformations on discrete categories with chain targets",
+      "Compute the finite count or construction in natural transformations on discrete categories with chain targets",
+      "Test a boundary case or counterexample for natural transformations on discrete categories with chain targets"
+    ]
+  }
+]

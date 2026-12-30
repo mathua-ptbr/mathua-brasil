@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Boltzmann factor and relative state probabilities",
+    "section": "Boltzmann factor and relative state probabilities",
+    "subgoals": [
+      "Compute probability ratios P_2 / P_1 = exp(-(E_2 - E_1) / (k_B T)) between microstates",
+      "Use inverse temperature beta = 1/(k_B T) cleanly in both joules and electronvolts",
+      "Determine the temperature required to achieve a target excited-to-ground ratio"
+    ]
+  },
+  {
+    "label": "Two-level system thermal populations and Schottky energy",
+    "section": "Two-level system thermal populations and Schottky energy",
+    "subgoals": [
+      "Calculate ground and excited occupation probabilities for a two-level system of gap Delta",
+      "Compute mean energy <E> = Delta / (exp(beta Delta) + 1) for energies 0 and Delta",
+      "Evaluate the symmetric spin-1/2 energy <E> = -epsilon tanh(beta epsilon)"
+    ]
+  },
+  {
+    "label": "Degenerate energy level occupation ratios",
+    "section": "Degenerate energy level occupation ratios",
+    "subgoals": [
+      "Include level degeneracies g_i in P(E_i) proportional to g_i exp(-beta E_i)",
+      "Compare population ratios N_2 / N_1 = (g_2 / g_1) exp(-(E_2 - E_1)/(k_B T))",
+      "Explain when high degeneracy causes an excited level to outpopulate a lower level"
+    ]
+  }
+]

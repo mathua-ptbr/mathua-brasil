@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Distributed source coding setup",
+    "section": "Distributed source coding setup",
+    "subgoals": [
+      "State the definition and hypotheses for Distributed source coding setup",
+      "Work through the derivation or bound in Distributed source coding setup",
+      "Apply Distributed source coding setup to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Slepian-Wolf rate region",
+    "section": "Slepian-Wolf rate region",
+    "subgoals": [
+      "State the definition and hypotheses for Slepian-Wolf rate region",
+      "Work through the derivation or bound in Slepian-Wolf rate region",
+      "Apply Slepian-Wolf rate region to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Achievability by random binning and corner points",
+    "section": "Achievability by random binning and corner points",
+    "subgoals": [
+      "State the definition and hypotheses for Achievability by random binning and corner points",
+      "Work through the derivation or bound in Achievability by random binning and corner points",
+      "Apply Achievability by random binning and corner points to a concrete finite instance"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Three-point PERT definitions",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define optimistic, most likely and pessimistic times with the ordering a <= m <= b",
+      "Write the PERT expected duration and variance formulas and identify their units",
+      "Distinguish path standard deviation from path variance"
+    ]
+  },
+  {
+    "label": "Independence and normal approximation",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Derive the six-sigma variance formula from the PERT range assumption",
+      "Explain why variances add for independent activities on a path",
+      "Set up the z-score and state the normal path-duration approximation assumption"
+    ]
+  },
+  {
+    "label": "PERT path computations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute expected duration and variance for a single three-point activity",
+      "Combine independent activity variances along a path",
+      "Evaluate a target-time z-score and probability from the path mean and standard deviation"
+    ]
+  }
+]

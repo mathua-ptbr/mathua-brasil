@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Hill binding function",
+    "section": "Hill binding function",
+    "subgoals": [
+      "Evaluate theta=S^n/(Kd^n+S^n) at S=0, S=Kd and large S",
+      "Show theta(Kd)=1/2 for every positive n",
+      "Recognize n>1 as sigmoidal cooperativity and n=1 as hyperbolic binding"
+    ]
+  },
+  {
+    "label": "Half-saturation and Hill coefficient",
+    "section": "Half-saturation and Hill coefficient",
+    "subgoals": [
+      "Solve theta=f for S=Kd[f/(1-f)]^(1/n)",
+      "Show the logit-log transform y=n ln(S/Kd) has slope n",
+      "Interpret steep Hill coefficient as sharp switch-like response"
+    ]
+  },
+  {
+    "label": "Logarithmic sensitivity and ultrasensitivity",
+    "section": "Logarithmic sensitivity and ultrasensitivity",
+    "subgoals": [
+      "Derive d theta/dS and the log-log sensitivity n(1-theta)",
+      "Evaluate sensitivity at low occupancy and at half saturation",
+      "Explain how n>1 produces ultrasensitive response"
+    ]
+  }
+]

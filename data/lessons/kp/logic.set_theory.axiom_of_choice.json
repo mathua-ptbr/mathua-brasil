@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Choice functions and finite choice",
+    "section": "Choice functions and finite choice",
+    "subgoals": [
+      "Count choice functions and partial choice functions on a finite family of nonempty sets",
+      "State the Axiom of Choice precisely with domain X and f(x) in x for every x",
+      "Distinguish finite choice provable in ZF from choice for infinite families"
+    ]
+  },
+  {
+    "label": "Zorn's lemma and the well-ordering principle",
+    "section": "Zorn's lemma and the well-ordering principle",
+    "subgoals": [
+      "Verify the chain upper-bound hypothesis before applying Zorn's lemma and identify a maximal element",
+      "Derive the Well-Ordering Principle from AC using transfinite selection",
+      "Construct a maximal partial choice function from Zorn's lemma and prove its domain is the whole family"
+    ]
+  },
+  {
+    "label": "Systems of distinct representatives and Hall's condition",
+    "section": "Systems of distinct representatives and Hall's condition",
+    "subgoals": [
+      "Check Hall's condition for every subfamily of a finite set family",
+      "Count ordered injective transversals using falling factorials",
+      "Prove finite Hall sufficiency by induction and explain why arbitrary infinite families require choice principles"
+    ]
+  }
+]

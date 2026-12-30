@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Integrals in involution and functional independence",
+    "section": "Integrals in involution and functional independence",
+    "subgoals": [
+      "Count the number of independent commuting integrals needed for Liouville integrability in 2n dimensions",
+      "Verify pairwise involution {F_i, F_j} = 0 and check functional independence via the Jacobian rank",
+      "Confirm that regular level sets of n integrals in involution are Lagrangian submanifolds"
+    ]
+  },
+  {
+    "label": "Commuting Hamiltonian flows and the R^n action",
+    "section": "Commuting Hamiltonian flows and the R^n action",
+    "subgoals": [
+      "Show that pairwise involution implies vanishing Lie brackets of the corresponding Hamiltonian vector fields",
+      "Determine when a regular level set is compact versus noncompact cylinder R^k x T^(n-k)",
+      "Reject sets of conserved quantities that fail pairwise involution such as (L_x, L_y, L_z)"
+    ]
+  },
+  {
+    "label": "Period lattice and diffeomorphism to T^n",
+    "section": "Period lattice and diffeomorphism to T^n",
+    "subgoals": [
+      "Compute winding periods and resonance ratios on an invariant n-torus",
+      "Determine whether an orbit on T^2 is periodic or dense from its frequency ratio",
+      "Compute the dimension of the invariant torus and the rank of its period lattice"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Linearized RG flow, eigenvalues and scaling dimensions",
+    "section": "Linearized RG flow, eigenvalues and scaling dimensions",
+    "subgoals": [
+      "Compute RG scaling exponents y_i = ln(|lambda_i|) / ln(b) from linearized Jacobian eigenvalues",
+      "Classify perturbations as relevant (y_i > 0), marginal (y_i = 0) or irrelevant (y_i < 0)",
+      "Compute conjugate operator scaling dimensions Delta_i = d - y_i in spatial dimension d"
+    ]
+  },
+  {
+    "label": "Deriving critical exponents from y_t and y_h",
+    "section": "Deriving critical exponents from y_t and y_h",
+    "subgoals": [
+      "Compute nu, alpha, beta, gamma, delta and eta from given (d, y_t, y_h)",
+      "Verify the exact 2D Ising critical exponents from y_t = 1 and y_h = 15/8",
+      "Extract RG exponents (y_t, y_h) inversely from measured critical exponents"
+    ]
+  },
+  {
+    "label": "Hyperscaling relations and universality classes",
+    "section": "Hyperscaling relations and universality classes",
+    "subgoals": [
+      "Verify Rushbrooke, Widom, Fisher and Josephson scaling identities on exponent tuples",
+      "Compute missing critical exponents from partial exponent data via scaling laws",
+      "Explain how dangerously irrelevant variables break Josephson hyperscaling above d_u = 4"
+    ]
+  }
+]

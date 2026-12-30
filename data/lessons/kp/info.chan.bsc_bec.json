@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Binary symmetric channel capacity",
+    "section": "Binary symmetric channel capacity",
+    "subgoals": [
+      "State the definition and hypotheses for Binary symmetric channel capacity",
+      "Work through the derivation or bound in Binary symmetric channel capacity",
+      "Apply Binary symmetric channel capacity to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Binary erasure channel capacity",
+    "section": "Binary erasure channel capacity",
+    "subgoals": [
+      "State the definition and hypotheses for Binary erasure channel capacity",
+      "Work through the derivation or bound in Binary erasure channel capacity",
+      "Apply Binary erasure channel capacity to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Comparing erasure and error channels",
+    "section": "Comparing erasure and error channels",
+    "subgoals": [
+      "State the definition and hypotheses for Comparing erasure and error channels",
+      "Work through the derivation or bound in Comparing erasure and error channels",
+      "Apply Comparing erasure and error channels to a concrete finite instance"
+    ]
+  }
+]

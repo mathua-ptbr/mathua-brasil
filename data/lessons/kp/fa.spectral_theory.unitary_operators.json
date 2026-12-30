@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Unitary operators preserve inner products",
+    "section": "Unitary operators preserve inner products",
+    "subgoals": [
+      "Define unitary operators by U*U=UU*=I",
+      "Prove unitaries preserve norms and inner products",
+      "Check the spectrum lies on the unit circle"
+    ]
+  },
+  {
+    "label": "The unitary group and its dimension",
+    "section": "The unitary group and its dimension",
+    "subgoals": [
+      "Compute the real dimension of U(n) and direct products",
+      "Explain why tangent matrices are skew-Hermitian",
+      "Show unitary operators form a topological group"
+    ]
+  },
+  {
+    "label": "Fixed spaces and moving subspaces",
+    "section": "Fixed spaces and moving subspaces",
+    "subgoals": [
+      "Identify the fixed subspace of a unitary operator",
+      "Compute the dimension of the range of U-I",
+      "Use the Cayley transform to relate unitaries to self-adjoint operators"
+    ]
+  }
+]

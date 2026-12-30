@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Nernst equilibrium potential",
+    "section": "Nernst equilibrium potential",
+    "subgoals": [
+      "Write the Nernst equation E=RT/(zF) ln(out/in) and compute it in mV at 310 K",
+      "Explain the sign of the potential for a cation versus an anion",
+      "Show that a divalent ion has half the monovalent potential for the same ratio"
+    ]
+  },
+  {
+    "label": "Goldman-Hodgkin-Katz voltage",
+    "section": "Goldman-Hodgkin-Katz voltage",
+    "subgoals": [
+      "Write the two-ion GHK equation and evaluate its log argument",
+      "Reduce GHK to the Nernst equation when one permeability vanishes",
+      "Predict the direction of voltage change when PK increases relative to PNa"
+    ]
+  },
+  {
+    "label": "Divalent ions and resting membrane potential",
+    "section": "Divalent ions and resting membrane potential",
+    "subgoals": [
+      "Compute a divalent Nernst potential by dividing RT/F by z",
+      "Explain why the resting potential lies near E_K when potassium permeability dominates",
+      "Distinguish steady-state GHK voltage from individual ion equilibrium"
+    ]
+  }
+]

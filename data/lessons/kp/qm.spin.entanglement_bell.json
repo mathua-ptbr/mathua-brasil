@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Separable product states versus entangled Bell states",
+    "section": "Separable product states versus entangled Bell states",
+    "subgoals": [
+      "Test separability of a two-qubit pure state using the determinant criterion c_00 c_11 - c_01 c_10 = 0",
+      "Compute concurrence C = 2|c_00 c_11 - c_01 c_10| and identify maximally entangled Bell states (C = 1)",
+      "Compute joint computational-basis measurement probabilities for entangled superpositions"
+    ]
+  },
+  {
+    "label": "Singlet spin correlations and reduced density matrices",
+    "section": "Singlet spin correlations and reduced density matrices",
+    "subgoals": [
+      "Evaluate singlet spin correlation E(a, b) = -cos(theta) and same/opposite outcome probabilities sin^2(theta/2) and cos^2(theta/2)",
+      "Compute reduced density matrix rho_A = Tr_B(|Psi><Psi|) and subsystem purity Tr(rho_A^2) in [1/2, 1]",
+      "Verify that local marginal probabilities on Alice's subsystem are independent of Bob's measurement axis"
+    ]
+  },
+  {
+    "label": "CHSH inequality and Tsirelson quantum bound",
+    "section": "CHSH inequality and Tsirelson quantum bound",
+    "subgoals": [
+      "Evaluate the CHSH parameter S = E(a, b) - E(a, b') + E(a', b) + E(a', b') for arbitrary coplanar detector angles",
+      "Compare quantum |S| against the local hidden-variable bound 2 and Tsirelson maximum 2 sqrt(2)",
+      "Compute Werner-state visibility threshold p > 1/sqrt(2) needed to violate the CHSH inequality under noise"
+    ]
+  }
+]

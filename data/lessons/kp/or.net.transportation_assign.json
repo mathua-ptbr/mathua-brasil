@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Transportation tableau and assignment structure",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Write supply and demand constraints and identify the one redundant row equation",
+      "Count basic cells in an m-by-n transportation tableau using the rank argument",
+      "Define the assignment relaxation and state when a perfect matching exists"
+    ]
+  },
+  {
+    "label": "Rank argument and integrality",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Derive m+n-1 basic cells from the rank of the bipartite constraint matrix",
+      "Explain why total unimodularity makes transportation and assignment LP relaxations integral",
+      "Connect degeneracy and dummy rows to balanced tableau feasibility"
+    ]
+  },
+  {
+    "label": "Stepping-stone work and assignment counting",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Apply the stepping-stone or MODI optimality test on a small transportation tableau",
+      "Count injective assignments as a falling factorial",
+      "Verify optimality of a two-by-two assignment against the greedy solution"
+    ]
+  }
+]

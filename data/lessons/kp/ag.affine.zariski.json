@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Closed sets, principal opens and Zariski closure",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Express D(f) as the complement of V(f) and identify basis opens",
+      "Compute the closure of a subset from its vanishing ideal",
+      "Recognize closed points as maximal evaluation ideals"
+    ]
+  },
+  {
+    "label": "Cofinite topology and irreducible affine line",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Prove the cofinite classification of closed sets on A^1 over an algebraically closed field",
+      "Show two nonempty opens intersect to rule out Hausdorff separation",
+      "Explain why x^q minus x vanishes everywhere yet is nonzero"
+    ]
+  },
+  {
+    "label": "Finite-field closed subsets and polynomial-function gap",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Count all closed subsets of A^1 over F_5",
+      "Find roots of x^2 minus 1 in F_5 and count the remaining open points",
+      "Distinguish pointwise vanishing from membership in the zero ideal"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Kets, bras and complex inner products",
+    "section": "Kets, bras and complex inner products",
+    "subgoals": [
+      "Convert a complex ket c_1|1> + c_2|2> into its conjugate dual bra c_1^*<1| + c_2^*<2|",
+      "Compute inner products <phi|psi>, norms sqrt(<psi|psi>) and normalized state vectors",
+      "Verify conjugate symmetry <phi|psi> = <psi|phi>^* and orthogonality of complex kets"
+    ]
+  },
+  {
+    "label": "Orthonormal bases, completeness and outer products",
+    "section": "Orthonormal bases, completeness and outer products",
+    "subgoals": [
+      "Expand a ket in an orthonormal basis via c_n = <e_n|psi> using completeness sum |e_n><e_n| = I",
+      "Compute matrix elements A_mn = <m|A|n> and evaluate <phi|A|psi> from basis components",
+      "Construct matrix representations of outer products |u><v| in a chosen orthonormal basis"
+    ]
+  },
+  {
+    "label": "Projection operators and Schwarz inequality",
+    "section": "Projection operators and Schwarz inequality",
+    "subgoals": [
+      "Compute normalized transition probability |<phi|psi>|^2 / (<phi|phi><psi|psi>) and check the Schwarz bound",
+      "Apply orthogonal projector P_u = |u><u| to a state and verify idempotence P_u^2 = P_u",
+      "Evaluate subspace projection probabilities sum_{i in S} |<e_i|psi>|^2"
+    ]
+  }
+]

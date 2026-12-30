@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Partitioning the spectrum via Weyl sequences",
+    "section": "Partitioning the spectrum via Weyl sequences",
+    "subgoals": [
+      "Distinguish discrete eigenvalues from essential spectrum using singular Weyl sequences",
+      "Compute degeneracies and energy levels of discrete bound states below the essential threshold",
+      "Identify why infinite-multiplicity eigenvalues such as Landau levels lie in sigma_ess"
+    ]
+  },
+  {
+    "label": "Weyl's theorem and relatively compact potentials",
+    "section": "Weyl's theorem and relatively compact potentials",
+    "subgoals": [
+      "Determine the essential spectrum threshold inf sigma_ess(-Delta + V) for decaying and shifted potentials",
+      "Verify relative compactness of L^2 + L^infinity_0 potentials relative to the Laplacian",
+      "Predict accumulation of hydrogenic eigenvalues at the bottom of the essential spectrum"
+    ]
+  },
+  {
+    "label": "Confining potentials and purely discrete spectrum",
+    "section": "Confining potentials and purely discrete spectrum",
+    "subgoals": [
+      "Compute discrete energy eigenvalues and multiplicities for multidimensional harmonic oscillators",
+      "Determine when a confining potential yields compact resolvent and empty essential spectrum",
+      "Count the number of bound states below a given energy cutoff using Weyl asymptotics"
+    ]
+  }
+]

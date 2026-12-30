@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Periodicity and finite sequences",
+    "section": "Periodicity and finite sequences",
+    "subgoals": [
+      "Sum a finite constant sequence at zero frequency",
+      "Reduce an angle modulo 2pi before evaluating the DTFT",
+      "Explain why the DTFT repeats with period 2pi"
+    ]
+  },
+  {
+    "label": "Geometric sequences on the unit circle",
+    "section": "Geometric sequences on the unit circle",
+    "subgoals": [
+      "Evaluate a causal geometric DTFT at Omega equal to pi",
+      "Compare alternating and DC sums of the same geometric sequence",
+      "State the convergence condition absolute value of r less than one"
+    ]
+  },
+  {
+    "label": "Delay phase and quadrature superposition",
+    "section": "Delay phase and quadrature superposition",
+    "subgoals": [
+      "Compute the phase factor of a one-sample delay",
+      "Form the complex sum of two delayed impulses",
+      "Calculate the magnitude of a quadrature pair at Omega equal to pi over two"
+    ]
+  }
+]

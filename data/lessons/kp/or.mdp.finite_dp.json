@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Finite-horizon Bellman definitions",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define state, action, horizon, transition probability and reward for a finite-horizon MDP",
+      "Write the backward Bellman recursion and terminal value V0",
+      "Identify the argmax action policy induced by a value function"
+    ]
+  },
+  {
+    "label": "Backward induction derivation",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Prove the Bellman recursion by induction on remaining stages",
+      "Derive the value of a two-action choice with deterministic continuation values",
+      "Derive the discounted finite geometric reward sum formula"
+    ]
+  },
+  {
+    "label": "Bellman backup calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute the optimal value from two immediate reward and continuation value pairs",
+      "Evaluate a probabilistic Bellman backup using transition probabilities",
+      "Compute a finite-horizon discounted constant-reward sum"
+    ]
+  }
+]

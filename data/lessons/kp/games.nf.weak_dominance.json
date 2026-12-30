@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Weak dominance definition and boundary ties",
+    "section": "Weak dominance definition and boundary ties",
+    "subgoals": [
+      "Check weak dominance across columns including ties",
+      "Find the boundary payoff for weak dominance",
+      "Distinguish weak dominance from strict dominance"
+    ]
+  },
+  {
+    "label": "Iterated elimination of weakly dominated strategies",
+    "section": "Iterated elimination of weakly dominated strategies",
+    "subgoals": [
+      "Eliminate weakly dominated strategies round by round",
+      "Compute surviving profile counts",
+      "Show by example that weak deletion can depend on order"
+    ]
+  },
+  {
+    "label": "Weak dominance and strict advantage counts",
+    "section": "Weak dominance and strict advantage counts",
+    "subgoals": [
+      "Count ties and strict wins in a dominance relation",
+      "Verify the strict-improvement part of weak dominance",
+      "Identify boundary cases where only ties occur"
+    ]
+  }
+]

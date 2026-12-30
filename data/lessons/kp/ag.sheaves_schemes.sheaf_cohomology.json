@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Derived functor definition and long exact sequence",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define H^i(X,F) via injective resolutions",
+      "State the long exact sequence for a short exact sequence of sheaves",
+      "State Serre duality for a smooth projective curve"
+    ]
+  },
+  {
+    "label": "Affine vanishing, projective finiteness and line bundle formulas",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State vanishing of higher cohomology for quasi-coherent sheaves on affine schemes",
+      "Derive h0 and h1 of O(n) on P^1 from the Cech complex",
+      "Verify the Euler characteristic formula chi equals n plus one"
+    ]
+  },
+  {
+    "label": "O(3) and O(-2) computations plus negative twist acyclicity",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Compute h0 and h1 of O(3) on P^1",
+      "Compute h1 of O(-2) and check chi equals minus one",
+      "Explain why O(-1) is nonzero yet has no global sections"
+    ]
+  }
+]

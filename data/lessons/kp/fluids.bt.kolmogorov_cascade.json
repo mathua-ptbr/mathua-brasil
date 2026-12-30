@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Kolmogorov dissipation scales",
+    "section": "Kolmogorov dissipation scales",
+    "subgoals": [
+      "Derive Kolmogorov length, time and velocity scales from dimensional analysis",
+      "Compute dissipation length from kinematic viscosity and dissipation rate",
+      "Explain why the dissipation-scale Reynolds number is order one"
+    ]
+  },
+  {
+    "label": "Kolmogorov energy spectrum in the inertial range",
+    "section": "Kolmogorov energy spectrum in the inertial range",
+    "subgoals": [
+      "Derive the five-thirds energy spectrum from inertial-range scaling",
+      "Compute E(k) from dissipation rate and wavenumber",
+      "Identify the inertial and dissipation ranges on a log-log spectrum"
+    ]
+  },
+  {
+    "label": "Kolmogorov velocity and time scales",
+    "section": "Kolmogorov velocity and time scales",
+    "subgoals": [
+      "Compute Kolmogorov velocity and time scales from viscosity and dissipation",
+      "Relate separation of large and small scales to Reynolds number",
+      "Explain why direct numerical simulation of high-Reynolds turbulence is costly"
+    ]
+  }
+]

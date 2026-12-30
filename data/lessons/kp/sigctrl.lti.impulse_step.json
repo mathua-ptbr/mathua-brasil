@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Sifting and sampled integrals",
+    "section": "Sifting and sampled integrals",
+    "subgoals": [
+      "Evaluate a polynomial integral against a shifted Dirac impulse",
+      "Apply the scaling rule delta(at-b) = delta(t-b/a)/|a| with a nonzero a",
+      "Recognize when a test function is not defined at the impulse location"
+    ]
+  },
+  {
+    "label": "Steps, impulses and integration",
+    "section": "Steps, impulses and integration",
+    "subgoals": [
+      "Integrate a sum of a step and an impulse up to a specified endpoint",
+      "Convert between step and impulse through distributional differentiation",
+      "Accumulate a discrete block plus impulse at a late sample index"
+    ]
+  },
+  {
+    "label": "Causality and initial-value conventions",
+    "section": "Causality and initial-value conventions",
+    "subgoals": [
+      "State why support of u(t) and delta(t) lies on nonnegative time",
+      "Distinguish pointwise value at t=0 from distributional integrals",
+      "Test causality from the support of an impulse response"
+    ]
+  }
+]

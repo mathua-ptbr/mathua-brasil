@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Projective subspaces from vector subspaces",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define P(W) for a linear subspace W and relate dimensions",
+      "Express a projective subspace as common zeros of homogeneous linear forms",
+      "Compute the point count over F_q"
+    ]
+  },
+  {
+    "label": "Dimension formula and incidence bound",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Apply the vector-space dimension formula to projective subspaces",
+      "Derive the incidence bound r+s-n",
+      "Distinguish when the bound guarantees a nonempty intersection"
+    ]
+  },
+  {
+    "label": "Two-line intersection and skew lines in P^3",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Find the intersection of V(x_0) and V(x_1) in P^2",
+      "List rational points of a projective line over F_3",
+      "Show V(x_0,x_1) and V(x_2,x_3) are disjoint in P^3"
+    ]
+  }
+]

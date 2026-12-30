@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Serial chain lead-time and inventory definitions",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define serial stages, stage lead times and total supply-chain lead time",
+      "Distinguish pipeline inventory, local inventory and echelon inventory",
+      "Write the echelon lead-time variance and safety-stock formulas"
+    ]
+  },
+  {
+    "label": "Lead-time aggregation and Clark-Scarf logic",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Explain why serial lead times add along a supply chain",
+      "Derive lead-time demand variance as the sum of stage variance exposures",
+      "Describe the echelon-variable transformation and separability conditions of Clark-Scarf"
+    ]
+  },
+  {
+    "label": "Multi-echelon numerical calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute total serial lead time and pipeline inventory",
+      "Aggregate two stage variances and compute echelon safety stock",
+      "Check that standard deviations are not added directly across stages"
+    ]
+  }
+]

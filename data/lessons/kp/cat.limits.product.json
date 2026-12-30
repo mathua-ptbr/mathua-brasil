@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Universal property and finite products",
+    "section": "Universal property and finite products",
+    "subgoals": [
+      "State the definition and hypotheses in universal property and finite products",
+      "Compute the finite count or construction in universal property and finite products",
+      "Test a boundary case or counterexample for universal property and finite products"
+    ]
+  },
+  {
+    "label": "Morphisms into a product",
+    "section": "Morphisms into a product",
+    "subgoals": [
+      "State the definition and hypotheses in morphisms into a product",
+      "Compute the finite count or construction in morphisms into a product",
+      "Test a boundary case or counterexample for morphisms into a product"
+    ]
+  },
+  {
+    "label": "Products in thin categories",
+    "section": "Products in thin categories",
+    "subgoals": [
+      "State the definition and hypotheses in products in thin categories",
+      "Compute the finite count or construction in products in thin categories",
+      "Test a boundary case or counterexample for products in thin categories"
+    ]
+  }
+]

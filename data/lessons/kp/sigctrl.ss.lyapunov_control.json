@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Continuous scalar and diagonal Lyapunov solutions",
+    "section": "Continuous scalar and diagonal Lyapunov solutions",
+    "subgoals": [
+      "Solve P = q/(2a) for scalar A = -a",
+      "Compute trace of P for diagonal A and diagonal Q",
+      "Relate positive solution to Hurwitz stability"
+    ]
+  },
+  {
+    "label": "Discrete Lyapunov equation",
+    "section": "Discrete Lyapunov equation",
+    "subgoals": [
+      "Solve P = q/(1-a^2) for discrete scalar A = a",
+      "Check positivity requires absolute a less than one",
+      "Explain discrete Lyapunov decrease along shifted states"
+    ]
+  },
+  {
+    "label": "Stability certificates from positive definite solutions",
+    "section": "Stability certificates from positive definite solutions",
+    "subgoals": [
+      "Derive V dot = minus x^T Q x from A^T P + P A = -Q",
+      "State converse Lyapunov integral for Hurwitz A",
+      "Identify negative P as evidence of instability rather than a certificate"
+    ]
+  }
+]

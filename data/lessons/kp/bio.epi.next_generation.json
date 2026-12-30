@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Next-generation matrix",
+    "section": "Next-generation matrix",
+    "subgoals": [
+      "Construct K=F V^{-1} from new-infection and transition rates",
+      "Interpret K_{ij} as infections of type i from one type-j individual",
+      "Compute the dominant eigenvalue when the lower-right entry is zero"
+    ]
+  },
+  {
+    "label": "Spectral radius as reproduction number",
+    "section": "Spectral radius as reproduction number",
+    "subgoals": [
+      "Define R0 as the spectral radius of K",
+      "Show that K^n->0 when spectral radius is below one",
+      "Compute the spectral radius for a two-type alternating transmission matrix"
+    ]
+  },
+  {
+    "label": "Two-type transmission cycles",
+    "section": "Two-type transmission cycles",
+    "subgoals": [
+      "Compute sqrt(k12 k21) for alternating two-type transmission",
+      "Apply K to an infected vector to predict next-generation stage counts",
+      "Explain why the two-step product determines the per-generation multiplier"
+    ]
+  }
+]

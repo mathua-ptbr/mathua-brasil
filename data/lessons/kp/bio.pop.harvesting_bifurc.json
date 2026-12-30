@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Constant-yield harvest and equilibrium equation",
+    "section": "Constant-yield harvest and equilibrium equation",
+    "subgoals": [
+      "Set dN/dt=0 and reduce the constant-harvest equilibrium to a quadratic",
+      "Find the harvest threshold where the discriminant vanishes",
+      "Identify which equilibrium is stable and which is unstable"
+    ]
+  },
+  {
+    "label": "Maximum sustainable yield",
+    "section": "Maximum sustainable yield",
+    "subgoals": [
+      "Maximize rN(1-N/K) over N to obtain MSY",
+      "Show that MSY occurs at half carrying capacity",
+      "Explain why harvesting at MSY has zero margin against perturbations"
+    ]
+  },
+  {
+    "label": "Saddle-node tipping and effort",
+    "section": "Saddle-node tipping and effort",
+    "subgoals": [
+      "Derive the saddle-node condition from tangency of growth and harvest",
+      "Compute the effort maximizing yield in the Schaefer model",
+      "Show that no positive equilibrium exists above the critical harvest"
+    ]
+  }
+]

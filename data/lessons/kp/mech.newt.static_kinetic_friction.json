@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Static friction threshold and slip onset",
+    "section": "Static friction threshold and slip onset",
+    "subgoals": [
+      "Compute maximum static friction f_{s,max} = mu_s N and compare it against the applied tangential force",
+      "Determine actual static friction force when a body remains at rest below the slip threshold",
+      "Calculate the critical tilt angle tan theta_c = mu_s at which an object begins sliding down a ramp"
+    ]
+  },
+  {
+    "label": "Kinetic friction and sliding acceleration",
+    "section": "Kinetic friction and sliding acceleration",
+    "subgoals": [
+      "Compute kinetic friction f_k = mu_k N including cases where an angled force or incline alters N",
+      "Calculate sliding acceleration along a rough horizontal floor or inclined plane",
+      "Determine the applied force required to slide a crate at constant velocity against kinetic friction"
+    ]
+  },
+  {
+    "label": "Braking distance and two-block traction",
+    "section": "Braking distance and two-block traction",
+    "subgoals": [
+      "Compute stopping distance d = v_0 squared divided by (2 mu_k g) for a skidding object",
+      "Find the maximum non-slip acceleration and pull force for two stacked blocks",
+      "Check direction reversal and rest conditions once kinetic friction brings a sliding body to a halt"
+    ]
+  }
+]

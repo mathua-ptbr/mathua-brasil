@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Centrifugal force and effective gravity",
+    "section": "Centrifugal force and effective gravity",
+    "subgoals": [
+      "Compute outward centrifugal force magnitude F_cf = m Omega^2 r_perp in a rotating frame",
+      "Calculate the reduction in apparent gravity at a given latitude on a rotating planet",
+      "Find the parabolic free-surface height z(r) = Omega^2 r^2 / (2g) of a spinning fluid"
+    ]
+  },
+  {
+    "label": "Coriolis and Euler fictitious forces",
+    "section": "Coriolis and Euler fictitious forces",
+    "subgoals": [
+      "Evaluate the Coriolis force vector -2 m (Omega x v') in Cartesian rotating coordinates",
+      "Compute the Euler tangential force -m (Omega-dot x r) during angular acceleration of the frame",
+      "Verify that the Coriolis force is perpendicular to v' and performs zero work in the rotating frame"
+    ]
+  },
+  {
+    "label": "Effective potential and equilibrium on rotating tracks",
+    "section": "Effective potential and equilibrium on rotating tracks",
+    "subgoals": [
+      "Construct U_eff = U_real - 1/2 m Omega^2 r_perp^2 for a bead on a rotating wire or hoop",
+      "Find the equilibrium radius or angle of a bead in a rotating vertical hoop or cone",
+      "Compute the critical angular speed above which the bottom of a rotating hoop turns unstable"
+    ]
+  }
+]

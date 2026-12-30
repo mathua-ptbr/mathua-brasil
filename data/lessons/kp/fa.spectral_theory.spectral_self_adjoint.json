@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Spectral theorem and continuous functional calculus",
+    "section": "Spectral theorem and continuous functional calculus",
+    "subgoals": [
+      "State the spectral theorem for a bounded self-adjoint operator",
+      "Use the continuous functional calculus to compute ||p(A)||",
+      "Verify that the spectrum of a self-adjoint operator is real"
+    ]
+  },
+  {
+    "label": "Spectral measure and quadratic forms",
+    "section": "Spectral measure and quadratic forms",
+    "subgoals": [
+      "Evaluate a spectral integral for a quadratic form",
+      "Compute weights from vector coordinates in a diagonal example",
+      "Relate ||A|| to the supremum of the spectrum"
+    ]
+  },
+  {
+    "label": "Traces, powers and projections",
+    "section": "Traces, powers and projections",
+    "subgoals": [
+      "Compute traces of powers from spectral eigenvalues",
+      "Interpret spectral projections as orthogonal eigenspace projections",
+      "Explain why the theorem extends to unbounded self-adjoint operators with domains"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions of risk contribution and diversification",
+    "section": "Risk parity and risk contributions: definition and assumptions",
+    "subgoals": [
+      "Define marginal risk contribution and total risk contribution of an asset to portfolio volatility",
+      "Write the percentage contribution to variance and state that contributions sum to one hundred percent",
+      "Define the diversification ratio as weighted average volatility divided by portfolio volatility"
+    ]
+  },
+  {
+    "label": "Euler decomposition and two-asset derivation",
+    "section": "Risk parity and risk contributions: derivation and core formulas",
+    "subgoals": [
+      "Apply Euler's homogeneous-function theorem to portfolio volatility to decompose total risk",
+      "Solve equal risk contributions for two uncorrelated assets to obtain weights proportional to inverse volatility",
+      "Derive the diversification ratio and identify the perfect-correlation boundary where it equals one"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Risk parity and risk contributions: worked example and boundary cases",
+    "subgoals": [
+      "Compute risk-parity weights and portfolio volatility for two uncorrelated assets with unequal volatilities",
+      "Verify that the two assets contribute equal variance shares and compute the diversification ratio",
+      "Compare risk-parity Sharpe ratio with tangency Sharpe ratio in an example where they differ"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Helmholtz free energy F = U - TS",
+    "section": "Helmholtz free energy F = U - TS",
+    "subgoals": [
+      "Compute Helmholtz free energy F = U - TS and finite isothermal changes Delta F = Delta U - T Delta S",
+      "Identify F(T, V, N) as the Legendre transform of U(S, V, N) replacing S with T",
+      "Determine spontaneous direction at constant T and V from the sign of Delta F"
+    ]
+  },
+  {
+    "label": "Maximum isothermal work from Delta F",
+    "section": "Maximum isothermal work from Delta F",
+    "subgoals": [
+      "Apply W_max = -Delta F for a system held at constant temperature T",
+      "Evaluate Delta F = -n R T ln(V_2 / V_1) for an isothermal ideal gas expansion",
+      "Distinguish Helmholtz free energy drop from internal energy change when T Delta S != 0"
+    ]
+  },
+  {
+    "label": "Pressure and entropy from partial derivatives of F",
+    "section": "Pressure and entropy from partial derivatives of F",
+    "subgoals": [
+      "Extract S = -(dF/dT)_{V,N} and P = -(dF/dV)_{T,N} from dF = -S dT - P dV + mu dN",
+      "Recover internal energy via the Gibbs-Helmholtz relation U = F - T(dF/dT)_V",
+      "Verify dimensional consistency of F, S and P derivatives"
+    ]
+  }
+]

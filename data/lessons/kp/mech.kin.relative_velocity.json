@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Galilean coordinate and velocity transformations",
+    "section": "Galilean coordinate and velocity transformations",
+    "subgoals": [
+      "Transform position and velocity between inertial frames moving at constant relative velocity",
+      "Compute one-dimensional relative velocity v_{A/B} = v_A minus v_B with consistent sign conventions",
+      "Determine closing speed and intercept time for two particles moving along a line"
+    ]
+  },
+  {
+    "label": "Two-dimensional crossings and vector navigation",
+    "section": "Two-dimensional crossings and vector navigation",
+    "subgoals": [
+      "Add craft-relative-to-medium and medium-relative-to-ground velocity vectors in two dimensions",
+      "Solve for perpendicular crossing speed and travel time across a river or crosswind",
+      "Determine downstream drift when heading directly perpendicular to a current"
+    ]
+  },
+  {
+    "label": "Invariance of acceleration across inertial frames",
+    "section": "Invariance of acceleration across inertial frames",
+    "subgoals": [
+      "Verify that constant frame velocity drops out when differentiating velocity to obtain acceleration",
+      "Distinguish inertial relative frames from accelerating frames where a' differs from a",
+      "Compute observed acceleration of a particle from an accelerating observer's frame"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Two simple causal poles",
+    "section": "Two simple causal poles",
+    "subgoals": [
+      "Decompose Az over a product of two linear poles into simple fractions",
+      "Apply the inverse formula with the pole-separation denominator",
+      "Evaluate a causal sequence value at a specified sample index"
+    ]
+  },
+  {
+    "label": "Repeated poles and the n factor",
+    "section": "Repeated poles and the n factor",
+    "subgoals": [
+      "Expand Az/(z-r)^2 into a squared geometric series",
+      "Derive the sequence An r^{n-1} for n at least one",
+      "Evaluate a repeated-pole inverse at a specified index"
+    ]
+  },
+  {
+    "label": "Residue coefficients and partial fractions",
+    "section": "Residue coefficients and partial fractions",
+    "subgoals": [
+      "Sum residues at causal poles for X(z) z^{n-1}",
+      "Handle transforms with no numerator z factor and delayed first sample",
+      "Check the first nonzero coefficient by series expansion"
+    ]
+  }
+]

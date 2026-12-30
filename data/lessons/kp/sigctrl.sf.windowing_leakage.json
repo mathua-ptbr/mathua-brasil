@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Bin spacing and rectangular first null",
+    "section": "Bin spacing and rectangular first null",
+    "subgoals": [
+      "Divide sampling rate by record length to get bin spacing",
+      "Locate the first positive null of a rectangular window",
+      "Relate observation length to spectral resolution"
+    ]
+  },
+  {
+    "label": "Hann main-lobe width",
+    "section": "Hann main-lobe width",
+    "subgoals": [
+      "Compute null-to-null main-lobe width as four fs over N",
+      "Compare Hann and rectangular main-lobe widths",
+      "Explain the sidelobe leakage tradeoff of tapering"
+    ]
+  },
+  {
+    "label": "Equivalent noise bandwidth",
+    "section": "Equivalent noise bandwidth",
+    "subgoals": [
+      "Multiply bin spacing by 1.5 for Hann ENBW",
+      "Distinguish equivalent noise bandwidth from null-to-null width",
+      "Relate ENBW to broadband noise power estimation"
+    ]
+  }
+]

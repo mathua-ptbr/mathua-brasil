@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Tangential acceleration and speed change",
+    "section": "Tangential acceleration and speed change",
+    "subgoals": [
+      "Project Cartesian acceleration onto velocity to compute tangential acceleration a_T",
+      "Determine whether speed is increasing or decreasing from the sign of a dot v",
+      "Compute speed change along a curved track from a given tangential acceleration"
+    ]
+  },
+  {
+    "label": "Normal acceleration and radius of curvature",
+    "section": "Normal acceleration and radius of curvature",
+    "subgoals": [
+      "Compute normal acceleration a_N from total acceleration and tangential acceleration",
+      "Calculate instantaneous radius of curvature rho = v squared divided by a_N",
+      "Evaluate total acceleration magnitude from speed, tangential acceleration and radius of curvature"
+    ]
+  },
+  {
+    "label": "Curvature of planar paths from Cartesian coordinates",
+    "section": "Curvature of planar paths from Cartesian coordinates",
+    "subgoals": [
+      "Compute radius of curvature of a planar curve y(x) at a hilltop or valley where y' = 0",
+      "Find normal acceleration at the apex of a parabolic trajectory from speed and curvature",
+      "Determine maximum safe speed on a curved track given an upper limit on normal acceleration"
+    ]
+  }
+]

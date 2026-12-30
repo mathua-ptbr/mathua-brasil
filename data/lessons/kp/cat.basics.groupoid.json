@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Groupoids and invertibility",
+    "section": "Groupoids and invertibility",
+    "subgoals": [
+      "Define the objects and morphisms involved in groupoids and invertibility",
+      "Apply the stated property in groupoids and invertibility to a finite configuration",
+      "Check a boundary case or counterexample for groupoids and invertibility"
+    ]
+  },
+  {
+    "label": "Inverse pairs in finite groupoids",
+    "section": "Inverse pairs in finite groupoids",
+    "subgoals": [
+      "Define the objects and morphisms involved in inverse pairs in finite groupoids",
+      "Apply the stated property in inverse pairs in finite groupoids to a finite configuration",
+      "Check a boundary case or counterexample for inverse pairs in finite groupoids"
+    ]
+  },
+  {
+    "label": "Connected groupoids and automorphism groups",
+    "section": "Connected groupoids and automorphism groups",
+    "subgoals": [
+      "Define the objects and morphisms involved in connected groupoids and automorphism groups",
+      "Apply the stated property in connected groupoids and automorphism groups to a finite configuration",
+      "Check a boundary case or counterexample for connected groupoids and automorphism groups"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Weil divisors, degree and principal divisors",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define formal divisor sums, support, degree and effectivity",
+      "Define principal divisor from valuations of a rational function",
+      "State linear equivalence and divisor class group"
+    ]
+  },
+  {
+    "label": "Degree-zero theorem and nontrivial Picard group",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Prove principal divisors have degree zero",
+      "Show principal divisor zero implies constant function",
+      "Explain why Pic^0 has positive dimension for genus at least one"
+    ]
+  },
+  {
+    "label": "Two-point principal divisor on P1 and elliptic obstruction",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Compute the divisor of (t-a)/(t-b) on P^1",
+      "Verify the degree is zero",
+      "Argue that distinct points on an elliptic curve are not linearly equivalent"
+    ]
+  }
+]

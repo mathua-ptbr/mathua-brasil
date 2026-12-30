@@ -1,0 +1,29 @@
+[
+  {
+    "label": "EPQ and discount cost definitions",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define production rate, demand rate, setup cost and holding cost for economic production quantity",
+      "Write the EPQ cost including the finite-production-rate inventory factor",
+      "Write all-units discount total annual cost with purchase, ordering and holding terms"
+    ]
+  },
+  {
+    "label": "EPQ and breakpoint derivation",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Differentiate the EPQ cost and derive the optimal lot size formula",
+      "Verify the EOQ limit as production rate becomes very large",
+      "Explain why each discount break requires evaluating both the unconstrained quantity and the breakpoint"
+    ]
+  },
+  {
+    "label": "Production and discount calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute an economic production quantity from annual demand, rates and cost parameters",
+      "Calculate total annual cost for a specified discount order quantity",
+      "Find the minimum order count and ordering cost at a discount threshold"
+    ]
+  }
+]

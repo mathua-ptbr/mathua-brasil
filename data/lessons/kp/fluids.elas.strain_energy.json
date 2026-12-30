@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Strain energy density in uniaxial stress",
+    "section": "Strain energy density in uniaxial stress",
+    "subgoals": [
+      "Compute uniaxial elastic strain energy density from stress and Young's modulus",
+      "Explain the one-half factor from linear loading work",
+      "Convert between J/m\u00b3 and kJ/m\u00b3"
+    ]
+  },
+  {
+    "label": "Axial strain energy and Castigliano's theorem",
+    "section": "Axial strain energy and Castigliano's theorem",
+    "subgoals": [
+      "Compute axial strain energy in a uniform bar from force, length, modulus and area",
+      "Apply Castigliano's theorem to recover axial extension",
+      "Check units of strain energy as joules"
+    ]
+  },
+  {
+    "label": "Maxwell-Betti reciprocity and cross flexibility",
+    "section": "Maxwell-Betti reciprocity and cross flexibility",
+    "subgoals": [
+      "State Maxwell-Betti reciprocity for linear elastic bodies",
+      "Compute cantilever cross deflection at an interior point from a tip load",
+      "Use reciprocity to relate cross flexibility coefficients"
+    ]
+  }
+]

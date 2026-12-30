@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Duality and the opposite category",
+    "section": "Duality and the opposite category",
+    "subgoals": [
+      "Define the objects and morphisms involved in duality and the opposite category",
+      "Apply the stated property in duality and the opposite category to a finite configuration",
+      "Check a boundary case or counterexample for duality and the opposite category"
+    ]
+  },
+  {
+    "label": "Monomorphisms and epimorphisms dualize",
+    "section": "Monomorphisms and epimorphisms dualize",
+    "subgoals": [
+      "Define the objects and morphisms involved in monomorphisms and epimorphisms dualize",
+      "Apply the stated property in monomorphisms and epimorphisms dualize to a finite configuration",
+      "Check a boundary case or counterexample for monomorphisms and epimorphisms dualize"
+    ]
+  },
+  {
+    "label": "Composition in the opposite category",
+    "section": "Composition in the opposite category",
+    "subgoals": [
+      "Define the objects and morphisms involved in composition in the opposite category",
+      "Apply the stated property in composition in the opposite category to a finite configuration",
+      "Check a boundary case or counterexample for composition in the opposite category"
+    ]
+  }
+]

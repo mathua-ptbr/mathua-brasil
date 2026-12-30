@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Single-slit diffraction minima and central width",
+    "section": "Single-slit diffraction minima and central width",
+    "subgoals": [
+      "Compute single-slit dark minimum angles and positions from a sin(theta) = m lambda",
+      "Calculate central maximum linear width W = 2 lambda L / a and compare it with secondary lobe widths",
+      "Count missing double-slit interference orders caused by a finite slit width ratio d/a"
+    ]
+  },
+  {
+    "label": "Single-slit Fraunhofer intensity profile",
+    "section": "Single-slit Fraunhofer intensity profile",
+    "subgoals": [
+      "Evaluate single-slit phase parameter beta = pi a sin(theta) / lambda and intensity ratio (sin beta / beta)^2",
+      "Relate aperture width changes to inverse broadening of the far-field diffraction envelope",
+      "Verify the Fraunhofer far-field validity condition L much greater than a^2 / lambda"
+    ]
+  },
+  {
+    "label": "Diffraction gratings and chromatic resolving power",
+    "section": "Diffraction gratings and chromatic resolving power",
+    "subgoals": [
+      "Compute grating principal maximum angles from d sin(theta) = m lambda and maximum order floor(d/lambda)",
+      "Calculate chromatic resolving power R = m * N and minimum resolvable wavelength separation delta lambda",
+      "Evaluate angular dispersion d theta / d lambda = m / (d cos theta) for a spectrometer grating"
+    ]
+  }
+]

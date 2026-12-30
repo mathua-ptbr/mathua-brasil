@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Adjoint and coadjoint representations using conjugation action, the differential ad and coadjoint orbits",
+      "Identify the ambient space, dimension and edge conditions in conjugation action, the differential ad and coadjoint orbits",
+      "Distinguish the intrinsic notion in Adjoint and coadjoint representations from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Adjoint and coadjoint representations with every hypothesis on conjugation action, the differential ad and coadjoint orbits",
+      "Reconstruct the proof step for conjugation action, the differential ad and coadjoint orbits in Adjoint and coadjoint representations",
+      "Locate where each hypothesis on conjugation action, the differential ad and coadjoint orbits is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Adjoint and coadjoint representations step by step",
+      "Test a limiting case or counterexample for conjugation action, the differential ad and coadjoint orbits",
+      "Correct the misconception about conjugation action, the differential ad and coadjoint orbits with explicit conditions"
+    ]
+  }
+]

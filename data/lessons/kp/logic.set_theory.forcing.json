@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Posets, filters and generic extensions",
+    "section": "Posets, filters and generic extensions",
+    "subgoals": [
+      "Test whether a subset of a forcing poset is dense and whether a filter is directed and upward closed",
+      "Construct an M-generic filter by the Rasiowa-Sikorski descending sequence over countably many dense sets",
+      "Interpret a P-name tau^G and show that check names recover ground-model sets"
+    ]
+  },
+  {
+    "label": "The forcing relation and preservation theorems",
+    "section": "The forcing relation and preservation theorems",
+    "subgoals": [
+      "State the recursive clauses for p forcing membership, equality, negation, conjunction and existential quantification",
+      "Prove the truth lemma linking p in G forcing phi to satisfaction in M[G]",
+      "Use the kappa-chain condition to preserve cardinals and cofinalities in a generic extension"
+    ]
+  },
+  {
+    "label": "Generic filters, names and the truth lemma",
+    "section": "Generic filters, names and the truth lemma",
+    "subgoals": [
+      "Count finite conditions and downward-closed subsets of small forcing posets",
+      "Explain why a generic filter cannot lie in the ground model using a diagonal dense set",
+      "Verify that the forcing relation is definable in the ground model by recursion on formula and name rank"
+    ]
+  }
+]

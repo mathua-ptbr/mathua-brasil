@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Quadratic degrees of freedom and mean energy",
+    "section": "Quadratic degrees of freedom and mean energy",
+    "subgoals": [
+      "Count active quadratic coordinates and momenta f in a classical Hamiltonian",
+      "Assign (1/2) k_B T average thermal energy per active quadratic term",
+      "Compute total internal energy U = (f/2) n R T for classical gases and lattices"
+    ]
+  },
+  {
+    "label": "Molar heat capacities of gases and Dulong-Petit solids",
+    "section": "Molar heat capacities of gases and Dulong-Petit solids",
+    "subgoals": [
+      "Predict C_V = (f/2) R, C_P = (f/2 + 1) R and gamma = 1 + 2/f from active degrees of freedom",
+      "Derive the Dulong-Petit law C_V = 3 R for 3D harmonic solids (f = 6)",
+      "Contrast monatomic (f=3), rigid diatomic (f=5) and vibrating diatomic (f=7) heat capacities"
+    ]
+  },
+  {
+    "label": "Quantum freeze-out of rotational and vibrational modes",
+    "section": "Quantum freeze-out of rotational and vibrational modes",
+    "subgoals": [
+      "Compare k_B T against level spacing Delta E to identify frozen versus active modes",
+      "Explain the stepped rise of diatomic C_V(T) from (3/2)R to (5/2)R to (7/2)R",
+      "Relate freeze-out to the violation of classical equipartition at low temperature"
+    ]
+  }
+]

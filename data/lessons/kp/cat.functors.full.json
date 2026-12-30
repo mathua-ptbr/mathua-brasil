@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Fullness as surjectivity on hom-sets",
+    "section": "Fullness as surjectivity on hom-sets",
+    "subgoals": [
+      "State the definition and hypotheses in fullness as surjectivity on hom-sets",
+      "Compute the finite count or construction in fullness as surjectivity on hom-sets",
+      "Test a boundary case or counterexample for fullness as surjectivity on hom-sets"
+    ]
+  },
+  {
+    "label": "Fully faithful functors between chains",
+    "section": "Fully faithful functors between chains",
+    "subgoals": [
+      "State the definition and hypotheses in fully faithful functors between chains",
+      "Compute the finite count or construction in fully faithful functors between chains",
+      "Test a boundary case or counterexample for fully faithful functors between chains"
+    ]
+  },
+  {
+    "label": "Fullness on discrete categories",
+    "section": "Fullness on discrete categories",
+    "subgoals": [
+      "State the definition and hypotheses in fullness on discrete categories",
+      "Compute the finite count or construction in fullness on discrete categories",
+      "Test a boundary case or counterexample for fullness on discrete categories"
+    ]
+  }
+]

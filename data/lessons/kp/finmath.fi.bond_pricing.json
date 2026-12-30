@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and coupon conventions",
+    "section": "Fixed-rate bond pricing: definition and assumptions",
+    "subgoals": [
+      "Define face value, coupon rate, yield to maturity and accrued interest with their domains",
+      "Distinguish clean price from dirty price on a date between coupon payments",
+      "Write the semiannual conversion using coupon rate divided by two and twice the number of years"
+    ]
+  },
+  {
+    "label": "Price formula derivation",
+    "section": "Fixed-rate bond pricing: derivation and core formulas",
+    "subgoals": [
+      "Sum the discounted coupon annuity and the discounted face value to derive the bond price",
+      "Show that coupon equal to yield prices a bond at par and coupon above yield prices at a premium",
+      "Explain the monotonic decrease of price with respect to yield for an option-free bond"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Fixed-rate bond pricing: worked example and boundary cases",
+    "subgoals": [
+      "Price a three-year annual bond and identify whether it trades at a premium or discount",
+      "Compute accrued interest for a fractional coupon period and check both period endpoints",
+      "Apply the semiannual convention to match period count and periodic yield"
+    ]
+  }
+]

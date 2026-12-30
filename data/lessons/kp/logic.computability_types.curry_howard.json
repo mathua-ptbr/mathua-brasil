@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Propositions as types and proofs as terms",
+    "section": "Propositions as types and proofs as terms",
+    "subgoals": [
+      "Translate conjunction, disjunction and implication into product, sum and function types",
+      "Verify the typing judgement of a natural deduction proof term for A and B implies A",
+      "Count inhabitants and functions of finite types as a bound on normal proof terms"
+    ]
+  },
+  {
+    "label": "Proof reduction and program evaluation",
+    "section": "Proof reduction and program evaluation",
+    "subgoals": [
+      "Identify a detour where an introduction rule is immediately followed by the matching elimination",
+      "Show that contracting the detour is exactly a beta reduction of the associated lambda term",
+      "Relate normalization of proofs to strong normalization and the subformula property"
+    ]
+  },
+  {
+    "label": "Quantifiers, dependent types and proof assistants",
+    "section": "Quantifiers, dependent types and proof assistants",
+    "subgoals": [
+      "Translate universal and existential quantification into dependent product and dependent sum types",
+      "Explain why classical principles such as excluded middle are not inhabited without control operators",
+      "Describe the de Bruijn criterion and how a proof assistant kernel checks proof terms"
+    ]
+  }
+]

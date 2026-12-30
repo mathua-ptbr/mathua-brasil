@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Countable seminorm families and translation-invariant metrics",
+    "section": "Countable seminorm families and translation-invariant metrics",
+    "subgoals": [
+      "Build the weighted metric from a countable separating seminorm family",
+      "Verify that the metric topology equals the seminorm topology",
+      "Check the separation condition for a seminorm family"
+    ]
+  },
+  {
+    "label": "Completeness and the Frechet metric",
+    "section": "Completeness and the Frechet metric",
+    "subgoals": [
+      "State the Cauchy condition in terms of every seminorm",
+      "Prove that the weighted metric does not change Cauchy sequences",
+      "Compute the scaled truncated Frechet metric for constant seminorm values"
+    ]
+  },
+  {
+    "label": "Derivative seminorms on smooth functions",
+    "section": "Derivative seminorms on smooth functions",
+    "subgoals": [
+      "Evaluate derivative seminorms of monomials",
+      "Compute coordinate partial-sum seminorms on sequence spaces",
+      "Distinguish completeness from mere metrizability"
+    ]
+  }
+]

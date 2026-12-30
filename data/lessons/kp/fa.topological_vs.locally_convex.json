@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Seminorm-generated topologies and convex neighborhoods",
+    "section": "Seminorm-generated topologies and convex neighborhoods",
+    "subgoals": [
+      "State the local convexity condition using convex neighborhoods of zero",
+      "Verify separation of points for a given seminorm family",
+      "Explain why only finite intersections enter a basic weak neighborhood"
+    ]
+  },
+  {
+    "label": "Minkowski functionals of absorbing balanced sets",
+    "section": "Minkowski functionals of absorbing balanced sets",
+    "subgoals": [
+      "Define the Minkowski functional of an absorbing balanced convex set",
+      "Prove subadditivity from convexity and homogeneity from balancedness",
+      "Distinguish the open and closed unit sets of a gauge"
+    ]
+  },
+  {
+    "label": "Gauge formulas on boxes, ellipses and diamonds",
+    "section": "Gauge formulas on boxes, ellipses and diamonds",
+    "subgoals": [
+      "Compute box, ellipse and diamond gauges at scaled points",
+      "Check whether a gauge is a norm from its kernel",
+      "Compare the three unit balls and their extreme directions"
+    ]
+  }
+]

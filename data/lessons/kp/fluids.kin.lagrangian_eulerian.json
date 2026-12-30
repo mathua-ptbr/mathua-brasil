@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Lagrangian description and particle paths",
+    "section": "Lagrangian description and particle paths",
+    "subgoals": [
+      "Write the Lagrangian position and velocity of a labelled particle",
+      "Integrate a linear velocity law to obtain a particle path",
+      "Distinguish the Lagrangian label X from the spatial coordinate x"
+    ]
+  },
+  {
+    "label": "Eulerian field and local acceleration",
+    "section": "Eulerian field and local acceleration",
+    "subgoals": [
+      "Evaluate an Eulerian velocity field at a specified spatial point",
+      "Identify whether a field is steady or unsteady from its explicit time dependence",
+      "Explain why fixed-location measurements sample different particles over time"
+    ]
+  },
+  {
+    "label": "Lagrangian-to-Eulerian map and inverse",
+    "section": "Lagrangian-to-Eulerian map and inverse",
+    "subgoals": [
+      "Invert a Lagrangian map to recover the Eulerian velocity",
+      "Check the Jacobian condition for an invertible material map",
+      "Compare particle velocity from labels with velocity at fixed space"
+    ]
+  }
+]

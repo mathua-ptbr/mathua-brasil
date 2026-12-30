@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Veronese monomial map and ambient dimension",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define the degree d Veronese map using all monomials of degree d",
+      "Compute the target projective dimension from the monomial count",
+      "Verify scaling well-definedness of the map"
+    ]
+  },
+  {
+    "label": "Closed embedding and linearization of degree d equations",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Recover projective coordinates from Veronese coordinates on charts",
+      "Show degree d hypersurfaces become hyperplane sections",
+      "Explain why the image has dimension n and degree d raised to n"
+    ]
+  },
+  {
+    "label": "Degree two conic and missing-monomial counterexample",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Verify the conic relation xz equals y squared for the degree two Veronese map",
+      "Count three points of the conic over F_2",
+      "Show how omitting the monomial st makes a degree two map noninjective"
+    ]
+  }
+]

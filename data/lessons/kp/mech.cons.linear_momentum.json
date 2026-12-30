@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Impulse-momentum theorem and average impact force",
+    "section": "Impulse-momentum theorem and average impact force",
+    "subgoals": [
+      "Compute impulse J = m(v_2 - v_1) with signed velocities during acceleration or rebound",
+      "Calculate average impact force F_avg = Delta p / Delta t from momentum change and contact duration",
+      "Find final velocity after a known constant force acts for a given duration"
+    ]
+  },
+  {
+    "label": "Momentum conservation in isolated recoils",
+    "section": "Momentum conservation in isolated recoils",
+    "subgoals": [
+      "Solve two-body recoil speed v_1 = -(m_2/m_1)v_2 for initially stationary systems",
+      "Compute total vector momentum of a multi-particle system before and after internal separation",
+      "Apply component-by-component momentum conservation in two-dimensional explosions"
+    ]
+  },
+  {
+    "label": "Variable force-time profiles and vector rebounds",
+    "section": "Variable force-time profiles and vector rebounds",
+    "subgoals": [
+      "Integrate a triangular or polynomial force pulse F(t) to determine delivered impulse",
+      "Compare impulse delivered during a dead-stop capture versus a full elastic rebound",
+      "Verify SI equivalence between kg m/s and N s in impulse calculations"
+    ]
+  }
+]

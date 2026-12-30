@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Ising spin Hamiltonian and ground-state exchange energy",
+    "section": "Ising spin Hamiltonian and ground-state exchange energy",
+    "subgoals": [
+      "Evaluate H = -J sum_{<ij>} s_i s_j - h sum_i s_i for nearest-neighbor spin configurations",
+      "Compute energy cost Delta E = 2 z J + 2 h to flip a single spin in an aligned lattice",
+      "Distinguish ferromagnetic (J > 0) from antiferromagnetic (J < 0) ground states"
+    ]
+  },
+  {
+    "label": "Mean-field critical temperature T_c = z J / k_B",
+    "section": "Mean-field critical temperature T_c = z J / k_B",
+    "subgoals": [
+      "Solve the self-consistency equation m = tanh(beta(z J m + h)) graphically and analytically",
+      "Compute the mean-field critical temperature T_c = z J / k_B from coordination number z and coupling J",
+      "Compare T_c across 1D chain (z=2), 2D square (z=4) and 3D cubic (z=6) lattices"
+    ]
+  },
+  {
+    "label": "Curie-Weiss paramagnetic susceptibility and order parameter",
+    "section": "Curie-Weiss paramagnetic susceptibility and order parameter",
+    "subgoals": [
+      "Evaluate the Curie-Weiss susceptibility chi = C / (T - T_c) for T > T_c",
+      "Compute spontaneous magnetization scaling m approx sqrt(3 (1 - T / T_c)) just below T_c",
+      "Identify mean-field critical exponents beta = 1/2 and gamma = 1"
+    ]
+  }
+]

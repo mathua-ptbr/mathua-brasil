@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Syntax, free variables and substitution",
+    "section": "Syntax, free variables and substitution",
+    "subgoals": [
+      "Parse a lambda term respecting left associativity of application and right extent of abstraction",
+      "Compute the set of free variables and identify bound occurrences under each lambda",
+      "Perform capture-avoiding substitution with alpha-renaming when a bound variable would capture a free variable"
+    ]
+  },
+  {
+    "label": "Church numerals, booleans and recursion",
+    "section": "Church numerals, booleans and recursion",
+    "subgoals": [
+      "Reduce a Church numeral application to f repeated n times on an argument x",
+      "Compute addition, multiplication and exponentiation of Church numerals by beta reduction",
+      "Encode booleans and pairs and use the fixed-point combinator Y to define a recursive function"
+    ]
+  },
+  {
+    "label": "Fixed points, recursion and undecidable equivalence",
+    "section": "Fixed points, recursion and undecidable equivalence",
+    "subgoals": [
+      "Verify the beta reduction Y F to beta F (Y F) for the fixed-point combinator",
+      "Count syntax tree nodes and substitution sizes for lambda terms",
+      "Explain why normalization of closed terms and equivalence of terms are undecidable via the halting reduction"
+    ]
+  }
+]

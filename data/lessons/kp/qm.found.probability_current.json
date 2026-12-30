@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Quantum continuity equation",
+    "section": "Quantum continuity equation",
+    "subgoals": [
+      "Apply dP/dt = J(a) - J(b) to compute the rate of probability accumulation inside a finite spatial interval",
+      "Use dJ/dx = 0 in stationary states to equate probability current across potential boundaries",
+      "Check dimensional units of 1D probability current (s^-1) and 3D probability current density (m^-2 s^-1)"
+    ]
+  },
+  {
+    "label": "Probability current for plane waves and superpositions",
+    "section": "Probability current for plane waves and superpositions",
+    "subgoals": [
+      "Compute J = (hbar k / m) |A|^2 for a single traveling plane wave A e^(ikx)",
+      "Calculate net probability current J = (hbar k / m)(|A|^2 - |B|^2) for counter-propagating plane waves",
+      "Compute reflection coefficient R = |J_refl| / J_inc from incident and reflected wave amplitudes"
+    ]
+  },
+  {
+    "label": "Phase gradients and standing-wave zero current",
+    "section": "Phase gradients and standing-wave zero current",
+    "subgoals": [
+      "Evaluate J = (rho / m) dS/dx from polar wavefunction amplitude R(x) and phase S(x)/hbar",
+      "Verify that any real-valued wavefunction or pure standing wave carries zero probability current",
+      "Compute nonzero tunneling current from complex combinations of decaying and growing evanescent waves"
+    ]
+  }
+]

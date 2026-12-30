@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Supermodularity and marginal contributions",
+    "section": "Supermodularity and marginal contributions",
+    "subgoals": [
+      "Check the supermodularity inequality for a marginal contribution",
+      "Compute marginal contributions in a quadratic convex game",
+      "Explain increasing returns in convex games"
+    ]
+  },
+  {
+    "label": "Shapley value of a convex quadratic game",
+    "section": "Shapley value of a convex quadratic game",
+    "subgoals": [
+      "Compute the Shapley value in a convex quadratic game",
+      "Verify efficiency by summing Shapley values",
+      "Explain why the Shapley value is core-stable in convex games"
+    ]
+  },
+  {
+    "label": "Coalition surplus in the core",
+    "section": "Coalition surplus in the core",
+    "subgoals": [
+      "Compute coalition surplus under the Shapley allocation",
+      "Verify the core constraint for a subset coalition",
+      "Interpret the quadratic surplus formula bk(n-k)"
+    ]
+  }
+]

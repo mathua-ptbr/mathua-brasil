@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Critical BEC transition temperature T_c and density scaling",
+    "section": "Critical BEC transition temperature T_c and density scaling",
+    "subgoals": [
+      "Evaluate T_c = (2 pi hbar^2 / (m k_B)) (n / zeta(3/2))^(2/3) from n lambda_T^3 = 2.612",
+      "Scale critical temperature T_c proportional to n^(2/3) / m across density or mass changes",
+      "Compare T_c to the Fermi temperature T_F at identical density and mass"
+    ]
+  },
+  {
+    "label": "Condensate fraction N_0 / N below T_c",
+    "section": "Condensate fraction N_0 / N below T_c",
+    "subgoals": [
+      "Calculate condensate fraction N_0 / N = 1 - (T / T_c)^(3/2) for 0 <= T <= T_c",
+      "Compute thermal excited fraction N_exc / N = (T / T_c)^(3/2) below T_c",
+      "Find the temperature T required to reach a target condensate fraction"
+    ]
+  },
+  {
+    "label": "Excited-state thermal depletion and pressure below T_c",
+    "section": "Excited-state thermal depletion and pressure below T_c",
+    "subgoals": [
+      "Show that ground-state bosons contribute zero momentum and zero pressure",
+      "Scale ideal Bose gas pressure P proportional to T^(5/2) independent of volume below T_c",
+      "Scale internal energy U proportional to V T^(5/2) and heat capacity C_V proportional to T^(3/2) below T_c"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Entropy production in thermal conduction",
+    "section": "Entropy production in thermal conduction",
+    "subgoals": [
+      "Compute entropy generation S_gen = Q(1/T_C - 1/T_H) for finite-Delta-T heat transfer",
+      "Calculate steady-state entropy production rate S_dot_gen = Q_dot(1/T_C - 1/T_H)",
+      "Verify that S_gen vanishes only as T_H - T_C approaches zero"
+    ]
+  },
+  {
+    "label": "Gouy-Stodola lost work theorem",
+    "section": "Gouy-Stodola lost work theorem",
+    "subgoals": [
+      "Apply W_lost = T_0 S_gen to quantify work opportunity destroyed by irreversibility",
+      "Identify the ambient environment temperature T_0 in exergy accounting",
+      "Compare actual work against maximum reversible work W_rev = W_actual + W_lost"
+    ]
+  },
+  {
+    "label": "Available work and exergy of a finite body",
+    "section": "Available work and exergy of a finite body",
+    "subgoals": [
+      "Compute maximum work W_max = C[(T_1 - T_0) - T_0 ln(T_1 / T_0)] from cooling a body to T_0",
+      "Verify that W_max is positive whether T_1 > T_0 or T_1 < T_0",
+      "Evaluate exergy destruction when a hot body cools directly in an ambient bath"
+    ]
+  }
+]

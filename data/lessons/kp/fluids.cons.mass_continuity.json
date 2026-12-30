@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Continuity in one-dimensional steady flow",
+    "section": "Continuity in one-dimensional steady flow",
+    "subgoals": [
+      "Apply A1 v1 = A2 v2 to a contracting or expanding pipe",
+      "Compute outlet speed from diameter ratio and inlet speed",
+      "State the steady uniform-profile assumptions behind the one-dimensional relation"
+    ]
+  },
+  {
+    "label": "Continuity equation in differential form",
+    "section": "Continuity equation in differential form",
+    "subgoals": [
+      "Write the differential continuity equation for compressible and incompressible flow",
+      "Compute the divergence of a three-dimensional velocity field",
+      "Interpret positive divergence as volumetric expansion rate"
+    ]
+  },
+  {
+    "label": "Unsteady continuity and density change",
+    "section": "Unsteady continuity and density change",
+    "subgoals": [
+      "Apply integral mass conservation to a well-mixed tank of fixed volume",
+      "Compute the rate of density change from inlet and outlet mass flow rates",
+      "Explain the uniform density and rigid volume assumptions"
+    ]
+  }
+]

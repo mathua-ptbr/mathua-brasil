@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Van der Waals critical constants T_c, P_c and v_c",
+    "section": "Van der Waals critical constants T_c, P_c and v_c",
+    "subgoals": [
+      "Find the critical inflection point from (dP/dv)_T = 0 and (d^2 P/dv^2)_T = 0",
+      "Compute v_c = 3b, T_c = 8a/(27Rb) and P_c = a/(27b^2) from van der Waals parameters",
+      "Invert measured critical constants to estimate molecular parameters a and b"
+    ]
+  },
+  {
+    "label": "Critical compressibility factor and law of corresponding states",
+    "section": "Critical compressibility factor and law of corresponding states",
+    "subgoals": [
+      "Evaluate the universal van der Waals critical ratio Z_c = P_c v_c / (R T_c) = 3/8",
+      "Cast the equation of state into reduced variables P_r = P/P_c, v_r = v/v_c, T_r = T/T_c",
+      "Compare thermodynamic states of different real gases at matching reduced coordinates"
+    ]
+  },
+  {
+    "label": "Spinodal instability and Maxwell equal-area construction",
+    "section": "Spinodal instability and Maxwell equal-area construction",
+    "subgoals": [
+      "Identify the mechanically unstable spinodal region where (dP/dv)_T > 0",
+      "Apply the Maxwell equal-area rule int_{v_L}^{v_V} (P(v) - P_coex) dv = 0 to locate coexistence",
+      "Distinguish metastable superheated liquid and supercooled vapor from unstable spinodal states"
+    ]
+  }
+]

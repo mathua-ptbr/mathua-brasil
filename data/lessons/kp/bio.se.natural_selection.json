@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Haploid selection dynamics",
+    "section": "Haploid selection dynamics",
+    "subgoals": [
+      "Derive p'=p w1/(p w1+(1-p)w2) for haploid viability selection",
+      "Compute Delta p and show its sign follows w1-w2",
+      "Explain why selection reaches fixation at the boundary"
+    ]
+  },
+  {
+    "label": "Diploid overdominance and equilibrium",
+    "section": "Diploid overdominance and equilibrium",
+    "subgoals": [
+      "Write mean fitness for overdominance fitnesses 1-s, 1, 1-t",
+      "Solve Delta p=0 for the equilibrium p*=t/(s+t)",
+      "Explain why overdominance produces a stable polymorphism"
+    ]
+  },
+  {
+    "label": "Mean fitness under selection",
+    "section": "Mean fitness under selection",
+    "subgoals": [
+      "Evaluate mean fitness p^2(1-s)+2p(1-p)+(1-p)^2(1-t)",
+      "Check mean fitness increases toward a stable equilibrium",
+      "Relate mean fitness to the normalization of post-selection frequencies"
+    ]
+  }
+]

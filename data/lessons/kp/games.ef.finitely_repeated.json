@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Stage payoffs over a finite horizon",
+    "section": "Stage payoffs over a finite horizon",
+    "subgoals": [
+      "Sum stage payoffs across a finite number of repetitions",
+      "Compute total payoff when the stage payoff is constant",
+      "Explain how history-dependent strategies enlarge the strategy space"
+    ]
+  },
+  {
+    "label": "Unraveling and backward induction",
+    "section": "Unraveling and backward induction",
+    "subgoals": [
+      "Explain unraveling from the final period backward",
+      "Compute the unique subgame-perfect payoff of a finitely repeated game",
+      "Identify why cooperation fails when the horizon is finite and known"
+    ]
+  },
+  {
+    "label": "Last-period deviation incentives",
+    "section": "Last-period deviation incentives",
+    "subgoals": [
+      "Compute the last-period deviation gain",
+      "Compare immediate temptation with cooperation payoff",
+      "Connect last-period incentives to backward unraveling"
+    ]
+  }
+]

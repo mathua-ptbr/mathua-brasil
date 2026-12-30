@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Electric displacement and permittivity in linear dielectrics",
+    "section": "Electric displacement and permittivity in linear dielectrics",
+    "subgoals": [
+      "Relate electric displacement D, electric field E and dielectric constant kappa",
+      "Convert between susceptibility chi_e, relative permittivity kappa and absolute permittivity epsilon",
+      "Verify SI units of C/m^2 for D and V/m for E"
+    ]
+  },
+  {
+    "label": "Polarization and electric susceptibility",
+    "section": "Polarization and electric susceptibility",
+    "subgoals": [
+      "Compute polarization P from susceptibility chi_e and macroscopic field E",
+      "Express the bound-to-free surface charge ratio as (kappa - 1)/kappa",
+      "Check the vacuum limit kappa = 1 where polarization vanishes"
+    ]
+  },
+  {
+    "label": "Free-charge Gauss law in a dielectric-filled capacitor",
+    "section": "Free-charge Gauss law in a dielectric-filled capacitor",
+    "subgoals": [
+      "Apply Gauss's law for D using only enclosed free charge",
+      "Determine field reduction and plate voltage inside a dielectric-filled capacitor",
+      "Identify when symmetry allows D to be found directly from free charge alone"
+    ]
+  }
+]

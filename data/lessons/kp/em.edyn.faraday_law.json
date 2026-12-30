@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Magnetic flux through an oriented coil",
+    "section": "Magnetic flux through an oriented coil",
+    "subgoals": [
+      "Compute magnetic flux Phi_B = B A cos(theta) for an oriented planar loop",
+      "Multiply single-turn flux by turn count N to obtain flux linkage",
+      "Verify SI units of webers from teslas times square meters"
+    ]
+  },
+  {
+    "label": "Induced EMF from a time-varying magnetic field",
+    "section": "Induced EMF from a time-varying magnetic field",
+    "subgoals": [
+      "Evaluate induced EMF magnitude |E| = N A |dB/dt| cos(theta) for a ramping field",
+      "Determine induced current direction using Faraday's minus sign and the right-hand rule",
+      "Distinguish large static flux from nonzero time rate of change of flux"
+    ]
+  },
+  {
+    "label": "Induced non-conservative electric field around a changing solenoid",
+    "section": "Induced non-conservative electric field around a changing solenoid",
+    "subgoals": [
+      "Compute azimuthal induced E inside (r/2)|dB/dt| and outside (R^2/(2r))|dB/dt| a changing solenoid",
+      "Verify that induced electric field is nonzero outside a solenoid where B vanishes",
+      "Connect nonzero loop circulation of E to the failure of scalar electrostatic potential"
+    ]
+  }
+]

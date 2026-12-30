@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Scheme definition by affine open covers",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define an affine scheme and a general scheme",
+      "Describe morphisms as morphisms of locally ringed spaces",
+      "State the covering condition by affine open subschemes"
+    ]
+  },
+  {
+    "label": "Affine equivalence and gluing projective line",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Use global sections to invert Spec on affine schemes",
+      "Glue affine charts into the projective line via reciprocal coordinates",
+      "Identify closed points of affine space over an algebraically closed field"
+    ]
+  },
+  {
+    "label": "Rational point count and non-affineness of P1",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Count F_q points of A^2 and P^1",
+      "Use inclusion-exclusion over the two charts",
+      "Show P^1 is not affine from its global sections"
+    ]
+  }
+]

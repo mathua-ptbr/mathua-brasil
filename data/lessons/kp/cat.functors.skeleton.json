@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Skeletons and isomorphism classes",
+    "section": "Skeletons and isomorphism classes",
+    "subgoals": [
+      "State the definition and hypotheses in skeletons and isomorphism classes",
+      "Compute the finite count or construction in skeletons and isomorphism classes",
+      "Test a boundary case or counterexample for skeletons and isomorphism classes"
+    ]
+  },
+  {
+    "label": "Skeletons of groupoids",
+    "section": "Skeletons of groupoids",
+    "subgoals": [
+      "State the definition and hypotheses in skeletons of groupoids",
+      "Compute the finite count or construction in skeletons of groupoids",
+      "Test a boundary case or counterexample for skeletons of groupoids"
+    ]
+  },
+  {
+    "label": "Skeletons of thin categories",
+    "section": "Skeletons of thin categories",
+    "subgoals": [
+      "State the definition and hypotheses in skeletons of thin categories",
+      "Compute the finite count or construction in skeletons of thin categories",
+      "Test a boundary case or counterexample for skeletons of thin categories"
+    ]
+  }
+]

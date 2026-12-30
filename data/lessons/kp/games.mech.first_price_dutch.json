@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Bid shading with uniform values",
+    "section": "Bid shading with uniform values",
+    "subgoals": [
+      "Compute a symmetric first-price bid for uniform values",
+      "Explain why equilibrium bids shade below value",
+      "Analyze how bid shading changes with the number of bidders"
+    ]
+  },
+  {
+    "label": "Winner surplus in a first-price auction",
+    "section": "Winner surplus in a first-price auction",
+    "subgoals": [
+      "Compute first-price winner surplus",
+      "Explain the trade-off between winning probability and surplus",
+      "Distinguish first-price payments from second-price payments"
+    ]
+  },
+  {
+    "label": "Dutch auction price path",
+    "section": "Dutch auction price path",
+    "subgoals": [
+      "Compute the Dutch auction clock price at a given time",
+      "Interpret the stopping decision as a bid choice",
+      "Explain strategic equivalence of Dutch and first-price sealed-bid auctions"
+    ]
+  }
+]

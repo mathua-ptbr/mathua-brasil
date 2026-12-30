@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Operator-bounded perturbations and relative bounds",
+    "section": "Operator-bounded perturbations and relative bounds",
+    "subgoals": [
+      "Identify the relative bound constants (a, b) in ||B psi|| <= a ||A psi|| + b ||psi||",
+      "Distinguish infinitesimally A-bounded perturbations (a_0 = 0) from perturbations with a_0 >= 1",
+      "Check the domain inclusion D(A) subset D(B) before applying relative boundedness"
+    ]
+  },
+  {
+    "label": "The Kato-Rellich theorem and Neumann series resolvent",
+    "section": "The Kato-Rellich theorem and Neumann series resolvent",
+    "subgoals": [
+      "Compute the threshold parameter mu > b/(1-a) making ||B(A +/- i mu)^(-1)|| < 1",
+      "Compute the Kato-Rellich lower spectral bound -b/(1-a) for a perturbed positive Hamiltonian",
+      "Verify why the boundary case a = 1 fails on B = -A or the critical 1/r^2 potential"
+    ]
+  },
+  {
+    "label": "Application to Coulomb and L^2 + L^infinity potentials",
+    "section": "Application to Coulomb and L^2 + L^infinity potentials",
+    "subgoals": [
+      "Split a singular potential into L^2 and L^infinity pieces to establish infinitesimal (-Delta)-boundedness",
+      "Verify domain preservation D(-Delta + V) = H^2(R^3) for Kato-class atomic potentials",
+      "Compare critical inverse-square coupling thresholds against Hardy's inequality"
+    ]
+  }
+]

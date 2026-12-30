@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Isobaric expansion and compression work",
+    "section": "Isobaric expansion and compression work",
+    "subgoals": [
+      "Calculate boundary work W = P(V_2 - V_1) for constant-pressure processes",
+      "Assign positive work to expansion and negative work to compression",
+      "Verify that isochoric processes perform zero mechanical boundary work"
+    ]
+  },
+  {
+    "label": "Linear path work on a P-V indicator diagram",
+    "section": "Linear path work on a P-V indicator diagram",
+    "subgoals": [
+      "Evaluate the work integral W = int P dV as the signed area under a curve",
+      "Compute trapezoidal work W = (1/2)(P_1 + P_2)(V_2 - V_1) along straight paths",
+      "Demonstrate path dependence by comparing two routes connecting the same endpoints"
+    ]
+  },
+  {
+    "label": "Cyclic net work from closed indicator loops",
+    "section": "Cyclic net work from closed indicator loops",
+    "subgoals": [
+      "Compute net work per cycle as the enclosed area of a closed P-V loop",
+      "Determine the sign of net cyclic work from clockwise versus counterclockwise orientation",
+      "Evaluate rectangular and triangular indicator cycles in joules"
+    ]
+  }
+]

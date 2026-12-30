@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Schwartz space and tempered distributions",
+    "section": "Schwartz space and tempered distributions",
+    "subgoals": [
+      "Define Schwartz space by all weighted derivative seminorms",
+      "State the continuity estimate for a tempered distribution",
+      "Identify examples of tempered distributions including delta and polynomials"
+    ]
+  },
+  {
+    "label": "Operations on tempered distributions",
+    "section": "Operations on tempered distributions",
+    "subgoals": [
+      "Differentiate a tempered distribution by transferring derivatives",
+      "Multiply a tempered distribution by a polynomial",
+      "Explain why multiplication by general smooth functions may not preserve temperateness"
+    ]
+  },
+  {
+    "label": "Order of a tempered distribution",
+    "section": "Order of a tempered distribution",
+    "subgoals": [
+      "Define the order of a tempered distribution",
+      "Compute scaling degrees of delta derivatives",
+      "Bound the order of a sum by the maximum of the summand orders"
+    ]
+  }
+]

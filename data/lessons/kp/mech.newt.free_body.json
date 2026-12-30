@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Weight decomposition on an inclined plane",
+    "section": "Weight decomposition on an inclined plane",
+    "subgoals": [
+      "Resolve weight into ramp-parallel mg sin theta and ramp-normal mg cos theta components",
+      "Compute normal force and acceleration of a block on a frictionless incline with applied tension",
+      "Verify ramp decomposition formulas against the theta = 0 and theta = 90 degree limits"
+    ]
+  },
+  {
+    "label": "Angled pulling forces and modified normal force",
+    "section": "Angled pulling forces and modified normal force",
+    "subgoals": [
+      "Compute modified normal force N = mg minus or plus F sin phi for an angled pull or push",
+      "Calculate horizontal acceleration from F cos phi divided by mass on a smooth floor",
+      "Check the lift-off threshold where F sin phi exceeds mg"
+    ]
+  },
+  {
+    "label": "Multi-force vector decomposition in two dimensions",
+    "section": "Multi-force vector decomposition in two dimensions",
+    "subgoals": [
+      "Project multiple angled forces onto Cartesian axes to find net force components",
+      "Solve symmetric or asymmetric cable tension systems supporting a hanging mass",
+      "Determine acceleration components from summed 2D forces on an isolated free body"
+    ]
+  }
+]

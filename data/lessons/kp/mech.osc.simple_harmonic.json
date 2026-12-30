@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Sinusoidal trajectory and phase kinematics",
+    "section": "Sinusoidal trajectory and phase kinematics",
+    "subgoals": [
+      "Compute angular frequency omega = sqrt(k/m), period T and frequency f for a spring oscillator",
+      "Calculate maximum speed omega A and maximum acceleration omega^2 A from amplitude and omega",
+      "Find amplitude A = sqrt(x_0^2 + (v_0/omega)^2) from initial position and initial velocity"
+    ]
+  },
+  {
+    "label": "Energy exchange and phase-space ellipses",
+    "section": "Energy exchange and phase-space ellipses",
+    "subgoals": [
+      "Compute total mechanical energy E = 1/2 k A^2 and split kinetic versus potential energy at x",
+      "Evaluate oscillator speed v = omega sqrt(A^2 - x^2) at an intermediate displacement",
+      "Determine the displacement where kinetic energy equals a specified fraction of total energy"
+    ]
+  },
+  {
+    "label": "Pendula and compound harmonic systems",
+    "section": "Pendula and compound harmonic systems",
+    "subgoals": [
+      "Compute small-angle angular frequency and period of a simple pendulum sqrt(g/l)",
+      "Compute angular frequency sqrt(mgd/I) of a physical pendulum using the parallel-axis theorem",
+      "Verify that adding a constant gravity load shifts a vertical spring's equilibrium without changing omega"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Leslie matrix construction",
+    "section": "Leslie matrix construction",
+    "subgoals": [
+      "Build a two-stage Leslie matrix from fecundities and survival",
+      "Project an age vector one step by matrix multiplication",
+      "Verify that survival entries lie in [0,1] and fecundities are nonnegative"
+    ]
+  },
+  {
+    "label": "Eigenvalues and asymptotic growth",
+    "section": "Eigenvalues and asymptotic growth",
+    "subgoals": [
+      "Derive the characteristic equation of a two-stage Leslie matrix",
+      "Solve the quadratic for the dominant eigenvalue",
+      "Explain why the dominant eigenvalue determines long-run growth"
+    ]
+  },
+  {
+    "label": "Stable age distribution",
+    "section": "Stable age distribution",
+    "subgoals": [
+      "Solve Lv=lambda v for the eigenvector of a two-stage matrix",
+      "Normalize the eigenvector to obtain age-class fractions",
+      "Show how survival and the dominant eigenvalue set the older stage share"
+    ]
+  }
+]

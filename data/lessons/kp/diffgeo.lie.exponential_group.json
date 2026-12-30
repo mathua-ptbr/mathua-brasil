@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Exponential map of a Lie group using one-parameter subgroups, matrix exponential and non-surjectivity",
+      "Identify the ambient space, dimension and edge conditions in one-parameter subgroups, matrix exponential and non-surjectivity",
+      "Distinguish the intrinsic notion in Exponential map of a Lie group from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Exponential map of a Lie group with every hypothesis on one-parameter subgroups, matrix exponential and non-surjectivity",
+      "Reconstruct the proof step for one-parameter subgroups, matrix exponential and non-surjectivity in Exponential map of a Lie group",
+      "Locate where each hypothesis on one-parameter subgroups, matrix exponential and non-surjectivity is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Exponential map of a Lie group step by step",
+      "Test a limiting case or counterexample for one-parameter subgroups, matrix exponential and non-surjectivity",
+      "Correct the misconception about one-parameter subgroups, matrix exponential and non-surjectivity with explicit conditions"
+    ]
+  }
+]

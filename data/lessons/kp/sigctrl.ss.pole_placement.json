@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Scalar proportional state feedback gain",
+    "section": "Scalar proportional state feedback gain",
+    "subgoals": [
+      "Solve k=(p-a)/b to place a scalar pole at -p",
+      "Compute closed-loop pole from a = -1, b and k",
+      "Check that nonzero input gain is required for placement"
+    ]
+  },
+  {
+    "label": "Companion form coordinate matching",
+    "section": "Companion form coordinate matching",
+    "subgoals": [
+      "Match desired polynomial coefficients to companion feedback gains",
+      "Compute k1 as p1 p2 minus a0",
+      "Compute k2 as p1 plus p2 minus a1"
+    ]
+  },
+  {
+    "label": "Ackermann formula and placement limits",
+    "section": "Ackermann formula and placement limits",
+    "subgoals": [
+      "Write Ackermann formula with controllability matrix inverse",
+      "Explain why uncontrollable pairs prevent arbitrary placement",
+      "Discuss gain magnitude cost of placing poles far left"
+    ]
+  }
+]

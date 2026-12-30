@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Butterworth attenuation and order",
+    "section": "Butterworth attenuation and order",
+    "subgoals": [
+      "Evaluate 10 log10(1 + r^(2N)) for a stated order and frequency ratio",
+      "Check the 3 dB attenuation at the cutoff frequency",
+      "Explain how filter order changes stopband slope"
+    ]
+  },
+  {
+    "label": "Chebyshev passband ripple parameter",
+    "section": "Chebyshev passband ripple parameter",
+    "subgoals": [
+      "Convert passband ripple in dB to epsilon",
+      "Use the squared magnitude relation 10^(R/10) minus one",
+      "Contrast Chebyshev ripple with maximally flat Butterworth response"
+    ]
+  },
+  {
+    "label": "Bilinear prewarping",
+    "section": "Bilinear prewarping",
+    "subgoals": [
+      "Apply fa = (fs/pi) tan(pi fd/fs) to a stated cutoff ratio",
+      "Compute the quarter-sample-rate tangent value of one",
+      "Explain why bilinear mapping compresses frequency toward Nyquist"
+    ]
+  }
+]

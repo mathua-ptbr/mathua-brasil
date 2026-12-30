@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Path independence and curl test",
+    "section": "Path independence and curl test",
+    "subgoals": [
+      "Compute conservative work W = U(r_1) - U(r_2) from endpoints independent of path shape",
+      "Test whether a 2D force field is conservative by evaluating partial F_y/partial x minus partial F_x/partial y",
+      "Distinguish conservative fields from nonconservative dissipative forces around closed loops"
+    ]
+  },
+  {
+    "label": "Gravitational and elastic potential energies",
+    "section": "Gravitational and elastic potential energies",
+    "subgoals": [
+      "Calculate gravitational potential energy change Delta U_g = mg Delta y relative to a chosen datum",
+      "Calculate elastic potential energy stored in a stretched or compressed Hookean spring",
+      "Verify invariance of physical work and force under shifting potential energy by an additive constant"
+    ]
+  },
+  {
+    "label": "Recovering force from a potential energy gradient",
+    "section": "Recovering force from a potential energy gradient",
+    "subgoals": [
+      "Differentiate a 1D or 2D potential energy function U with a minus sign to obtain force components",
+      "Determine force direction as pointing strictly toward decreasing potential energy",
+      "Integrate a 1D conservative force F(x) to construct its potential energy function U(x)"
+    ]
+  }
+]

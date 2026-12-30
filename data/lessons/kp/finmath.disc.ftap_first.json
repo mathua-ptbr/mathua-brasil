@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions of arbitrage and state prices",
+    "section": "First Fundamental Theorem of Asset Pricing: definition and assumptions",
+    "subgoals": [
+      "Define an arbitrage as a self-financing portfolio with zero cost and nonnegative payoffs with a strict gain",
+      "Define strictly positive state prices and their pricing relation to traded asset payoffs",
+      "Write the risk-free rate and risk-neutral probability implied by state prices"
+    ]
+  },
+  {
+    "label": "Separating-hyperplane derivation",
+    "section": "First Fundamental Theorem of Asset Pricing: derivation and core formulas",
+    "subgoals": [
+      "Show that positive state prices rule out arbitrage by summing positive payoff terms",
+      "Explain how separation of attainable payoff-cost pairs produces a positive state-price vector under no arbitrage",
+      "Relate state-price pricing to discounted risk-neutral expectation pricing"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "First Fundamental Theorem of Asset Pricing: worked example and boundary cases",
+    "subgoals": [
+      "Compute implied risk-free rate and a security price from two positive state prices",
+      "Verify consistency between state-price pricing and risk-neutral expectation pricing",
+      "Show how a negative state price creates an arbitrage claim with nonnegative payoffs"
+    ]
+  }
+]

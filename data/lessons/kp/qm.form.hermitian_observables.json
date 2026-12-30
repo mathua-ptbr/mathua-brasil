@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Hermiticity, real eigenvalues and orthogonal eigenstates",
+    "section": "Hermiticity, real eigenvalues and orthogonal eigenstates",
+    "subgoals": [
+      "Verify Hermiticity A = A^dagger for complex matrices and check real diagonal and conjugate off-diagonal entries",
+      "Compute real eigenvalues and orthonormal eigenvectors of 2x2 and 3x3 Hermitian observables",
+      "Symmetrize non-commuting operator products into Hermitian combinations (1/2)(AB + BA)"
+    ]
+  },
+  {
+    "label": "Spectral decomposition and measurement statistics",
+    "section": "Spectral decomposition and measurement statistics",
+    "subgoals": [
+      "Compute outcome probabilities P(a_n) = |<a_n|psi>|^2 from normalized eigenvectors of a Hermitian observable",
+      "Evaluate expectation value <A> = <psi|A|psi> and standard deviation sqrt(<A^2> - <A>^2)",
+      "Reconstruct a Hermitian matrix from its eigenvalues and orthogonal eigenprojectors sum a_n |a_n><a_n|"
+    ]
+  },
+  {
+    "label": "Post-measurement projection and repeated measurements",
+    "section": "Post-measurement projection and repeated measurements",
+    "subgoals": [
+      "Compute the normalized post-measurement state P_n|psi> / sqrt(<psi|P_n|psi>) for degenerate or nondegenerate outcomes",
+      "Calculate conditional probabilities in sequential measurements of two different observables",
+      "Verify zero variance delta A = 0 when a state lies inside a single eigenspace of A"
+    ]
+  }
+]

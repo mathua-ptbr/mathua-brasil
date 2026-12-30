@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Coherent system structure functions",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define component states and monotone structure function with boundary conditions",
+      "Write series and parallel structure functions and minimal path and cut set definitions",
+      "Write series, parallel and series-parallel reliability formulas under independence"
+    ]
+  },
+  {
+    "label": "Independence derivation for combined systems",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Derive series reliability as the product of component reliabilities",
+      "Derive parallel reliability as one minus the product of failure probabilities",
+      "Derive series-parallel reliability block by block and check minimal cut sets"
+    ]
+  },
+  {
+    "label": "System reliability calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute series reliability for three independent components in percent",
+      "Compute parallel reliability for three independent components in percent",
+      "Evaluate a two-branch series-parallel system from branch reliabilities"
+    ]
+  }
+]

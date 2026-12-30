@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Uniform field flux through a tilted surface",
+    "section": "Uniform field flux through a tilted surface",
+    "subgoals": [
+      "Identify the angle between an electric field vector and the surface normal",
+      "Compute electric flux through a flat area using E A cos(theta)",
+      "Distinguish zero-flux grazing orientation from maximal normal orientation"
+    ]
+  },
+  {
+    "label": "Enclosed charge and total Gaussian flux",
+    "section": "Enclosed charge and total Gaussian flux",
+    "subgoals": [
+      "Sum signed charges strictly inside a closed Gaussian surface",
+      "Compute total outward electric flux from Q_enc / epsilon_0",
+      "Exclude external charges from the net closed-surface flux"
+    ]
+  },
+  {
+    "label": "Symmetric fields from spherical and planar shells",
+    "section": "Symmetric fields from spherical and planar shells",
+    "subgoals": [
+      "Select a Gaussian sphere, cylinder or pillbox matching source symmetry",
+      "Evaluate the interior and exterior electric fields of a uniform charge distribution",
+      "Verify SI units and boundary continuity across the charge surface"
+    ]
+  }
+]

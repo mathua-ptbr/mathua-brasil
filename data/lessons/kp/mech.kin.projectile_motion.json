@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Independent horizontal and vertical components",
+    "section": "Independent horizontal and vertical components",
+    "subgoals": [
+      "Decompose initial launch velocity into horizontal and vertical components",
+      "Compute projectile coordinates x(t) and y(t) at a specified flight time",
+      "Evaluate velocity components and speed at any instant including the apex"
+    ]
+  },
+  {
+    "label": "Flight time, apex height and horizontal range",
+    "section": "Flight time, apex height and horizontal range",
+    "subgoals": [
+      "Calculate time to apex and maximum height from vertical launch velocity and g",
+      "Compute total flight time and level-ground range from launch parameters",
+      "Solve for landing distance from an elevated horizontal or angled launch"
+    ]
+  },
+  {
+    "label": "Parabolic trajectory equation",
+    "section": "Parabolic trajectory equation",
+    "subgoals": [
+      "Eliminate time to determine vertical height y at a given horizontal distance x",
+      "Verify whether a projectile clears an obstacle at a specified horizontal position",
+      "Relate complementary launch angles to identical level-ground ranges"
+    ]
+  }
+]

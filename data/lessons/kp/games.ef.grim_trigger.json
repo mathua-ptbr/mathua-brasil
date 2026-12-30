@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Patience threshold for grim trigger",
+    "section": "Patience threshold for grim trigger",
+    "subgoals": [
+      "Derive the grim-trigger patience threshold",
+      "Check whether a given discount factor sustains cooperation",
+      "Interpret the roles of deviation gain and punishment severity"
+    ]
+  },
+  {
+    "label": "Value of deviating then serving punishment",
+    "section": "Value of deviating then serving punishment",
+    "subgoals": [
+      "Compute the present value of deviating once",
+      "Evaluate continuation punishment streams",
+      "Connect deviation value to the sustainability inequality"
+    ]
+  },
+  {
+    "label": "Net gain from deviating and punishment severity",
+    "section": "Net gain from deviating and punishment severity",
+    "subgoals": [
+      "Compute the net gain from a one-period deviation",
+      "Relate punishment severity to incentive compatibility",
+      "Determine the sign of the deviation gain from given payoffs"
+    ]
+  }
+]

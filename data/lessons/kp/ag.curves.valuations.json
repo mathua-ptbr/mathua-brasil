@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Discrete valuation, zeros and poles",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define the vanishing order of a rational function at a smooth point",
+      "Classify zeros, poles and units by the sign of the valuation",
+      "State the valuation inequality for sums"
+    ]
+  },
+  {
+    "label": "Valuation product additivity and degree-zero theorem",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Prove the set of nonzero valuations is finite",
+      "Show total zero order equals total pole order via a degree map",
+      "Match closed points with discrete valuations of k(C)"
+    ]
+  },
+  {
+    "label": "Rational function on P1 and cancellation counterexample",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Compute orders of t^2 over t minus 1 at zero, one and infinity",
+      "Verify the sum of orders equals zero",
+      "Exhibit cancellation where the sum has strictly larger valuation than the minimum"
+    ]
+  }
+]

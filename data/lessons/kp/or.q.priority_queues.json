@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Priority class parameters and c-mu rule",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define class arrival rates, service rates, waiting costs and stability condition",
+      "Write the c-mu priority index and state decreasing-index ordering",
+      "Write the residual service time W0 and highest-priority waiting formula"
+    ]
+  },
+  {
+    "label": "Priority ordering and waiting derivation",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Derive the c-mu interchange condition for adjacent classes",
+      "Explain why only higher-priority utilization delays a class",
+      "Distinguish nonpreemptive waiting from preemptive priority behavior"
+    ]
+  },
+  {
+    "label": "Priority queue numerical calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compare two classes by c-mu index difference",
+      "Compute residual waiting time W0 from two exponential classes in minutes",
+      "Calculate highest-priority mean wait from W0 and class-one utilization"
+    ]
+  }
+]

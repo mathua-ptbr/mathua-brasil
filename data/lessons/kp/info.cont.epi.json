@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Entropy power and Gaussian extremality",
+    "section": "Entropy power and Gaussian extremality",
+    "subgoals": [
+      "State the definition and hypotheses for Entropy power and Gaussian extremality",
+      "Work through the derivation or bound in Entropy power and Gaussian extremality",
+      "Apply Entropy power and Gaussian extremality to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Statement and proof sketch of the EPI",
+    "section": "Statement and proof sketch of the EPI",
+    "subgoals": [
+      "State the definition and hypotheses for Statement and proof sketch of the EPI",
+      "Work through the derivation or bound in Statement and proof sketch of the EPI",
+      "Apply Statement and proof sketch of the EPI to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Applications to additive noise channels",
+    "section": "Applications to additive noise channels",
+    "subgoals": [
+      "State the definition and hypotheses for Applications to additive noise channels",
+      "Work through the derivation or bound in Applications to additive noise channels",
+      "Apply Applications to additive noise channels to a concrete finite instance"
+    ]
+  }
+]

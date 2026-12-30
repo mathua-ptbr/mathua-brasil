@@ -1,0 +1,29 @@
+[
+  {
+    "label": "WKB local wavelength and amplitude scaling",
+    "section": "WKB local wavelength and amplitude scaling",
+    "subgoals": [
+      "Compute local classical momentum p(x) = sqrt(2m(E - V(x))) and probability amplitude ratio |psi(x_1)/psi(x_2)|^2 = p(x_2)/p(x_1)",
+      "Check WKB validity criterion hbar |p'(x)| / p(x)^2 << 1 across a smooth potential profile",
+      "Verify that WKB local probability density reproduces classical dwell-time density 1/v(x)"
+    ]
+  },
+  {
+    "label": "Bohr-Sommerfeld WKB quantization with Maslov phases",
+    "section": "Bohr-Sommerfeld WKB quantization with Maslov phases",
+    "subgoals": [
+      "Select the correct Maslov offset (n + 1/2, n + 3/4 or n + 1) from the number of smooth turning points versus hard walls",
+      "Compute WKB bound-state energy scaling E_n proportional to (n + offset)^(2k/(k+2)) for power-law wells V(x) = c|x|^k",
+      "Evaluate the WKB action integral explicitly for harmonic, linear-V and bouncing-ball gravitational wells"
+    ]
+  },
+  {
+    "label": "WKB tunneling through smooth barriers (Gamow factor)",
+    "section": "WKB tunneling through smooth barriers (Gamow factor)",
+    "subgoals": [
+      "Evaluate the Gamow barrier integral gamma = integral of sqrt(2m(V(x) - E))/hbar dx between classical turning points",
+      "Compute WKB transmission T = exp(-2 gamma) for triangular (Fowler-Nordheim field emission) and parabolic barriers",
+      "Determine tunneling probability ratios when barrier height, field strength or particle mass changes"
+    ]
+  }
+]

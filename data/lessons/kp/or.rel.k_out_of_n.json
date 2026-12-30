@@ -1,0 +1,29 @@
+[
+  {
+    "label": "k-out-of-n definitions and binomial reliability",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define k-out-of-n systems, series limit k=n and parallel limit k=1",
+      "Write the binomial tail reliability formula for identical independent components",
+      "Define majority threshold and failure tolerance n-k"
+    ]
+  },
+  {
+    "label": "Combinatorial derivation and expectation",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Derive binomial reliability by summing disjoint exactly-i working events",
+      "Verify series and parallel boundary cases of the binomial tail",
+      "Derive expected working count by linearity of expectation and explain when identical p is needed"
+    ]
+  },
+  {
+    "label": "k-out-of-n reliability calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute reliability of a 2-out-of-3 system with component probability p",
+      "Calculate expected working components from n and p",
+      "Determine failure tolerance for a majority system"
+    ]
+  }
+]

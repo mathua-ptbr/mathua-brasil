@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Multiple decrement probability under constant forces",
+    "section": "Multiple decrement probability under constant forces",
+    "subgoals": [
+      "Convert associated single decrements to constant forces $\\mu_i=-\\ln(1-q'_i)$",
+      "Compute total survival $e^{-(\\mu_d+\\mu_w)}$ and multiple-decrement death probability",
+      "Explain why the multiple-decrement probability is below the associated probability for death"
+    ]
+  },
+  {
+    "label": "Associated single decrement from multiple decrements",
+    "section": "Associated single decrement from multiple decrements",
+    "subgoals": [
+      "Recover $q'_d=1-p^{q_d/q}$ from a multiple-decrement table",
+      "Evaluate the associated probability for a stated pair of cause probabilities",
+      "Verify that the associated probability increases when other decrements are removed"
+    ]
+  },
+  {
+    "label": "One-year term insurance net premium in multiple decrement model",
+    "section": "One-year term insurance net premium in multiple decrement model",
+    "subgoals": [
+      "Use the multiple-decrement death probability in a one-year term premium",
+      "Compare a premium based on $q_d^{(\\tau)}$ with one based on $q'_d$",
+      "Check that the term premium discounts the multiple-decrement claim probability by $v$"
+    ]
+  }
+]

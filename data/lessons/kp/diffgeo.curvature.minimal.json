@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Minimal submanifolds and mean curvature using zero mean curvature and the first variation of area",
+      "Identify the ambient space, dimension and edge conditions in zero mean curvature and the first variation of area",
+      "Distinguish the intrinsic notion in Minimal submanifolds and mean curvature from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Minimal submanifolds and mean curvature with every hypothesis on zero mean curvature and the first variation of area",
+      "Reconstruct the proof step for zero mean curvature and the first variation of area in Minimal submanifolds and mean curvature",
+      "Locate where each hypothesis on zero mean curvature and the first variation of area is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Minimal submanifolds and mean curvature step by step",
+      "Test a limiting case or counterexample for zero mean curvature and the first variation of area",
+      "Correct the misconception about zero mean curvature and the first variation of area with explicit conditions"
+    ]
+  }
+]

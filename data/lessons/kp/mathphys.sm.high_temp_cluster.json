@@ -1,0 +1,29 @@
+[
+  {
+    "label": "High-temperature graphical expansion of the Ising model",
+    "section": "High-temperature graphical expansion of the Ising model",
+    "subgoals": [
+      "Expand the zero-field Ising partition function in powers of t = tanh(beta J) over Eulerian subgraphs",
+      "Compute finite-graph spin correlations <sigma_u sigma_v> by counting odd-degree {u, v} subgraphs",
+      "Track vertex monomer factors tanh(beta h) when extending the graphical expansion to nonzero field"
+    ]
+  },
+  {
+    "label": "Polymer models and Ursell functions",
+    "section": "Polymer models and Ursell functions",
+    "subgoals": [
+      "Compute Ursell functions phi^T for small connected and disconnected polymer incompatibility graphs",
+      "Expand ln Xi_Lambda to low orders in polymer weights and verify cancellation of disconnected terms",
+      "Apply the Penrose tree-graph inequality to bound |phi^T| by the number of spanning trees"
+    ]
+  },
+  {
+    "label": "Kotecky-Preiss convergence criterion and exponential decay",
+    "section": "Kotecky-Preiss convergence criterion and exponential decay",
+    "subgoals": [
+      "Compute the Kotecky-Preiss convergence radius |w| <= 1 / ((2d+1)e) for lattice polymer models",
+      "Estimate the high-temperature inverse correlation length (mass gap) from t = tanh(beta J)",
+      "Explain why negative-fugacity singularities limit the radius of convergence of cluster expansions"
+    ]
+  }
+]

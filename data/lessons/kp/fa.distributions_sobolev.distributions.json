@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and regular distributions",
+    "section": "Definition and regular distributions",
+    "subgoals": [
+      "State the continuity estimate defining a distribution",
+      "Evaluate delta combinations on polynomial test functions",
+      "Prove that a locally integrable function defines a distribution"
+    ]
+  },
+  {
+    "label": "Order, multi-index derivatives and support",
+    "section": "Order, multi-index derivatives and support",
+    "subgoals": [
+      "Define the order of a distribution and of a multi-index derivative of delta",
+      "Compute total order from a multi-index in R^n",
+      "Determine the support of a finite combination of delta distributions"
+    ]
+  },
+  {
+    "label": "Operations on distributions",
+    "section": "Operations on distributions",
+    "subgoals": [
+      "Differentiate a distribution by transferring the derivative to the test function",
+      "Apply the product rule for smooth multipliers",
+      "Explain why a product of two delta distributions is undefined"
+    ]
+  }
+]

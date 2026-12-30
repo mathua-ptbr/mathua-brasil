@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Photon momentum and Compton wavelength",
+    "section": "Photon momentum and Compton wavelength",
+    "subgoals": [
+      "Compute photon momentum p = E/c = h/lambda and radiation pressure force from absorbed or reflected beams",
+      "Evaluate the Compton wavelength h/(mc) for electrons, protons or other target particles",
+      "Convert between photon wavelength in picometers and X-ray energy in keV"
+    ]
+  },
+  {
+    "label": "Compton wavelength shift formula",
+    "section": "Compton wavelength shift formula",
+    "subgoals": [
+      "Compute Compton wavelength shift delta lambda = lambda_C (1 - cos theta) and scattered wavelength lambda'",
+      "Determine scattering angle theta from measured initial and final X-ray wavelengths",
+      "Calculate the maximum backscattering shift 2 lambda_C at theta = 180 degrees"
+    ]
+  },
+  {
+    "label": "Scattered photon energy and electron recoil",
+    "section": "Scattered photon energy and electron recoil",
+    "subgoals": [
+      "Compute scattered photon energy E' = E / [1 + (E/(m_e c^2))(1 - cos theta)]",
+      "Calculate electron recoil kinetic energy K_e = E - E' and the Compton edge energy at theta = 180 degrees",
+      "Determine fractional energy loss (E - E')/E across X-ray and gamma-ray regimes"
+    ]
+  }
+]

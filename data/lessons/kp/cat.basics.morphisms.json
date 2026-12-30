@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Monomorphisms and left cancellation",
+    "section": "Monomorphisms and left cancellation",
+    "subgoals": [
+      "Define the objects and morphisms involved in monomorphisms and left cancellation",
+      "Apply the stated property in monomorphisms and left cancellation to a finite configuration",
+      "Check a boundary case or counterexample for monomorphisms and left cancellation"
+    ]
+  },
+  {
+    "label": "Epimorphisms and right cancellation",
+    "section": "Epimorphisms and right cancellation",
+    "subgoals": [
+      "Define the objects and morphisms involved in epimorphisms and right cancellation",
+      "Apply the stated property in epimorphisms and right cancellation to a finite configuration",
+      "Check a boundary case or counterexample for epimorphisms and right cancellation"
+    ]
+  },
+  {
+    "label": "Monomorphisms and epimorphisms in finite sets",
+    "section": "Monomorphisms and epimorphisms in finite sets",
+    "subgoals": [
+      "Define the objects and morphisms involved in monomorphisms and epimorphisms in finite sets",
+      "Apply the stated property in monomorphisms and epimorphisms in finite sets to a finite configuration",
+      "Check a boundary case or counterexample for monomorphisms and epimorphisms in finite sets"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions of intensity and survival",
+    "section": "Reduced-form intensity models and credit default swaps: definition and assumptions",
+    "subgoals": [
+      "Define the default time, hazard rate and conditional default probability over a small interval",
+      "Write the survival probability and default density for constant and time-varying intensity",
+      "State the CDS premium and protection legs and the recovery rate parameter domain"
+    ]
+  },
+  {
+    "label": "Survival and CDS spread derivation",
+    "section": "Reduced-form intensity models and credit default swaps: derivation and core formulas",
+    "subgoals": [
+      "Solve the survival ODE to derive exponential survival for constant intensity",
+      "Equate premium and protection legs to derive the approximate par spread lambda times one minus recovery",
+      "Integrate discounted expected loss over the horizon to derive the closed-form expected loss present value"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Reduced-form intensity models and credit default swaps: worked example and boundary cases",
+    "subgoals": [
+      "Compute survival probability and approximate CDS spread from intensity and recovery",
+      "Compute expected present value of credit losses for given notional, rate, intensity and horizon",
+      "Show that linear default probability lambda t exceeds one while exact survival remains valid"
+    ]
+  }
+]

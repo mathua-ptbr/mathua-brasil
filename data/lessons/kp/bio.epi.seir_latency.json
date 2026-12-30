@@ -1,0 +1,29 @@
+[
+  {
+    "label": "SEIR model and latent class",
+    "section": "SEIR model and latent class",
+    "subgoals": [
+      "Write the SEIR equations and verify conservation of N",
+      "Interpret sigma and gamma as inverse mean latent and infectious times",
+      "Show that the threshold for disease growth at the disease-free state is still beta/gamma>1"
+    ]
+  },
+  {
+    "label": "Serial interval and latent survival",
+    "section": "Serial interval and latent survival",
+    "subgoals": [
+      "Compute the mean serial interval 1/sigma+1/gamma for independent exponential stages",
+      "Evaluate latent survival P(T_E>t)=exp(-sigma t)",
+      "Explain how latency stretches the time between successive generations"
+    ]
+  },
+  {
+    "label": "Transmission rate from R0",
+    "section": "Transmission rate from R0",
+    "subgoals": [
+      "Rearrange R0=beta/gamma to find beta from R0 and gamma",
+      "Explain why R0 is independent of sigma when exposed individuals do not transmit",
+      "Compare the SEIR early growth rate with the SIR growth rate at the same R0"
+    ]
+  }
+]

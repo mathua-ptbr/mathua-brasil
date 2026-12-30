@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Potential of point charges and superposition",
+    "section": "Potential of point charges and superposition",
+    "subgoals": [
+      "Compute scalar electric potential of a point charge with reference at infinity",
+      "Superpose signed point-charge potentials algebraically at a target point",
+      "Verify that potential vanishes where positive and negative q/r terms cancel"
+    ]
+  },
+  {
+    "label": "Work done moving a charge across a potential difference",
+    "section": "Work done moving a charge across a potential difference",
+    "subgoals": [
+      "Calculate external work q delta-V to move a charge between two potentials",
+      "Distinguish the sign of field work from external-agent work",
+      "Relate potential drop to kinetic energy gained by an unconstrained charge"
+    ]
+  },
+  {
+    "label": "Recovering the electric field from potential gradients",
+    "section": "Recovering the electric field from potential gradients",
+    "subgoals": [
+      "Differentiate a multivariable potential to obtain electric field components via E = -grad V",
+      "Determine uniform electric field magnitude from plate voltage and separation",
+      "Interpret field direction as pointing toward lower electric potential"
+    ]
+  }
+]

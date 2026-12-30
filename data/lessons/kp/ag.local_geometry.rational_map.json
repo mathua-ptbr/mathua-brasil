@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Rational maps and indeterminacy loci",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define a rational map using homogeneous polynomial representatives",
+      "Identify the indeterminacy locus where all coordinates vanish",
+      "Explain equality of rational maps on dense opens"
+    ]
+  },
+  {
+    "label": "Birational equivalence as function field isomorphism",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Construct the pullback injection from k(Y) into k(X)",
+      "Prove birational maps give field isomorphisms in both directions",
+      "Recover rational maps from field homomorphisms"
+    ]
+  },
+  {
+    "label": "Cusp birational parametrization and origin indeterminacy",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Parametrize the cusp by t maps to (t^2,t^3) and invert rationally by y over x",
+      "Show the map [x:y] is indeterminate at the origin",
+      "Distinguish birational equivalence from isomorphism at a singularity"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Low-temperature heat capacity power laws",
+    "section": "Low-temperature heat capacity power laws",
+    "subgoals": [
+      "Integrate C(T) = a T^3 or C(T) = gamma T + beta T^3 to find low-temperature entropy",
+      "Verify that S(T) = C(T)/3 for a pure cubic Debye solid near absolute zero",
+      "Show why a constant heat capacity down to T = 0 would violate the third law"
+    ]
+  },
+  {
+    "label": "Absolute entropy integration from absolute zero",
+    "section": "Absolute entropy integration from absolute zero",
+    "subgoals": [
+      "Assemble absolute molar entropy by summing heat-capacity integrals and latent heat jumps",
+      "Combine solid heating, fusion Delta H_fus / T_m and liquid heating contributions",
+      "Check that S(0) = 0 fixes the previously arbitrary additive constant in Clausius entropy"
+    ]
+  },
+  {
+    "label": "Residual entropy and unattainability of zero kelvin",
+    "section": "Residual entropy and unattainability of zero kelvin",
+    "subgoals": [
+      "Compute molar residual entropy S_0 = R ln g for a g-fold degenerate ground state",
+      "Apply Nernst's theorem Delta S(T -> 0) -> 0 to isothermal parameter changes",
+      "Explain why adiabatic demagnetization cannot reach T = 0 in finitely many steps"
+    ]
+  }
+]

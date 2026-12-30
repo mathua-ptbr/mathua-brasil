@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Characters and the Gelfand transform",
+    "section": "Characters and the Gelfand transform",
+    "subgoals": [
+      "Define a character and prove it is unital with norm one",
+      "Construct the Gelfand transform into continuous functions on the character space",
+      "Evaluate the Gelfand transform on C^n at coordinate characters"
+    ]
+  },
+  {
+    "label": "Gelfand transform norm and spectral radius",
+    "section": "Gelfand transform norm and spectral radius",
+    "subgoals": [
+      "Prove that character values lie in the spectrum",
+      "Use maximal ideals and Gelfand-Mazur to prove the norm formula",
+      "Compute the Gelfand transform norm from coordinate values"
+    ]
+  },
+  {
+    "label": "Radical and finite-dimensional examples",
+    "section": "Radical and finite-dimensional examples",
+    "subgoals": [
+      "Compute the radical of C[x]/(x^n)",
+      "Find all characters of a truncated polynomial algebra",
+      "Test why a noncommutative matrix algebra has no characters"
+    ]
+  }
+]

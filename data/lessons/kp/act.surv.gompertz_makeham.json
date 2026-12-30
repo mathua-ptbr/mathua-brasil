@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Gompertz force of mortality B c to the x",
+    "section": "Gompertz force of mortality B c to the x",
+    "subgoals": [
+      "Evaluate $Bc^x$ for a Gompertz force at a given age",
+      "Use two hazards to recover $c$ and $B$ from a Gompertz fit",
+      "Distinguish the growth factor $c$ from its logarithm $\\ln c$"
+    ]
+  },
+  {
+    "label": "Makeham force with constant background A",
+    "section": "Makeham force with constant background A",
+    "subgoals": [
+      "Fit the Makeham parameters from three equally spaced hazards",
+      "Compute a Makeham force as $A+Bc^x$",
+      "Explain how $A$ shifts log mortality without changing its slope"
+    ]
+  },
+  {
+    "label": "Gompertz survival over an age interval",
+    "section": "Gompertz survival over an age interval",
+    "subgoals": [
+      "Integrate $Bc^y$ over an age interval to get cumulative hazard",
+      "Evaluate interval survival for Gompertz and Makeham laws",
+      "Check the $A=0$ reduction from Makeham to Gompertz"
+    ]
+  }
+]

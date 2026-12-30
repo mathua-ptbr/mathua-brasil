@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Radial wavefunctions and Laguerre polynomials",
+    "section": "Radial wavefunctions and Laguerre polynomials",
+    "subgoals": [
+      "Locate finite positive radial zeros of 2s, 3s and 3p hydrogenic radial wavefunctions R_nl(r)",
+      "Compute nuclear probability density |psi_n00(0)|^2 = Z^3 / (pi n^3 a_0^3) for s-orbitals",
+      "Compute exact shell probability P(r <= R) for the 1s ground state via integration of P_10(r)"
+    ]
+  },
+  {
+    "label": "Counting radial, angular and total nodes",
+    "section": "Counting radial, angular and total nodes",
+    "subgoals": [
+      "Compute radial node count n - l - 1, angular node count l and total node count n - 1 from spectroscopic labels (3p, 4d, 5f)",
+      "Identify nodeless circular orbitals (l = n - 1) and calculate their most probable radius n^2 a_0 / Z",
+      "Deduce quantum numbers (n, l) from observed radial and angular nodal surfaces"
+    ]
+  },
+  {
+    "label": "Expectation values of r and orbital size",
+    "section": "Expectation values of $r$ and orbital size",
+    "subgoals": [
+      "Evaluate mean radius <r>_nl = (a_0 / (2Z))[3n^2 - l(l + 1)] and <1/r>_nl = Z / (n^2 a_0)",
+      "Compare <r> across different l subshells within the same principal shell n",
+      "Distinguish most probable radius r_mp from expectation value <r> for 1s and circular orbitals"
+    ]
+  }
+]

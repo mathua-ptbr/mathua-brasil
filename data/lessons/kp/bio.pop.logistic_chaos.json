@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Discrete logistic map and period doubling",
+    "section": "Discrete logistic map and period doubling",
+    "subgoals": [
+      "Find the fixed points of the logistic map and the multiplier 2-r",
+      "Identify the parameter value where the nonzero fixed point loses stability",
+      "Describe the period-doubling cascade and its accumulation point"
+    ]
+  },
+  {
+    "label": "Fixed points and two-cycles",
+    "section": "Fixed points and two-cycles",
+    "subgoals": [
+      "Solve f(x)=x to obtain the two fixed points",
+      "Derive the period-two condition by factoring f(f(x))-x",
+      "Show that a real two-cycle appears exactly at r=3"
+    ]
+  },
+  {
+    "label": "Chaos and sensitive dependence",
+    "section": "Chaos and sensitive dependence",
+    "subgoals": [
+      "Define the Lyapunov exponent and explain why a positive value means sensitive dependence",
+      "Evaluate one or two iterates and show sensitivity to rounding",
+      "State the conjugacy of r=4 to the tent map"
+    ]
+  }
+]

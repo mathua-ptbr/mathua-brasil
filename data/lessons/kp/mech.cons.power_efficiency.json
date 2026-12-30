@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Average power and energy over time",
+    "section": "Average power and energy over time",
+    "subgoals": [
+      "Compute average power P_avg = W / Delta t from mechanical work and elapsed duration",
+      "Calculate final speed of a body accelerated from rest by constant power over time t",
+      "Convert between energy in joules, power in watts and duration in seconds"
+    ]
+  },
+  {
+    "label": "Instantaneous power as force times velocity",
+    "section": "Instantaneous power as force times velocity",
+    "subgoals": [
+      "Evaluate instantaneous power P = F dot v for steady lifting, towing or hill climbing",
+      "Calculate cubic power scaling P = c v^3 for steady cruising against quadratic drag",
+      "Determine required traction force F = P / v at a specified operating speed"
+    ]
+  },
+  {
+    "label": "Mechanical efficiency and parasitic losses",
+    "section": "Mechanical efficiency and parasitic losses",
+    "subgoals": [
+      "Compute input power P_in = P_out / eta or output power from efficiency ratio eta",
+      "Calculate dissipated loss power P_loss = P_in - P_out across a mechanical drive",
+      "Verify that physical efficiency always satisfies 0 <= eta <= 1"
+    ]
+  }
+]

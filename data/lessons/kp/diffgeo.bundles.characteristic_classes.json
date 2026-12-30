@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Characteristic classes introduction using natural cohomology classes, degree rules and Whitney sum",
+      "Identify the ambient space, dimension and edge conditions in natural cohomology classes, degree rules and Whitney sum",
+      "Distinguish the intrinsic notion in Characteristic classes introduction from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Characteristic classes introduction with every hypothesis on natural cohomology classes, degree rules and Whitney sum",
+      "Reconstruct the proof step for natural cohomology classes, degree rules and Whitney sum in Characteristic classes introduction",
+      "Locate where each hypothesis on natural cohomology classes, degree rules and Whitney sum is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Characteristic classes introduction step by step",
+      "Test a limiting case or counterexample for natural cohomology classes, degree rules and Whitney sum",
+      "Correct the misconception about natural cohomology classes, degree rules and Whitney sum with explicit conditions"
+    ]
+  }
+]

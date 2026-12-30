@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Semidirect product and the ten Poincare generators",
+    "section": "Semidirect product and the ten Poincare generators",
+    "subgoals": [
+      "Compose Poincare group elements (a_1, Lambda_1)(a_2, Lambda_2) = (a_1 + Lambda_1 a_2, Lambda_1 Lambda_2)",
+      "Compute structure constants and commutators [M_{mu nu}, P_rho] of the ten-dimensional Poincare algebra",
+      "Verify that translations form an abelian normal subgroup of the Poincare group"
+    ]
+  },
+  {
+    "label": "Pauli-Lubanski pseudovector and the two Casimir operators",
+    "section": "Pauli-Lubanski pseudovector and the two Casimir operators",
+    "subgoals": [
+      "Compute components of the Pauli-Lubanski vector W^mu in rest and boosted frames",
+      "Verify the orthogonality identity W_mu P^mu = 0 and commutation [W_mu, P_nu] = 0",
+      "Confirm that C_1 = P^2 and C_2 = W^2 commute with all ten Poincare generators"
+    ]
+  },
+  {
+    "label": "Mass and spin from Casimir eigenvalues",
+    "section": "Mass and spin from Casimir eigenvalues",
+    "subgoals": [
+      "Compute C_1 = m^2 and C_2 = -m^2 s(s+1) for massive particles of given mass and spin",
+      "Extract spin s from the ratio -C_2 / C_1 = s(s+1)",
+      "Explain why both Casimirs vanish for massless helicity representations where W^mu = lambda P^mu"
+    ]
+  }
+]

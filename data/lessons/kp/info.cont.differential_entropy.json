@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and scaling of differential entropy",
+    "section": "Definition and scaling of differential entropy",
+    "subgoals": [
+      "State the definition and hypotheses for Definition and scaling of differential entropy",
+      "Work through the derivation or bound in Definition and scaling of differential entropy",
+      "Apply Definition and scaling of differential entropy to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Differential entropy of standard families",
+    "section": "Differential entropy of standard families",
+    "subgoals": [
+      "State the definition and hypotheses for Differential entropy of standard families",
+      "Work through the derivation or bound in Differential entropy of standard families",
+      "Apply Differential entropy of standard families to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Discrete approximation and relative entropy",
+    "section": "Discrete approximation and relative entropy",
+    "subgoals": [
+      "State the definition and hypotheses for Discrete approximation and relative entropy",
+      "Work through the derivation or bound in Discrete approximation and relative entropy",
+      "Apply Discrete approximation and relative entropy to a concrete finite instance"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Level sets, isotropy subgroups and dimension count",
+    "section": "Level sets, isotropy subgroups and dimension count",
+    "subgoals": [
+      "Compute the Marsden-Weinstein reduced dimension dim M - dim G - dim G_nu",
+      "Determine the coadjoint isotropy dimension dim G_nu for abelian and non-abelian symmetry groups",
+      "Distinguish regular level-set reduction from singular reduction at non-regular momentum values"
+    ]
+  },
+  {
+    "label": "Kernel of the restricted two-form",
+    "section": "Kernel of the restricted two-form",
+    "subgoals": [
+      "Compute the dimension of the null distribution ker(i* omega) on a momentum level set",
+      "Verify that tangent spaces to G_nu-orbits coincide with the radical of i* omega",
+      "Confirm that the reduced symplectic form satisfies pi* omega_nu = i* omega"
+    ]
+  },
+  {
+    "label": "Reduced Hamiltonian dynamics",
+    "section": "Reduced Hamiltonian dynamics",
+    "subgoals": [
+      "Construct the reduced radial effective potential after SO(3) or SO(2) reduction",
+      "Compute the reduced dimension of C^n // S^1 = CP^(n-1) and multi-particle central-force phase spaces",
+      "Identify orbifold singularities arising from non-free stabilizer actions on a regular level set"
+    ]
+  }
+]

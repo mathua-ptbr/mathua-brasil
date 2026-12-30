@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Smooth partitions of unity using locally finite supports and convex gluing",
+      "Identify the ambient space, dimension and edge conditions in locally finite supports and convex gluing",
+      "Distinguish the intrinsic notion in Smooth partitions of unity from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Smooth partitions of unity with every hypothesis on locally finite supports and convex gluing",
+      "Reconstruct the proof step for locally finite supports and convex gluing in Smooth partitions of unity",
+      "Locate where each hypothesis on locally finite supports and convex gluing is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Smooth partitions of unity step by step",
+      "Test a limiting case or counterexample for locally finite supports and convex gluing",
+      "Correct the misconception about locally finite supports and convex gluing with explicit conditions"
+    ]
+  }
+]

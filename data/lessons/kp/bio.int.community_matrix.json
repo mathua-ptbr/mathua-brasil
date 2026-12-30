@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Community Jacobian and linearization",
+    "section": "Community Jacobian and linearization",
+    "subgoals": [
+      "Construct the Jacobian matrix from partial derivatives at equilibrium",
+      "Compute trace and determinant from the matrix entries",
+      "State the meaning of negative diagonal entries as self-regulation"
+    ]
+  },
+  {
+    "label": "Trace and determinant stability criteria",
+    "section": "Trace and determinant stability criteria",
+    "subgoals": [
+      "Derive the two-by-two stability criteria T<0 and D>0",
+      "Show that ad>bc is required for the self-regulation sign pattern",
+      "Classify saddle, unstable and neutral cases from T and D"
+    ]
+  },
+  {
+    "label": "Eigenvalues and dominant decay rate",
+    "section": "Eigenvalues and dominant decay rate",
+    "subgoals": [
+      "Compute the two eigenvalues from trace and discriminant",
+      "Identify the dominant eigenvalue as the one with largest real part",
+      "Relate weak self-regulation and strong coupling to instability"
+    ]
+  }
+]

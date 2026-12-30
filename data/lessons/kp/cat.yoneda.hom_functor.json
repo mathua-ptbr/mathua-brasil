@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Covariant and contravariant hom functors",
+    "section": "Covariant and contravariant hom functors",
+    "subgoals": [
+      "State the definition and hypotheses in covariant and contravariant hom functors",
+      "Compute the finite count or construction in covariant and contravariant hom functors",
+      "Test a boundary case or counterexample for covariant and contravariant hom functors"
+    ]
+  },
+  {
+    "label": "Hom functor action on morphisms",
+    "section": "Hom functor action on morphisms",
+    "subgoals": [
+      "State the definition and hypotheses in hom functor action on morphisms",
+      "Compute the finite count or construction in hom functor action on morphisms",
+      "Test a boundary case or counterexample for hom functor action on morphisms"
+    ]
+  },
+  {
+    "label": "Hom functors on thin categories",
+    "section": "Hom functors on thin categories",
+    "subgoals": [
+      "State the definition and hypotheses in hom functors on thin categories",
+      "Compute the finite count or construction in hom functors on thin categories",
+      "Test a boundary case or counterexample for hom functors on thin categories"
+    ]
+  }
+]

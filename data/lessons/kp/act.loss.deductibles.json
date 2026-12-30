@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Expected payment with an ordinary deductible",
+    "section": "Expected payment with an ordinary deductible",
+    "subgoals": [
+      "Compute $\\mathrm{E}[(X-d)_+]=\\theta e^{-d/\\theta}$ for exponential severity",
+      "Multiply per-claim expected payment by expected claim count",
+      "Distinguish ordinary deductible payment from ground-up loss"
+    ]
+  },
+  {
+    "label": "Expected payment with a franchise deductible",
+    "section": "Expected payment with a franchise deductible",
+    "subgoals": [
+      "Derive and evaluate the franchise expectation $(d+\\theta)e^{-d/\\theta}$",
+      "Compare franchise and ordinary expected payments at the same $d$",
+      "Explain why franchise payment includes the full loss above $d$"
+    ]
+  },
+  {
+    "label": "Loss elimination ratio under exponential severity",
+    "section": "Loss elimination ratio under exponential severity",
+    "subgoals": [
+      "Compute the loss elimination ratio $1-e^{-d/\\theta}$",
+      "Interpret LER as proportion of expected loss eliminated",
+      "Identify why bounded or non-exponential severities require different LER formulas"
+    ]
+  }
+]

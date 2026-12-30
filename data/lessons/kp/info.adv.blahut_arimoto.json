@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Blahut-Arimoto iteration for channel capacity",
+    "section": "Blahut-Arimoto iteration for channel capacity",
+    "subgoals": [
+      "State the definition and hypotheses for Blahut-Arimoto iteration for channel capacity",
+      "Work through the derivation or bound in Blahut-Arimoto iteration for channel capacity",
+      "Apply Blahut-Arimoto iteration for channel capacity to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Alternating optimization and convergence",
+    "section": "Alternating optimization and convergence",
+    "subgoals": [
+      "State the definition and hypotheses for Alternating optimization and convergence",
+      "Work through the derivation or bound in Alternating optimization and convergence",
+      "Apply Alternating optimization and convergence to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Output update and auxiliary posterior",
+    "section": "Output update and auxiliary posterior",
+    "subgoals": [
+      "State the definition and hypotheses for Output update and auxiliary posterior",
+      "Work through the derivation or bound in Output update and auxiliary posterior",
+      "Apply Output update and auxiliary posterior to a concrete finite instance"
+    ]
+  }
+]

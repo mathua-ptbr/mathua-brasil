@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions of Girsanov density and measure",
+    "section": "Girsanov theorem and change of numeraire: definition and assumptions",
+    "subgoals": [
+      "Write the Radon-Nikodym density and the shifted Brownian motion under Girsanov's theorem",
+      "State the market price of risk for a stock with drift mu, volatility sigma and rate r",
+      "Identify the equivalence and integrability assumptions on the market price of risk process"
+    ]
+  },
+  {
+    "label": "Drift change derivation and numeraires",
+    "section": "Girsanov theorem and change of numeraire: derivation and core formulas",
+    "subgoals": [
+      "Substitute the shifted Brownian motion into the stock SDE and choose lambda to make the drift equal r",
+      "Explain why the discounted stock price is a martingale under the risk-neutral measure",
+      "Describe how changing numeraire to a bond or foreign currency alters drifts while preserving volatility"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Girsanov theorem and change of numeraire: worked example and boundary cases",
+    "subgoals": [
+      "Compute the market price of risk and a Radon-Nikodym density sample value",
+      "Compute risk-neutral expected stock price with a continuous dividend yield",
+      "Show that the physical measure with lambda equal to zero is not risk-neutral"
+    ]
+  }
+]

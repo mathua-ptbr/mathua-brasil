@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions of the Heston dynamics",
+    "section": "Stochastic volatility and the Heston model: definition and assumptions",
+    "subgoals": [
+      "Write the Heston stock and variance SDEs and define kappa, theta, xi and correlation rho",
+      "State the Feller condition and the domain positivity requirements for initial variance",
+      "Write the conditional expected variance and the instantaneous stock-variance covariance"
+    ]
+  },
+  {
+    "label": "CIR variance derivation and option PDE",
+    "section": "Stochastic volatility and the Heston model: derivation and core formulas",
+    "subgoals": [
+      "Derive the conditional expected variance by solving the linear mean ODE of the CIR process",
+      "Explain the Feller boundary condition from the variance diffusion near zero",
+      "Write the two-dimensional Heston pricing PDE and describe Fourier inversion from the characteristic function"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Stochastic volatility and the Heston model: worked example and boundary cases",
+    "subgoals": [
+      "Compute the expected variance and Feller ratio for a given Heston parameter set",
+      "Compute the instantaneous covariance between stock returns and variance changes",
+      "Check the deterministic-variance and zero-correlation boundary cases and explain the smile sign"
+    ]
+  }
+]

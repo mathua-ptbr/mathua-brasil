@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Best response to a belief about types",
+    "section": "Best response to a belief about types",
+    "subgoals": [
+      "Compute a Bayesian best-response threshold",
+      "Compare expected payoffs of two actions under a type belief",
+      "Interpret the threshold as a cutoff belief for choosing an action"
+    ]
+  },
+  {
+    "label": "Equilibrium payoff at an indifference belief",
+    "section": "Equilibrium payoff at an indifference belief",
+    "subgoals": [
+      "Evaluate expected payoff at an indifference belief",
+      "Check consistency between equilibrium mixing and beliefs",
+      "Compute the value of acting optimally under a type belief"
+    ]
+  },
+  {
+    "label": "Ex ante expected payoffs across types",
+    "section": "Ex ante expected payoffs across types",
+    "subgoals": [
+      "Compute ex ante expected payoff from type-contingent equilibrium payoffs",
+      "Weight interim payoffs by the type prior",
+      "Compare interim and ex ante welfare in a Bayesian game"
+    ]
+  }
+]

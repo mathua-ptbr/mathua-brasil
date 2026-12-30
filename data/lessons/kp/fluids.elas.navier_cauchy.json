@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Navier-Cauchy body force for a quadratic displacement field",
+    "section": "Navier-Cauchy body force for a quadratic displacement field",
+    "subgoals": [
+      "Write the elastodynamic Navier-Cauchy equation with Lame constants and density",
+      "Compute gradients and vector Laplacians of a polynomial displacement field",
+      "Find the body force needed for static Navier-Cauchy equilibrium"
+    ]
+  },
+  {
+    "label": "Static equilibrium for a mixed polynomial displacement",
+    "section": "Static equilibrium for a mixed polynomial displacement",
+    "subgoals": [
+      "Apply the Navier-Cauchy operator to a coupled bi-variable displacement field",
+      "Compute the required body force component for static equilibrium",
+      "Interpret the sign of a body force component"
+    ]
+  },
+  {
+    "label": "Uniaxial constrained stress from Navier-Cauchy",
+    "section": "Uniaxial constrained stress from Navier-Cauchy",
+    "subgoals": [
+      "Compute axial stress for uniaxial strain from lambda + 2 mu",
+      "Explain why constrained axial stress exceeds uniaxial stress",
+      "Identify lambda + 2 mu as the P-wave modulus"
+    ]
+  }
+]

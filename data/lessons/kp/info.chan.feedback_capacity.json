@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Feedback model and memoryless invariance",
+    "section": "Feedback model and memoryless invariance",
+    "subgoals": [
+      "State the definition and hypotheses for Feedback model and memoryless invariance",
+      "Work through the derivation or bound in Feedback model and memoryless invariance",
+      "Apply Feedback model and memoryless invariance to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Feedback cannot increase DMC capacity",
+    "section": "Feedback cannot increase DMC capacity",
+    "subgoals": [
+      "State the definition and hypotheses for Feedback cannot increase DMC capacity",
+      "Work through the derivation or bound in Feedback cannot increase DMC capacity",
+      "Apply Feedback cannot increase DMC capacity to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Feedback benefits in erasure channels",
+    "section": "Feedback benefits in erasure channels",
+    "subgoals": [
+      "State the definition and hypotheses for Feedback benefits in erasure channels",
+      "Work through the derivation or bound in Feedback benefits in erasure channels",
+      "Apply Feedback benefits in erasure channels to a concrete finite instance"
+    ]
+  }
+]

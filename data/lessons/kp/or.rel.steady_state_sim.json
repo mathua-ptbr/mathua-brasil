@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Warm-up bias and batch-means definitions",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define initial bias decay B rho^w and warm-up deletion horizon",
+      "Define batch means, batch count b and sample standard deviation sb",
+      "Write batch-means standard error and approximate 95 percent confidence half-width"
+    ]
+  },
+  {
+    "label": "Variance estimation and bias-decay derivation",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Derive Var of average of b independent batch means as sigma_b^2/b",
+      "Explain why batch size must exceed autocorrelation time for independence assumption",
+      "Explain geometric warm-up bias decay and why confidence intervals ignore bias"
+    ]
+  },
+  {
+    "label": "Steady-state output calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute batch-means standard error from sb and b",
+      "Compute 95 percent confidence half-width with factor 1.96",
+      "Calculate remaining warm-up bias after w periods from initial bias and decay factor"
+    ]
+  }
+]

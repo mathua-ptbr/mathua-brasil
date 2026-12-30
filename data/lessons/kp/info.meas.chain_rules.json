@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Block entropy chain rule",
+    "section": "Block entropy chain rule",
+    "subgoals": [
+      "State the definition and hypotheses for Block entropy chain rule",
+      "Work through the derivation or bound in Block entropy chain rule",
+      "Apply Block entropy chain rule to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Conditional chain rules for joint and conditional entropy",
+    "section": "Conditional chain rules for joint and conditional entropy",
+    "subgoals": [
+      "State the definition and hypotheses for Conditional chain rules for joint and conditional entropy",
+      "Work through the derivation or bound in Conditional chain rules for joint and conditional entropy",
+      "Apply Conditional chain rules for joint and conditional entropy to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Mutual information chain rule and block consequences",
+    "section": "Mutual information chain rule and block consequences",
+    "subgoals": [
+      "State the definition and hypotheses for Mutual information chain rule and block consequences",
+      "Work through the derivation or bound in Mutual information chain rule and block consequences",
+      "Apply Mutual information chain rule and block consequences to a concrete finite instance"
+    ]
+  }
+]

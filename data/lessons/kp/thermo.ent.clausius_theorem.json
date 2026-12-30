@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Clausius sum over cyclic heat transfers",
+    "section": "Clausius sum over cyclic heat transfers",
+    "subgoals": [
+      "Evaluate the discrete Clausius sum sum(Q_i / T_i) for multi-reservoir cycles",
+      "Identify reversible cycles (sum = 0), irreversible cycles (sum < 0) and impossible cycles (sum > 0)",
+      "Use signed heat transfers (positive into system, negative out) consistently"
+    ]
+  },
+  {
+    "label": "Reversible entropy change along an isotherm",
+    "section": "Reversible entropy change along an isotherm",
+    "subgoals": [
+      "Compute Delta S = Q_rev / T for isothermal heat transfer and phase transitions",
+      "Use latent heat Delta S = m L / T for melting or vaporization at constant pressure",
+      "Verify SI units J/K and sign of Delta S for heat absorption versus heat release"
+    ]
+  },
+  {
+    "label": "Entropy change of reservoirs and universe",
+    "section": "Entropy change of reservoirs and universe",
+    "subgoals": [
+      "Separate system entropy change Delta S_sys from surroundings entropy change Delta S_surr",
+      "Compute Delta S_univ = Delta S_sys + Delta S_surr >= 0 for finite processes",
+      "Construct a reversible auxiliary path to find Delta S_sys for an irreversible process"
+    ]
+  }
+]

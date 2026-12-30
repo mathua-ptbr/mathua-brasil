@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Rayleigh quotients and the ground-state variational bound",
+    "section": "Rayleigh quotients and the ground-state variational bound",
+    "subgoals": [
+      "Compute the Rayleigh quotient <psi, H psi> / ||psi||^2 for a trial vector or wavefunction",
+      "Verify that every trial Rayleigh quotient provides an upper bound on the ground-state eigenvalue",
+      "Optimize a parameterized variational trial family to tighten an energy upper bound"
+    ]
+  },
+  {
+    "label": "Min-max characterization of excited states",
+    "section": "Min-max characterization of excited states",
+    "subgoals": [
+      "Apply Rayleigh-Ritz diagonalization on an n-dimensional subspace to bound the first n eigenvalues",
+      "Compute the min-max threshold behavior when mu_n(H) reaches inf sigma_ess(H)",
+      "Explain variational collapse for operators unbounded below such as the Dirac Hamiltonian"
+    ]
+  },
+  {
+    "label": "Domain monotonicity and eigenvalue comparison",
+    "section": "Domain monotonicity and eigenvalue comparison",
+    "subgoals": [
+      "Compare eigenvalues of two Hamiltonians satisfying H_1 <= H_2 in the quadratic-form sense",
+      "Apply Dirichlet domain monotonicity to bound box eigenvalues on nested regions",
+      "Use operator interlacing after rank-one perturbations to count eigenvalues in an energy interval"
+    ]
+  }
+]

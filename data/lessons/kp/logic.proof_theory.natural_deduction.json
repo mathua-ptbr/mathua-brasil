@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Assumptions, open contexts and discharge",
+    "section": "Assumptions, open contexts and discharge",
+    "subgoals": [
+      "Identify open assumption leaves in a natural deduction tree and decide which rule discharges each leaf",
+      "Apply implication introduction and elimination while tracking the exact multiset of open assumptions",
+      "State the eigenvariable conditions for universal introduction and existential elimination"
+    ]
+  },
+  {
+    "label": "Normalization and the subformula property",
+    "section": "Normalization and the subformula property",
+    "subgoals": [
+      "Spot maximal formulas where an introduction is immediately followed by the matching elimination",
+      "Execute the beta reduction that substitutes a derivation for a discharged assumption",
+      "Prove termination by a lexicographic cut-rank and maximal-formula measure and infer the subformula property"
+    ]
+  },
+  {
+    "label": "Worked example and quantifier rules",
+    "section": "Worked example and quantifier rules",
+    "subgoals": [
+      "Construct a closed derivation of a boolean tautology by discharging assumptions in reverse order",
+      "Check a quantified derivation for capture and eigenvariable violations",
+      "Count leaves and internal nodes of a full binary proof tree from the tree identity"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Exchange symmetry and the spin-statistics theorem",
+    "section": "Exchange symmetry and the spin-statistics theorem",
+    "subgoals": [
+      "Classify elementary and composite particles (atoms, nuclei) as bosons or fermions from total spin and constituent count",
+      "Pair spatial symmetry (symmetric or antisymmetric) with two-electron singlet or triplet spin states",
+      "Verify symmetry eigenvalues +/- 1 under label-exchange operator P_12"
+    ]
+  },
+  {
+    "label": "Slater determinants and Pauli exclusion principle",
+    "section": "Slater determinants and Pauli exclusion principle",
+    "subgoals": [
+      "Compute ground-state and first-excited energies of N non-interacting bosons, unpolarized fermions or spin-polarized fermions in a 1D well or QHO",
+      "Construct normalized two-particle symmetric and antisymmetric wavefunctions and Slater determinants",
+      "Verify that duplicate rows in a Slater determinant force the N-fermion state to vanish identically"
+    ]
+  },
+  {
+    "label": "Many-body state counting and exchange interaction",
+    "section": "Many-body state counting and exchange interaction",
+    "subgoals": [
+      "Count many-body microstates g^N, C(N + g - 1, N) and C(g, N) for distinguishable particles, bosons and fermions",
+      "Compute mean squared separation shift +/- 2|<a|x|b>|^2 between identical bosons, fermions and distinguishable particles",
+      "Compare singlet versus triplet two-electron Coulomb energies using spatial exchange correlation"
+    ]
+  }
+]

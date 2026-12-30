@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Vector superposition and component equations",
+    "section": "Vector superposition and component equations",
+    "subgoals": [
+      "Sum multiple forces in 1D or 2D to compute net force and resulting acceleration vector",
+      "Calculate required mass or unknown force component from measured acceleration",
+      "Find total acceleration magnitude from orthogonal net force components"
+    ]
+  },
+  {
+    "label": "Integrating constant and time-dependent forces",
+    "section": "Integrating constant and time-dependent forces",
+    "subgoals": [
+      "Integrate a constant or polynomial force F(t) once to obtain velocity v(t)",
+      "Integrate velocity from a time-dependent force to find net displacement over [0, t]",
+      "Avoid constant-acceleration formulas when the applied force varies with time"
+    ]
+  },
+  {
+    "label": "Apparent weight and accelerating reference stages",
+    "section": "Apparent weight and accelerating reference stages",
+    "subgoals": [
+      "Compute normal scale reading N = m(g + a_y) in an accelerating elevator with signed a_y",
+      "Determine vertical acceleration from a given scale reading and true weight mg",
+      "Analyze the free-fall limit where apparent weight drops to zero"
+    ]
+  }
+]

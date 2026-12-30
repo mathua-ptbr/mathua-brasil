@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Wright-Fisher sampling model",
+    "section": "Wright-Fisher sampling model",
+    "subgoals": [
+      "Derive E[p']=p and Var(p')=p(1-p)/(2N) from binomial sampling",
+      "Explain why p=0 and p=1 are absorbing states",
+      "Describe how population size N controls the magnitude of drift"
+    ]
+  },
+  {
+    "label": "Neutral fixation probability",
+    "section": "Neutral fixation probability",
+    "subgoals": [
+      "Use the martingale property to prove u(p)=p",
+      "Compute fixation probability i/(2N) from copy count",
+      "Explain why a new neutral mutation has probability 1/(2N) of fixation"
+    ]
+  },
+  {
+    "label": "Heterozygosity decay and drift variance",
+    "section": "Heterozygosity decay and drift variance",
+    "subgoals": [
+      "Derive H_t=H0(1-1/(2N))^t by conditioning on coalescence or distinct parent copies",
+      "Compute heterozygosity after a specified number of generations",
+      "State the one-generation allele frequency variance p(1-p)/(2N)"
+    ]
+  }
+]

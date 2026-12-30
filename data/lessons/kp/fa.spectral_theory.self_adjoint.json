@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Self-adjointness and real spectrum",
+    "section": "Self-adjointness and real spectrum",
+    "subgoals": [
+      "Test self-adjointness using the inner product identity",
+      "Prove eigenvalues of a self-adjoint operator are real",
+      "Show eigenvectors for distinct eigenvalues are orthogonal"
+    ]
+  },
+  {
+    "label": "Quadratic forms and Rayleigh quotients",
+    "section": "Quadratic forms and Rayleigh quotients",
+    "subgoals": [
+      "Evaluate a quadratic form of a 2 by 2 symmetric matrix",
+      "Prove ||T|| equals the supremum of the quadratic form",
+      "Use polarization to recover the operator from its quadratic form"
+    ]
+  },
+  {
+    "label": "Spectral norm and the spectral theorem",
+    "section": "Spectral norm and the spectral theorem",
+    "subgoals": [
+      "State the spectral theorem for bounded self-adjoint operators",
+      "Compute the norm from spectral eigenvalues",
+      "Explain how the projection-valued measure represents T"
+    ]
+  }
+]

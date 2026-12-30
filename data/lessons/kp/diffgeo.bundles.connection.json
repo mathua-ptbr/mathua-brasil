@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Ehresmann connections on principal bundles using horizontal distributions, connection one-forms and gauge potentials",
+      "Identify the ambient space, dimension and edge conditions in horizontal distributions, connection one-forms and gauge potentials",
+      "Distinguish the intrinsic notion in Ehresmann connections on principal bundles from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Ehresmann connections on principal bundles with every hypothesis on horizontal distributions, connection one-forms and gauge potentials",
+      "Reconstruct the proof step for horizontal distributions, connection one-forms and gauge potentials in Ehresmann connections on principal bundles",
+      "Locate where each hypothesis on horizontal distributions, connection one-forms and gauge potentials is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Ehresmann connections on principal bundles step by step",
+      "Test a limiting case or counterexample for horizontal distributions, connection one-forms and gauge potentials",
+      "Correct the misconception about horizontal distributions, connection one-forms and gauge potentials with explicit conditions"
+    ]
+  }
+]

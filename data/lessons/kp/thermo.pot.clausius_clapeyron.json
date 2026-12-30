@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Coexistence slope dP/dT from latent heat and volume jump",
+    "section": "Coexistence slope dP/dT from latent heat and volume jump",
+    "subgoals": [
+      "Evaluate the exact Clapeyron slope dP/dT = L / (T Delta v) = Delta s / Delta v",
+      "Predict the sign of dP/dT for normal melting (Delta v > 0) versus anomalous ice melting (Delta v < 0)",
+      "Verify coherent SI units Pa/K from latent heat and molar or specific volume change"
+    ]
+  },
+  {
+    "label": "Integrated vapor pressure curve for ideal vapor",
+    "section": "Integrated vapor pressure curve for ideal vapor",
+    "subgoals": [
+      "Apply the Clausius-Clapeyron equation ln(P_2/P_1) = -(L_m/R)(1/T_2 - 1/T_1)",
+      "Calculate vapor pressure at a new temperature given one boiling point and latent heat",
+      "Determine molar enthalpy of vaporization from two measured (T, P) boiling points"
+    ]
+  },
+  {
+    "label": "Pressure shift of melting and boiling points",
+    "section": "Pressure shift of melting and boiling points",
+    "subgoals": [
+      "Estimate small melting-point shifts Delta T approx (T Delta v / L) Delta P under high pressure",
+      "Calculate boiling-point shifts with altitude or pressure cookers",
+      "Check validity of the constant-L and negligible-liquid-volume approximations"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Curvature two-form and the Bianchi identity",
+    "section": "Curvature two-form and the Bianchi identity",
+    "subgoals": [
+      "Compute non-abelian curvature two-form components F_{mu nu}^a = partial_mu A_nu^a - partial_nu A_mu^a + f^a_{bc} A_mu^b A_nu^c",
+      "Verify the non-abelian Bianchi identity d_A F = 0 and covariant current conservation D_nu J^nu = 0",
+      "Count independent field strength components (d(d-1)/2) * dim G in d dimensions"
+    ]
+  },
+  {
+    "label": "Yang-Mills action and scaling in dimension d",
+    "section": "Yang-Mills action and scaling in dimension d",
+    "subgoals": [
+      "Compute the Euclidean and Minkowski Yang-Mills action density (1/(4g^2)) F_{mu nu}^a F^{a mu nu}",
+      "Determine the dilation scaling exponent (4 - d) of S_YM in dimension d and apply Derrick's theorem",
+      "Verify conformal invariance of the Hodge star on two-forms exclusively in d = 4"
+    ]
+  },
+  {
+    "label": "Nonlinear Yang-Mills field equations and covariant current conservation",
+    "section": "Nonlinear Yang-Mills field equations and covariant current conservation",
+    "subgoals": [
+      "Derive the Yang-Mills equations d_A(*F) = 0 from the first variation of S_YM",
+      "Evaluate cubic and quartic gluon self-interaction terms in D_mu F^{mu nu}",
+      "Check energy-momentum positivity of Euclidean Yang-Mills fields (1/(2g^2))(|E|^2 + |B|^2)"
+    ]
+  }
+]

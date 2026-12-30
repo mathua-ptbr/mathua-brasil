@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Kleisli morphisms",
+    "section": "Kleisli morphisms",
+    "subgoals": [
+      "State the definition and hypotheses in kleisli morphisms",
+      "Compute the finite count or construction in kleisli morphisms",
+      "Test a boundary case or counterexample for kleisli morphisms"
+    ]
+  },
+  {
+    "label": "Kleisli composition in the powerset monad",
+    "section": "Kleisli composition in the powerset monad",
+    "subgoals": [
+      "State the definition and hypotheses in kleisli composition in the powerset monad",
+      "Compute the finite count or construction in kleisli composition in the powerset monad",
+      "Test a boundary case or counterexample for kleisli composition in the powerset monad"
+    ]
+  },
+  {
+    "label": "Kleisli category of the reader monad",
+    "section": "Kleisli category of the reader monad",
+    "subgoals": [
+      "State the definition and hypotheses in kleisli category of the reader monad",
+      "Compute the finite count or construction in kleisli category of the reader monad",
+      "Test a boundary case or counterexample for kleisli category of the reader monad"
+    ]
+  }
+]

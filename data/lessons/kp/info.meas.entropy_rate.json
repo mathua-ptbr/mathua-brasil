@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Entropy rate of a stationary process",
+    "section": "Entropy rate of a stationary process",
+    "subgoals": [
+      "State the definition and hypotheses for Entropy rate of a stationary process",
+      "Work through the derivation or bound in Entropy rate of a stationary process",
+      "Apply Entropy rate of a stationary process to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Entropy rate of iid and Markov sources",
+    "section": "Entropy rate of iid and Markov sources",
+    "subgoals": [
+      "State the definition and hypotheses for Entropy rate of iid and Markov sources",
+      "Work through the derivation or bound in Entropy rate of iid and Markov sources",
+      "Apply Entropy rate of iid and Markov sources to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Block entropy and the chain rule limit",
+    "section": "Block entropy and the chain rule limit",
+    "subgoals": [
+      "State the definition and hypotheses for Block entropy and the chain rule limit",
+      "Work through the derivation or bound in Block entropy and the chain rule limit",
+      "Apply Block entropy and the chain rule limit to a concrete finite instance"
+    ]
+  }
+]

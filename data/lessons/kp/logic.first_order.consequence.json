@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Logical validity, satisfiability and countermodels",
+    "section": "Logical validity, satisfiability and countermodels",
+    "subgoals": [
+      "Construct a finite countermodel to refute an invalid first-order implication or quantifier exchange",
+      "Convert a validity check into an unsatisfiability check via negation",
+      "Distinguish validity across all structures from truth in all finite structures"
+    ]
+  },
+  {
+    "label": "Semantic consequence and the semantic deduction theorem",
+    "section": "Semantic consequence and the semantic deduction theorem",
+    "subgoals": [
+      "Apply the Semantic Deduction Theorem to move premises into implication antecedents",
+      "Verify reflexivity, monotonicity and cut for semantic consequence",
+      "Check whether an open-formula entailment preserves truth under a fixed variable assignment"
+    ]
+  },
+  {
+    "label": "Finite-domain spectrum and countermodel counting",
+    "section": "Finite-domain spectrum and countermodel counting",
+    "subgoals": [
+      "Count finite interpretations on a domain of size d that satisfy premises while falsifying a conclusion",
+      "Compute the number of models of a universal or existential sentence on a labeled finite universe",
+      "Use finite countermodel counts to diagnose missing hypotheses in candidate logical laws"
+    ]
+  }
+]

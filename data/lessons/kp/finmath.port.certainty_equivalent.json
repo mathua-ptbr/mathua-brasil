@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions of certainty equivalent and risk premium",
+    "section": "Certainty equivalents and portfolio choice: definition and assumptions",
+    "subgoals": [
+      "Define certainty equivalent as the certain wealth giving the same expected utility as a gamble",
+      "Define risk premium as expected value minus certainty equivalent and state its sign for concave utility",
+      "Write the log and mean-variance certainty-equivalent formulas with their domain conditions"
+    ]
+  },
+  {
+    "label": "Inversion and Jensen derivation",
+    "section": "Certainty equivalents and portfolio choice: derivation and core formulas",
+    "subgoals": [
+      "Invert expected log utility to derive the geometric-mean certainty equivalent for two outcomes",
+      "Read the mean-variance certainty equivalent directly from the quadratic utility expression",
+      "Use Jensen's inequality to prove certainty equivalent lies below expected value for risk-averse utility"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Certainty equivalents and portfolio choice: worked example and boundary cases",
+    "subgoals": [
+      "Compute log certainty equivalent and risk premium for a two-outcome gamble",
+      "Compute mean-variance certainty equivalent with volatility converted to decimal units",
+      "Compare a certain payoff with a higher-mean gamble whose certainty equivalent is lower"
+    ]
+  }
+]

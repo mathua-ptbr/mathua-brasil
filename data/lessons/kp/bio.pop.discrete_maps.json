@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Ricker map and density-dependent survival",
+    "section": "Ricker map and density-dependent survival",
+    "subgoals": [
+      "Evaluate one Ricker generation from N, r and K",
+      "Show that K is a fixed point of the Ricker map",
+      "Explain how large r creates overcompensation"
+    ]
+  },
+  {
+    "label": "Beverton-Holt map and compensation",
+    "section": "Beverton-Holt map and compensation",
+    "subgoals": [
+      "Evaluate one Beverton-Holt step and verify F(K)=K",
+      "Differentiate the map to show stability of K for all R>1",
+      "Compare compensation in Beverton-Holt with overcompensation in Ricker"
+    ]
+  },
+  {
+    "label": "Fixed points and multipliers of discrete maps",
+    "section": "Fixed points and multipliers of discrete maps",
+    "subgoals": [
+      "Use the multiplier F'(N*) to test local stability of a fixed point",
+      "Derive F'(K)=1-r for the Ricker map",
+      "Determine the parameter range where the Ricker fixed point is stable"
+    ]
+  }
+]

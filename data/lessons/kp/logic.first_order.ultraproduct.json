@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Filters, ultrafilters and finite-index voting",
+    "section": "Filters, ultrafilters and finite-index voting",
+    "subgoals": [
+      "Count subsets in a principal ultrafilter and count total ultrafilters on a finite index set",
+      "Verify the filter intersection, upward-closure and ultrafilter dichotomy axioms",
+      "Distinguish principal ultrafilters on finite sets from non-principal ultrafilters extending the cofinite filter"
+    ]
+  },
+  {
+    "label": "Reduced products and ultraproduct quotient structures",
+    "section": "Reduced products and ultraproduct quotient structures",
+    "subgoals": [
+      "Compute Cartesian product size versus quotient cardinality of a finite ultraproduct modulo a principal ultrafilter",
+      "Verify well-definedness of constants, functions and relations on equivalence classes modulo an ultrafilter",
+      "Construct the diagonal elementary embedding of a structure into its ultrapower"
+    ]
+  },
+  {
+    "label": "Los's Fundamental Theorem and compactness without syntax",
+    "section": "Los's Fundamental Theorem and compactness without syntax",
+    "subgoals": [
+      "Determine sentence truth in an ultraproduct from the index set of coordinates satisfying the sentence",
+      "Trace where the ultrafilter dichotomy and Axiom of Choice enter the proof of Los's theorem",
+      "Show how a proper non-ultrafilter breaks disjunction transfer in a reduced product"
+    ]
+  }
+]

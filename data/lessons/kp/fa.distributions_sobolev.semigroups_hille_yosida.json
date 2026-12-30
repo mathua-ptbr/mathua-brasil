@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Strongly continuous semigroups and their generators",
+    "section": "Strongly continuous semigroups and their generators",
+    "subgoals": [
+      "Define a strongly continuous semigroup and its infinitesimal generator",
+      "State the Hille-Yosida resolvent bounds for all powers n",
+      "Compute the first resolvent bound M/(lambda-omega)"
+    ]
+  },
+  {
+    "label": "Growth bounds for diagonal finite-dimensional semigroups",
+    "section": "Growth bounds for diagonal finite-dimensional semigroups",
+    "subgoals": [
+      "Compute growth bounds of diagonal finite-dimensional semigroups",
+      "Relate the growth bound to spectral eigenvalues in finite dimensions",
+      "Distinguish the growth bound from the spectral bound in general"
+    ]
+  },
+  {
+    "label": "Contraction semigroups and exponential decay rates",
+    "section": "Contraction semigroups and exponential decay rates",
+    "subgoals": [
+      "Define dissipative operators and contraction semigroups",
+      "Compute decay rates from negative generator eigenvalues",
+      "Explain why the slowest decaying eigenvalue controls long-time decay"
+    ]
+  }
+]

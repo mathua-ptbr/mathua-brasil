@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Jacobi fields using Jacobi fields along geodesics and conjugate points",
+      "Identify the ambient space, dimension and edge conditions in Jacobi fields along geodesics and conjugate points",
+      "Distinguish the intrinsic notion in Jacobi fields from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Jacobi fields with every hypothesis on Jacobi fields along geodesics and conjugate points",
+      "Reconstruct the proof step for Jacobi fields along geodesics and conjugate points in Jacobi fields",
+      "Locate where each hypothesis on Jacobi fields along geodesics and conjugate points is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Jacobi fields step by step",
+      "Test a limiting case or counterexample for Jacobi fields along geodesics and conjugate points",
+      "Correct the misconception about Jacobi fields along geodesics and conjugate points with explicit conditions"
+    ]
+  }
+]

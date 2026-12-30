@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Average-reward gain and relative value definitions",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define long-run average reward for a stationary policy and a deterministic cycle",
+      "Write stationary-distribution weighted average reward",
+      "Write the average-reward optimality equation with gain g and relative value h"
+    ]
+  },
+  {
+    "label": "Gain-bias derivation and relative iteration",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Explain why relative value h is defined only up to an additive constant",
+      "Derive cycle averaging and stationary probability weighting from ergodic frequency",
+      "Describe relative value iteration subtraction of reference backup and span stopping"
+    ]
+  },
+  {
+    "label": "Average-reward numerical calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute average reward of a three-state deterministic cycle",
+      "Compute span of a relative value vector",
+      "Calculate stationary weighted average reward from state probabilities and rewards"
+    ]
+  }
+]

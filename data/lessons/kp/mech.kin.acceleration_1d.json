@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Instantaneous and average acceleration",
+    "section": "Instantaneous and average acceleration",
+    "subgoals": [
+      "Compute average acceleration from initial velocity, final velocity and elapsed time",
+      "Differentiate a polynomial position or velocity function to obtain instantaneous acceleration",
+      "Determine whether a particle speeds up or slows down by comparing the signs of v and a"
+    ]
+  },
+  {
+    "label": "Constant-acceleration kinematic equations",
+    "section": "Constant-acceleration kinematic equations",
+    "subgoals": [
+      "Calculate final velocity from initial velocity, constant acceleration and time",
+      "Evaluate displacement using initial velocity, constant acceleration and elapsed time",
+      "Solve for travel time when displacement and acceleration are specified"
+    ]
+  },
+  {
+    "label": "Time-independent velocity-displacement relation",
+    "section": "Time-independent velocity-displacement relation",
+    "subgoals": [
+      "Apply v squared equals v_0 squared plus 2a Delta x to compute stopping distance or launch speed",
+      "Find constant acceleration directly from initial speed, final speed and displacement",
+      "Cross-check time-independent results against the time-explicit position formula"
+    ]
+  }
+]

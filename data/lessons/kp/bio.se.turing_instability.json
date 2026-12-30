@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Two-species reaction-diffusion linearization",
+    "section": "Two-species reaction-diffusion linearization",
+    "subgoals": [
+      "Linearize a two-species reaction-diffusion system around a uniform steady state",
+      "Derive the mode matrix J-k^2 D",
+      "State the reaction stability conditions trace<0 and determinant>0"
+    ]
+  },
+  {
+    "label": "Turing instability conditions",
+    "section": "Turing instability conditions",
+    "subgoals": [
+      "Expand det(J-k^2 D) as a quadratic in y=k^2",
+      "Locate the wavenumber minimizing the determinant",
+      "Derive the condition a Dv - d Du > 2 sqrt(Du Dv Delta)"
+    ]
+  },
+  {
+    "label": "Critical diffusivity ratio and patterns",
+    "section": "Critical diffusivity ratio and patterns",
+    "subgoals": [
+      "Solve a r - d = 2 sqrt(r Delta) for the critical ratio r_c",
+      "Identify the unstable band of wavenumbers around k^2=y*",
+      "Explain why the inhibitor usually must diffuse faster than the activator"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Local charge density and solenoidality from divergence equations",
+    "section": "Local charge density and solenoidality from divergence equations",
+    "subgoals": [
+      "Recover local volume charge density rho = epsilon_0 div E from an explicit electric field",
+      "Impose div B = 0 to constrain spatial coefficients of a candidate magnetic field",
+      "Explain why Faraday's law automatically preserves div B = 0 over time"
+    ]
+  },
+  {
+    "label": "Faraday curl linking spatial E variation to time-varying B",
+    "section": "Faraday curl linking spatial E variation to time-varying B",
+    "subgoals": [
+      "Compute curl E in Cartesian coordinates to determine -dB/dt",
+      "Verify sign and component pairing between transverse E gradients and time-varying B",
+      "Check SI unit identity between V/m^2 and T/s"
+    ]
+  },
+  {
+    "label": "Ampere-Maxwell curl combining conduction and displacement currents",
+    "section": "Ampere-Maxwell curl combining conduction and displacement currents",
+    "subgoals": [
+      "Compute required conduction current density J from curl B and dE/dt",
+      "Derive local charge continuity directly from the divergence of Ampere-Maxwell",
+      "Identify the static decoupling limit where electricity and magnetism separate"
+    ]
+  }
+]

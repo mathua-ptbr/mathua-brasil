@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Angular momentum of a rotating fluid element",
+    "section": "Angular momentum of a rotating fluid element",
+    "subgoals": [
+      "Compute angular momentum of a rigidly rotating fluid cylinder",
+      "Derive the moment of inertia of a uniform solid cylinder about its axis",
+      "Check dimensions of angular momentum as kg m\u00b2/s"
+    ]
+  },
+  {
+    "label": "Stress symmetry and the symmetric shear part",
+    "section": "Stress symmetry and the symmetric shear part",
+    "subgoals": [
+      "State the condition sigma_xy = sigma_yx from angular momentum balance",
+      "Compute the symmetric part of an unsymmetric stress component pair",
+      "Identify the antisymmetric part as a couple stress excluded in classical continua"
+    ]
+  },
+  {
+    "label": "Torque required to spin a fluid disk",
+    "section": "Torque required to spin a fluid disk",
+    "subgoals": [
+      "Compute the torque needed for a prescribed angular acceleration of a fluid disk",
+      "Compute moment of inertia of a thin cylindrical disk",
+      "Connect boundary wall shear to the torque transmitted to a fluid"
+    ]
+  }
+]

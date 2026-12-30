@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Normal operators and adjoint norms",
+    "section": "Normal operators and adjoint norms",
+    "subgoals": [
+      "Define normality by TT*=T*T",
+      "Prove normality is equivalent to ||Tx||=||T*x||",
+      "Check normality of a rotation-scaling matrix and compute its norm"
+    ]
+  },
+  {
+    "label": "Spectral radius and powers of normal operators",
+    "section": "Spectral radius and powers of normal operators",
+    "subgoals": [
+      "Prove ||T^k||=||T||^k for normal operators",
+      "Use the spectral theorem to compute a polynomial norm",
+      "Compute the norm of a scaled power of a normal operator"
+    ]
+  },
+  {
+    "label": "Frobenius norms and eigenvalue moduli",
+    "section": "Frobenius norms and eigenvalue moduli",
+    "subgoals": [
+      "Show unitary diagonalization preserves the Frobenius norm",
+      "Express the trace and Hilbert-Schmidt norm from eigenvalues",
+      "Compare another normal example with non-normal matrices"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and uniqueness conditions",
+    "section": "Yield to maturity and internal rate of return: definition and assumptions",
+    "subgoals": [
+      "Define yield to maturity as the root of the bond present-value equation for y > -1",
+      "State the single-sign-change condition that guarantees a unique internal rate of return",
+      "Explain the reinvestment assumption embedded in holding a bond to maturity at yield y"
+    ]
+  },
+  {
+    "label": "Closed form and Newton derivation",
+    "section": "Yield to maturity and internal rate of return: derivation and core formulas",
+    "subgoals": [
+      "Derive the zero-coupon yield formula by solving P(1+y)^n = F",
+      "Reduce the two-year coupon bond equation to a quadratic in x = 1 + y",
+      "Write the Newton update for a general bond using the derivative of the present-value function"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Yield to maturity and internal rate of return: worked example and boundary cases",
+    "subgoals": [
+      "Solve the quadratic for a two-year bond priced below par and interpret why yield exceeds coupon",
+      "Check that a par bond recovers its coupon rate as yield to maturity",
+      "Construct a two-sign-change cash flow with two distinct internal rates of return"
+    ]
+  }
+]

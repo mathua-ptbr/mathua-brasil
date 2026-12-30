@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Inverse-transform and rejection sampling definitions",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define uniform variate, inverse CDF transform and exponential inverse formula",
+      "Write discrete uniform ceil(nU) and general discrete inverse CDF rule",
+      "Define acceptance-rejection envelope condition and expected proposals r/p"
+    ]
+  },
+  {
+    "label": "Probability integral transform and rejection proof",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Prove X=F^{-1}(U) has distribution F via probability integral transform",
+      "Derive exponential inverse transform from its CDF and uniform symmetry",
+      "Prove acceptance-rejection target density via acceptance integral and efficiency 1/M"
+    ]
+  },
+  {
+    "label": "Sampling numerical calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute an exponential inverse-transform sample from U and rate lambda",
+      "Map a uniform U to a discrete uniform integer using ceiling",
+      "Calculate expected proposals for r acceptances at probability p"
+    ]
+  }
+]

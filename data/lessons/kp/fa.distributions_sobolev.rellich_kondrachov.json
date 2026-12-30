@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Compact embedding for subcritical exponents",
+    "section": "Compact embedding for subcritical exponents",
+    "subgoals": [
+      "State the compact embedding W^{1,p} into L^q for q < p*",
+      "List the bounded Lipschitz and subcritical hypotheses",
+      "Outline the Arzela-Ascoli and mollification proof"
+    ]
+  },
+  {
+    "label": "Critical exponent and loss of compactness",
+    "section": "Critical exponent and loss of compactness",
+    "subgoals": [
+      "Compute the critical exponent p* and the largest admissible integer q",
+      "Explain why compactness fails at the critical exponent",
+      "Construct a concentrating bump sequence with disjoint supports"
+    ]
+  },
+  {
+    "label": "Admissible exponent counts and nonembedding above critical",
+    "section": "Admissible exponent counts and nonembedding above critical",
+    "subgoals": [
+      "Count admissible integer exponents up to Q",
+      "Show nonembedding for q > p* using singularities or scaling",
+      "Explain why unbounded domains break compactness"
+    ]
+  }
+]

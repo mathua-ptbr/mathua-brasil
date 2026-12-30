@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Spherical tensor operators and Racah commutation rules",
+    "section": "Spherical tensor operators and Racah commutation rules",
+    "subgoals": [
+      "Count the 2k + 1 components of a rank-k spherical tensor and decompose Cartesian tensors into spherical ranks",
+      "Verify Racah commutation relations [J_3, T^(k)_q] = q T^(k)_q and ladder commutators",
+      "Construct spherical components T^(1)_q from Cartesian vector components (V_x, V_y, V_z)"
+    ]
+  },
+  {
+    "label": "Factorization and Schur's lemma",
+    "section": "Factorization and Schur's lemma",
+    "subgoals": [
+      "Compute the reduced matrix element <j || J || j> = sqrt(j(j+1)) from the Wigner-Eckart factorization",
+      "Use the projection theorem to compute matrix elements of vector operators inside a fixed-j multiplet",
+      "Explain why multiplicity-free Clebsch-Gordan decomposition in SU(2) yields a single reduced matrix element"
+    ]
+  },
+  {
+    "label": "Selection rules and matrix element ratios",
+    "section": "Selection rules and matrix element ratios",
+    "subgoals": [
+      "Apply the magnetic selection rule m' = m + q and triangle inequality |j - k| <= j' <= j + k",
+      "Count the number of allowed target spins j' and transitions for a rank-k multipole operator",
+      "Compute exact ratios of transition matrix elements from ratios of Clebsch-Gordan coefficients"
+    ]
+  }
+]

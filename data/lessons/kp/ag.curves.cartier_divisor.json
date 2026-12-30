@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Cartier data, local equations and line bundle",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define Cartier divisor by local rational functions and transition ratios",
+      "Construct the line bundle O_X(D) from a Cartier divisor",
+      "Distinguish principal and effective Cartier divisors"
+    ]
+  },
+  {
+    "label": "Weil-Cartier correspondence and O(D) sections",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Prove Weil and Cartier divisors agree on smooth curves",
+      "Identify line bundle isomorphism classes with Cartier divisor classes",
+      "Compute sections L(D) as bounded pole rational functions"
+    ]
+  },
+  {
+    "label": "O(3) on P1 section dimension and singular non-Cartier ideal",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Give local equations defining 3 times infinity on P^1",
+      "Compute the four-dimensional space of cubic sections",
+      "Show (x,y) is not principal at a node local ring"
+    ]
+  }
+]

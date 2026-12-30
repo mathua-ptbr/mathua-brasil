@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Chart maps and transition functions",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Write the isomorphism from U_i to affine n-space with ratios x_j over x_i",
+      "Derive the transition formula on U_i intersection U_j",
+      "Check the cocycle relation on triple overlaps"
+    ]
+  },
+  {
+    "label": "Affine cover proof and overlap isomorphisms",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Prove every projective point lies in some chart",
+      "Show inverse maps recover homogeneous coordinates",
+      "Identify overlap with a principal open subset of affine space"
+    ]
+  },
+  {
+    "label": "P^1 over F_5 chart union and point at infinity",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Count points of P^1 over F_5 by inclusion-exclusion on two charts",
+      "Locate the point at infinity missing from U_0",
+      "Explain why nonconstant t is not globally regular on P^1"
+    ]
+  }
+]

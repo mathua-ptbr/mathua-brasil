@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Lie's three theorems using integration of Lie algebras and the correspondence with simply connected groups",
+      "Identify the ambient space, dimension and edge conditions in integration of Lie algebras and the correspondence with simply connected groups",
+      "Distinguish the intrinsic notion in Lie's three theorems from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Lie's three theorems with every hypothesis on integration of Lie algebras and the correspondence with simply connected groups",
+      "Reconstruct the proof step for integration of Lie algebras and the correspondence with simply connected groups in Lie's three theorems",
+      "Locate where each hypothesis on integration of Lie algebras and the correspondence with simply connected groups is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Lie's three theorems step by step",
+      "Test a limiting case or counterexample for integration of Lie algebras and the correspondence with simply connected groups",
+      "Correct the misconception about integration of Lie algebras and the correspondence with simply connected groups with explicit conditions"
+    ]
+  }
+]

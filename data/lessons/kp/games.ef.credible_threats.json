@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Stackelberg leadership with quantity competition",
+    "section": "Stackelberg leadership with quantity competition",
+    "subgoals": [
+      "Derive the follower's quantity best response",
+      "Solve the leader's commitment problem",
+      "Compare Stackelberg quantities with simultaneous Cournot play"
+    ]
+  },
+  {
+    "label": "Credible threats and payoff comparisons",
+    "section": "Credible threats and payoff comparisons",
+    "subgoals": [
+      "Test credibility by comparing continuation payoffs",
+      "Compute the payoff advantage of fighting over accommodating",
+      "Explain why announced threats do not bind without commitment"
+    ]
+  },
+  {
+    "label": "Entry deterrence and commitment cost",
+    "section": "Entry deterrence and commitment cost",
+    "subgoals": [
+      "Compute the net gain from a deterrence commitment",
+      "Decide whether entry deterrence is profitable",
+      "Identify when a commitment cost outweighs monopoly profit"
+    ]
+  }
+]

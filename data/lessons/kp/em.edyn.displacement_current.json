@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Displacement current density from a changing electric field",
+    "section": "Displacement current density from a changing electric field",
+    "subgoals": [
+      "Compute vacuum displacement current density J_d = epsilon_0 dE/dt",
+      "Evaluate dielectric displacement current density J_d = kappa epsilon_0 dE/dt",
+      "Compare conduction current density to displacement current density via omega epsilon / sigma"
+    ]
+  },
+  {
+    "label": "Total displacement current inside a charging capacitor",
+    "section": "Total displacement current inside a charging capacitor",
+    "subgoals": [
+      "Compute total displacement current I_d = epsilon_0 dPhi_E/dt = C dV/dt",
+      "Show that displacement current across a capacitor gap equals wire conduction current",
+      "Verify how displacement current resolves the Ampere-continuity contradiction"
+    ]
+  },
+  {
+    "label": "Induced magnetic field inside a circular charging capacitor",
+    "section": "Induced magnetic field inside a circular charging capacitor",
+    "subgoals": [
+      "Apply the Ampere-Maxwell law to compute B(r) = mu_0 I r / (2 pi R^2) inside a circular gap",
+      "Relate induced B directly to (1/2) mu_0 epsilon_0 r dE/dt",
+      "Verify continuous field matching at the plate edge r = R"
+    ]
+  }
+]

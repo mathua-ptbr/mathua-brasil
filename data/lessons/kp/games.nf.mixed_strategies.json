@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Expected payoff of a mixed strategy",
+    "section": "Expected payoff of a mixed strategy",
+    "subgoals": [
+      "Evaluate a mixed strategy against a pure column",
+      "Convert a percentage probability to a weight",
+      "Interpret expected payoff as a probability-weighted average"
+    ]
+  },
+  {
+    "label": "Mixing against a mixed opponent",
+    "section": "Mixing against a mixed opponent",
+    "subgoals": [
+      "Compute expected payoffs for a pair of mixed strategies",
+      "Multiply independent mixing probabilities across cell profiles",
+      "Check that the probabilities of the four cells sum to one"
+    ]
+  },
+  {
+    "label": "Uniform mixing and average payoffs",
+    "section": "Uniform mixing and average payoffs",
+    "subgoals": [
+      "Compute average payoff under uniform mixing",
+      "Use the arithmetic progression formula for equally spaced payoffs",
+      "Verify that uniform mixing weights sum to one"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Extreme points and faces of convex sets",
+    "section": "Extreme points and faces of convex sets",
+    "subgoals": [
+      "Test an extreme point by solving a midpoint equation",
+      "Define a face by the splitting property for all points of K",
+      "Give an example of a boundary point that is not extreme"
+    ]
+  },
+  {
+    "label": "Faces of polytopes and incidence counts",
+    "section": "Faces of polytopes and incidence counts",
+    "subgoals": [
+      "Count edges of an n-dimensional cube",
+      "Compute the dimension of a coordinate face",
+      "Prove the product formula for extreme points"
+    ]
+  },
+  {
+    "label": "Products of convex sets and their vertices",
+    "section": "Products of convex sets and their vertices",
+    "subgoals": [
+      "Apply the product vertex count to a ball times an interval",
+      "Check the dimension of a face after fixing coordinates",
+      "Compare side-length scaling with combinatorial invariants"
+    ]
+  }
+]

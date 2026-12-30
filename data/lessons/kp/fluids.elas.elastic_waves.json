@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Longitudinal P-wave speed",
+    "section": "Longitudinal P-wave speed",
+    "subgoals": [
+      "Compute longitudinal P-wave speed from Lame parameters and density",
+      "Identify lambda + 2 mu as the P-wave modulus",
+      "Compare P-wave speed in solids and fluids"
+    ]
+  },
+  {
+    "label": "Transverse S-wave speed",
+    "section": "Transverse S-wave speed",
+    "subgoals": [
+      "Compute shear S-wave speed from shear modulus and density",
+      "Explain why fluids with zero shear modulus have no shear waves",
+      "Use the ratio of P-wave to S-wave speed to estimate Poisson's ratio"
+    ]
+  },
+  {
+    "label": "Wave arrival time and P-wave modulus",
+    "section": "Wave arrival time and P-wave modulus",
+    "subgoals": [
+      "Convert Young's modulus and Poisson's ratio to P-wave speed",
+      "Compute seismic travel time from distance and wave speed",
+      "Explain why P-waves arrive before S-waves"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Reynolds decomposition and turbulence intensity",
+    "section": "Reynolds decomposition and turbulence intensity",
+    "subgoals": [
+      "Decompose instantaneous velocity into mean and fluctuating parts",
+      "Compute rms fluctuation from mean speed and turbulence intensity percentage",
+      "Relate peak sinusoidal amplitude to rms fluctuation by 1/sqrt(2)"
+    ]
+  },
+  {
+    "label": "Reynolds shear stress from velocity covariance",
+    "section": "Reynolds shear stress from velocity covariance",
+    "subgoals": [
+      "Compute Reynolds shear stress magnitude from density, fluctuation rms values and correlation",
+      "Explain why Reynolds stress arises from averaging the nonlinear convective term",
+      "Interpret the correlation coefficient sign and magnitude"
+    ]
+  },
+  {
+    "label": "Turbulent kinetic energy per unit mass",
+    "section": "Turbulent kinetic energy per unit mass",
+    "subgoals": [
+      "Compute turbulent kinetic energy per unit mass from three rms components",
+      "Distinguish turbulent kinetic energy from single-component turbulence intensity",
+      "Explain production by mean shear and dissipation by viscosity"
+    ]
+  }
+]

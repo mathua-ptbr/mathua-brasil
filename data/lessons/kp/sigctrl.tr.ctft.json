@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Fourier integrals of exponentials and sinc pulses",
+    "section": "Fourier integrals of exponentials and sinc pulses",
+    "subgoals": [
+      "Compute the DC transform value of a two-sided real exponential",
+      "Evaluate the total area of a scaled sinc pulse",
+      "Relate pulse duration to spectral width using transform pairs"
+    ]
+  },
+  {
+    "label": "Duality and derivative properties",
+    "section": "Duality and derivative properties",
+    "subgoals": [
+      "Apply the derivative property to multiply a transform by j omega",
+      "Compute the magnitude of the transform of a derivative at a frequency",
+      "Explain duality between rectangular pulses and sinc spectra"
+    ]
+  },
+  {
+    "label": "DC value and spectral magnitude",
+    "section": "DC value and spectral magnitude",
+    "subgoals": [
+      "Identify X(0) as the total signed area under the signal",
+      "Evaluate the magnitude A/sqrt(a^2+omega^2) for a causal exponential",
+      "Distinguish even real spectra from complex causal spectra"
+    ]
+  }
+]

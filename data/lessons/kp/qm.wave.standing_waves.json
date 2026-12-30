@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Interference of counter-propagating waves",
+    "section": "Interference of counter-propagating waves",
+    "subgoals": [
+      "Factor a counter-propagating wave sum into spatial envelope 2A sin(kx) and temporal oscillation cos(wt)",
+      "Locate node and antinode coordinates from wavenumber k and node spacing lambda/2",
+      "Compute maximum transverse speed at an antinode from standing-wave amplitude and angular frequency"
+    ]
+  },
+  {
+    "label": "Fixed-end string harmonics",
+    "section": "Fixed-end string harmonics",
+    "subgoals": [
+      "Compute harmonic frequencies f_n = n v / (2L) and wavelengths lambda_n = 2L/n for clamped strings",
+      "Determine harmonic index n from adjacent resonant frequencies or interior node counts",
+      "Relate string tension and mass density to the fundamental and overtone frequencies"
+    ]
+  },
+  {
+    "label": "Open-closed pipe resonances",
+    "section": "Open-closed pipe resonances",
+    "subgoals": [
+      "Apply odd-harmonic resonance condition f_m = (2m - 1) v / (4L) for closed-open acoustic pipes",
+      "Distinguish open-open and closed-open boundary spectra from measured adjacent resonance spacing",
+      "Compute pipe length required to resonate at a target acoustic frequency"
+    ]
+  }
+]

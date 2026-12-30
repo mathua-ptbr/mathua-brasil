@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Baker-Campbell-Hausdorff formula using the Baker-Campbell-Hausdorff series and its commutator terms",
+      "Identify the ambient space, dimension and edge conditions in the Baker-Campbell-Hausdorff series and its commutator terms",
+      "Distinguish the intrinsic notion in Baker-Campbell-Hausdorff formula from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Baker-Campbell-Hausdorff formula with every hypothesis on the Baker-Campbell-Hausdorff series and its commutator terms",
+      "Reconstruct the proof step for the Baker-Campbell-Hausdorff series and its commutator terms in Baker-Campbell-Hausdorff formula",
+      "Locate where each hypothesis on the Baker-Campbell-Hausdorff series and its commutator terms is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Baker-Campbell-Hausdorff formula step by step",
+      "Test a limiting case or counterexample for the Baker-Campbell-Hausdorff series and its commutator terms",
+      "Correct the misconception about the Baker-Campbell-Hausdorff series and its commutator terms with explicit conditions"
+    ]
+  }
+]

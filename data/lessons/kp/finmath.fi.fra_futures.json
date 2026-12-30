@@ -1,0 +1,29 @@
+[
+  {
+    "label": "FRA and Eurodollar conventions",
+    "section": "Forward rate agreements and Eurodollar conventions: definition and assumptions",
+    "subgoals": [
+      "Define the FRA notional, contract rate, reference rate and actual/360 accrual over d days",
+      "State the convention that a Eurodollar futures price Q implies a rate of 100 minus Q in percent",
+      "Identify the long FRA cash-flow direction as receiving floating and paying fixed"
+    ]
+  },
+  {
+    "label": "Settlement and implied forward derivation",
+    "section": "Forward rate agreements and Eurodollar conventions: derivation and core formulas",
+    "subgoals": [
+      "Derive the discounted FRA settlement by discounting the accrual gain from period end to start",
+      "Equate money-market growth factors to derive the simple implied forward rate between two maturities",
+      "Compute Eurodollar futures implied 90-day interest from the quoted price and notional"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Forward rate agreements and Eurodollar conventions: worked example and boundary cases",
+    "subgoals": [
+      "Compute discounted FRA settlement when the market rate exceeds the contract rate",
+      "Compute Eurodollar implied interest and check the quote of 100 boundary",
+      "Explain why ignoring settlement discounting or using 365 days changes the answer"
+    ]
+  }
+]

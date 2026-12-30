@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Fisher-KPP reaction-diffusion equation",
+    "section": "Fisher-KPP reaction-diffusion equation",
+    "subgoals": [
+      "Write the Fisher-KPP PDE and identify the diffusion and logistic terms",
+      "State the boundary conditions of a traveling invasion front",
+      "Show that u=0 is unstable and u=1 is stable under the local reaction"
+    ]
+  },
+  {
+    "label": "Traveling waves and minimal speed",
+    "section": "Traveling waves and minimal speed",
+    "subgoals": [
+      "Substitute the traveling-wave ansatz into the Fisher-KPP PDE",
+      "Linearize at the leading edge to obtain D lambda^2-c lambda+r=0",
+      "Derive the minimal speed c*=2 sqrt(D r) from the discriminant"
+    ]
+  },
+  {
+    "label": "Diffusion-reaction length scale",
+    "section": "Diffusion-reaction length scale",
+    "subgoals": [
+      "Derive the characteristic length sqrt(D/r) from dimensional balance",
+      "Compute front position x(t)=c* t after time t",
+      "Explain how D and r change the width of the invasion front"
+    ]
+  }
+]

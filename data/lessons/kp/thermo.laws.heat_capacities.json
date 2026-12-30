@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Isochoric and isobaric heat transfer",
+    "section": "Isochoric and isobaric heat transfer",
+    "subgoals": [
+      "Compute constant-volume heat transfer Q_V = n C_V Delta T and equate it to Delta U",
+      "Compute constant-pressure heat transfer Q_P = n C_P Delta T for ideal gases",
+      "Compare energy split between internal energy change and expansion work at constant pressure"
+    ]
+  },
+  {
+    "label": "Mayer relation and adiabatic index",
+    "section": "Mayer relation and adiabatic index",
+    "subgoals": [
+      "Apply Mayer's relation C_P - C_V = R to convert between molar heat capacities",
+      "Evaluate the heat capacity ratio gamma = C_P / C_V for monatomic and diatomic ideal gases",
+      "Express C_V and C_P explicitly in terms of R and gamma"
+    ]
+  },
+  {
+    "label": "Calorimetric thermal mixing",
+    "section": "Calorimetric thermal mixing",
+    "subgoals": [
+      "Write adiabatic energy balance sum C_i (T_f - T_i) = 0 for isolated bodies",
+      "Solve for the final equilibrium temperature of two or more mixed thermal reservoirs",
+      "Check that the equilibrium temperature lies strictly between the initial temperatures"
+    ]
+  }
+]

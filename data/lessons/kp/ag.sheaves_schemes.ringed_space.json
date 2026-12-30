@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Ringed spaces and morphisms with sheaf pullback",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define a ringed space as a pair of space and structure sheaf",
+      "Specify a morphism by a continuous map and a sheaf ring map",
+      "Compare inverse image and pushforward formulations"
+    ]
+  },
+  {
+    "label": "Local ringed spaces and affine scheme equivalence",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Define local ringed spaces via local stalks and local homomorphisms",
+      "Relate affine schemes to commutative rings contravariantly",
+      "Compute global sections of a spectrum as the original ring"
+    ]
+  },
+  {
+    "label": "Two-point discrete spectrum and nonlocal product ring",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Give the sheaf on a two-point discrete space with stalks fields",
+      "Identify it with Spec(k times k)",
+      "Show why one point with ring k times k is not locally ringed"
+    ]
+  }
+]

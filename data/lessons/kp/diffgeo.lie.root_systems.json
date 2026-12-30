@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Root systems and Cartan matrices using root spaces, Cartan matrices and Dynkin classification",
+      "Identify the ambient space, dimension and edge conditions in root spaces, Cartan matrices and Dynkin classification",
+      "Distinguish the intrinsic notion in Root systems and Cartan matrices from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Root systems and Cartan matrices with every hypothesis on root spaces, Cartan matrices and Dynkin classification",
+      "Reconstruct the proof step for root spaces, Cartan matrices and Dynkin classification in Root systems and Cartan matrices",
+      "Locate where each hypothesis on root spaces, Cartan matrices and Dynkin classification is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Root systems and Cartan matrices step by step",
+      "Test a limiting case or counterexample for root spaces, Cartan matrices and Dynkin classification",
+      "Correct the misconception about root spaces, Cartan matrices and Dynkin classification with explicit conditions"
+    ]
+  }
+]

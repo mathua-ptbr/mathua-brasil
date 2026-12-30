@@ -54,6 +54,8 @@ func DefaultAnswerFormat(gradingType string) AnswerFormat {
 		return AnswerFormat{Hint: "Separe os valores com ponto e vírgula na ordem pedida, ex.: 2; 3 ou (2; 3)", InputMode: "text"}
 	case "complex":
 		return AnswerFormat{Hint: "Responda na forma a + bi", InputMode: "text"}
+	case "proof":
+		return AnswerFormat{Hint: "Ordene os passos na sequência exigida pela demonstração", InputMode: "text"}
 	default:
 		return AnswerFormat{Hint: "Responda no formato indicado", InputMode: "text"}
 	}

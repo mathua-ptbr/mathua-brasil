@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Fundamental commutation relations and compatibility",
+    "section": "Fundamental commutation relations and compatibility",
+    "subgoals": [
+      "Evaluate cyclic commutators [L_x, L_y] = i hbar L_z and confirm [L^2, L_i] = 0",
+      "Compute angular-momentum uncertainty lower bound sigma_{L_x} sigma_{L_y} >= (hbar/2)|<L_z>|",
+      "Determine eigenvalues and expectation values of L^2 and L_z for linear combinations of |l, m> kets"
+    ]
+  },
+  {
+    "label": "Ladder operators and quantized spectrum",
+    "section": "Ladder operators and quantized spectrum",
+    "subgoals": [
+      "Compute L^2 eigenvalue l(l + 1) hbar^2, L_z eigenvalue m hbar and manifold degeneracy 2l + 1",
+      "Evaluate ladder coefficients sqrt(l(l + 1) - m(m +/- 1)) hbar for L_+ and L_- actions",
+      "Calculate rotational rigid-rotor energy levels E_l = l(l + 1) hbar^2 / (2 I) and transition spacings"
+    ]
+  },
+  {
+    "label": "Vector-cone geometry and transverse fluctuations",
+    "section": "Vector-cone geometry and transverse fluctuations",
+    "subgoals": [
+      "Compute transverse squared expectation values <L_x^2> = <L_y^2> = (1/2)[l(l + 1) - m^2] hbar^2",
+      "Calculate minimum polar cone angle arccos(m / sqrt(l(l + 1))) between L and the z-axis",
+      "Evaluate <L_x> and <L_y> for superpositions mixing adjacent m states (delta m = +/- 1)"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Coequalizers as quotient constructions",
+    "section": "Coequalizers as quotient constructions",
+    "subgoals": [
+      "State the definition and hypotheses in coequalizers as quotient constructions",
+      "Compute the finite count or construction in coequalizers as quotient constructions",
+      "Test a boundary case or counterexample for coequalizers as quotient constructions"
+    ]
+  },
+  {
+    "label": "Coequalizers are epimorphisms",
+    "section": "Coequalizers are epimorphisms",
+    "subgoals": [
+      "State the definition and hypotheses in coequalizers are epimorphisms",
+      "Compute the finite count or construction in coequalizers are epimorphisms",
+      "Test a boundary case or counterexample for coequalizers are epimorphisms"
+    ]
+  },
+  {
+    "label": "Graph components and coequalizers",
+    "section": "Graph components and coequalizers",
+    "subgoals": [
+      "State the definition and hypotheses in graph components and coequalizers",
+      "Compute the finite count or construction in graph components and coequalizers",
+      "Test a boundary case or counterexample for graph components and coequalizers"
+    ]
+  }
+]

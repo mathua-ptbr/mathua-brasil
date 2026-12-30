@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Partial isomorphisms and the forth-and-back extension properties",
+    "section": "Partial isomorphisms and the forth-and-back extension properties",
+    "subgoals": [
+      "Count finite order-preserving or relation-preserving partial isomorphisms between finite relational structures",
+      "Verify both the Forth and Back extension conditions for a family of finite partial isomorphisms",
+      "Identify structural axioms such as density or lack of endpoints that fail when Back breaks"
+    ]
+  },
+  {
+    "label": "Cantor's isomorphism theorem for countable structures",
+    "section": "Cantor's isomorphism theorem for countable structures",
+    "subgoals": [
+      "Trace the alternating even-odd enumeration steps extending a partial isomorphism to a total bijection",
+      "Determine how many open intervals or gaps a k-element partial order isomorphism creates",
+      "Explain why uncountable models can share a full back-and-forth system without being isomorphic"
+    ]
+  },
+  {
+    "label": "Ehrenfeucht-Fraisse games and elementary equivalence",
+    "section": "Ehrenfeucht-Fraisse games and elementary equivalence",
+    "subgoals": [
+      "Compute the minimum number of Ehrenfeucht-Fraisse rounds Spoiler needs to separate two finite linear orders or graphs",
+      "Connect Duplicator winning strategies in k-round games to agreement on rank-k sentences",
+      "Count game-tree positions or partial isomorphism extensions across finite rounds"
+    ]
+  }
+]

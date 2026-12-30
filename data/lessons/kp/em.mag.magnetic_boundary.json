@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Continuity of normal magnetic field across an interface",
+    "section": "Continuity of normal magnetic field across an interface",
+    "subgoals": [
+      "Enforce B_2perp = B_1perp across any magnetic interface from div B = 0",
+      "Compute the corresponding jump in normal auxiliary field H_2perp = (mu_r1/mu_r2) H_1perp",
+      "Verify that normal B remains continuous even when free surface currents flow"
+    ]
+  },
+  {
+    "label": "Tangential H jump across a surface free current",
+    "section": "Tangential H jump across a surface free current",
+    "subgoals": [
+      "Apply n-hat x (H_2 - H_1) = K_f across a current-carrying boundary sheet",
+      "Compute tangential B scaling B_2parallel = (mu_r2/mu_r1) B_1parallel at a current-free interface",
+      "Reconstruct resultant magnetic field magnitude from orthogonal boundary components"
+    ]
+  },
+  {
+    "label": "Refraction of magnetic field lines across permeable media",
+    "section": "Refraction of magnetic field lines across permeable media",
+    "subgoals": [
+      "Apply the tangent refraction law tan(theta_2)/tan(theta_1) = mu_r2/mu_r1",
+      "Explain how high-permeability shells guide magnetic flux around shielded cavities",
+      "Verify why magnetic field lines exit high-mu iron nearly perpendicular to the surface"
+    ]
+  }
+]

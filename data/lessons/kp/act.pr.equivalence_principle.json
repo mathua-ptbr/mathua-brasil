@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Net level annual premium for whole-life insurance",
+    "section": "Net level annual premium for whole-life insurance",
+    "subgoals": [
+      "Set $P\\ddot a_x=B A_x$ and solve for the whole-life net premium",
+      "Compute a level whole-life premium for given face amount and factors",
+      "Check that premium times annuity-due returns the benefit value"
+    ]
+  },
+  {
+    "label": "Net premium for term insurance",
+    "section": "Net premium for term insurance",
+    "subgoals": [
+      "Match the term insurance value with the temporary annuity-due",
+      "Compute a term premium without using whole-life annuity factors",
+      "Identify the funding shortfall from using a longer annuity-due"
+    ]
+  },
+  {
+    "label": "Net premium with limited premium payment period",
+    "section": "Net premium with limited premium payment period",
+    "subgoals": [
+      "Use the limited-premium equation $P\\ddot a_{x:\\overline{h}|}=B A_x$",
+      "Compare limited-premium and whole-life level premiums",
+      "Explain why a shorter premium period raises the annual premium"
+    ]
+  }
+]

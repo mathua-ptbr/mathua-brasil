@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Nash equilibrium as mutual best response",
+    "section": "Nash equilibrium as mutual best response",
+    "subgoals": [
+      "Identify profitable unilateral deviations at a given profile",
+      "Test the mutual-best-response condition cell by cell",
+      "Distinguish zero deviations from weak ties at a profile"
+    ]
+  },
+  {
+    "label": "Counting pure Nash equilibria",
+    "section": "Counting pure Nash equilibria",
+    "subgoals": [
+      "Test each matrix cell against both players' best-response conditions",
+      "Count all pure Nash equilibria in a two-by-two game",
+      "Explain how ties can create multiple pure equilibria"
+    ]
+  },
+  {
+    "label": "Dominant-strategy equilibrium payoff",
+    "section": "Dominant-strategy equilibrium payoff",
+    "subgoals": [
+      "Solve dominance-solvable games by iterated elimination",
+      "Read equilibrium payoffs after dominance elimination",
+      "Verify uniqueness of the pure equilibrium"
+    ]
+  }
+]

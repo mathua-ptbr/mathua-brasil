@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Plane Couette velocity profile",
+    "section": "Plane Couette velocity profile",
+    "subgoals": [
+      "Solve plane Couette flow for a linear velocity profile",
+      "Evaluate velocity at a point between the plates",
+      "Compute constant shear rate and wall shear stress in Couette flow"
+    ]
+  },
+  {
+    "label": "Plane Poiseuille maximum velocity",
+    "section": "Plane Poiseuille maximum velocity",
+    "subgoals": [
+      "Derive the plane Poiseuille parabolic profile and maximum velocity",
+      "Compute maximum velocity from gap, pressure drop, viscosity and length",
+      "Apply no-slip boundary conditions at both plates"
+    ]
+  },
+  {
+    "label": "Hagen-Poiseuille pipe flow",
+    "section": "Hagen-Poiseuille pipe flow",
+    "subgoals": [
+      "Derive Hagen-Poiseuille flow rate from the circular pipe momentum balance",
+      "Compute pipe flow rate from diameter, pressure drop, viscosity and length",
+      "Explain the fourth-power dependence on pipe radius and its practical consequence"
+    ]
+  }
+]

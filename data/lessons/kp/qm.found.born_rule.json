@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Normalization of continuous wavefunctions",
+    "section": "Normalization of continuous wavefunctions",
+    "subgoals": [
+      "Compute normalization constant A from integral of |A f(x)|^2 dx = 1 for piecewise or exponential wavefunctions",
+      "Verify SI units of 1D and 3D wavefunctions (m^-1/2 and m^-3/2) and probability densities",
+      "Recognize that global phase factors e^(i gamma) leave |psi|^2 and normalization invariant"
+    ]
+  },
+  {
+    "label": "Interval detection probabilities",
+    "section": "Interval detection probabilities",
+    "subgoals": [
+      "Evaluate P(a <= x <= b) = integral from a to b of |psi(x)|^2 dx for normalized 1D states",
+      "Use small-bin approximation P = |psi(x_0)|^2 delta x to estimate narrow-detector hit probabilities",
+      "Compute expectation value <x> or median position from symmetry and probability density"
+    ]
+  },
+  {
+    "label": "Discrete basis expansion and Born rule",
+    "section": "Discrete basis expansion and Born rule",
+    "subgoals": [
+      "Normalize discrete superposition coefficients so sum of |c_n|^2 equals 1",
+      "Calculate outcome probabilities P_n = |c_n|^2 for complex expansion amplitudes c_n",
+      "Compute expected measurement value sum of a_n |c_n|^2 from an orthonormal state expansion"
+    ]
+  }
+]

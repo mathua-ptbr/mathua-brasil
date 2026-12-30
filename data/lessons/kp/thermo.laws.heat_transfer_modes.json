@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Steady-state Fourier conduction and thermal resistance",
+    "section": "Steady-state Fourier conduction and thermal resistance",
+    "subgoals": [
+      "Calculate conductive heat current Q_dot = k A Delta T / L through a homogeneous slab",
+      "Combine series slabs using additive thermal resistances R_th = L / (k A)",
+      "Determine interface temperatures in composite layered walls"
+    ]
+  },
+  {
+    "label": "Newtonian convective cooling",
+    "section": "Newtonian convective cooling",
+    "subgoals": [
+      "Apply Newton's law of cooling Q_dot = h A (T_s - T_inf) at a solid-fluid boundary",
+      "Combine convective boundary resistance 1/(h A) with conductive wall resistance",
+      "Predict steady heat loss rate from overall heat transfer coefficients"
+    ]
+  },
+  {
+    "label": "Thermal diffusivity and diffusion timescale",
+    "section": "Thermal diffusivity and diffusion timescale",
+    "subgoals": [
+      "Compute thermal diffusivity alpha = k / (rho c_p) from material constants",
+      "Estimate characteristic thermal equilibration time tau = L^2 / alpha",
+      "Predict how thermal penetration depth scales as sqrt(alpha t)"
+    ]
+  }
+]

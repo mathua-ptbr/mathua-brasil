@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Operator splitting and the Lie-Trotter theorem",
+    "section": "Operator splitting and the Lie-Trotter theorem",
+    "subgoals": [
+      "Compute the first-order Trotter splitting commutator bound t^2 ||[A, B]|| / (2n)",
+      "Compare Lie-Trotter O(t^2/n) error scaling against symmetric Strang O(t^3/n^2) scaling",
+      "Verify essential self-adjointness of A + B on D(A) intersect D(B) as the Trotter hypothesis"
+    ]
+  },
+  {
+    "label": "From time slicing to the Feynman action functional",
+    "section": "From time slicing to the Feynman action functional",
+    "subgoals": [
+      "Evaluate the time-sliced classical action S_n along piecewise-linear discrete paths",
+      "Compute the exact free-particle propagator phase m(x_f - x_i)^2 / (2 hbar t)",
+      "Compare action values of perturbed discrete paths against the stationary classical trajectory"
+    ]
+  },
+  {
+    "label": "Stationary phase and the classical limit hbar -> 0",
+    "section": "Stationary phase and the classical limit hbar -> 0",
+    "subgoals": [
+      "Explain why Cameron's theorem forbids a countably additive real-time Feynman path measure",
+      "Apply stationary phase delta S = 0 to recover classical Euler-Lagrange trajectories",
+      "Compute the quadratic action excess delta S = m (delta x)^2 / Delta t for a midpoint path perturbation"
+    ]
+  }
+]

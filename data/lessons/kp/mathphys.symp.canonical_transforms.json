@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Symplectic Jacobian condition and Sp(2n, R)",
+    "section": "Symplectic Jacobian condition and Sp(2n, R)",
+    "subgoals": [
+      "Test whether a linear phase-space transformation satisfies S^T J S = J",
+      "Compute the dimension of the symplectic group Sp(2n, R) and compare it with SL(2n, R)",
+      "Solve for unknown entries of a symplectic matrix from preservation of omega"
+    ]
+  },
+  {
+    "label": "Preservation of Poisson brackets and Hamilton's equations",
+    "section": "Preservation of Poisson brackets and Hamilton's equations",
+    "subgoals": [
+      "Verify the fundamental Poisson brackets {Q^i, P_j} = delta^i_j for a candidate coordinate change",
+      "Transform a Hamiltonian under a canonical transformation and verify the new equations of motion",
+      "Identify why determinant one fails to imply canonicity for two or more degrees of freedom"
+    ]
+  },
+  {
+    "label": "Generating functions of the four classical types",
+    "section": "Generating functions of the four classical types",
+    "subgoals": [
+      "Derive the explicit canonical map (q, p) -> (Q, P) from a type-1 or type-2 generating function",
+      "Check the nondegeneracy of the mixed Hessian determinant of a generating function",
+      "Evaluate transformed coordinates and momenta from a parameterized generating function"
+    ]
+  }
+]

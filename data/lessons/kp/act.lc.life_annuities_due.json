@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Whole-life annuity-due present value",
+    "section": "Whole-life annuity-due present value",
+    "subgoals": [
+      "Sum discounted survival probabilities to evaluate $\\ddot a_x$",
+      "Use the geometric closed form $1/(1-pv)$ under constant survival",
+      "Interpret why the issue payment makes the due annuity larger"
+    ]
+  },
+  {
+    "label": "Annuity-immediate from annuity-due",
+    "section": "Annuity-immediate from annuity-due",
+    "subgoals": [
+      "Derive $a_x=\\ddot a_x-1$ from payment timing",
+      "Compute $a_x=pv/(1-pv)$ for specified $p$ and $i$",
+      "Contrast annuity-due and annuity-immediate cash-flow timing"
+    ]
+  },
+  {
+    "label": "Temporary life annuity-due",
+    "section": "Temporary life annuity-due",
+    "subgoals": [
+      "Truncate the due sum at $n$ payments to get $\\ddot a_{x:\\overline{n}|}$",
+      "Evaluate a temporary annuity-due for given $n,p,i$",
+      "Check convergence of the infinite annuity at $p=1$ and $i=0$"
+    ]
+  }
+]

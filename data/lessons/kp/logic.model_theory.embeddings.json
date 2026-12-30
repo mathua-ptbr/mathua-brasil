@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Substructures versus elementary substructures",
+    "section": "Substructures versus elementary substructures",
+    "subgoals": [
+      "Distinguish quantifier-free preservation in substructures from full parameter-formula preservation in elementary substructures",
+      "Construct a formula with parameters witnessing that an isomorphic substructure is not elementary",
+      "Verify upward persistence of existential formulas and downward persistence of universal formulas"
+    ]
+  },
+  {
+    "label": "Elementary embeddings and the elementary diagram",
+    "section": "Elementary embeddings and the elementary diagram",
+    "subgoals": [
+      "Count embeddings between finite relational structures and identify when finite embeddings can be elementary",
+      "Formulate the elementary diagram ElDiag(M) and relate its models to elementary embeddings of M",
+      "Verify that every elementary embedding is an injective homomorphism reflecting all relations"
+    ]
+  },
+  {
+    "label": "Tarski-Vaught test and unions of elementary chains",
+    "section": "Tarski-Vaught test and unions of elementary chains",
+    "subgoals": [
+      "Apply the Tarski-Vaught witness test to verify an elementary substructure in an ordered or algebraic model",
+      "Check how Tarski-Vaught witnesses automatically enforce closure under constants and function symbols",
+      "Deduce elementarity of the union of an ascending elementary chain by induction on formula complexity"
+    ]
+  }
+]

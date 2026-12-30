@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Configuration spaces, Hamiltonians and boundary conditions",
+    "section": "Configuration spaces, Hamiltonians and boundary conditions",
+    "subgoals": [
+      "Compute the Ising Hamiltonian H_Lambda^eta(sigma) with free, periodic or fixed boundary conditions",
+      "Count interior bonds and boundary bonds on finite hypercubic lattices without double-counting",
+      "Compute configuration space cardinality q^|Lambda| for Ising and q-state Potts models"
+    ]
+  },
+  {
+    "label": "Finite-volume Gibbs distributions and partition functions",
+    "section": "Finite-volume Gibbs distributions and partition functions",
+    "subgoals": [
+      "Evaluate finite-volume partition functions, Boltzmann probabilities and spin-spin correlations",
+      "Obtain magnetization and magnetic susceptibility as derivatives of ln Z with respect to beta h",
+      "Explain why finite-volume partition functions are analytic and cannot exhibit sharp phase transitions"
+    ]
+  },
+  {
+    "label": "Gibbs variational principle and relative entropy",
+    "section": "Gibbs variational principle and relative entropy",
+    "subgoals": [
+      "Compute the Helmholtz free-energy functional E_nu[H] - beta^(-1) S(nu) for trial distributions",
+      "Express the excess free energy F(nu) - F(mu) directly via Kullback-Leibler divergence",
+      "Identify why non-coercive continuous spin Hamiltonians fail to admit normalizable Gibbs measures"
+    ]
+  }
+]

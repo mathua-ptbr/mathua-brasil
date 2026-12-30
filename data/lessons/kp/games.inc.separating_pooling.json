@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Separating equilibrium payoffs and incentives",
+    "section": "Separating equilibrium payoffs and incentives",
+    "subgoals": [
+      "Compute the high type's net separating advantage",
+      "Check both types' incentive constraints in a separating equilibrium",
+      "Explain why separation requires different education costs across types"
+    ]
+  },
+  {
+    "label": "Pooling equilibrium and the pooling wage",
+    "section": "Pooling equilibrium and the pooling wage",
+    "subgoals": [
+      "Compute a pooling wage from prior and type productivities",
+      "State conditions for a pooling equilibrium",
+      "Explain the role of off-path beliefs in supporting pooling"
+    ]
+  },
+  {
+    "label": "Incentive-compatible education threshold",
+    "section": "Incentive-compatible education threshold",
+    "subgoals": [
+      "Derive the minimum education level preventing low-type mimicry",
+      "Evaluate the pooling wage at equal priors",
+      "Check the indifference boundary in a separating equilibrium"
+    ]
+  }
+]

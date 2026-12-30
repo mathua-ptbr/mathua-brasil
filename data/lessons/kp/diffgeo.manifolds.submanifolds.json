@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Embedded submanifolds and level sets using regular level sets and the implicit function theorem",
+      "Identify the ambient space, dimension and edge conditions in regular level sets and the implicit function theorem",
+      "Distinguish the intrinsic notion in Embedded submanifolds and level sets from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Embedded submanifolds and level sets with every hypothesis on regular level sets and the implicit function theorem",
+      "Reconstruct the proof step for regular level sets and the implicit function theorem in Embedded submanifolds and level sets",
+      "Locate where each hypothesis on regular level sets and the implicit function theorem is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Embedded submanifolds and level sets step by step",
+      "Test a limiting case or counterexample for regular level sets and the implicit function theorem",
+      "Correct the misconception about regular level sets and the implicit function theorem with explicit conditions"
+    ]
+  }
+]

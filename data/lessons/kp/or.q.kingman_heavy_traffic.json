@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Kingman parameters and approximation formula",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define arrival and service rates, traffic intensity and squared coefficients of variation",
+      "Write Kingman's waiting-time and queue-length approximations",
+      "Identify the M/M/1 special case where both squared coefficients equal one"
+    ]
+  },
+  {
+    "label": "Variability decomposition and heavy traffic",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Relate Kingman's formula to Pollaczek-Khinchine and symmetrize arrival and service variability",
+      "Explain the heavy-traffic scaling factor rho/(1-rho) as utilization approaches one",
+      "State when autocorrelation of arrivals or service breaks the approximation"
+    ]
+  },
+  {
+    "label": "Kingman approximation calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute waiting time in minutes from rates and squared coefficients of variation",
+      "Derive mean queue length from waiting time through Little's law",
+      "Evaluate the heavy-traffic formula at utilization 0.9 from service time and variability"
+    ]
+  }
+]

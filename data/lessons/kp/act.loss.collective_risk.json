@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Compound aggregate variance from frequency and severity moments",
+    "section": "Compound aggregate variance from frequency and severity moments",
+    "subgoals": [
+      "Apply the law of total expectation to get $\\mathrm{E}[S]=\\mathrm{E}[N]\\mu_X$",
+      "Derive $\\operatorname{Var}(S)=\\mathrm{E}[N]\\sigma_X^2+\\operatorname{Var}(N)\\mu_X^2$",
+      "Compute compound variance from frequency and severity moments"
+    ]
+  },
+  {
+    "label": "Compound Poisson-gamma aggregate variance",
+    "section": "Compound Poisson-gamma aggregate variance",
+    "subgoals": [
+      "Simplify compound Poisson variance to $\\lambda\\mathrm{E}[X^2]$",
+      "Compute gamma second moment $\\alpha(\\alpha+1)\\theta^2$ and aggregate variance",
+      "Explain why Poisson frequency cancels the two variance components"
+    ]
+  },
+  {
+    "label": "Probability of zero aggregate claims under Poisson frequency",
+    "section": "Probability of zero aggregate claims under Poisson frequency",
+    "subgoals": [
+      "Relate $\\Pr(S=0)$ to $\\Pr(N=0)$ for positive severities",
+      "Compute $e^{-n\\lambda}$ for independent Poisson units",
+      "Identify when zero severity claims would alter the zero probability"
+    ]
+  }
+]

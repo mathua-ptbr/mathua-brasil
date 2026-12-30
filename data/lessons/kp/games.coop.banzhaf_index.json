@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Pivotal coalitions and raw Banzhaf counts",
+    "section": "Pivotal coalitions and raw Banzhaf counts",
+    "subgoals": [
+      "Identify pivotal coalitions in a small weighted voting game",
+      "Apply the quota-crossing inequality to count pivotal coalitions",
+      "Explain why weights alone do not determine power"
+    ]
+  },
+  {
+    "label": "Total pivotal counts and normalization",
+    "section": "Total pivotal counts and normalization",
+    "subgoals": [
+      "Compute total raw Banzhaf counts across players",
+      "Normalize a raw count by the total pivotal count",
+      "Compare normalized indices across players"
+    ]
+  },
+  {
+    "label": "Banzhaf power percentages",
+    "section": "Banzhaf power percentages",
+    "subgoals": [
+      "Convert raw Banzhaf counts to percentage power indices",
+      "Check that normalized indices sum to one",
+      "Round a normalized index under a stated convention"
+    ]
+  }
+]

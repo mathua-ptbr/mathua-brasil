@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions of factor models and APT",
+    "section": "Arbitrage pricing theory and factor models: definition and assumptions",
+    "subgoals": [
+      "Write the linear factor return model with loadings, factor realizations and idiosyncratic shocks",
+      "State the APT expected return equation and the no-arbitrage and well-diversified portfolio assumptions",
+      "Define a factor-neutral portfolio through its zero factor exposures"
+    ]
+  },
+  {
+    "label": "No-arbitrage derivation and portfolio beta",
+    "section": "Arbitrage pricing theory and factor models: derivation and core formulas",
+    "subgoals": [
+      "Construct a zero-cost portfolio with identical factor exposures to argue expected return must be linear in betas",
+      "Derive portfolio factor beta as the weighted average of asset betas",
+      "Solve for the weight that makes a two-asset portfolio neutral to one factor"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Arbitrage pricing theory and factor models: worked example and boundary cases",
+    "subgoals": [
+      "Compute a two-factor APT expected return from factor risk premiums and loadings",
+      "Construct a factor-neutral long-short pair of assets with distinct betas",
+      "Check the zero-beta boundary and the single-market-factor CAPM reduction"
+    ]
+  }
+]

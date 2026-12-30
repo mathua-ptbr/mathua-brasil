@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Control variate and stratified definitions",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define adjusted estimator Ybar+beta(muX-Xbar) and known-control-mean assumption",
+      "Write optimal control-variate residual variance v(1-rho^2)",
+      "Write stratified estimator variance v/(K n_i) for equal strata and sample sizes"
+    ]
+  },
+  {
+    "label": "Unbiasedness and variance derivation",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Prove control-variate unbiasedness from linearity of expectation",
+      "Minimize control-variate variance over beta to derive rho^2 reduction",
+      "Derive stratified variance with squared stratum weights and within-stratum sample means"
+    ]
+  },
+  {
+    "label": "Control and stratification calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Calculate adjusted estimate from response mean, control mean, known expectation and beta",
+      "Compute residual variance from v and correlation rho",
+      "Calculate stratified standard error from within variance, strata count and samples per stratum"
+    ]
+  }
+]

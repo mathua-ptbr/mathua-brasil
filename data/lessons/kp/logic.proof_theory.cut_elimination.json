@@ -1,0 +1,29 @@
+[
+  {
+    "label": "The cut rule and its direct consequences",
+    "section": "The cut rule and its direct consequences",
+    "subgoals": [
+      "Identify the cut formula and the two premise sequents in an instance of the cut rule",
+      "Derive the subformula property and consistency from cut elimination",
+      "Compose a proof of a sequent with a proof of an implication to simulate a cut"
+    ]
+  },
+  {
+    "label": "Cut rank, proof height and termination measures",
+    "section": "Cut rank, proof height and termination measures",
+    "subgoals": [
+      "Compute the logical size and cut rank of a formula and a derivation",
+      "Perform a principal cut reduction on conjunction, disjunction, implication and quantifier cases",
+      "Explain why commuting conversions preserve rank while lowering the height measure"
+    ]
+  },
+  {
+    "label": "Constructive content and bounds",
+    "section": "Constructive content and bounds",
+    "subgoals": [
+      "State the midsequent theorem and its role in first-order cut elimination",
+      "Estimate the size increase when a cut duplicates a proof into multiple uses",
+      "Distinguish the cut-free derivation produced by reduction from the original derivation tree"
+    ]
+  }
+]

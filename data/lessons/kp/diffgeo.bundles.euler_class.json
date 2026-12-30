@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Euler class and Gauss-Bonnet using top obstruction class, Gauss-Bonnet and Euler characteristic",
+      "Identify the ambient space, dimension and edge conditions in top obstruction class, Gauss-Bonnet and Euler characteristic",
+      "Distinguish the intrinsic notion in Euler class and Gauss-Bonnet from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Euler class and Gauss-Bonnet with every hypothesis on top obstruction class, Gauss-Bonnet and Euler characteristic",
+      "Reconstruct the proof step for top obstruction class, Gauss-Bonnet and Euler characteristic in Euler class and Gauss-Bonnet",
+      "Locate where each hypothesis on top obstruction class, Gauss-Bonnet and Euler characteristic is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Euler class and Gauss-Bonnet step by step",
+      "Test a limiting case or counterexample for top obstruction class, Gauss-Bonnet and Euler characteristic",
+      "Correct the misconception about top obstruction class, Gauss-Bonnet and Euler characteristic with explicit conditions"
+    ]
+  }
+]

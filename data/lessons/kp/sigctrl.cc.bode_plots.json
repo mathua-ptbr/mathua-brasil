@@ -1,0 +1,29 @@
+[
+  {
+    "label": "First-order exact magnitude in decibels",
+    "section": "First-order exact magnitude in decibels",
+    "subgoals": [
+      "Substitute omega equals r times corner into K/sqrt(1+r^2)",
+      "Convert exact linear magnitude to decibels with 20 log10",
+      "Recall the 3.01 dB drop at the corner frequency"
+    ]
+  },
+  {
+    "label": "Straight-line high-frequency asymptote",
+    "section": "Straight-line high-frequency asymptote",
+    "subgoals": [
+      "Evaluate K/r in decibels above the corner",
+      "Compare asymptotic with exact magnitude at a specified ratio",
+      "State the slope in dB per decade of a real pole"
+    ]
+  },
+  {
+    "label": "Phase transition at the corner",
+    "section": "Phase transition at the corner",
+    "subgoals": [
+      "Compute phase as minus arctangent of f over fc",
+      "Evaluate the minus 45 degree point at the corner frequency",
+      "Relate decade offsets to approximately minus six and minus eighty-four degrees"
+    ]
+  }
+]

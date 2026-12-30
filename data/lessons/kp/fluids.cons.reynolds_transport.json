@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Reynolds transport of a scalar",
+    "section": "Reynolds transport of a scalar",
+    "subgoals": [
+      "State the Reynolds transport theorem for a scalar extensive quantity",
+      "Apply the theorem to a steady control volume with uniform inlet and outlet",
+      "Evaluate net enthalpy or energy transport from density, flow rate and specific quantity"
+    ]
+  },
+  {
+    "label": "Mass balance for a control volume",
+    "section": "Mass balance for a control volume",
+    "subgoals": [
+      "Derive the control-volume mass balance from the transport theorem",
+      "Compute the rate of mass accumulation from inlet and outlet flow rates",
+      "Interpret the sign of the control-volume storage term"
+    ]
+  },
+  {
+    "label": "Flux through an inclined surface",
+    "section": "Flux through an inclined surface",
+    "subgoals": [
+      "Compute volumetric flux through a flat surface from velocity and area",
+      "Project velocity onto the surface normal with a cosine factor",
+      "Explain why grazing flow produces zero flux"
+    ]
+  }
+]

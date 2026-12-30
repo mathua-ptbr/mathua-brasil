@@ -1,0 +1,29 @@
+[
+  {
+    "label": "All-pass impulse response from a first-order section",
+    "section": "All-pass impulse response from a first-order section",
+    "subgoals": [
+      "Expand (z^{-1}-a)/(1-az^{-1}) into a direct term and geometric tail",
+      "Compute impulse response sample h[N] for N at least one",
+      "State the stability condition absolute a less than one"
+    ]
+  },
+  {
+    "label": "Group delay of an all-pass section",
+    "section": "Group delay of an all-pass section",
+    "subgoals": [
+      "Evaluate the first-order all-pass group delay at Omega equal to zero",
+      "Relate a approaching one to diverging group delay",
+      "Explain why all-pass sections equalize phase without changing magnitude"
+    ]
+  },
+  {
+    "label": "Minimum-phase reflection and DC gain",
+    "section": "Minimum-phase reflection and DC gain",
+    "subgoals": [
+      "Reflect an outside zero z0 to 1/z0 with scaling z0",
+      "Verify unit-circle magnitude preservation by the scaling factor",
+      "Compute the DC gain of the reflected minimum-phase system"
+    ]
+  }
+]

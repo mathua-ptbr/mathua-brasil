@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Absolute integrability for continuous systems",
+    "section": "Absolute integrability for continuous systems",
+    "subgoals": [
+      "Compute the L1 norm of a causal exponential impulse response",
+      "Use the L1 bound to limit output amplitude for bounded inputs",
+      "Recognize divergence when the decay rate reaches zero"
+    ]
+  },
+  {
+    "label": "Absolute summability for geometric responses",
+    "section": "Absolute summability for geometric responses",
+    "subgoals": [
+      "Sum the absolute values of a causal geometric impulse response",
+      "Include both tails for a two-sided geometric sequence",
+      "Relate the sum formula to the condition r<1"
+    ]
+  },
+  {
+    "label": "Relating poles to bounded-input gain",
+    "section": "Relating poles to bounded-input gain",
+    "subgoals": [
+      "Match left-half-plane poles to continuous-time BIBO stability",
+      "Match unit-circle interior poles to discrete-time BIBO stability",
+      "Distinguish bounded impulse response from absolutely integrable impulse response"
+    ]
+  }
+]

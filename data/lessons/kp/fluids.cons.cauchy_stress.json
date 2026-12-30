@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Traction vector from Cauchy stress",
+    "section": "Traction vector from Cauchy stress",
+    "subgoals": [
+      "Compute a traction vector by multiplying the stress tensor by a unit normal",
+      "Evaluate the magnitude of traction on an inclined plane",
+      "Recognise that stress has units of force per area and tension positive"
+    ]
+  },
+  {
+    "label": "Normal and shear traction components",
+    "section": "Normal and shear traction components",
+    "subgoals": [
+      "Project a traction vector onto the plane normal to get normal stress",
+      "Apply the plane-stress normal stress transformation formula",
+      "Obtain shear traction from the Pythagorean relation between traction and normal stress"
+    ]
+  },
+  {
+    "label": "Hydrostatic pressure and mean stress",
+    "section": "Hydrostatic pressure and mean stress",
+    "subgoals": [
+      "Compute hydrostatic pressure from the negative trace of stress",
+      "Recognise isotropic compressive stress sigma = -p I",
+      "Keep tension-positive and pressure-positive conventions distinct"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Uniaxial stress and axial strain",
+    "section": "Uniaxial stress and axial strain",
+    "subgoals": [
+      "Compute axial stress from Young's modulus, original length and extension",
+      "Convert extension units consistently before forming strain",
+      "State the small-strain and uniaxial-stress conditions of Hooke's law"
+    ]
+  },
+  {
+    "label": "Hooke's law in shear",
+    "section": "Hooke's law in shear",
+    "subgoals": [
+      "Relate shear modulus to Young's modulus and Poisson's ratio",
+      "Compute shear stress from shear strain and shear modulus",
+      "Interpret shear strain as an angular distortion in radians"
+    ]
+  },
+  {
+    "label": "Volumetric strain and bulk modulus",
+    "section": "Volumetric strain and bulk modulus",
+    "subgoals": [
+      "Compute volume change under hydrostatic pressure from bulk modulus",
+      "Convert liters to milliliters for small volumetric changes",
+      "Relate bulk modulus to Young's modulus and Poisson's ratio"
+    ]
+  }
+]

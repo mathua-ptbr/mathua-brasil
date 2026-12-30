@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Semantic properties and extensional equivalence",
+    "section": "Semantic properties and extensional equivalence",
+    "subgoals": [
+      "Test whether an index property is extensional by checking invariance under equality of partial functions",
+      "Define the Rice transition program T(e,x) that runs phi_e(x) and then behaves as a fixed program b",
+      "Derive a decision procedure for the halting problem from a decider for a nontrivial extensional set"
+    ]
+  },
+  {
+    "label": "Consequence for recursively enumerable sets and index sets",
+    "section": "Consequence for recursively enumerable sets and index sets",
+    "subgoals": [
+      "Count behavior classes and the unions of classes that define extensional properties",
+      "Give examples of semantic properties that are r.e. and explain why Rice's theorem still allows them",
+      "Distinguish decidable syntactic properties from undecidable semantic properties of programs"
+    ]
+  },
+  {
+    "label": "Index sets, padding and syntactic versus semantic properties",
+    "section": "Index sets, padding and syntactic versus semantic properties",
+    "subgoals": [
+      "Use the padding lemma to produce infinitely many indices of the same partial recursive function",
+      "Construct a decidable index set that is not extensional to show the necessity of the extensionality hypothesis",
+      "Apply the s-m-n theorem to build the computable map g(e,x) used in Rice's proof"
+    ]
+  }
+]

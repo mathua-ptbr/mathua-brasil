@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Strategy-proofness and dictatorial rules",
+    "section": "Strategy-proofness and dictatorial rules",
+    "subgoals": [
+      "State the Gibbard-Satterthwaite theorem and its hypotheses",
+      "Count dictatorial social choice functions for n voters",
+      "Explain why truthful reporting is a dominant strategy under dictatorship"
+    ]
+  },
+  {
+    "label": "Manipulating coalitions and reports",
+    "section": "Manipulating coalitions and reports",
+    "subgoals": [
+      "Count potential manipulating coalitions of a given size",
+      "Explain how coordinated misreports can change outcomes",
+      "Connect manipulation incentives to strategy-proofness"
+    ]
+  },
+  {
+    "label": "Manipulation gains and incentive measures",
+    "section": "Manipulation gains and incentive measures",
+    "subgoals": [
+      "Compute utility gain from misreporting",
+      "Test whether a reported manipulation is profitable",
+      "Relate individual manipulation gains to strategy-proofness"
+    ]
+  }
+]

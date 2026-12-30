@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Causal classification and the reverse Cauchy-Schwarz inequality",
+    "section": "Causal classification and the reverse Cauchy-Schwarz inequality",
+    "subgoals": [
+      "Classify tangent vectors as timelike, null or spacelike from the spacetime interval ds^2 = g(v, v)",
+      "Compute proper time sqrt(-g(v, v)) and verify the reverse Cauchy-Schwarz and reverse triangle inequalities",
+      "Track metric signature conversions between (-,+,+,+) and (+,-,-,-)"
+    ]
+  },
+  {
+    "label": "Chronological future, causal future and global hyperbolicity",
+    "section": "Chronological future, causal future and global hyperbolicity",
+    "subgoals": [
+      "Distinguish chronological future I^+(p) from causal future J^+(p) in flat and curved spacetimes",
+      "Identify closed timelike curves and verify whether a spacelike slice is a global Cauchy hypersurface",
+      "Check orthogonality properties of timelike, null and spacelike subspaces"
+    ]
+  },
+  {
+    "label": "Conformal invariance of light cones",
+    "section": "Conformal invariance of light cones",
+    "subgoals": [
+      "Verify that conformal rescalings g_tilde = Omega^2 g preserve null cones and causal relations",
+      "Compute light-cone opening slopes dt/dx in static metric slices",
+      "Explain why Penrose diagrams preserve causal structure while compactifying infinity"
+    ]
+  }
+]

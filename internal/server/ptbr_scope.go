@@ -9,7 +9,7 @@ import (
 
 // ptbrShowUniversity controls whether university-only courses/domains are exposed.
 // Flip to true to reveal the full upstream catalog without changing any data files.
-var ptbrShowUniversity = false
+var ptbrShowUniversity = true
 
 // Active domains for Fundamental I/II + Ensino Médio + ENEM (12 of 24).
 var ptbrActiveDomains = map[string]bool{

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Riemannian metrics using positive definite symmetric inner products varying smoothly",
+      "Identify the ambient space, dimension and edge conditions in positive definite symmetric inner products varying smoothly",
+      "Distinguish the intrinsic notion in Riemannian metrics from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Riemannian metrics with every hypothesis on positive definite symmetric inner products varying smoothly",
+      "Reconstruct the proof step for positive definite symmetric inner products varying smoothly in Riemannian metrics",
+      "Locate where each hypothesis on positive definite symmetric inner products varying smoothly is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Riemannian metrics step by step",
+      "Test a limiting case or counterexample for positive definite symmetric inner products varying smoothly",
+      "Correct the misconception about positive definite symmetric inner products varying smoothly with explicit conditions"
+    ]
+  }
+]

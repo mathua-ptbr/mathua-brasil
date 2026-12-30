@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Curie's law for paramagnetic susceptibility and magnetization",
+    "section": "Curie's law for paramagnetic susceptibility and magnetization",
+    "subgoals": [
+      "Compute paramagnetic susceptibility chi_m = C_C / T using absolute temperature in kelvin",
+      "Evaluate paramagnetic magnetization M = (C_C / T) H in the weak-field regime",
+      "Identify why Curie's law breaks down near magnetic saturation or below a Curie temperature"
+    ]
+  },
+  {
+    "label": "Magnetic flux enhancement in a high-permeability ferromagnetic core",
+    "section": "Magnetic flux enhancement in a high-permeability ferromagnetic core",
+    "subgoals": [
+      "Compute core magnetic field B = mu_0 mu_r N I / l inside a ferromagnetic toroid",
+      "Calculate magnetic flux Phi_B = B A amplified by relative permeability",
+      "Distinguish soft low-hysteresis core materials from hard permanent magnets"
+    ]
+  },
+  {
+    "label": "Magnetic circuit reluctance and air-gap flux",
+    "section": "Magnetic circuit reluctance and air-gap flux",
+    "subgoals": [
+      "Compute core and air-gap magnetic reluctances R = l / (mu A)",
+      "Solve magnetic flux Phi_B = N I / (R_core + R_gap) for a gapped magnetic circuit",
+      "Explain why a small air gap dominates total reluctance when g > l_core / mu_r"
+    ]
+  }
+]

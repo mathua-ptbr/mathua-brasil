@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Symplectic actions and infinitesimal generators",
+    "section": "Symplectic actions and infinitesimal generators",
+    "subgoals": [
+      "Compute the fundamental vector field xi_M for a Lie group action on phase space",
+      "Evaluate the cotangent-lift momentum map <mu(q,p), xi> = <p, xi_Q(q)>",
+      "Check whether a symplectic action admits a global momentum map via exactness of iota_{xi_M} omega"
+    ]
+  },
+  {
+    "label": "Equivariance and comomentum Lie algebra homomorphisms",
+    "section": "Equivariance and comomentum Lie algebra homomorphisms",
+    "subgoals": [
+      "Verify equivariance of a momentum map via Poisson brackets {mu^xi, mu^eta} = mu^[xi, eta]",
+      "Compute the Lie algebra 2-cocycle measuring failure of equivariance for phase-space translations",
+      "Determine the momentum map for U(1) rotations on C^n as a quadratic form"
+    ]
+  },
+  {
+    "label": "Symplectic Noether theorem and cotangent lifts",
+    "section": "Symplectic Noether theorem and cotangent lifts",
+    "subgoals": [
+      "Compute angular momentum and oscillator U(1) momentum map values at concrete phase-space points",
+      "Verify invariance of a Hamiltonian under a symmetry generator to deduce momentum conservation",
+      "Identify the dimension of the momentum map target g* for classical symmetry groups"
+    ]
+  }
+]

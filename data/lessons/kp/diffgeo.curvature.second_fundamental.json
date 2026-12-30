@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Second fundamental form using the shape operator and Gauss equation for an immersed surface",
+      "Identify the ambient space, dimension and edge conditions in the shape operator and Gauss equation for an immersed surface",
+      "Distinguish the intrinsic notion in Second fundamental form from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Second fundamental form with every hypothesis on the shape operator and Gauss equation for an immersed surface",
+      "Reconstruct the proof step for the shape operator and Gauss equation for an immersed surface in Second fundamental form",
+      "Locate where each hypothesis on the shape operator and Gauss equation for an immersed surface is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Second fundamental form step by step",
+      "Test a limiting case or counterexample for the shape operator and Gauss equation for an immersed surface",
+      "Correct the misconception about the shape operator and Gauss equation for an immersed surface with explicit conditions"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Skew-symmetric pairings and even dimension",
+    "section": "Skew-symmetric pairings and even dimension",
+    "subgoals": [
+      "Evaluate the canonical symplectic two-form on pairs of phase-space tangent vectors",
+      "Verify skew-symmetry and nondegeneracy of a two-form matrix using its determinant",
+      "Determine phase-space dimension from configuration degrees of freedom"
+    ]
+  },
+  {
+    "label": "Closedness and the cotangent bundle prototype",
+    "section": "Closedness and the cotangent bundle prototype",
+    "subgoals": [
+      "Compute the exterior derivative of a two-form to test closedness",
+      "Derive the canonical symplectic form on a cotangent bundle from the tautological one-form",
+      "Track the symplectic sign convention between dq wedge dp and dp wedge dq"
+    ]
+  },
+  {
+    "label": "Symplectic linear algebra and volume forms",
+    "section": "Symplectic linear algebra and volume forms",
+    "subgoals": [
+      "Construct a symplectic basis from a nondegenerate skew-symmetric form",
+      "Compute the Liouville volume form from the n-th exterior power of omega",
+      "Use de Rham cohomology obstruction to rule out symplectic structures on compact manifolds"
+    ]
+  }
+]

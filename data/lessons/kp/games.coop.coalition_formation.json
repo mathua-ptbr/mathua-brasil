@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Coalition payoffs and per-member values",
+    "section": "Coalition payoffs and per-member values",
+    "subgoals": [
+      "Compute per-member payoff from a coalition value function",
+      "Divide quadratic coalition value equally among members",
+      "Compare per-member payoffs across coalition sizes"
+    ]
+  },
+  {
+    "label": "Individual deviation incentives",
+    "section": "Individual deviation incentives",
+    "subgoals": [
+      "Compute payoff gain from leaving a coalition",
+      "Compare coalition payoffs with singleton payoff",
+      "Explain how congestion costs affect coalition stability"
+    ]
+  },
+  {
+    "label": "Coalition structure counts",
+    "section": "Coalition structure counts",
+    "subgoals": [
+      "Count equal-size coalitions in a partition",
+      "Check whether a coalition size divides the player count",
+      "Describe a coalition structure as a partition of players"
+    ]
+  }
+]

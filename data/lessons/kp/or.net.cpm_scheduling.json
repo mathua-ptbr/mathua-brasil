@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Activity network timing definitions",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define ES, EF, LS, LF, total slack and project duration on a precedence DAG",
+      "State the deterministic-duration and acyclic-precedence assumptions",
+      "Recognize that criticality depends on path duration rather than activity count"
+    ]
+  },
+  {
+    "label": "Forward-backward pass derivation",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Derive the forward pass recurrence from predecessor completion requirements",
+      "Derive the backward pass recurrence from successor latest starts",
+      "Prove that zero total slack characterizes activities on longest paths"
+    ]
+  },
+  {
+    "label": "CPM schedule computation",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute parallel path lengths and the project makespan for a given network",
+      "Calculate total slack from earliest start, duration and latest finish",
+      "Compute slack of a shorter parallel path against the project duration"
+    ]
+  }
+]

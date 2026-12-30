@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Equalizers as solutions of equations",
+    "section": "Equalizers as solutions of equations",
+    "subgoals": [
+      "State the definition and hypotheses in equalizers as solutions of equations",
+      "Compute the finite count or construction in equalizers as solutions of equations",
+      "Test a boundary case or counterexample for equalizers as solutions of equations"
+    ]
+  },
+  {
+    "label": "Equalizers are monomorphisms",
+    "section": "Equalizers are monomorphisms",
+    "subgoals": [
+      "State the definition and hypotheses in equalizers are monomorphisms",
+      "Compute the finite count or construction in equalizers are monomorphisms",
+      "Test a boundary case or counterexample for equalizers are monomorphisms"
+    ]
+  },
+  {
+    "label": "Equalizers modulo integers",
+    "section": "Equalizers modulo integers",
+    "subgoals": [
+      "State the definition and hypotheses in equalizers modulo integers",
+      "Compute the finite count or construction in equalizers modulo integers",
+      "Test a boundary case or counterexample for equalizers modulo integers"
+    ]
+  }
+]

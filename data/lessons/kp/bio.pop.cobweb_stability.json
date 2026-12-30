@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Cobweb construction and diagonal step",
+    "section": "Cobweb construction and diagonal step",
+    "subgoals": [
+      "Construct one cobweb step from x0 using the graph and diagonal",
+      "Interpret the sign of F(x0)-x0 as the direction of the next iterate",
+      "Identify fixed points as intersections of graph and diagonal"
+    ]
+  },
+  {
+    "label": "Multiplier criterion for local stability",
+    "section": "Multiplier criterion for local stability",
+    "subgoals": [
+      "Derive the linearized error recursion epsilon_{t+1}=mu epsilon_t",
+      "Classify stability from the absolute value of the multiplier",
+      "Apply the criterion to the logistic map fixed point"
+    ]
+  },
+  {
+    "label": "Convergence and nonconvergent orbits",
+    "section": "Convergence and nonconvergent orbits",
+    "subgoals": [
+      "Distinguish monotone from oscillatory convergence using the sign of the multiplier",
+      "Compute the deviation after n iterations from the multiplier power",
+      "Recognize when linearization fails at a neutral multiplier"
+    ]
+  }
+]

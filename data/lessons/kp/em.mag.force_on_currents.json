@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Magnetic force on a straight current-carrying wire",
+    "section": "Magnetic force on a straight current-carrying wire",
+    "subgoals": [
+      "Compute magnetic force magnitude F = I L B sin(theta) on a straight conductor",
+      "Determine force direction on a current segment using the right-hand rule for L x B",
+      "Verify that a closed loop in a uniform magnetic field experiences zero net force"
+    ]
+  },
+  {
+    "label": "Magnetic dipole moment and torque on a current loop",
+    "section": "Magnetic dipole moment and torque on a current loop",
+    "subgoals": [
+      "Calculate magnetic dipole moment mu = N I A with right-hand normal orientation",
+      "Compute magnetic torque tau = N I A B sin(theta) on a planar coil",
+      "Distinguish the angle from the loop normal versus the angle from the loop plane"
+    ]
+  },
+  {
+    "label": "Force per unit length between parallel current-carrying wires",
+    "section": "Force per unit length between parallel current-carrying wires",
+    "subgoals": [
+      "Evaluate magnetic force per unit length F/L = mu_0 I_1 I_2 / (2 pi d)",
+      "Identify attraction for parallel currents and repulsion for antiparallel currents",
+      "Verify SI units of N/m from mu_0, currents and wire separation"
+    ]
+  }
+]

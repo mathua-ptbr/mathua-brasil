@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Autonomous decay and scalar matrix exponential",
+    "section": "Autonomous decay and scalar matrix exponential",
+    "subgoals": [
+      "Prove that x(t)=e^{-at}x(0) solves x dot = -a x",
+      "Evaluate exponential decay at a specified time",
+      "Interpret sign of a as growth or decay of the mode"
+    ]
+  },
+  {
+    "label": "Harmonic oscillator matrix exponential",
+    "section": "Harmonic oscillator matrix exponential",
+    "subgoals": [
+      "Derive sin and cos entries of exp(At) for A = [[0,1],[-omega^2,0]]",
+      "Compute first state component from initial position and zero velocity",
+      "Recognize purely imaginary eigenvalues as undamped oscillation"
+    ]
+  },
+  {
+    "label": "Steady-state DC response",
+    "section": "Steady-state DC response",
+    "subgoals": [
+      "Solve 0 = A x + B u for steady-state state",
+      "Apply y = C x to get steady-state output",
+      "Connect DC state solution with transfer function at s = 0"
+    ]
+  }
+]

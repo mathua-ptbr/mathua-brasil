@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Principal G-bundles using free proper group actions, local triviality and frame bundles",
+      "Identify the ambient space, dimension and edge conditions in free proper group actions, local triviality and frame bundles",
+      "Distinguish the intrinsic notion in Principal G-bundles from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Principal G-bundles with every hypothesis on free proper group actions, local triviality and frame bundles",
+      "Reconstruct the proof step for free proper group actions, local triviality and frame bundles in Principal G-bundles",
+      "Locate where each hypothesis on free proper group actions, local triviality and frame bundles is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Principal G-bundles step by step",
+      "Test a limiting case or counterexample for free proper group actions, local triviality and frame bundles",
+      "Correct the misconception about free proper group actions, local triviality and frame bundles with explicit conditions"
+    ]
+  }
+]

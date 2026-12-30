@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Infinitesimal strain and engineering shear",
+    "section": "Infinitesimal strain and engineering shear",
+    "subgoals": [
+      "Form the infinitesimal strain tensor from linear displacement gradients",
+      "Distinguish tensor shear strain from engineering shear strain",
+      "Separate symmetric strain from antisymmetric rotation"
+    ]
+  },
+  {
+    "label": "Finite Green-Lagrange strain",
+    "section": "Finite Green-Lagrange strain",
+    "subgoals": [
+      "Compute the deformation gradient for a nonlinear one-dimensional map",
+      "Evaluate Green-Lagrange strain from F without assuming small gradients",
+      "Compare finite strain with its small-strain linearisation"
+    ]
+  },
+  {
+    "label": "Principal strains and invariants",
+    "section": "Principal strains and invariants",
+    "subgoals": [
+      "Compute principal strains and maximum principal strain in 2D",
+      "Use the 2D eigenvalue formula with off-diagonal shear strain",
+      "Relate trace and determinant to volumetric strain and in-plane area change"
+    ]
+  }
+]

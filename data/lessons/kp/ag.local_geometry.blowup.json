@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Blowup construction and plane charts",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Write the graph equations x_i y_j minus x_j y_i equals zero",
+      "Describe the standard affine chart U_i with coordinates x_i and u_j",
+      "Identify the exceptional divisor E as projective n minus one space"
+    ]
+  },
+  {
+    "label": "Exceptional divisor and strict transform theorem",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Prove the blowup is smooth and isomorphic away from the origin",
+      "Show the fiber over the origin is E",
+      "Compute the strict transform intersection with E from multiplicity"
+    ]
+  },
+  {
+    "label": "Cusp resolution calculation and non-isomorphism",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Substitute y equals x v into the cusp equation and factor",
+      "Identify the smooth strict transform v^2 equals x",
+      "Explain why the blowup is not isomorphic to affine space"
+    ]
+  }
+]

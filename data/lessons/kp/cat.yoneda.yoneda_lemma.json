@@ -1,0 +1,29 @@
+[
+  {
+    "label": "The Yoneda bijection",
+    "section": "The Yoneda bijection",
+    "subgoals": [
+      "State the definition and hypotheses in the yoneda bijection",
+      "Compute the finite count or construction in the yoneda bijection",
+      "Test a boundary case or counterexample for the yoneda bijection"
+    ]
+  },
+  {
+    "label": "Contravariant Yoneda for presheaves",
+    "section": "Contravariant Yoneda for presheaves",
+    "subgoals": [
+      "State the definition and hypotheses in contravariant yoneda for presheaves",
+      "Compute the finite count or construction in contravariant yoneda for presheaves",
+      "Test a boundary case or counterexample for contravariant yoneda for presheaves"
+    ]
+  },
+  {
+    "label": "Natural transformations between representables",
+    "section": "Natural transformations between representables",
+    "subgoals": [
+      "State the definition and hypotheses in natural transformations between representables",
+      "Compute the finite count or construction in natural transformations between representables",
+      "Test a boundary case or counterexample for natural transformations between representables"
+    ]
+  }
+]

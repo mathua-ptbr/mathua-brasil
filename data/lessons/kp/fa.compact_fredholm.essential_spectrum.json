@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Essential spectrum via Weyl sequences",
+    "section": "Essential spectrum via Weyl sequences",
+    "subgoals": [
+      "Define a Weyl sequence with its weak convergence condition",
+      "State invariance of essential spectrum under compact perturbations",
+      "Compare the essential spectrum with the Fredholm complement"
+    ]
+  },
+  {
+    "label": "Constructing Weyl sequences for nearly constant diagonal operators",
+    "section": "Constructing Weyl sequences for nearly constant diagonal operators",
+    "subgoals": [
+      "Construct a Weyl sequence for diag(a+c/n)",
+      "Solve c/n <= 1/m for the minimal index",
+      "Explain why a compact perturbation leaves essential spectrum unchanged"
+    ]
+  },
+  {
+    "label": "Essential spectra of shifts and infinite-multiplicity eigenvalues",
+    "section": "Essential spectra of shifts and infinite-multiplicity eigenvalues",
+    "subgoals": [
+      "Compute the essential spectrum of r times the unilateral shift",
+      "Find the distance from a real point to a circle",
+      "Count infinite-multiplicity essential spectral points above a threshold"
+    ]
+  }
+]

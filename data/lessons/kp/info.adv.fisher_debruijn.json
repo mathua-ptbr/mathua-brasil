@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Fisher information for location and scale",
+    "section": "Fisher information for location and scale",
+    "subgoals": [
+      "State the definition and hypotheses for Fisher information for location and scale",
+      "Work through the derivation or bound in Fisher information for location and scale",
+      "Apply Fisher information for location and scale to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "de Bruijn's identity",
+    "section": "de Bruijn's identity",
+    "subgoals": [
+      "State the definition and hypotheses for de Bruijn's identity",
+      "Work through the derivation or bound in de Bruijn's identity",
+      "Apply de Bruijn's identity to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Relation to entropy power and score variance",
+    "section": "Relation to entropy power and score variance",
+    "subgoals": [
+      "State the definition and hypotheses for Relation to entropy power and score variance",
+      "Work through the derivation or bound in Relation to entropy power and score variance",
+      "Apply Relation to entropy power and score variance to a concrete finite instance"
+    ]
+  }
+]

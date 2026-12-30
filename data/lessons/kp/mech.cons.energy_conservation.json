@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Conservation of mechanical energy in gravity and springs",
+    "section": "Conservation of mechanical energy in gravity and springs",
+    "subgoals": [
+      "Compute final speed on a smooth track or pendulum using K_1 + U_1 = K_2 + U_2",
+      "Find maximum spring compression or launch height from coupled gravitational and elastic energy",
+      "Verify mass cancellation when only gravity and kinetic energy participate"
+    ]
+  },
+  {
+    "label": "Potential energy diagrams and classical turning points",
+    "section": "Potential energy diagrams and classical turning points",
+    "subgoals": [
+      "Solve U(x_t) = E to locate classical turning points for a given total energy E",
+      "Compute speed v(x) = sqrt(2(E - U(x))/m) at an interior point of a potential well",
+      "Identify classically allowed and forbidden intervals from the inequality U(x) <= E"
+    ]
+  },
+  {
+    "label": "Energy balance with nonconservative work",
+    "section": "Energy balance with nonconservative work",
+    "subgoals": [
+      "Apply K_2 + U_2 = K_1 + U_1 + W_nc when kinetic friction dissipates energy",
+      "Compute energy lost to thermal dissipation from initial and final mechanical energies",
+      "Solve for stopping distance on a rough slope combining gravity and friction"
+    ]
+  }
+]

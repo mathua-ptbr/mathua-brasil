@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Energy variance and heat capacity relation",
+    "section": "Energy variance and heat capacity relation",
+    "subgoals": [
+      "Apply the fluctuation-dissipation identity <(Delta E)^2> = k_B T^2 C_V",
+      "Extract the second cumulant <(Delta E)^2> = d^2(ln Z) / d(beta)^2",
+      "Compute the standard deviation sigma_E = T sqrt(k_B C_V) in joules"
+    ]
+  },
+  {
+    "label": "Relative energy fluctuation scaling 1/sqrt(N)",
+    "section": "Relative energy fluctuation scaling 1/sqrt(N)",
+    "subgoals": [
+      "Evaluate relative energy spread sigma_E / <E> = sqrt(2 / (3N)) for a monatomic ideal gas",
+      "Prove that sigma_E / <E> scales as N^(-1/2) for any extensive system",
+      "Explain why canonical and microcanonical ensembles agree in the thermodynamic limit"
+    ]
+  },
+  {
+    "label": "Discrete two-level energy variance and susceptibility",
+    "section": "Discrete two-level energy variance and susceptibility",
+    "subgoals": [
+      "Compute <(Delta E)^2> = Delta^2 P_0 P_1 directly for a two-level system",
+      "Derive the Schottky heat capacity peak C_V = k_B (beta Delta)^2 e^(beta Delta) / (e^(beta Delta) + 1)^2",
+      "Verify that heat capacity C_V is strictly non-negative because variance >= 0"
+    ]
+  }
+]

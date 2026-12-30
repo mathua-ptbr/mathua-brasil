@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Griffiths first and second inequalities (GKS)",
+    "section": "Griffiths first and second inequalities (GKS)",
+    "subgoals": [
+      "Verify GKS-I (<sigma_A> >= 0) and GKS-II (Cov(sigma_A, sigma_B) >= 0) on finite ferromagnetic systems",
+      "Use d<sigma_A>/d(beta J_B) = Cov(sigma_A, sigma_B) >= 0 to prove monotonicity in couplings and dimension",
+      "Identify why antiferromagnetic couplings J < 0 break both GKS inequalities"
+    ]
+  },
+  {
+    "label": "FKG lattice condition and positive association",
+    "section": "FKG lattice condition and positive association",
+    "subgoals": [
+      "Check the FKG lattice condition mu(sigma join tau) mu(sigma meet tau) >= mu(sigma) mu(tau) on spin pairs",
+      "Verify whether a spin observable f(sigma) is coordinate-wise increasing and apply Cov(f, g) >= 0",
+      "Distinguish why FKG allows arbitrary real fields h while GKS-I requires h >= 0"
+    ]
+  },
+  {
+    "label": "Stochastic dominance and monotonicity in boundary conditions",
+    "section": "Stochastic dominance and monotonicity in boundary conditions",
+    "subgoals": [
+      "Order finite-volume expectations under minus, free and plus boundary conditions using FKG",
+      "Apply the sandwich criterion <sigma_0>^- = <sigma_0>^+ to certify uniqueness of DLR Gibbs states",
+      "Compute covariance margins <f g> - <f><g> for increasing event indicators on ferromagnetic graphs"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Gibbs factor and grand partition function Xi",
+    "section": "Gibbs factor and grand partition function Xi",
+    "subgoals": [
+      "Evaluate Gibbs weights exp(-beta(E - mu N)) and fugacity z = exp(beta mu)",
+      "Construct the grand partition function Xi = sum_{N,i} exp(-beta(E_i - mu N))",
+      "Compute occupation probabilities of single adsorption sites with binding energy epsilon"
+    ]
+  },
+  {
+    "label": "Grand potential Omega_G and mean particle number",
+    "section": "Grand potential Omega_G and mean particle number",
+    "subgoals": [
+      "Relate grand potential Omega_G = -k_B T ln Xi = U - TS - mu N = -PV",
+      "Extract mean particle number <N> = k_B T (d ln Xi / d mu)_{T,V} = z (d ln Xi / dz)",
+      "Derive the Langmuir adsorption isotherm theta = 1 / (1 + exp(beta(epsilon - mu)))"
+    ]
+  },
+  {
+    "label": "Particle number fluctuations and isothermal compressibility",
+    "section": "Particle number fluctuations and isothermal compressibility",
+    "subgoals": [
+      "Compute particle variance <(Delta N)^2> = k_B T (d<N>/d mu)_{T,V}",
+      "Connect number fluctuations to compressibility via <(Delta N)^2>/<N> = n_num k_B T kappa_T",
+      "Verify Poisson statistics <(Delta N)^2> = <N> for a classical ideal gas"
+    ]
+  }
+]

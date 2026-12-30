@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Action integrals as symplectic loop invariants",
+    "section": "Action integrals as symplectic loop invariants",
+    "subgoals": [
+      "Compute the action variable I = (1/2pi) oint p dq from the phase-space area enclosed by a periodic orbit",
+      "Derive the oscillation period T(E) from 2pi dI/dE for a one-dimensional integrable Hamiltonian",
+      "Verify homology invariance of the action integral on a Lagrangian torus"
+    ]
+  },
+  {
+    "label": "Canonical conjugacy and Arnold-Mineur angle construction",
+    "section": "Canonical conjugacy and Arnold-Mineur angle construction",
+    "subgoals": [
+      "Express a Hamiltonian H(I) in action variables and compute angular frequencies omega_k = dH/dI_k",
+      "Advance angle coordinates linearly over time modulo 2pi from given frequencies",
+      "Verify canonical conjugacy of action-angle coordinates via omega = sum d theta^k wedge dI_k"
+    ]
+  },
+  {
+    "label": "Adiabatic invariance under slow parameter drift",
+    "section": "Adiabatic invariance under slow parameter drift",
+    "subgoals": [
+      "Predict the final energy or amplitude of an oscillator after slow parameter variation using I = const",
+      "Compute the action change factor for a particle in a slowly expanding box using I = pL/pi",
+      "Identify separatrix crossings and parametric resonances where adiabatic invariance fails"
+    ]
+  }
+]

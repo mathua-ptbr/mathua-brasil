@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Value-at-Risk under a normal loss distribution",
+    "section": "Value-at-Risk under a normal loss distribution",
+    "subgoals": [
+      "Apply $\\operatorname{VaR}_\\alpha=\\mu+z_\\alpha\\sigma$ for a normal loss",
+      "Use the correct one-sided quantile for a stated confidence level",
+      "Check behavior at $\\alpha=0.50$ where VaR equals the mean"
+    ]
+  },
+  {
+    "label": "Value-at-Risk for exponential losses",
+    "section": "Value-at-Risk for exponential losses",
+    "subgoals": [
+      "Invert the exponential survival function to get $-\\theta\\ln(1-\\alpha)$",
+      "Compute exponential VaR at two confidence levels",
+      "Explain why the formula uses $1-\\alpha$ rather than $\\alpha$"
+    ]
+  },
+  {
+    "label": "Normal approximation for compound Poisson VaR",
+    "section": "Normal approximation for compound Poisson VaR",
+    "subgoals": [
+      "Compute compound Poisson mean and variance $2\\lambda\\theta^2$",
+      "Evaluate the normal-approximation VaR for aggregate loss",
+      "Identify conditions where the normal approximation is unreliable"
+    ]
+  }
+]

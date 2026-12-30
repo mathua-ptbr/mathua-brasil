@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Electrodynamic electric field from scalar and vector potentials",
+    "section": "Electrodynamic electric field from scalar and vector potentials",
+    "subgoals": [
+      "Compute electrodynamic electric field E = -grad V - dA/dt from time-varying potentials",
+      "Compute magnetic field B = curl A simultaneously with E",
+      "Verify that dA/dt carries SI units of V/m matching grad V"
+    ]
+  },
+  {
+    "label": "Gauge transformation preserving physical E and B fields",
+    "section": "Gauge transformation preserving physical E and B fields",
+    "subgoals": [
+      "Apply paired gauge transformations A' = A + grad Lambda and V' = V - dLambda/dt",
+      "Verify explicitly that physical E and B fields remain unchanged under gauge shifts",
+      "Identify why changing A alone without shifting V alters physical electric fields"
+    ]
+  },
+  {
+    "label": "Lorenz gauge condition linking spatial and temporal derivatives",
+    "section": "Lorenz gauge condition linking spatial and temporal derivatives",
+    "subgoals": [
+      "Check or enforce the Lorenz gauge condition div A + (1/c^2) dV/dt = 0",
+      "Relate the Lorenz gauge to decoupled inhomogeneous wave equations for V and A",
+      "Contrast the relativistic Lorenz gauge with the static Coulomb gauge div A = 0"
+    ]
+  }
+]

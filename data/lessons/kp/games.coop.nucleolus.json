@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Excess of a coalition",
+    "section": "Excess of a coalition",
+    "subgoals": [
+      "Compute the excess of a coalition under an allocation",
+      "Interpret positive and negative excess",
+      "Connect zero excess to core stability"
+    ]
+  },
+  {
+    "label": "Least-core excess in a symmetric game",
+    "section": "Least-core excess in a symmetric game",
+    "subgoals": [
+      "Compute pair excess under equal division",
+      "Identify when symmetric pair coalitions block an allocation",
+      "Relate least-core threshold to core nonemptiness"
+    ]
+  },
+  {
+    "label": "Nucleolus in symmetric games",
+    "section": "Nucleolus in symmetric games",
+    "subgoals": [
+      "Apply symmetry to determine nucleolus payoffs",
+      "Compute equal division from grand value and player count",
+      "Explain why the nucleolus is unique"
+    ]
+  }
+]

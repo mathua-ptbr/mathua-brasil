@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Dimensional homogeneity and exponent matching",
+    "section": "Dimensional homogeneity and exponent matching",
+    "subgoals": [
+      "Express derived mechanical quantities in terms of base dimensions M, L and T",
+      "Solve the 3 by 3 exponent system to determine power-law exponents in a physical formula",
+      "Determine the dimensions of unknown constants inside algebraic or transcendental expressions"
+    ]
+  },
+  {
+    "label": "Power-law scaling ratios",
+    "section": "Power-law scaling ratios",
+    "subgoals": [
+      "Compute the ratio of a physical observable when input parameters are scaled by integer factors",
+      "Predict period, speed or force scaling without needing the dimensionless proportionality constant",
+      "Verify dimensional consistency of scaling predictions across regimes"
+    ]
+  },
+  {
+    "label": "Buckingham Pi groups in mechanics",
+    "section": "Buckingham Pi groups in mechanics",
+    "subgoals": [
+      "Count independent dimensionless Pi groups from the number of variables and matrix rank",
+      "Construct a dimensionless ratio from given mechanical quantities",
+      "Identify when a parameter drops out because its base dimension appears nowhere else"
+    ]
+  }
+]

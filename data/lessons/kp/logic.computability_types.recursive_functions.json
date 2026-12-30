@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Primitive recursive functions and closure operations",
+    "section": "Primitive recursive functions and closure operations",
+    "subgoals": [
+      "Derive addition or multiplication from the initial functions by primitive recursion",
+      "Check closure under composition, bounded quantification and bounded minimization",
+      "Evaluate a primitive recursive recurrence and count bounded search candidates"
+    ]
+  },
+  {
+    "label": "Computable functions and Church-Turing",
+    "section": "Computable functions and Church-Turing",
+    "subgoals": [
+      "State the equivalence between Turing-computable, lambda-definable and recursive partial functions",
+      "Explain the role of the Church-Turing thesis as an identification of effective procedures with Turing machines",
+      "Prove that unbounded search extends primitive recursion to partial recursive functions"
+    ]
+  },
+  {
+    "label": "Effective enumeration and the universal function",
+    "section": "Effective enumeration and the universal function",
+    "subgoals": [
+      "Use the s-m-n theorem to substitute parameters into program indices effectively",
+      "Show the universal function U(e,x)=varphi_e(x) is partial recursive and the halting set is r.e.",
+      "Prove the halting set is not recursive by the diagonal construction"
+    ]
+  }
+]

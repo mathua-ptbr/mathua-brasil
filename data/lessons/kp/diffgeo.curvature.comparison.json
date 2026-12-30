@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Comparison theorems and Bonnet-Myers using curvature bounds, Jacobi comparison and Bonnet-Myers",
+      "Identify the ambient space, dimension and edge conditions in curvature bounds, Jacobi comparison and Bonnet-Myers",
+      "Distinguish the intrinsic notion in Comparison theorems and Bonnet-Myers from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Comparison theorems and Bonnet-Myers with every hypothesis on curvature bounds, Jacobi comparison and Bonnet-Myers",
+      "Reconstruct the proof step for curvature bounds, Jacobi comparison and Bonnet-Myers in Comparison theorems and Bonnet-Myers",
+      "Locate where each hypothesis on curvature bounds, Jacobi comparison and Bonnet-Myers is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Comparison theorems and Bonnet-Myers step by step",
+      "Test a limiting case or counterexample for curvature bounds, Jacobi comparison and Bonnet-Myers",
+      "Correct the misconception about curvature bounds, Jacobi comparison and Bonnet-Myers with explicit conditions"
+    ]
+  }
+]

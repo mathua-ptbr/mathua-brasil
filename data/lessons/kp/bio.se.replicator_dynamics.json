@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Replicator equation for two strategies",
+    "section": "Replicator equation for two strategies",
+    "subgoals": [
+      "Derive the two-strategy replicator equation dx/dt=x(1-x)(f1-f2)",
+      "Expand f1-f2 to obtain (a-b-c+d)x+(b-d)",
+      "Identify boundary equilibria x=0 and x=1"
+    ]
+  },
+  {
+    "label": "Interior mixed equilibrium",
+    "section": "Interior mixed equilibrium",
+    "subgoals": [
+      "Solve f1-f2=0 for x*=(d-b)/(a-b-c+d)",
+      "Check 0<x*<1 and identify when the equilibrium is valid",
+      "Classify stability of x* from the sign of a-b-c+d"
+    ]
+  },
+  {
+    "label": "Payoff difference and growth rate",
+    "section": "Payoff difference and growth rate",
+    "subgoals": [
+      "Evaluate payoff difference at a given frequency x",
+      "Compute dx/dt=x(1-x)Delta f",
+      "Determine boundary invasion conditions from Delta f at x=0 and x=1"
+    ]
+  }
+]

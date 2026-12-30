@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Rocket thrust and instantaneous acceleration",
+    "section": "Rocket thrust and instantaneous acceleration",
+    "subgoals": [
+      "Compute rocket thrust F_thrust = u_ex R and instantaneous acceleration with or without gravity",
+      "Find the minimum fuel burn rate R_min = m_0 g / u_ex required to lift off from a launchpad",
+      "Compare initial liftoff acceleration against final pre-burnout acceleration as mass drops"
+    ]
+  },
+  {
+    "label": "Tsiolkovsky rocket equation and mass ratios",
+    "section": "Tsiolkovsky rocket equation and mass ratios",
+    "subgoals": [
+      "Calculate free-space velocity gain Delta v = u_ex ln(m_0 / m_f) from exhaust speed and masses",
+      "Solve for required wet-to-dry mass ratio m_0 / m_f = exp(Delta v / u_ex) for a target maneuver",
+      "Compute propellant mass required for a mission stage from dry mass and target Delta v"
+    ]
+  },
+  {
+    "label": "Gravity losses and continuous mass accretion",
+    "section": "Gravity losses and continuous mass accretion",
+    "subgoals": [
+      "Include vertical gravity loss -g t_b in Delta v for a vertical launch burn of duration t_b",
+      "Compute external force F = v (dm/dt) needed to keep a mass-accreting conveyor belt at steady speed",
+      "Avoid the Galilean-variant error of applying F = m dv/dt + v dm/dt to an open system"
+    ]
+  }
+]

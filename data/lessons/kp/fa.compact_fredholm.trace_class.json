@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Trace class operators and trace norm",
+    "section": "Trace class operators and trace norm",
+    "subgoals": [
+      "Define trace class by summability of singular values",
+      "Prove the trace formula is basis independent",
+      "Show the trace is bounded by the trace norm"
+    ]
+  },
+  {
+    "label": "Geometric trace norm and the Schatten ideal",
+    "section": "Geometric trace norm and the Schatten ideal",
+    "subgoals": [
+      "Compute the trace norm of a geometric singular value sequence",
+      "Prove the trace-class ideal inequality",
+      "Show finite-rank operators are dense in trace norm"
+    ]
+  },
+  {
+    "label": "Rank-one traces and finite-dimensional checks",
+    "section": "Rank-one traces and finite-dimensional checks",
+    "subgoals": [
+      "Compute the trace of a rank-one operator from the inner product",
+      "Evaluate the trace of a diagonal trace-class operator",
+      "Distinguish Hilbert-Schmidt from trace-class diagonal operators"
+    ]
+  }
+]

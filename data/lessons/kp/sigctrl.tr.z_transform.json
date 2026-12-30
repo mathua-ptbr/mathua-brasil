@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Causal geometric sequences and ROC",
+    "section": "Causal geometric sequences and ROC",
+    "subgoals": [
+      "Derive Az/(z-r) for a causal geometric sequence",
+      "State the exterior region absolute z greater than absolute r",
+      "Evaluate a geometry transform at an interior point of its ROC"
+    ]
+  },
+  {
+    "label": "Finite sequences at a point",
+    "section": "Finite sequences at a point",
+    "subgoals": [
+      "Use the finite geometric sum formula for a rectangular sequence",
+      "Handle the removable singularity at z equals one by counting terms",
+      "Evaluate a finite sequence transform at a specified z value"
+    ]
+  },
+  {
+    "label": "Delay property and finite support",
+    "section": "Delay property and finite support",
+    "subgoals": [
+      "Apply a one-sample or two-sample delay as multiplication by z^{-1} or z^{-2}",
+      "Evaluate a two-impulse delayed transform at a point",
+      "Explain why delays do not alter the absolute summability of finite support"
+    ]
+  }
+]

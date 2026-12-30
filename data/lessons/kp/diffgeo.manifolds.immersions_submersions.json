@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Immersions and submersions using constant rank, injectivity and surjectivity of the differential",
+      "Identify the ambient space, dimension and edge conditions in constant rank, injectivity and surjectivity of the differential",
+      "Distinguish the intrinsic notion in Immersions and submersions from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Immersions and submersions with every hypothesis on constant rank, injectivity and surjectivity of the differential",
+      "Reconstruct the proof step for constant rank, injectivity and surjectivity of the differential in Immersions and submersions",
+      "Locate where each hypothesis on constant rank, injectivity and surjectivity of the differential is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Immersions and submersions step by step",
+      "Test a limiting case or counterexample for constant rank, injectivity and surjectivity of the differential",
+      "Correct the misconception about constant rank, injectivity and surjectivity of the differential with explicit conditions"
+    ]
+  }
+]

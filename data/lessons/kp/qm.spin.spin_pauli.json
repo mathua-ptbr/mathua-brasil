@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Spin-1/2 operators and Pauli matrix algebra",
+    "section": "Spin-1/2 operators and Pauli matrix algebra",
+    "subgoals": [
+      "Evaluate products, commutators and anticommutators of Pauli matrices using sigma_i sigma_j = delta_ij I + i epsilon_ijk sigma_k",
+      "Compute eigenvalues of linear combinations a*I + b_x sigma_x + b_y sigma_y + b_z sigma_z",
+      "Verify that S^2 = (3/4) hbar^2 I and S_i^2 = (1/4) hbar^2 I on every spin-1/2 state"
+    ]
+  },
+  {
+    "label": "Eigenstates along arbitrary directions and Bloch sphere",
+    "section": "Eigenstates along arbitrary directions and Bloch sphere",
+    "subgoals": [
+      "Construct normalized +hbar/2 and -hbar/2 eigenstates of S_x, S_y and general n . S from Bloch angles (theta, phi)",
+      "Compute measurement probabilities P(+hbar/2) and P(-hbar/2) along any axis n for a given spinor",
+      "Map between spinor amplitudes (a, b) and Bloch vector components (<sigma_x>, <sigma_y>, <sigma_z>)"
+    ]
+  },
+  {
+    "label": "Spin-1/2 expectation values and SU(2) rotations",
+    "section": "Spin-1/2 expectation values and $SU(2)$ rotations",
+    "subgoals": [
+      "Compute <S_x>, <S_y>, <S_z> and verify |<sigma>| = 1 for pure spinors",
+      "Apply SU(2) rotation matrix U_n(alpha) = cos(alpha/2) I - i sin(alpha/2)(n . sigma) to a spinor",
+      "Verify the 2 pi phase flip U_n(2 pi) = -I and 4 pi identity of spin-1/2 states"
+    ]
+  }
+]

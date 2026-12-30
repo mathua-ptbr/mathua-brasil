@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Bandlimited waveform channel and sampling",
+    "section": "Bandlimited waveform channel and sampling",
+    "subgoals": [
+      "State the definition and hypotheses for Bandlimited waveform channel and sampling",
+      "Work through the derivation or bound in Bandlimited waveform channel and sampling",
+      "Apply Bandlimited waveform channel and sampling to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Derivation of the Shannon-Hartley formula",
+    "section": "Derivation of the Shannon-Hartley formula",
+    "subgoals": [
+      "State the definition and hypotheses for Derivation of the Shannon-Hartley formula",
+      "Work through the derivation or bound in Derivation of the Shannon-Hartley formula",
+      "Apply Derivation of the Shannon-Hartley formula to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Bandwidth, power and required rate",
+    "section": "Bandwidth, power and required rate",
+    "subgoals": [
+      "State the definition and hypotheses for Bandwidth, power and required rate",
+      "Work through the derivation or bound in Bandwidth, power and required rate",
+      "Apply Bandwidth, power and required rate to a concrete finite instance"
+    ]
+  }
+]

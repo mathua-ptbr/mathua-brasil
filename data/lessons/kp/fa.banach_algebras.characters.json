@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Characters as maximal ideals and evaluation",
+    "section": "Characters as maximal ideals and evaluation",
+    "subgoals": [
+      "Define a character as a nonzero multiplicative linear functional",
+      "Prove the bijection between characters and maximal ideals",
+      "Use Gelfand-Mazur to show maximal quotients are C"
+    ]
+  },
+  {
+    "label": "Spectrum values and character gaps",
+    "section": "Spectrum values and character gaps",
+    "subgoals": [
+      "Prove that sigma(a) equals the set of character values",
+      "Compute the gap between character values for a 2 by 2 diagonal matrix",
+      "Check why only point evaluations are characters of C(X)"
+    ]
+  },
+  {
+    "label": "Polynomial relations under characters",
+    "section": "Polynomial relations under characters",
+    "subgoals": [
+      "Evaluate phi(A^2+cI) using multiplicativity",
+      "Apply characters to polynomial relations for an element A",
+      "Evaluate a rational function at a character when the denominator is invertible"
+    ]
+  }
+]

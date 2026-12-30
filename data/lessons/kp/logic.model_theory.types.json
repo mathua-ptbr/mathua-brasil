@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Partial types, complete n-types and realization",
+    "section": "Partial types, complete n-types and realization",
+    "subgoals": [
+      "Verify finite satisfiability of a partial type and distinguish realization from omission in a structure",
+      "Construct an elementary extension realizing a consistent partial type via Compactness on ElDiag(M)",
+      "Compute the complete type realized by a specific element over a finite parameter set"
+    ]
+  },
+  {
+    "label": "Isolated types and the Stone topology on S_n(A)",
+    "section": "Isolated types and the Stone topology on S_n(A)",
+    "subgoals": [
+      "Identify isolating formulas for principal types and verify that every isolated type is realized in every model",
+      "Prove that the Stone space S_n(A) is compact, Hausdorff and totally disconnected using basic clopen sets",
+      "Contrast non-isolated types omitted in a small model with realized non-isolated types in a larger model"
+    ]
+  },
+  {
+    "label": "Counting types over finite parameter sets and stability",
+    "section": "Counting types over finite parameter sets and stability",
+    "subgoals": [
+      "Count complete 1-types and 2-types over an m-element parameter set in DLO or finite equivalence structures",
+      "Determine how many Boolean combinations of k atomic formulas partition a type space",
+      "Distinguish algebraic types from generic transcendental types over a subfield in ACF_0"
+    ]
+  }
+]

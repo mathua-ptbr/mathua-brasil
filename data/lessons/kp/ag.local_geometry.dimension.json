@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Krull dimension, local dimension and codimension",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define Krull dimension as the supremum of prime chains",
+      "Relate dimension of X to transcendence degree of its function field",
+      "Define codimension and local dimension at a point"
+    ]
+  },
+  {
+    "label": "Maximum over components and complete intersections",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Prove dimension of a union is the maximum over components",
+      "Show a regular sequence of r equations cuts dimension by r",
+      "Use Noether normalization to compare with affine space"
+    ]
+  },
+  {
+    "label": "Plane plus line example and nonregular sequence",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Decompose V(xy,xz) into a plane and a line",
+      "Compute its dimension as the maximum of component dimensions",
+      "Explain why the two equations do not act as a regular sequence"
+    ]
+  }
+]

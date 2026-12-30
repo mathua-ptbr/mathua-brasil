@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and growth objective",
+    "section": "Log-optimal growth and Kelly betting: definition and assumptions",
+    "subgoals": [
+      "Define bankroll fraction, win probability p and net odds b for a repeated binary bet",
+      "Write the expected log growth rate g(f) and state the domain 0 <= f < 1",
+      "Identify the no-edge boundary where the optimal stake is zero"
+    ]
+  },
+  {
+    "label": "Kelly first-order condition derivation",
+    "section": "Log-optimal growth and Kelly betting: derivation and core formulas",
+    "subgoals": [
+      "Differentiate expected log growth with respect to f and solve the first-order condition",
+      "Check the second derivative to confirm the critical point is a maximum",
+      "Substitute the optimal fraction into g to obtain the optimal growth rate"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Log-optimal growth and Kelly betting: worked example and boundary cases",
+    "subgoals": [
+      "Compute the full Kelly fraction and expected log growth rate for a positive-edge bet",
+      "Compute a fractional Kelly stake and compare its growth and risk with full Kelly",
+      "Show that staking the full bankroll maximizes expected wealth but destroys log growth through ruin"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Rate-of-strain tensor from the velocity gradient",
+    "section": "Rate-of-strain tensor from the velocity gradient",
+    "subgoals": [
+      "Extract the rate-of-strain tensor from a velocity gradient matrix",
+      "Compute shear rate components from symmetric velocity gradients",
+      "Relate the trace of D to volumetric expansion rate"
+    ]
+  },
+  {
+    "label": "Spin tensor and local rotation rate",
+    "section": "Spin tensor and local rotation rate",
+    "subgoals": [
+      "Compute the antisymmetric spin tensor from a velocity gradient",
+      "Connect the spin tensor to half the vorticity vector",
+      "Separate rigid-body rotation from deformational motion"
+    ]
+  },
+  {
+    "label": "Rate-of-strain magnitude and principal rates",
+    "section": "Rate-of-strain magnitude and principal rates",
+    "subgoals": [
+      "Compute the Frobenius norm of a rate-of-strain tensor",
+      "Use the incompressibility condition tr D = 0 to constrain principal rates",
+      "Identify physically meaningful invariants of the velocity gradient"
+    ]
+  }
+]

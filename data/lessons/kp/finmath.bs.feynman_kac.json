@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions of the Feynman-Kac representation",
+    "section": "Feynman-Kac link between PDEs and expectations: definition and assumptions",
+    "subgoals": [
+      "Write the backward parabolic PDE with drift, diffusion and discount-rate terms and its terminal condition",
+      "State the Feynman-Kac expectation formula with the pathwise discount integral",
+      "Identify the regularity, integrability and boundary conditions required for the representation"
+    ]
+  },
+  {
+    "label": "Martingale derivation and applications",
+    "section": "Feynman-Kac link between PDEs and expectations: derivation and core formulas",
+    "subgoals": [
+      "Apply Ito's formula to the discounted solution process to show its drift vanishes under the PDE",
+      "Match the Black-Scholes PDE to risk-neutral geometric Brownian motion and identify the terminal payoff",
+      "Evaluate the representation for a zero-coupon bond, a digital call and expected log price"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Feynman-Kac link between PDEs and expectations: worked example and boundary cases",
+    "subgoals": [
+      "Compute the digital call price and zero-coupon bond price from the risk-neutral expectation",
+      "Compute the risk-neutral expected log stock price from the lognormal distribution",
+      "Show the error from omitting the discount factor in the digital call price"
+    ]
+  }
+]

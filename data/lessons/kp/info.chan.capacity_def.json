@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Capacity as a supremum of mutual information",
+    "section": "Capacity as a supremum of mutual information",
+    "subgoals": [
+      "State the definition and hypotheses for Capacity as a supremum of mutual information",
+      "Work through the derivation or bound in Capacity as a supremum of mutual information",
+      "Apply Capacity as a supremum of mutual information to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Optimization over input distributions",
+    "section": "Optimization over input distributions",
+    "subgoals": [
+      "State the definition and hypotheses for Optimization over input distributions",
+      "Work through the derivation or bound in Optimization over input distributions",
+      "Apply Optimization over input distributions to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Upper bounds and operational interpretation",
+    "section": "Upper bounds and operational interpretation",
+    "subgoals": [
+      "State the definition and hypotheses for Upper bounds and operational interpretation",
+      "Work through the derivation or bound in Upper bounds and operational interpretation",
+      "Apply Upper bounds and operational interpretation to a concrete finite instance"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and no-arbitrage relation",
+    "section": "Implied forward rates and no-arbitrage: definition and assumptions",
+    "subgoals": [
+      "Define the forward rate for an interval [t1,t2] from two spot rates",
+      "State the no-arbitrage replication equality equating spot and rolled-over growth",
+      "Identify the domain t2 > t1 and the flat-curve special case"
+    ]
+  },
+  {
+    "label": "Replication derivation and forward price",
+    "section": "Implied forward rates and no-arbitrage: derivation and core formulas",
+    "subgoals": [
+      "Derive the forward-rate formula by equating terminal wealth of the two investment strategies",
+      "Solve for the forward price of a zero-coupon bond delivered at t1 and maturing at t2",
+      "Reduce the general forward formula to the one-year forward case when t2-t1 equals one"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Implied forward rates and no-arbitrage: worked example and boundary cases",
+    "subgoals": [
+      "Compute a one-year forward rate from two annual spot rates and interpret the slope",
+      "Compute the corresponding forward zero-coupon price and check a flat-curve boundary",
+      "Show that averaging the two spot rates leaves an arbitrage profit"
+    ]
+  }
+]

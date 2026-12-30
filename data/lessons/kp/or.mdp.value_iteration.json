@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Value iteration and contraction definitions",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define value iteration V_{k+1}=TV_k and initial value function V0",
+      "State the sup-norm contraction inequality with modulus beta",
+      "Write direct error and residual error bounds and the iteration count formula"
+    ]
+  },
+  {
+    "label": "Error-bound derivation",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Derive induction of the beta^k contraction bound from the operator contraction inequality",
+      "Derive the residual bound by splitting V0-V* into residual and contraction terms",
+      "Solve beta^k delta/(1-beta)<=epsilon for the required iteration count using logarithms"
+    ]
+  },
+  {
+    "label": "Error-bound numerical calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Evaluate beta^k delta/(1-beta) for given discount, iterations and residual",
+      "Apply the contraction bound to a difference between two value functions",
+      "Compute the ceiling iteration count needed to reach a tolerance"
+    ]
+  }
+]

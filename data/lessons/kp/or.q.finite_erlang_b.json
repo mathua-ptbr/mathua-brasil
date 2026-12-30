@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Loss-system and finite-buffer definitions",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define offered load, capacity K, blocking probability and effective throughput",
+      "Write Erlang B formula for an M/M/c/c loss system",
+      "Write the M/M/1/K blocking probability formula including the rho equals one case"
+    ]
+  },
+  {
+    "label": "Birth-death truncation derivation",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Derive Erlang B by normalizing a finite birth-death chain with K=c",
+      "Derive M/M/1/K blocking probability from a truncated geometric sum",
+      "Relate effective throughput to arrival rate and blocking probability"
+    ]
+  },
+  {
+    "label": "Blocking and throughput calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute Erlang B from offered load and server count",
+      "Compute finite-buffer blocking probability for M/M/1/K",
+      "Calculate effective throughput from arrival rate and blocking probability"
+    ]
+  }
+]

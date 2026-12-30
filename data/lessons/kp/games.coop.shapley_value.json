@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Shapley value from marginal contributions",
+    "section": "Shapley value from marginal contributions",
+    "subgoals": [
+      "Apply the Shapley formula to a three-player game",
+      "Compute marginal contributions for each coalition size",
+      "Verify that Shapley values sum to the grand-coalition value"
+    ]
+  },
+  {
+    "label": "Shapley value of a quadratic game",
+    "section": "Shapley value of a quadratic game",
+    "subgoals": [
+      "Derive marginal contributions for a quadratic game",
+      "Average marginal contributions over random ordering positions",
+      "Check efficiency of the resulting Shapley value"
+    ]
+  },
+  {
+    "label": "Linearity of the Shapley value",
+    "section": "Linearity of the Shapley value",
+    "subgoals": [
+      "Apply additivity of the Shapley value to sum games",
+      "Verify linearity from marginal contributions",
+      "Use the Shapley axioms to compute values in composite games"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Finite-length convolution sums",
+    "section": "Finite-length convolution sums",
+    "subgoals": [
+      "Compute a middle convolution sample from two short sequences",
+      "Identify which shifted pairs contribute to a given output index",
+      "Use commutativity to choose the shorter sequence for the sum"
+    ]
+  },
+  {
+    "label": "Convolution with geometric sequences",
+    "section": "Convolution with geometric sequences",
+    "subgoals": [
+      "Derive the finite sum formula for two causal geometric sequences",
+      "Evaluate the convolution at a specified index with distinct ratios",
+      "Recognize the repeated-ratio limit when a equals b"
+    ]
+  },
+  {
+    "label": "Overlap counting for rectangular sequences",
+    "section": "Overlap counting for rectangular sequences",
+    "subgoals": [
+      "Find the integer overlap interval for a given output index",
+      "Multiply overlap count by both rectangular heights",
+      "Predict triangular ramp and plateau regions of the output"
+    ]
+  }
+]

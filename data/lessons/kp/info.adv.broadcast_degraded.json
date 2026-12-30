@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Broadcast channel and degraded order",
+    "section": "Broadcast channel and degraded order",
+    "subgoals": [
+      "State the definition and hypotheses for Broadcast channel and degraded order",
+      "Work through the derivation or bound in Broadcast channel and degraded order",
+      "Apply Broadcast channel and degraded order to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Superposition coding for degraded channels",
+    "section": "Superposition coding for degraded channels",
+    "subgoals": [
+      "State the definition and hypotheses for Superposition coding for degraded channels",
+      "Work through the derivation or bound in Superposition coding for degraded channels",
+      "Apply Superposition coding for degraded channels to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Capacity region and rate tradeoffs",
+    "section": "Capacity region and rate tradeoffs",
+    "subgoals": [
+      "State the definition and hypotheses for Capacity region and rate tradeoffs",
+      "Work through the derivation or bound in Capacity region and rate tradeoffs",
+      "Apply Capacity region and rate tradeoffs to a concrete finite instance"
+    ]
+  }
+]

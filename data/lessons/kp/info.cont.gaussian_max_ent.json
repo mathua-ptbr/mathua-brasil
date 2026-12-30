@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Maximum entropy under variance constraint",
+    "section": "Maximum entropy under variance constraint",
+    "subgoals": [
+      "State the definition and hypotheses for Maximum entropy under variance constraint",
+      "Work through the derivation or bound in Maximum entropy under variance constraint",
+      "Apply Maximum entropy under variance constraint to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Maximum entropy under support constraints",
+    "section": "Maximum entropy under support constraints",
+    "subgoals": [
+      "State the definition and hypotheses for Maximum entropy under support constraints",
+      "Work through the derivation or bound in Maximum entropy under support constraints",
+      "Apply Maximum entropy under support constraints to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "KL divergence and relative entropy geometry",
+    "section": "KL divergence and relative entropy geometry",
+    "subgoals": [
+      "State the definition and hypotheses for KL divergence and relative entropy geometry",
+      "Work through the derivation or bound in KL divergence and relative entropy geometry",
+      "Apply KL divergence and relative entropy geometry to a concrete finite instance"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions of the pricing PDE and hedge",
+    "section": "Black-Scholes-Merton PDE derivation: definition and assumptions",
+    "subgoals": [
+      "Write the Black-Scholes-Merton PDE and state its terminal and boundary conditions",
+      "Define the delta hedge portfolio Pi = V - Delta S with Delta equal to the option delta",
+      "State the frictionless, continuous-trading, constant-volatility and no-jump assumptions"
+    ]
+  },
+  {
+    "label": "Ito and no-arbitrage derivation",
+    "section": "Black-Scholes-Merton PDE derivation: derivation and core formulas",
+    "subgoals": [
+      "Apply Ito's formula to V and dS and form the delta-hedged portfolio differential",
+      "Choose Delta to cancel the Brownian term and argue the portfolio is locally riskless",
+      "Equate the hedged portfolio return to the risk-free rate and rearrange into the PDE"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Black-Scholes-Merton PDE derivation: worked example and boundary cases",
+    "subgoals": [
+      "Compute the PDE carry term and gamma convexity term for given option and market data",
+      "Compute the delta-hedge share quantity including the contract multiplier",
+      "Check the zero-volatility and zero-gamma terms and explain why the drift mu does not enter"
+    ]
+  }
+]

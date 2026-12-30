@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Boundary-layer thickness scaling",
+    "section": "Boundary-layer thickness scaling",
+    "subgoals": [
+      "Compute local Reynolds number and laminar boundary-layer thickness estimate",
+      "Explain the x^(1/2) growth and U^(-1/2) thinning of the boundary layer",
+      "State the flat-plate zero-pressure-gradient assumptions"
+    ]
+  },
+  {
+    "label": "Skin-friction coefficient from Blasius scaling",
+    "section": "Skin-friction coefficient from Blasius scaling",
+    "subgoals": [
+      "Compute laminar local skin-friction coefficient from Re_x",
+      "Convert skin-friction coefficient to wall shear stress using dynamic pressure",
+      "Explain why skin friction decreases downstream"
+    ]
+  },
+  {
+    "label": "Wall shear stress from the boundary layer",
+    "section": "Wall shear stress from the boundary layer",
+    "subgoals": [
+      "Compute wall shear stress from density, speed and local Reynolds number",
+      "Identify the Blasius wall-gradient constant 0.332",
+      "Distinguish density-dependent wall shear from kinematic skin-friction coefficient"
+    ]
+  }
+]

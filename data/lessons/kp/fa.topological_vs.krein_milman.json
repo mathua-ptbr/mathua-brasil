@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Extreme points and the Krein-Milman theorem",
+    "section": "Extreme points and the Krein-Milman theorem",
+    "subgoals": [
+      "Define an extreme point by the midpoint condition",
+      "State the Krein-Milman theorem with every topological hypothesis",
+      "Outline the Zorn and separation proof of the theorem"
+    ]
+  },
+  {
+    "label": "Closed convex hulls of extreme points",
+    "section": "Closed convex hulls of extreme points",
+    "subgoals": [
+      "Distinguish closed convex hull from algebraic convex hull",
+      "Count extreme points of l1 balls and scaled simplices",
+      "Represent a point on a segment by its barycentric weight"
+    ]
+  },
+  {
+    "label": "Extreme points of l1 balls, simplices and segments",
+    "section": "Extreme points of l1 balls, simplices and segments",
+    "subgoals": [
+      "Compute a convex combination on a segment from its weight",
+      "List the vertices of a scaled standard simplex",
+      "Explain why positive scaling preserves the number of extreme points"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Concavity of entropy and Jensen's inequality",
+    "section": "Concavity of entropy and Jensen's inequality",
+    "subgoals": [
+      "State the definition and hypotheses for Concavity of entropy and Jensen's inequality",
+      "Work through the derivation or bound in Concavity of entropy and Jensen's inequality",
+      "Apply Concavity of entropy and Jensen's inequality to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "The log-sum inequality",
+    "section": "The log-sum inequality",
+    "subgoals": [
+      "State the definition and hypotheses for The log-sum inequality",
+      "Work through the derivation or bound in The log-sum inequality",
+      "Apply The log-sum inequality to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Data-processing and convexity consequences",
+    "section": "Data-processing and convexity consequences",
+    "subgoals": [
+      "State the definition and hypotheses for Data-processing and convexity consequences",
+      "Work through the derivation or bound in Data-processing and convexity consequences",
+      "Apply Data-processing and convexity consequences to a concrete finite instance"
+    ]
+  }
+]

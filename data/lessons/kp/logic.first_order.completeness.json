@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Model Existence Theorem and maximal consistent extensions",
+    "section": "Model Existence Theorem and maximal consistent extensions",
+    "subgoals": [
+      "Count maximally consistent extensions of a consistent finite theory over a given propositional or finite relational signature",
+      "Verify the equivalence between semantic completeness and the Model Existence Theorem",
+      "Trace Lindenbaum's greedy construction extending a consistent theory to a maximally consistent one"
+    ]
+  },
+  {
+    "label": "Henkin witnesses and canonical term structures",
+    "section": "Henkin witnesses and canonical term structures",
+    "subgoals": [
+      "Determine the domain cardinality of a Henkin quotient term model T/~ from term counts and equality classes",
+      "Check why adjoining a Henkin witness axiom for a fresh constant preserves syntactic consistency",
+      "Compute how many witness constants are introduced across finite stages of a Henkin expansion"
+    ]
+  },
+  {
+    "label": "Truth Lemma and exact equivalence of syntax and semantics",
+    "section": "Truth Lemma and exact equivalence of syntax and semantics",
+    "subgoals": [
+      "Verify the atomic, Boolean and existential inductive steps in the Henkin Truth Lemma",
+      "Distinguish semantic completeness of first-order logic from syntactic completeness of a theory",
+      "Identify why standard second-order logic admits no sound and complete effective proof system"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Bandwidth expansion and Eb/N0",
+    "section": "Bandwidth expansion and Eb/N0",
+    "subgoals": [
+      "State the definition and hypotheses for Bandwidth expansion and Eb/N0",
+      "Work through the derivation or bound in Bandwidth expansion and Eb/N0",
+      "Apply Bandwidth expansion and Eb/N0 to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "The infinite-bandwidth Shannon limit",
+    "section": "The infinite-bandwidth Shannon limit",
+    "subgoals": [
+      "State the definition and hypotheses for The infinite-bandwidth Shannon limit",
+      "Work through the derivation or bound in The infinite-bandwidth Shannon limit",
+      "Apply The infinite-bandwidth Shannon limit to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Energy efficiency versus spectral efficiency",
+    "section": "Energy efficiency versus spectral efficiency",
+    "subgoals": [
+      "State the definition and hypotheses for Energy efficiency versus spectral efficiency",
+      "Work through the derivation or bound in Energy efficiency versus spectral efficiency",
+      "Apply Energy efficiency versus spectral efficiency to a concrete finite instance"
+    ]
+  }
+]

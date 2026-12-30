@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions of completeness and rank",
+    "section": "Market completeness and the second fundamental theorem: definition and assumptions",
+    "subgoals": [
+      "Define replicability of a contingent claim as membership of its payoff vector in the column space of the asset payoff matrix",
+      "State that a finite market is complete if and only if the payoff matrix has rank equal to the number of states",
+      "State the second fundamental theorem relating completeness to uniqueness of the risk-neutral measure"
+    ]
+  },
+  {
+    "label": "Linear algebra derivation and replication",
+    "section": "Market completeness and the second fundamental theorem: derivation and core formulas",
+    "subgoals": [
+      "Relate replicability to the column space of the payoff matrix and derive the rank condition for completeness",
+      "Solve the state-price linear system and explain when a positive solution is unique",
+      "Construct the replicating portfolio in a complete two-state market from stock and bond payoffs"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Market completeness and the second fundamental theorem: worked example and boundary cases",
+    "subgoals": [
+      "Solve for the unique risk-neutral probability in a complete two-state market",
+      "Compute a two-asset replicating portfolio for a digital payoff and verify its cost",
+      "Show that two proportional assets in a two-state market are rank deficient and incomplete"
+    ]
+  }
+]

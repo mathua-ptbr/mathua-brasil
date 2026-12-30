@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Material derivative of a scalar field",
+    "section": "Material derivative of a scalar field",
+    "subgoals": [
+      "Apply the material derivative to a scalar field in one or more dimensions",
+      "Separate local time change from convective transport through a gradient",
+      "Check dimensions of each term in the material derivative"
+    ]
+  },
+  {
+    "label": "Convective acceleration in a steady flow",
+    "section": "Convective acceleration in a steady flow",
+    "subgoals": [
+      "Compute the convective acceleration from a one-dimensional velocity field",
+      "Explain how a steady field can accelerate individual fluid particles",
+      "Evaluate the convective term at a specified spatial location"
+    ]
+  },
+  {
+    "label": "Material acceleration in two and three dimensions",
+    "section": "Material acceleration in two and three dimensions",
+    "subgoals": [
+      "Expand the material acceleration into local and convective parts in 2D",
+      "Evaluate componentwise accelerations in a stagnation-type flow",
+      "Compute the magnitude of a vector material derivative from its components"
+    ]
+  }
+]

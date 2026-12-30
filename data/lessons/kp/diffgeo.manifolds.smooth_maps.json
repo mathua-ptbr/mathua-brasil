@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Smooth maps and diffeomorphisms using chartwise smoothness and invertibility of differentials",
+      "Identify the ambient space, dimension and edge conditions in chartwise smoothness and invertibility of differentials",
+      "Distinguish the intrinsic notion in Smooth maps and diffeomorphisms from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Smooth maps and diffeomorphisms with every hypothesis on chartwise smoothness and invertibility of differentials",
+      "Reconstruct the proof step for chartwise smoothness and invertibility of differentials in Smooth maps and diffeomorphisms",
+      "Locate where each hypothesis on chartwise smoothness and invertibility of differentials is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Smooth maps and diffeomorphisms step by step",
+      "Test a limiting case or counterexample for chartwise smoothness and invertibility of differentials",
+      "Correct the misconception about chartwise smoothness and invertibility of differentials with explicit conditions"
+    ]
+  }
+]

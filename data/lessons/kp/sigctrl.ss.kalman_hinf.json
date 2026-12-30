@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Scalar LQR and Riccati solution",
+    "section": "Scalar LQR and Riccati solution",
+    "subgoals": [
+      "Write and solve the scalar algebraic Riccati equation for P",
+      "Select the positive stabilizing root of the quadratic",
+      "Interpret effects of state weight q and control weight r"
+    ]
+  },
+  {
+    "label": "Kalman-Bucy steady-state variance",
+    "section": "Kalman-Bucy steady-state variance",
+    "subgoals": [
+      "Solve AP + PA^T - PC^T R^{-1} CP + Q = 0 in scalar form",
+      "Use the dual substitution b to c in the Riccati formula",
+      "Relate measurement noise r to Kalman gain and variance"
+    ]
+  },
+  {
+    "label": "H-infinity norm and small-gain robustness",
+    "section": "H-infinity norm and small-gain robustness",
+    "subgoals": [
+      "Define H-infinity norm as supremum of maximum singular value over frequency",
+      "Apply small-gain bound 1/Ms to multiplicative uncertainty",
+      "Compare worst-case H-infinity design with expected-cost LQG design"
+    ]
+  }
+]

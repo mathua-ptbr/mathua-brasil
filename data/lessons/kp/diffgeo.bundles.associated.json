@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Associated bundles and representations using representations of the structure group and equivariant fiber constructions",
+      "Identify the ambient space, dimension and edge conditions in representations of the structure group and equivariant fiber constructions",
+      "Distinguish the intrinsic notion in Associated bundles and representations from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Associated bundles and representations with every hypothesis on representations of the structure group and equivariant fiber constructions",
+      "Reconstruct the proof step for representations of the structure group and equivariant fiber constructions in Associated bundles and representations",
+      "Locate where each hypothesis on representations of the structure group and equivariant fiber constructions is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Associated bundles and representations step by step",
+      "Test a limiting case or counterexample for representations of the structure group and equivariant fiber constructions",
+      "Correct the misconception about representations of the structure group and equivariant fiber constructions with explicit conditions"
+    ]
+  }
+]

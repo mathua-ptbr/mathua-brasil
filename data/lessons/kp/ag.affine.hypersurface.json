@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Hypersurface equations and irreducibility",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define the zero set of a nonconstant polynomial and its degree",
+      "Relate irreducibility of f to primality of the principal ideal",
+      "Test smoothness by the gradient criterion"
+    ]
+  },
+  {
+    "label": "Codimension one dimension theorem",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Apply the principal ideal theorem to prove codimension one",
+      "Identify irreducible components with minimal primes over (f)",
+      "Deduce dimension n minus one for every component"
+    ]
+  },
+  {
+    "label": "Cusp singularity and reducible line pair",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Compute partial derivatives of y^2 minus x^3 and locate the singular point",
+      "Factor x^2 minus y^2 to exhibit two components",
+      "Correct the nonradical equation V(x^2) equals V(x) by passing to the squarefree generator"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Symplectic complements and isotropic subspaces",
+    "section": "Symplectic complements and isotropic subspaces",
+    "subgoals": [
+      "Compute the dimension of a symplectic orthogonal complement using dim W + dim W^omega = 2n",
+      "Test whether a given linear subspace of R^(2n) is isotropic, coisotropic or Lagrangian",
+      "Compute the dimension of the Lagrangian Grassmannian n(n+1)/2"
+    ]
+  },
+  {
+    "label": "Graphs of closed one-forms in cotangent bundles",
+    "section": "Graphs of closed one-forms in cotangent bundles",
+    "subgoals": [
+      "Check whether the graph of a one-form in T*Q is Lagrangian via d alpha = 0",
+      "Recover a local Hamilton-Jacobi generating potential S(q) from a closed one-form",
+      "Compute tangent basis pairings on a graph submanifold to confirm vanishing of omega"
+    ]
+  },
+  {
+    "label": "Geometric Hamilton-Jacobi equation",
+    "section": "Geometric Hamilton-Jacobi equation",
+    "subgoals": [
+      "Verify tangency of X_H to a Lagrangian submanifold contained in an energy hypersurface",
+      "Compute configuration-space velocities along a Hamilton-Jacobi Lagrangian graph",
+      "Identify why non-Lagrangian isotropic submanifolds fail to trap Hamiltonian trajectories"
+    ]
+  }
+]

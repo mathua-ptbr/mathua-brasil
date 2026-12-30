@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Indifference principle for two-by-two games",
+    "section": "Indifference principle for two-by-two games",
+    "subgoals": [
+      "Derive the mixing probability that equalizes the opponent's column payoffs",
+      "Solve the indifference equation in percentage form",
+      "Check that the computed probability lies between zero and one"
+    ]
+  },
+  {
+    "label": "Support enumeration for two-by-two games",
+    "section": "Support enumeration for two-by-two games",
+    "subgoals": [
+      "Count nonempty support pairs for given strategy-set sizes",
+      "List the support pairs of a two-by-two game",
+      "Explain how support enumeration tests candidates systematically"
+    ]
+  },
+  {
+    "label": "Indifference payoff and value of a two-by-two game",
+    "section": "Indifference payoff and value of a two-by-two game",
+    "subgoals": [
+      "Evaluate a two-by-two zero-sum game value from its determinant formula",
+      "Check nondegeneracy via the denominator",
+      "Interpret the equilibrium mixtures obtained from solving indifference"
+    ]
+  }
+]

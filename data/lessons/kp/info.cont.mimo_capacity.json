@@ -1,0 +1,29 @@
+[
+  {
+    "label": "MIMO channel model and SVD decomposition",
+    "section": "MIMO channel model and SVD decomposition",
+    "subgoals": [
+      "State the definition and hypotheses for MIMO channel model and SVD decomposition",
+      "Work through the derivation or bound in MIMO channel model and SVD decomposition",
+      "Apply MIMO channel model and SVD decomposition to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Capacity with channel state information at receiver",
+    "section": "Capacity with channel state information at receiver",
+    "subgoals": [
+      "State the definition and hypotheses for Capacity with channel state information at receiver",
+      "Work through the derivation or bound in Capacity with channel state information at receiver",
+      "Apply Capacity with channel state information at receiver to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Beamforming, multiplexing and rank limits",
+    "section": "Beamforming, multiplexing and rank limits",
+    "subgoals": [
+      "State the definition and hypotheses for Beamforming, multiplexing and rank limits",
+      "Work through the derivation or bound in Beamforming, multiplexing and rank limits",
+      "Apply Beamforming, multiplexing and rank limits to a concrete finite instance"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Algebra norms and submultiplicativity",
+    "section": "Algebra norms and submultiplicativity",
+    "subgoals": [
+      "State the submultiplicativity and completeness axioms",
+      "Check that multiplication is continuous for a submultiplicative norm",
+      "Give two standard examples of Banach algebras"
+    ]
+  },
+  {
+    "label": "The Neumann series and inverse bounds",
+    "section": "The Neumann series and inverse bounds",
+    "subgoals": [
+      "Prove the Neumann series identity for 1-x",
+      "Estimate the inverse norm from ||x|| < 1",
+      "Identify where completeness enters the proof"
+    ]
+  },
+  {
+    "label": "Finite-dimensional examples: upper triangular matrix algebras",
+    "section": "Finite-dimensional examples: upper triangular matrix algebras",
+    "subgoals": [
+      "Count entries of upper triangular matrices",
+      "Verify closure under multiplication by index inequalities",
+      "Compute dimensions of direct sums of triangular matrix algebras"
+    ]
+  }
+]

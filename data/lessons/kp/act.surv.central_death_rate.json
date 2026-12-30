@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Central death rate from deaths and exposure",
+    "section": "Central death rate from deaths and exposure",
+    "subgoals": [
+      "Compute $m_x=d/E_x$ from deaths and central exposure",
+      "Derive the UDD exposure $E_x=l_x-d_x/2$ from linear survivorship",
+      "Explain why $m_x$ can exceed one while $q_x$ cannot"
+    ]
+  },
+  {
+    "label": "Central death rate from q_x under UDD",
+    "section": "Central death rate from q_x under UDD",
+    "subgoals": [
+      "Convert $m_x$ to $q_x=2m_x/(2+m_x)$ under UDD",
+      "Evaluate the conversion for a specified $m_x$",
+      "Check the small-mortality limit $q_x\\approx m_x$"
+    ]
+  },
+  {
+    "label": "Standard error of the central death rate",
+    "section": "Standard error of the central death rate",
+    "subgoals": [
+      "Derive the Poisson standard error $\\sqrt{d}/E$ of the rate estimator",
+      "Compute a standard error from observed deaths and exposure",
+      "Identify when clustering invalidates the Poisson variance"
+    ]
+  }
+]

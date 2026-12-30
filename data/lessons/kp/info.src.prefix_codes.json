@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Prefix-free and uniquely decodable codes",
+    "section": "Prefix-free and uniquely decodable codes",
+    "subgoals": [
+      "State the definition and hypotheses for Prefix-free and uniquely decodable codes",
+      "Work through the derivation or bound in Prefix-free and uniquely decodable codes",
+      "Apply Prefix-free and uniquely decodable codes to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Tree representation and Kraft inequality",
+    "section": "Tree representation and Kraft inequality",
+    "subgoals": [
+      "State the definition and hypotheses for Tree representation and Kraft inequality",
+      "Work through the derivation or bound in Tree representation and Kraft inequality",
+      "Apply Tree representation and Kraft inequality to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Decoding and extension counts",
+    "section": "Decoding and extension counts",
+    "subgoals": [
+      "State the definition and hypotheses for Decoding and extension counts",
+      "Work through the derivation or bound in Decoding and extension counts",
+      "Apply Decoding and extension counts to a concrete finite instance"
+    ]
+  }
+]

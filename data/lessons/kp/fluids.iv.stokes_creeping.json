@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Stokes drag on a sphere",
+    "section": "Stokes drag on a sphere",
+    "subgoals": [
+      "Compute Stokes drag force on a sphere from viscosity, radius and speed",
+      "Explain why Stokes drag is linear in speed unlike high-Re form drag",
+      "Check dimensional consistency of N in the drag formula"
+    ]
+  },
+  {
+    "label": "Terminal settling velocity",
+    "section": "Terminal settling velocity",
+    "subgoals": [
+      "Derive terminal settling speed from balance of weight, buoyancy and Stokes drag",
+      "Compute settling speed from radius, density excess and viscosity",
+      "State the isolated-sphere and low-Reynolds validity conditions"
+    ]
+  },
+  {
+    "label": "Creeping flow around a sphere",
+    "section": "Creeping flow around a sphere",
+    "subgoals": [
+      "Evaluate radial velocity in Stokes flow past a sphere",
+      "Check no-penetration at the sphere surface and uniform-flow far field",
+      "Explain why creeping flow streamlines are fore-aft symmetric about the sphere"
+    ]
+  }
+]

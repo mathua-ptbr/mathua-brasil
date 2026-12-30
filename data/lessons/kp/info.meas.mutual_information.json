@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and symmetry of mutual information",
+    "section": "Definition and symmetry of mutual information",
+    "subgoals": [
+      "State the definition and hypotheses for Definition and symmetry of mutual information",
+      "Work through the derivation or bound in Definition and symmetry of mutual information",
+      "Apply Definition and symmetry of mutual information to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Mutual information from joint tables",
+    "section": "Mutual information from joint tables",
+    "subgoals": [
+      "State the definition and hypotheses for Mutual information from joint tables",
+      "Work through the derivation or bound in Mutual information from joint tables",
+      "Apply Mutual information from joint tables to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Chain rule and conditional decomposition",
+    "section": "Chain rule and conditional decomposition",
+    "subgoals": [
+      "State the definition and hypotheses for Chain rule and conditional decomposition",
+      "Work through the derivation or bound in Chain rule and conditional decomposition",
+      "Apply Chain rule and conditional decomposition to a concrete finite instance"
+    ]
+  }
+]

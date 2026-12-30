@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Chemical potential of an ideal gas",
+    "section": "Chemical potential of an ideal gas",
+    "subgoals": [
+      "Evaluate mu(T, P) = mu^0(T) + R T ln(P / P^0) for an ideal gas",
+      "Express chemical potential in terms of number density n_num = N/V at fixed T",
+      "Calculate chemical potential shifts Delta mu = R T ln(P_2 / P_1) under compression"
+    ]
+  },
+  {
+    "label": "Diffusive equilibrium and particle flow direction",
+    "section": "Diffusive equilibrium and particle flow direction",
+    "subgoals": [
+      "Show that particles flow spontaneously from higher chemical potential to lower chemical potential",
+      "Establish diffusive equilibrium mu_1 = mu_2 when T_1 = T_2 across a permeable membrane",
+      "Compute the entropy production Delta S = -(mu_1 - mu_2) Delta N / T during particle transfer"
+    ]
+  },
+  {
+    "label": "Barometric and external-field equilibrium",
+    "section": "Barometric and external-field equilibrium",
+    "subgoals": [
+      "Set total electrochemical or gravitational potential mu_int(r) + U_ext(r) = const",
+      "Derive the barometric pressure formula P(z) = P_0 exp(-m g z / (k_B T))",
+      "Compute equilibrium concentration ratios across an external potential difference"
+    ]
+  }
+]

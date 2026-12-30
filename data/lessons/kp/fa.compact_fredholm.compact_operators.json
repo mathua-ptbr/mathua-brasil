@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Compact operators and precompact images",
+    "section": "Compact operators and precompact images",
+    "subgoals": [
+      "State compactness using relatively compact images of bounded sets",
+      "Test compactness of a diagonal operator on l2",
+      "Show sums and bounded compositions of compact operators stay compact"
+    ]
+  },
+  {
+    "label": "Singular values and best rank-k approximations",
+    "section": "Singular values and best rank-k approximations",
+    "subgoals": [
+      "Compute the best rank-k approximation error from singular values",
+      "Prove the lower bound from a kernel vector in a k+1 dimensional span",
+      "Evaluate a singular value a/n^2 at an explicit index"
+    ]
+  },
+  {
+    "label": "Spectral decay of compact diagonal operators",
+    "section": "Spectral decay of compact diagonal operators",
+    "subgoals": [
+      "Explain why singular values of a compact operator tend to zero",
+      "Count singular values strictly above a threshold",
+      "Check norm convergence of finite-rank truncations"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Hodgkin-Huxley conductance model",
+    "section": "Hodgkin-Huxley conductance model",
+    "subgoals": [
+      "Write the Hodgkin-Huxley membrane current balance and conductance terms",
+      "Explain the roles of sodium activation m, inactivation h and potassium activation n",
+      "Explain why sodium current is transient while potassium current is delayed"
+    ]
+  },
+  {
+    "label": "Gating variables and steady-state activation",
+    "section": "Gating variables and steady-state activation",
+    "subgoals": [
+      "Solve du/dt=alpha(1-u)-beta u for steady state u_inf=alpha/(alpha+beta)",
+      "Derive the time constant tau=1/(alpha+beta)",
+      "Predict how opening and closing rates shift steady activation"
+    ]
+  },
+  {
+    "label": "Sodium current and gating time constant",
+    "section": "Sodium current and gating time constant",
+    "subgoals": [
+      "Evaluate sodium current gmax m^3 (V-E_Na)",
+      "Explain why the cubic power makes activation steep",
+      "Compute steady activation and time constant from alpha and beta"
+    ]
+  }
+]

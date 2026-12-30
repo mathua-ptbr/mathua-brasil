@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Sectional curvature using sectional curvature of tangent 2-planes and its polarization",
+      "Identify the ambient space, dimension and edge conditions in sectional curvature of tangent 2-planes and its polarization",
+      "Distinguish the intrinsic notion in Sectional curvature from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Sectional curvature with every hypothesis on sectional curvature of tangent 2-planes and its polarization",
+      "Reconstruct the proof step for sectional curvature of tangent 2-planes and its polarization in Sectional curvature",
+      "Locate where each hypothesis on sectional curvature of tangent 2-planes and its polarization is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Sectional curvature step by step",
+      "Test a limiting case or counterexample for sectional curvature of tangent 2-planes and its polarization",
+      "Correct the misconception about sectional curvature of tangent 2-planes and its polarization with explicit conditions"
+    ]
+  }
+]

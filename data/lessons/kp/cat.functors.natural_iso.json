@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Natural isomorphisms have invertible components",
+    "section": "Natural isomorphisms have invertible components",
+    "subgoals": [
+      "State the definition and hypotheses in natural isomorphisms have invertible components",
+      "Compute the finite count or construction in natural isomorphisms have invertible components",
+      "Test a boundary case or counterexample for natural isomorphisms have invertible components"
+    ]
+  },
+  {
+    "label": "Natural isomorphisms into thin categories",
+    "section": "Natural isomorphisms into thin categories",
+    "subgoals": [
+      "State the definition and hypotheses in natural isomorphisms into thin categories",
+      "Compute the finite count or construction in natural isomorphisms into thin categories",
+      "Test a boundary case or counterexample for natural isomorphisms into thin categories"
+    ]
+  },
+  {
+    "label": "Natural isomorphisms of representable functors",
+    "section": "Natural isomorphisms of representable functors",
+    "subgoals": [
+      "State the definition and hypotheses in natural isomorphisms of representable functors",
+      "Compute the finite count or construction in natural isomorphisms of representable functors",
+      "Test a boundary case or counterexample for natural isomorphisms of representable functors"
+    ]
+  }
+]

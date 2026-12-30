@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Kingman coalescent and pair coalescence",
+    "section": "Kingman coalescent and pair coalescence",
+    "subgoals": [
+      "Derive the pair coalescence probability 1/(2N) per generation",
+      "Compute the total rate C(k,2)/(2N) for k lineages",
+      "Find the mean waiting time T_k=4N/[k(k-1)] from k to k-1 lineages"
+    ]
+  },
+  {
+    "label": "Expected time to most recent common ancestor",
+    "section": "Expected time to most recent common ancestor",
+    "subgoals": [
+      "Sum exponential waiting times from k=2 to k=n for TMRCA",
+      "Use telescoping partial fractions to obtain 4N(1-1/n)",
+      "Explain why TMRCA approaches a finite limit as sample size grows"
+    ]
+  },
+  {
+    "label": "Total branch length and diversity",
+    "section": "Total branch length and diversity",
+    "subgoals": [
+      "Weight each coalescent interval by the number of lineages k",
+      "Sum 4N/(k-1) to obtain total branch length 4N H_(n-1)",
+      "Connect total branch length to expected neutral diversity"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Representable functors and representing objects",
+    "section": "Representable functors and representing objects",
+    "subgoals": [
+      "State the definition and hypotheses in representable functors and representing objects",
+      "Compute the finite count or construction in representable functors and representing objects",
+      "Test a boundary case or counterexample for representable functors and representing objects"
+    ]
+  },
+  {
+    "label": "Yoneda counts natural transformations",
+    "section": "Yoneda counts natural transformations",
+    "subgoals": [
+      "State the definition and hypotheses in yoneda counts natural transformations",
+      "Compute the finite count or construction in yoneda counts natural transformations",
+      "Test a boundary case or counterexample for yoneda counts natural transformations"
+    ]
+  },
+  {
+    "label": "Uniqueness of representing objects",
+    "section": "Uniqueness of representing objects",
+    "subgoals": [
+      "State the definition and hypotheses in uniqueness of representing objects",
+      "Compute the finite count or construction in uniqueness of representing objects",
+      "Test a boundary case or counterexample for uniqueness of representing objects"
+    ]
+  }
+]

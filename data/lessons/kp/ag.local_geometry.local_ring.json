@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Localization at a point and maximal ideal",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define the local ring as a localization at the maximal ideal of P",
+      "Identify the maximal ideal and residue field",
+      "Decide whether a rational function belongs to the local ring"
+    ]
+  },
+  {
+    "label": "Krull dimension, regularity and uniformizers",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Prove local dimension equals variety dimension",
+      "Relate embedding dimension to the tangent space",
+      "Characterize smooth curves by discrete valuation rings"
+    ]
+  },
+  {
+    "label": "Line local ring units and singular cusp independence",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Simplify fractions in k[x] localized at x",
+      "Compute the vanishing order of x^2(x-1) at zero",
+      "Show the cusp local ring has embedding dimension two"
+    ]
+  }
+]

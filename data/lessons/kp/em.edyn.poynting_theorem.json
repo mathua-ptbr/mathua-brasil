@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Instantaneous Poynting energy flux magnitude",
+    "section": "Instantaneous Poynting energy flux magnitude",
+    "subgoals": [
+      "Compute instantaneous Poynting flux S = (E x B)/mu_0 in W/m^2",
+      "Determine energy-flow direction using the right-hand rule from E to B",
+      "Verify SI units connecting V/m, T and H/m to W/m^2"
+    ]
+  },
+  {
+    "label": "Time-averaged wave intensity and RMS field amplitude",
+    "section": "Time-averaged wave intensity and RMS field amplitude",
+    "subgoals": [
+      "Evaluate average wave intensity I = E_0^2/(2 Z_0) = E_rms^2/Z_0",
+      "Compute total beam power P = I A across a perpendicular cross section",
+      "Relate RMS electric field to peak electric and magnetic field amplitudes"
+    ]
+  },
+  {
+    "label": "Poynting energy inflow into a Joule-heating cylindrical resistor",
+    "section": "Poynting energy inflow into a Joule-heating cylindrical resistor",
+    "subgoals": [
+      "Calculate the radially inward Poynting flux at the surface of a current-carrying wire",
+      "Integrate S over the lateral cylinder surface to recover Joule power I^2 R",
+      "Balance field energy rate, Joule dissipation and Poynting outflow via Poynting's theorem"
+    ]
+  }
+]

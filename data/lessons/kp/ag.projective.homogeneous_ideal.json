@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Graded ring ideals and projective zero sets",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define homogeneous ideal and the graded decomposition of S",
+      "Form V_h(I) as common homogeneous zeros in projective space",
+      "Read the degree d Hilbert function from S over I"
+    ]
+  },
+  {
+    "label": "Homogeneous Nullstellensatz and saturation",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Relate V_h(I) to the affine cone V(I)",
+      "Apply the affine Nullstellensatz to obtain power membership",
+      "Explain why saturation and the irrelevant ideal are needed"
+    ]
+  },
+  {
+    "label": "Point Hilbert function and irrelevant ideal counterexample",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Compute the Hilbert function of the point V_h(x_0) in P^1",
+      "Show (x_0,x_1) has empty projective zero set",
+      "Reject nonhomogeneous x_0 minus 1 as a projective defining equation"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and ratio domains",
+    "section": "Sharpe, Sortino and information ratios: definition and assumptions",
+    "subgoals": [
+      "Define the Sharpe, Sortino and information ratios with their return, benchmark and risk denominators",
+      "State the positive-denominator requirements and the zero-tracking-error edge case",
+      "Identify the difference between total volatility, downside deviation and tracking error"
+    ]
+  },
+  {
+    "label": "Slope and scaling derivation",
+    "section": "Sharpe, Sortino and information ratios: derivation and core formulas",
+    "subgoals": [
+      "Interpret the Sharpe ratio as the slope of the capital allocation line from the risk-free point",
+      "Explain how downside deviation replaces total volatility while counting only below-target outcomes",
+      "Show why leverage scales numerator and denominator together and leaves the ratios unchanged"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Sharpe, Sortino and information ratios: worked example and boundary cases",
+    "subgoals": [
+      "Compute Sharpe, Sortino and information ratios from a common set of portfolio statistics",
+      "Check zero excess return and zero tracking error boundary behavior",
+      "Compare Sharpe and Sortino rankings for two strategies with different downside profiles"
+    ]
+  }
+]

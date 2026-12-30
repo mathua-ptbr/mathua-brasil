@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Syntactic derivations, axioms and inference rules",
+    "section": "Syntactic derivations, axioms and inference rules",
+    "subgoals": [
+      "Compute leaf counts and total node counts in a derivation tree from modus ponens and unary rule counts",
+      "Identify logical axioms, premises and inference rules applied at each step of a formal derivation",
+      "Check syntactic side conditions such as free-for substitution and non-free eigenvariables"
+    ]
+  },
+  {
+    "label": "Soundness by induction on derivation length",
+    "section": "Soundness by induction on derivation length",
+    "subgoals": [
+      "Verify that a candidate inference rule preserves semantic consequence across all structures and assignments",
+      "Trace the base and inductive cases in the proof of soundness for Hilbert or natural-deduction systems",
+      "Explain why omitting the eigenvariable or free-for side condition breaks the inductive step"
+    ]
+  },
+  {
+    "label": "Independence proofs and consistency via models",
+    "section": "Independence proofs and consistency via models",
+    "subgoals": [
+      "Deduce syntactic consistency of a theory from the existence of a single satisfying model",
+      "Prove independence of a sentence from axioms by constructing countermodels of both the sentence and its negation",
+      "Count finite truth-table or relational models that witness soundness failure of an invalid rule"
+    ]
+  }
+]

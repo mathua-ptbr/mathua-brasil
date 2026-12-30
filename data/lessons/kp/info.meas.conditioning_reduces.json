@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Conditioning cannot increase entropy",
+    "section": "Conditioning cannot increase entropy",
+    "subgoals": [
+      "State the definition and hypotheses for Conditioning cannot increase entropy",
+      "Work through the derivation or bound in Conditioning cannot increase entropy",
+      "Apply Conditioning cannot increase entropy to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Subadditivity of joint entropy",
+    "section": "Subadditivity of joint entropy",
+    "subgoals": [
+      "State the definition and hypotheses for Subadditivity of joint entropy",
+      "Work through the derivation or bound in Subadditivity of joint entropy",
+      "Apply Subadditivity of joint entropy to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Equality conditions and redundant conditioning",
+    "section": "Equality conditions and redundant conditioning",
+    "subgoals": [
+      "State the definition and hypotheses for Equality conditions and redundant conditioning",
+      "Work through the derivation or bound in Equality conditions and redundant conditioning",
+      "Apply Equality conditions and redundant conditioning to a concrete finite instance"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Similarity invariance of characteristic polynomial",
+    "section": "Similarity invariance of characteristic polynomial",
+    "subgoals": [
+      "Prove characteristic polynomial is unchanged by T inverse A T",
+      "Compute tr(A^2) from trace and determinant of a 2x2 matrix",
+      "Explain why eigenvalues are similarity invariants"
+    ]
+  },
+  {
+    "label": "Trace and determinant invariants from entries",
+    "section": "Trace and determinant invariants from entries",
+    "subgoals": [
+      "Read trace and determinant directly from 2x2 entries",
+      "Relate coefficient of s to negative trace",
+      "Use invariants without computing eigenvectors"
+    ]
+  },
+  {
+    "label": "Controllable canonical companion matrix",
+    "section": "Controllable canonical companion matrix",
+    "subgoals": [
+      "Construct a third-order companion matrix from polynomial coefficients",
+      "Read trace as minus the quadratic coefficient",
+      "Check characteristic polynomial reproduction from companion form"
+    ]
+  }
+]

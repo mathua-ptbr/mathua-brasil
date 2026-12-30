@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Boundary reflection phase shifts",
+    "section": "Boundary reflection phase shifts",
+    "subgoals": [
+      "Count pi phase shifts at front and back film interfaces by comparing n_1, n_2 and n_3",
+      "Determine whether net reflection phase shift is 0 or pi for soap films, oil slicks and coated glass",
+      "Explain why an ultrathin soap film (t much smaller than lambda) reflects darkly"
+    ]
+  },
+  {
+    "label": "Normal-incidence constructive and destructive conditions",
+    "section": "Normal-incidence constructive and destructive conditions",
+    "subgoals": [
+      "Compute minimum quarter-wave antireflection thickness t = lambda / (4 n_2) for graded index stacks",
+      "Calculate reflected wavelengths enhanced or suppressed by a dielectric film of given thickness t and index n_2",
+      "Determine film thickness from two adjacent constructive or destructive wavelengths in a reflection spectrum"
+    ]
+  },
+  {
+    "label": "Oblique incidence and wedge fringes",
+    "section": "Oblique incidence and wedge fringes",
+    "subgoals": [
+      "Evaluate oblique optical path difference 2 n_2 t cos(theta_t) using Snell's law",
+      "Compute air-wedge fringe spacing delta x = lambda / (2 alpha) and wedge thickness from fringe counts",
+      "Determine Newton's rings dark-ring radii r_m = sqrt(m lambda R) for a lens resting on a flat glass plate"
+    ]
+  }
+]

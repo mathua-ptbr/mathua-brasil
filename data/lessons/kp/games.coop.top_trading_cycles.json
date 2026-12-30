@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Trading cycles and algorithm rounds",
+    "section": "Trading cycles and algorithm rounds",
+    "subgoals": [
+      "Trace one round of top trading cycles",
+      "Compute remaining agents after removing a cycle",
+      "Explain why a directed cycle must exist each round"
+    ]
+  },
+  {
+    "label": "Counting house assignments",
+    "section": "Counting house assignments",
+    "subgoals": [
+      "Count injective assignments of houses to agents",
+      "Distinguish feasible assignments from TTC outcome",
+      "Apply falling factorials to house allocation"
+    ]
+  },
+  {
+    "label": "Preference lists and ordered choices",
+    "section": "Preference lists and ordered choices",
+    "subgoals": [
+      "Count ordered preference lists of a given length",
+      "Apply strict rankings in the TTC input",
+      "Interpret list length relative to the number of available houses"
+    ]
+  }
+]

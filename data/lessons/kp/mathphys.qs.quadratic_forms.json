@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Semibounded closed quadratic forms",
+    "section": "Semibounded closed quadratic forms",
+    "subgoals": [
+      "Evaluate the energy quadratic form q(psi, psi) and form norm ||psi||_+1 on a Sobolev domain",
+      "Verify whether a symmetric form is semibounded below and closable in L^2",
+      "Contrast the unclosable pure delta form with the closable kinetic-plus-delta form on H^1(R)"
+    ]
+  },
+  {
+    "label": "First representation theorem and KLMN perturbations",
+    "section": "First representation theorem and KLMN perturbations",
+    "subgoals": [
+      "Apply the KLMN relative form bound |beta(psi, psi)| <= a q_0(psi, psi) + b ||psi||^2 with a < 1",
+      "Compute the bound-state energy E_0 = -alpha^2/4 of a 1D Dirac-delta quadratic form",
+      "Derive the form lower bound for a KLMN-perturbed Hamiltonian"
+    ]
+  },
+  {
+    "label": "Construction of the Friedrichs extension",
+    "section": "Construction of the Friedrichs extension",
+    "subgoals": [
+      "Identify the Friedrichs extension domain D(S*) intersect Q(q_bar) for minimal differential operators",
+      "Distinguish the Dirichlet Friedrichs extension from Robin extensions having negative eigenvalues",
+      "Verify preservation of the lower bound m under the Friedrichs extension"
+    ]
+  }
+]

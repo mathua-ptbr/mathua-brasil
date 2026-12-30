@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Scattering matrix and unitarity (S^dagger S = I)",
+    "section": "Scattering matrix and unitarity ($S^\\dagger S = I$)",
+    "subgoals": [
+      "Verify S-matrix unitarity |r_L|^2 + |t_L|^2 = 1 and orthogonality r_L^* t_R + t_L^* r_R = 0",
+      "Compute unknown reflection or transmission phases from unitarity constraints",
+      "Apply time-reversal symmetry t_L = t_R and parity symmetry r_L = r_R to simplify S-matrices"
+    ]
+  },
+  {
+    "label": "Transfer matrix composition and determinant",
+    "section": "Transfer matrix composition and determinant",
+    "subgoals": [
+      "Multiply transfer matrices M_tot = M_2 P(d) M_1 for cascaded barriers and free drift regions",
+      "Verify flux conservation via det(M) = 1 and |M_22|^2 - |M_21|^2 = 1",
+      "Apply the periodic-band condition |Tr(M_cell)| <= 2 to identify allowed Bloch bands versus gaps"
+    ]
+  },
+  {
+    "label": "Converting between M-matrix and S-matrix observables",
+    "section": "Converting between $M$-matrix and $S$-matrix observables",
+    "subgoals": [
+      "Extract transmission T = 1/|M_22|^2 and reflection R = |M_21|^2/|M_22|^2 directly from transfer matrix entries",
+      "Convert S-matrix elements (r_L, r_R, t) into the corresponding 2x2 transfer matrix M",
+      "Locate resonant tunneling energies by solving M_21 = 0 for composite double-barrier structures"
+    ]
+  }
+]

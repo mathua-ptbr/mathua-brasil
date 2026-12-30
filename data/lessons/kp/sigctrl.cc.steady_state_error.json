@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Type 0 and step tracking",
+    "section": "Type 0 and step tracking",
+    "subgoals": [
+      "Compute type-0 step error A/(1+Kp) from DC gain",
+      "Identify that a type-0 loop cannot track a step with zero error",
+      "Relate position error constant to open-loop DC gain"
+    ]
+  },
+  {
+    "label": "Type 1 and ramp tracking",
+    "section": "Type 1 and ramp tracking",
+    "subgoals": [
+      "Evaluate velocity error constant as lim sG(s)",
+      "Compute ramp steady-state error R/Kv",
+      "Explain why a type-1 loop has zero step error"
+    ]
+  },
+  {
+    "label": "Type 2 and parabolic tracking",
+    "section": "Type 2 and parabolic tracking",
+    "subgoals": [
+      "Evaluate acceleration error constant as lim s^2 G(s)",
+      "Compute parabolic error C/Ka for a type-2 loop",
+      "Compare tracking performance across types zero, one and two"
+    ]
+  }
+]

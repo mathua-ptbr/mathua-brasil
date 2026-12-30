@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions of the Monte Carlo estimator",
+    "section": "Monte Carlo option pricing and variance reduction: definition and assumptions",
+    "subgoals": [
+      "Define the discounted payoff estimator as the sample average of independent risk-neutral draws",
+      "Write the standard error formula using sample standard deviation divided by square root of n",
+      "State the unbiasedness, finite-variance and central-limit assumptions for confidence intervals"
+    ]
+  },
+  {
+    "label": "Variance reduction derivations",
+    "section": "Monte Carlo option pricing and variance reduction: derivation and core formulas",
+    "subgoals": [
+      "Derive the variance of an antithetic pair average in terms of payoff correlation",
+      "Derive the variance-minimizing control variate coefficient from the quadratic variance formula",
+      "Explain why the Monte Carlo standard error scales as one over square root of n"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Monte Carlo option pricing and variance reduction: worked example and boundary cases",
+    "subgoals": [
+      "Compute standard error and approximate confidence interval half-width for a given sample size",
+      "Compute antithetic pair average variance and optimal control variate coefficient",
+      "Show that doubling paths reduces standard error by a factor of square root two rather than one half"
+    ]
+  }
+]

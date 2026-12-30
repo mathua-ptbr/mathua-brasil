@@ -1,0 +1,29 @@
+[
+  {
+    "label": "DC bin and sum of samples",
+    "section": "DC bin and sum of samples",
+    "subgoals": [
+      "Compute the zero-frequency DFT bin as the sum of all samples",
+      "Sum an affine sequence over a finite DFT record",
+      "Relate DC bin magnitude to record length and mean value"
+    ]
+  },
+  {
+    "label": "Two-tap transforms and bin magnitude",
+    "section": "Two-tap transforms and bin magnitude",
+    "subgoals": [
+      "Evaluate a specific DFT bin from two nonzero samples",
+      "Combine real and imaginary sample contributions into a magnitude",
+      "Use fourth roots of unity to compute a four-point bin"
+    ]
+  },
+  {
+    "label": "Circular convolution and wraparound",
+    "section": "Circular convolution and wraparound",
+    "subgoals": [
+      "Compute a circular convolution sample with modulo index wrapping",
+      "Compare circular and linear convolution for short sequences",
+      "Choose a zero-padded length that avoids wraparound"
+    ]
+  }
+]

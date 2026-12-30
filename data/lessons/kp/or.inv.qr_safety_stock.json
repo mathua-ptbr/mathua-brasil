@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Continuous-review policy and safety-stock definitions",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define order quantity Q, reorder point R, safety factor z and safety stock",
+      "Write safety stock, reorder point and average inventory formulas",
+      "State the cycle service level interpretation of the safety factor"
+    ]
+  },
+  {
+    "label": "Lead-time volatility derivation",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Derive lead-time demand mean and variance from per-period demand parameters",
+      "Show how z sets the normal cycle service level through the standardized threshold",
+      "Describe when random lead times or correlated demand break the variance formula"
+    ]
+  },
+  {
+    "label": "Q,R parameter calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute safety stock from safety factor, demand standard deviation and lead time",
+      "Calculate reorder point from mean demand, lead time and safety stock",
+      "Compute average inventory from order quantity and safety stock"
+    ]
+  }
+]

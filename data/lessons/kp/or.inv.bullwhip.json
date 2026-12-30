@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Bullwhip ratio and forecasting definitions",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define order variance ratio and moving-average smoothing length p with lead time L",
+      "Write the Chen moving-average amplification formula and order-variance scaling",
+      "Write the exponential-smoothing forecast update with smoothing parameter alpha"
+    ]
+  },
+  {
+    "label": "Variance amplification derivation",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Explain how a demand shock persists for p periods in a moving average forecast",
+      "Derive the limits of the amplification ratio as lead time shrinks or smoothing lengthens",
+      "Distinguish variance amplification from standard-deviation amplification"
+    ]
+  },
+  {
+    "label": "Bullwhip and forecast calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute moving-average variance amplification ratio from p and L",
+      "Scale demand variance to order variance using the amplification ratio",
+      "Update an exponential-smoothing forecast from current demand and previous forecast"
+    ]
+  }
+]

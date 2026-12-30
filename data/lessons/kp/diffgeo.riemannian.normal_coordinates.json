@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Normal coordinates and Gauss lemma using Gauss's lemma and first-order Euclidean appearance at the origin",
+      "Identify the ambient space, dimension and edge conditions in Gauss's lemma and first-order Euclidean appearance at the origin",
+      "Distinguish the intrinsic notion in Normal coordinates and Gauss lemma from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Normal coordinates and Gauss lemma with every hypothesis on Gauss's lemma and first-order Euclidean appearance at the origin",
+      "Reconstruct the proof step for Gauss's lemma and first-order Euclidean appearance at the origin in Normal coordinates and Gauss lemma",
+      "Locate where each hypothesis on Gauss's lemma and first-order Euclidean appearance at the origin is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Normal coordinates and Gauss lemma step by step",
+      "Test a limiting case or counterexample for Gauss's lemma and first-order Euclidean appearance at the origin",
+      "Correct the misconception about Gauss's lemma and first-order Euclidean appearance at the origin with explicit conditions"
+    ]
+  }
+]

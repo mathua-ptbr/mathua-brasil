@@ -1,0 +1,29 @@
+[
+  {
+    "label": "AWGN channel model and capacity",
+    "section": "AWGN channel model and capacity",
+    "subgoals": [
+      "State the definition and hypotheses for AWGN channel model and capacity",
+      "Work through the derivation or bound in AWGN channel model and capacity",
+      "Apply AWGN channel model and capacity to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Signal-to-noise ratio and spectral efficiency",
+    "section": "Signal-to-noise ratio and spectral efficiency",
+    "subgoals": [
+      "State the definition and hypotheses for Signal-to-noise ratio and spectral efficiency",
+      "Work through the derivation or bound in Signal-to-noise ratio and spectral efficiency",
+      "Apply Signal-to-noise ratio and spectral efficiency to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Required SNR and operating points",
+    "section": "Required SNR and operating points",
+    "subgoals": [
+      "State the definition and hypotheses for Required SNR and operating points",
+      "Work through the derivation or bound in Required SNR and operating points",
+      "Apply Required SNR and operating points to a concrete finite instance"
+    ]
+  }
+]

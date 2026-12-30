@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Computing magnetic field from the curl of vector potential",
+    "section": "Computing magnetic field from the curl of vector potential",
+    "subgoals": [
+      "Evaluate Cartesian curl components B = curl A from a given vector potential",
+      "Verify that div(curl A) = 0 holds identically for any smooth vector potential",
+      "Check SI units connecting T m for A to T for B"
+    ]
+  },
+  {
+    "label": "Magnetic flux via Stokes' theorem on the vector potential",
+    "section": "Magnetic flux via Stokes' theorem on the vector potential",
+    "subgoals": [
+      "Compute magnetic flux through an open surface from the closed contour integral of A",
+      "Determine azimuthal vector potential A_phi = Phi_B / (2 pi r) outside an ideal solenoid",
+      "Explain why A can remain nonzero in regions where B vanishes"
+    ]
+  },
+  {
+    "label": "Uniform-field vector potential and Coulomb gauge check",
+    "section": "Uniform-field vector potential and Coulomb gauge check",
+    "subgoals": [
+      "Construct symmetric and Landau-gauge vector potentials for a uniform magnetic field",
+      "Verify the Coulomb gauge condition div A = 0 on candidate potentials",
+      "Show that adding grad Lambda to A leaves B unchanged"
+    ]
+  }
+]

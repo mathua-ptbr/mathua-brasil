@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Parallel PID frequency response",
+    "section": "Parallel PID frequency response",
+    "subgoals": [
+      "Combine proportional, integral and derivative terms at s = j omega",
+      "Compute imaginary part omega Kd minus Ki over omega",
+      "Calculate PID magnitude from real and imaginary parts"
+    ]
+  },
+  {
+    "label": "Proportional control of a first-order plant",
+    "section": "Proportional control of a first-order plant",
+    "subgoals": [
+      "Derive closed-loop time constant tau/(1+Kp)",
+      "Explain speed versus stability tradeoff of proportional gain",
+      "Compute steady-state offset reduction with proportional feedback"
+    ]
+  },
+  {
+    "label": "PI break frequency and integral action",
+    "section": "PI break frequency and integral action",
+    "subgoals": [
+      "Find break frequency Ki/Kp from gain values",
+      "Explain how integral action raises system type",
+      "Identify phase lag and windup risks of integral control"
+    ]
+  }
+]

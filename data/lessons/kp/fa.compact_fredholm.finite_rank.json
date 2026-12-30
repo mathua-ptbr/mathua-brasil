@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Finite-rank operators and rank inequalities",
+    "section": "Finite-rank operators and rank inequalities",
+    "subgoals": [
+      "Define finite-rank and rank-one operators",
+      "Prove rank(AB) <= min(rank A, rank B)",
+      "Prove the rank bound for sums using image dimension"
+    ]
+  },
+  {
+    "label": "Rank-one norms and traces",
+    "section": "Rank-one norms and traces",
+    "subgoals": [
+      "Derive the operator norm of a rank-one operator",
+      "Compute ||u|| from a Pythagorean leg pair",
+      "Compute the trace and adjoint of a rank-one operator"
+    ]
+  },
+  {
+    "label": "Finite-rank approximation and density questions",
+    "section": "Finite-rank approximation and density questions",
+    "subgoals": [
+      "Show finite-rank operators approximate a Hilbert-space compact operator",
+      "Explain why the approximation property is needed on Banach spaces",
+      "Count ranks in finite-dimensional examples"
+    ]
+  }
+]

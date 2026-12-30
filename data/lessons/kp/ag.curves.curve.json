@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Curve definitions and smooth plane genus formula",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define projective and affine algebraic curves",
+      "State the genus formula for smooth plane curves of degree d",
+      "Identify points at infinity of an affine plane model"
+    ]
+  },
+  {
+    "label": "Adjunction proof and degree-genus relation",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Use adjunction to compute canonical degree d(d-3)",
+      "Relate canonical degree to 2g minus 2",
+      "Count intersection with a line as a degree d binary form"
+    ]
+  },
+  {
+    "label": "Smooth cubic genus and singular cubic drop",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Compute the genus of a smooth plane cubic as one",
+      "Show a cuspidal cubic has geometric genus zero",
+      "Find the unique point at infinity of a Weierstrass cubic"
+    ]
+  }
+]

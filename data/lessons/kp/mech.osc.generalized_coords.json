@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Independent generalized coordinates and velocity mapping",
+    "section": "Independent generalized coordinates and velocity mapping",
+    "subgoals": [
+      "Select a minimal set of n independent generalized coordinates for a constrained mechanism",
+      "Express particle kinetic energy in terms of generalized coordinates and generalized velocities",
+      "Count degrees of freedom and verify coordinate transformations satisfy holonomic constraints"
+    ]
+  },
+  {
+    "label": "Generalized forces and dimensional matching",
+    "section": "Generalized forces and dimensional matching",
+    "subgoals": [
+      "Compute generalized force Q_j = sum F_alpha dot partial r_alpha / partial q_j",
+      "Evaluate conservative generalized force Q_j = -partial U / partial q_j including angular torques",
+      "Check that the product Q_j delta q_j always has dimensions of energy in joules"
+    ]
+  },
+  {
+    "label": "Principle of virtual work for static equilibrium",
+    "section": "Principle of virtual work for static equilibrium",
+    "subgoals": [
+      "Solve static equilibrium of coupled blocks, levers or scissor lifts via delta W = 0",
+      "Verify that ideal tension and normal forces drop out of virtual work equations",
+      "Compute equilibrium angles or counterweights by setting Q_j = 0"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Point-charge electric field strength",
+    "section": "Point-charge electric field strength",
+    "subgoals": [
+      "Evaluate the electric field magnitude of a point charge from charge and distance",
+      "Determine field direction from the sign of the source charge",
+      "Superpose electric field components from multiple point charges"
+    ]
+  },
+  {
+    "label": "Test-charge force and acceleration in a uniform field",
+    "section": "Test-charge force and acceleration in a uniform field",
+    "subgoals": [
+      "Calculate the electric force on a test charge from F = qE",
+      "Compute particle acceleration in a uniform electric field using Newton's second law",
+      "Determine the direction of acceleration for positive and negative test charges"
+    ]
+  },
+  {
+    "label": "Electric field of a finite charged ring on axis",
+    "section": "Electric field of a finite charged ring on axis",
+    "subgoals": [
+      "Project differential ring field elements onto the symmetry axis",
+      "Evaluate the axial field of a uniformly charged ring from Q, R and z",
+      "Check both the center limit z = 0 and far-field point-charge limit"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Refrigerator coefficient of performance",
+    "section": "Refrigerator coefficient of performance",
+    "subgoals": [
+      "Define refrigerator COP_R = Q_C / W = Q_C / (Q_H - Q_C)",
+      "Calculate required work input or rejected heat from cooling load Q_C and COP_R",
+      "Distinguish cooling heat Q_C from rejected condenser heat Q_H = Q_C + W"
+    ]
+  },
+  {
+    "label": "Heat pump coefficient of performance",
+    "section": "Heat pump coefficient of performance",
+    "subgoals": [
+      "Define heat pump COP_HP = Q_H / W = Q_H / (Q_H - Q_C)",
+      "Apply the exact identity COP_HP = COP_R + 1 for any cycle between the same reservoirs",
+      "Explain why a heat pump delivers more heat energy than the electrical work it consumes"
+    ]
+  },
+  {
+    "label": "Carnot COP bounds and cooling power",
+    "section": "Carnot COP bounds and cooling power",
+    "subgoals": [
+      "Evaluate Carnot bounds COP_R,max = T_C / (T_H - T_C) and COP_HP,max = T_H / (T_H - T_C)",
+      "Compute minimum power input P_min needed to maintain a steady heat extraction rate",
+      "Analyze how COP degrades as the temperature span T_H - T_C widens"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Pinned-pinned Euler critical load",
+    "section": "Pinned-pinned Euler critical load",
+    "subgoals": [
+      "Compute the Euler critical buckling load for a pinned-pinned column",
+      "Convert second moment of area from cm^4 to m^4 in the buckling formula",
+      "Explain the inverse-square dependence on column length"
+    ]
+  },
+  {
+    "label": "Effective length and end conditions",
+    "section": "Effective length and end conditions",
+    "subgoals": [
+      "Apply effective length factor K for standard column end conditions",
+      "Compute critical load for fixed-free and fixed-fixed columns",
+      "Explain how rotational restraint raises buckling load"
+    ]
+  },
+  {
+    "label": "Slenderness ratio and critical stress",
+    "section": "Slenderness ratio and critical stress",
+    "subgoals": [
+      "Compute radius of gyration and slenderness ratio of a solid circular column",
+      "Calculate Euler critical stress from E, radius of gyration and length",
+      "Identify when elastic buckling gives way to material yielding"
+    ]
+  }
+]

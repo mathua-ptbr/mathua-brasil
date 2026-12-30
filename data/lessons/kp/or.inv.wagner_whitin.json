@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Dynamic lot-sizing model",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define period demands, setup cost, holding cost, inventory balance and no-backlogging constraints",
+      "Write the Wagner-Whitin cost recurrence with the residual cost term",
+      "State the zero-inventory-ordering property precisely for order periods"
+    ]
+  },
+  {
+    "label": "Zero-inventory-ordering derivation",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Prove ZIO by shifting early production to a later order period without raising setup cost",
+      "Derive the holding cost of a demand block from periods held per unit",
+      "Explain optimal substructure of the Wagner-Whitin recursion"
+    ]
+  },
+  {
+    "label": "Three-period lot-sizing example",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Enumerate candidate order schedules for a three-period horizon",
+      "Compute setup plus holding cost for each schedule using demand-weighted holding periods",
+      "Count zero-inventory schedules with a specified number of order periods"
+    ]
+  }
+]

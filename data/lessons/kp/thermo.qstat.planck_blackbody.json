@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Stefan-Boltzmann radiative power and energy density",
+    "section": "Stefan-Boltzmann radiative power and energy density",
+    "subgoals": [
+      "Compute blackbody radiated power P_rad = epsilon sigma A T^4 and net exchange with ambient T_0",
+      "Relate cavity energy density u = a T^4 = (4 sigma / c) T^4 to Stefan-Boltzmann constant sigma",
+      "Scale radiative flux by (T_2 / T_1)^4 across temperature shifts"
+    ]
+  },
+  {
+    "label": "Wien displacement law for peak wavelength",
+    "section": "Wien displacement law for peak wavelength",
+    "subgoals": [
+      "Apply Wien's law lambda_max T = b = 2.898 x 10^-3 m K to find peak emission wavelength",
+      "Infer surface temperature of stars or furnaces from spectral peak measurements",
+      "Distinguish wavelength-peak scaling from frequency-peak scaling h nu_max = 2.821 k_B T"
+    ]
+  },
+  {
+    "label": "Radiation pressure and photon gas entropy",
+    "section": "Radiation pressure and photon gas entropy",
+    "subgoals": [
+      "Compute isotropic radiation pressure P = u / 3 = (4 sigma / (3 c)) T^4",
+      "Evaluate photon gas entropy S = (4/3) U / T = (16 sigma / (3 c)) V T^3",
+      "Apply the adiabatic photon scaling V T^3 = const (cosmic microwave background cooling)"
+    ]
+  }
+]

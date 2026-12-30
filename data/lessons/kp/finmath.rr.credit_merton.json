@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions of the Merton balance-sheet model",
+    "section": "Structural credit risk and Merton's default model: definition and assumptions",
+    "subgoals": [
+      "Define firm asset value, zero-coupon debt face value and maturity in the Merton model",
+      "Explain why equity is a call on assets and risky debt is a riskless bond minus a put",
+      "State the GBM, single-debt, maturity-default and no-bankruptcy-cost assumptions"
+    ]
+  },
+  {
+    "label": "Option-pricing derivation and default probability",
+    "section": "Structural credit risk and Merton's default model: derivation and core formulas",
+    "subgoals": [
+      "Match the equity terminal payoff to a European call and apply the Black-Scholes formula",
+      "Derive the risk-neutral default probability N(-d2) from the lognormal asset distribution",
+      "Write the distance-to-default formula using the physical expected asset return and compare it with the risk-neutral probability"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Structural credit risk and Merton's default model: worked example and boundary cases",
+    "subgoals": [
+      "Compute Merton equity value and risk-neutral default probability from firm asset value and debt",
+      "Compute distance to default under a physical asset drift and compare default measures",
+      "Check the low-leverage and high-leverage boundary limits of equity and default probability"
+    ]
+  }
+]

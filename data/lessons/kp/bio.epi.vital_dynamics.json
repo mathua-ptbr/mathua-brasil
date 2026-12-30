@@ -1,0 +1,29 @@
+[
+  {
+    "label": "SIR with births and deaths",
+    "section": "SIR with births and deaths",
+    "subgoals": [
+      "Write the SIR equations with births and deaths and verify constant N",
+      "Derive R0=beta/(gamma+mu) when recovery and mortality both remove infectious individuals",
+      "Identify the disease-free equilibrium S=N, I=0, R=0"
+    ]
+  },
+  {
+    "label": "Endemic equilibrium with demography",
+    "section": "Endemic equilibrium with demography",
+    "subgoals": [
+      "Solve dI/dt=0 and dS/dt=0 for the endemic equilibrium",
+      "Derive I*=(mu/beta)(R0-1)",
+      "Verify that the endemic equilibrium requires R0>1"
+    ]
+  },
+  {
+    "label": "Damped oscillations and damping rate",
+    "section": "Damped oscillations and damping rate",
+    "subgoals": [
+      "Linearize the endemic system and show the trace is -mu R0",
+      "Derive the damping rate mu R0/2 from the eigenvalue real part",
+      "Explain how demographic turnover produces damped endemic cycles"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and basic properties on Schwartz space",
+    "section": "Definition and basic properties on Schwartz space",
+    "subgoals": [
+      "Define the Fourier transform on Schwartz space and by duality on tempered distributions",
+      "Compute the Fourier transform of a delta derivative",
+      "Convert differentiation into multiplication by frequency"
+    ]
+  },
+  {
+    "label": "Derivatives, convolution and delta shifts",
+    "section": "Derivatives, convolution and delta shifts",
+    "subgoals": [
+      "Prove the derivative multiplier formula using integration by parts",
+      "Compute the convolution of two delta distributions",
+      "Explain why general convolution of tempered distributions may not exist"
+    ]
+  },
+  {
+    "label": "Multiplication by x and frequency differentiation",
+    "section": "Multiplication by x and frequency differentiation",
+    "subgoals": [
+      "Derive the Fourier transform of x times a distribution",
+      "Compute the modulus of the Fourier transform of x times delta double prime",
+      "Verify the distribution identity x delta double prime = -2 delta prime"
+    ]
+  }
+]

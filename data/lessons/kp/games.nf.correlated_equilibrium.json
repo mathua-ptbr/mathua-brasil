@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Correlated distributions over outcomes",
+    "section": "Correlated distributions over outcomes",
+    "subgoals": [
+      "Complete a correlated distribution from its marginal probability condition",
+      "Interpret a mediator's joint distribution over strategy profiles",
+      "Check that probabilities are nonnegative and sum to one"
+    ]
+  },
+  {
+    "label": "Obedience constraints",
+    "section": "Obedience constraints",
+    "subgoals": [
+      "Write obedience inequalities for a small correlated equilibrium",
+      "Count the incentive constraints of a correlated equilibrium",
+      "Check that a recommended action is a best response given the recommendation"
+    ]
+  },
+  {
+    "label": "Equilibrium payoff under a mediator",
+    "section": "Equilibrium payoff under a mediator",
+    "subgoals": [
+      "Compute expected payoff under a correlated distribution",
+      "Compare correlated equilibrium payoffs with Nash payoffs",
+      "Use probabilities in percent carefully when averaging payoffs"
+    ]
+  }
+]

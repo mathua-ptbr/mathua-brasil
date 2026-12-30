@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Limited expected value for a policy limit",
+    "section": "Limited expected value for a policy limit",
+    "subgoals": [
+      "Derive and evaluate $\\mathrm{E}[X\\wedge u]=\\theta(1-e^{-u/\\theta})$",
+      "Interpret limited expected value at $u=0$ and as $u\\to\\infty$",
+      "Relate limited expected value to mean minus stop-loss"
+    ]
+  },
+  {
+    "label": "Expected payment with a deductible and a policy limit",
+    "section": "Expected payment with a deductible and a policy limit",
+    "subgoals": [
+      "Write the deductible-limit payment as $(X-d)_+-(X-u)_+$",
+      "Compute layer expectation $\\theta(e^{-d/\\theta}-e^{-u/\\theta})$",
+      "Check the layer value as a difference of limited expected values"
+    ]
+  },
+  {
+    "label": "Coinsurance share on a deductible claim",
+    "section": "Coinsurance share on a deductible claim",
+    "subgoals": [
+      "Scale expected payment by coinsurance share $c$",
+      "Compute coinsurance expected payment with a deductible",
+      "Distinguish policy limit $u$ from maximum payment $u-d$"
+    ]
+  }
+]

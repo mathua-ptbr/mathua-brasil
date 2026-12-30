@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Polynomial maps and induced pullback",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Write a polynomial map by its coordinate polynomials and check containment in the target",
+      "Define dominant morphism and degree of a curve map",
+      "Compute the induced pullback on coordinate rings"
+    ]
+  },
+  {
+    "label": "Contravariant equivalence of algebras and varieties",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Recover a morphism from images of coordinate generators",
+      "Prove functoriality reverses composition",
+      "Show extension degrees multiply under composition"
+    ]
+  },
+  {
+    "label": "Cusp morphism and Frobenius counterexample",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Analyze t maps to (t^2,t^3) and show k[t^2,t^3] differs from k[t]",
+      "Test the Frobenius map over F_p for bijectivity and non-isomorphism",
+      "Explain why y divided by x is not a regular inverse on the cusp"
+    ]
+  }
+]

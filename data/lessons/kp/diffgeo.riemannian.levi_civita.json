@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Levi-Civita connection using torsion-free metric-compatible connection and Christoffel symbols",
+      "Identify the ambient space, dimension and edge conditions in torsion-free metric-compatible connection and Christoffel symbols",
+      "Distinguish the intrinsic notion in Levi-Civita connection from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Levi-Civita connection with every hypothesis on torsion-free metric-compatible connection and Christoffel symbols",
+      "Reconstruct the proof step for torsion-free metric-compatible connection and Christoffel symbols in Levi-Civita connection",
+      "Locate where each hypothesis on torsion-free metric-compatible connection and Christoffel symbols is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Levi-Civita connection step by step",
+      "Test a limiting case or counterexample for torsion-free metric-compatible connection and Christoffel symbols",
+      "Correct the misconception about torsion-free metric-compatible connection and Christoffel symbols with explicit conditions"
+    ]
+  }
+]

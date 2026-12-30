@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Radicals, maximal ideals and hypotheses",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define radical and maximal evaluation ideals with the algebraically closed hypothesis",
+      "Show sqrt(I) lies inside I(V(I)) by pointwise evaluation",
+      "List all maximal ideals of a polynomial ring over an algebraically closed field"
+    ]
+  },
+  {
+    "label": "Weak and strong Nullstellensatz via Rabinowitsch",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State both forms of the Nullstellensatz with exact hypotheses",
+      "Reproduce the Rabinowitsch trick introducing the variable t",
+      "Clear denominators to extract a power of g in I"
+    ]
+  },
+  {
+    "label": "Nonradical ideal and real-field failure",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Compute sqrt(x^2 minus y, y) and identify it with (x,y)",
+      "Verify V(x^2+1) is empty over R yet the ideal is proper",
+      "Correct a false claim that I(V(I)) always equals I"
+    ]
+  }
+]

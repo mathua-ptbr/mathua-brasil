@@ -1,0 +1,33 @@
+# Barrier and lookback path-dependent options
+
+Barrier and lookback options have payoffs that depend on the path of the underlying, not just its terminal value. A barrier option is knocked in or knocked out when the underlying crosses a specified level, while a lookback option pays based on the maximum or minimum price realized over the option life. These path dependencies require boundary conditions on the pricing PDE or pathwise simulation.
+
+## Barrier and lookback path-dependent options: definition and assumptions
+
+Let $S_t>0$ follow geometric Brownian motion and let $B$ be a barrier level and $K$ a strike. An upper-barrier option with barrier $B>S_0$ is knocked out if the path reaches $B$ before expiry or knocked in if it reaches $B$; a down-and-out call pays zero if the path touches a lower barrier $B$ and otherwise pays $\max(S_T-K,0)$ at maturity. Under a zero-drift lognormal process with volatility $\sigma$ and continuous monitoring, the reflection principle gives the probability that an upper barrier $B>S_0$ is reached by time $T$ as
+$$\mathbb{Q}\left(\max_{0\le t\le T}S_t\ge B\right)=2N\left(-\frac{\ln(B/S_0)}{\sigma\sqrt{T}}\right).$$
+With a nonzero drift $\mu$ the formula gains a reflection factor; for a driftless process the simple two-term form holds. A floating-strike lookback call pays $S_T-\min_{0\le t\le T}S_t$ at maturity, which is always nonnegative, and a floating-strike lookback put pays $\max_{0\le t\le T}S_t-S_T$. The formulas here assume continuous monitoring and a frictionless market with constant volatility; for discrete monitoring the barrier hit probability is lower than in the continuous-monitoring limit, and taxes or transaction costs affect implementation. Barrier options require the barrier not to be already crossed at inception; if $B\le S_0$ for an upper barrier the knock-out occurs immediately, and if $B\to\infty$ the hit probability tends to zero and a down-and-out option approaches its vanilla counterpart.
+
+## Barrier and lookback path-dependent options: derivation and core formulas
+
+For the reflection principle, write $X_t=\ln(S_t/S_0)=\sigma W_t$ in the zero-drift case and let $a=\ln(B/S_0)>0$. Every path of $X$ that reaches level $a$ by time $T$ has a unique first hitting time $\tau_a\le T$. Reflecting the path after $\tau_a$ about level $a$ maps hitting paths bijectively onto paths with $X_T\ge a$, with the same probability weight because Brownian motion is symmetric. Therefore $P(\max_{0\le t\le T}X_t\ge a)=2P(X_T\ge a)=2P(\sigma W_T\ge a)=2N(-a/(\sigma\sqrt{T}))$. No-arbitrage pricing of barrier options uses the same idea with an absorbing boundary at the barrier: the Black-Scholes PDE is solved on the domain $S>B$ for a down-and-out call with boundary value $V(B,t)=0$ and terminal condition $\max(S_T-K,0)$, or on $S<B$ for an up-and-out call with $V(B,t)=0$. The method of images adds and subtracts a reflected solution so that the boundary condition is satisfied. For lookback options, the payoff depends on the running minimum $m_t=\min_{s\le t}S_s$ or maximum, so the pricing PDE includes $m_t$ or $M_t$ as an additional state variable and the hedge ratio depends on both current price and running extremum. For discrete monitoring, the barrier condition is checked only at observation dates and the continuous-monitoring formula overstates the hit probability; a continuity correction or tree/Monte Carlo with discrete observation dates is used in practice.
+
+## Barrier and lookback path-dependent options: worked example and boundary cases
+
+Suppose a stock trades at $S_0=100$ dollars, follows a zero-drift geometric Brownian motion with $\sigma=20$ percent and has an upper barrier at $B=120$ dollars over $T=1$ year. The probability of hitting the barrier under continuous monitoring is
+$$2N\left(-\frac{\ln(120/100)}{0.20\sqrt{1}}\right)=2N(-0.9116)=36.20\text{ percent}.$$
+For a floating-strike lookback call, if the terminal price is 115.00 dollars and the minimum observed price over the life was 95.00 dollars, the payoff is
+$$S_T-\min_{0\le t\le T}S_t=115.00-95.00=20.00\text{ dollars}.$$
+At the boundary where the barrier equals the initial price $B=S_0$ on an upper barrier, the barrier is hit immediately and the knock-out probability is one; as $B\to\infty$ the hit probability tends to zero. If the terminal price equals the running minimum, the lookback call payoff is zero; it is strictly positive whenever the price ever traded below its terminal level. A down-and-out call with strike $K=100$ and barrier $B=95$ pays $\max(S_T-K,0)$ only if $S_t>95$ throughout the life; if the path touches 95 at any time it is knocked out even if it ends at 115 dollars.
+
+## Counterexample and common pitfalls
+
+The claim that a path-dependent barrier option has the same payoff as its vanilla counterpart whenever the terminal price is above the strike is false. Take a down-and-out call with strike 100 dollars and barrier 95 dollars. If the stock path dips to 90 dollars at mid-life and then finishes at 115 dollars, the terminal condition $S_T>K$ is satisfied and a vanilla call pays 15 dollars, but the down-and-out call has already been knocked out at the barrier touch and pays zero. The path satisfies a positive stock price and terminal value above strike, and it shows that path monitoring rather than terminal value alone determines the payoff. Similarly, a lookback call can pay a positive amount even when the terminal price is below the strike because it is measured against the running minimum.
+
+### Common mistake
+
+A common mistake is to value a barrier option by checking only whether the terminal stock price is above the barrier, ignoring intermediate path crossings. Another error is to apply the continuous-monitoring reflection formula to discretely monitored barriers without correction, or to use a nonzero-drift reflection formula with a zero-drift expression. For lookback options, the payoff uses the running minimum or maximum over the entire life, not the initial or final price; for a floating-strike lookback call the strike is the minimum, so the payoff is the terminal price minus the minimum, whereas a fixed-strike lookback call compares the maximum to a fixed strike. Finally, barrier options near the barrier have discontinuous gamma and require fine grids or Brownian-bridge corrections in Monte Carlo simulation.
+
+## Related concepts
+
+This lesson builds on geometric Brownian motion, the Black-Scholes PDE and risk-neutral probabilities. It connects to barrier option PDE methods, lookback and Asian path-dependent pricing, Monte Carlo simulation with discrete monitoring and exotic option risk management where barrier and path sensitivity dominate the Greeks.

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Base-stock policy definitions",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define inventory position as on-hand plus pipeline minus backorders",
+      "Write the order-up-to rule q=max(0,S-IP)",
+      "Write deterministic risk-period and stochastic safety-stock base-stock levels"
+    ]
+  },
+  {
+    "label": "Risk-period and safety-stock derivation",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Derive lead-time demand mean and variance from per-period demand parameters",
+      "Relate safety factor z to cycle service level through the normal CDF",
+      "Explain why deterministic base-stock covers lead time plus review interval"
+    ]
+  },
+  {
+    "label": "Base-stock ordering calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute a stochastic base-stock level from demand, lead time, standard deviation and safety factor",
+      "Calculate an order quantity from base-stock level, on-hand inventory and pipeline",
+      "Compute deterministic base-stock level from demand rate, lead time and review period"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Shannon's noiseless source coding theorem",
+    "section": "Shannon's noiseless source coding theorem",
+    "subgoals": [
+      "State the definition and hypotheses for Shannon's noiseless source coding theorem",
+      "Work through the derivation or bound in Shannon's noiseless source coding theorem",
+      "Apply Shannon's noiseless source coding theorem to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Block coding and rate bounds",
+    "section": "Block coding and rate bounds",
+    "subgoals": [
+      "State the definition and hypotheses for Block coding and rate bounds",
+      "Work through the derivation or bound in Block coding and rate bounds",
+      "Apply Block coding and rate bounds to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Ideal codeword lengths and achievability",
+    "section": "Ideal codeword lengths and achievability",
+    "subgoals": [
+      "State the definition and hypotheses for Ideal codeword lengths and achievability",
+      "Work through the derivation or bound in Ideal codeword lengths and achievability",
+      "Apply Ideal codeword lengths and achievability to a concrete finite instance"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Crash time and linear slope model",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define normal time, crash time, normal cost, crash cost and maximum crash amount",
+      "Write the linear crashing cost slope and activity duration after crashing",
+      "State the target-duration constraint and cost additivity assumptions"
+    ]
+  },
+  {
+    "label": "Critical-path cut derivation",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Explain why crashing a noncritical activity cannot reduce project duration",
+      "Prove greedy slope ordering optimality for a serial chain",
+      "Derive the minimum marginal crash cost as a cut of critical paths"
+    ]
+  },
+  {
+    "label": "Crashing cost and chain optimization",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute total cost after crashing a single activity by a specified amount",
+      "Calculate a crash-cost slope from normal and crash endpoints",
+      "Select cheapest crash capacity along a serial chain to meet a reduction target"
+    ]
+  }
+]

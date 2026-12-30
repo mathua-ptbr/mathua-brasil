@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Bounded formulas and decidable predicates",
+    "section": "Bounded formulas and decidable predicates",
+    "subgoals": [
+      "Identify bounded quantifiers and evaluate a bounded arithmetic formula over a finite range",
+      "Prove that every Delta_0 formula is decidable by finite search over the bounds",
+      "Show the Kleene proof predicate and computation predicates are primitive recursive"
+    ]
+  },
+  {
+    "label": "Quantifier alternation and the levels of the hierarchy",
+    "section": "Quantifier alternation and the levels of the hierarchy",
+    "subgoals": [
+      "Convert a formula to prenex normal form and classify it as Sigma_n or Pi_n by alternation blocks",
+      "Merge adjacent existential quantifiers using pairing and count prefix strings by alternation count",
+      "Distinguish syntactic classification from equivalence over the standard model"
+    ]
+  },
+  {
+    "label": "Post's theorem and complete sets",
+    "section": "Post's theorem and complete sets",
+    "subgoals": [
+      "Relate Sigma_{n+1} sets to sets r.e. in the n-th jump and Delta_{n+1} sets to Turing reducibility to that jump",
+      "Place totality of recursive functions and finiteness of r.e. sets at their Sigma or Pi levels",
+      "Prove strictness of the hierarchy using the complete sets empty^(n) and the direct sum D_n"
+    ]
+  }
+]

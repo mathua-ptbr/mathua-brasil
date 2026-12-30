@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Types and type classes",
+    "section": "Types and type classes",
+    "subgoals": [
+      "State the definition and hypotheses for Types and type classes",
+      "Work through the derivation or bound in Types and type classes",
+      "Apply Types and type classes to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Number of types and size of type classes",
+    "section": "Number of types and size of type classes",
+    "subgoals": [
+      "State the definition and hypotheses for Number of types and size of type classes",
+      "Work through the derivation or bound in Number of types and size of type classes",
+      "Apply Number of types and size of type classes to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Probability of a type class",
+    "section": "Probability of a type class",
+    "subgoals": [
+      "State the definition and hypotheses for Probability of a type class",
+      "Work through the derivation or bound in Probability of a type class",
+      "Apply Probability of a type class to a concrete finite instance"
+    ]
+  }
+]

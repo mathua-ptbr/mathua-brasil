@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions of vega, theta and rho",
+    "section": "Option vega, theta and rho: definition and assumptions",
+    "subgoals": [
+      "Define vega, theta and rho as partial derivatives of option value with respect to volatility, time and rate",
+      "Write the call and put theta and rho formulas and the common vega formula",
+      "State the units and Black-Scholes European no-dividend assumptions for each Greek"
+    ]
+  },
+  {
+    "label": "Differentiation derivation",
+    "section": "Option vega, theta and rho: derivation and core formulas",
+    "subgoals": [
+      "Differentiate the call formula with respect to volatility and cancel terms using the phi identity",
+      "Differentiate with respect to the rate to obtain call rho and with respect to maturity for theta",
+      "Derive put Greeks from put-call parity or direct differentiation"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Option vega, theta and rho: worked example and boundary cases",
+    "subgoals": [
+      "Compute vega, annual theta, daily theta and call rho for an at-the-money option",
+      "Interpret vega per one percentage point volatility move",
+      "Check the zero-time and zero-volatility behavior and compare vega of a long put with a long call"
+    ]
+  }
+]

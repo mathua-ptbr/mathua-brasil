@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Hard-sphere collision cross section and mean free path",
+    "section": "Hard-sphere collision cross section and mean free path",
+    "subgoals": [
+      "Compute hard-sphere cross section sigma = pi d^2 from molecular diameter d",
+      "Evaluate mean free path lambda = 1 / (sqrt(2) n_num sigma) = k_B T / (sqrt(2) pi d^2 P)",
+      "Determine how lambda scales with pressure P and temperature T"
+    ]
+  },
+  {
+    "label": "Mean collision frequency and collision time",
+    "section": "Mean collision frequency and collision time",
+    "subgoals": [
+      "Compute mean collision rate z = <v> / lambda = sqrt(2) n_num sigma <v>",
+      "Calculate mean free time tau = lambda / <v> between successive molecular collisions",
+      "Evaluate the Knudsen number Kn = lambda / L to distinguish continuum and ballistic regimes"
+    ]
+  },
+  {
+    "label": "Kinetic transport coefficients for viscosity and diffusion",
+    "section": "Kinetic transport coefficients for viscosity and diffusion",
+    "subgoals": [
+      "Estimate self-diffusion coefficient D approx (1/3) <v> lambda",
+      "Estimate shear viscosity eta approx (1/3) rho <v> lambda and show it is independent of pressure",
+      "Estimate thermal conductivity k approx (1/3) n_num c_V <v> lambda"
+    ]
+  }
+]

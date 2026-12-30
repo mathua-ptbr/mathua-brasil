@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Wire resistance from resistivity and geometry",
+    "section": "Wire resistance from resistivity and geometry",
+    "subgoals": [
+      "Compute electrical resistance R = rho_e L / A in SI units",
+      "Predict how stretching or resizing a wire changes its resistance",
+      "Convert between resistivity rho_e and electrical conductivity sigma"
+    ]
+  },
+  {
+    "label": "Microscopic and macroscopic Ohm's law",
+    "section": "Microscopic and macroscopic Ohm's law",
+    "subgoals": [
+      "Relate local current density J and electric field E through J = sigma E",
+      "Compute current, voltage or resistance from macroscopic Ohm's law V = I R",
+      "Identify regimes where materials deviate from linear ohmic behavior"
+    ]
+  },
+  {
+    "label": "Joule heating power and dissipated energy",
+    "section": "Joule heating power and dissipated energy",
+    "subgoals": [
+      "Compute resistive power dissipation using I^2 R, V^2 / R or I V",
+      "Evaluate local Joule heating density J dot E in W/m^3",
+      "Calculate total thermal energy dissipated over a fixed time interval"
+    ]
+  }
+]

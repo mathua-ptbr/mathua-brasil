@@ -1,0 +1,29 @@
+[
+  {
+    "label": "FitzHugh-Nagumo equations and nullclines",
+    "section": "FitzHugh-Nagumo equations and nullclines",
+    "subgoals": [
+      "Write the FitzHugh-Nagumo equations and find both nullclines",
+      "Locate the extrema of the cubic v-nullcline at v=+1 and v=-1",
+      "Explain why the cubic N-shape creates a threshold branch"
+    ]
+  },
+  {
+    "label": "Excitability and phase-plane geometry",
+    "section": "Excitability and phase-plane geometry",
+    "subgoals": [
+      "Distinguish subthreshold return from threshold crossing on the phase plane",
+      "Trace a fast jump and slow recovery around the cubic nullcline",
+      "Explain how the timescale separation epsilon produces relaxation oscillations"
+    ]
+  },
+  {
+    "label": "Linear stability at equilibrium",
+    "section": "Linear stability at equilibrium",
+    "subgoals": [
+      "Form the Jacobian of FitzHugh-Nagumo at an equilibrium",
+      "Compute trace T=1-v^2-epsilon b and determinant D=epsilon(1-b+bv^2)",
+      "Classify stability from the sign of trace and determinant on each branch"
+    ]
+  }
+]

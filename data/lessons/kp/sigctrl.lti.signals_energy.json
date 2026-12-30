@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Energy of decaying exponentials and geometric sequences",
+    "section": "Energy of decaying exponentials and geometric sequences",
+    "subgoals": [
+      "Compute continuous energy from amplitude and decay rate using A^2/(2a)",
+      "Sum a discrete geometric energy series using A^2/(1-r^2)",
+      "Identify the convergence requirement r<1 or a>0 for finite energy"
+    ]
+  },
+  {
+    "label": "Average power of periodic signals",
+    "section": "Average power of periodic signals",
+    "subgoals": [
+      "Separate DC and sinusoidal terms before averaging",
+      "Evaluate mean square of cosine and sine as amplitude squared over two",
+      "Explain why phase shift does not change average power"
+    ]
+  },
+  {
+    "label": "Energy and power classification",
+    "section": "Energy and power classification",
+    "subgoals": [
+      "Classify a signal as finite-energy, finite-power or neither",
+      "Contrast isolated pulses with persistent periodic waveforms",
+      "Construct a signal with infinite energy and zero average power"
+    ]
+  }
+]

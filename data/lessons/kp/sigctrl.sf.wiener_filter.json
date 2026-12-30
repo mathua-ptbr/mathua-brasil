@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Optimal frequency-domain gain",
+    "section": "Optimal frequency-domain gain",
+    "subgoals": [
+      "Evaluate Sxx/(Sxx+Snn) for given signal and noise PSD values",
+      "Interpret gain near one at high SNR and near zero at low SNR",
+      "Explain why the Wiener gain is bounded between zero and one"
+    ]
+  },
+  {
+    "label": "Residual error spectrum",
+    "section": "Residual error spectrum",
+    "subgoals": [
+      "Compute the harmonic-like error density Sxx Snn/(Sxx+Snn)",
+      "Check that residual error vanishes when noise density vanishes",
+      "Compare residual error to both individual spectral densities"
+    ]
+  },
+  {
+    "label": "Normalized mean-square error",
+    "section": "Normalized mean-square error",
+    "subgoals": [
+      "Compute Snn/(Sxx+Snn) as a dimensionless fraction",
+      "Evaluate normalized error at equal signal and noise power",
+      "Relate normalized error to signal-to-noise ratio"
+    ]
+  }
+]

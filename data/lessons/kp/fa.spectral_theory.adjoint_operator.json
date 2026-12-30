@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Adjoint operators and the inner product identity",
+    "section": "Adjoint operators and the inner product identity",
+    "subgoals": [
+      "State the adjoint defining identity for all x and y",
+      "Prove boundedness of the adjoint from the identity",
+      "Verify the identity on a 2 by 2 matrix example"
+    ]
+  },
+  {
+    "label": "Kernels, ranges and annihilators",
+    "section": "Kernels, ranges and annihilators",
+    "subgoals": [
+      "Prove ker T* equals the orthogonal complement of ran T",
+      "Relate range and kernel dimensions for a finite matrix",
+      "Explain why a closure is needed in the range formula"
+    ]
+  },
+  {
+    "label": "Norm, double adjoint and positivity",
+    "section": "Norm, double adjoint and positivity",
+    "subgoals": [
+      "Prove ||T*||=||T|| using double adjunction",
+      "Prove ||T*T||=||T||^2 from the inner product",
+      "Compute a norm square example"
+    ]
+  }
+]

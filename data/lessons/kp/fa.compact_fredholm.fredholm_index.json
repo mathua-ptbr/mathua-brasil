@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and kernel-cokernel formula",
+    "section": "Definition and kernel-cokernel formula",
+    "subgoals": [
+      "Define the Fredholm index as dim ker minus dim coker",
+      "Compute the index from kernel and cokernel dimensions",
+      "Show the finite-dimensional index is dim V minus dim W"
+    ]
+  },
+  {
+    "label": "Additivity and invariance",
+    "section": "Additivity and invariance",
+    "subgoals": [
+      "Prove additivity of index under composition",
+      "Use an exact sequence to telescope kernel and cokernel dimensions",
+      "Show index invariance under compact perturbations"
+    ]
+  },
+  {
+    "label": "Cokernel dimension from the index",
+    "section": "Cokernel dimension from the index",
+    "subgoals": [
+      "Solve for cokernel dimension from kernel dimension and index",
+      "Use index(T*)=-index(T)",
+      "Distinguish compact perturbations from arbitrary bounded perturbations"
+    ]
+  }
+]

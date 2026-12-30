@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Speed of sound in an ideal gas",
+    "section": "Speed of sound in an ideal gas",
+    "subgoals": [
+      "Derive sound speed from the isentropic bulk modulus of an ideal gas",
+      "Compute sound speed from gamma, gas constant and temperature",
+      "Explain why ideal-gas sound speed is independent of pressure at fixed temperature"
+    ]
+  },
+  {
+    "label": "Isentropic stagnation temperature",
+    "section": "Isentropic stagnation temperature",
+    "subgoals": [
+      "Compute stagnation temperature from static temperature, Mach number and gamma",
+      "Interpret stagnation temperature as total enthalpy per unit specific heat",
+      "Explain why aerodynamic heating grows quadratically with Mach number at low Mach"
+    ]
+  },
+  {
+    "label": "Isentropic stagnation pressure",
+    "section": "Isentropic stagnation pressure",
+    "subgoals": [
+      "Compute isentropic stagnation pressure from static pressure, Mach number and gamma",
+      "Use the exponent gamma/(gamma-1) correctly",
+      "Distinguish conserved stagnation temperature from lossy stagnation pressure"
+    ]
+  }
+]

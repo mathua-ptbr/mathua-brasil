@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Position and momentum expectation values",
+    "section": "Position and momentum expectation values",
+    "subgoals": [
+      "Compute <x>, <x^2> and variance sigma_x^2 from a normalized wavefunction probability density",
+      "Evaluate <p> and <p^2> using the differential operator -i hbar d/dx and integration by parts",
+      "Identify symmetry conditions under which <x> = 0 or <p> = 0 immediately"
+    ]
+  },
+  {
+    "label": "Ehrenfest's equations of motion",
+    "section": "Ehrenfest's equations of motion",
+    "subgoals": [
+      "Apply d<x>/dt = <p>/m and d<p>/dt = -<dV/dx> to track wave-packet centroids in uniform or harmonic fields",
+      "Compute the anharmonic correction (1/2) sigma_x^2 V'''(<x>) showing when <F(x)> differs from F(<x>)",
+      "Calculate instantaneous acceleration of <x> for a given potential and position distribution"
+    ]
+  },
+  {
+    "label": "Virial theorem and stationary averages",
+    "section": "Virial theorem and stationary averages",
+    "subgoals": [
+      "Apply the quantum virial theorem 2<T> = <x dV/dx> to power-law potentials V(x) = c x^k",
+      "Split total stationary energy E into <T> and <V> for harmonic, quartic and Coulomb potentials",
+      "Verify that d<A>/dt = 0 for any time-independent observable in a stationary eigenstate"
+    ]
+  }
+]

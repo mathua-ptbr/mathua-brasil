@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Material line stretch under a deformation gradient",
+    "section": "Material line stretch under a deformation gradient",
+    "subgoals": [
+      "Compute the current image of a material vector using F",
+      "Calculate the stretch of a line in a given material direction",
+      "Explain why rigid rotations have unit stretch in every direction"
+    ]
+  },
+  {
+    "label": "Jacobian determinant and volume ratio",
+    "section": "Jacobian determinant and volume ratio",
+    "subgoals": [
+      "Compute the Jacobian determinant of a 2D or 3D deformation gradient",
+      "Relate J to local area or volume change relative to the reference state",
+      "Test whether a deformation is admissible from the sign of J"
+    ]
+  },
+  {
+    "label": "Cauchy-Green tensor and finite strain",
+    "section": "Cauchy-Green tensor and finite strain",
+    "subgoals": [
+      "Form the Cauchy-Green tensor from a deformation gradient",
+      "Compute an off-diagonal entry of C = F^T F",
+      "Explain why F and C differ under rigid rotation"
+    ]
+  }
+]

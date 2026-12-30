@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Pooled demand statistics",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define site count, site mean and site standard deviation and pooled total demand",
+      "Write pooled mean and pooled standard deviation under independence",
+      "Write safety-stock saving and pooled coefficient of variation formulas"
+    ]
+  },
+  {
+    "label": "Variance aggregation derivation",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Derive pooled variance as k times site variance for independent identical sites",
+      "Compare pooled safety stock z sigma sqrt(k) with separate stock k z sigma",
+      "Explain how correlation between site demands changes pooled variance"
+    ]
+  },
+  {
+    "label": "Risk pooling calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute pooled safety stock and separate safety stock for identical sites",
+      "Calculate safety-stock savings from k, z and sigma",
+      "Compute pooled coefficient of variation in percent from k, mean and standard deviation"
+    ]
+  }
+]

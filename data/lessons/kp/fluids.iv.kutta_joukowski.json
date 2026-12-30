@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Kutta-Joukowski lift per unit span",
+    "section": "Kutta-Joukowski lift per unit span",
+    "subgoals": [
+      "Compute lift per unit span from density, speed and circulation",
+      "State the incompressible steady two-dimensional assumptions",
+      "Relate circulation sign to lift direction"
+    ]
+  },
+  {
+    "label": "Kutta condition for a circular cylinder",
+    "section": "Kutta condition for a circular cylinder",
+    "subgoals": [
+      "Apply the Kutta condition to a circular cylinder at incidence",
+      "Compute circulation from freestream speed, radius and angle of attack",
+      "Explain how circulation moves the stagnation points"
+    ]
+  },
+  {
+    "label": "Thin-airfoil lift and angle of attack",
+    "section": "Thin-airfoil lift and angle of attack",
+    "subgoals": [
+      "Compute thin-airfoil lift per unit span from chord, speed and incidence",
+      "Convert angle of attack from degrees to sine and radians",
+      "State the small-angle and attached-flow limits of thin-airfoil theory"
+    ]
+  }
+]

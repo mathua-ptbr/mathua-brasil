@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Phasor addition of equal-frequency waves",
+    "section": "Phasor addition of equal-frequency waves",
+    "subgoals": [
+      "Compute resultant amplitude A_res = sqrt(A_1^2 + A_2^2 + 2 A_1 A_2 cos(delta phi)) from phasor geometry",
+      "Identify constructive, destructive and quadrature phase differences from given amplitudes",
+      "Calculate intensity ratio from the squared resultant amplitude of two overlapping coherent waves"
+    ]
+  },
+  {
+    "label": "Beat frequency and carrier modulation",
+    "section": "Beat frequency and carrier modulation",
+    "subgoals": [
+      "Compute beat frequency f_beat = |f_1 - f_2| and carrier frequency (f_1 + f_2)/2 from two source frequencies",
+      "Determine an unknown source frequency from a reference frequency, beat rate and tuning direction",
+      "Calculate the beat period and number of intensity maxima in a given time interval"
+    ]
+  },
+  {
+    "label": "Path-length phase differences",
+    "section": "Path-length phase differences",
+    "subgoals": [
+      "Convert a geometric path-length difference delta r into phase difference delta phi = 2*pi*delta r / lambda",
+      "Classify constructive or destructive interference at a detector from path difference and wavelength",
+      "Compute minimum nonzero path difference needed to switch between constructive and destructive interference"
+    ]
+  }
+]

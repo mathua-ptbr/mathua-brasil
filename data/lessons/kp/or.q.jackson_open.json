@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Open Jackson network traffic equations",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define external arrival rates, routing probabilities and total node arrival rates",
+      "Write the traffic balance equations lambda_i = r_i + sum lambda_j p_ji",
+      "State stability and product-form stationary distribution assumptions"
+    ]
+  },
+  {
+    "label": "Product-form derivation and node marginals",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Solve the linear traffic equations when routing matrix spectral radius is below one",
+      "Explain why each node marginal is an isolated M/M/c distribution",
+      "Derive joint empty probability as a product of one minus node utilizations"
+    ]
+  },
+  {
+    "label": "Jackson traffic and utilization calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute downstream arrival rate from external arrivals and a routing percentage",
+      "Calculate node utilization from solved traffic and service rate",
+      "Compute two-node empty-system probability from node utilizations"
+    ]
+  }
+]

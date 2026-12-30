@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Discrete-event simulation clock and event calendar",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define simulation clock, event list records and next-event time advance",
+      "Write deterministic arrival count floor(T/d) and superposed Poisson expected event count",
+      "Write FCFS second-customer completion time with max start rule"
+    ]
+  },
+  {
+    "label": "Event scheduling correctness and complexity",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Explain why next-event time advance is exact between event epochs",
+      "Derive floor(T/d) counting of positive multiples not exceeding horizon T",
+      "State priority-queue heap complexity and simultaneous-event tie-breaking requirement"
+    ]
+  },
+  {
+    "label": "Event simulation calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute deterministic arrival count by a simulation horizon",
+      "Calculate expected merged Poisson event count from rates and horizon",
+      "Compute FCFS completion time from two arrival times and service time"
+    ]
+  }
+]

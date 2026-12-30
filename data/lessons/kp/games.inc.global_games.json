@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Attack thresholds in coordination games",
+    "section": "Attack thresholds in coordination games",
+    "subgoals": [
+      "Determine the complete-information threshold for attacking",
+      "Compare attack payoff with outside option across states",
+      "Translate strict inequality into the smallest integer state"
+    ]
+  },
+  {
+    "label": "Posterior beliefs about fundamentals",
+    "section": "Posterior beliefs about fundamentals",
+    "subgoals": [
+      "Compute the mean of a uniform posterior over fundamentals",
+      "Use posterior expectations to evaluate attack payoffs",
+      "Explain how private signals update beliefs about the state"
+    ]
+  },
+  {
+    "label": "Weighted signal and prior means",
+    "section": "Weighted signal and prior means",
+    "subgoals": [
+      "Compute a posterior mean from signal and prior weights",
+      "Interpret signal precision as the weight on private information",
+      "Connect posterior means to equilibrium cutoff signals"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Premium rate with safety loading",
+    "section": "Premium rate with safety loading",
+    "subgoals": [
+      "Write $c=(1+\\theta)\\lambda\\mu$ and compute the premium rate",
+      "Check the net profit condition $c>\\lambda\\mu$",
+      "Distinguish expected claim outgo $\\lambda\\mu$ from premium rate"
+    ]
+  },
+  {
+    "label": "Expected surplus at time t",
+    "section": "Expected surplus at time t",
+    "subgoals": [
+      "Derive $\\mathrm{E}[U(t)]=u+(c-\\lambda\\mu)t$ from compound Poisson moments",
+      "Evaluate expected surplus at a stated time $t$",
+      "Explain how positive drift depends on the safety loading"
+    ]
+  },
+  {
+    "label": "Surplus before the first claim",
+    "section": "Surplus before the first claim",
+    "subgoals": [
+      "Compute $\\mathrm{E}[U(T^-)]=u+c/\\lambda$ for the first arrival time",
+      "Show cancellation of $\\lambda$ in $u+(1+\\theta)\\mu$",
+      "Identify the error of multiplying instead of dividing by $\\lambda$"
+    ]
+  }
+]

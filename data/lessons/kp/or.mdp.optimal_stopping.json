@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Stopping times and secretary definitions",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define stopping time, stop payoff and finite-horizon optimal stopping value recursion",
+      "Define secretary threshold policy and success probability P_n(r)",
+      "State no-information, random-order and no-recall assumptions"
+    ]
+  },
+  {
+    "label": "Dynamic stopping and threshold derivation",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Derive the two-stage stopping maximum of stop payoff and continuation expectation",
+      "Derive the secretary success probability by conditioning on the best applicant position",
+      "Explain why the optimal cutoff scales as n/e for large n"
+    ]
+  },
+  {
+    "label": "Optimal stopping numerical calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute secretary success probability for given n and cutoff r",
+      "Find the optimal cutoff for a small secretary instance",
+      "Evaluate a two-stage stopping decision by comparing offer and continuation mean"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Monads and the reader monad",
+    "section": "Monads and the reader monad",
+    "subgoals": [
+      "State the definition and hypotheses in monads and the reader monad",
+      "Compute the finite count or construction in monads and the reader monad",
+      "Test a boundary case or counterexample for monads and the reader monad"
+    ]
+  },
+  {
+    "label": "Monad multiplication and iterated functor",
+    "section": "Monad multiplication and iterated functor",
+    "subgoals": [
+      "State the definition and hypotheses in monad multiplication and iterated functor",
+      "Compute the finite count or construction in monad multiplication and iterated functor",
+      "Test a boundary case or counterexample for monad multiplication and iterated functor"
+    ]
+  },
+  {
+    "label": "Writer monads and finite monoids",
+    "section": "Writer monads and finite monoids",
+    "subgoals": [
+      "State the definition and hypotheses in writer monads and finite monoids",
+      "Compute the finite count or construction in writer monads and finite monoids",
+      "Test a boundary case or counterexample for writer monads and finite monoids"
+    ]
+  }
+]

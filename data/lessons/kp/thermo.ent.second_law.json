@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Heat engine energy balance and thermal efficiency",
+    "section": "Heat engine energy balance and thermal efficiency",
+    "subgoals": [
+      "Relate hot heat intake Q_H, rejected heat Q_C and net work W = Q_H - Q_C",
+      "Compute thermal efficiency eta = W / Q_H = 1 - Q_C / Q_H",
+      "Solve for rejected heat or input heat given efficiency and mechanical work output"
+    ]
+  },
+  {
+    "label": "Kelvin-Planck and Clausius impossibility bounds",
+    "section": "Kelvin-Planck and Clausius impossibility bounds",
+    "subgoals": [
+      "Apply the Kelvin-Planck statement to rule out cyclic engines with Q_C = 0",
+      "Apply the Clausius statement to rule out spontaneous cold-to-hot heat transfer",
+      "Establish logical equivalence between Kelvin-Planck and Clausius violations"
+    ]
+  },
+  {
+    "label": "Spontaneous heat flow and entropy sign",
+    "section": "Spontaneous heat flow and entropy sign",
+    "subgoals": [
+      "Compute net reservoir entropy change Delta S = Q(1/T_C - 1/T_H) for direct heat flow",
+      "Verify that natural processes require non-negative total entropy change",
+      "Classify proposed heat engines as impossible, reversible or irreversible"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Cones over a diagram",
+    "section": "Cones over a diagram",
+    "subgoals": [
+      "State the definition and hypotheses in cones over a diagram",
+      "Compute the finite count or construction in cones over a diagram",
+      "Test a boundary case or counterexample for cones over a diagram"
+    ]
+  },
+  {
+    "label": "Cones over cospans",
+    "section": "Cones over cospans",
+    "subgoals": [
+      "State the definition and hypotheses in cones over cospans",
+      "Compute the finite count or construction in cones over cospans",
+      "Test a boundary case or counterexample for cones over cospans"
+    ]
+  },
+  {
+    "label": "Limits of discrete diagrams",
+    "section": "Limits of discrete diagrams",
+    "subgoals": [
+      "State the definition and hypotheses in limits of discrete diagrams",
+      "Compute the finite count or construction in limits of discrete diagrams",
+      "Test a boundary case or counterexample for limits of discrete diagrams"
+    ]
+  }
+]

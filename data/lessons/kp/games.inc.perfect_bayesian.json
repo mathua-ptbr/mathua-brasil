@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Bayes rule and posterior beliefs",
+    "section": "Bayes rule and posterior beliefs",
+    "subgoals": [
+      "Apply Bayes' rule to update a prior after a signal",
+      "Compute posterior probabilities from joint type counts",
+      "Interpret a posterior as the fraction of signalers of each type"
+    ]
+  },
+  {
+    "label": "Sequential rationality given beliefs",
+    "section": "Sequential rationality given beliefs",
+    "subgoals": [
+      "Evaluate receiver expected payoff from a posterior belief",
+      "Choose the sequentially rational receiver action",
+      "Connect posterior beliefs to equilibrium actions on the path"
+    ]
+  },
+  {
+    "label": "Off-path beliefs and sequential rationality thresholds",
+    "section": "Off-path beliefs and sequential rationality thresholds",
+    "subgoals": [
+      "Compute the belief threshold for sequential rationality",
+      "Explain why off-path beliefs are not pinned by Bayes' rule",
+      "Check whether a proposed PBE action is supported by some belief"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Above-step reflection and transmission (E > V_0)",
+    "section": "Above-step reflection and transmission ($E > V_0$)",
+    "subgoals": [
+      "Compute wavenumber ratio k_2/k_1 = sqrt((E - V_0)/E) for an upward or downward potential step",
+      "Calculate reflection probability R = ((k_1 - k_2)/(k_1 + k_2))^2 and transmission probability T = 4 k_1 k_2 / (k_1 + k_2)^2",
+      "Solve for incident energy E or step height V_0 given a target reflection coefficient R"
+    ]
+  },
+  {
+    "label": "Flux conservation and velocity-ratio factor",
+    "section": "Flux conservation and velocity-ratio factor",
+    "subgoals": [
+      "Compute transmitted wave amplitude t = 2 k_1 / (k_1 + k_2) and convert |t|^2 to probability flux T = (k_2/k_1)|t|^2",
+      "Verify flux conservation R + T = 1 across both upward (V_0 > 0) and downward (V_0 < 0) steps",
+      "Explain why quantum reflection occurs even at a sudden drop in potential energy"
+    ]
+  },
+  {
+    "label": "Below-step total reflection and evanescent penetration (E < V_0)",
+    "section": "Below-step total reflection and evanescent penetration ($E < V_0$)",
+    "subgoals": [
+      "Calculate evanescent decay constant kappa = sqrt(2m(V_0 - E))/hbar and probability penetration depth 1/(2 kappa)",
+      "Compute the probability density attenuation factor exp(-2 kappa x) inside a classically forbidden step",
+      "Evaluate the reflected-wave phase shift delta = -2 arctan(kappa / k_1) when R = 1"
+    ]
+  }
+]

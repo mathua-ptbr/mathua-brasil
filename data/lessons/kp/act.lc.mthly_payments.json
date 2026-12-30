@@ -1,0 +1,29 @@
+[
+  {
+    "label": "m-thly discount factor d^(m)",
+    "section": "m-thly discount factor d^(m)",
+    "subgoals": [
+      "Convert effective $i$ to nominal $i^{(m)}$ and $d^{(m)}$",
+      "Evaluate $d^{(12)}$ for a stated annual effective rate",
+      "Order $d^{(m)},d,i,i^{(m)}$ and explain the inequalities"
+    ]
+  },
+  {
+    "label": "m-thly whole-life annuity under UDD",
+    "section": "m-thly whole-life annuity under UDD",
+    "subgoals": [
+      "Multiply $A_x$ by $i/i^{(m)}$ to get $A_x^{(m)}$ under UDD",
+      "Use $1-d^{(m)}\\ddot a_x^{(m)}=A_x^{(m)}$ to solve for the annuity-due",
+      "Check the fractional identity by reconstructing the insurance value"
+    ]
+  },
+  {
+    "label": "Woolhouse approximation for m-thly annuity",
+    "section": "Woolhouse approximation for m-thly annuity",
+    "subgoals": [
+      "Apply Woolhouse's two-term correction to an annual annuity-due",
+      "Compute the $\\mu_x+\\delta$ curvature term separately",
+      "State when Woolhouse is preferable to exact UDD conversion"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Surface bound charge density from polarization",
+    "section": "Surface bound charge density from polarization",
+    "subgoals": [
+      "Evaluate bound surface charge density using sigma_b = P dot n-hat",
+      "Determine the sign of bound surface charge from outward normal orientation",
+      "Compute bound charge on faces of a uniformly polarized slab or cylinder"
+    ]
+  },
+  {
+    "label": "Volume bound charge density from polarization divergence",
+    "section": "Volume bound charge density from polarization divergence",
+    "subgoals": [
+      "Compute bound volume charge density via rho_b = -div P in Cartesian or spherical coordinates",
+      "Recognize that uniform polarization produces zero bulk bound charge density",
+      "Verify SI units of C/m^3 from the spatial derivative of P in C/m^2"
+    ]
+  },
+  {
+    "label": "Total dipole moment and bound-charge neutrality",
+    "section": "Total dipole moment and bound-charge neutrality",
+    "subgoals": [
+      "Compute total dipole moment of a polarized dielectric body from P times volume",
+      "Verify that total surface bound charge and total volume bound charge sum to zero",
+      "Connect bound-charge neutrality to the divergence theorem"
+    ]
+  }
+]

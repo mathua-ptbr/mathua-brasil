@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Thiele derivative at a policy duration",
+    "section": "Thiele derivative at a policy duration",
+    "subgoals": [
+      "Write Thiele's equation $V'=\\delta V+P-\\mu(B-V)$ and explain each term",
+      "Evaluate the reserve derivative for given $V,\\delta,P,\\mu,B$",
+      "Identify the net amount at risk $B-V$ in the mortality term"
+    ]
+  },
+  {
+    "label": "Equilibrium reserve of Thiele equation",
+    "section": "Equilibrium reserve of Thiele equation",
+    "subgoals": [
+      "Set $V'=0$ and solve for the equilibrium reserve $V^*$",
+      "Compute $V^*$ and interpret positive or negative values",
+      "Explain how premium above or below $\\mu B$ shifts the equilibrium"
+    ]
+  },
+  {
+    "label": "Thiele solution over time under constant forces",
+    "section": "Thiele solution over time under constant forces",
+    "subgoals": [
+      "Solve the constant-force linear ODE with initial reserve $V_0$",
+      "Evaluate $V(t)=V^*+(V_0-V^*)e^{(\\mu+\\delta)t}$ at a stated time",
+      "Check the solution by differentiating and substituting into Thiele's equation"
+    ]
+  }
+]

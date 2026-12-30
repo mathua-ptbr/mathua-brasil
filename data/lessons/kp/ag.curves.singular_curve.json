@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Arithmetic genus, delta invariant and geometric genus",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define arithmetic genus from the plane degree",
+      "Define delta invariant of a singular point via local rings",
+      "State g equals p_a minus total delta"
+    ]
+  },
+  {
+    "label": "Normalization Euler characteristic and delta formula",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Derive the formula from Euler characteristics under normalization",
+      "Compute delta of an ordinary m-fold point as binomial m choose two",
+      "Explain the node delta one and cusp delta one examples"
+    ]
+  },
+  {
+    "label": "Nodal quartic genus and cuspidal cubic genus zero",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Compute geometric genus of a nodal quartic as two",
+      "Compute geometric genus of a cuspidal cubic as zero",
+      "Avoid subtracting the number of singular points instead of total delta"
+    ]
+  }
+]

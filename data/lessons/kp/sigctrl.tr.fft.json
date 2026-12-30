@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Radix-2 decomposition and butterfly count",
+    "section": "Radix-2 decomposition and butterfly count",
+    "subgoals": [
+      "Count total radix-2 butterflies for length 2^m",
+      "Multiply per-transform butterfly count by a frame batch size",
+      "Identify stages and butterflies per stage in a decimation-in-time diagram"
+    ]
+  },
+  {
+    "label": "Complex multiplication savings over direct DFT",
+    "section": "Complex multiplication savings over direct DFT",
+    "subgoals": [
+      "Compute N^2 direct multiplications and (N/2)m FFT multiplications",
+      "Find the difference between direct and FFT multiplication counts",
+      "Scale saved operations by the number of processed frames"
+    ]
+  },
+  {
+    "label": "Addition count and operation budget",
+    "section": "Addition count and operation budget",
+    "subgoals": [
+      "Compute N log2 N complex additions for one transform",
+      "Relate two complex additions per butterfly to the total",
+      "Allocate operation budgets across multiple frames"
+    ]
+  }
+]

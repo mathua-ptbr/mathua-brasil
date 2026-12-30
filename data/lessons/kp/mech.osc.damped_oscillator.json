@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Three damping regimes and critical damping",
+    "section": "Three damping regimes and critical damping",
+    "subgoals": [
+      "Compute damping rate gamma = b/(2m) and critical damping coefficient b_c = 2 sqrt(km)",
+      "Classify an oscillator as underdamped, critically damped or overdamped from gamma and omega_0",
+      "Solve for the two real decay rates of an overdamped oscillator"
+    ]
+  },
+  {
+    "label": "Underdamped frequency shift and energy decay",
+    "section": "Underdamped frequency shift and energy decay",
+    "subgoals": [
+      "Calculate damped angular frequency omega_d = sqrt(omega_0^2 - gamma^2)",
+      "Compute amplitude decay exp(-gamma t) and energy decay exp(-2 gamma t) over elapsed time",
+      "Determine the energy relaxation time tau_E = m/b from damping parameters"
+    ]
+  },
+  {
+    "label": "Quality factor and logarithmic decrement",
+    "section": "Quality factor and logarithmic decrement",
+    "subgoals": [
+      "Compute quality factor Q = omega_0 / (2 gamma) = sqrt(km)/b from oscillator constants",
+      "Calculate logarithmic decrement delta = gamma T_d from consecutive peak amplitudes",
+      "Verify dimensional consistency of b (kg/s), gamma (1/s) and dimensionless Q"
+    ]
+  }
+]

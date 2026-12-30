@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Moller wave operators and intertwining",
+    "section": "Moller wave operators and intertwining",
+    "subgoals": [
+      "Verify the isometry identity Omega* Omega = I and intertwining relation e^(-isH) Omega = Omega e^(-isH_0)",
+      "Show orthogonality of Ran(Omega_+/-) to the pure-point bound-state subspace",
+      "Interpret incoming and outgoing asymptotic states through the strong limit e^(itH) e^(-itH_0)"
+    ]
+  },
+  {
+    "label": "Cook's method and short-range existence",
+    "section": "Cook's method and short-range existence",
+    "subgoals": [
+      "Test whether a power-law potential V(r) ~ r^(-alpha) satisfies Cook's short-range condition alpha > 1",
+      "Estimate dispersive decay rates of free wavepackets in Cook's integral",
+      "Explain why the Coulomb 1/r tail breaks ordinary Moller limits and needs a logarithmic phase"
+    ]
+  },
+  {
+    "label": "Asymptotic completeness, S-matrix unitarity and phase shifts",
+    "section": "Asymptotic completeness, S-matrix unitarity and phase shifts",
+    "subgoals": [
+      "Check S-matrix unitarity S*S = I and flux conservation |r|^2 + |t|^2 = 1",
+      "Compute partial-wave cross sections (4pi/k^2)(2l+1) sin^2(delta_l) from scattering phase shifts",
+      "Relate asymptotic completeness Ran(Omega_+) = Ran(Omega_-) to unitarity of S"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "The halting set and the diagonal argument",
+    "section": "The halting set and the diagonal argument",
+    "subgoals": [
+      "Define the halting set K from an effective enumeration of Turing machines",
+      "Construct the diagonal machine D that contradicts an assumed halting decider H",
+      "Check both cases of D on its own index to derive a contradiction"
+    ]
+  },
+  {
+    "label": "Reduction and undecidability of related problems",
+    "section": "Reduction and undecidability of related problems",
+    "subgoals": [
+      "Build a many-one reduction from the halting problem to uniform halting, emptiness or equivalence",
+      "Verify that the reduction map is total computable and preserves yes and no answers",
+      "Prove K is r.e.-complete by mapping any r.e. set to halting instances"
+    ]
+  },
+  {
+    "label": "The recursion theorem and self-reference",
+    "section": "The recursion theorem and self-reference",
+    "subgoals": [
+      "State Kleene's recursion theorem and apply it to a program that needs its own index",
+      "Use the recursion theorem to give a short contradiction proof of halting undecidability",
+      "Explain the diagonal cases in a program-input table and why finite bounded tables cannot decide halting"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Fixed-charge and cut definitions",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define binary arc-opening variables, fixed charges, capacities and linking constraints",
+      "Write the capacity cut inequality for a source-sink cut",
+      "State the difference between uncapacitated network design and Steiner tree connectivity"
+    ]
+  },
+  {
+    "label": "Cut separation and LP relaxation",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Derive the cut capacity inequality by summing flow conservation over a node subset",
+      "Explain why y=x/U relaxation underprices fixed capacity",
+      "Determine the minimum number of identical arcs needed from demand and arc capacity"
+    ]
+  },
+  {
+    "label": "Network design cost calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute total fixed plus variable cost for a two-arc design",
+      "Count crossing edges in a complete graph cut from partition sizes",
+      "Calculate minimum opening cost for parallel capacity arcs meeting a demand"
+    ]
+  }
+]

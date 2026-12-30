@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Schatten p-norms and singular values",
+    "section": "Schatten p-norms and singular values",
+    "subgoals": [
+      "Define the Schatten p-norm using singular values",
+      "Identify the cases p=1, p=2 and p=infinity",
+      "Compute a Schatten p-norm from explicit singular values"
+    ]
+  },
+  {
+    "label": "Duality and conjugate exponents",
+    "section": "Duality and conjugate exponents",
+    "subgoals": [
+      "State the Schatten Holder inequality",
+      "Compute the conjugate exponent q=p/(p-1)",
+      "Identify dual spaces for 1<p<infinity, p=1 and p=infinity"
+    ]
+  },
+  {
+    "label": "Examples and nesting",
+    "section": "Examples and nesting",
+    "subgoals": [
+      "Compare Schatten norms on finite-dimensional examples",
+      "Test membership of diagonal operators in S_p",
+      "Explain why the identity is in S_infinity but not in S_p for finite p"
+    ]
+  }
+]

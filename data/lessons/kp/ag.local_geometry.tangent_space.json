@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Cotangent space and Jacobian tangent formula",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define T_P X as the dual of m over m^2",
+      "Compute the Jacobian matrix of defining equations at a point",
+      "Relate tangent dimension to n minus Jacobian rank"
+    ]
+  },
+  {
+    "label": "Smoothness criterion by tangent dimension",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Prove tangent dimension is at least the local dimension",
+      "Show equality characterizes regular local rings",
+      "State the Jacobian criterion for smoothness"
+    ]
+  },
+  {
+    "label": "Cusp tangent space jump at the origin",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Compute the tangent dimension at the cusp origin as two",
+      "Compare with the dimension one to identify a singularity",
+      "Check smoothness at a nonzero cusp point by rank one Jacobian"
+    ]
+  }
+]

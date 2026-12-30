@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Extensionality and naive comprehension avoided",
+    "section": "Extensionality and naive comprehension avoided",
+    "subgoals": [
+      "State Extensionality and test whether two given sets with the same elements are equal",
+      "Derive Russell's paradox from unrestricted Comprehension and identify the missing bounding set",
+      "Write the Separation schema with its bound variable z in a and explain why it avoids the paradox"
+    ]
+  },
+  {
+    "label": "Pairing, unions, power sets and replacement",
+    "section": "Pairing, unions, power sets and replacement",
+    "subgoals": [
+      "Build Kuratowski ordered pairs and Cartesian products from Pairing and Power Set",
+      "Count elements of a union, a power set and a Cartesian product using the ZFC axioms",
+      "Apply Replacement to form the image of a set under a definable function and distinguish it from Separation"
+    ]
+  },
+  {
+    "label": "Foundation, infinity and choice",
+    "section": "Foundation, infinity and choice",
+    "subgoals": [
+      "State the Foundation axiom and use it to rule out self-membered sets and infinite descending membership chains",
+      "Construct the von Neumann natural numbers from the Infinity axiom and evaluate finite ordinal stages",
+      "State the Axiom of Choice and its equivalence with the Well-Ordering Principle over ZF"
+    ]
+  }
+]

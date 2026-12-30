@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Achievability and random coding",
+    "section": "Achievability and random coding",
+    "subgoals": [
+      "State the definition and hypotheses for Achievability and random coding",
+      "Work through the derivation or bound in Achievability and random coding",
+      "Apply Achievability and random coding to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Rate, block length and message count",
+    "section": "Rate, block length and message count",
+    "subgoals": [
+      "State the definition and hypotheses for Rate, block length and message count",
+      "Work through the derivation or bound in Rate, block length and message count",
+      "Apply Rate, block length and message count to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Joint typical decoding and the union bound",
+    "section": "Joint typical decoding and the union bound",
+    "subgoals": [
+      "State the definition and hypotheses for Joint typical decoding and the union bound",
+      "Work through the derivation or bound in Joint typical decoding and the union bound",
+      "Apply Joint typical decoding and the union bound to a concrete finite instance"
+    ]
+  }
+]

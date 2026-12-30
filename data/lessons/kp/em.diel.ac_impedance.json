@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Inductive and capacitive reactances",
+    "section": "Inductive and capacitive reactances",
+    "subgoals": [
+      "Compute inductive reactance X_L = omega L and capacitive reactance X_C = 1/(omega C)",
+      "Identify voltage-current phase lead or lag across ideal inductors and capacitors",
+      "Check DC and high-frequency asymptotic limits of X_L and X_C"
+    ]
+  },
+  {
+    "label": "Series RLC impedance magnitude and RMS current",
+    "section": "Series RLC impedance magnitude and RMS current",
+    "subgoals": [
+      "Calculate series impedance magnitude |Z| = sqrt(R^2 + (X_L - X_C)^2)",
+      "Compute RMS current from RMS driving voltage and impedance magnitude",
+      "Identify series resonance where X_L = X_C minimizes impedance to R"
+    ]
+  },
+  {
+    "label": "Phase angle and average AC real power",
+    "section": "Phase angle and average AC real power",
+    "subgoals": [
+      "Compute the power factor cos(phi) = R / |Z| and phase angle phi",
+      "Evaluate average real power P_avg = V_rms I_rms cos(phi) = I_rms^2 R",
+      "Distinguish resistive real power from zero-net-average reactive power"
+    ]
+  }
+]

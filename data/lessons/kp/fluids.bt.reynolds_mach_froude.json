@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Reynolds number and viscous similarity",
+    "section": "Reynolds number and viscous similarity",
+    "subgoals": [
+      "Compute the Reynolds number from density, speed, length and viscosity",
+      "Interpret low, transitional and high Reynolds number regimes",
+      "Explain what dynamic similarity in Re requires between model and prototype"
+    ]
+  },
+  {
+    "label": "Mach number and compressibility",
+    "section": "Mach number and compressibility",
+    "subgoals": [
+      "Compute speed of sound and Mach number for an ideal gas",
+      "Identify the incompressible subsonic regime below Mach 0.3",
+      "Explain how temperature changes sound speed"
+    ]
+  },
+  {
+    "label": "Froude number and free-surface flow",
+    "section": "Froude number and free-surface flow",
+    "subgoals": [
+      "Compute the Froude number from speed, gravity and flow depth",
+      "Classify subcritical, critical and supercritical open-channel flow",
+      "Explain why Froude similarity requires matching gravity-wave speed"
+    ]
+  }
+]

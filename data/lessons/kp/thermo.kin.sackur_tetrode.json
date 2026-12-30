@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Thermal de Broglie wavelength and quantum concentration",
+    "section": "Thermal de Broglie wavelength and quantum concentration",
+    "subgoals": [
+      "Compute thermal de Broglie wavelength lambda_T = h / sqrt(2 pi m k_B T)",
+      "Evaluate quantum concentration n_Q = 1 / lambda_T^3 and single-particle Z_1 = V / lambda_T^3",
+      "Check the classical diluteness criterion n_num lambda_T^3 << 1"
+    ]
+  },
+  {
+    "label": "Indistinguishable 1/N! factor and Gibbs paradox resolution",
+    "section": "Indistinguishable 1/N! factor and Gibbs paradox resolution",
+    "subgoals": [
+      "Write Z_N = Z_1^N / N! = (V / lambda_T^3)^N / N! for N indistinguishable ideal gas atoms",
+      "Show why omitting 1/N! produces non-extensive entropy S(2V, 2N) != 2 S(V, N)",
+      "Verify that including 1/N! yields zero entropy of mixing for identical gases"
+    ]
+  },
+  {
+    "label": "Sackur-Tetrode entropy and scaling with T, V and m",
+    "section": "Sackur-Tetrode entropy and scaling with T, V and m",
+    "subgoals": [
+      "Evaluate the Sackur-Tetrode equation S = N k_B [ln((V/N) / lambda_T^3) + 5/2]",
+      "Compute chemical potential mu = k_B T ln(n_num lambda_T^3) for a classical ideal gas",
+      "Calculate entropy changes from mass, temperature or volume ratios using Sackur-Tetrode"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "C-star algebras and the involution identity",
+    "section": "C-star algebras and the involution identity",
+    "subgoals": [
+      "State the C-star axioms and the C-star identity",
+      "Prove that the involution is isometric",
+      "Verify the C-star identity for a matrix algebra with conjugate transpose"
+    ]
+  },
+  {
+    "label": "Sup norms on commutative examples and matrix algebras",
+    "section": "Sup norms on commutative examples and matrix algebras",
+    "subgoals": [
+      "Check C(X) with pointwise conjugation is a commutative C-star algebra",
+      "Compute the dimension of M_n(C)",
+      "Compute a supremum norm of a quadratic on an interval"
+    ]
+  },
+  {
+    "label": "Positive elements and spectrum",
+    "section": "Positive elements and spectrum",
+    "subgoals": [
+      "Characterize self-adjoint, positive and unitary elements by spectrum",
+      "Use ||a||=rho(a) for normal elements",
+      "Relate spectral radius of a*a to ||a|| squared"
+    ]
+  }
+]

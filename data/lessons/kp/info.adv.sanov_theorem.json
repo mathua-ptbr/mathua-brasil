@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Sanov's theorem and empirical distributions",
+    "section": "Sanov's theorem and empirical distributions",
+    "subgoals": [
+      "State the definition and hypotheses for Sanov's theorem and empirical distributions",
+      "Work through the derivation or bound in Sanov's theorem and empirical distributions",
+      "Apply Sanov's theorem and empirical distributions to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Large-deviation exponent and type counting",
+    "section": "Large-deviation exponent and type counting",
+    "subgoals": [
+      "State the definition and hypotheses for Large-deviation exponent and type counting",
+      "Work through the derivation or bound in Large-deviation exponent and type counting",
+      "Apply Large-deviation exponent and type counting to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Sanov in bits and nats",
+    "section": "Sanov in bits and nats",
+    "subgoals": [
+      "State the definition and hypotheses for Sanov in bits and nats",
+      "Work through the derivation or bound in Sanov in bits and nats",
+      "Apply Sanov in bits and nats to a concrete finite instance"
+    ]
+  }
+]

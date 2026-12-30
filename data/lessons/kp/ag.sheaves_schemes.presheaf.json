@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Contravariant functor definition and restriction maps",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define F(U) and restriction maps res over inclusions",
+      "Check the presheaf functoriality identities",
+      "Describe the category of presheaves as a functor category"
+    ]
+  },
+  {
+    "label": "Sheaf equalizer condition and locality gluing",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the sheaf axioms as injectivity and gluing over an open cover",
+      "Write the equalizer diagram for compatible sections",
+      "Explain why pairwise overlap compatibility is enough"
+    ]
+  },
+  {
+    "label": "Discrete presheaf sheaf and constant presheaf failure",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Verify the sheaf condition on a two-point discrete space",
+      "Show constant presheaves fail gluing for disjoint nonempty opens",
+      "Distinguish a presheaf from its sheafification"
+    ]
+  }
+]

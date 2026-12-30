@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Smoothness via regular local rings and Jacobians",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define smooth point through Jacobian rank n minus d",
+      "Show a hypersurface singular point has vanishing gradient",
+      "Distinguish local ring regularity from tangent space size"
+    ]
+  },
+  {
+    "label": "Singular locus closed and smooth locus dense",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Prove the singular locus is closed via minors of the Jacobian",
+      "Argue that smooth points form a dense open subset of an irreducible variety",
+      "Describe the formal power series model at a smooth point"
+    ]
+  },
+  {
+    "label": "Cusp singular point and line pair smooth away from origin",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Compute the singular locus of y^2 minus x^3",
+      "Verify smoothness at nonzero cusp points from gradients",
+      "Explain why V(xy) is singular only at the origin"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Equivalence of categories as fully faithful essentially surjective",
+    "section": "Equivalence of categories as fully faithful essentially surjective",
+    "subgoals": [
+      "State the definition and hypotheses in equivalence of categories as fully faithful essentially surjective",
+      "Compute the finite count or construction in equivalence of categories as fully faithful essentially surjective",
+      "Test a boundary case or counterexample for equivalence of categories as fully faithful essentially surjective"
+    ]
+  },
+  {
+    "label": "Quasi-inverses and unit counit",
+    "section": "Quasi-inverses and unit counit",
+    "subgoals": [
+      "State the definition and hypotheses in quasi-inverses and unit counit",
+      "Compute the finite count or construction in quasi-inverses and unit counit",
+      "Test a boundary case or counterexample for quasi-inverses and unit counit"
+    ]
+  },
+  {
+    "label": "Equivalences of groupoids and skeletons",
+    "section": "Equivalences of groupoids and skeletons",
+    "subgoals": [
+      "State the definition and hypotheses in equivalences of groupoids and skeletons",
+      "Compute the finite count or construction in equivalences of groupoids and skeletons",
+      "Test a boundary case or counterexample for equivalences of groupoids and skeletons"
+    ]
+  }
+]

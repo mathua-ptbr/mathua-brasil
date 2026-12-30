@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Coding finite sequences by prime powers",
+    "section": "Coding finite sequences by prime powers",
+    "subgoals": [
+      "Encode a finite symbol string by prime powers and decode it uniquely by prime factorization",
+      "Verify that concatenation, length and symbol extraction are primitive recursive on prime power codes",
+      "Compute the Godel code of a concrete triple and recover the original symbols from its factorization"
+    ]
+  },
+  {
+    "label": "The diagonal lemma and self-reference",
+    "section": "The diagonal lemma and self-reference",
+    "subgoals": [
+      "Define the substitution function sub(u,v) and prove it is representable in Q",
+      "Construct the fixed-point sentence for an arbitrary formula psi(x) using the diagonal function d(u)=sub(u,u)",
+      "Explain why the fixed point contains a numeral code rather than a circular syntactic self-inclusion"
+    ]
+  },
+  {
+    "label": "Arithmetized proof and the provability predicate",
+    "section": "Arithmetized proof and the provability predicate",
+    "subgoals": [
+      "Show that the proof predicate Prf_T(x,y) is primitive recursive for a recursively axiomatized theory",
+      "Form the Sigma-1 provability predicate Prov_T(y)=exists x Prf_T(x,y) and check its numeral instances",
+      "Use the s-m-n construction or padding to verify that theorem codes are recursively enumerable"
+    ]
+  }
+]

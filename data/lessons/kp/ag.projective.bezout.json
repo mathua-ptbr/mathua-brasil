@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Bezout theorem and intersection multiplicity",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define local intersection multiplicity as a quotient ring length",
+      "State Bezout's theorem with the no-common-component hypothesis",
+      "Explain why a transverse intersection has multiplicity one"
+    ]
+  },
+  {
+    "label": "Resultant proof and degree product count",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Choose a generic line at infinity to dehomogenize the curves",
+      "Use the resultant to count projective roots with multiplicity",
+      "Show the resultant is nonzero when no common factor exists"
+    ]
+  },
+  {
+    "label": "Line-conic intersection and affine lines at infinity",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Compute the two intersections of a line with a smooth conic",
+      "Explain why parallel affine lines meet once at infinity",
+      "Give an example where distinct intersection points number fewer than m n"
+    ]
+  }
+]

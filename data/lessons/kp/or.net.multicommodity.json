@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Commodity variables and shared capacities",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Write per-commodity conservation equations and shared arc capacity constraints",
+      "Distinguish commodity-specific costs from common fixed arc capacities",
+      "State the demand and nonnegativity domains for each commodity flow variable"
+    ]
+  },
+  {
+    "label": "Relaxation bounds and loss of integrality",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Derive the shared-arc capacity bound min of total demand and capacity",
+      "Explain how shared capacity rows destroy total unimodularity and permit fractional optima",
+      "Use Lagrangian capacity prices or path pricing to decouple commodities"
+    ]
+  },
+  {
+    "label": "Two-commodity routing calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute node outflow from inflow supply and demand for one commodity",
+      "Calculate total cost of a two-commodity routing from demands and unit costs",
+      "Verify feasibility of a proposed multi-commodity flow against shared arc capacity"
+    ]
+  }
+]

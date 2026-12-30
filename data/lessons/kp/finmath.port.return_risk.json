@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions of portfolio moments",
+    "section": "Portfolio return and risk: definition and assumptions",
+    "subgoals": [
+      "Define portfolio expected return and portfolio variance for given asset weights and covariance matrix",
+      "State the domain of correlation between minus one and one and its relation to covariance",
+      "Write the two-asset variance formula with the factor of two on the covariance term"
+    ]
+  },
+  {
+    "label": "Covariance expansion derivation",
+    "section": "Portfolio return and risk: derivation and core formulas",
+    "subgoals": [
+      "Expand the variance of a weighted sum to show the diagonal and off-diagonal covariance terms",
+      "Convert correlation and individual volatilities into covariance in percentage-squared units",
+      "Check the perfect positive correlation limit where portfolio volatility equals the weighted average"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Portfolio return and risk: worked example and boundary cases",
+    "subgoals": [
+      "Compute expected return, variance and volatility for a sixty-forty two-asset portfolio",
+      "Compute covariance from correlation and individual volatilities",
+      "Show that adding a correlated high-volatility asset can raise portfolio volatility"
+    ]
+  }
+]

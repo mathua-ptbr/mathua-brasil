@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Nodes, branches and terminal histories",
+    "section": "Nodes, branches and terminal histories",
+    "subgoals": [
+      "Count terminal histories in a regular game tree",
+      "Distinguish decision nodes from terminal nodes",
+      "Identify root-to-leaf paths as complete histories"
+    ]
+  },
+  {
+    "label": "Information sets and player strategies",
+    "section": "Information sets and player strategies",
+    "subgoals": [
+      "Count pure strategies from the number of information sets and actions",
+      "Define a pure strategy as a complete contingent plan",
+      "Explain why unreached information sets still require prescribed actions"
+    ]
+  },
+  {
+    "label": "Tree size and edge counts",
+    "section": "Tree size and edge counts",
+    "subgoals": [
+      "Count edges or nodes of a full game tree",
+      "Use the geometric sum for regular tree structure",
+      "Relate depth and branching to the number of subgames"
+    ]
+  }
+]

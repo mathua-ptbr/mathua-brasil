@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Angular differential operators and azimuthal quantization",
+    "section": "Angular differential operators and azimuthal quantization",
+    "subgoals": [
+      "Identify eigenvalues of L^2 and L_z directly from angular wavefunctions written in terms of sin(theta), cos(theta) and e^(i m phi)",
+      "Expand trigonometric angular distributions such as cos^2(theta) or sin(theta) cos(phi) in the Y_l^m basis",
+      "Compute measurement probabilities and expectation values <L^2> and <L_z> from spherical-harmonic superpositions"
+    ]
+  },
+  {
+    "label": "Associated Legendre structure, parity and angular nodes",
+    "section": "Associated Legendre structure, parity and angular nodes",
+    "subgoals": [
+      "Determine spatial parity (-1)^l and total angular node count l for any Y_l^m(theta, phi)",
+      "Separate angular nodes into polar conical nodes (l - |m|) and azimuthal planar nodes (|m|)",
+      "Apply parity selection rules to determine which multipole matrix elements vanish identically"
+    ]
+  },
+  {
+    "label": "Orthonormality and angular probability distributions",
+    "section": "Orthonormality and angular probability distributions",
+    "subgoals": [
+      "Evaluate angular detection probabilities over polar cones using d Omega = sin(theta) d theta d phi",
+      "Normalize linear combinations of spherical harmonics using orthonormality on S^2",
+      "Compare equatorial concentration of |Y_l^l|^2 proportional to sin^(2l)(theta) across increasing l"
+    ]
+  }
+]

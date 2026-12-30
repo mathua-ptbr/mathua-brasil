@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Universal property and coproducts in sets",
+    "section": "Universal property and coproducts in sets",
+    "subgoals": [
+      "State the definition and hypotheses in universal property and coproducts in sets",
+      "Compute the finite count or construction in universal property and coproducts in sets",
+      "Test a boundary case or counterexample for universal property and coproducts in sets"
+    ]
+  },
+  {
+    "label": "Morphisms out of a coproduct",
+    "section": "Morphisms out of a coproduct",
+    "subgoals": [
+      "State the definition and hypotheses in morphisms out of a coproduct",
+      "Compute the finite count or construction in morphisms out of a coproduct",
+      "Test a boundary case or counterexample for morphisms out of a coproduct"
+    ]
+  },
+  {
+    "label": "Coproducts in thin categories",
+    "section": "Coproducts in thin categories",
+    "subgoals": [
+      "State the definition and hypotheses in coproducts in thin categories",
+      "Compute the finite count or construction in coproducts in thin categories",
+      "Test a boundary case or counterexample for coproducts in thin categories"
+    ]
+  }
+]

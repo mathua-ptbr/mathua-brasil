@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Ladder operator definitions and commutation algebra",
+    "section": "Ladder operator definitions and commutation algebra",
+    "subgoals": [
+      "Evaluate commutators [a, a^dagger] = 1, [N, a] = -a and [N, a^dagger] = a^dagger in algebraic expressions",
+      "Express x, p and H = hbar omega (a^dagger a + 1/2) cleanly in terms of a and a^dagger",
+      "Compute expectation values of operator products such as a a^dagger and a^dagger a on Fock states"
+    ]
+  },
+  {
+    "label": "Action on Fock number states",
+    "section": "Action on Fock number states",
+    "subgoals": [
+      "Apply a|n> = sqrt(n)|n-1> and a^dagger|n> = sqrt(n+1)|n+1> repeatedly to compute normalization factors",
+      "Compute norm squared of linear combinations like (c_1 a + c_2 a^dagger)|n>",
+      "Determine eigenvalues of H and N for superpositions of Fock states"
+    ]
+  },
+  {
+    "label": "Matrix elements, uncertainty products and selection rules",
+    "section": "Matrix elements, uncertainty products and selection rules",
+    "subgoals": [
+      "Calculate nonzero matrix elements <m|x|n>, <m|p|n> and <m|x^2|n> using ladder selection rules",
+      "Evaluate exact variance <x^2> = (n + 1/2) x_0^2 and uncertainty product sigma_x sigma_p = (n + 1/2) hbar",
+      "Compute <n|x^4|n> via normal ordering of (a + a^dagger)^4 for anharmonic perturbation shifts"
+    ]
+  }
+]

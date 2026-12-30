@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Canonical embedding and reflexivity",
+    "section": "Canonical embedding and reflexivity",
+    "subgoals": [
+      "Define the canonical embedding J and prove it is an isometry",
+      "Relate reflexivity to surjectivity onto the bidual",
+      "Check reflexivity in finite dimensions"
+    ]
+  },
+  {
+    "label": "Dual norms and Riesz representation",
+    "section": "Dual norms and Riesz representation",
+    "subgoals": [
+      "Use Riesz representation to compute a dual norm in Hilbert space",
+      "Compute the dual norm of a functional on l1^2",
+      "Verify reflexivity of l^p for 1 < p < infinity"
+    ]
+  },
+  {
+    "label": "Reflexivity, weak compactness and finite-dimensional checks",
+    "section": "Reflexivity, weak compactness and finite-dimensional checks",
+    "subgoals": [
+      "State James' characterization by weak compactness of the ball",
+      "Distinguish weak and weak-star topologies using reflexivity",
+      "Explain why c0 and l1 fail reflexivity"
+    ]
+  }
+]

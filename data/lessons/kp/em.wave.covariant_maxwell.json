@@ -1,0 +1,29 @@
+[
+  {
+    "label": "First Lorentz invariant from E and B fields",
+    "section": "First Lorentz invariant from E and B fields",
+    "subgoals": [
+      "Compute the Lorentz invariant B^2 - E^2 / c^2 in SI units of T^2",
+      "Use the sign of B^2 - E^2 / c^2 to determine whether E or B dominates in every frame",
+      "Predict field magnitude in a boosted frame directly from invariance without full matrix algebra"
+    ]
+  },
+  {
+    "label": "Second pseudoscalar Lorentz invariant E dot B",
+    "section": "Second pseudoscalar Lorentz invariant E dot B",
+    "subgoals": [
+      "Evaluate the invariant dot product E dot B to test frame-independent orthogonality",
+      "Determine whether a purely electric or purely magnetic rest frame exists from both invariants",
+      "Verify that both field invariants vanish identically for a vacuum plane wave"
+    ]
+  },
+  {
+    "label": "Four-current continuity and boost transformation of charge density",
+    "section": "Four-current continuity and boost transformation of charge density",
+    "subgoals": [
+      "Transform charge density rho and current density J_x under a Lorentz boost",
+      "Show how a neutral current-carrying wire acquires net charge density in a moving frame",
+      "Derive covariant charge conservation partial_mu J^mu = 0 from antisymmetry of F^(mu nu)"
+    ]
+  }
+]

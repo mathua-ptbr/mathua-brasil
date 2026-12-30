@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Enthalpy definition and constant-pressure heat",
+    "section": "Enthalpy definition and constant-pressure heat",
+    "subgoals": [
+      "Evaluate enthalpy H = U + PV and its change Delta H = Delta U + Delta(PV)",
+      "Equate constant-pressure reversible heat Q_P to Delta H for closed systems",
+      "Compute Delta H = n C_P Delta T for ideal gases"
+    ]
+  },
+  {
+    "label": "Isenthalpic Joule-Thomson temperature change",
+    "section": "Isenthalpic Joule-Thomson temperature change",
+    "subgoals": [
+      "Prove that steady-state adiabatic throttling through a porous plug conserves enthalpy",
+      "Estimate the temperature shift Delta T = mu_JT Delta P across a small pressure drop",
+      "Determine whether throttling cools or warms a gas from the sign of mu_JT"
+    ]
+  },
+  {
+    "label": "Joule-Thomson coefficient and inversion temperature",
+    "section": "Joule-Thomson coefficient and inversion temperature",
+    "subgoals": [
+      "Compute the Joule-Thomson coefficient mu_JT = (1/C_P)[T(dV/dT)_P - V]",
+      "Evaluate the van der Waals approximation mu_JT approx (1/C_P)(2a/(RT) - b)",
+      "Find the maximum inversion temperature T_inv = 2a/(Rb) separating cooling from heating"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Tandem queue definitions and Burke conditions",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Define tandem arrival rate, stage service rates and stage utilizations",
+      "State the Burke output theorem and its independence property",
+      "Write stage empty probability, total system length and total sojourn time formulas"
+    ]
+  },
+  {
+    "label": "Reversibility derivation of Burke's theorem",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Explain the time-reversal argument turning forward departures into reversed arrivals",
+      "Show why stage two is an M/M/1 queue with the original arrival rate",
+      "State the infinite-buffer and exponential-service conditions for the theorem"
+    ]
+  },
+  {
+    "label": "Tandem exponential queue calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Compute second-stage empty probability from arrival and service rates",
+      "Calculate total expected number in both queues from stage utilizations",
+      "Calculate total mean sojourn time in minutes across both stages"
+    ]
+  }
+]

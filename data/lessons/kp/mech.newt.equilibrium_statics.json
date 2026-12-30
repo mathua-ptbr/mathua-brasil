@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Force and torque balance on horizontal beams",
+    "section": "Force and torque balance on horizontal beams",
+    "subgoals": [
+      "Choose a strategic pivot at one support to solve for the opposite support reaction in one step",
+      "Include uniform beam weight at the geometric midpoint alongside point loads",
+      "Verify force-balance solutions by checking net torque about a second independent pivot"
+    ]
+  },
+  {
+    "label": "Pivot independence and overhang stability",
+    "section": "Pivot independence and overhang stability",
+    "subgoals": [
+      "Compute the maximum overhang distance or load before a beam begins to tip over a fulcrum",
+      "Identify the tipping condition where the far support reaction force drops to zero",
+      "Calculate counterweights needed to keep a crane boom in static equilibrium"
+    ]
+  },
+  {
+    "label": "Leaning ladders and hinged struts",
+    "section": "Leaning ladders and hinged struts",
+    "subgoals": [
+      "Resolve wall normal force, floor normal force and static friction for a leaning ladder",
+      "Compute cable tension and hinge reaction components for a hinged horizontal strut",
+      "Determine the minimum static friction coefficient required to prevent ladder slip"
+    ]
+  }
+]

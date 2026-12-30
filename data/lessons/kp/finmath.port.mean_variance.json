@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and optimization constraints",
+    "section": "Markowitz mean-variance optimization: definition and assumptions",
+    "subgoals": [
+      "Define the mean-variance objective and state the weight-sum, return-target and risk-aversion constraints",
+      "State the positive-definite covariance and positive risk-aversion hypotheses",
+      "Write the closed-form two-asset minimum-variance weight and the single-risky-asset weight"
+    ]
+  },
+  {
+    "label": "First-order condition derivation",
+    "section": "Markowitz mean-variance optimization: derivation and core formulas",
+    "subgoals": [
+      "Differentiate the mean-variance objective with respect to weight and solve the first-order condition",
+      "Verify concavity of the objective using the negative variance term",
+      "Derive the two-asset minimum-variance weight by differentiating portfolio variance in w1"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Markowitz mean-variance optimization: worked example and boundary cases",
+    "subgoals": [
+      "Compute the minimum-variance weight and volatility for two uncorrelated assets",
+      "Compare minimum-variance volatility with equal-weight volatility",
+      "Check the equal-volatility and perfect-correlation boundary cases"
+    ]
+  }
+]

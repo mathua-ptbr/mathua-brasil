@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Weak topology from a dual pairing",
+    "section": "Weak topology from a dual pairing",
+    "subgoals": [
+      "Describe a basic weak neighborhood using finitely many functionals",
+      "Use Hahn-Banach to prove weak separation of points",
+      "Compare weak closedness of convex sets with norm closedness"
+    ]
+  },
+  {
+    "label": "Finite intersections and weak seminorms",
+    "section": "Finite intersections and weak seminorms",
+    "subgoals": [
+      "Translate weak convergence of nets into pairing convergence for every functional",
+      "Compute a weak seminorm from two coordinate functionals",
+      "Prove that weak and norm topologies agree in finite dimension"
+    ]
+  },
+  {
+    "label": "Weak versus norm convergence",
+    "section": "Weak versus norm convergence",
+    "subgoals": [
+      "Use the l^2 basis to separate weak convergence from norm convergence",
+      "Compute coordinate pairings against a fixed vector",
+      "Evaluate ratio norms on vectors with constant coordinates"
+    ]
+  }
+]

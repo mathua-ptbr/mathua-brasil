@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Rotating polar basis vectors",
+    "section": "Rotating polar basis vectors",
+    "subgoals": [
+      "Compute the time derivatives of polar unit vectors in terms of angular velocity",
+      "Evaluate radial and transverse unit vectors at a given azimuth angle",
+      "Project a planar velocity vector onto the local radial and transverse basis"
+    ]
+  },
+  {
+    "label": "Radial, transverse and axial velocity components",
+    "section": "Radial, transverse and axial velocity components",
+    "subgoals": [
+      "Compute transverse velocity r theta-dot from radial distance and angular speed",
+      "Evaluate cylindrical velocity components from time-dependent functions r(t), theta(t) and z(t)",
+      "Identify pure radial, pure circular and helical velocity regimes from component values"
+    ]
+  },
+  {
+    "label": "Speed and Cartesian component conversion",
+    "section": "Speed and Cartesian component conversion",
+    "subgoals": [
+      "Calculate total speed using the orthogonal sum of squared polar or cylindrical velocity components",
+      "Convert polar velocity components into Cartesian components v_x and v_y",
+      "Verify dimensional consistency of all terms in the cylindrical velocity vector"
+    ]
+  }
+]

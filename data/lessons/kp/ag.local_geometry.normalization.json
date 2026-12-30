@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Integral closure and finite birational normalization",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define integral elements and the integral closure of a coordinate ring",
+      "Explain why normalization preserves the function field",
+      "Identify the number of points over a singular point with branches"
+    ]
+  },
+  {
+    "label": "Smoothness of normalized curves and genus drop",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State finiteness and birationality of normalization for curves",
+      "Use delta invariants to relate arithmetic and geometric genus",
+      "Show normal curve local rings are discrete valuation rings"
+    ]
+  },
+  {
+    "label": "Cusp normalization by k[t] and node branch separation",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Show t equals y over x is integral over k[t^2,t^3]",
+      "Describe the normalization map t maps to (t^2,t^3)",
+      "Compare the bijective cusp normalization with the two-branch node normalization"
+    ]
+  }
+]

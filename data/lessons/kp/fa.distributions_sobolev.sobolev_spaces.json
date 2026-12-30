@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and the Sobolev norm",
+    "section": "Definition and the Sobolev norm",
+    "subgoals": [
+      "Define W^{k,p} using weak derivatives tested against C_c^infty",
+      "Prove that the first weak derivative is unique almost everywhere",
+      "Compute the scaled H1 norm of a linear function"
+    ]
+  },
+  {
+    "label": "Weak derivatives and integration by parts",
+    "section": "Weak derivatives and integration by parts",
+    "subgoals": [
+      "Verify the weak derivative of absolute value on an interval",
+      "Integrate a weak derivative against a coordinate test moment",
+      "Explain why functions in W^{1,p} on an interval are absolutely continuous"
+    ]
+  },
+  {
+    "label": "Multi-index counts and structure of the Sobolev norm",
+    "section": "Multi-index counts and structure of the Sobolev norm",
+    "subgoals": [
+      "Count multi-indices with total order at most k",
+      "Write the Sobolev norm as a sum over multi-indices",
+      "Use the Fourier weight formula for H^k on R^n"
+    ]
+  }
+]

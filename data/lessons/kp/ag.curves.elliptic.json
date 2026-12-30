@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Weierstrass elliptic curves and chord-tangent group law",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define elliptic curve as smooth genus-one curve with origin O",
+      "Write the Weierstrass equation and nonzero discriminant condition",
+      "State the divisor condition defining P plus Q equals R"
+    ]
+  },
+  {
+    "label": "Picard identification, multiplication degree and torsion",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Identify E(k) with Pic^0(E) via P maps to P minus O",
+      "Prove multiplication by n has degree n squared",
+      "Count n-torsion points as n squared over an algebraically closed field"
+    ]
+  },
+  {
+    "label": "Order-two point calculation and nodal cubic failure",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Check that (0,0) is a point of order two on y^2 equals x^3 minus x",
+      "Find the three two-torsion points from roots of x^3 minus x",
+      "Explain why nodal cubic smooth locus is not an elliptic curve"
+    ]
+  }
+]

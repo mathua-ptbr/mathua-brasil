@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Skolem functions and the Tarski-Vaught test",
+    "section": "Skolem functions and the Tarski-Vaught test",
+    "subgoals": [
+      "Check the Tarski-Vaught witness condition on a subset of a finite or algebraic structure",
+      "Bound the size of iterated finite Skolem-closure stages from seed count and Skolem function arities",
+      "Construct explicit Skolem functions for existential formulas in ordered or algebraic structures"
+    ]
+  },
+  {
+    "label": "Downward Lowenheim-Skolem theorem and cardinality bounds",
+    "section": "Downward Lowenheim-Skolem theorem and cardinality bounds",
+    "subgoals": [
+      "Determine the minimum guaranteed elementary substructure cardinality from language size and seed set size",
+      "Trace the omega-stage union argument proving the Downward Lowenheim-Skolem theorem",
+      "Identify why the real algebraic numbers form a countable elementary substructure of the ordered real field"
+    ]
+  },
+  {
+    "label": "Upward Lowenheim-Skolem theorem and Skolem's paradox",
+    "section": "Upward Lowenheim-Skolem theorem and Skolem's paradox",
+    "subgoals": [
+      "Count pairwise distinctness axioms needed to force an elementary extension of size at least k",
+      "Explain why finite structures fail the Upward Lowenheim-Skolem theorem",
+      "Resolve Skolem's paradox by distinguishing internal bijections inside a model from external bijections"
+    ]
+  }
+]

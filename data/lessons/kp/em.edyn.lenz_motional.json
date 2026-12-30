@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Motional EMF across a conducting rod sliding on rails",
+    "section": "Motional EMF across a conducting rod sliding on rails",
+    "subgoals": [
+      "Compute motional EMF E = B L v for a rod moving perpendicular to B",
+      "Identify high-potential and low-potential rod ends using v x B",
+      "Connect motional EMF to the flux-rule rate -dPhi_B/dt"
+    ]
+  },
+  {
+    "label": "Induced current, braking force and power balance",
+    "section": "Induced current, braking force and power balance",
+    "subgoals": [
+      "Calculate induced current I = B L v / R and magnetic drag F = B^2 L^2 v / R",
+      "Verify that external mechanical power F v equals resistive Joule power I^2 R",
+      "Apply Lenz's law to predict induced current direction for both increasing and decreasing flux"
+    ]
+  },
+  {
+    "label": "AC generator peak EMF from a rotating coil",
+    "section": "AC generator peak EMF from a rotating coil",
+    "subgoals": [
+      "Compute peak alternating EMF E_max = N B A omega for a rotating coil",
+      "Determine instantaneous EMF phase relative to coil orientation in a uniform field",
+      "Verify SI units connecting N, T, m^2 and rad/s to volts"
+    ]
+  }
+]

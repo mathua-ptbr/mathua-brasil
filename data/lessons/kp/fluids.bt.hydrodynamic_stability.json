@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Normal-mode growth and decay",
+    "section": "Normal-mode growth and decay",
+    "subgoals": [
+      "Compute disturbance amplitude under exponential normal-mode growth",
+      "Classify modes as unstable, neutral or stable from growth rate sign",
+      "State the small-amplitude limitation of linear stability theory"
+    ]
+  },
+  {
+    "label": "Temporal growth rate from complex phase speed",
+    "section": "Temporal growth rate from complex phase speed",
+    "subgoals": [
+      "Relate complex phase speed and wavenumber to temporal frequency and growth rate",
+      "Compute temporal growth rate k times imaginary phase speed",
+      "Distinguish temporal growth from spatial growth in instability analysis"
+    ]
+  },
+  {
+    "label": "Rayleigh inflection-point criterion",
+    "section": "Rayleigh inflection-point criterion",
+    "subgoals": [
+      "State Rayleigh's inflection-point necessary condition for inviscid instability",
+      "Locate inflection points of a cubic shear profile",
+      "Distinguish necessary from sufficient conditions in instability criteria"
+    ]
+  }
+]

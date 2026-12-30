@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Objects, hom-sets and total morphism counts",
+    "section": "Objects, hom-sets and total morphism counts",
+    "subgoals": [
+      "Define the objects and morphisms involved in objects, hom-sets and total morphism counts",
+      "Apply the stated property in objects, hom-sets and total morphism counts to a finite configuration",
+      "Check a boundary case or counterexample for objects, hom-sets and total morphism counts"
+    ]
+  },
+  {
+    "label": "Composition and associativity",
+    "section": "Composition and associativity",
+    "subgoals": [
+      "Define the objects and morphisms involved in composition and associativity",
+      "Apply the stated property in composition and associativity to a finite configuration",
+      "Check a boundary case or counterexample for composition and associativity"
+    ]
+  },
+  {
+    "label": "Finite models in the category of sets",
+    "section": "Finite models in the category of sets",
+    "subgoals": [
+      "Define the objects and morphisms involved in finite models in the category of sets",
+      "Apply the stated property in finite models in the category of sets to a finite configuration",
+      "Check a boundary case or counterexample for finite models in the category of sets"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Charge density from a polynomial potential via Poisson's equation",
+    "section": "Charge density from a polynomial potential via Poisson's equation",
+    "subgoals": [
+      "Evaluate the Cartesian Laplacian of a multivariable polynomial potential",
+      "Apply Poisson's equation rho = -epsilon_0 laplacian(V) with the correct sign",
+      "Verify SI units connecting V/m^2 and C/m^3 through epsilon_0"
+    ]
+  },
+  {
+    "label": "One-dimensional Laplace solution between parallel plates",
+    "section": "One-dimensional Laplace solution between parallel plates",
+    "subgoals": [
+      "Solve d^2V/dx^2 = 0 with two Dirichlet boundary voltages",
+      "Interpolate potential at an arbitrary interior plane between parallel electrodes",
+      "Relate the constant slope of V(x) to the uniform gap electric field"
+    ]
+  },
+  {
+    "label": "Harmonicity check and coefficient balancing in two dimensions",
+    "section": "Harmonicity check and coefficient balancing in two dimensions",
+    "subgoals": [
+      "Impose laplacian(V) = 0 to constrain coefficients of a quadratic potential",
+      "Recognize why mixed xy terms do not contribute to the Cartesian Laplacian",
+      "Connect harmonicity to the absence of local potential extrema in charge-free space"
+    ]
+  }
+]

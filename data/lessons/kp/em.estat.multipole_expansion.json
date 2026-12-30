@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Electric dipole moment and axial far-field potential",
+    "section": "Electric dipole moment and axial far-field potential",
+    "subgoals": [
+      "Compute electric dipole moment p = q d oriented from negative to positive charge",
+      "Evaluate the far-field dipole potential V = k_e p cos(theta) / r^2",
+      "Check when the dipole moment is independent of coordinate origin"
+    ]
+  },
+  {
+    "label": "Axial and equatorial dipole electric field magnitudes",
+    "section": "Axial and equatorial dipole electric field magnitudes",
+    "subgoals": [
+      "Evaluate the axial dipole field 2 k_e p / r^3 and equatorial field k_e p / r^3",
+      "Distinguish the 1/r^3 dipole field decay from the 1/r^2 point-charge decay",
+      "Determine field orientation along the axis versus the equatorial bisector"
+    ]
+  },
+  {
+    "label": "Torque and potential energy of a dipole in a uniform field",
+    "section": "Torque and potential energy of a dipole in a uniform field",
+    "subgoals": [
+      "Compute dipole torque magnitude tau = p E sin(theta) in a uniform electric field",
+      "Evaluate orientational potential energy U = -p E cos(theta) and rotation work",
+      "Identify stable equilibrium at theta = 0 and unstable equilibrium at theta = 180 degrees"
+    ]
+  }
+]

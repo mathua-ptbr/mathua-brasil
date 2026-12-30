@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Standard deviation bound and minimum-uncertainty states",
+    "section": "Standard deviation bound and minimum-uncertainty states",
+    "subgoals": [
+      "Compute minimum momentum uncertainty sigma_p = hbar / (2 sigma_x) or position uncertainty sigma_x = hbar / (2 sigma_p)",
+      "Test whether a proposed pair (sigma_x, sigma_p) satisfies the Kennard-Heisenberg inequality",
+      "Compute minimum velocity uncertainty sigma_v = sigma_p / m for a particle localized to width sigma_x"
+    ]
+  },
+  {
+    "label": "Zero-point confinement energy estimates",
+    "section": "Zero-point confinement energy estimates",
+    "subgoals": [
+      "Estimate minimum confinement kinetic energy K_min = hbar^2 / (8 m sigma_x^2) for a localized particle",
+      "Minimize total energy K(sigma_x) + V(sigma_x) to estimate harmonic-oscillator or atomic ground-state energy",
+      "Determine how confinement energy scales with mass m and confinement length sigma_x"
+    ]
+  },
+  {
+    "label": "Energy-time uncertainty and spectral line broadening",
+    "section": "Energy-time uncertainty and spectral line broadening",
+    "subgoals": [
+      "Compute minimum energy width delta E = hbar / (2 tau) from an excited-state lifetime tau",
+      "Convert natural linewidth delta E into frequency bandwidth delta f = delta E / h",
+      "Estimate an unstable resonance lifetime from its measured decay width in MeV or eV"
+    ]
+  }
+]

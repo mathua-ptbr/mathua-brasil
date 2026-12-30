@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Fully faithful Yoneda embedding on hom-sets",
+    "section": "Fully faithful Yoneda embedding on hom-sets",
+    "subgoals": [
+      "State the definition and hypotheses in fully faithful yoneda embedding on hom-sets",
+      "Compute the finite count or construction in fully faithful yoneda embedding on hom-sets",
+      "Test a boundary case or counterexample for fully faithful yoneda embedding on hom-sets"
+    ]
+  },
+  {
+    "label": "Fully faithful functors between discrete categories",
+    "section": "Fully faithful functors between discrete categories",
+    "subgoals": [
+      "State the definition and hypotheses in fully faithful functors between discrete categories",
+      "Compute the finite count or construction in fully faithful functors between discrete categories",
+      "Test a boundary case or counterexample for fully faithful functors between discrete categories"
+    ]
+  },
+  {
+    "label": "Fully faithful functors between groups",
+    "section": "Fully faithful functors between groups",
+    "subgoals": [
+      "State the definition and hypotheses in fully faithful functors between groups",
+      "Compute the finite count or construction in fully faithful functors between groups",
+      "Test a boundary case or counterexample for fully faithful functors between groups"
+    ]
+  }
+]

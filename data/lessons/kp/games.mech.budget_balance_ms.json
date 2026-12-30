@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Gains from trade and bilateral surplus",
+    "section": "Gains from trade and bilateral surplus",
+    "subgoals": [
+      "Compute total gains from trade for given buyer and seller values",
+      "Identify the efficient trade condition b greater than s",
+      "Describe the feasible price range in bilateral trade"
+    ]
+  },
+  {
+    "label": "Price, buyer surplus and seller surplus",
+    "section": "Price, buyer surplus and seller surplus",
+    "subgoals": [
+      "Compute buyer and seller surplus at a trade price",
+      "Verify that surplus shares sum to total gains from trade",
+      "Analyze how price changes redistribute bilateral surplus"
+    ]
+  },
+  {
+    "label": "Expected gains under uniform private values",
+    "section": "Expected gains under uniform private values",
+    "subgoals": [
+      "Compute expected gains from trade for uniform private values",
+      "State the Myerson-Satterthwaite impossibility hypotheses",
+      "Explain the trade-off between efficiency, budget balance and incentives"
+    ]
+  }
+]

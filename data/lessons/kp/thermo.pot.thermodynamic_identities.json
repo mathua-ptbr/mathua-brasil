@@ -1,0 +1,29 @@
+[
+  {
+    "label": "General heat capacity difference C_P - C_V",
+    "section": "General heat capacity difference C_P - C_V",
+    "subgoals": [
+      "Evaluate C_P - C_V = T V alpha^2 / kappa_T for any solid, liquid or real gas",
+      "Verify that C_P - C_V >= 0 follows directly from kappa_T > 0",
+      "Recover Mayer's ideal gas relation C_P - C_V = n R from alpha = 1/T and kappa_T = 1/P"
+    ]
+  },
+  {
+    "label": "Ratio of isothermal to adiabatic compressibility",
+    "section": "Ratio of isothermal to adiabatic compressibility",
+    "subgoals": [
+      "Apply kappa_T / kappa_S = C_P / C_V = gamma to relate compressibilities and heat capacities",
+      "Compute adiabatic compressibility kappa_S and bulk modulus B_S = gamma B_T",
+      "Explain physically why adiabatic compression is always stiffer than isothermal compression"
+    ]
+  },
+  {
+    "label": "Thermal expansion and isothermal work identities",
+    "section": "Thermal expansion and isothermal work identities",
+    "subgoals": [
+      "Use the cyclic identity (dP/dT)_V = alpha / kappa_T to find pressure rise in heated rigid vessels",
+      "Compute thermal stress Delta P = (alpha / kappa_T) Delta T for confined liquids and solids",
+      "Connect response functions alpha, kappa_T and C_P without knowing the full equation of state"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "TVaR under a normal loss distribution",
+    "section": "TVaR under a normal loss distribution",
+    "subgoals": [
+      "Apply $\\operatorname{TVaR}_\\alpha=\\mu+\\sigma\\phi(z_\\alpha)/(1-\\alpha)$ for a normal loss",
+      "Evaluate the standard normal density at the one-sided quantile",
+      "Compare TVaR with VaR at the same confidence level"
+    ]
+  },
+  {
+    "label": "Exponential TVaR and memoryless excess",
+    "section": "Exponential TVaR and memoryless excess",
+    "subgoals": [
+      "Derive exponential TVaR using memorylessness",
+      "Compute $\\theta(1-\\ln(1-\\alpha))$ for given $\\theta,\\alpha$",
+      "Explain why TVaR minus VaR equals the mean severity $\\theta$"
+    ]
+  },
+  {
+    "label": "Expected shortfall of a two-point loss",
+    "section": "Expected shortfall of a two-point loss",
+    "subgoals": [
+      "Compute expected shortfall for a two-point loss with $\\alpha<p_0$",
+      "Account for the conditional probability $(1-p_0)/(1-\\alpha)$ in the tail",
+      "Identify failure when $\\alpha\\ge p_0$ requires a different branch"
+    ]
+  }
+]

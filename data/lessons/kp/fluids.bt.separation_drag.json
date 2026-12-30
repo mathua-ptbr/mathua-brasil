@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Adverse pressure gradient from the Euler equation",
+    "section": "Adverse pressure gradient from the Euler equation",
+    "subgoals": [
+      "Relate external deceleration to adverse pressure gradient through Euler's equation",
+      "Compute pressure gradient from density, speed and velocity gradient",
+      "Explain why adverse gradients promote boundary-layer separation"
+    ]
+  },
+  {
+    "label": "Form drag from the drag coefficient",
+    "section": "Form drag from the drag coefficient",
+    "subgoals": [
+      "Compute drag force from drag coefficient, dynamic pressure and frontal area",
+      "Use the correct reference area for a sphere or cylinder",
+      "Explain why bluff-body drag scales with speed squared and frontal area"
+    ]
+  },
+  {
+    "label": "Wake momentum deficit and drag per span",
+    "section": "Wake momentum deficit and drag per span",
+    "subgoals": [
+      "Compute drag per unit span from density, speed and wake momentum thickness",
+      "Define wake momentum thickness as a velocity-deficit integral",
+      "State the assumptions for momentum-deficit drag measurement"
+    ]
+  }
+]

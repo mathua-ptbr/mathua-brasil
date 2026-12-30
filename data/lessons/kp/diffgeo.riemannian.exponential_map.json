@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition and hypotheses",
+    "section": "Definition",
+    "subgoals": [
+      "State the definition of Exponential map of a Riemannian manifold using the time-one geodesic map and its local inverse",
+      "Identify the ambient space, dimension and edge conditions in the time-one geodesic map and its local inverse",
+      "Distinguish the intrinsic notion in Exponential map of a Riemannian manifold from a coordinate description"
+    ]
+  },
+  {
+    "label": "Theorem and proof",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "State the theorem for Exponential map of a Riemannian manifold with every hypothesis on the time-one geodesic map and its local inverse",
+      "Reconstruct the proof step for the time-one geodesic map and its local inverse in Exponential map of a Riemannian manifold",
+      "Locate where each hypothesis on the time-one geodesic map and its local inverse is used in the proof"
+    ]
+  },
+  {
+    "label": "Worked example and pitfalls",
+    "section": "Worked example",
+    "subgoals": [
+      "Carry out the worked computation for Exponential map of a Riemannian manifold step by step",
+      "Test a limiting case or counterexample for the time-one geodesic map and its local inverse",
+      "Correct the misconception about the time-one geodesic map and its local inverse with explicit conditions"
+    ]
+  }
+]

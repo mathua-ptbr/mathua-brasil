@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Fredholm operators and Atkinson's theorem",
+    "section": "Fredholm operators and Atkinson's theorem",
+    "subgoals": [
+      "State the Fredholm conditions including closed range",
+      "Explain Atkinson's compact-perturbation characterization",
+      "Identify a non-Fredholm injective operator with dense range"
+    ]
+  },
+  {
+    "label": "Index of shifts and direct sums",
+    "section": "Index of shifts and direct sums",
+    "subgoals": [
+      "Compute kernel and cokernel of the unilateral shift",
+      "Derive the index of S^k and its adjoint",
+      "Compute the index of a direct sum of shifts"
+    ]
+  },
+  {
+    "label": "Compact perturbation invariance and products",
+    "section": "Compact perturbation invariance and products",
+    "subgoals": [
+      "Prove additivity of index under composition",
+      "Show index invariance under compact perturbations",
+      "Evaluate a product index from two given indices"
+    ]
+  }
+]

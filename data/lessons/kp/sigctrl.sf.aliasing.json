@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Folding a single tone",
+    "section": "Folding a single tone",
+    "subgoals": [
+      "Reduce an input tone frequency modulo the sample rate",
+      "Reflect a remainder above fs/2 to fs minus the remainder",
+      "Compute the alias frequency inside the baseband interval"
+    ]
+  },
+  {
+    "label": "Odd sample rates and half-bin folding",
+    "section": "Odd sample rates and half-bin folding",
+    "subgoals": [
+      "Handle half-integer Nyquist boundaries with decimals",
+      "Apply modulo folding when the sample rate is odd",
+      "Compare folded frequencies with the half-sample-rate limit"
+    ]
+  },
+  {
+    "label": "Guard band and anti-alias cutoff",
+    "section": "Guard band and anti-alias cutoff",
+    "subgoals": [
+      "Subtract a stated guard band from the Nyquist frequency",
+      "Relate stopband position to passband edge",
+      "Explain why a nonzero transition band requires oversampling"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Decimation and downsampling rate",
+    "section": "Decimation and downsampling rate",
+    "subgoals": [
+      "Divide input sample rate by integer decimation factor M",
+      "State the anti-aliasing cutoff limit fs over 2M",
+      "Explain why downsampling is a rate reduction not a bandwidth expansion"
+    ]
+  },
+  {
+    "label": "Interpolation and upsampling rate",
+    "section": "Interpolation and upsampling rate",
+    "subgoals": [
+      "Multiply input sample rate by integer interpolation factor L",
+      "Describe zero insertion and the need for an imaging low-pass filter",
+      "Relate images in the spectrum to upsampled copies"
+    ]
+  },
+  {
+    "label": "Polyphase implementation cost",
+    "section": "Polyphase implementation cost",
+    "subgoals": [
+      "Compute N/M branch filter length for divisible N and M",
+      "Identify multiplications per output sample in polyphase decimation",
+      "Explain why polyphase saves work without changing the transfer function"
+    ]
+  }
+]

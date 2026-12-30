@@ -1,0 +1,29 @@
+[
+  {
+    "label": "MacNeille completion and finite lattices",
+    "section": "MacNeille completion and finite lattices",
+    "subgoals": [
+      "State the definition and hypotheses in macneille completion and finite lattices",
+      "Compute the finite count or construction in macneille completion and finite lattices",
+      "Test a boundary case or counterexample for macneille completion and finite lattices"
+    ]
+  },
+  {
+    "label": "Boolean lattices and cuts",
+    "section": "Boolean lattices and cuts",
+    "subgoals": [
+      "State the definition and hypotheses in boolean lattices and cuts",
+      "Compute the finite count or construction in boolean lattices and cuts",
+      "Test a boundary case or counterexample for boolean lattices and cuts"
+    ]
+  },
+  {
+    "label": "Principal and proper cuts",
+    "section": "Principal and proper cuts",
+    "subgoals": [
+      "State the definition and hypotheses in principal and proper cuts",
+      "Compute the finite count or construction in principal and proper cuts",
+      "Test a boundary case or counterexample for principal and proper cuts"
+    ]
+  }
+]

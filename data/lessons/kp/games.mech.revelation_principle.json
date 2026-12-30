@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Direct mechanisms and type profiles",
+    "section": "Direct mechanisms and type profiles",
+    "subgoals": [
+      "Count type profiles in a direct mechanism",
+      "Explain what a direct mechanism specifies",
+      "Connect truthful reporting to the revelation principle"
+    ]
+  },
+  {
+    "label": "Incentive-compatibility constraints",
+    "section": "Incentive-compatibility constraints",
+    "subgoals": [
+      "Count incentive-compatibility constraints for given n and T",
+      "Write an ex post incentive constraint for a direct mechanism",
+      "Explain why truthfulness must beat every possible misreport"
+    ]
+  },
+  {
+    "label": "Expected utility under truthful reporting",
+    "section": "Expected utility under truthful reporting",
+    "subgoals": [
+      "Compute expected utility under truthful reporting",
+      "Compare direct and indirect mechanism outcomes",
+      "Use state probabilities in interim and ex ante welfare calculations"
+    ]
+  }
+]

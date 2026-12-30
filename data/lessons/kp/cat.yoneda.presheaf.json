@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Presheaves as contravariant functors",
+    "section": "Presheaves as contravariant functors",
+    "subgoals": [
+      "State the definition and hypotheses in presheaves as contravariant functors",
+      "Compute the finite count or construction in presheaves as contravariant functors",
+      "Test a boundary case or counterexample for presheaves as contravariant functors"
+    ]
+  },
+  {
+    "label": "Presheaves valued in a poset",
+    "section": "Presheaves valued in a poset",
+    "subgoals": [
+      "State the definition and hypotheses in presheaves valued in a poset",
+      "Compute the finite count or construction in presheaves valued in a poset",
+      "Test a boundary case or counterexample for presheaves valued in a poset"
+    ]
+  },
+  {
+    "label": "Natural transformations of presheaves",
+    "section": "Natural transformations of presheaves",
+    "subgoals": [
+      "State the definition and hypotheses in natural transformations of presheaves",
+      "Compute the finite count or construction in natural transformations of presheaves",
+      "Test a boundary case or counterexample for natural transformations of presheaves"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Cantilever deflection under a tip load",
+    "section": "Cantilever deflection under a tip load",
+    "subgoals": [
+      "Compute cantilever tip deflection from load, length and flexural rigidity",
+      "Convert second moment of area from cm^4 to m^4",
+      "Explain the L^3 scaling of beam deflection with length"
+    ]
+  },
+  {
+    "label": "Bending stress in a simply supported beam",
+    "section": "Bending stress in a simply supported beam",
+    "subgoals": [
+      "Compute maximum bending moment for a uniformly loaded simply supported beam",
+      "Calculate extreme-fiber bending stress for a rectangular cross-section",
+      "Explain why bending stress scales as square of depth for fixed moment"
+    ]
+  },
+  {
+    "label": "Cantilever deflection under uniform load",
+    "section": "Cantilever deflection under uniform load",
+    "subgoals": [
+      "Compute cantilever free-end deflection under a uniformly distributed load",
+      "Integrate the beam equation with clamped and free boundary conditions",
+      "Compare fixed-end moment with the simply supported maximum moment"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Monod growth and chemostat balance",
+    "section": "Monod growth and chemostat balance",
+    "subgoals": [
+      "Evaluate Monod specific growth rate from S, Ks and mu_max",
+      "Write the chemostat substrate and biomass balance equations",
+      "Use dX/dt=0 at positive biomass to get mu(S*)=D"
+    ]
+  },
+  {
+    "label": "Steady-state substrate and washout",
+    "section": "Steady-state substrate and washout",
+    "subgoals": [
+      "Solve mu(S*)=D for residual substrate S*=D Ks/(mu_max-D)",
+      "Identify the washout condition D>=mu_max",
+      "Explain why residual substrate can exceed inflow concentration near washout"
+    ]
+  },
+  {
+    "label": "Biomass yield and dilution rate",
+    "section": "Biomass yield and dilution rate",
+    "subgoals": [
+      "Derive X*=Y(S0-S*) at positive steady state",
+      "Check the feasibility condition S0>S*",
+      "Explain why biomass concentration falls as D approaches washout"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Free Eilenberg-Moore algebras",
+    "section": "Free Eilenberg-Moore algebras",
+    "subgoals": [
+      "State the definition and hypotheses in free eilenberg-moore algebras",
+      "Compute the finite count or construction in free eilenberg-moore algebras",
+      "Test a boundary case or counterexample for free eilenberg-moore algebras"
+    ]
+  },
+  {
+    "label": "The reader monad algebra cardinality",
+    "section": "The reader monad algebra cardinality",
+    "subgoals": [
+      "State the definition and hypotheses in the reader monad algebra cardinality",
+      "Compute the finite count or construction in the reader monad algebra cardinality",
+      "Test a boundary case or counterexample for the reader monad algebra cardinality"
+    ]
+  },
+  {
+    "label": "Algebra homomorphisms between free algebras",
+    "section": "Algebra homomorphisms between free algebras",
+    "subgoals": [
+      "State the definition and hypotheses in algebra homomorphisms between free algebras",
+      "Compute the finite count or construction in algebra homomorphisms between free algebras",
+      "Test a boundary case or counterexample for algebra homomorphisms between free algebras"
+    ]
+  }
+]

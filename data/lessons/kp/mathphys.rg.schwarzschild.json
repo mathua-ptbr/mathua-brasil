@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Schwarzschild line element, event horizon and Kretschmann scalar",
+    "section": "Schwarzschild line element, event horizon and Kretschmann scalar",
+    "subgoals": [
+      "Compute the Schwarzschild radius r_s = 2GM/c^2 and Kretschmann invariant K = 48 M^2 / r^6",
+      "Distinguish the removable coordinate singularity at r = 2M from the true curvature singularity at r = 0",
+      "Check how g_{tt} and g_{rr} switch signs across the event horizon"
+    ]
+  },
+  {
+    "label": "Effective potential, photon sphere and ISCO",
+    "section": "Effective potential, photon sphere and ISCO",
+    "subgoals": [
+      "Compute the photon sphere radius r_ph = 3M and ISCO radius r_ISCO = 6M from the effective potential",
+      "Evaluate specific angular momentum L^2 = M r^2 / (r - 3M) for circular orbits around a black hole",
+      "Compute the critical impact parameter b_c = 3 sqrt(3) M for photon capture"
+    ]
+  },
+  {
+    "label": "Birkhoff's theorem and gravitational redshift",
+    "section": "Birkhoff's theorem and gravitational redshift",
+    "subgoals": [
+      "Compute gravitational time dilation d tau / dt = sqrt(1 - r_s/r) and redshift 1 + z = (1 - r_s/r)^(-1/2)",
+      "Explain why Birkhoff's theorem forbids spherical monopole gravitational radiation",
+      "Identify why the interior region r < 2M is non-static despite admitting the Killing vector partial_t"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Discrete operators on Dirac spinors and bilinears",
+    "section": "Discrete operators on Dirac spinors and bilinears",
+    "subgoals": [
+      "Compute parity, charge-conjugation and time-reversal eigenvalues of Dirac bilinears",
+      "Determine the total P = (-1)^(L+1) and C = (-1)^(L+S) quantum numbers of fermion-antifermion bound states",
+      "Apply C-parity conservation C(n photons) = (-1)^n to determine allowed multiphoton decay channels"
+    ]
+  },
+  {
+    "label": "Charge conjugation and antiunitary time reversal",
+    "section": "Charge conjugation and antiunitary time reversal",
+    "subgoals": [
+      "Compute the transformation signs of X, P, J, E and B fields under P, C and T",
+      "Evaluate T^2 = (-1)^(2s) for multi-particle systems with N_f fermions and N_b bosons",
+      "Check whether an interaction Hamiltonian preserves P, C, T or CP symmetry"
+    ]
+  },
+  {
+    "label": "Kramers degeneracy and the CPT theorem",
+    "section": "Kramers degeneracy and the CPT theorem",
+    "subgoals": [
+      "Apply Kramers' theorem to determine minimum energy degeneracy for time-reversal-invariant systems",
+      "Distinguish electrostatic perturbations (preserving Kramers pairs) from magnetic fields (splitting Kramers pairs)",
+      "Use the CPT theorem to equate particle-antiparticle masses, lifetimes and opposite charges"
+    ]
+  }
+]

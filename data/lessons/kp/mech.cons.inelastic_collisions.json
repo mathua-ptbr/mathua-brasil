@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Perfectly inelastic collisions and energy dissipation",
+    "section": "Perfectly inelastic collisions and energy dissipation",
+    "subgoals": [
+      "Calculate common final velocity v_f = (m_1 v_{1i} + m_2 v_{2i})/(m_1 + m_2) when bodies stick together",
+      "Compute kinetic energy lost Delta K_loss in a perfectly inelastic impact",
+      "Determine the fraction of kinetic energy retained versus dissipated from mass ratios"
+    ]
+  },
+  {
+    "label": "Coefficient of restitution and partial bounce",
+    "section": "Coefficient of restitution and partial bounce",
+    "subgoals": [
+      "Compute final velocities from momentum conservation and coefficient of restitution e",
+      "Calculate bounce height h_1 = e^2 h_0 or extract e = sqrt(h_1/h_0) from successive drops",
+      "Compute energy loss Delta K_loss = 1/2 mu (1 - e^2) v_rel^2 directly from reduced mass and e"
+    ]
+  },
+  {
+    "label": "Ballistic pendulum two-stage analysis",
+    "section": "Ballistic pendulum two-stage analysis",
+    "subgoals": [
+      "Separate the momentum-conserving impact stage from the energy-conserving swing stage",
+      "Compute initial projectile speed v_0 from pendulum rise height h and masses m and M",
+      "Calculate the maximum rise height of a ballistic pendulum given impact speed and masses"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Force magnitude between two point charges",
+    "section": "Force magnitude between two point charges",
+    "subgoals": [
+      "Compute pairwise Coulomb force magnitude from charges and separation in SI units",
+      "Predict force scaling when separation or charge magnitude changes",
+      "Determine attraction or repulsion from charge signs along the joining line"
+    ]
+  },
+  {
+    "label": "Collinear superposition and net force",
+    "section": "Collinear superposition and net force",
+    "subgoals": [
+      "Assign signed one-dimensional force components along a chosen coordinate axis",
+      "Sum pairwise forces from multiple collinear charges on a test charge",
+      "Locate the electrostatic equilibrium position between two fixed charges"
+    ]
+  },
+  {
+    "label": "Two-dimensional vector superposition",
+    "section": "Two-dimensional vector superposition",
+    "subgoals": [
+      "Resolve pairwise Coulomb forces into orthogonal Cartesian components",
+      "Combine perpendicular force components using the Pythagorean theorem",
+      "Verify force direction and SI newton dimensions on the resultant vector"
+    ]
+  }
+]

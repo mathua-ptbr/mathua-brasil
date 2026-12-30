@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Genus as differential and cohomology dimension",
+    "section": "Definitions and hypotheses",
+    "subgoals": [
+      "Define genus by dimension of holomorphic differentials",
+      "Relate genus to canonical degree 2g minus 2",
+      "Distinguish arithmetic genus from geometric genus"
+    ]
+  },
+  {
+    "label": "Plane curve formula and Riemann-Hurwitz",
+    "section": "Theorem and proof",
+    "subgoals": [
+      "Derive the genus formula for smooth plane curves",
+      "State and apply Riemann-Hurwitz for branched covers",
+      "Show genus zero curves are isomorphic to P^1"
+    ]
+  },
+  {
+    "label": "Quartic genus and nodal cubic arithmetic drop",
+    "section": "Worked example and failure modes",
+    "subgoals": [
+      "Compute the genus of a smooth plane quartic as three",
+      "Apply Riemann-Hurwitz to a double cover with six branch points",
+      "Compute geometric genus of a nodal cubic after subtracting delta one"
+    ]
+  }
+]

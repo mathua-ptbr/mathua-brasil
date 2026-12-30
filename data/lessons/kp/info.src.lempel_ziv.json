@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Dictionary parsing and LZ78 phrases",
+    "section": "Dictionary parsing and LZ78 phrases",
+    "subgoals": [
+      "State the definition and hypotheses for Dictionary parsing and LZ78 phrases",
+      "Work through the derivation or bound in Dictionary parsing and LZ78 phrases",
+      "Apply Dictionary parsing and LZ78 phrases to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Compression bounds for universal parsing",
+    "section": "Compression bounds for universal parsing",
+    "subgoals": [
+      "State the definition and hypotheses for Compression bounds for universal parsing",
+      "Work through the derivation or bound in Compression bounds for universal parsing",
+      "Apply Compression bounds for universal parsing to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Dictionary capacity and pointer coding",
+    "section": "Dictionary capacity and pointer coding",
+    "subgoals": [
+      "State the definition and hypotheses for Dictionary capacity and pointer coding",
+      "Work through the derivation or bound in Dictionary capacity and pointer coding",
+      "Apply Dictionary capacity and pointer coding to a concrete finite instance"
+    ]
+  }
+]

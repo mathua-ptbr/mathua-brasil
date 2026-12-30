@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Momentum orbits under SO+(1, 3)",
+    "section": "Momentum orbits under SO+(1, 3)",
+    "subgoals": [
+      "Classify a four-momentum into one of the six Lorentz orbits using p^2 and sign of p^0",
+      "Verify Lorentz invariance of the on-shell momentum measure d^3p / (2 omega_p)",
+      "Match canonical reference momenta p_0 to massive, massless and tachyonic orbits"
+    ]
+  },
+  {
+    "label": "Wigner's little groups for massive and massless orbits",
+    "section": "Wigner's little groups for massive and massless orbits",
+    "subgoals": [
+      "Identify Wigner's little group H_{p_0} for massive (SU(2)), massless (ISO(2)_tilde) and spacelike (SL(2,R)) orbits",
+      "Compute the number of physical polarization states for massive spin-s versus massless helicity-|lambda| particles",
+      "Compute Wigner rotations W(A, p) = L_p^(-1) A L_{A^(-1)p} inside the little group"
+    ]
+  },
+  {
+    "label": "Induced Hilbert spaces and helicity quantization",
+    "section": "Induced Hilbert spaces and helicity quantization",
+    "subgoals": [
+      "Derive half-integer helicity quantization lambda in (1/2)Z from the double cover of U(1) in ISO(2)_tilde",
+      "Explain how parity pairs +lambda and -lambda into two-state massless multiplets",
+      "Contrast finite-helicity massless representations with Wigner's infinite-helicity continuous-spin representations"
+    ]
+  }
+]

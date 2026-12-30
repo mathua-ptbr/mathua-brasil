@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Gross premium with percent commission and fixed expenses",
+    "section": "Gross premium with percent commission and fixed expenses",
+    "subgoals": [
+      "Set up the gross premium balance with fixed and proportional expenses",
+      "Solve for $G$ with $(1-c)$ in the denominator",
+      "Check the equation by substituting the gross premium back"
+    ]
+  },
+  {
+    "label": "Gross premium with target profit margin",
+    "section": "Gross premium with target profit margin",
+    "subgoals": [
+      "Derive $G=B A/((1-c-r)\\ddot a)$ for proportional loading",
+      "Compute a gross premium from expense and profit ratios",
+      "Explain why $c+r<1$ is required for a positive solution"
+    ]
+  },
+  {
+    "label": "Gross premium for term insurance with acquisition expense",
+    "section": "Gross premium for term insurance with acquisition expense",
+    "subgoals": [
+      "Include acquisition expense and annual fixed expense for term insurance",
+      "Compute a term gross premium over a temporary annuity-due",
+      "Separate initial expense loading from recurring expense loading"
+    ]
+  }
+]

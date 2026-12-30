@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Hodge duality in 4D Euclidean space and the Bogomolny bound",
+    "section": "Hodge duality in 4D Euclidean space and the Bogomolny bound",
+    "subgoals": [
+      "Compute the Bogomolny minimum action S_YM = 8 pi^2 |k| / g^2 from topological charge k and coupling g",
+      "Check the self-duality component identities E^a = +/- B^a using epsilon_{1234} = +1",
+      "Explain why Minkowski signature (*^2 = -1) forbids nonzero real self-dual solutions"
+    ]
+  },
+  {
+    "label": "Why self-duality implies the full Yang-Mills equations",
+    "section": "Why self-duality implies the full Yang-Mills equations",
+    "subgoals": [
+      "Verify that *F = +/- F together with the Bianchi identity d_A F = 0 yields d_A(*F) = 0",
+      "Evaluate the nonperturbative instanton tunneling exponent 8 pi^2 |k| / g^2",
+      "Distinguish action-minimizing instantons from non-self-dual Yang-Mills saddle points"
+    ]
+  },
+  {
+    "label": "Explicit BPST instanton and moduli space dimension",
+    "section": "Explicit BPST instanton and moduli space dimension",
+    "subgoals": [
+      "Compute the unframed SU(2) instanton moduli dimension 8k - 3 and framed dimension 4Nk for SU(N)",
+      "Identify the homotopy group pi_3(SU(2)) = Z classifying finite-action instantons on R^4",
+      "Verify scale invariance of the BPST action with respect to instanton radius rho"
+    ]
+  }
+]

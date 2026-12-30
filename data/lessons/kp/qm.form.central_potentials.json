@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Separation of the 3D Laplacian and reduced radial function",
+    "section": "Separation of the 3D Laplacian and reduced radial function",
+    "subgoals": [
+      "Transform R(r) into reduced radial wavefunction u(r) = r R(r) and apply normalization integral |u(r)|^2 dr = 1",
+      "Compute s-wave (l = 0) bound-state energies in a 3D infinite spherical well from u(0) = u(a) = 0",
+      "Verify the minimum depth threshold z_0 > pi/2 required for a 3D finite spherical well to hold a bound state"
+    ]
+  },
+  {
+    "label": "Centrifugal barrier and effective potential",
+    "section": "Centrifugal barrier and effective potential",
+    "subgoals": [
+      "Evaluate centrifugal potential V_cent = hbar^2 l(l + 1) / (2 m r^2) at a given radius and orbital quantum number",
+      "Find the minimum radius r_min of V_eff(r) for power-law and Coulomb central potentials",
+      "Determine small-r power-law scaling u(r) ~ r^(l+1) and R(r) ~ r^l near the origin"
+    ]
+  },
+  {
+    "label": "Radial probability density and 3D spherical box / oscillator",
+    "section": "Radial probability density and 3D spherical box / oscillator",
+    "subgoals": [
+      "Compute radial probability density P(r) = r^2 |R(r)|^2 and locate the most probable radius by setting dP/dr = 0",
+      "Calculate 3D isotropic harmonic oscillator energies E_N = (N + 3/2) hbar omega and shell degeneracies (N+1)(N+2)/2",
+      "List the allowed orbital angular momenta l sharing a given 3D oscillator shell N"
+    ]
+  }
+]

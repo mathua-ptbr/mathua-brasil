@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Mixed-strategy simplices and product dimension",
+    "section": "Mixed-strategy simplices and product dimension",
+    "subgoals": [
+      "Compute the dimension of a mixed-strategy simplex product",
+      "Describe the simplex of mixed strategies over m actions",
+      "Connect compactness and convexity to existence of fixed points"
+    ]
+  },
+  {
+    "label": "Best-response fixed points",
+    "section": "Best-response fixed points",
+    "subgoals": [
+      "Explain the fixed-point strategy behind Nash existence",
+      "Count free probability parameters of a mixed profile",
+      "Identify the linearity that makes best-response sets convex"
+    ]
+  },
+  {
+    "label": "Finite games and pure profile counts",
+    "section": "Finite games and pure profile counts",
+    "subgoals": [
+      "Count pure profiles in a three-player finite game",
+      "Explain what the mixed extension of a finite game is",
+      "Relate finiteness of strategy sets to existence of equilibrium"
+    ]
+  }
+]

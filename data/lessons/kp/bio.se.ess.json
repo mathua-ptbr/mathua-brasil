@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definition of an evolutionarily stable strategy",
+    "section": "Definition of an evolutionarily stable strategy",
+    "subgoals": [
+      "State the first-order condition W(I,I)>W(J,I)",
+      "State the second-order equality condition W(I,J)>W(J,J) when payoffs tie",
+      "Apply the ESS test to a pure strategy using a 2x2 payoff matrix"
+    ]
+  },
+  {
+    "label": "Hawk-dove mixed ESS",
+    "section": "Hawk-dove mixed ESS",
+    "subgoals": [
+      "Write the hawk-dove payoff matrix and verify neither pure strategy is ESS when C>V",
+      "Compute hawk payoff and dove payoff at hawk frequency p",
+      "Solve payoff equality to obtain the mixed ESS hawk frequency p*=V/C"
+    ]
+  },
+  {
+    "label": "Invasion fitness and stability",
+    "section": "Invasion fitness and stability",
+    "subgoals": [
+      "Compute rare-mutant invasion fitness c-a for a pure resident",
+      "Use b>d to resolve the neutral first-order case a=c",
+      "Connect ESS stability of an interior mixed equilibrium to a-b-c+d<0"
+    ]
+  }
+]

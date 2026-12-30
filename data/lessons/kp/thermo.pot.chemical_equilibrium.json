@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Reaction Gibbs energy and equilibrium constant K",
+    "section": "Reaction Gibbs energy and equilibrium constant K",
+    "subgoals": [
+      "Relate standard reaction Gibbs energy Delta G^0 to K via Delta G^0 = -R T ln K",
+      "Compute reaction free energy Delta_r G = Delta_r G^0 + R T ln Q from reaction quotient Q",
+      "Predict forward or reverse reaction direction by comparing Q against K"
+    ]
+  },
+  {
+    "label": "Law of mass action for gas-phase partial pressures",
+    "section": "Law of mass action for gas-phase partial pressures",
+    "subgoals": [
+      "Write K_p = prod (P_i / P^0)^(nu_i) using signed stoichiometric coefficients nu_i",
+      "Solve for equilibrium partial pressures or degree of dissociation from K_p",
+      "Convert between K_p and concentration constant K_c using K_p = K_c (R T / P^0)^(Delta nu)"
+    ]
+  },
+  {
+    "label": "Van 't Hoff temperature dependence of K",
+    "section": "Van 't Hoff temperature dependence of K",
+    "subgoals": [
+      "Apply the van 't Hoff equation ln(K_2/K_1) = -(Delta H^0 / R)(1/T_2 - 1/T_1)",
+      "Predict whether raising temperature increases or decreases K from the sign of Delta H^0",
+      "Determine standard reaction enthalpy Delta H^0 from equilibrium constants at two temperatures"
+    ]
+  }
+]

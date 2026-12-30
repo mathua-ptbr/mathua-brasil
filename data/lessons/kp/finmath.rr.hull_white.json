@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions of Hull-White and calibration",
+    "section": "Hull-White no-arbitrage calibration: definition and assumptions",
+    "subgoals": [
+      "Write the Hull-White short-rate SDE with time-dependent drift theta(t) and constant mean reversion",
+      "State the calibration condition linking theta(t) to the initial forward curve and its slope",
+      "Identify the constant-parameter Vasicek reduction and the Gaussian negative-rate property"
+    ]
+  },
+  {
+    "label": "Affine pricing and drift calibration derivation",
+    "section": "Hull-White no-arbitrage calibration: derivation and core formulas",
+    "subgoals": [
+      "Solve the linear SDE for the Hull-White short rate via an integrating factor",
+      "Derive the affine bond price ansatz with B(tau) equal to (1 - exp(-a tau))/a",
+      "Match the model bond price to the initial discount curve to derive theta(t) and theta(0)"
+    ]
+  },
+  {
+    "label": "Worked example and boundaries",
+    "section": "Hull-White no-arbitrage calibration: worked example and boundary cases",
+    "subgoals": [
+      "Compute theta at time zero from the initial forward rate, slope and mean reversion",
+      "Compute the expected short rate at a future time for given long-run target and reversion speed",
+      "Explain why a constant-parameter Vasicek model cannot fit an arbitrary initial yield curve"
+    ]
+  }
+]

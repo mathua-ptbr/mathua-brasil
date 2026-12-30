@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Inverse-square gravitational field and potential",
+    "section": "Inverse-square gravitational field and potential",
+    "subgoals": [
+      "Scale gravitational field g(r) = g_0 (R/r)^2 at altitude h = r - R above a planet",
+      "Compute gravitational potential energy change Delta U = GMm(1/r_1 - 1/r_2) between two radii",
+      "Locate the zero-field Lagrange-style balance point between two point masses"
+    ]
+  },
+  {
+    "label": "Gauss's law for gravity and Newton's shell theorem",
+    "section": "Gauss's law for gravity and Newton's shell theorem",
+    "subgoals": [
+      "Apply Gauss's law to compute internal field g(r) = g_0 (r/R) inside a uniform sphere",
+      "Use the shell theorem to recognize zero gravitational field inside a hollow spherical shell",
+      "Compute the enclosed mass and field inside a nonuniform radial density profile rho(r)"
+    ]
+  },
+  {
+    "label": "Escape velocity and gravitational binding energy",
+    "section": "Escape velocity and gravitational binding energy",
+    "subgoals": [
+      "Calculate escape speed v_esc = sqrt(2 g_0 R) = sqrt(2GM/r) from surface or orbital radius",
+      "Compute asymptotic residual speed v_inf = sqrt(v_0^2 - v_esc^2) for a hyperbolic launch",
+      "Distinguish gravitational potential Phi = -GM/r from potential energy U = m Phi"
+    ]
+  }
+]

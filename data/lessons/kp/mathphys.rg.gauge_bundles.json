@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Principal G-bundles, local sections and transition functions",
+    "section": "Principal G-bundles, local sections and transition functions",
+    "subgoals": [
+      "Count the Lie algebra dimension dim G and gauge potential components d * dim G for U(1), SU(N) and SO(N)",
+      "Verify the cocycle gluing law g_{alpha beta} g_{beta gamma} = g_{alpha gamma} on triple overlaps",
+      "Distinguish trivial bundles admitting global sections from nontrivial bundles needing patched potentials"
+    ]
+  },
+  {
+    "label": "Connection one-forms and inhomogeneous gauge transformations",
+    "section": "Connection one-forms and inhomogeneous gauge transformations",
+    "subgoals": [
+      "Compute the transformed gauge potential A'_mu = g^(-1) A_mu g + g^(-1) partial_mu g under local gauge maps",
+      "Verify that pure-gauge potentials A_mu = g^(-1) partial_mu g have identically vanishing curvature",
+      "Contrast abelian U(1) shift transformations with non-abelian SU(N) inhomogeneous transformations"
+    ]
+  },
+  {
+    "label": "Covariant derivatives and parallel transport (Wilson lines)",
+    "section": "Covariant derivatives and parallel transport (Wilson lines)",
+    "subgoals": [
+      "Compute non-abelian field strength components F_{mu nu} = partial_mu A_nu - partial_nu A_mu + [A_mu, A_nu]",
+      "Verify gauge covariance D'_mu psi' = g^(-1) D_mu psi and adjoint transformation F'_{mu nu} = g^(-1) F_{mu nu} g",
+      "Evaluate abelian Wilson loop phases exp(-i q oint A) from enclosed magnetic flux"
+    ]
+  }
+]

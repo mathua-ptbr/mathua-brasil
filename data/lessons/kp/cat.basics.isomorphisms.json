@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Isomorphisms and two-sided inverses",
+    "section": "Isomorphisms and two-sided inverses",
+    "subgoals": [
+      "Define the objects and morphisms involved in isomorphisms and two-sided inverses",
+      "Apply the stated property in isomorphisms and two-sided inverses to a finite configuration",
+      "Check a boundary case or counterexample for isomorphisms and two-sided inverses"
+    ]
+  },
+  {
+    "label": "Split monomorphisms and retractions",
+    "section": "Split monomorphisms and retractions",
+    "subgoals": [
+      "Define the objects and morphisms involved in split monomorphisms and retractions",
+      "Apply the stated property in split monomorphisms and retractions to a finite configuration",
+      "Check a boundary case or counterexample for split monomorphisms and retractions"
+    ]
+  },
+  {
+    "label": "Inverse pairs in finite groupoids",
+    "section": "Inverse pairs in finite groupoids",
+    "subgoals": [
+      "Define the objects and morphisms involved in inverse pairs in finite groupoids",
+      "Apply the stated property in inverse pairs in finite groupoids to a finite configuration",
+      "Check a boundary case or counterexample for inverse pairs in finite groupoids"
+    ]
+  }
+]

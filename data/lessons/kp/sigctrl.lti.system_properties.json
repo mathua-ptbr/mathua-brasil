@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Superposition for linear systems",
+    "section": "Superposition for linear systems",
+    "subgoals": [
+      "Apply linearity to a linear combination of two known responses",
+      "Verify additivity and homogeneity separately on a candidate system",
+      "Compute a scaled response with negative coefficients"
+    ]
+  },
+  {
+    "label": "Time invariance and shifted responses",
+    "section": "Time invariance and shifted responses",
+    "subgoals": [
+      "Evaluate a shifted-response formula at a specified later time",
+      "Show that multiplication by t violates time invariance",
+      "Translate an input delay into an output delay"
+    ]
+  },
+  {
+    "label": "Memoryless versus memory systems",
+    "section": "Memoryless versus memory systems",
+    "subgoals": [
+      "Compute an FIR output from present and stored past inputs",
+      "Determine how many samples of memory a tapped delay uses",
+      "Distinguish a memoryless gain from a finite-memory filter"
+    ]
+  }
+]

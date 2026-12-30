@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Lame first parameter and shear modulus",
+    "section": "Lame first parameter and shear modulus",
+    "subgoals": [
+      "Convert Young's modulus and Poisson's ratio to the first Lame parameter",
+      "Compute the second Lame parameter as shear modulus",
+      "State the stability conditions on elastic constants"
+    ]
+  },
+  {
+    "label": "Young's modulus from Lame constants",
+    "section": "Young's modulus from Lame constants",
+    "subgoals": [
+      "Convert Lame parameters to Young's modulus and Poisson's ratio",
+      "Evaluate the algebraic combination mu(3lambda+2mu)/(lambda+mu)",
+      "Check positive definiteness of the elastic constants"
+    ]
+  },
+  {
+    "label": "Bulk modulus and incompressibility limit",
+    "section": "Bulk modulus and incompressibility limit",
+    "subgoals": [
+      "Compute bulk modulus from Young's modulus and Poisson's ratio",
+      "Explain why bulk modulus diverges as Poisson's ratio approaches one half",
+      "Compare shear and bulk stiffness of incompressible-like materials"
+    ]
+  }
+]

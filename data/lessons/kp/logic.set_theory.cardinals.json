@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Equipotence, cardinal addition and cardinal product",
+    "section": "Equipotence, cardinal addition and cardinal product",
+    "subgoals": [
+      "Test whether two finite sets are equipotent by constructing a bijection or matching cardinalities",
+      "Compute the cardinality of a disjoint union and a Cartesian product for finite cardinals",
+      "Show that infinite cardinal addition and multiplication collapse to the larger cardinal when both factors are infinite"
+    ]
+  },
+  {
+    "label": "Cantor's theorem and the continuum",
+    "section": "Cantor's theorem and the continuum",
+    "subgoals": [
+      "Prove Cantor's theorem by constructing the diagonal subset D={a in A: a notin f(a)}",
+      "Identify the continuum as the cardinal 2 raised to aleph-zero and count subsets of finite sets",
+      "Explain why 2^k greater than k holds for every cardinal including infinite ones"
+    ]
+  },
+  {
+    "label": "Finite cardinal arithmetic and counting laws",
+    "section": "Finite cardinal arithmetic and counting laws",
+    "subgoals": [
+      "Count subsets, ordered tuples, injective functions and functions of finite sets from binomial and power formulas",
+      "Apply inclusion-exclusion to a union of two or three finite sets",
+      "Distinguish ordered k-tuples from k-element subsets by comparing falling factorials with binomial coefficients"
+    ]
+  }
+]

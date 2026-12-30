@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Quantifier-free equivalence and single-quantifier reduction",
+    "section": "Quantifier-free equivalence and single-quantifier reduction",
+    "subgoals": [
+      "Reduce arbitrary quantifier elimination to eliminating a single existential quantifier over a conjunction of literals",
+      "Convert a quantifier-free body to disjunctive normal form and distribute an existential quantifier across disjuncts",
+      "Count atomic comparisons generated when eliminating a single quantifier in dense linear orders"
+    ]
+  },
+  {
+    "label": "Classical QE examples: DLO, ACF and RCF",
+    "section": "Classical QE examples: DLO, ACF and RCF",
+    "subgoals": [
+      "Eliminate existential quantifiers from systems of strict order bounds in DLO",
+      "Apply discriminant or divisibility conditions to eliminate quantifiers in RCF or Presburger arithmetic",
+      "Explain why omitting the order symbol < breaks quantifier elimination in the real field"
+    ]
+  },
+  {
+    "label": "Consequences: model-completeness, substructure test and completeness",
+    "section": "Consequences: model-completeness, substructure test and completeness",
+    "subgoals": [
+      "Deduce model-completeness from quantifier elimination by observing that embeddings preserve quantifier-free formulas",
+      "Prove completeness of a QE theory by exhibiting a prime substructure embedding into every model",
+      "Identify which signature expansions restore quantifier elimination without changing definable sets"
+    ]
+  }
+]

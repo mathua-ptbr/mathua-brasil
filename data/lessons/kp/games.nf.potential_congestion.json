@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Exact potential and unilateral deviations",
+    "section": "Exact potential and unilateral deviations",
+    "subgoals": [
+      "Compute the cost change from a unilateral move in a congestion game",
+      "Relate unilateral cost changes to changes in the exact potential",
+      "Identify when a move reduces congestion cost"
+    ]
+  },
+  {
+    "label": "Congestion equilibria and social cost",
+    "section": "Congestion equilibria and social cost",
+    "subgoals": [
+      "Compute total social cost in a congestion game",
+      "Check the unilateral deviation condition for a congestion equilibrium",
+      "Compare social cost with individual costs"
+    ]
+  },
+  {
+    "label": "Rosenthal's potential value",
+    "section": "Rosenthal's potential value",
+    "subgoals": [
+      "Evaluate Rosenthal's potential for a linear latency congestion game",
+      "Distinguish the exact potential from total social cost",
+      "Use potential increases to prove convergence of better responses"
+    ]
+  }
+]

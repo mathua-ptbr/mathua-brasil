@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Bernoulli's equation between two stations",
+    "section": "Bernoulli's equation between two stations",
+    "subgoals": [
+      "Apply Bernoulli's equation between two points on a streamline",
+      "Compute downstream pressure from velocity change and elevation change",
+      "Convert dynamic and hydrostatic head contributions to pressure in kPa"
+    ]
+  },
+  {
+    "label": "Torricelli efflux speed and discharge",
+    "section": "Torricelli efflux speed and discharge",
+    "subgoals": [
+      "Derive Torricelli efflux speed from Bernoulli without losses",
+      "Compute discharge flow rate including a discharge coefficient",
+      "State the large-tank and atmospheric-pressure assumptions"
+    ]
+  },
+  {
+    "label": "Venturi meter flow rate",
+    "section": "Venturi meter flow rate",
+    "subgoals": [
+      "Derive the Venturi flow-rate formula from Bernoulli and continuity",
+      "Compute ideal flow rate from throat diameter, pressure drop and density",
+      "Explain why a discharge coefficient lowers the ideal flow rate"
+    ]
+  }
+]

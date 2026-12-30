@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Principal stresses in two dimensions",
+    "section": "Principal stresses in two dimensions",
+    "subgoals": [
+      "Compute principal stresses for a symmetric two-dimensional stress tensor",
+      "Identify the eigenvector directions where shear stress vanishes",
+      "Use the mean and radius of the Mohr circle to find extreme normal stresses"
+    ]
+  },
+  {
+    "label": "Stress invariants and the determinant",
+    "section": "Stress invariants and the determinant",
+    "subgoals": [
+      "Compute the determinant invariant of a two-dimensional stress tensor",
+      "Explain why eigenvalues are invariant under coordinate rotation",
+      "Infer principal stress signs from the sign of the determinant"
+    ]
+  },
+  {
+    "label": "Maximum shear stress and Mohr circle",
+    "section": "Maximum shear stress and Mohr circle",
+    "subgoals": [
+      "Compute maximum in-plane shear stress from stress components",
+      "Locate maximum shear planes at 45 degrees to principal axes",
+      "Check the out-of-plane principal stress in a three-dimensional state"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Select mortality by policy duration",
+    "section": "Select mortality by policy duration",
+    "subgoals": [
+      "Read $q_{[x]+s}$ for a specified issue age and duration within the select period",
+      "Distinguish $q_{[x]+s}$ from the ultimate rate $q_{x+s}$",
+      "Compute a single-year select probability scaled by $r^s$ when a ratio pattern is given"
+    ]
+  },
+  {
+    "label": "Select period survival probability",
+    "section": "Select period survival probability",
+    "subgoals": [
+      "Multiply select survival factors to obtain two-year survival",
+      "Check that survival decreases as the horizon extends",
+      "Compare select survival with a constant-rate approximation"
+    ]
+  },
+  {
+    "label": "Transition from select to ultimate mortality",
+    "section": "Transition from select to ultimate mortality",
+    "subgoals": [
+      "Append ultimate rates after the select period to compute longer survival",
+      "Evaluate three-year survival across the select-to-ultimate boundary",
+      "Identify the error of using select rates permanently"
+    ]
+  }
+]

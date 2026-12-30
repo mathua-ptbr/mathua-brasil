@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Hardy-Weinberg assumptions and genotype frequencies",
+    "section": "Hardy-Weinberg assumptions and genotype frequencies",
+    "subgoals": [
+      "Write p^2, 2pq and q^2 genotype frequencies and verify they sum to one",
+      "Show that random mating with p+q=1 leaves allele frequency unchanged",
+      "List the five assumptions required for Hardy-Weinberg equilibrium"
+    ]
+  },
+  {
+    "label": "Allele frequency from genotype counts",
+    "section": "Allele frequency from genotype counts",
+    "subgoals": [
+      "Compute p=(2 nAA + nAa)/(2N) from genotype counts",
+      "Compute q=(2 naa + nAa)/(2N) and verify p+q=1",
+      "Explain why heterozygotes contribute one copy of each allele"
+    ]
+  },
+  {
+    "label": "Expected genotype counts",
+    "section": "Expected genotype counts",
+    "subgoals": [
+      "Compute expected AA count Np^2 and heterozygote percentage 2p(1-p)",
+      "Show heterozygosity is maximized at p=0.5",
+      "Explain why expected heterozygosity vanishes near allele fixation"
+    ]
+  }
+]

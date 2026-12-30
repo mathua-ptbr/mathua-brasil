@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Pullbacks as fiber products",
+    "section": "Pullbacks as fiber products",
+    "subgoals": [
+      "State the definition and hypotheses in pullbacks as fiber products",
+      "Compute the finite count or construction in pullbacks as fiber products",
+      "Test a boundary case or counterexample for pullbacks as fiber products"
+    ]
+  },
+  {
+    "label": "Pullbacks in thin categories",
+    "section": "Pullbacks in thin categories",
+    "subgoals": [
+      "State the definition and hypotheses in pullbacks in thin categories",
+      "Compute the finite count or construction in pullbacks in thin categories",
+      "Test a boundary case or counterexample for pullbacks in thin categories"
+    ]
+  },
+  {
+    "label": "Pullbacks along inclusions",
+    "section": "Pullbacks along inclusions",
+    "subgoals": [
+      "State the definition and hypotheses in pullbacks along inclusions",
+      "Compute the finite count or construction in pullbacks along inclusions",
+      "Test a boundary case or counterexample for pullbacks along inclusions"
+    ]
+  }
+]

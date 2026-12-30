@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Primal Bellman LP definitions",
+    "section": "Definition and notation",
+    "subgoals": [
+      "Write the value variables, per state-action Bellman inequalities and minimization objective",
+      "Count variables and constraints for a discounted MDP with n states and m actions",
+      "Define Bellman constraint slack at a candidate value function"
+    ]
+  },
+  {
+    "label": "LP duality and optimality proof",
+    "section": "Assumptions and derivation",
+    "subgoals": [
+      "Prove feasible solutions dominate V* and that V* is feasible",
+      "Explain why maximizing the primal objective is unbounded while minimizing selects the smallest supersolution",
+      "Derive constant-reward discounted dual value r/(1-beta) from occupancy geometric series"
+    ]
+  },
+  {
+    "label": "Bellman LP numerical calculations",
+    "section": "Algorithm and worked example",
+    "subgoals": [
+      "Count Bellman constraints from state and action counts",
+      "Compute Bellman constraint slack for a candidate value and action",
+      "Calculate total discounted reward for a constant-reward policy"
+    ]
+  }
+]

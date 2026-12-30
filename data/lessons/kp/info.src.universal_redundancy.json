@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Universal codes and minimax redundancy",
+    "section": "Universal codes and minimax redundancy",
+    "subgoals": [
+      "State the definition and hypotheses for Universal codes and minimax redundancy",
+      "Work through the derivation or bound in Universal codes and minimax redundancy",
+      "Apply Universal codes and minimax redundancy to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Krichevsky-Trofimov mixture for binary sources",
+    "section": "Krichevsky-Trofimov mixture for binary sources",
+    "subgoals": [
+      "State the definition and hypotheses for Krichevsky-Trofimov mixture for binary sources",
+      "Work through the derivation or bound in Krichevsky-Trofimov mixture for binary sources",
+      "Apply Krichevsky-Trofimov mixture for binary sources to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Enumerative coding and type classes",
+    "section": "Enumerative coding and type classes",
+    "subgoals": [
+      "State the definition and hypotheses for Enumerative coding and type classes",
+      "Work through the derivation or bound in Enumerative coding and type classes",
+      "Apply Enumerative coding and type classes to a concrete finite instance"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Hom-set bijections for adjunctions",
+    "section": "Hom-set bijections for adjunctions",
+    "subgoals": [
+      "State the definition and hypotheses in hom-set bijections for adjunctions",
+      "Compute the finite count or construction in hom-set bijections for adjunctions",
+      "Test a boundary case or counterexample for hom-set bijections for adjunctions"
+    ]
+  },
+  {
+    "label": "Naturality in both variables",
+    "section": "Naturality in both variables",
+    "subgoals": [
+      "State the definition and hypotheses in naturality in both variables",
+      "Compute the finite count or construction in naturality in both variables",
+      "Test a boundary case or counterexample for naturality in both variables"
+    ]
+  },
+  {
+    "label": "Hom-sets in finite categories",
+    "section": "Hom-sets in finite categories",
+    "subgoals": [
+      "State the definition and hypotheses in hom-sets in finite categories",
+      "Compute the finite count or construction in hom-sets in finite categories",
+      "Test a boundary case or counterexample for hom-sets in finite categories"
+    ]
+  }
+]

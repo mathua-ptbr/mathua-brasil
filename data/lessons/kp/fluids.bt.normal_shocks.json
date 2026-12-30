@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Downstream Mach number across a normal shock",
+    "section": "Downstream Mach number across a normal shock",
+    "subgoals": [
+      "Apply the normal shock relation for downstream Mach number",
+      "Verify that a finite normal shock always leaves subsonic downstream flow",
+      "Evaluate the strong-shock limit of downstream Mach number"
+    ]
+  },
+  {
+    "label": "Rankine-Hugoniot pressure ratio",
+    "section": "Rankine-Hugoniot pressure ratio",
+    "subgoals": [
+      "Compute downstream static pressure from upstream pressure and Mach number",
+      "Use the normal shock pressure and density jump formulas",
+      "Explain the limiting density compression for strong shocks"
+    ]
+  },
+  {
+    "label": "Normal shock entropy rise",
+    "section": "Normal shock entropy rise",
+    "subgoals": [
+      "Compute entropy rise across a normal shock from pressure and density ratios",
+      "Use cp and R consistently in J/(kg K)",
+      "Use the second law to rule out expansion shocks"
+    ]
+  }
+]

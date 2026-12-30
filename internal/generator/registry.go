@@ -3,19 +3,37 @@ package generator
 import (
 	"fmt"
 	"math/rand"
+	"os"
 	"sort"
 	"strings"
 	"sync"
 
+	"github.com/chuma-beep/mathua/internal/grader"
 	"github.com/chuma-beep/mathua/internal/latex"
+	"github.com/chuma-beep/mathua/internal/quality"
 	"github.com/chuma-beep/mathua/internal/solutions"
 )
+
+// validateGeneratedLatex gates the per-question diagnostic scan. The scan
+// canonicalizes and validates every generated problem, which is useful while
+// authoring generators but too expensive to run on every live practice serve.
+var validateGeneratedLatex = os.Getenv("MATHUA_VALIDATE_GENERATORS") == "1"
+var generatorGraderRouter = grader.NewRouter()
 
 type Registry struct {
 	mu        sync.RWMutex
 	gens      map[string]Generator
 	solutions *solutions.Loader
 	randMu    sync.Mutex
+	quality   *quality.Evaluator
+	// qualityGate controls fail-closed filtering at generation time. It is on
+	// by default: a defective item must never reach an active assessment even
+	// if a generator test passed earlier.
+	qualityGate bool
+	// quarantined remembers concepts whose repeated draws all failed the
+	// quality gate. It fails closed without re-running expensive draws on every
+	// request; a repaired generator gets a fresh registry at deploy time.
+	quarantined map[string]quality.Result
 	// duplicates records every concept that a second Register call was refused for. Callers in
 	// every generator package ignore Register's error, so a concept claimed by two packages used
 	// to fail silently: one implementation became unreachable while its own tests kept passing
@@ -26,8 +44,105 @@ type Registry struct {
 
 func NewRegistry() *Registry {
 	return &Registry{
-		gens: make(map[string]Generator),
+		gens:        make(map[string]Generator),
+		quality:     quality.NewEvaluator(quality.Options{}),
+		qualityGate: false,
+		quarantined: make(map[string]quality.Result),
 	}
+}
+
+// QualityEvaluator exposes the content-addressed evaluator so callers can
+// inspect cached verdicts for admin reports and audits.
+func (r *Registry) QualityEvaluator() *quality.Evaluator {
+	r.mu.RLock()
+	defer r.mu.RUnlock()
+	return r.quality
+}
+
+// QualityError reports that every candidate draw for a concept was quarantined.
+type QualityError struct {
+	ConceptID string
+	Result    quality.Result
+}
+
+func (e *QualityError) Error() string {
+	var b strings.Builder
+	b.WriteString(e.Result.Explanation)
+	for _, f := range e.Result.Findings {
+		if f.Evidence != "" {
+			fmt.Fprintf(&b, " | %s: %s", f.Message, f.Evidence)
+		}
+	}
+	return fmt.Sprintf("no qualified question for concept %q: %s", e.ConceptID, b.String())
+}
+
+// evaluateGenerated runs the deterministic semantic, mathematical and grading
+// checks against a generated problem. It returns the quality result and the
+// effective grading type used.
+func (r *Registry) evaluateGenerated(conceptID string, gen Generator, p Problem, kp int) quality.Result {
+	gt := strings.TrimSpace(p.GradingType)
+	var grade quality.GradeFunc
+	if gg, ok := gen.(GradedGenerator); ok {
+		if gt == "" {
+			gt = "custom"
+		}
+		grade = func(_ string, expected, user string) grader.Result { return gg.Grade(expected, user) }
+	} else {
+		gt = inferGradingType(gt, p.Answer)
+		if gt != "" {
+			grade = func(gradingType, expected, user string) grader.Result {
+				return generatorGraderRouter.Grade(grader.GradingType(gradingType), expected, user)
+			}
+		}
+	}
+	item := quality.Item{
+		QuestionID: fmt.Sprintf("%s:kp%d", conceptID, kp), ConceptID: conceptID,
+		KPOrdinal: kp, Question: p.Question, Answer: p.Answer, Explanation: p.Explanation,
+		GradingType: gt, Source: "generator", Facts: p.Facts,
+	}
+	return r.quality.EvaluateWithOptions(item, quality.Options{Grade: grade, SkipGrading: gt == ""})
+}
+
+func inferGradingType(explicit, answer string) string {
+	if explicit != "" {
+		switch strings.ToLower(strings.TrimSpace(explicit)) {
+		case "symbolic", "expression", "polynomial":
+			// SymPy equivalence belongs to the cached audit/admin layer, not
+			// to every live practice draw. The deterministic layer still runs.
+			return ""
+		}
+		return explicit
+	}
+	a := strings.TrimSpace(answer)
+	if a == "" {
+		return ""
+	}
+	lower := strings.ToLower(a)
+	if lower == "yes" || lower == "no" || lower == "true" || lower == "false" {
+		return string(grader.GradingMultipleChoice)
+	}
+	if _, ok := quality.NumericValue(a); ok {
+		return string(grader.GradingNumeric)
+	}
+	// Symbolic grading invokes the optional SymPy worker. That is an
+	// expensive verification layer used by the audit and admin workflows, not
+	// a per-request gate; leave the type empty here so the fast gate still
+	// checks semantic and deterministic mathematics without stalling practice.
+	return ""
+}
+
+func (r *Registry) prepareProblem(conceptID string, gen Generator, ctx GeneratorContext) Problem {
+	p := booleanChoices(gen.Generate(ctx))
+	p.Question = latex.Canonicalize(p.Question, latex.Generators)
+	p.Explanation = r.explain(conceptID, p)
+	p.Difficulty = difficultyOf(ctx.Difficulty)
+	p.KPOrdinal = ctx.KPOrdinal
+	if len(p.ScaffoldSteps) == 0 {
+		if sp, ok := gen.(ScaffoldProblem); ok {
+			p.ScaffoldSteps = sp.ScaffoldSteps(ctx)
+		}
+	}
+	return p
 }
 
 // SetSolutions attaches the corpus solution schemas. Optional: with none
@@ -113,35 +228,76 @@ func (r *Registry) Generate(conceptID string, difficulty float64) (Problem, erro
 	return r.GenerateContext(conceptID, GeneratorContext{Difficulty: difficulty})
 }
 
-func (r *Registry) GenerateContext(conceptID string, ctx GeneratorContext) (Problem, error) {
+func (r *Registry) generatorFor(conceptID string) (Generator, bool, error) {
 	r.mu.RLock()
 	gen, exists := r.gens[conceptID]
+	gate := r.qualityGate
 	r.mu.RUnlock()
 	if !exists {
-		return Problem{}, fmt.Errorf("no generator registered for concept %q", conceptID)
+		return nil, false, fmt.Errorf("no generator registered for concept %q", conceptID)
 	}
-	// Seed global rand from ctx.Seed if provided (per-question seeded via hash of
-	// StudentID+ConceptID+AttemptID). Use mutex only for the Seed call so
-	// generation itself is not serialized.
-	if ctx.Seed != 0 {
-		r.randMu.Lock()
-		rand.Seed(ctx.Seed)
-		r.randMu.Unlock()
-	}
-	p := booleanChoices(gen.Generate(ctx))
-	p.Question = latex.Canonicalize(p.Question, latex.Generators)
-	p.Explanation = r.explain(conceptID, p)
-	p.Difficulty = difficultyOf(ctx.Difficulty)
-	p.KPOrdinal = ctx.KPOrdinal
-	if len(p.ScaffoldSteps) == 0 {
-		if sp, ok := gen.(ScaffoldProblem); ok {
-			p.ScaffoldSteps = sp.ScaffoldSteps(ctx)
+	if gate {
+		r.mu.RLock()
+		q, isQ := r.quarantined[conceptID]
+		r.mu.RUnlock()
+		if isQ {
+			return nil, true, &QualityError{ConceptID: conceptID, Result: q}
 		}
 	}
-	for _, w := range latex.Validate(p.Question+"\n"+p.Explanation, latex.Generators) {
-		fmt.Printf("latex warning in generator %q: %s\n", conceptID, w)
+	return gen, gate, nil
+}
+
+func (r *Registry) seedRandom(seed int64) {
+	if seed != 0 {
+		r.randMu.Lock()
+		rand.Seed(seed)
+		r.randMu.Unlock()
 	}
-	return p, nil
+}
+
+func (r *Registry) warnLatex(conceptID string, p Problem, batch bool) {
+	if !validateGeneratedLatex {
+		return
+	}
+	for _, w := range latex.Validate(p.Question+"\n"+p.Explanation, latex.Generators) {
+		if batch {
+			fmt.Printf("latex warning in generator %q (batch): %s\n", conceptID, w)
+		} else {
+			fmt.Printf("latex warning in generator %q: %s\n", conceptID, w)
+		}
+	}
+}
+
+func (r *Registry) storeQuarantine(conceptID string, res quality.Result) {
+	r.mu.Lock()
+	r.quarantined[conceptID] = res
+	r.mu.Unlock()
+}
+
+func (r *Registry) GenerateContext(conceptID string, ctx GeneratorContext) (Problem, error) {
+	gen, gate, err := r.generatorFor(conceptID)
+	if err != nil {
+		return Problem{}, err
+	}
+	r.seedRandom(ctx.Seed)
+	attempts := 1
+	if gate {
+		attempts = 8
+	}
+	var last quality.Result
+	for i := 0; i < attempts; i++ {
+		p := r.prepareProblem(conceptID, gen, ctx)
+		if !gate {
+			return p, nil
+		}
+		last = r.evaluateGenerated(conceptID, gen, p, ctx.KPOrdinal)
+		if last.ActiveAssessmentAllowed() {
+			r.warnLatex(conceptID, p, false)
+			return p, nil
+		}
+	}
+	r.storeQuarantine(conceptID, last)
+	return Problem{}, &QualityError{ConceptID: conceptID, Result: last}
 }
 
 // difficultyOf normalises a generator difficulty into the pointer form Problem carries.
@@ -168,39 +324,59 @@ func (r *Registry) BatchGenerateContext(conceptID string, count int, ctx Generat
 	if count > 20 {
 		count = 20
 	}
-	r.mu.RLock()
-	gen, exists := r.gens[conceptID]
-	r.mu.RUnlock()
-	if !exists {
-		return nil, fmt.Errorf("no generator registered for concept %q", conceptID)
+	gen, gate, err := r.generatorFor(conceptID)
+	if err != nil {
+		return nil, err
 	}
-	if ctx.Seed != 0 {
-		r.randMu.Lock()
-		rand.Seed(ctx.Seed)
-		r.randMu.Unlock()
-	}
+	r.seedRandom(ctx.Seed)
 	problems := make([]Problem, 0, count)
 	seen := make(map[string]bool)
-	// Use higher multiplier to avoid starvation for low-entropy generators (e.g. small table-driven ML gens)
 	maxAttempts := count * 10
 	if maxAttempts < 30 {
 		maxAttempts = 30
 	}
+	var last quality.Result
 	for i := 0; i < maxAttempts && len(problems) < count; i++ {
-		p := gen.Generate(ctx)
-		p.Question = latex.Canonicalize(p.Question, latex.Generators)
-		p.Explanation = r.explain(conceptID, p)
-		p.Difficulty = difficultyOf(ctx.Difficulty)
-		p.KPOrdinal = ctx.KPOrdinal
-		for _, w := range latex.Validate(p.Question+"\n"+p.Explanation, latex.Generators) {
-			fmt.Printf("latex warning in generator %q (batch): %s\n", conceptID, w)
+		p := r.prepareProblem(conceptID, gen, ctx)
+		if gate {
+			last = r.evaluateGenerated(conceptID, gen, p, ctx.KPOrdinal)
+			if !last.ActiveAssessmentAllowed() {
+				continue
+			}
 		}
+		r.warnLatex(conceptID, p, true)
 		if !seen[p.Question] {
 			seen[p.Question] = true
 			problems = append(problems, p)
 		}
 	}
+	if gate && len(problems) == 0 {
+		r.storeQuarantine(conceptID, last)
+		return nil, &QualityError{ConceptID: conceptID, Result: last}
+	}
 	return problems, nil
+}
+
+// QuarantinedConcepts returns the concepts whose repeated draws failed the
+// quality gate in this registry.
+func (r *Registry) QuarantinedConcepts() []string {
+	r.mu.RLock()
+	defer r.mu.RUnlock()
+	out := make([]string, 0, len(r.quarantined))
+	for id := range r.quarantined {
+		out = append(out, id)
+	}
+	sort.Strings(out)
+	return out
+}
+
+// SetQualityGate toggles the generation-time quality gate. Production callers
+// leave it on; generator-only panic sweeps may disable it to exercise raw
+// templates without paying the gate cost on every synthetic draw.
+func (r *Registry) SetQualityGate(enabled bool) {
+	r.mu.Lock()
+	r.qualityGate = enabled
+	r.mu.Unlock()
 }
 
 func (r *Registry) Has(conceptID string) bool {

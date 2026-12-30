@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Huffman algorithm and tree construction",
+    "section": "Huffman algorithm and tree construction",
+    "subgoals": [
+      "State the definition and hypotheses for Huffman algorithm and tree construction",
+      "Work through the derivation or bound in Huffman algorithm and tree construction",
+      "Apply Huffman algorithm and tree construction to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Optimality proof by exchange argument",
+    "section": "Optimality proof by exchange argument",
+    "subgoals": [
+      "State the definition and hypotheses for Optimality proof by exchange argument",
+      "Work through the derivation or bound in Optimality proof by exchange argument",
+      "Apply Optimality proof by exchange argument to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Redundancy bounds and non-dyadic sources",
+    "section": "Redundancy bounds and non-dyadic sources",
+    "subgoals": [
+      "State the definition and hypotheses for Redundancy bounds and non-dyadic sources",
+      "Work through the derivation or bound in Redundancy bounds and non-dyadic sources",
+      "Apply Redundancy bounds and non-dyadic sources to a concrete finite instance"
+    ]
+  }
+]

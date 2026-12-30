@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Interval assignment and cumulative probabilities",
+    "section": "Interval assignment and cumulative probabilities",
+    "subgoals": [
+      "State the definition and hypotheses for Interval assignment and cumulative probabilities",
+      "Work through the derivation or bound in Interval assignment and cumulative probabilities",
+      "Apply Interval assignment and cumulative probabilities to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Shannon-Fano-Elias codeword lengths",
+    "section": "Shannon-Fano-Elias codeword lengths",
+    "subgoals": [
+      "State the definition and hypotheses for Shannon-Fano-Elias codeword lengths",
+      "Work through the derivation or bound in Shannon-Fano-Elias codeword lengths",
+      "Apply Shannon-Fano-Elias codeword lengths to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Arithmetic coding as the block length limit",
+    "section": "Arithmetic coding as the block length limit",
+    "subgoals": [
+      "State the definition and hypotheses for Arithmetic coding as the block length limit",
+      "Work through the derivation or bound in Arithmetic coding as the block length limit",
+      "Apply Arithmetic coding as the block length limit to a concrete finite instance"
+    ]
+  }
+]

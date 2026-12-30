@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Parallel Gaussian channels and total power constraint",
+    "section": "Parallel Gaussian channels and total power constraint",
+    "subgoals": [
+      "State the definition and hypotheses for Parallel Gaussian channels and total power constraint",
+      "Work through the derivation or bound in Parallel Gaussian channels and total power constraint",
+      "Apply Parallel Gaussian channels and total power constraint to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Water-filling allocation",
+    "section": "Water-filling allocation",
+    "subgoals": [
+      "State the definition and hypotheses for Water-filling allocation",
+      "Work through the derivation or bound in Water-filling allocation",
+      "Apply Water-filling allocation to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Capacity of parallel channels",
+    "section": "Capacity of parallel channels",
+    "subgoals": [
+      "State the definition and hypotheses for Capacity of parallel channels",
+      "Work through the derivation or bound in Capacity of parallel channels",
+      "Apply Capacity of parallel channels to a concrete finite instance"
+    ]
+  }
+]

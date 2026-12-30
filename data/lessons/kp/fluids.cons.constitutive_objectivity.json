@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Newtonian stress from the rate-of-strain tensor",
+    "section": "Newtonian stress from the rate-of-strain tensor",
+    "subgoals": [
+      "Compute Newtonian shear stress from viscosity and velocity gradients",
+      "Explain why only the symmetric rate-of-strain part enters stress",
+      "Check that rigid-body rotation adds no Newtonian stress"
+    ]
+  },
+  {
+    "label": "Isotropic invariants and frame indifference",
+    "section": "Isotropic invariants and frame indifference",
+    "subgoals": [
+      "Compute the Frobenius norm invariant of a symmetric rate-of-strain tensor",
+      "Show that scalar invariants of D are unchanged by rotation",
+      "Express isotropic constitutive response in terms of tensor invariants"
+    ]
+  },
+  {
+    "label": "Objective derivatives and normal stress",
+    "section": "Objective derivatives and normal stress",
+    "subgoals": [
+      "Explain why objective time derivatives include velocity-gradient spin terms",
+      "Compute first normal stress difference for an Oldroyd-B fluid",
+      "Compare Newtonian and viscoelastic normal stress in steady shear"
+    ]
+  }
+]

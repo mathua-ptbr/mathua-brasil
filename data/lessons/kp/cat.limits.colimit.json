@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Cocones from a diagram",
+    "section": "Cocones from a diagram",
+    "subgoals": [
+      "State the definition and hypotheses in cocones from a diagram",
+      "Compute the finite count or construction in cocones from a diagram",
+      "Test a boundary case or counterexample for cocones from a diagram"
+    ]
+  },
+  {
+    "label": "Colimits of spans and pushouts",
+    "section": "Colimits of spans and pushouts",
+    "subgoals": [
+      "State the definition and hypotheses in colimits of spans and pushouts",
+      "Compute the finite count or construction in colimits of spans and pushouts",
+      "Test a boundary case or counterexample for colimits of spans and pushouts"
+    ]
+  },
+  {
+    "label": "Colimits of discrete diagrams",
+    "section": "Colimits of discrete diagrams",
+    "subgoals": [
+      "State the definition and hypotheses in colimits of discrete diagrams",
+      "Compute the finite count or construction in colimits of discrete diagrams",
+      "Test a boundary case or counterexample for colimits of discrete diagrams"
+    ]
+  }
+]

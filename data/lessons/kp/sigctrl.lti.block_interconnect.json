@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Series and parallel rules",
+    "section": "Series and parallel rules",
+    "subgoals": [
+      "Multiply block gains for a series cascade with signed gains",
+      "Add parallel branch gains before applying the input amplitude",
+      "Distinguish series multiplication from parallel addition on a block diagram"
+    ]
+  },
+  {
+    "label": "Negative feedback closed loop",
+    "section": "Negative feedback closed loop",
+    "subgoals": [
+      "Derive T = G/(1+GH) from the loop equations",
+      "Compute closed-loop DC gain from forward and feedback gains",
+      "Relate disturbance pass-through to the same loop denominator"
+    ]
+  },
+  {
+    "label": "Cancellation and well-posedness",
+    "section": "Cancellation and well-posedness",
+    "subgoals": [
+      "Identify when the denominator 1+GH vanishes",
+      "Explain why naive series multiplication fails for feedback",
+      "State the internal stability caveat for pole-zero cancellation"
+    ]
+  }
+]

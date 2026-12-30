@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Counting matchings in one-to-one markets",
+    "section": "Counting matchings in one-to-one markets",
+    "subgoals": [
+      "Count injective matchings between two sets of different sizes",
+      "Compare partial matchings with perfect matchings",
+      "Apply the falling factorial to a two-sided matching market"
+    ]
+  },
+  {
+    "label": "Blocking pairs and stability",
+    "section": "Blocking pairs and stability",
+    "subgoals": [
+      "Count unmatched pairs in a complete matching",
+      "Define a blocking pair in a two-sided market",
+      "Explain why stability rules out all blocking pairs"
+    ]
+  },
+  {
+    "label": "Deferred acceptance proposal bounds",
+    "section": "Deferred acceptance proposal bounds",
+    "subgoals": [
+      "Bound the total number of proposals in deferred acceptance",
+      "Explain why deferred acceptance terminates",
+      "Connect rejection history to the finite proposal count"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "The unit natural transformation",
+    "section": "The unit natural transformation",
+    "subgoals": [
+      "State the definition and hypotheses in the unit natural transformation",
+      "Compute the finite count or construction in the unit natural transformation",
+      "Test a boundary case or counterexample for the unit natural transformation"
+    ]
+  },
+  {
+    "label": "The counit natural transformation",
+    "section": "The counit natural transformation",
+    "subgoals": [
+      "State the definition and hypotheses in the counit natural transformation",
+      "Compute the finite count or construction in the counit natural transformation",
+      "Test a boundary case or counterexample for the counit natural transformation"
+    ]
+  },
+  {
+    "label": "Triangle identities and discrete adjunctions",
+    "section": "Triangle identities and discrete adjunctions",
+    "subgoals": [
+      "State the definition and hypotheses in triangle identities and discrete adjunctions",
+      "Compute the finite count or construction in triangle identities and discrete adjunctions",
+      "Test a boundary case or counterexample for triangle identities and discrete adjunctions"
+    ]
+  }
+]

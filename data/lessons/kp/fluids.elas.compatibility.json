@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Saint-Venant compatibility residual in two dimensions",
+    "section": "Saint-Venant compatibility residual in two dimensions",
+    "subgoals": [
+      "Differentiate a polynomial plane strain field twice to form the compatibility residual",
+      "Identify a strain field as compatible only when the residual vanishes identically",
+      "Explain why compatibility is required for single-valued displacement"
+    ]
+  },
+  {
+    "label": "Axisymmetric strain and compatibility",
+    "section": "Axisymmetric strain and compatibility",
+    "subgoals": [
+      "Express radial and hoop strains in terms of axisymmetric radial displacement",
+      "Verify the axisymmetric compatibility relation by differentiation",
+      "Check the domain restriction at r = 0 for a 1/r displacement term"
+    ]
+  },
+  {
+    "label": "Strain field from a compatible displacement",
+    "section": "Strain field from a compatible displacement",
+    "subgoals": [
+      "Compute normal and engineering shear strains from a polynomial displacement field",
+      "Evaluate engineering shear strain at a specified point",
+      "Explain why strain fields constructed from displacements are automatically compatible"
+    ]
+  }
+]

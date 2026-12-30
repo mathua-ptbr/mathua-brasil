@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Weakly symmetric channel definition",
+    "section": "Weakly symmetric channel definition",
+    "subgoals": [
+      "State the definition and hypotheses for Weakly symmetric channel definition",
+      "Work through the derivation or bound in Weakly symmetric channel definition",
+      "Apply Weakly symmetric channel definition to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Uniform input capacity formula",
+    "section": "Uniform input capacity formula",
+    "subgoals": [
+      "State the definition and hypotheses for Uniform input capacity formula",
+      "Work through the derivation or bound in Uniform input capacity formula",
+      "Apply Uniform input capacity formula to a concrete finite instance"
+    ]
+  },
+  {
+    "label": "Row entropy and capacity examples",
+    "section": "Row entropy and capacity examples",
+    "subgoals": [
+      "State the definition and hypotheses for Row entropy and capacity examples",
+      "Work through the derivation or bound in Row entropy and capacity examples",
+      "Apply Row entropy and capacity examples to a concrete finite instance"
+    ]
+  }
+]

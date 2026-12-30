@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Concrete categories and the forgetful functor",
+    "section": "Concrete categories and the forgetful functor",
+    "subgoals": [
+      "Define the objects and morphisms involved in concrete categories and the forgetful functor",
+      "Apply the stated property in concrete categories and the forgetful functor to a finite configuration",
+      "Check a boundary case or counterexample for concrete categories and the forgetful functor"
+    ]
+  },
+  {
+    "label": "Monomorphisms under a faithful forgetful functor",
+    "section": "Monomorphisms under a faithful forgetful functor",
+    "subgoals": [
+      "Define the objects and morphisms involved in monomorphisms under a faithful forgetful functor",
+      "Apply the stated property in monomorphisms under a faithful forgetful functor to a finite configuration",
+      "Check a boundary case or counterexample for monomorphisms under a faithful forgetful functor"
+    ]
+  },
+  {
+    "label": "Isomorphisms in concrete categories",
+    "section": "Isomorphisms in concrete categories",
+    "subgoals": [
+      "Define the objects and morphisms involved in isomorphisms in concrete categories",
+      "Apply the stated property in isomorphisms in concrete categories to a finite configuration",
+      "Check a boundary case or counterexample for isomorphisms in concrete categories"
+    ]
+  }
+]
